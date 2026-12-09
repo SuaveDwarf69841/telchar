@@ -999,8 +999,19 @@ object Studio {
      * The kit for a stone, with every claw given a foot that reaches down to the metal under the stone (the shank
      * or a plate), so the head is one piece with the ring instead of floating above it.
      */
-    fun kitOn(scene: Scene, g: SObj, what: String, prongs: Int = 4): List<SObj> {
-        val kit = gemKit(g, what, prongs)
+    fun kitOn(scene: Scene, g: SObj, what: String, prongs: Int = 4, prongR: Double = 0.0): List<SObj> = seat(scene, g, gemKit(g, what, prongs, prongR))
+
+    /** How far below the stone's centre the metal is, straight down its own axis from a point offset (lx, lz) in its frame. */
+    fun depthBelow(scene: Scene, g: SObj, lx: Double = 0.0, lz: Double = 0.0): Double? {
+        val metal = scene.objs.filter { !it.hidden && it.mat == "metal" }
+        if (metal.isEmpty()) return null
+        val worlds = metal.associate { it.id to world(it) }
+        val m = matrix(g.copy(sx = 1.0, sy = 1.0, sz = 1.0)); val o = apply(m, v(lx, 0.0, lz))
+        return pick(o[0], o[1], o[2], -m[3], -m[4], -m[5], scene.copy(objs = metal), worlds, metalOnly = true)?.dist
+    }
+
+    /** Gives each claw in [kit] a foot reaching down to the metal under stone [g]. */
+    fun seat(scene: Scene, g: SObj, kit: List<SObj>): List<SObj> {
         val metal = scene.objs.filter { !it.hidden && it.mat == "metal" && it.kind != "prong" && it.kind != "gallery" }
         if (metal.isEmpty()) return kit
         val worlds = metal.associate { it.id to world(it) }

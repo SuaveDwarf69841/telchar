@@ -171,6 +171,25 @@ class StudioGeometryTest {
         assertTrue("stone should sit square on top", abs((b[0] + b[3]) / 2) < 0.05 && b[4] - b[1] < b[3] - b[0])
     }
 
+    @Test fun everyConfiguratorStyleBuildsCleanly() {
+        for ((style, _) in Configurator.STYLES) {
+            val s = Configurator.build(Config(style = style))
+            assertTrue("$style has no metal", s.objs.any { it.mat == "metal" })
+            assertTrue("$style stones clash", Studio.stoneClashes(s).isEmpty())
+            assertTrue("$style culets too near the finger", Studio.fingerClearance(s).none { it.second < 0.5 })
+        }
+    }
+
+    @Test fun configuratorClawsTouchTheirShank() {
+        for (style in listOf("solitaire", "trilogy")) for (setting in listOf("claws", "basket")) {
+            val s = Configurator.build(Config(style = style, setting = setting, claws = 4))
+            val shank = Studio.world(s.objs.first { it.kind == "shank" })
+            s.objs.filter { it.kind == "prong" }.forEach { p ->
+                assertTrue("$style/$setting ${p.name} floats", Geo3D.volume(Csg.intersect(Studio.world(p), shank)) > 0.05)
+            }
+        }
+    }
+
     @Test fun sceneSurvivesJson() {
         val s = Studio.template("trilogy")
         val r = Studio.fromJson(Studio.toJson(s))

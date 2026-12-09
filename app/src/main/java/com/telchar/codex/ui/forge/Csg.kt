@@ -176,8 +176,8 @@ object Csg {
         for (i in 0 until nt) for (k in 0 until 3) {
             val a = ix.f[i * 3 + k]; val b = ix.f[i * 3 + (k + 1) % 3]; if (a == b) continue
             val key = if (a < b) (a.toLong() shl 32) or b.toLong() else (b.toLong() shl 32) or a.toLong()
-            val j = firstTri.putIfAbsent(key, i)
-            if (j != null) { val ra = find(i); val rb = find(j); if (ra != rb) par[rb] = ra }
+            val j = firstTri[key]
+            if (j == null) firstTri[key] = i else { val ra = find(i); val rb = find(j); if (ra != rb) par[rb] = ra }
         }
         val groups = LinkedHashMap<Int, ArrayList<Int>>()
         for (i in 0 until nt) groups.getOrPut(find(i)) { ArrayList() } += i

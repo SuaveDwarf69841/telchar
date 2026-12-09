@@ -647,6 +647,10 @@ fun StudioScreen(onMode: (String) -> Unit) {
                 }
             }
 
+            // ---------- configure ----------
+            item { Sec("Configure a piece") }
+            item { ConfigPanel(st) }
+
             // ---------- add ----------
             item { Sec("Add") }
             item {
@@ -1094,6 +1098,84 @@ private fun placeGem(sc: Scene, hit: Studio.Hit, st: StudioState): Scene {
 }
 
 @OptIn(ExperimentalLayoutApi::class)
+/** Pick a style and dial it in: every change rebuilds a clean, seated, cast-ready scene that stays fully editable. */
+@Composable
+private fun ConfigPanel(st: StudioState) {
+    var cfg by remember { mutableStateOf(Config(alloy = st.scene.metal)) }
+    var touched by remember { mutableStateOf(false) }
+    fun set(n: Config) { touched = true; cfg = n }
+    LaunchedEffect(cfg) {
+        if (!touched) return@LaunchedEffect
+        delay(250)
+        val built = withContext(Dispatchers.Default) { runCatching { Csg.deep { Configurator.build(cfg) } }.getOrNull() }
+        if (built != null) st.change(built, coalesce = true)
+    }
+    val c = cfg
+    val ring = c.style != "pendant"; val stone = c.style in listOf("solitaire", "halo", "trilogy", "pendant")
+    val flat = c.style in listOf("band", "eternity")
+    Controls {
+        Text("Choose a style and shape it. Each change rebuilds the piece with claws seated into the band, stones facing out and checks run. Undo steps back; everything stays editable below. Nothing changes until you touch a control.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
+        Label("Style")
+        Choices(Configurator.STYLES.map { it.first }, c.style, labels = Configurator.STYLES.map { it.second }) { k ->
+            set(when (k) {
+                "solitaire" -> c.copy(style = k, wTop = 2.6, wBot = 2.0, tTop = 1.8, tBot = 1.5, size = 6.5, claws = 6)
+                "halo" -> c.copy(style = k, wTop = 2.4, wBot = 2.0, size = 6.0, claws = 4)
+                "trilogy" -> c.copy(style = k, wTop = 2.8, wBot = 2.0, tTop = 1.9, size = 5.5, claws = 4)
+                "eternity" -> c.copy(style = k, wTop = 3.0, tTop = 2.0, profile = "flat")
+                "band" -> c.copy(style = k, wTop = 4.0, tTop = 1.7, profile = "flat", texture = "hammer")
+                "pendant" -> c.copy(style = k, cut = "cabochon", size = 12.0, texture = "none")
+                else -> c.copy(style = k)
+            })
+        }
+        Label("Metal")
+        Choices(METALS.map { it.name }, METALS[c.alloy.coerceIn(0, METALS.lastIndex)].name) { n -> set(c.copy(alloy = METALS.indexOfFirst { it.name == n })) }
+        if (ring) {
+            Label("Band")
+            SliderRow("Ring size (US)", c.us, 3.0, 13.0, 0.25, "") { set(c.copy(us = it)) }
+            Choices(Geo3D.PROFILES3.keys.toList(), c.profile) { set(c.copy(profile = it)) }
+            SliderRow("Width at top", c.wTop, 1.4, if (c.style == "band") 10.0 else 6.0, 0.1) { set(c.copy(wTop = it)) }
+            if (!flat) SliderRow("Width at base", c.wBot, 1.4, 6.0, 0.1) { set(c.copy(wBot = it)) }
+            SliderRow("Thickness at top", c.tTop, 1.0, 3.5, 0.05) { set(c.copy(tTop = it)) }
+            if (!flat) SliderRow("Thickness at base", c.tBot, 1.0, 3.5, 0.05) { set(c.copy(tBot = it)) }
+            Label("Finish")
+            Choices(Configurator.TEXTURES.map { it.first }, c.texture, labels = Configurator.TEXTURES.map { it.second }) { set(c.copy(texture = it)) }
+            if (c.texture != "none") SliderRow("Texture depth", c.textureDepth, 0.03, 0.3, 0.01) { set(c.copy(textureDepth = it)) }
+            TextRowKeyed(8_800_001, "Inscription inside", c.inscription) { set(c.copy(inscription = it.take(30))) }
+        }
+        if (stone) {
+            Label(if (c.style == "trilogy") "Centre stone" else "Stone")
+            Choices(Studio.CUTS, c.cut) { set(c.copy(cut = it)) }
+            SliderRow("Size (length)", c.size, 3.0, if (c.style == "pendant") 20.0 else 12.0, 0.1) { set(c.copy(size = it)) }
+            Choices(GEMS.map { it.name }, GEMS[c.gem].name) { n -> set(c.copy(gem = GEMS.indexOfFirst { it.name == n })) }
+        }
+        if (stone && c.style != "pendant") {
+            Label("Setting")
+            Choices(listOf("claws", "bezel", "basket"), c.setting, labels = listOf("Claws", "Bezel", "Basket")) { set(c.copy(setting = it)) }
+            if (c.setting != "bezel") {
+                Choices(listOf("3", "4", "6", "8"), c.claws.toString()) { set(c.copy(claws = it.toInt())) }
+                SliderRow("Claw radius (0 = auto)", c.clawR, 0.0, 1.0, 0.05) { set(c.copy(clawR = it)) }
+            }
+            if (c.setting == "claws") Choices(listOf("on", "off"), if (c.gallery) "on" else "off", labels = listOf("Gallery rail", "No rail")) { set(c.copy(gallery = it == "on")) }
+            SliderRow("Height over the band", c.lift, 0.3, 3.0, 0.1) { set(c.copy(lift = it)) }
+        }
+        if (c.style == "trilogy") {
+            Label("Side stones")
+            Choices(Studio.CUTS, c.sideCut) { set(c.copy(sideCut = it)) }
+            SliderRow("Size", c.sideSize, 2.0, 9.0, 0.1) { set(c.copy(sideSize = it)) }
+            SliderRow("Spacing angle", c.sideAngle, 12.0, 50.0, 1.0, "°") { set(c.copy(sideAngle = it)) }
+            Choices(GEMS.map { it.name }, GEMS[c.sideGem].name) { n -> set(c.copy(sideGem = GEMS.indexOfFirst { it.name == n })) }
+        }
+        if (c.style == "eternity") {
+            Label("Stones")
+            Choices(listOf("round", "princess", "asscher", "cushion"), c.cut) { set(c.copy(cut = it)) }
+            SliderRow("Stone size", c.eterSize, 1.3, 4.0, 0.05) { set(c.copy(eterSize = it)) }
+            Choices(GEMS.map { it.name }, GEMS[c.gem].name) { n -> set(c.copy(gem = GEMS.indexOfFirst { it.name == n })) }
+            Choices(listOf("360", "270", "180"), c.eterSpread.toInt().toString(), labels = listOf("Full", "Three-quarter", "Half")) { set(c.copy(eterSpread = it.toDouble())) }
+        }
+        if (c.style == "pendant") { Label("Back plate"); Choices(Studio.PLATES, c.shapeOutline) { set(c.copy(shapeOutline = it)) } }
+    }
+}
+
 @Composable
 private fun ObjectPanel(o: SObj, st: StudioState) {
     Controls {
