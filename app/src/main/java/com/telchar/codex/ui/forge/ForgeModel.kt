@@ -73,6 +73,14 @@ data class Design(
     val setH: Double = 4.2,
     val prongD: Double = 0.0,
     val cut3: String = "round",
+    val style: String = "solitaire",
+    val pave: Boolean = false,
+    val paveDeg: Double = 50.0,
+    val meleeMm: Double = 1.3,
+    val meleeGem: Int = 0,
+    val sideRatio: Double = 0.6,
+    val etern: String = "half",
+    val eternMm: Double = 2.5,
 ) {
     fun toJson(): JSONObject = JSONObject()
         .put("mode", mode).put("us", us).put("width", width).put("thick", thick).put("profile", profile)
@@ -80,12 +88,17 @@ data class Design(
         .put("count", count).put("pShape", pShape).put("pW", pW).put("pH", pH).put("pT", pT).put("bail", bail)
         .put("border", border).put("price", price).put("stonePrice", stonePrice).put("labour", labour)
         .put("wTop", wTop).put("wBot", wBot).put("tTop", tTop).put("tBot", tBot).put("head", head).put("setH", setH)
-        .put("prongD", prongD).put("cut3", cut3)
+        .put("prongD", prongD).put("cut3", cut3).put("style", style).put("pave", pave).put("paveDeg", paveDeg)
+        .put("meleeMm", meleeMm).put("meleeGem", meleeGem).put("sideRatio", sideRatio).put("etern", etern).put("eternMm", eternMm)
 
     fun name(): String {
         val m = METALS[metal].name
         val g = if (shape != "none") " · ${GEMS[stone].name}" else ""
-        if (mode == "ring3d") return "US ${fmt(us)} $profile $head ring · $m${if (cut3 != "none") " · ${GEMS[stone].name} $cut3" else ""}"
+        if (mode == "ring3d") {
+            if (style == "eternity") return "US ${fmt(us)} $etern eternity · $m · ${GEMS[meleeGem].name} ${fmt(eternMm)} mm"
+            val label = mapOf("solitaire" to "", "halo" to " halo", "three" to " three-stone")[style] ?: ""
+            return "US ${fmt(us)}$label ${if (pave) "pavé " else ""}ring · $m${if (cut3 != "none") " · ${GEMS[stone].name} $cut3" else ""}"
+        }
         return if (mode == "ring") "US ${fmt(us)} $profile ring · $m$g" else "$pShape pendant ${fmt(pW)}×${fmt(pH)} · $m$g"
     }
 
@@ -104,6 +117,9 @@ data class Design(
                 wTop = o.optDouble("wTop", d.wTop), wBot = o.optDouble("wBot", d.wBot), tTop = o.optDouble("tTop", d.tTop),
                 tBot = o.optDouble("tBot", d.tBot), head = o.optString("head", d.head), setH = o.optDouble("setH", d.setH),
                 prongD = o.optDouble("prongD", 0.0), cut3 = o.optString("cut3", d.cut3),
+                style = o.optString("style", d.style), pave = o.optBoolean("pave", false), paveDeg = o.optDouble("paveDeg", d.paveDeg),
+                meleeMm = o.optDouble("meleeMm", d.meleeMm), meleeGem = o.optInt("meleeGem", 0).coerceIn(0, GEMS.lastIndex),
+                sideRatio = o.optDouble("sideRatio", d.sideRatio), etern = o.optString("etern", d.etern), eternMm = o.optDouble("eternMm", d.eternMm),
             )
         }
     }

@@ -19,8 +19,9 @@ const P_SHAPES = ['circle', 'oval', 'teardrop', 'shield', 'hexagon', 'marquise',
 const UK = ['A','A½','B','B½','C','C½','D','D½','E','E½','F','F½','G','G½','H','H½','I','I½','J','J½','K','K½','L','L½','M','M½','N','N½','O','O½','P','P½','Q','Q½','R','R½','S','S½','T','T½','U','U½','V','V½','W','W½','X','X½','Y','Y½','Z','Z½'];
 
 const CUTS3 = ['round', 'oval', 'princess', 'emerald', 'cushion', 'pear', 'marquise', 'heart', 'cabochon', 'none'];
-const HEADS = [['prong4', '4 prong'], ['prong6', '6 prong'], ['basket', 'Basket'], ['bezel', 'Bezel'], ['none', 'None']];
-const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
+const HEADS = [['prong4', '4 prong'], ['prong6', '6 prong'], ['basket4', 'Basket 4'], ['basket', 'Basket 6'], ['bezel', 'Bezel'], ['none', 'None']];
+const STYLES = [['solitaire', 'Solitaire'], ['halo', 'Halo'], ['three', 'Three-stone'], ['eternity', 'Eternity']];
+const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, style: 'solitaire', pave: false, paveDeg: 50, meleeMm: 1.3, meleeGem: 0, sideRatio: 0.6, etern: 'half', eternMm: 2.5, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
   pShape: 'teardrop', pW: 18, pH: 26, pT: 1.2, bail: 'tube', border: 'twisted', price: 0, stonePrice: 0, labour: 0 };
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('telchar.' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('telchar.' + k, JSON.stringify(v)); } catch {} } };
 let S = Object.assign({}, DEF, store.get('forge', {}));
@@ -232,32 +233,55 @@ function specText(R) {
 const G3 = () => window.TelcharGeo, R3 = () => window.TelcharRender;
 let cam3 = null, scene3 = null;
 function build3() {
-  const D = { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0 };
-  const r = G3().buildRing(D), m = METALS[S.metal], st = STONES[S.stone];
-  const metalVol = r.meshes.reduce((a, x) => a + Math.abs(G3().volume(x.t)), 0);
-  const gemVol = r.gems.reduce((a, x) => a + Math.abs(G3().volume(x.t)), 0);
-  scene3 = [...r.meshes.map(x => ({ ...x, color: m[2] })), ...r.gems.map(x => ({ ...x, color: st[3] }))];
+  const D = { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0,
+    style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm };
+  const r = G3().buildRing(D), m = METALS[S.metal], st = STONES[S.stone], ml = STONES[S.meleeGem];
+  const rawVol = r.meshes.reduce((a, x) => a + Math.abs(G3().volume(x.t)), 0), metalVol = Math.max(0, rawVol - r.info.seat);
+  const gemColor = g => g.melee || g.part === 'Eternity stones' ? ml : st;
+  scene3 = [...r.meshes.map(x => ({ ...x, color: m[2] })), ...r.gems.map(x => ({ ...x, color: gemColor(x)[3] }))];
   const tris = scene3.reduce((a, x) => a + x.t.length / 9, 0);
   const id = G3().ringId(S.us), notes = [], bom = [];
-  const gd = S.cut3 !== 'none' && S.head !== 'none' ? G3().gemDims(S.cut3, S.stoneMm) : null;
-  const ct = gemVol / 1000 * st[1] * 5 * 1.1;
+  const ctOf = g => Math.abs(G3().volume(g.t)) / 1000 * gemColor(g)[1] * 5 * 1.1;
+  const groups = r.gems.map(g => ({ part: g.part, count: g.count, ct: ctOf(g), gem: gemColor(g) }));
+  const centre = groups.find(g => g.part === 'Centre stone'), ct = centre ? centre.ct : 0, tcw = groups.reduce((a, g) => a + g.ct, 0);
+  const stones = groups.reduce((a, g) => a + g.count, 0);
+  const eter = S.style === 'eternity';
+  const gd = !eter && S.cut3 !== 'none' && S.head !== 'none' ? G3().gemDims(S.cut3, S.stoneMm) : null;
   const pd = S.prongD || (gd ? Math.min(1.4, Math.max(0.7, gd.W * 0.13)) : 0);
   if (S.tBot < 1.2) notes.push('Shank under 1.2 mm thick at the base will bend out of round; 1.4 mm or more is safer.');
   if (Math.min(S.wTop, S.wBot) < 1.6) notes.push('Bands under 1.6 mm wide are fragile and hard to size.');
   if (gd && S.head.startsWith('prong') && pd < 0.8) notes.push(`Prongs of ${f1(pd)} mm are thin for a ring; 0.9 mm or more holds better and survives re-tipping.`);
   if (gd && st[2] < 7) notes.push(`${st[0]} (Mohs ${st[2]}) is soft for a daily ring: a bezel protects it best.`);
-  if (gd && S.head !== 'bezel' && S.setH > gd.pav + 3.5) notes.push('A tall head snags on clothing; lower the setting height or add a basket rail.');
+  if (gd && S.head !== 'bezel' && S.setH > gd.pav + 3.5) notes.push('A tall head snags on clothing; lower the setting height or choose a basket head.');
   if (gd && ['Opal', 'Emerald', 'Tanzanite'].includes(st[0])) notes.push(`${st[0]}: set after all soldering and never pickle or ultrasonic it.`);
+  const usesMelee = !eter && (S.style === 'halo' || S.pave);
+  if (usesMelee && S.meleeMm < 1.0) notes.push('Melee under 1.0 mm is slow to set and hard to match; 1.1 to 1.5 mm is the trade standard.');
+  if (usesMelee && ml[2] < 7.5) notes.push(`${ml[0]} melee (Mohs ${ml[2]}) will scuff and chip in pavé; diamond, moissanite, sapphire or ruby wear far better.`);
+  if (S.pave && !eter && r.info.pave && !r.info.pave.count) notes.push(`The band is too narrow for ${f1(S.meleeMm)} mm pavé: widen the top to at least ${f1(S.meleeMm + 0.7)} mm or use smaller melee.`);
+  if (S.pave && !eter && r.info.pave?.count && S.tTop < 1.6) notes.push('Pavé needs depth for the seats: make the shank at least 1.6 mm thick at the top.');
+  if (eter) {
+    if (!r.info.eternity.count) notes.push(`Stones of ${f1(S.eternMm)} mm don't fit this band: widen it to ${f1(S.eternMm + 0.8)} mm.`);
+    else if (S.eternMm > Math.min(S.wTop, S.wBot) - 0.6) notes.push('Leave at least 0.3 mm of metal each side of eternity stones.');
+    if (S.etern === 'full') notes.push('A full eternity cannot be resized: confirm the finger size with a sizing gauge before casting.');
+  }
+  if (tcw > 1.2 && S.tTop < 1.8) notes.push(`${f2(tcw)} ct on top is heavy: thicken the top of the shank to 1.8 mm or more so it does not spin or bend.`);
   bom.push(`Shank: ${m[0]} ${S.profile}, ${f1(S.wTop)}→${f1(S.wBot)} mm wide, ${f1(S.tTop)}→${f1(S.tBot)} mm thick, US ${S.us}`);
   if (gd) {
-    bom.push(`Stone: ${st[0]} ${S.cut3} ${f1(gd.L)}${gd.L !== gd.W ? ' × ' + f1(gd.W) : ''} mm, ≈ ${f2(ct)} ct`);
-    if (S.head.startsWith('prong') || S.head === 'basket') bom.push(`${S.head === 'prong4' ? 4 : 6} prongs Ø ${f1(pd)} mm${S.head === 'basket' ? ' with 2 gallery rails' : ''}; seat bur ${f2(gd.W * 0.95)} mm`);
+    bom.push(`Centre: ${st[0]} ${S.cut3} ${f1(gd.L)}${gd.L !== gd.W ? ' × ' + f1(gd.W) : ''} mm, ≈ ${f2(ct)} ct`);
+    if (S.head.startsWith('prong') || S.head.startsWith('basket')) bom.push(`${S.head.endsWith('4') ? 4 : 6} prongs Ø ${f1(pd)} mm${S.head.startsWith('basket') ? ' with 2 gallery rails' : ''}; seat bur ${f2(gd.W * 0.95)} mm`);
     if (S.head === 'bezel') bom.push(`Bezel wall 0.5 mm around ${f1(gd.L)} × ${f1(gd.W)} mm seat`);
   }
+  for (const g of groups) if (g.part !== 'Centre stone') {
+    const size = g.part === 'Side stones' ? r.info.side.L : g.part === 'Eternity stones' ? S.eternMm : S.meleeMm;
+    const cut = g.part === 'Side stones' ? r.info.side.cut : 'round';
+    bom.push(`${g.part}: ${g.count} × ${g.gem[0]} ${cut} ${f1(size)} mm, ≈ ${f2(g.ct)} ct total; seat bur ${f2(size * 0.95)} mm`);
+  }
+  const beads = r.meshes.filter(x => /Beads|Halo|Pavé/.test(x.part)).length;
+  if (stones > 1) bom.push(`Setting: ${stones} stones in total${r.info.pave?.count ? `, pavé in ${r.info.pave.rows} row${r.info.pave.rows > 1 ? 's' : ''}` : ''}${r.info.halo ? `, halo of ${r.info.halo.count}` : ''}; beads raised and bright-cut`);
   bom.push(`Wax / resin model ≈ ${f2(metalVol / 1000)} g · cast ≈ ${f2(metalVol / 1000 * m[1] * 1.4)} g metal with sprue`);
   const grams = metalVol / 1000 * m[1];
   const cost = S.price > 0 || S.stonePrice > 0 || S.labour > 0 ? grams * 1.08 * S.price + (gd ? S.stonePrice : 0) + S.labour : 0;
-  return { m, st, id, metalVol, gemVol, ct, tris, notes, bom, grams, cost, gd };
+  return { m, st, id, metalVol, ct, tcw, stones, groups, tris, notes, bom, grams, cost, gd, eter, beads };
 }
 function draw3() {
   const cv = document.getElementById('cv3'); if (!cv || !scene3) return;
@@ -279,10 +303,10 @@ function view3() {
       ${Object.keys(R3().presets).map(k => `<button data-view="${k}">${k}</button>`).join('')}<button data-k="wire" data-v="${!S.wire}" class="${S.wire ? 'on' : ''}">wire</button></div></div>
   <div class="readout" style="margin-top:8px">
     <div class="spec"><div class="lab">Metal weight</div><b style="font-size:20px">${f2(R.grams)} g</b></div>
-    <div class="spec"><div class="lab">${R.gd ? 'Centre stone' : 'Metal volume'}</div><b style="font-size:20px">${R.gd ? '≈ ' + f2(R.ct) + ' ct' : f1(R.metalVol) + ' mm³'}</b></div>
+    <div class="spec"><div class="lab">${R.stones > 1 ? 'Total carat · ' + R.stones + ' stones' : R.gd ? 'Centre stone' : 'Metal volume'}</div><b style="font-size:20px">${R.stones ? '≈ ' + f2(R.tcw) + ' ct' : f1(R.metalVol) + ' mm³'}</b></div>
     <div class="spec"><div class="lab">Inner Ø · US ${S.us}</div><b>${f2(R.id)} mm</b></div>
     <div class="spec"><div class="lab">UK / EU</div><b>${UK[Math.round((R.id * Math.PI - 37.8) / 0.625)] ?? '?'} / ${Math.round(R.id * Math.PI)}</b></div>
-    <div class="spec"><div class="lab">Metal volume</div><b>${f1(R.metalVol)} mm³</b></div>
+    <div class="spec"><div class="lab">${R.stones > 1 && R.gd ? 'Centre stone' : 'Metal volume'}</div><b>${R.stones > 1 && R.gd ? '≈ ' + f2(R.ct) + ' ct' : f1(R.metalVol) + ' mm³'}</b></div>
     <div class="spec"><div class="lab">Head height</div><b>${R.gd ? f1(S.head === 'bezel' ? R.gd.pav + 0.3 + R.gd.crown : Math.max(R.gd.pav + 0.4, S.setH) + R.gd.crown) + ' mm' : '—'}</b></div>
     ${R.cost ? `<div class="spec" style="grid-column:1/-1"><div class="lab">Quote estimate</div><b style="font-size:20px">${R.cost.toFixed(2)}</b></div>` : ''}
   </div>
@@ -291,11 +315,20 @@ function view3() {
   <div class="ctl">${select('metal', 'Metal', METALS)}${slider('us', 'US size', 3, 13, 0.25, '')}
     <label><span>Profile</span>${seg('profile', Object.keys(G3().PROFILES))}</label>
     ${slider('wTop', 'Width at top', 1.4, 8, 0.1)}${slider('wBot', 'Width at base', 1.4, 8, 0.1)}${slider('tTop', 'Thickness at top', 1.0, 3.5, 0.1)}${slider('tBot', 'Thickness at base', 1.0, 3.5, 0.1)}</div>
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Style</div></div>
+  <div class="ctl"><label><span>Layout</span>${seg('style', STYLES.map(x => x[0]), STYLES.map(x => x[1]))}</label></div>
+  ${S.style === 'eternity' ? `<div class="sec" style="--accent:var(--ember)"><div class="eb">Eternity stones</div></div>
+  <div class="ctl"><label><span>Coverage</span>${seg('etern', ['half', 'full'], ['Half eternity', 'Full eternity'])}</label>${select('meleeGem', 'Gem', STONES)}${slider('eternMm', 'Stone size', 1.0, 5.0, 0.05)}</div>` : `
   <div class="sec" style="--accent:var(--ember)"><div class="eb">Centre stone & head</div></div>
   <div class="ctl"><label><span>Cut</span>${seg('cut3', CUTS3)}</label>
     ${S.cut3 !== 'none' ? `${select('stone', 'Gem', STONES)}${slider('stoneMm', 'Stone length', 2, 14, 0.1)}
     <label><span>Head</span>${seg('head', HEADS.map(h => h[0]), HEADS.map(h => h[1]))}</label>
-    ${S.head !== 'bezel' && S.head !== 'none' ? slider('setH', 'Setting height', 2, 8, 0.1) + slider('prongD', 'Prong Ø (0 = auto)', 0, 1.8, 0.05) : ''}` : ''}</div>
+    ${S.head !== 'bezel' && S.head !== 'none' ? slider('setH', 'Setting height', 2, 8, 0.1) + slider('prongD', 'Prong Ø (0 = auto)', 0, 1.8, 0.05) : ''}
+    ${S.style === 'three' ? slider('sideRatio', 'Side stones (× centre)', 0.3, 0.9, 0.05, '') : ''}` : ''}</div>
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Accent melee</div></div>
+  <div class="ctl"><label><span>Pavé shoulders</span>${seg('pave', [false, true], ['Off', 'On'])}</label>
+    ${S.pave ? slider('paveDeg', 'Pavé length', 15, 150, 5, '°') : ''}
+    ${S.pave || S.style === 'halo' ? select('meleeGem', 'Melee gem', STONES) + slider('meleeMm', 'Melee size', 0.8, 2.5, 0.05) : ''}</div>`}
   <div class="sec" style="--accent:var(--ember)"><div class="eb">Weight in every metal</div></div>
   <div class="tbl"><table><thead><tr><th>Metal</th><th>Weight</th></tr></thead><tbody>${allW.map(([n, g]) => `<tr><td>${esc(n)}</td><td>${f2(g)} g</td></tr>`).join('')}</tbody></table></div>
   <div class="sec" style="--accent:var(--ember)"><div class="eb">Bill of materials</div></div>
@@ -382,7 +415,7 @@ window.TelcharForgeMount = el => {
     const b = e.target.closest('button'); if (!b) return;
     const msg = t => { const m = document.getElementById('fmsg'); if (m) m.textContent = t; };
     if (b.dataset.view) { const p = R3().presets[b.dataset.view]; cam3.yaw = p[0]; cam3.pitch = p[1]; draw3(); return; }
-    if (b.dataset.k) { const v = b.dataset.v; S[b.dataset.k] = isNaN(+v) ? v : +v; if (b.dataset.k === 'mode' && S.mode === 'pendant' && S.setting === 'channel') S.setting = 'bezel'; commit(); rerender(); return; }
+    if (b.dataset.k) { const v = b.dataset.v; S[b.dataset.k] = v === 'true' ? true : v === 'false' ? false : isNaN(+v) ? v : +v; if (b.dataset.k === 'mode' && S.mode === 'pendant' && S.setting === 'channel') S.setting = 'bezel'; commit(); rerender(); return; }
     if (b.dataset.act === 'save') { saved.unshift({ name: designName(), when: new Date().toLocaleString(), s: { ...S } }); saved = saved.slice(0, 30); store.set('forgeSaved', saved); rerender(); msg('Saved'); }
     if (b.dataset.act === 'reset') { S = { ...DEF }; commit(); rerender(); }
     if (b.dataset.act === 'stl') { build3(); const t = G3().stlAscii(scene3.filter(x => x.kind === 'metal'), 'telchar_ring'); navigator.clipboard?.writeText(t).then(() => msg(`STL copied (${(t.length / 1024 | 0)} KB)`), () => msg('Copy blocked')); }
