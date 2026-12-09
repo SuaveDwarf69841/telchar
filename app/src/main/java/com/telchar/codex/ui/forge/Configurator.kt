@@ -20,6 +20,7 @@ data class Config(
     val cut: String = "round", val size: Double = 6.5, val gem: Int = 0,
     val setting: String = "claws",        // claws, bezel, basket
     val claws: Int = 6, val clawR: Double = 0.0, val gallery: Boolean = true,
+    val clawExtra: Double = 0.0,          // extra claw length over the stone, left on for trimming at the bench
     val lift: Double = 0.7,               // culet height over the band
     val sideCut: String = "round", val sideSize: Double = 4.0, val sideAngle: Double = 25.0, val sideGem: Int = 0,
     val eterSize: Double = 2.2, val eterSpread: Double = 360.0,
@@ -61,8 +62,8 @@ object Configurator {
                 val p = Studio.apply(m, doubleArrayOf(0.0, -sink, 0.0))
                 s.add(k.copy(x = p[0], y = p[1], z = p[2], p = k.p + ("h" to sink + d.girdle + d.crown * 0.45)))
             }
-            "basket" -> s.addAll(Studio.kitOn(s, gs, "basket", claws))
-            else -> s.addAll(Studio.kitOn(s, gs, "prongs", claws, c.clawR)).let { if (c.gallery) it.addAll(Studio.gemKit(gs, "gallery")) else it }
+            "basket" -> s.addAll(Studio.kitOn(s, gs, "basket", claws, extra = c.clawExtra))
+            else -> s.addAll(Studio.kitOn(s, gs, "prongs", claws, c.clawR, c.clawExtra)).let { if (c.gallery) it.addAll(Studio.gemKit(gs, "gallery")) else it }
         }
         return s.select(gs.id)
     }

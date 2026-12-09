@@ -190,6 +190,7 @@ class StudioState(context: Context) {
     var sculptK by mutableStateOf(1.0)
     var sculptMirror by mutableStateOf(true)
     var inscribe by mutableStateOf("FOREVER")
+    var clawExtra by mutableStateOf(0.0)
     var lesson by mutableStateOf(context.getSharedPreferences("telchar_studio", Context.MODE_PRIVATE).let { p ->
         val l = p.getInt("pendingLesson", -1); if (l >= 0) p.edit().remove("pendingLesson").apply(); l })
     var step by mutableStateOf(0)
@@ -866,13 +867,15 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     item {
                         Controls {
                             FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                listOf(3, 4, 6, 8).forEach { k -> Chip("+ $k prongs", false) { st.change(withKit(sc, sel, Studio.kitOn(sc, sel, "prongs", k))) } }
+                                listOf(3, 4, 6, 8).forEach { k -> Chip("+ $k prongs", false) { st.change(withKit(sc, sel, Studio.kitOn(sc, sel, "prongs", k, extra = st.clawExtra))) } }
                                 Chip("+ Bezel", false) { st.change(withKit(sc, sel, Studio.gemKit(sel, "bezel"))) }
                                 Chip("+ Halo", false, color = Forge.Mithril) { st.change(withKit(sc, sel, Studio.gemKit(sel, "halo"))) }
-                                Chip("+ Basket", false) { st.change(withKit(sc, sel, Studio.kitOn(sc, sel, "basket", 4))) }
+                                Chip("+ Basket", false) { st.change(withKit(sc, sel, Studio.kitOn(sc, sel, "basket", 4, extra = st.clawExtra))) }
                                 Chip("+ Gallery", false) { st.change(withKit(sc, sel, Studio.gemKit(sel, "gallery"))) }
                                 Chip("+ Seat cutter", false, color = Forge.Rose) { st.change(withKit(sc, sel, Studio.gemKit(sel, "cutter"))) }
                             }
+                            SliderRow("Extra claw length to trim at the bench", st.clawExtra, 0.0, 3.0, 0.1) { st.clawExtra = it }
+                            Text(if (st.clawExtra > 0) "New claws come out ${fmt(st.clawExtra)} mm longer than finished, so you can cut them down and shape the tips yourself." else "Claws come out at finished length, just over the edge of the stone.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
                             val d = Geo3D.gemDims(sel.s.ifEmpty { "round" }, sel.n("size"))
                             Text("Girdle ${f2(d.l)} × ${f2(d.w)} mm · crown ${f2(d.crown)} · pavilion ${f2(d.pav)} mm. Prongs default to ${f2(Geo3D.autoProng(d))} mm.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall, fontFamily = Mono)
                         }
@@ -1154,6 +1157,7 @@ private fun ConfigPanel(st: StudioState) {
             if (c.setting != "bezel") {
                 Choices(listOf("3", "4", "6", "8"), c.claws.toString()) { set(c.copy(claws = it.toInt())) }
                 SliderRow("Claw radius (0 = auto)", c.clawR, 0.0, 1.0, 0.05) { set(c.copy(clawR = it)) }
+                SliderRow("Extra claw length to trim", c.clawExtra, 0.0, 3.0, 0.1) { set(c.copy(clawExtra = it)) }
             }
             if (c.setting == "claws") Choices(listOf("on", "off"), if (c.gallery) "on" else "off", labels = listOf("Gallery rail", "No rail")) { set(c.copy(gallery = it == "on")) }
             SliderRow("Height over the band", c.lift, 0.3, 3.0, 0.1) { set(c.copy(lift = it)) }

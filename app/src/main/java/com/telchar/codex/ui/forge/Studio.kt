@@ -999,7 +999,7 @@ object Studio {
      * The kit for a stone, with every claw given a foot that reaches down to the metal under the stone (the shank
      * or a plate), so the head is one piece with the ring instead of floating above it.
      */
-    fun kitOn(scene: Scene, g: SObj, what: String, prongs: Int = 4, prongR: Double = 0.0): List<SObj> = seat(scene, g, gemKit(g, what, prongs, prongR))
+    fun kitOn(scene: Scene, g: SObj, what: String, prongs: Int = 4, prongR: Double = 0.0, extra: Double = 0.0): List<SObj> = seat(scene, g, gemKit(g, what, prongs, prongR, extra))
 
     /** How far below the stone's centre the metal is, straight down its own axis from a point offset (lx, lz) in its frame. */
     fun depthBelow(scene: Scene, g: SObj, lx: Double = 0.0, lz: Double = 0.0): Double? {
@@ -1077,7 +1077,8 @@ object Studio {
     }
 
 
-    fun gemKit(g: SObj, what: String, prongs: Int = 4, prongR: Double = 0.0): List<SObj> {
+    /** [extra] leaves the claws that much longer than finished, for a setter who prefers to cut them down at the bench. */
+    fun gemKit(g: SObj, what: String, prongs: Int = 4, prongR: Double = 0.0, extra: Double = 0.0): List<SObj> {
         val cut = g.s.ifEmpty { "round" }; val size = g.n("size"); val d = Geo3D.gemDims(cut, size)
         val m = matrix(g.copy(sx = 1.0, sy = 1.0, sz = 1.0))
         fun at(lx: Double, ly: Double, lz: Double) = apply(m, v(lx, ly, lz))
@@ -1095,7 +1096,7 @@ object Studio {
                     val rr = hypot(q[0], q[1]); val ox = q[0] / rr * (rr + pr * 0.35); val oz = q[1] / rr * (rr + pr * 0.35)
                     // a real claw stops just over the bezel facets: about a third of the crown above the girdle, dome included
                     val tipR = pr * 0.85; val top = d.girdle + max(0.3, d.crown * 0.35)
-                    child("prong", "Prong ${i + 1}", ox, -d.pav - 0.5, oz, mapOf("r" to pr, "h" to top + d.pav + 0.5 - tipR, "lean" to 0.0, "tip" to 0.85))
+                    child("prong", "Prong ${i + 1}", ox, -d.pav - 0.5, oz, mapOf("r" to pr, "h" to top + d.pav + 0.5 - tipR + extra.coerceIn(0.0, 5.0), "lean" to 0.0, "tip" to 0.85))
                 }
             }
             "bezel" -> listOf(child("bezel", "Bezel", 0.0, -d.pav * 0.6, 0.0, mapOf("size" to size * 1.01, "wall" to 0.5, "h" to d.pav * 0.6 + d.girdle + d.crown * 0.45)))
@@ -1111,7 +1112,7 @@ object Studio {
                 val frame = child("wire", "Halo frame", 0.0, -d.girdle - 0.15 - m * 0.5 - wr, 0.0, mapOf("wire" to wr, "closed" to 1.0)).copy(s = "", pts = Geo3D.resample(path, 24).map { it[0] to it[1] })
                 gems + frame
             }
-            "basket" -> gemKit(g, "prongs", prongs, prongR) + listOf(
+            "basket" -> gemKit(g, "prongs", prongs, prongR, extra) + listOf(
                 child("gallery", "Upper rail", 0.0, -d.girdle - d.pav * 0.2, 0.0, mapOf("size" to size, "wire" to pr * 0.75, "drop" to 0.0)),
                 child("gallery", "Lower rail", 0.0, -d.girdle - d.pav * 0.75, 0.0, mapOf("size" to size * 0.6, "wire" to pr * 0.75, "drop" to 0.0)),
             )

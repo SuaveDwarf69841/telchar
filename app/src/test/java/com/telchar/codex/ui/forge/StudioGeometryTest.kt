@@ -215,6 +215,13 @@ class StudioGeometryTest {
         }
     }
 
+    @Test fun extraClawLengthIsLeftOnForTrimming() {
+        val base = Configurator.build(Config(style = "solitaire"))
+        val long = Configurator.build(Config(style = "solitaire", clawExtra = 1.5))
+        fun tip(s: Scene) = s.objs.filter { it.kind == "prong" }.maxOf { Studio.boundsOf(Studio.world(it))[4] }
+        assertTrue("claws should be 1.5 mm longer", abs(tip(long) - tip(base) - 1.5) < 0.05)
+    }
+
     @Test fun sceneSurvivesJson() {
         val s = Studio.template("trilogy")
         val r = Studio.fromJson(Studio.toJson(s))
