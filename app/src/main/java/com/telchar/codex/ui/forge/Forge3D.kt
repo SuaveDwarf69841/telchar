@@ -77,6 +77,7 @@ data class Forge3Result(
     val piece: String = "ring",
     val pair: Int = 1,
     val info: LayoutInfo = LayoutInfo(),
+    val clear: Clearance? = null,
 )
 
 /** Typical casting shrinkage from resin or wax model to finished metal, per cent, by METALS index. */
@@ -98,6 +99,8 @@ fun Design.ringSpec() = RingSpec(
 private fun floor05(x: Double) = kotlin.math.floor(x * 20 + 1e-9) / 20
 private fun r1(x: Double) = (x * 10).roundToInt() / 10.0
 private fun r2(x: Double) = (x * 100).roundToInt() / 100.0
+/** Band thickness that leaves 0.45 mm of metal under a round stone of m mm set flush. */
+fun seatNeed(m: Double): Double { val md = Geo3D.gemDims("round", m); return ceil((2 * md.girdle + 0.05 + md.pav + 0.45) * 10) / 10 }
 
 fun Design.autoFit(): Pair<Design, Map<String, Double>> {
     if (!auto || mode != "ring3d") return this to emptyMap()
@@ -126,8 +129,17 @@ fun Design.autoFit(): Pair<Design, Map<String, Double>> {
         val m = a["meleeMm"]?.let { min(it, fit) } ?: fit
         a["meleeMm"] = m; e = e.copy(meleeMm = m)
         if (e.tTop < 1.6) { a["tTop"] = 1.6; e = e.copy(tTop = 1.6) }
+        // leave 0.45 mm of metal under every pavé seat
+        val need = seatNeed(m)
+        if (e.tTop < need) { a["tTop"] = need; e = e.copy(tTop = need) }
+        if (paveDeg > 60 && e.tBot < need) { a["tBot"] = need; e = e.copy(tBot = need) }
     }
-    if (piece == "ring" && style == "eternity") { val m = floor05((min(wTop, wBot) - 0.6).coerceIn(1.0, 5.0)); a["eternMm"] = m; e = e.copy(eternMm = m) }
+    if (piece == "ring" && style == "eternity") {
+        val m = floor05((min(wTop, wBot) - 0.6).coerceIn(1.0, 5.0)); a["eternMm"] = m; e = e.copy(eternMm = m)
+        val need = seatNeed(m)
+        if (e.tTop < need) { a["tTop"] = need; e = e.copy(tTop = need) }
+        if (e.tBot < need) { a["tBot"] = need; e = e.copy(tBot = need) }
+    }
     return e to a
 }
 
@@ -213,11 +225,36 @@ fun Design.computeRaw3(): Forge3Result {
         (if (info.paveCount > 0) ", pavé in ${info.paveRows} row${if (info.paveRows > 1) "s" else ""}" else "") +
         (if (info.haloCount > 0) ", halo of ${info.haloCount}" else "") + "; beads raised and bright-cut"
     bom += "Wax / resin model ≈ ${f2(metalVol / 1000)} g · cast ≈ ${f2(metalVol / 1000 * m.density * 1.4)} g metal with sprue"
+    // fit and clearance, measured from the real stone positions
+    val clear = if (isRing) Geo3D.clearance(spec, info) else null
+    var shown = scene
+    if (clear != null) {
+        for (pb in clear.problems) when (pb.kind) {
+            "clash" -> {
+                val (a, b) = pb.parts
+                val txt = "$a and ${b.lowercase()} " + (if (pb.value < 0) "overlap by ${f2(-pb.value)} mm" else "are only ${f2(pb.value)} mm apart") + ": stones and prongs need at least 0.05 mm, and 0.2 mm is safer for setting."
+                notes += when {
+                    "Side stones" in pb.parts -> Check(txt, "Smaller side stones") { it.copy(sideRatio = max(0.3, r2(it.sideRatio - 0.1))) }
+                    "Pavé melee" in pb.parts -> Check(txt, "Smaller melee") { it.copy(meleeMm = max(0.8, floor05(it.meleeMm - 0.2)), auto = false) }
+                    else -> Check(txt)
+                }
+            }
+            "floor" -> {
+                val et = pb.parts[0] == "Eternity stones"; val need = seatNeed(if (et) eternMm else meleeMm); val both = et || paveDeg > 60
+                notes += Check("The ${pb.parts[0].lowercase()} seats leave " + (if (pb.value <= 0) "no" else "only ${f2(pb.value)} mm of") + " metal inside the band; 0.4 mm is the minimum before the seats break through.",
+                    "Thicken band to ${f1(need)} mm") { if (both) it.copy(tTop = max(it.tTop, need), tBot = max(it.tBot, need)) else it.copy(tTop = max(it.tTop, need)) }
+            }
+            "culet" -> notes += if (pb.parts[0] == "Centre stone" && gd != null) Check("The centre stone culet sits " + (if (pb.value < 0) "${f2(-pb.value)} mm inside" else "only ${f2(pb.value)} mm above") + " the band; it needs clearance or the stone will rock and chip.", "Raise head to ${f1(gd.pav + 0.8)} mm") { it.copy(setH = r1(gd.pav + 0.8)) }
+                else Check("The ${pb.parts[0].lowercase()} culet sits too close to the band; it needs clearance or the stone will rock and chip.")
+            "gallery" -> notes += if (gd != null) Check("The halo gallery sits on the band: raise the head so it clears.", "Raise head to ${f1(gd.pav + 1.2)} mm") { it.copy(setH = r1(gd.pav + 1.2)) } else Check("The halo gallery sits on the band: raise the head so it clears.")
+        }
+        if (clear.problems.isNotEmpty()) shown = scene + clear.problems.map { Mesh("marker", "Problem", Geo3D.sphere(it.at, 0.9, 6), hexColor("#FF4D4D")) }
+    }
     val pair = if (info.pair) 2 else 1
     val grams = metalVol / 1000 * m.density * pair
     val cost = if (price > 0 || stonePrice > 0 || labour > 0) grams * 1.08 * price + (if (gd != null) stonePrice * pair else 0.0) + labour else 0.0
     val headH = gd?.let { Geo3D.lift(spec, it) + it.crown } ?: 0.0
-    return Forge3Result(scene, m, st, Geo3D.ringId(us), metalVol * pair, ct, tcw * pair, stones * pair, groups, scene.sumOf { it.t.size / 9 }, grams, notes, bom, cost, gd, headH, piece, pair, info)
+    return Forge3Result(shown, m, st, Geo3D.ringId(us), metalVol * pair, ct, tcw * pair, stones * pair, groups, scene.sumOf { it.t.size / 9 }, grams, notes, bom, cost, gd, headH, piece, pair, info, clear)
 }
 
 /** Weight of this design across a range of sizes, in the chosen metal. */
@@ -327,6 +364,23 @@ fun LazyListScope.forge3dItems(
                     if (c.fix != null && c.label != null) Box(Modifier.padding(start = 22.dp, bottom = 6.dp)) { ActionChip(c.label, Forge.Mithril) { onChange(c.fix.invoke(d)) } }
                 }
                 if (r.notes.count { it.fix != null } > 1) Box(Modifier.padding(top = 6.dp)) { ActionChip("Apply all fixes", Forge.Mithril) { onChange(d.applyAllFixes()) } }
+            }
+        }
+    }
+    r.clear?.let { c ->
+        item { Sec("Fit & clearance") }
+        item {
+            Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                fun mm(x: Double?) = if (x == null || x.isInfinite()) "—" else "${f2(x)} mm"
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Readout("Closest stones", mm(c.minGap), modifier = Modifier.weight(1f))
+                    Readout("Thinnest seat floor", mm(c.minFloor), modifier = Modifier.weight(1f))
+                }
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Readout("Culet above band", mm(c.minCulet), modifier = Modifier.weight(1f))
+                    Readout("Halo gallery clearance", mm(c.gallery), modifier = Modifier.weight(1f))
+                }
+                Text(if (c.problems.isNotEmpty()) "Red markers in the 3D view show where to look." else "Measured from the real stone and seat positions: everything clears.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
             }
         }
     }
@@ -533,8 +587,8 @@ fun LazyListScope.forge3dItems(
     }
 }
 
-private val AUTO_NAMES = mapOf("setH" to "head height", "prongD" to "prongs", "bezelWall" to "bezel wall", "wTop" to "band width", "tTop" to "band thickness", "meleeMm" to "melee", "eternMm" to "stone size")
-private val MIN_KEYS = setOf("wTop", "tTop")
+private val AUTO_NAMES = mapOf("setH" to "head height", "prongD" to "prongs", "bezelWall" to "bezel wall", "wTop" to "band width", "tTop" to "band thickness", "tBot" to "base thickness", "meleeMm" to "melee", "eternMm" to "stone size")
+private val MIN_KEYS = setOf("wTop", "tTop", "tBot")
 
 /** A slider the auto-fit engine may drive: locked to the auto value, or (for minimum-only keys) raised to it. */
 @Composable

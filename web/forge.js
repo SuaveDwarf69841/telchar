@@ -217,7 +217,7 @@ function draw(R) {
 const seg = (key, opts, labels) => `<div class="seg">${opts.map((o, i) => `<button data-k="${key}" data-v="${esc(o)}" class="${String(S[key]) === String(o) ? 'on' : ''}">${esc(labels ? labels[i] : o)}</button>`).join('')}</div>`;
 // AUTO holds the values the auto-fit engine is driving right now; MIN_KEYS are only raised to a minimum, so they stay editable
 let AUTO = {};
-const MIN_KEYS = ['wTop', 'tTop'];
+const MIN_KEYS = ['wTop', 'tTop', 'tBot'];
 const slider = (key, label, min, max, step, unit = 'mm') => {
   const a = AUTO[key], locked = a !== undefined && !MIN_KEYS.includes(key), v = a !== undefined ? a : S[key];
   const tag = a !== undefined ? `<i style="font-style:normal;color:var(--mith);font-size:10px;letter-spacing:.08em;margin-left:6px">${locked ? 'AUTO' : 'AUTO MIN'}</i>` : '';
@@ -269,8 +269,17 @@ function autoFit(S) {
     const fit = floor05(clamp(Math.min(E.wTop, E.wBot) - 0.7, 0.9, 1.8));
     A.meleeMm = E.meleeMm = A.meleeMm !== undefined ? Math.min(A.meleeMm, fit) : fit;
     if (E.tTop < 1.6) A.tTop = E.tTop = 1.6;
+    // leave 0.45 mm of metal under every pavé seat
+    const md = G3().gemDims('round', E.meleeMm), need = Math.ceil((2 * md.girdle + 0.05 + md.pav + 0.45) * 10) / 10;
+    if (E.tTop < need) A.tTop = E.tTop = need;
+    if (S.paveDeg > 60 && E.tBot < need) A.tBot = E.tBot = need;
   }
-  if (piece === 'ring' && S.style === 'eternity') A.eternMm = E.eternMm = floor05(clamp(Math.min(S.wTop, S.wBot) - 0.6, 1, 5));
+  if (piece === 'ring' && S.style === 'eternity') {
+    A.eternMm = E.eternMm = floor05(clamp(Math.min(S.wTop, S.wBot) - 0.6, 1, 5));
+    const md = G3().gemDims('round', E.eternMm), need = Math.ceil((2 * md.girdle + 0.05 + md.pav + 0.45) * 10) / 10;
+    if (E.tTop < need) A.tTop = E.tTop = need;
+    if (E.tBot < need) A.tBot = E.tBot = need;
+  }
   return E;
 }
 
@@ -358,10 +367,30 @@ function build3With(S) {
   const beads = r.meshes.filter(x => /Beads|Halo|Pavé/.test(x.part)).length;
   if (stones > 1) bom.push(`Setting: ${stones} stones in total${r.info.pave?.count ? `, pavé in ${r.info.pave.rows} row${r.info.pave.rows > 1 ? 's' : ''}` : ''}${r.info.halo ? `, halo of ${r.info.halo.count}` : ''}; beads raised and bright-cut`);
   bom.push(`Wax / resin model ≈ ${f2(metalVol / 1000)} g · cast ≈ ${f2(metalVol / 1000 * m[1] * 1.4)} g metal with sprue`);
+  // fit and clearance: measured from the real stone positions
+  const C = isRing ? G3().clearance(D, r.info) : null;
+  if (C) {
+    for (const pb of C.problems) {
+      if (pb.kind === 'clash') {
+        const side = pb.parts.includes('Side stones');
+        note(`${pb.parts[0]} and ${pb.parts[1].toLowerCase()} ${pb.gap < 0 ? `overlap by ${f2(-pb.gap)} mm` : `are only ${f2(pb.gap)} mm apart`}: stones and prongs need at least 0.05 mm, and 0.2 mm is safer for setting.`,
+          side ? ['Smaller side stones', { sideRatio: Math.max(0.3, r2(S.sideRatio - 0.1)) }] : pb.parts.includes('Pavé melee') ? ['Smaller melee', { meleeMm: Math.max(0.8, floor05(S.meleeMm - 0.2)), auto: false }] : null);
+      }
+      if (pb.kind === 'floor') {
+        const md = G3().gemDims('round', pb.part === 'Eternity stones' ? S.eternMm : S.meleeMm), need = Math.ceil((2 * md.girdle + 0.05 + md.pav + 0.45) * 10) / 10;
+        note(`The ${pb.part.toLowerCase()} seats leave ${pb.floor <= 0 ? 'no' : 'only ' + f2(pb.floor) + ' mm of'} metal inside the band; 0.4 mm is the minimum before the seats break through.`,
+          [`Thicken band to ${f1(need)} mm`, pb.part === 'Eternity stones' || S.paveDeg > 60 ? { tTop: need, tBot: need } : { tTop: need }]);
+      }
+      if (pb.kind === 'culet') note(`The ${pb.part.toLowerCase()} culet sits ${pb.clear < 0 ? f2(-pb.clear) + ' mm inside' : 'only ' + f2(pb.clear) + ' mm above'} the band; it needs clearance or the stone will rock and chip.`,
+        pb.part === 'Centre stone' && gd ? [`Raise head to ${f1(gd.pav + 0.8)} mm`, { setH: r1(gd.pav + 0.8) }] : null);
+      if (pb.kind === 'gallery') note('The halo gallery sits on the band: raise the head so it clears.', gd ? [`Raise head to ${f1(gd.pav + 1.2)} mm`, { setH: r1(gd.pav + 1.2) }] : null);
+    }
+    scene3.push(...C.problems.filter(pb => pb.at).map(pb => ({ kind: 'marker', part: 'Problem', color: '#FF4D4D', t: G3().sphere(pb.at, 0.9, 6) })));
+  }
   const pair = r.info.pair ? 2 : 1;
   const grams = metalVol / 1000 * m[1] * pair;
   const cost = S.price > 0 || S.stonePrice > 0 || S.labour > 0 ? grams * 1.08 * S.price + (gd ? S.stonePrice * pair : 0) + S.labour : 0;
-  return { m, st, id, metalVol: metalVol * pair, ct, tcw: tcw * pair, stones: stones * pair, groups, tris, notes, bom, grams, cost, gd, eter, beads, piece, pair, info: r.info };
+  return { m, st, id, metalVol: metalVol * pair, ct, tcw: tcw * pair, stones: stones * pair, groups, tris, notes, bom, grams, cost, gd, eter, beads, piece, pair, info: r.info, C };
 }
 function draw3() {
   const cv = document.getElementById('cv3'); if (!cv || !scene3) return;
@@ -424,6 +453,12 @@ function controls3() {
     ${S.eType === 'hoop' ? slider('hoopD', 'Hoop diameter', 8, 60, 0.5) + slider('hoopT', 'Wire thickness', 0.8, 4, 0.1) : ''}</div>
   ${S.eType === 'stud' ? sec('Stone') + stoneCtl(false) : ''}`;
 }
+function fitPanel(C) {
+  const row = (label, v, ok, warn) => `<div class="spec"><div class="lab">${label}</div><b style="color:var(${v === undefined || v === Infinity ? '--muted' : v < ok ? '--ember' : v < warn ? '--gold' : '--mith'})">${v === undefined || v === Infinity ? '—' : f2(v) + ' mm'}</b></div>`;
+  return `${sec('Fit & clearance')}<div class="readout">
+    ${row('Closest stones', C.minGap, 0.05, 0.2)}${row('Thinnest seat floor', C.minFloor, 0.4, 0.6)}${row('Culet above band', C.minCulet, 0.15, 0.4)}${row('Halo gallery clearance', C.gallery, 0.15, 0.4)}</div>
+    <p class="pad lab" style="margin-top:6px;text-transform:none">${C.problems.length ? 'Red markers in the 3D view show where to look.' : 'Measured from the real stone and seat positions: everything clears.'}</p>`;
+}
 function view3() {
   const R = build3();
   AUTO = autoFit(S).__auto;
@@ -440,7 +475,7 @@ function view3() {
   return `<div class="hdr" style="--accent:var(--ember)"><span style="width:12px"></span><div class="t"><div class="eb">Jewellery CAD · 3D</div><h2>The Forge</h2></div></div>
   <div class="pad" style="margin-bottom:8px">${seg('mode', ['ring3d', 'ring', 'pendant'], ['◉ 3D CAD', '◯ Ring plan', '◇ Pendant plan'])}</div>
   <div class="pad" style="margin-bottom:8px">${seg('piece', PIECES.map(x => x[0]), PIECES.map(x => x[1]))}</div>
-  <div class="pad" style="margin-bottom:8px">${seg('auto', [true, false], ['⚙ Auto-fit on', 'Manual sizes'])}${S.auto && Object.keys(AUTO).length ? `<p class="lab" style="margin:6px 0 0;text-transform:none">Auto-fit is setting ${Object.keys(AUTO).map(k => ({ setH: 'head height', prongD: 'prongs', bezelWall: 'bezel wall', wTop: 'band width', tTop: 'band thickness', meleeMm: 'melee', eternMm: 'stone size' }[k])).join(', ')}. Switch to manual to set them yourself.</p>` : ''}</div>
+  <div class="pad" style="margin-bottom:8px">${seg('auto', [true, false], ['⚙ Auto-fit on', 'Manual sizes'])}${S.auto && Object.keys(AUTO).length ? `<p class="lab" style="margin:6px 0 0;text-transform:none">Auto-fit is setting ${Object.keys(AUTO).map(k => ({ setH: 'head height', prongD: 'prongs', bezelWall: 'bezel wall', wTop: 'band width', tTop: 'band thickness', tBot: 'base thickness', meleeMm: 'melee', eternMm: 'stone size' }[k])).join(', ')}. Switch to manual to set them yourself.</p>` : ''}</div>
   <div class="cad" style="aspect-ratio:1/1;max-height:420px"><canvas id="cv3" style="width:100%;height:100%;display:block;cursor:grab" aria-label="3D model: drag to rotate, pinch or scroll to zoom"></canvas>
     <div style="position:absolute;left:8px;top:8px" class="lab">${R.tris.toLocaleString()} tris · drag to orbit</div>
     <div style="position:absolute;right:8px;top:4px;display:flex;gap:6px" class="seg"><button data-act="undo" aria-label="Undo" ${hist.length ? '' : 'disabled'}>↶</button><button data-act="redo" aria-label="Redo" ${fut.length ? '' : 'disabled'}>↷</button></div>
@@ -456,6 +491,7 @@ function view3() {
   </div>
   ${R.notes.length ? `<div style="margin-top:12px"><div class="plate" style="--accent:var(--ember)"><div class="eb" style="--accent:var(--ember)">Manufacturability checks</div><ul class="pts" style="--c:var(--ember)">${R.notes.map((n, i) => typeof n === 'string' ? `<li data-m="!">${esc(n)}</li>` : `<li data-m="!">${esc(n.t)} <button class="tag" style="--c:var(--mith);margin-left:4px" data-fix="${i}">${esc(n.label)}</button></li>`).join('')}</ul>
       ${R.notes.filter(n => typeof n !== 'string').length > 1 ? `<button class="tag" style="--c:var(--mith);margin-top:8px" data-fix="all">Apply all fixes</button>` : ''}</div></div>` : `<div style="margin-top:12px"><div class="plate" style="--accent:var(--mith)"><div class="eb">Manufacturability checks</div><p class="small" style="margin:6px 0 0">All checks pass: walls, prongs and stone choice look workable.</p></div></div>`}
+  ${R.C ? fitPanel(R.C) : ''}
   ${controls3()}
   ${range.length ? `${sec(R.piece === 'bangle' ? 'Weight across sizes' : 'Weight across ring sizes')}
   <div class="tbl"><table><thead><tr><th>Size</th><th>${esc(R.m[0])}</th></tr></thead><tbody>${range.map(([n, g]) => `<tr><td>${n}</td><td>${f2(g)} g</td></tr>`).join('')}</tbody></table></div>` : ''}

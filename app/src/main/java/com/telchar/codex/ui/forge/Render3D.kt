@@ -79,7 +79,7 @@ object Render3D {
         val pos = FloatArray(total * 6); val col = IntArray(total * 3); val depth = FloatArray(total); val isGem = BooleanArray(total)
         var n = 0
         for (m in scene) {
-            val t = m.t; val gem = m.kind == "gem"
+            val t = m.t; val gem = m.kind == "gem" || m.kind == "marker"; val marker = m.kind == "marker"
             val br = (m.color shr 16) and 255; val bgc = (m.color shr 8) and 255; val bb = m.color and 255
             var j = 0
             while (j < t.size) {
@@ -102,7 +102,7 @@ object Render3D {
                     val glint = max(0.0, reflectDot(nX, nY, nZ, vx, vy, vz, L1)).pow(24)
                     val sparkle = if (((j.toLong() * 2654435761L) and 0xFFFFFFFFL) % 7 == 0L) 0.35 else 0.0
                     val k = 0.35 + 0.55 * d1 + sparkle
-                    r = br * k + 255 * glint; g = bgc * k + 255 * glint; b = bb * k + 255 * glint; alpha = 184
+                    r = br * k + 255 * glint; g = bgc * k + 255 * glint; b = bb * k + 255 * glint; alpha = if (marker) 128 else 184
                 } else {
                     val d1 = max(0.0, nX * L1[0] + nY * L1[1] + nZ * L1[2]); val d2 = max(0.0, nX * L2[0] + nY * L2[1] + nZ * L2[2])
                     val dn = nX * vx + nY * vy + nZ * vz; val ry = 2 * dn * nY - vy

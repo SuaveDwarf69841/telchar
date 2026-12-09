@@ -47,7 +47,7 @@ R.render = function (ctx, W, H, scene, cam, opt = {}) {
   const L = norm([0.4, 0.8, 0.45]), L2 = norm([-0.6, 0.2, -0.5]);
   const list = [];
   for (const m of scene) {
-    const base = hex(m.color || '#cccccc'), t = m.t, gem = m.kind === 'gem';
+    const base = hex(m.color || '#cccccc'), t = m.t, marker = m.kind === 'marker', gem = m.kind === 'gem' || marker;
     for (let i = 0; i < t.length; i += 9) {
       const ax = t[i], ay = t[i + 1], az = t[i + 2], bx = t[i + 3], by = t[i + 4], bz = t[i + 5], cx = t[i + 6], cy = t[i + 7], cz = t[i + 8];
       let nx = (by - ay) * (cz - az) - (bz - az) * (cy - ay), ny = (bz - az) * (cx - ax) - (bx - ax) * (cz - az), nz = (bx - ax) * (cy - ay) - (by - ay) * (cx - ax);
@@ -66,7 +66,7 @@ R.render = function (ctx, W, H, scene, cam, opt = {}) {
         const sparkle = ((i * 2654435761) >>> 0) % 7 === 0 ? 0.35 : 0;
         const k = 0.35 + 0.55 * d1 + sparkle;
         col = [base[0] * k + 255 * glint, base[1] * k + 255 * glint, base[2] * k + 255 * glint];
-        alpha = 0.72;
+        alpha = marker ? 0.5 : 0.72;
       } else {
         // studio metal: diffuse + two speculars + environment band from reflection vector
         const d1 = Math.max(0, Nx * L[0] + Ny * L[1] + Nz * L[2]), d2 = Math.max(0, Nx * L2[0] + Ny * L2[1] + Nz * L2[2]);

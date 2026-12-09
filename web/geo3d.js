@@ -221,22 +221,40 @@ G.paveRun = function (D, a0, a1, m, opt = {}) {
   let wMin = Infinity; for (let k = 0; k <= 8; k++) wMin = Math.min(wMin, G.shankAt(D, a0 + (a1 - a0) * k / 8).W);
   const fit = Math.max(0, Math.min(3, Math.floor((wMin - 0.5) / pitch)));
   const rows = opt.rows || fit;
-  if (!rows) return { gems: [], metal: [], count: 0, rows: 0, fit, seat: 0 };
+  if (!rows) return { gems: [], metal: [], count: 0, rows: 0, fit, seat: 0, places: [] };
   const rMid = rin + G.shankAt(D, (a0 + a1) / 2).T;
   let count = Math.floor((a1 - a0) * rMid / pitch) + (opt.full ? 0 : 1);
-  if (count < 1) return { gems: [], metal: [], count: 0, rows, fit, seat: 0 };
+  if (count < 1) return { gems: [], metal: [], count: 0, rows, fit, seat: 0, places: [] };
   const dA = opt.full ? (a1 - a0) / count : pitch / rMid, start = opt.full ? a0 : (a0 + a1) / 2 - dA * (count - 1) / 2;
-  const tmpl = G.gem('round', m, 12).t, gv = G.volume(tmpl), gems = [], metal = [];
+  const tmpl = G.gem('round', m, 12).t, gv = G.volume(tmpl), gems = [], metal = [], places = [];
   const br = Math.max(0.2, m * 0.2);
   for (let i = 0; i < count; i++) {
     const ang = start + i * dA, { W, T } = G.shankAt(D, ang);
-    for (let j = 0; j < rows; j++) { const z = (j - (rows - 1) / 2) * pitch, r = rin + G.surf(D.profile, z / W) * T - md.girdle - 0.05; gems.push(G.transform(tmpl, G.radialFrame(ang, r, z))); }
+    for (let j = 0; j < rows; j++) {
+      const z = (j - (rows - 1) / 2) * pitch, sh = G.surf(D.profile, z / W) * T, r = rin + sh - md.girdle - 0.05;
+      gems.push(G.transform(tmpl, G.radialFrame(ang, r, z)));
+      // floor: metal left between the culet and the inside of the band
+      places.push({ c: [Math.cos(ang) * r, Math.sin(ang) * r, z], u: [Math.sin(ang), -Math.cos(ang), 0], a: m / 2, b: m / 2, pad: 0, part: opt.part || 'Pavé melee', floor: sh - (2 * md.girdle + 0.05 + md.pav), inner: [Math.cos(ang) * rin, Math.sin(ang) * rin, z] });
+    }
   }
+  // shared prongs: one between each pair of neighbouring stones, either side of the row and between rows,
+  // sized so the bead overlaps both girdles and sitting at girdle height so it actually grips the stones
   for (let i = 0; i <= count - (opt.full ? 1 : 0); i++) {
     const ang = start + (i - 0.5) * dA, { W, T } = G.shankAt(D, ang);
-    for (let j = 0; j <= rows; j++) { const z = (j - rows / 2) * pitch, r = rin + G.surf(D.profile, z / W) * T + br * 0.15; metal.push(G.sphere([Math.cos(ang) * r, Math.sin(ang) * r, z], br, 4)); }
+    for (let j = 0; j <= rows; j++) {
+      const zIn = (j - rows / 2) * pitch, edge = j === 0 || j === rows;
+      const z = edge ? zIn - Math.sign(zIn || 1) * (pitch / 2 - m * 0.33) : zIn;
+      const rowZ = Math.max(-(rows - 1) / 2, Math.min((rows - 1) / 2, Math.round(z / pitch + (rows - 1) / 2) - (rows - 1) / 2)) * pitch;
+      const shS = G.surf(D.profile, rowZ / W) * T, rg = rin + shS - md.girdle - 0.05, t = dA * rg / 2;
+      const reach = Math.hypot(t, z - rowZ) - m / 2, bri = Math.max(br, reach + 0.12);
+      const r = rg + md.girdle + bri * 0.35;
+      metal.push(G.sphere([Math.cos(ang) * r, Math.sin(ang) * r, z], bri, 6));
+      // a short post ties the bead down into the band
+      const rb = rin + G.surf(D.profile, Math.max(-0.48, Math.min(0.48, z / W))) * T - 0.3;
+      if (r - bri * 0.5 > rb) metal.push(G.rod([Math.cos(ang) * rb, Math.sin(ang) * rb, z], [Math.cos(ang) * r, Math.sin(ang) * r, z], bri * 0.75, 6, false));
+    }
   }
-  return { gems: cat(gems), metal: cat(metal), count: count * rows, rows, fit, seat: count * rows * gv * 0.7, tmplVol: gv };
+  return { gems: cat(gems), metal: cat(metal), count: count * rows, rows, fit, seat: count * rows * gv * 0.7, tmplVol: gv, places };
 };
 // a halo of melee around the centre stone, in the head's local frame (girdle at origin, table up)
 G.halo = function (cut, L, m, pd, baseY, seat) {
@@ -254,7 +272,7 @@ G.halo = function (cut, L, m, pd, baseY, seat) {
   const s8 = G.resample(path, 8);
   for (const p of [s8[1], s8[3], s8[5], s8[7]]) metal.push(G.rod([p[0], hy - md.pav - 0.2, p[1]], seat ? seat(p[0] * 0.4, p[1] * 0.4, 0.9) : [p[0] * 0.4, baseY, p[1] * 0.4], 0.45, 8, false));
   const outer = G.offset(path, m / 2 + 0.2);
-  return { gems: cat(gems), metal, count: n, seat: n * G.volume(tmpl) * 0.6, outerHalf: Math.max(...outer.map(p => Math.abs(p[0]))) };
+  return { gems: cat(gems), metal, count: n, seat: n * G.volume(tmpl) * 0.6, outerHalf: Math.max(...outer.map(p => Math.abs(p[0]))), pts: pts.map(p => [p[0], hy, p[1]]), galleryY: hy - md.pav - 0.25, outer };
 };
 
 // Where a part standing on the band should end, in the local frame of a head at angle ang and radius Rf:
@@ -271,16 +289,58 @@ G.seatFn = function (D, ang, Rf, sink = 0.35) {
   return fn;
 };
 
+// ---------- clearance analysis ----------
+// Measures the gaps that decide whether a design can be cast and set: stone to stone, seat floors, culets and the halo gallery.
+// Returns metrics plus a list of problems, each with a position for the 3D marker.
+G.clearance = function (D, info) {
+  const out = { problems: [], minGap: Infinity, minFloor: Infinity, minCulet: Infinity, gallery: info.checks?.gallery };
+  const pl = info.places || [], rin = G.ringId(D.us) / 2;
+  const radiusToward = (p, d) => {
+    // ellipse radius of stone p in direction d (world), using its tangent axis u and the finger axis z
+    // stones are treated as flat discs: only the part of the direction lying in the girdle plane reaches the girdle
+    const du = d[0] * p.u[0] + d[1] * p.u[1] + d[2] * p.u[2], dz = d[2], l = Math.hypot(du, dz), L = Math.hypot(...d) || 1;
+    if (l < 1e-9) return p.pad;
+    return (1 / Math.sqrt((du / l / p.a) ** 2 + (dz / l / p.b) ** 2)) * (l / L) + p.pad;
+  };
+  let worst = null;
+  for (let i = 0; i < pl.length; i++) for (let j = i + 1; j < pl.length; j++) {
+    const p = pl[i], q = pl[j];
+    if ((p.part === 'Centre stone' && q.part === 'Halo melee') || (q.part === 'Centre stone' && p.part === 'Halo melee')) continue;
+    const d = [q.c[0] - p.c[0], q.c[1] - p.c[1], q.c[2] - p.c[2]], L = Math.hypot(...d);
+    if (L > 30) continue;
+    const gap = L - radiusToward(p, d) - radiusToward(q, d);
+    if (gap < out.minGap) { out.minGap = gap; worst = [p, q]; }
+  }
+  if (worst && out.minGap < 0.05) {
+    const [p, q] = worst;
+    out.problems.push({ kind: 'clash', parts: [p.part, q.part], gap: out.minGap, at: p.c.map((v, k) => (v + q.c[k]) / 2) });
+  }
+  for (const p of pl) {
+    if (p.floor !== undefined && p.floor < out.minFloor) { out.minFloor = p.floor; out.floorAt = p.inner; out.floorPart = p.part; }
+    if (p.culet) {
+      const r = Math.hypot(p.culet[0], p.culet[1]), ang = Math.atan2(p.culet[1], p.culet[0]), { W, T } = G.shankAt(D, ang);
+      const surface = Math.abs(p.culet[2]) < W / 2 ? rin + G.surf(D.profile, p.culet[2] / W) * T : rin;
+      const c = r - surface; if (c < out.minCulet) { out.minCulet = c; out.culetAt = p.culet; out.culetPart = p.part; }
+    }
+  }
+  if (out.minFloor < 0.4) out.problems.push({ kind: 'floor', part: out.floorPart, floor: out.minFloor, at: out.floorAt });
+  if (out.minCulet < 0.15) out.problems.push({ kind: 'culet', part: out.culetPart, clear: out.minCulet, at: out.culetAt });
+  if (out.gallery !== undefined && out.gallery < 0.15) out.problems.push({ kind: 'gallery', clear: out.gallery, at: [0, rin + D.tTop, 0] });
+  return out;
+};
+
 // ---------- full ring assembly ----------
 // D.style: solitaire | halo | three | eternity. D.pave adds pavé shoulders.
 G.buildRing = function (D) {
-  const meshes = [], gems = [], info = { seat: 0, groups: [] };
+  const meshes = [], gems = [], info = { seat: 0, groups: [], places: [], checks: {} };
+  const P = (f, p) => [f[9] + p[0] * f[0] + p[1] * f[3] + p[2] * f[6], f[10] + p[0] * f[1] + p[1] * f[4] + p[2] * f[7], f[11] + p[0] * f[2] + p[1] * f[5] + p[2] * f[8]];
   const id = G.ringId(D.us), rTopOut = id / 2 + D.tTop, style = D.style || 'solitaire';
   meshes.push({ kind: 'metal', part: 'Shank', t: G.shank(D) });
   let clear = 0; // half-width (mm, across the finger) kept free of pavé at the top
   if (style === 'eternity') {
     const full = D.etern === 'full', a0 = full ? Math.PI / 2 : 0, a1 = full ? Math.PI / 2 + Math.PI * 2 : Math.PI;
     const run = G.paveRun(D, a0, a1, D.eternMm, { rows: 1, full, gap: 0.25 });
+    run.places.forEach(p => p.part = 'Eternity stones'); info.places.push(...run.places);
     if (run.count) { gems.push({ kind: 'gem', part: 'Eternity stones', t: run.gems, count: run.count, melee: false }); meshes.push({ kind: 'metal', part: 'Beads', t: run.metal }); }
     info.seat += run.seat; info.eternity = run;
     return { meshes, gems, info };
@@ -291,6 +351,7 @@ G.buildRing = function (D) {
     const frame = G.radialFrame(Math.PI / 2, rTopOut + lift), baseY = -lift - 0.4;
     const pd = D.prongD || Math.min(1.4, Math.max(0.7, d.W * 0.13));
     gems.push({ kind: 'gem', part: 'Centre stone', t: G.transform(g.t, frame), count: 1 });
+    info.places.push({ c: P(frame, [0, 0, 0]), u: [1, 0, 0], a: d.W / 2, b: d.L / 2, pad: D.head === 'bezel' ? (D.bezelWall || 0.5) + 0.05 : pd * 0.5, part: 'Centre stone', culet: P(frame, [0, -d.girdle - d.pav, 0]) });
     const seat = G.seatFn(D, Math.PI / 2, rTopOut + lift);
     for (const m of G.head(D.head, D.cut, D.stoneMm, baseY, { prongD: D.prongD || undefined, wall: D.bezelWall, seat, seatDepth: seat.depth })) meshes.push({ kind: 'metal', part: 'Head', t: G.transform(m, frame) });
     clear = d.W / 2 + (D.head === 'bezel' ? 0.55 : pd * 0.6);
@@ -299,13 +360,21 @@ G.buildRing = function (D) {
       gems.push({ kind: 'gem', part: 'Halo melee', t: G.transform(h.gems, frame), count: h.count, melee: true });
       for (const m of h.metal) meshes.push({ kind: 'metal', part: 'Halo', t: G.transform(m, frame) });
       info.seat += h.seat; info.halo = h; clear = h.outerHalf;
+      h.pts.forEach(p => info.places.push({ c: P(frame, p), u: [1, 0, 0], a: D.meleeMm / 2, b: D.meleeMm / 2, pad: 0, part: 'Halo melee' }));
+      // how far the halo gallery's underside sits above the band
+      info.checks.gallery = rTopOut + lift + h.galleryY - rTopOut;
     }
     if (style === 'three') {
       const sCut = ['princess', 'emerald', 'cushion'].includes(D.cut) ? D.cut : 'round', sL = D.stoneMm * D.sideRatio;
       const sg = G.gem(sCut, sL), sd = sg.dims, sLift = Math.max(sd.pav + 0.4, Math.min(D.setH, lift) * 0.8), spd = Math.min(1.2, Math.max(0.6, sd.W * 0.13));
-      const sideClear = clear + 0.25 + sd.W / 2 + spd * 0.6, sGroup = [];
+      let sideClear = clear + 0.25 + sd.W / 2 + spd * 0.6;
+      const sGroup = [], cR = rTopOut + lift, need = clear + sd.W / 2 + spd * 0.5 + 0.25;
+      // auto-place: walk the side stones out until their girdles and prongs clear the centre head in 3D
+      const angOf = sc => sc / (rTopOut + sLift * 0.6);
+      for (let k = 0; k < 40; k++) { const a = angOf(sideClear), x = Math.sin(a) * (rTopOut + sLift), y = Math.cos(a) * (rTopOut + sLift); if (Math.hypot(x, y - cR) >= need) break; sideClear += 0.1; }
       for (const side of [-1, 1]) {
-        const ang = Math.PI / 2 + side * sideClear / (rTopOut + sLift * 0.6), f = G.radialFrame(ang, rTopOut + sLift);
+        const ang = Math.PI / 2 + side * angOf(sideClear), f = G.radialFrame(ang, rTopOut + sLift);
+        info.places.push({ c: P(f, [0, 0, 0]), u: [Math.sin(ang), -Math.cos(ang), 0], a: sd.W / 2, b: sd.L / 2, pad: spd * 0.5, part: 'Side stones', culet: P(f, [0, -sd.girdle - sd.pav, 0]) });
         sGroup.push(G.transform(sg.t, f));
         const sSeat = G.seatFn(D, ang, rTopOut + sLift);
         for (const m of G.head('prong4', sCut, sL, -sLift - 0.4, { seat: sSeat, seatDepth: sSeat.depth })) meshes.push({ kind: 'metal', part: 'Side heads', t: G.transform(m, f) });
@@ -318,6 +387,7 @@ G.buildRing = function (D) {
   if (D.pave) {
     const r = rTopOut, h = (clear + 0.5) / r, span = D.paveDeg * Math.PI / 180, runs = [G.paveRun(D, Math.PI / 2 + h, Math.PI / 2 + h + span, D.meleeMm), G.paveRun(D, Math.PI / 2 - h - span, Math.PI / 2 - h, D.meleeMm)];
     const count = runs.reduce((a, x) => a + x.count, 0);
+    runs.forEach(x => info.places.push(...x.places));
     if (count) { gems.push({ kind: 'gem', part: 'Pavé melee', t: cat(runs.map(x => x.gems)), count, melee: true }); meshes.push({ kind: 'metal', part: 'Pavé beads', t: cat(runs.map(x => x.metal)) }); }
     info.seat += runs.reduce((a, x) => a + x.seat, 0); info.pave = { count, rows: runs[0].rows, fit: runs[0].fit };
   }

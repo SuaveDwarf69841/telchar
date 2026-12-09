@@ -4,6 +4,7 @@ import java.nio.ByteBuffer
 import java.nio.ByteOrder
 import kotlin.math.PI
 import kotlin.math.abs
+import kotlin.math.atan2
 import kotlin.math.cos
 import kotlin.math.hypot
 import kotlin.math.max
@@ -32,11 +33,18 @@ data class LayoutInfo(
     val size: Double = 0.0,
     val floorY: Double? = null,
     val pair: Boolean = false,
+    val places: List<Place> = emptyList(),
+    val gallery: Double? = null,
 )
+
+/** One set stone, for clearance checks: centre, tangent axis u, half-axes a (along u) and b (along the finger), prong pad. */
+class Place(val c: V3, val u: V3, val a: Double, val b: Double, val pad: Double, var part: String, val culet: V3? = null, val floor: Double? = null, val inner: V3? = null)
+class Problem(val kind: String, val parts: List<String>, val value: Double, val at: V3)
+class Clearance(val problems: List<Problem>, val minGap: Double, val minFloor: Double, val minCulet: Double, val gallery: Double?)
 
 class RingBuild(val meshes: List<Mesh>, val info: LayoutInfo)
 
-class Run(val gems: DoubleArray, val metal: DoubleArray, val count: Int, val rows: Int, val fit: Int, val seat: Double)
+class Run(val gems: DoubleArray, val metal: DoubleArray, val count: Int, val rows: Int, val fit: Int, val seat: Double, val places: List<Place> = emptyList())
 
 data class GemDims(val l: Double, val w: Double, val crown: Double, val pav: Double, val girdle: Double)
 
@@ -388,20 +396,35 @@ object Geo3D {
         val dA = if (full) (a1 - a0) / count else pitch / rMid
         val start = if (full) a0 else (a0 + a1) / 2 - dA * (count - 1) / 2
         val tmpl = gem("round", m, 12); val gv = volume(tmpl); val br = max(0.2, m * 0.2)
-        val gems = mutableListOf<DoubleArray>(); val metal = mutableListOf<DoubleArray>()
+        val gems = mutableListOf<DoubleArray>(); val metal = mutableListOf<DoubleArray>(); val places = mutableListOf<Place>()
         for (i in 0 until count) {
             val ang = start + i * dA; val (w, th) = shankAt(s, ang)
-            for (j in 0 until rows) { val z = (j - (rows - 1) / 2.0) * pitch; val r = rin + surf(s.profile, z / w) * th - md.girdle - 0.05; gems += transform(tmpl, radialFrame(ang, r, z)) }
+            for (j in 0 until rows) {
+                val z = (j - (rows - 1) / 2.0) * pitch; val sh = surf(s.profile, z / w) * th; val r = rin + sh - md.girdle - 0.05
+                gems += transform(tmpl, radialFrame(ang, r, z))
+                places += Place(v(cos(ang) * r, sin(ang) * r, z), v(sin(ang), -cos(ang), 0.0), m / 2, m / 2, 0.0, "Pavé melee", floor = sh - (2 * md.girdle + 0.05 + md.pav), inner = v(cos(ang) * rin, sin(ang) * rin, z))
+            }
         }
+        // shared prongs between neighbouring stones, sized to overlap both girdles and sitting at girdle height so they grip
         val last = if (full) count - 1 else count
         for (i in 0..last) {
             val ang = start + (i - 0.5) * dA; val (w, th) = shankAt(s, ang)
-            for (j in 0..rows) { val z = (j - rows / 2.0) * pitch; val r = rin + surf(s.profile, z / w) * th + br * 0.15; metal += sphere(v(cos(ang) * r, sin(ang) * r, z), br, 4) }
+            for (j in 0..rows) {
+                val zIn = (j - rows / 2.0) * pitch; val edge = j == 0 || j == rows
+                val z = if (edge) zIn - (if (zIn < 0) -1.0 else 1.0) * (pitch / 2 - m * 0.33) else zIn
+                val half = (rows - 1) / 2.0
+                val rowZ = ((Math.round(z / pitch + half) - half).coerceIn(-half, half)) * pitch
+                val rg = rin + surf(s.profile, rowZ / w) * th - md.girdle - 0.05; val t = dA * rg / 2
+                val bri = max(br, hypot(t, z - rowZ) - m / 2 + 0.12); val r = rg + md.girdle + bri * 0.35
+                metal += sphere(v(cos(ang) * r, sin(ang) * r, z), bri, 6)
+                val rb = rin + surf(s.profile, (z / w).coerceIn(-0.48, 0.48)) * th - 0.3
+                if (r - bri * 0.5 > rb) metal += rod(v(cos(ang) * rb, sin(ang) * rb, z), v(cos(ang) * r, sin(ang) * r, z), bri * 0.75, 6, false)
+            }
         }
-        return Run(cat(gems), cat(metal), count * rows, rows, fit, count * rows * gv * 0.7)
+        return Run(cat(gems), cat(metal), count * rows, rows, fit, count * rows * gv * 0.7, places)
     }
 
-    private class Halo(val gems: DoubleArray, val metal: List<DoubleArray>, val count: Int, val seat: Double, val outerHalf: Double)
+    private class Halo(val gems: DoubleArray, val metal: List<DoubleArray>, val count: Int, val seat: Double, val outerHalf: Double, val pts: List<V3>, val galleryY: Double)
 
     /** A halo of melee around the centre stone, in the head's local frame (girdle at origin, table up). */
     private fun halo(cut: String, len: Double, m: Double, pd: Double, baseY: Double, seat: Seat? = null): Halo {
@@ -422,7 +445,7 @@ object Geo3D {
         val s8 = resample(path, 8)
         for (q in listOf(s8[1], s8[3], s8[5], s8[7])) metal += rod(v(q[0], hy - md.pav - 0.2, q[1]), seat?.at?.invoke(q[0] * 0.4, q[1] * 0.4, 0.9) ?: v(q[0] * 0.4, baseY, q[1] * 0.4), 0.45, 8, false)
         val outer = offset(path, m / 2 + 0.2)
-        return Halo(cat(pts.map { translate(tmpl, it[0], hy, it[1]) }), metal, n, n * volume(tmpl) * 0.6, outer.maxOf { abs(it[0]) })
+        return Halo(cat(pts.map { translate(tmpl, it[0], hy, it[1]) }), metal, n, n * volume(tmpl) * 0.6, outer.maxOf { abs(it[0]) }, pts.map { v(it[0], hy, it[1]) }, hy - md.pav - 0.25)
     }
 
     fun lift(s: RingSpec, d: GemDims) = if (s.head == "bezel") d.pav + 0.3 else max(d.pav + 0.4, s.setH)
@@ -431,6 +454,8 @@ object Geo3D {
     fun buildRing(s: RingSpec, metalColor: Int, gemColor: Int, meleeColor: Int): RingBuild {
         val out = mutableListOf(Mesh("metal", "Shank", shank(s), metalColor))
         var info = LayoutInfo()
+        val places = mutableListOf<Place>()
+        fun pt(f: DoubleArray, q: V3) = v(f[9] + q[0] * f[0] + q[1] * f[3] + q[2] * f[6], f[10] + q[0] * f[1] + q[1] * f[4] + q[2] * f[7], f[11] + q[0] * f[2] + q[1] * f[5] + q[2] * f[8])
         val rTopOut = ringId(s.us) / 2 + s.tTop
         if (s.style == "eternity") {
             val full = s.etern == "full"
@@ -439,7 +464,8 @@ object Geo3D {
                 out += Mesh("metal", "Beads", run.metal, metalColor)
                 out += Mesh("gem", "Eternity stones", run.gems, meleeColor, run.count, melee = true)
             }
-            return RingBuild(out, info.copy(seat = run.seat, eternCount = run.count))
+            run.places.forEach { it.part = "Eternity stones" }
+            return RingBuild(out, info.copy(seat = run.seat, eternCount = run.count, places = run.places))
         }
         var clear = 0.0
         var seat = 0.0
@@ -450,22 +476,29 @@ object Geo3D {
             val headSeat = seatFn(s, PI / 2, rTopOut + lift)
             head(s.head, s.cut, s.stoneMm, baseY, s.prongD, headSeat, s.bezelWall).forEach { out += Mesh("metal", "Head", transform(it, frame), metalColor) }
             out += Mesh("gem", "Centre stone", transform(gem(s.cut, s.stoneMm), frame), gemColor, 1)
+            places += Place(pt(frame, v(0.0, 0.0, 0.0)), v(1.0, 0.0, 0.0), d.w / 2, d.l / 2, if (s.head == "bezel") s.bezelWall + 0.05 else pd * 0.5, "Centre stone", culet = pt(frame, v(0.0, -d.girdle - d.pav, 0.0)))
             clear = d.w / 2 + if (s.head == "bezel") 0.55 else pd * 0.6
             if (s.style == "halo") {
                 val h = halo(s.cut, s.stoneMm, s.meleeMm, if (s.head == "bezel") 0.9 else pd, baseY, headSeat)
                 out += Mesh("gem", "Halo melee", transform(h.gems, frame), meleeColor, h.count, melee = true)
                 h.metal.forEach { out += Mesh("metal", "Halo", transform(it, frame), metalColor) }
-                seat += h.seat; clear = h.outerHalf; info = info.copy(haloCount = h.count)
+                seat += h.seat; clear = h.outerHalf; info = info.copy(haloCount = h.count, gallery = lift + h.galleryY)
+                h.pts.forEach { places += Place(pt(frame, it), v(1.0, 0.0, 0.0), s.meleeMm / 2, s.meleeMm / 2, 0.0, "Halo melee") }
             }
             if (s.style == "three") {
                 val sCut = if (s.cut in listOf("princess", "emerald", "cushion")) s.cut else "round"
                 val sL = s.stoneMm * s.sideRatio
                 val sd = gemDims(sCut, sL); val sLift = max(sd.pav + 0.4, min(s.setH, lift) * 0.8); val spd = min(1.2, max(0.6, sd.w * 0.13))
-                val sideClear = clear + 0.25 + sd.w / 2 + spd * 0.6
+                var sideClear = clear + 0.25 + sd.w / 2 + spd * 0.6
+                // auto-place: walk the side stones out until their girdles and prongs clear the centre head in 3D
+                val cR = rTopOut + lift; val need = clear + sd.w / 2 + spd * 0.5 + 0.25
+                fun angOf(sc: Double) = sc / (rTopOut + sLift * 0.6)
+                for (k in 0 until 40) { val a = angOf(sideClear); if (hypot(sin(a) * (rTopOut + sLift), cos(a) * (rTopOut + sLift) - cR) >= need) break; sideClear += 0.1 }
                 val sg = gem(sCut, sL); val sideGems = mutableListOf<DoubleArray>()
                 for (side in listOf(-1, 1)) {
-                    val ang = PI / 2 + side * sideClear / (rTopOut + sLift * 0.6); val f = radialFrame(ang, rTopOut + sLift)
+                    val ang = PI / 2 + side * angOf(sideClear); val f = radialFrame(ang, rTopOut + sLift)
                     sideGems += transform(sg, f)
+                    places += Place(pt(f, v(0.0, 0.0, 0.0)), v(sin(ang), -cos(ang), 0.0), sd.w / 2, sd.l / 2, spd * 0.5, "Side stones", culet = pt(f, v(0.0, -sd.girdle - sd.pav, 0.0)))
                     head("prong4", sCut, sL, -sLift - 0.4, 0.0, seatFn(s, ang, rTopOut + sLift)).forEach { out += Mesh("metal", "Side heads", transform(it, f), metalColor) }
                 }
                 out += Mesh("gem", "Side stones", cat(sideGems), gemColor, 2)
@@ -481,10 +514,47 @@ object Geo3D {
                 out += Mesh("gem", "Pavé melee", cat(runs.map { it.gems }), meleeColor, count, melee = true)
                 out += Mesh("metal", "Pavé beads", cat(runs.map { it.metal }), metalColor)
             }
-            seat += runs.sumOf { it.seat }
+            seat += runs.sumOf { it.seat }; runs.forEach { places += it.places }
             info = info.copy(paveCount = count, paveRows = runs[0].rows, paveFit = runs[0].fit)
         }
-        return RingBuild(out, info.copy(seat = seat))
+        return RingBuild(out, info.copy(seat = seat, places = places))
+    }
+
+    // ---------- clearance analysis ----------
+    /** Stone to stone gaps, seat floors, culets and halo gallery, measured from the real stone positions. Mirrors G.clearance. */
+    fun clearance(s: RingSpec, info: LayoutInfo): Clearance {
+        val pl = info.places; val rin = ringId(s.us) / 2; val probs = mutableListOf<Problem>()
+        fun toward(p: Place, d: V3): Double {
+            val du = d[0] * p.u[0] + d[1] * p.u[1] + d[2] * p.u[2]; val dz = d[2]; val l = hypot(du, dz)
+            val len = sqrt(d[0] * d[0] + d[1] * d[1] + d[2] * d[2]).takeIf { it > 0 } ?: 1.0
+            if (l < 1e-9) return p.pad
+            val x = du / l / p.a; val y = dz / l / p.b
+            return 1 / sqrt(x * x + y * y) * (l / len) + p.pad
+        }
+        var minGap = Double.POSITIVE_INFINITY; var worst: Pair<Place, Place>? = null
+        for (i in pl.indices) for (j in i + 1 until pl.size) {
+            val p = pl[i]; val q = pl[j]
+            if (setOf(p.part, q.part) == setOf("Centre stone", "Halo melee")) continue
+            val d = v(q.c[0] - p.c[0], q.c[1] - p.c[1], q.c[2] - p.c[2]); val len = sqrt(d[0] * d[0] + d[1] * d[1] + d[2] * d[2])
+            if (len > 30) continue
+            val g = len - toward(p, d) - toward(q, d)
+            if (g < minGap) { minGap = g; worst = p to q }
+        }
+        worst?.let { (p, q) -> if (minGap < 0.05) probs += Problem("clash", listOf(p.part, q.part), minGap, v((p.c[0] + q.c[0]) / 2, (p.c[1] + q.c[1]) / 2, (p.c[2] + q.c[2]) / 2)) }
+        var minFloor = Double.POSITIVE_INFINITY; var floorP: Place? = null
+        var minCulet = Double.POSITIVE_INFINITY; var culetP: Place? = null
+        for (p in pl) {
+            p.floor?.let { if (it < minFloor) { minFloor = it; floorP = p } }
+            p.culet?.let { c ->
+                val r = hypot(c[0], c[1]); val (w, th) = shankAt(s, atan2(c[1], c[0]))
+                val surface = if (abs(c[2]) < w / 2) rin + surf(s.profile, c[2] / w) * th else rin
+                if (r - surface < minCulet) { minCulet = r - surface; culetP = p }
+            }
+        }
+        floorP?.let { if (minFloor < 0.4) probs += Problem("floor", listOf(it.part), minFloor, it.inner ?: it.c) }
+        culetP?.let { if (minCulet < 0.15) probs += Problem("culet", listOf(it.part), minCulet, it.culet!!) }
+        info.gallery?.let { if (it < 0.15) probs += Problem("gallery", listOf("Halo"), it, v(0.0, rin + s.tTop, 0.0)) }
+        return Clearance(probs, minGap, minFloor, minCulet, info.gallery)
     }
 
     // ---------- cycle 8: more pieces ----------
