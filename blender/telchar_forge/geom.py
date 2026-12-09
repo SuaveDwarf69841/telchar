@@ -40,7 +40,8 @@ def profile_points(kind, w, t, k=12):
     return inner + outer[1:-1]
 
 
-def shank(bm, us, width_top, width_bottom, thick_top, thick_bottom, profile="D", segments=128, gap_deg=0.0):
+def shank(bm, us, width_top, width_bottom, thick_top, thick_bottom, profile="D", segments=128, gap_deg=0.0,
+          flat_top=0.0):
     """A ring band lying in the XZ plane, finger along Y, top of the ring at +Z."""
     from .data import us_to_diameter
     r = us_to_diameter(us) / 2
@@ -72,6 +73,17 @@ def shank(bm, us, width_top, width_bottom, thick_top, thick_bottom, profile="D",
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
     for f in bm.faces:
         f.smooth = True
+    if flat_top > 0:
+        # signet: shave the crown of the band to a flat face for engraving or a seal
+        plane = r + thick_top - flat_top
+        bmesh.ops.bisect_plane(bm, geom=bm.verts[:] + bm.edges[:] + bm.faces[:], plane_co=(0, 0, plane),
+                               plane_no=(0, 0, 1), clear_outer=True)
+        edges = [e for e in bm.edges if e.is_boundary]
+        if edges:
+            res = bmesh.ops.holes_fill(bm, edges=edges, sides=0)
+            for f in res["faces"]:
+                f.smooth = False
+        bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
     return r
 
 

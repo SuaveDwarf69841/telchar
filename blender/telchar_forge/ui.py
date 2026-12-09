@@ -92,8 +92,10 @@ class TELCHAR_PT_object(_P, bpy.types.Panel):
             c = L.column(align=True)
             c.prop(t, "thick_top")
             c.prop(t, "thick_bottom")
+            L.prop(t, "flat_top")
             L.prop(t, "gap")
             L.prop(t, "segments")
+            L.operator("telchar.engrave", icon="FONT_DATA")
         elif k == "GEM":
             L.prop(t, "gem")
             L.prop(t, "shape")
@@ -281,6 +283,11 @@ class TELCHAR_PT_weight(_P, bpy.types.Panel):
             ct = sum(g.telchar.carats for g in gems)
             box.label(text=f"{len(gems)} stones · {ct:.2f} ct", icon="SHADING_RENDERED")
         L.operator("telchar.spec", icon="TEXT")
+        c = L.column(align=True)
+        c.label(text="Bench checks")
+        r = c.row(align=True)
+        r.operator("telchar.check_walls", text="Walls", icon="MOD_THICKNESS")
+        r.operator("telchar.check_stones", text="Stones", icon="STICKY_UVS_DISABLE")
 
 
 class TELCHAR_PT_studio(_P, bpy.types.Panel):

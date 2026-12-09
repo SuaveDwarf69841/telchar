@@ -34,7 +34,8 @@ def rebuild(obj):
     try:
         bm = bmesh.new()
         if t.kind == "SHANK":
-            geom.shank(bm, t.us, t.width_top, t.width_bottom, t.thick_top, t.thick_bottom, t.profile, t.segments, t.gap)
+            geom.shank(bm, t.us, t.width_top, t.width_bottom, t.thick_top, t.thick_bottom, t.profile, t.segments, t.gap,
+                       t.flat_top)
         elif t.kind == "GEM":
             d = design_of(obj)
             if t.shape != "cabochon" and not any(x.enabled for x in d.tiers):
@@ -160,6 +161,8 @@ class TelcharObject(bpy.types.PropertyGroup):
     segments: IntProperty(name="Segments", min=24, max=512, default=160, update=_up)
     gap: FloatProperty(name="Open gap", min=0, max=180, default=0, subtype="NONE",
                        description="Open the band (degrees) for a bypass or an adjustable ring", update=_up)
+    flat_top: FloatProperty(name="Signet flat", min=0, max=10, default=0, unit="LENGTH", update=_up,
+                            description="Shave this much off the top of the band to make a flat signet face")
     # gem
     gem: EnumProperty(name="Stone", items=data.gem_items(), default="0", update=_gem_mat)
     shape: EnumProperty(name="Shape", items=SHAPES, default="round", update=_up)

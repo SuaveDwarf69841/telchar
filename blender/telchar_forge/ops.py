@@ -6,7 +6,7 @@ import bmesh
 from bpy.props import BoolProperty, EnumProperty, FloatProperty, IntProperty, StringProperty
 from bpy_extras.io_utils import ExportHelper, ImportHelper
 from mathutils import Matrix, Vector
-from . import data, diagram, facet as F, optics, props, studio, stl, theme
+from . import checks, data, diagram, facet as F, optics, props, studio, stl, theme
 
 
 def _col(context, name=None):
@@ -896,7 +896,132 @@ class TELCHAR_OT_size_from_diameter(bpy.types.Operator):
         return {"FINISHED"}
 
 
-CLASSES = (TELCHAR_OT_setup_scene, TELCHAR_OT_apply_theme, TELCHAR_OT_add_shank, TELCHAR_OT_add_gem,
+class TELCHAR_OT_check_walls(bpy.types.Operator):
+    bl_idname = "telchar.check_walls"
+    bl_label = "Check wall thickness"
+    bl_description = ("Measure metal thickness everywhere on the selected parts (or all metal) and paint thin "
+                      "spots red, amber when close, mithril when safe to cast")
+
+    limit: FloatProperty(name="Minimum wall", default=0.0, min=0, max=5, unit="LENGTH",
+                         description="0 = the usual casting minimum for each part's metal")
+
+    def execute(self, context):
+        objs = [o for o in context.selected_objects if o.type == "MESH" and o.telchar.kind not in ("GEM", "CUTTER")]
+        objs = objs or metal_objects(context.scene)
+        dg = context.evaluated_depsgraph_get()
+        worst = []
+        for o in objs:
+            name = data.METALS[int(o.telchar.metal)][0]
+            lim = self.limit or checks.MIN_WALL.get(name, checks.DEFAULT_WALL)
+            mn, thin, n = checks.wall_thickness(o, dg, lim)
+            o["telchar_min_wall"] = mn
+            if thin:
+                worst.append(f"{o.name} {mn:.2f} mm ({thin} spots)")
+        for area in (context.screen.areas if context.screen else []):
+            if area.type == "VIEW_3D":
+                sh = area.spaces.active.shading
+                if sh.type == "SOLID":
+                    sh.color_type = "VERTEX"
+        if worst:
+            self.report({"WARNING"}, "Thin: " + "; ".join(worst[:4]))
+        else:
+            self.report({"INFO"}, f"All {len(objs)} parts are thick enough to cast")
+        return {"FINISHED"}
+
+
+class TELCHAR_OT_check_stones(bpy.types.Operator):
+    bl_idname = "telchar.check_stones"
+    bl_label = "Check stone spacing"
+    bl_description = "Find stones that touch or sit closer than a setter can work, and select them"
+
+    gap: FloatProperty(name="Minimum gap", default=0.08, min=0, max=2, unit="LENGTH")
+
+    def execute(self, context):
+        gems = gem_objects(context.scene)
+        bad = checks.stone_clashes(gems, self.gap)
+        for o in context.selected_objects:
+            o.select_set(False)
+        for a, b, g in bad:
+            a.select_set(True)
+            b.select_set(True)
+        if bad:
+            worst = min(g for _, _, g in bad)
+            self.report({"WARNING"}, f"{len(bad)} tight pairs, worst {worst:.2f} mm (selected)")
+        else:
+            self.report({"INFO"}, f"{len(gems)} stones, none closer than {self.gap:.2f} mm")
+        return {"FINISHED"}
+
+
+class TELCHAR_OT_engrave(bpy.types.Operator):
+    bl_idname = "telchar.engrave"
+    bl_label = "Engrave inside"
+    bl_description = "Cut text into the inside of the active shank, centred at the bottom of the band"
+    bl_options = {"REGISTER", "UNDO"}
+
+    text: StringProperty(name="Text", default="Telchar")
+    size: FloatProperty(name="Letter height", default=1.2, min=0.3, max=10, unit="LENGTH")
+    depth: FloatProperty(name="Depth", default=0.15, min=0.02, max=2, unit="LENGTH")
+    flip: BoolProperty(name="Flip", default=False, description="Mirror the reading direction")
+
+    @classmethod
+    def poll(cls, context):
+        o = context.active_object
+        return o is not None and o.telchar.kind == "SHANK"
+
+    def execute(self, context):
+        sh = context.active_object
+        t = sh.telchar
+        r_in = data.us_to_diameter(t.us) / 2
+        cu = bpy.data.curves.new("Telchar engraving", "FONT")
+        cu.body = self.text
+        cu.size = self.size
+        cu.align_x = "CENTER"
+        cu.align_y = "CENTER"
+        e = (self.depth + 0.1) / 2
+        cu.extrude = e
+        cu.resolution_u = 6
+        tmp = bpy.data.objects.new("tmp text", cu)
+        context.scene.collection.objects.link(tmp)
+        dg = context.evaluated_depsgraph_get()
+        me = bpy.data.meshes.new_from_object(tmp.evaluated_get(dg))
+        bpy.data.objects.remove(tmp)
+        bpy.data.curves.remove(cu)
+        sgn = -1 if self.flip else 1
+        for v in me.vertices:
+            x, y, z = v.co
+            th = pi + sgn * x / r_in
+            rr = r_in + self.depth - (z + e)
+            v.co = (sin(th) * rr, y, cos(th) * rr)
+        me.update()
+        # wrapping the letters round the band can turn them inside out; booleans need them outward
+        bm = bmesh.new()
+        bm.from_mesh(me)
+        if bm.calc_volume(signed=True) < 0:
+            me.flip_normals()
+        bm.free()
+        old = bpy.data.objects.get(f"Engraving · {sh.name}")
+        if old:
+            bpy.data.objects.remove(old)
+        eng = bpy.data.objects.new(f"Engraving · {sh.name}", me)
+        _col(context).objects.link(eng)
+        eng.matrix_world = sh.matrix_world.copy()
+        eng.parent = sh
+        eng.matrix_parent_inverse = sh.matrix_world.inverted()
+        eng.display_type = "WIRE"
+        eng.hide_render = True
+        mod = sh.modifiers.get("Telchar engraving") or sh.modifiers.new("Telchar engraving", "BOOLEAN")
+        mod.operation = "DIFFERENCE"
+        mod.operand_type = "OBJECT"
+        mod.object = eng
+        try:
+            mod.solver = "EXACT"
+        except Exception:
+            pass
+        _select_only(context, sh)
+        return {"FINISHED"}
+
+
+CLASSES = (TELCHAR_OT_check_walls, TELCHAR_OT_check_stones, TELCHAR_OT_engrave, TELCHAR_OT_setup_scene, TELCHAR_OT_apply_theme, TELCHAR_OT_add_shank, TELCHAR_OT_add_gem,
            TELCHAR_OT_load_preset, TELCHAR_OT_tier_edit, TELCHAR_OT_export_diagram, TELCHAR_OT_design_io,
            TELCHAR_OT_light_return, TELCHAR_OT_optimise, TELCHAR_OT_add_setting, TELCHAR_OT_cut_seats,
            TELCHAR_OT_halo, TELCHAR_OT_eternity, TELCHAR_OT_pave_curve, TELCHAR_OT_studio, TELCHAR_OT_turntable,
