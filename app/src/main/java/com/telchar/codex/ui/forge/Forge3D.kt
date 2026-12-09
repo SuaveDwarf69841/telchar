@@ -68,7 +68,7 @@ private fun f2(x: Double) = "%.2f".format(x)
 fun Design.ringSpec() = RingSpec(
     us, profile, wTop, wBot, tTop, tBot, cut3, stoneMm, head, setH, prongD,
     style, style != "eternity" && pave, paveDeg, meleeMm, sideRatio, etern, eternMm,
-    piece, sigShape, sigL, sigW, sigT, sigStone, bId, bW, bT, cuffGap, pShape3, pL, pWd, pT, eType, hoopD, hoopT,
+    piece, sigShape, sigL, sigW, sigT, sigStone, bId, bW, bT, cuffGap, pShape3, pL, pWd, plT, eType, hoopD, hoopT,
 )
 
 fun Design.compute3(): Forge3Result {
@@ -120,9 +120,9 @@ fun Design.compute3(): Forge3Result {
             bom += "${if (cuffGap > 0) "Cuff" else "Bangle"}: ${m.name} $profile stock ${f1(bW)} × ${f1(bT)} mm, cut ${f1(PI * (bId + bT) * (1 - cuffGap / 360) + if (cuffGap > 0) 0.0 else 0.5)} mm"
         }
         "pendant" -> {
-            if (pT < 0.8) notes += "Plates under 0.8 mm flex and dent; use 1.0 mm or more."
+            if (plT < 0.8) notes += "Plates under 0.8 mm flex and dent; use 1.0 mm or more."
             if (gd != null && gd.w > pWd - 2) notes += "The stone nearly fills the plate: leave at least 1 mm of metal around the setting."
-            bom += "Plate: ${m.name} $pShape3 ${f1(pL)} × ${f1(pWd)} mm, ${f1(pT)} mm thick"
+            bom += "Plate: ${m.name} $pShape3 ${f1(pL)} × ${f1(pWd)} mm, ${f1(plT)} mm thick"
             bom += "Bail: 1.1 mm wire jump ring, 4.2 mm OD, soldered closed"
         }
         "earring" -> {
@@ -226,7 +226,7 @@ fun LazyListScope.forge3dItems(
                     }
                     "pendant" -> {
                         Readout("Size", "${f1(d.pL)} × ${f1(d.pWd)} mm", modifier = Modifier.weight(1f))
-                        Readout("Plate", "${f1(d.pT)} mm", modifier = Modifier.weight(1f))
+                        Readout("Plate", "${f1(d.plT)} mm", modifier = Modifier.weight(1f))
                     }
                     else -> {
                         Readout("Per earring", "${f2(r.grams / 2)} g", modifier = Modifier.weight(1f))
@@ -372,7 +372,7 @@ fun LazyListScope.forge3dItems(
                     Choices(Geo3D.PENDANTS, d.pShape3) { onChange(d.copy(pShape3 = it)) }
                     SliderRow("Length", d.pL, 8.0, 50.0, 0.5) { onChange(d.copy(pL = it)) }
                     SliderRow("Width", d.pWd, 8.0, 40.0, 0.5) { onChange(d.copy(pWd = it)) }
-                    SliderRow("Thickness", d.pT, 0.5, 3.0, 0.1) { onChange(d.copy(pT = it)) }
+                    SliderRow("Thickness", d.plT, 0.5, 3.0, 0.1) { onChange(d.copy(plT = it)) }
                 }
             }
             stoneItems(d, onChange)

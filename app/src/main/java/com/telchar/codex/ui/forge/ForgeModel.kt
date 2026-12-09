@@ -94,7 +94,7 @@ data class Design(
     val pShape3: String = "oval",
     val pL: Double = 22.0,
     val pWd: Double = 16.0,
-    val pT: Double = 1.5,
+    val plT: Double = 1.5,
     val eType: String = "stud",
     val hoopD: Double = 14.0,
     val hoopT: Double = 1.6,
@@ -109,7 +109,7 @@ data class Design(
         .put("prongD", prongD).put("cut3", cut3).put("style", style).put("pave", pave).put("paveDeg", paveDeg)
         .put("meleeMm", meleeMm).put("meleeGem", meleeGem).put("sideRatio", sideRatio).put("etern", etern).put("eternMm", eternMm)
         .put("piece", piece).put("sigShape", sigShape).put("sigL", sigL).put("sigW", sigW).put("sigT", sigT).put("sigStone", sigStone)
-        .put("bId", bId).put("bW", bW).put("bT", bT).put("cuffGap", cuffGap).put("pShape3", pShape3).put("pL", pL).put("pWd", pWd).put("pT", pT)
+        .put("bId", bId).put("bW", bW).put("bT", bT).put("cuffGap", cuffGap).put("pShape3", pShape3).put("pL", pL).put("pWd", pWd).put("plT", plT)
         .put("eType", eType).put("hoopD", hoopD).put("hoopT", hoopT).put("shrink", shrink)
 
     fun name(): String {
@@ -153,7 +153,7 @@ data class Design(
                 piece = o.optString("piece", d.piece), sigShape = o.optString("sigShape", d.sigShape), sigL = o.optDouble("sigL", d.sigL),
                 sigW = o.optDouble("sigW", d.sigW), sigT = o.optDouble("sigT", d.sigT), sigStone = o.optBoolean("sigStone", false),
                 bId = o.optDouble("bId", d.bId), bW = o.optDouble("bW", d.bW), bT = o.optDouble("bT", d.bT), cuffGap = o.optDouble("cuffGap", 0.0),
-                pShape3 = o.optString("pShape3", d.pShape3), pL = o.optDouble("pL", d.pL), pWd = o.optDouble("pWd", d.pWd), pT = o.optDouble("pT", d.pT),
+                pShape3 = o.optString("pShape3", d.pShape3), pL = o.optDouble("pL", d.pL), pWd = o.optDouble("pWd", d.pWd), plT = o.optDouble("plT", d.plT),
                 eType = o.optString("eType", d.eType), hoopD = o.optDouble("hoopD", d.hoopD), hoopT = o.optDouble("hoopT", d.hoopT), shrink = o.optDouble("shrink", 0.0),
             )
         }
