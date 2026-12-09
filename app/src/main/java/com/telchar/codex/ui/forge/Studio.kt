@@ -48,6 +48,8 @@ data class SObj(
     val hidden: Boolean = false,
     val locked: Boolean = false,
     val layer: Int = 0,
+    /** Alloy for this part, or -1 to use the scene's metal (two-tone work). */
+    val metal: Int = -1,
 ) {
     fun n(key: String): Double = p[key] ?: Studio.defaults(kind)[key] ?: 0.0
     fun with(key: String, v: Double) = copy(p = p + (key to v))
@@ -678,27 +680,29 @@ object Studio {
     }
 
     // ---------------- analysis ----------------
-    class Stats(val metalMm3: Double, val gemCt: Double, val gemCount: Int, val bounds: DoubleArray, val tris: Int)
+    class Stats(val metalMm3: Double, val gemCt: Double, val gemCount: Int, val bounds: DoubleArray, val tris: Int, val byMetal: Map<Int, Double> = emptyMap()) {
+        val grams: Double get() = byMetal.entries.sumOf { (k, v) -> v / 1000 * METALS[k].density }
+    }
 
     fun stats(scene: Scene, worlds: Map<Long, DoubleArray>): Stats {
-        var vol = 0.0; var ct = 0.0; var count = 0; var tris = 0
+        var vol = 0.0; var ct = 0.0; var count = 0; var tris = 0; val by = HashMap<Int, Double>()
         val all = ArrayList<DoubleArray>()
         for (o in scene.objs) {
             if (o.hidden) continue
             val w = worlds[o.id] ?: continue
             tris += w.size / 9; all += w
             when (o.mat) {
-                "metal" -> vol += abs(Geo3D.volume(w))
+                "metal" -> { val vv = abs(Geo3D.volume(w)); vol += vv; val k = if (o.metal in METALS.indices) o.metal else scene.metal; by[k] = (by[k] ?: 0.0) + vv }
                 "gem" -> { val g = GEMS[o.gem.coerceIn(0, GEMS.lastIndex)]; val vv = abs(Geo3D.volume(w)); val pieces = gemPieces(o); ct += vv / 1000 * g.sg / 0.2; count += pieces }
             }
         }
-        return Stats(vol, ct, count, bounds(cat(all)), tris)
+        return Stats(vol, ct, count, bounds(cat(all)), tris, by)
     }
 
     fun gemPieces(o: SObj): Int = o.mods.filter { it.on }.fold(1) { n, m -> when (m.type) { "array", "polar" -> n * m.a.toInt().coerceAtLeast(1); "mirror" -> n * 2; else -> n } }
 
     /** Wall thickness per triangle: ray from the centroid straight in, distance to the far side. NaN where no hit. */
-    fun thickness(t: DoubleArray, limit: Int = 9000): DoubleArray {
+    fun thickness(t: DoubleArray, limit: Int = 3500): DoubleArray {
         val n = t.size / 9; val out = DoubleArray(n) { Double.NaN }
         val stride = max(1, n / limit)
         // triangle bounding boxes for quick rejects
@@ -954,7 +958,7 @@ object Studio {
         for (o in s.objs) {
             val j = JSONObject().put("id", o.id).put("name", o.name).put("kind", o.kind).put("s", o.s).put("mat", o.mat).put("gem", o.gem)
                 .put("x", o.x).put("y", o.y).put("z", o.z).put("rx", o.rx).put("ry", o.ry).put("rz", o.rz).put("sx", o.sx).put("sy", o.sy).put("sz", o.sz)
-                .put("hidden", o.hidden).put("locked", o.locked).put("layer", o.layer)
+                .put("hidden", o.hidden).put("locked", o.locked).put("layer", o.layer).put("alloy", o.metal)
             val p = JSONObject(); o.p.forEach { (k, x) -> p.put(k, x) }; j.put("p", p)
             j.put("pts", JSONArray().apply { o.pts.forEach { put(it.first); put(it.second) } })
             j.put("rail", JSONArray().apply { o.rail.forEach { put(it.first); put(it.second) } })
@@ -979,7 +983,7 @@ object Studio {
                 o.optDouble("sx", 1.0), o.optDouble("sy", 1.0), o.optDouble("sz", 1.0),
                 List(ma.length()) { k -> val m = ma.getJSONObject(k); Mod(m.getString("type"), m.optDouble("a"), m.optDouble("b"), m.optDouble("c"), m.optInt("axis", 1), m.optBoolean("on", true)) },
                 if (o.has("baked")) Baked(dec(o.getString("baked"))) else null,
-                o.optBoolean("hidden"), o.optBoolean("locked"), o.optInt("layer", 0),
+                o.optBoolean("hidden"), o.optBoolean("locked"), o.optInt("layer", 0), o.optInt("alloy", -1).coerceIn(-1, METALS.lastIndex),
             )
         }
         return Scene(objs, null, j.optInt("metal", 4).coerceIn(0, METALS.lastIndex), max(j.optLong("nextId", 1), (objs.maxOfOrNull { it.id } ?: 0) + 1))

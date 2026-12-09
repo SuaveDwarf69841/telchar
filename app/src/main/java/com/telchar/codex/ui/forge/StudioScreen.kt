@@ -157,6 +157,8 @@ class StudioState(context: Context) {
     var measure by mutableStateOf<List<DoubleArray>>(emptyList())
     var smooth by mutableStateOf(true)
     var addMode by mutableStateOf(false)
+    var dragAxis by mutableStateOf(-1)
+    var snapMove by mutableStateOf(false)
     var lesson by mutableStateOf(-1)
     var step by mutableStateOf(0)
     var sectionOn by mutableStateOf(false)
@@ -260,7 +262,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                 val bmp = android.graphics.Bitmap.createBitmap(1600, 1600, android.graphics.Bitmap.Config.ARGB_8888)
                 val s0 = st.scene; val w = st.worlds(s0)
                 val ms = s0.objs.filter { !it.hidden && it.mat != "cutter" }.mapNotNull { o -> w[o.id]?.let { t ->
-                    if (o.mat == "gem") Mesh("gem", o.name, t, argb(GEMS[o.gem].color)) else Mesh("metal", o.name, t, argb(METALS[s0.metal].color), vn = st.normals(o.id, t)) } }
+                    if (o.mat == "gem") Mesh("gem", o.name, t, argb(GEMS[o.gem].color)) else Mesh("metal", o.name, t, argb(METALS[if (o.metal in METALS.indices) o.metal else s0.metal].color), vn = st.normals(o.id, t)) } }
                 Render3D.render(bmp, ms, st.cam, false, 0.0)
                 context.contentResolver.openOutputStream(uri)?.use { bmp.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
             }.isSuccess
@@ -282,7 +284,8 @@ fun StudioScreen(onMode: (String) -> Unit) {
                 "cutter" -> out += Mesh("marker", o.name, w, if (selected) 0xFFFF6B4A.toInt() else 0xFFE0315A.toInt())
                 else -> {
                     val th = if (wallsOn) st.wallMap[o.id] else null
-                    val base = if (selected) mix(metalCol, 0xFFFF9A3D.toInt(), 0.3f) else metalCol
+                    val own = if (o.metal in METALS.indices) argb(METALS[o.metal].color) else metalCol
+                    val base = if (selected) mix(own, 0xFFFF9A3D.toInt(), 0.3f) else own
                     if (th == null || th.size != w.size / 9 || st.sectionOn) out += Mesh("metal", o.name, w, base, vn = if (st.sectionOn || !st.smooth) null else st.normals(o.id, w))
                     else {
                         val buckets = listOf(0.5 to 0xFFFF3B3B.toInt(), 0.7 to 0xFFFF8A2B.toInt(), 0.9 to 0xFFFFD23F.toInt(), Double.MAX_VALUE to base)
@@ -349,6 +352,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     }
                     if (st.mode in listOf("move", "rotate", "scale")) Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                         listOf(-1 to "Free", 0 to "X", 1 to "Y", 2 to "Z").forEach { (k, l) -> Chip(l, st.axis == k, color = if (k < 0) Forge.Ember else AXIS_COLORS[k]) { st.axis = k } }
+                        if (st.mode == "move") Chip("Snap ¼ mm", st.snapMove) { st.snapMove = !st.snapMove }
                     }
                 }
             }
@@ -357,11 +361,33 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     StudioViewport(
                         meshes, overlay, labels, st.cam, st.wire,
                         onCam = { st.cam = it },
+                        onDragStart = { x, y, b ->
+                            // grabbing a gizmo arrow locks that axis for this drag, like Blender and Rhino
+                            st.dragAxis = -1
+                            val o = st.scene.selected
+                            if (o != null && st.mode in listOf("move", "rotate", "scale") && st.axis < 0) {
+                                val w = worlds[o.id]
+                                if (w != null && w.isNotEmpty()) {
+                                    val bb = Studio.boundsOf(w); val L = max(4.0, max(bb[3] - bb[0], max(bb[4] - bb[1], bb[5] - bb[2])) * 0.7)
+                                    val sx = x; val sy = y
+                                    val o0 = b.proj(o.x, o.y, o.z)
+                                    if (o0 != null) {
+                                        var best = 40f
+                                        for (k in 0 until 3) {
+                                            val e = doubleArrayOf(o.x, o.y, o.z); e[k] += L
+                                            val p1 = b.proj(e[0], e[1], e[2]) ?: continue
+                                            val d = segPx(sx, sy, o0[0], o0[1], p1[0], p1[1])
+                                            if (d < best) { best = d; st.dragAxis = k }
+                                        }
+                                    }
+                                }
+                            }
+                        },
                         onDrag = { dx, dy, b ->
                             val o = st.scene.selected
                             if (o == null || o.locked || st.mode == "orbit" || st.mode == "gem") false
                             else {
-                                val n = dragEdit(o, st.mode, st.axis, dx, dy, b); val s0 = st.scene
+                                val n = dragEdit(o, st.mode, if (st.axis >= 0) st.axis else st.dragAxis, dx, dy, b); val s0 = st.scene
                                 if (st.mode == "move" && s0.extra.isNotEmpty()) {
                                     val ddx = n.x - o.x; val ddy = n.y - o.y; val ddz = n.z - o.z
                                     st.change(s0.copy(objs = s0.objs.map { if (it.id == o.id) n else if (it.id in s0.extra && !it.locked) it.copy(x = it.x + ddx, y = it.y + ddy, z = it.z + ddz) else it }), true)
@@ -369,7 +395,14 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                 true
                             }
                         },
-                        onDragEnd = { },
+                        onDragEnd = {
+                            st.dragAxis = -1
+                            val o = st.scene.selected
+                            if (st.snapMove && o != null && st.mode == "move") {
+                                fun r(v: Double) = (v / 0.25).roundToInt() * 0.25
+                                st.edit(o.copy(x = r(o.x), y = r(o.y), z = r(o.z)))
+                            }
+                        },
                         onTap = { r ->
                             val s = st.scene; val w = st.worlds(s)
                             if (st.mode == "measure") {
@@ -443,7 +476,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
             item {
                 Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                        Readout("Metal · ${metal.name}", "${f2(stats.metalMm3 / 1000 * metal.density)} g", big = true, modifier = Modifier.weight(1f))
+                        Readout(if (stats.byMetal.size > 1) "Metal · ${stats.byMetal.size}-tone" else "Metal · ${METALS[stats.byMetal.keys.firstOrNull() ?: sc.metal].name}", "${f2(stats.grams)} g", big = true, modifier = Modifier.weight(1f))
                         Readout("Stones", if (stats.gemCount > 0) "${stats.gemCount} · ${f2(stats.gemCt)} ct" else "none", big = true, modifier = Modifier.weight(1f))
                     }
                     val b = stats.bounds
@@ -451,6 +484,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         Readout("Size W×H×D", "${f1(b[3] - b[0])}×${f1(b[4] - b[1])}×${f1(b[5] - b[2])} mm", modifier = Modifier.weight(1f))
                         Readout("Volume · wax", "${f1(stats.metalMm3)} mm³ · ${f2(stats.metalMm3 / 1000 * 1.0)} g", modifier = Modifier.weight(1f))
                     }
+                    if (stats.byMetal.size > 1) Text(stats.byMetal.entries.joinToString(" · ") { (k, v) -> "${METALS[k].name} ${f2(v / 1000 * METALS[k].density)} g" }, color = Forge.Muted, style = MaterialTheme.typography.bodySmall, fontFamily = Mono)
                     Text("Weights add every metal object. Where parts overlap, Union them for an exact figure.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
                     Choices(METALS.map { it.name }, metal.name) { n -> st.change(sc.copy(metal = METALS.indexOfFirst { it.name == n })) }
                 }
@@ -717,7 +751,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     Column(Modifier.weight(1f)) {
                         Text(o.name, color = if (o.hidden) Forge.Faint else Forge.Text, style = MaterialTheme.typography.bodyMedium)
                         val wt = worlds[o.id]?.let { kotlin.math.abs(Geo3D.volume(it)) } ?: 0.0
-                        Text((when (o.mat) { "metal" -> "${f2(wt / 1000 * metal.density)} g · "; "gem" -> "${f2(wt / 1000 * GEMS[o.gem].sg / 0.2)} ct · "; else -> "" }) + Studio.label(o.kind) + (if (o.mods.isNotEmpty()) " · " + o.mods.joinToString(" › ") { m -> Studio.MODS.firstOrNull { it.first == m.type }?.second ?: m.type } else ""), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+                        Text((when (o.mat) { "metal" -> "${f2(wt / 1000 * METALS[if (o.metal in METALS.indices) o.metal else sc.metal].density)} g · "; "gem" -> "${f2(wt / 1000 * GEMS[o.gem].sg / 0.2)} ct · "; else -> "" }) + Studio.label(o.kind) + (if (o.mods.isNotEmpty()) " · " + o.mods.joinToString(" › ") { m -> Studio.MODS.firstOrNull { it.first == m.type }?.second ?: m.type } else ""), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
                     }
                     if (sc.sel != null && o.id != sc.sel) Text(if (o.id in sc.extra) "⊖" else "⊕", color = Forge.Ember, modifier = Modifier.clickable { st.change(sc.copy(extra = if (o.id in sc.extra) sc.extra - o.id else sc.extra + o.id)) }.padding(8.dp))
                     Text(if (o.hidden) "◌" else "◉", color = Forge.Muted, modifier = Modifier.clickable { st.change(sc.replace(o.copy(hidden = !o.hidden))) }.padding(8.dp))
@@ -751,7 +785,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         ActionChip("Snapshot PNG", Forge.Gold) { snapLauncher.launch("telchar-studio.png") }
                     }
                     Text("Metal STL leaves out stones and cutters and is scaled up by the shrinkage for casting. Print resin at 25–50 µm layers for jewellery.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
-                    QuotePanel(stats.metalMm3 / 1000 * metal.density, stats.gemCount)
+                    QuotePanel(stats.grams, stats.gemCount)
                     LibraryPanel(st)
                 }
             }
@@ -820,6 +854,12 @@ private fun dragEdit(o: SObj, mode: String, axis: Int, dx: Float, dy: Float, b: 
     else -> o
 }
 
+private fun segPx(px: Float, py: Float, ax: Float, ay: Float, bx: Float, by: Float): Float {
+    val abx = bx - ax; val aby = by - ay; val l2 = abx * abx + aby * aby
+    val t = if (l2 == 0f) 0f else (((px - ax) * abx + (py - ay) * aby) / l2).coerceIn(0f, 1f)
+    return kotlin.math.hypot(px - (ax + abx * t), py - (ay + aby * t))
+}
+
 private fun wrap(d: Double): Double { var x = d % 360; if (x > 180) x -= 360; if (x < -180) x += 360; return x }
 
 private fun frame(cam: Cam, sc: Scene, worlds: Map<Long, DoubleArray>?, only: SObj?): Cam {
@@ -869,6 +909,10 @@ private fun ObjectPanel(o: SObj, st: StudioState) {
         Label("Material")
         Choices(listOf("metal", "gem", "cutter"), o.mat, labels = listOf("▣ Metal", "◆ Stone", "✂ Cutter")) { st.edit(o.copy(mat = it), false) }
         if (o.mat == "gem") Choices(GEMS.map { it.name }, GEMS[o.gem].name) { n -> st.edit(o.copy(gem = GEMS.indexOfFirst { it.name == n }), false) }
+        if (o.mat == "metal") {
+            Label("Alloy · two-tone")
+            Choices(listOf("scene") + METALS.map { it.name }, if (o.metal in METALS.indices) METALS[o.metal].name else "scene", labels = listOf("Same as piece") + METALS.map { it.name }) { n -> st.edit(o.copy(metal = METALS.indexOfFirst { it.name == n }), false) }
+        }
         when (o.kind) {
             "gem", "bezel", "gallery", "cutter" -> { Label("Cut"); Choices(Studio.CUTS, o.s.ifEmpty { "round" }) { st.edit(o.copy(s = it), false) } }
             "plate" -> { Label("Shape"); Choices(Studio.PLATES, o.s.ifEmpty { "oval" }) { st.edit(o.copy(s = it), false) } }

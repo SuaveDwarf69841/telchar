@@ -78,6 +78,7 @@ fun StudioViewport(
     cam: Cam,
     wire: Boolean,
     onCam: (Cam) -> Unit,
+    onDragStart: (x: Float, y: Float, basis: CamBasis) -> Unit,
     onDrag: (dx: Float, dy: Float, basis: CamBasis) -> Boolean,
     onDragEnd: () -> Unit,
     onTap: (ray: DoubleArray) -> Unit,
@@ -86,6 +87,7 @@ fun StudioViewport(
     val holder = remember { VpHolder() }
     val camNow = rememberUpdatedState(cam)
     val dragFn = rememberUpdatedState(onDrag)
+    val startFn = rememberUpdatedState(onDragStart)
     val endFn = rememberUpdatedState(onDragEnd)
     val tapFn = rememberUpdatedState(onTap)
     val camFn = rememberUpdatedState(onCam)
@@ -93,7 +95,7 @@ fun StudioViewport(
         modifier.pointerInput(Unit) {
             awaitEachGesture {
                 val down = awaitFirstDown(requireUnconsumed = false)
-                var travel = 0f; var multi = false; var editing = false
+                var travel = 0f; var multi = false; var editing = false; var started = false
                 while (true) {
                     val ev = awaitPointerEvent()
                     val pressed = ev.changes.filter { it.pressed }
@@ -114,6 +116,7 @@ fun StudioViewport(
                         travel += abs(d.x) + abs(d.y)
                         if (travel > 12f) {
                             val b = CamBasis(c, size.width.toFloat(), size.height.toFloat())
+                            if (!started) { started = true; startFn.value(down.position.x, down.position.y, b) }
                             val used = dragFn.value(d.x, d.y, b)
                             if (used) editing = true
                             else camFn.value(c.copy(yaw = c.yaw - d.x * 0.008, pitch = (c.pitch + d.y * 0.008).coerceIn(-1.55, 1.55), user = true))

@@ -184,7 +184,7 @@ object Csg {
     /** Runs heavy work on a thread with a deep stack: BSP recursion on big meshes overflows the default one. */
     fun <T> deep(block: () -> T): T {
         var out: Result<T>? = null
-        val th = Thread(null, { out = runCatching(block) }, "forge-csg", 256L * 1024 * 1024)
+        val th = Thread(null, { out = runCatching(block) }, "forge-csg", 64L * 1024 * 1024)
         th.start(); th.join()
         return out!!.getOrThrow()
     }
