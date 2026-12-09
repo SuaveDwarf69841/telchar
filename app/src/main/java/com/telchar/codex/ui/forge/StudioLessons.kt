@@ -28,6 +28,35 @@ object StudioLessons {
         return out.select(target.id)
     }
 
+    /** A gentle sine curve along X, used as the flow path for the wave band. */
+    fun wavePath(len: Double, amp: Double, waves: Int): List<Pair<Double, Double>> =
+        List(waves * 8 + 1) { i -> val x = -len / 2 + len * i / (waves * 8); x to amp * kotlin.math.sin(2 * kotlin.math.PI * waves * i / (waves * 8)) }
+
+    private val WAVE =
+        Lesson(
+            "Engine-turned wave band", "Goldsmithing · engine turning and forming",
+            "Flow a fluted strip along a wave, then close it into a ring: the Rhino Flow workflow, on a phone.",
+            listOf(
+                LessonStep("Clear the scene.", "Clear scene") { Scene(metal = it.metal) },
+                LessonStep("Add a fine strip 59.7 mm long (US 7 blank, as in the hammered band lesson), 1.6 mm thick and 3 mm wide.", "Add strip") {
+                    it.add(SObj(0, "Strip", "strip", mapOf("w" to 59.7, "h" to 1.6, "d" to 3.0, "res" to 0.3)))
+                },
+                LessonStep("Cut flutes across the top with the Surface pattern modifier: 0.12 mm deep at a 0.7 mm pitch. On a guilloché lathe this is a straight-line rose engine pass.", "Add flutes") { s ->
+                    s.selected?.let { o -> s.replace(o.copy(mods = o.mods + Mod("texture", 0.12, 0.7, 0.0))) } ?: s
+                },
+                LessonStep("Give it a curve to follow: six gentle waves, 1.2 mm either side of centre. Normally you'd draw this in the sketch pad and press 'Use the sketch as curve'.", "Set wave") { s ->
+                    s.selected?.let { o -> s.replace(o.copy(path = wavePath(59.7, 1.2, 6))) } ?: s
+                },
+                LessonStep("Flow the strip along the wave. Local X follows the curve, so the flutes stay square to the edge the whole way.", "Flow") { s ->
+                    s.selected?.let { o -> s.replace(o.copy(mods = o.mods + Mod("flow", 1.0, 0.0))) } ?: s
+                },
+                LessonStep("Bend it round to US 7, lowering it half the thickness so the inside lands on size.", "Bend to ring") { s ->
+                    s.selected?.let { o -> s.replace(o.copy(mods = o.mods + Mod("bend", 9.46, -0.8))) } ?: s
+                },
+                LessonStep("Check the seam at the back in wireframe. If the wave doesn't meet itself, adjust Stretch on Flow until the ends line up: a whole number of waves always closes cleanly."),
+            ),
+        )
+
     val ALL: List<Lesson> = listOf(
         Lesson(
             "Solitaire engagement ring", "Stone setting · claw settings",
@@ -110,5 +139,6 @@ object StudioLessons {
                 LessonStep("Select the face, then in Operations choose Subtract and tap the lettering. Use Union instead for raised letters. Seal engraving is cut mirror-reversed so it reads correctly in wax: use Scale X −1 first."),
             ),
         ),
+        WAVE,
     )
 }
