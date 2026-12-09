@@ -1,0 +1,28 @@
+{
+  "disciplines": [
+    {"id": "silver", "name": "Silversmithing", "glyph": "Ag", "accent": "#C9D6E3",
+     "tagline": "Sheet, wire, fire and hammer",
+     "blurb": "The foundation of the bench. Silversmithing covers how metal is cut, annealed, joined, formed and raised, from a simple band ring to a seamless hand-raised beaker. Nearly every other discipline in the codex builds on these skills, so begin here."},
+    {"id": "gold", "name": "Goldsmithing", "glyph": "Au", "accent": "#E8C46A",
+     "tagline": "Alloys, colour and karat",
+     "blurb": "Gold behaves differently from silver: it is denser, less forgiving of overheating in some alloys, and its colour and hardness depend entirely on what it is alloyed with. Goldsmithing covers alloying your own karat gold, soldering without porosity, working coloured and white golds, and platinum-group metals."},
+    {"id": "setting", "name": "Stone Setting", "glyph": "Se", "accent": "#5FE3D6",
+     "tagline": "Hold the stone, show the light",
+     "blurb": "Setting is where precision matters most: tenths of a millimetre decide whether a stone is secure or lost. This path covers bezels, prongs, flush, bead and pavé, channel and tension settings, along with seat cutting, burr choice and how stone hardness changes your approach."},
+    {"id": "filigree", "name": "Filigree & Granulation", "glyph": "Fi", "accent": "#F08BA0",
+     "tagline": "Lace of wire, dust of gold",
+     "blurb": "Two of the oldest decorative techniques in metal. Filigree builds airy lace from twisted and flattened fine wire; granulation fuses tiny spheres to a surface without visible solder. Both demand control of heat and patience, and both reward it with work no machine fully imitates."},
+    {"id": "enamel", "name": "Enamelling", "glyph": "En", "accent": "#8FA8FF",
+     "tagline": "Glass fused to metal",
+     "blurb": "Vitreous enamel is powdered glass fired onto metal at 750 to 850 °C. Cloisonné, champlevé, basse-taille and plique-à-jour each trap that glass in a different way. This path covers metal prep, counter-enamel, firing schedules and the classic cell techniques."},
+    {"id": "surface", "name": "Chasing, Repoussé & Engraving", "glyph": "Re", "accent": "#FF9A3D",
+     "tagline": "Drawing with steel on metal",
+     "blurb": "Surface work moves or removes metal to create relief, line and texture. Repoussé pushes from the back, chasing refines from the front, hand engraving cuts bright lines with a graver, and etching, roller printing and reticulation add texture."},
+    {"id": "casting", "name": "Casting & Moulds", "glyph": "Cs", "accent": "#FF6B5B",
+     "tagline": "Wax, sand, cuttlebone, crucible",
+     "blurb": "Casting turns a model into metal. From cuttlefish bone and delft clay to lost-wax investment casting with vacuum or centrifugal machines, this path covers sprue design, burnout cycles, flask temperatures and how to avoid porosity."},
+    {"id": "finishing", "name": "Finishing & Chain", "glyph": "Po", "accent": "#B7E36B",
+     "tagline": "From file marks to mirror",
+     "blurb": "The last 20 percent of a piece decides how it is judged. This path covers filing, sanding sequences, polishing compounds, satin and textured finishes, patinas, plating, and the classic hand-made chains: loop-in-loop, Byzantine and rolo, plus clasps and findings."}
+  ]
+}

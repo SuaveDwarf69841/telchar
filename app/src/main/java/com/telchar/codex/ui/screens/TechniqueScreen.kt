@@ -1,0 +1,228 @@
+package com.telchar.codex.ui.screens
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Bookmark
+import androidx.compose.material.icons.filled.Verified
+import androidx.compose.material.icons.outlined.BookmarkBorder
+import androidx.compose.material.icons.outlined.Verified
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextDecoration
+import androidx.compose.ui.unit.dp
+import com.telchar.codex.ui.LocalCodex
+import com.telchar.codex.ui.LocalProgress
+import com.telchar.codex.ui.Nav
+import com.telchar.codex.ui.components.Bullet
+import com.telchar.codex.ui.components.Eyebrow
+import com.telchar.codex.ui.components.Header
+import com.telchar.codex.ui.components.LevelPips
+import com.telchar.codex.ui.components.Plate
+import com.telchar.codex.ui.components.PlateShape
+import com.telchar.codex.ui.components.ScreenBox
+import com.telchar.codex.ui.components.SmallPlate
+import com.telchar.codex.ui.components.TagRow
+import com.telchar.codex.ui.components.levelName
+import com.telchar.codex.ui.theme.Forge
+import com.telchar.codex.ui.theme.Mono
+
+@Composable
+fun TechniqueScreen(nav: Nav, id: String) {
+    val codex = LocalCodex.current
+    val progress = LocalProgress.current
+    val t = codex.technique(id) ?: return
+    val d = codex.discipline(t.discipline)
+    val color = d?.let { Color(it.accent) } ?: Forge.Mithril
+    val mastered by progress.mastered
+    val marked by progress.marked
+    val checks by progress.stepChecks
+    val doneSteps = t.steps.indices.count { "${t.id}#$it" in checks }
+
+    ScreenBox {
+        LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
+            item {
+                Header(t.title, d?.name ?: "Technique", accent = color, onBack = { nav.back() }) {
+                    IconButton(onClick = { progress.toggleMarked(t.id) }) {
+                        Icon(
+                            if (t.id in marked) Icons.Filled.Bookmark else Icons.Outlined.BookmarkBorder,
+                            "Mark to study",
+                            tint = if (t.id in marked) Forge.Rose else Forge.Muted,
+                        )
+                    }
+                    IconButton(onClick = { progress.toggleMastered(t.id) }) {
+                        Icon(
+                            if (t.id in mastered) Icons.Filled.Verified else Icons.Outlined.Verified,
+                            "Mastered",
+                            tint = if (t.id in mastered) Forge.Mithril else Forge.Muted,
+                        )
+                    }
+                }
+            }
+            item {
+                Column(Modifier.padding(horizontal = 20.dp)) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        LevelPips(t.level)
+                        Spacer(Modifier.width(10.dp))
+                        Text(levelName(t.level).uppercase(), style = MaterialTheme.typography.labelSmall, color = Forge.Ember)
+                        Spacer(Modifier.width(12.dp))
+                        if (t.time.isNotBlank()) Text("⏱ ${t.time}", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                    }
+                    Spacer(Modifier.height(12.dp))
+                    Text(t.summary, style = MaterialTheme.typography.bodyLarge, color = Forge.Text)
+                }
+            }
+            if (t.specs.isNotEmpty()) {
+                item {
+                    Section("Specifications", color)
+                    Column(
+                        Modifier.padding(horizontal = 16.dp),
+                        verticalArrangement = Arrangement.spacedBy(6.dp),
+                    ) {
+                        t.specs.chunked(2).forEach { pair ->
+                            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                                pair.forEach { s ->
+                                    Column(
+                                        Modifier
+                                            .weight(1f)
+                                            .border(1.dp, Forge.Line, SmallPlate)
+                                            .background(Forge.Panel, SmallPlate)
+                                            .padding(10.dp),
+                                    ) {
+                                        Text(s.key.uppercase(), style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                                        Spacer(Modifier.height(3.dp))
+                                        Text(s.value, style = MaterialTheme.typography.bodyMedium, color = color, fontFamily = Mono)
+                                    }
+                                }
+                                if (pair.size == 1) Spacer(Modifier.weight(1f))
+                            }
+                        }
+                    }
+                }
+            }
+            if (t.tools.isNotEmpty()) {
+                item {
+                    Section("Tools", color)
+                    Box(Modifier.padding(horizontal = 16.dp)) { TagRow(t.tools, Forge.Silver) }
+                }
+            }
+            if (t.materials.isNotEmpty()) {
+                item {
+                    Section("Materials", color)
+                    Box(Modifier.padding(horizontal = 16.dp)) { TagRow(t.materials, Forge.Gold) }
+                }
+            }
+            if (t.steps.isNotEmpty()) {
+                item {
+                    Row(
+                        Modifier.padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 8.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Eyebrow("Bench procedure", color = color, modifier = Modifier.weight(1f))
+                        Text(
+                            "$doneSteps/${t.steps.size}" + if (doneSteps > 0) "  ↺" else "",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = Forge.Muted,
+                            modifier = Modifier.clickable { progress.resetSteps(t.id) },
+                        )
+                    }
+                }
+                itemsIndexed(t.steps) { i, s ->
+                    val done = "${t.id}#$i" in checks
+                    Row(
+                        Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 16.dp, vertical = 4.dp)
+                            .border(1.dp, if (done) color.copy(alpha = 0.6f) else Forge.Line, PlateShape)
+                            .background(if (done) color.copy(alpha = 0.06f) else Forge.Panel, PlateShape)
+                            .clickable { progress.toggleStep(t.id, i) }
+                            .padding(14.dp),
+                    ) {
+                        Box(
+                            Modifier
+                                .size(30.dp)
+                                .border(1.dp, color, SmallPlate)
+                                .background(if (done) color else Color.Transparent, SmallPlate),
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            Text(
+                                if (done) "✓" else "%02d".format(i + 1),
+                                style = MaterialTheme.typography.labelMedium,
+                                color = if (done) Forge.Void else color,
+                                fontWeight = FontWeight.Bold,
+                            )
+                        }
+                        Spacer(Modifier.width(12.dp))
+                        Column(Modifier.weight(1f)) {
+                            Text(
+                                s.title,
+                                style = MaterialTheme.typography.titleMedium,
+                                color = Forge.Text,
+                                textDecoration = if (done) TextDecoration.LineThrough else null,
+                            )
+                            Spacer(Modifier.height(4.dp))
+                            Text(s.detail, style = MaterialTheme.typography.bodyMedium, color = Forge.Text.copy(alpha = 0.78f))
+                        }
+                    }
+                }
+            }
+            if (t.pitfalls.isNotEmpty()) item { Callout("Common failures", t.pitfalls, Forge.Ember, "✕") }
+            if (t.tips.isNotEmpty()) item { Callout("Master's notes", t.tips, Forge.Gold, "✦") }
+            if (t.safety.isNotEmpty()) item { Callout("Safety", t.safety, Forge.Rose, "!") }
+            val eras = t.eras.mapNotNull { codex.era(it) }
+            if (eras.isNotEmpty()) {
+                item {
+                    Section("Seen in the ages", color)
+                    Box(Modifier.padding(horizontal = 16.dp)) {
+                        TagRow(eras.map { it.name }, Forge.Gold) { name -> eras.firstOrNull { it.name == name }?.let { nav.era(it.id) } }
+                    }
+                }
+            }
+            val related = t.related.mapNotNull { codex.technique(it) }
+            if (related.isNotEmpty()) {
+                item { Section("Related techniques", color) }
+                related.forEach { r ->
+                    item(key = "rel-${r.id}") { TechniqueRow(r, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun Section(title: String, color: Color) {
+    Eyebrow(title, color = color, modifier = Modifier.padding(start = 20.dp, top = 24.dp, bottom = 10.dp))
+}
+
+@Composable
+private fun Callout(title: String, items: List<String>, color: Color, mark: String) {
+    Column(Modifier.padding(top = 20.dp)) {
+        Plate(Modifier.padding(horizontal = 16.dp), accent = color) {
+            Eyebrow(title, color = color)
+            Spacer(Modifier.height(8.dp))
+            items.forEach { Bullet(it, color, mark) }
+        }
+    }
+}

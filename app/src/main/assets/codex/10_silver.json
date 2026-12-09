@@ -1,0 +1,326 @@
+{
+  "techniques": [
+    {
+      "id": "annealing",
+      "discipline": "silver",
+      "title": "Annealing sterling and fine silver",
+      "level": 1,
+      "time": "5 min per piece",
+      "summary": "Hammering, bending, rolling and drawing work-harden silver until it cracks. Annealing heats the metal so its crystal grains reform and it becomes soft again. Every forming technique in the codex depends on it.",
+      "tools": ["Air/propane or oxy-propane torch", "Soldering block or charcoal block", "Annealing pan with pumice", "Brass or steel tweezers", "Quench bowl of water", "Dim workspace or shade"],
+      "materials": ["Sterling silver (925)", "Fine silver (999)", "Flux or firescale preventer (optional)"],
+      "steps": [
+        {"t": "Clean and degrease", "d": "Remove oil, marker and tape residue. Grease burns on and leaves dark marks that hide the colour you need to judge temperature."},
+        {"t": "Dim the light", "d": "Annealing temperature is judged by colour. In bright light you will overshoot. Shade the block or turn off overhead lights."},
+        {"t": "Optional firescale protection", "d": "For sterling that will be polished, coat with a firescale preventer (e.g. boric acid in alcohol, or a commercial product) and burn the alcohol off."},
+        {"t": "Heat evenly with a bushy flame", "d": "Use a soft, bushy flame and keep it moving over the whole piece. Thin edges heat first, so bias the flame toward the thickest area."},
+        {"t": "Watch for the colour", "d": "Sterling: heat until a dull cherry red just appears (about 600–650 °C) and hold it there for a few seconds. Fine silver can be taken to the same dull red; it does not form firescale."},
+        {"t": "Cool and quench", "d": "Sterling: let it lose its red colour (go to black heat, roughly 15–30 seconds) and then quench in water. Quenching too hot can crack sterling. Fine silver can be quenched at any point after the glow."},
+        {"t": "Pickle", "d": "Place in warm pickle to remove flux and surface oxide, then rinse. The metal is now soft and ready to form."}
+      ],
+      "specs": [
+        ["Sterling anneal", "600–650 °C (dull red)"],
+        ["Fine silver anneal", "≈ 600 °C"],
+        ["Sterling melting range", "802–893 °C"],
+        ["Fine silver melts", "961.8 °C"],
+        ["Quench sterling at", "Black heat, no visible glow"],
+        ["Re-anneal when", "Metal springs back or work stops moving it"]
+      ],
+      "pitfalls": [
+        "Overheating to a bright orange causes grain growth: the surface turns orange-peel textured and the metal becomes brittle.",
+        "Quenching sterling at red heat can cause stress cracks, especially in thick or work-hardened pieces.",
+        "Annealing in bright light leads to melted edges and fine wire.",
+        "Firescale (copper oxide below the surface) appears as purple-grey clouds after polishing on sterling heated repeatedly without protection."
+      ],
+      "tips": [
+        "A permanent marker line burns off at roughly annealing temperature, a useful indicator in daylight.",
+        "Coil long wire into a tight bundle before annealing so it heats evenly and the ends do not melt.",
+        "Bend the metal by hand afterwards: it should feel noticeably dead and soft. If it springs, anneal again.",
+        "Fine silver work-hardens more slowly than sterling and is often used for bezels and filigree for that reason."
+      ],
+      "safety": [
+        "Work on a fireproof surface with a clear area and no flammables.",
+        "Never quench into pickle directly; it spatters acid. Quench in water first.",
+        "Ventilate when burning off flux, firescale preventer or marker."
+      ],
+      "eras": ["bronze-age", "georgian", "arts-crafts"],
+      "related": ["silver-soldering", "pickling", "forging-silver"]
+    },
+    {
+      "id": "pickling",
+      "discipline": "silver",
+      "title": "Pickling and cleaning after heat",
+      "level": 1,
+      "time": "3–10 min",
+      "summary": "Pickle is a warm, mild acid that dissolves flux glass and copper oxides after soldering or annealing. Clean metal solders better, finishes faster and shows you what you are doing.",
+      "tools": ["Small slow cooker or pickle pot", "Copper-free tweezers (brass, plastic or bamboo)", "Rinse bowl", "Baking soda for neutralising"],
+      "materials": ["Sodium bisulfate (pH down / Sparex type)", "or citric acid", "Distilled or tap water"],
+      "steps": [
+        {"t": "Mix the pickle", "d": "Dissolve sodium bisulfate at roughly 1 tablespoon per cup of warm water (around 60–70 g/L), or citric acid at a similar ratio. Always add the powder to the water."},
+        {"t": "Keep it warm, not boiling", "d": "Warm pickle (about 50–60 °C) works in minutes; cold pickle works too but can take much longer."},
+        {"t": "Quench first", "d": "Quench the hot piece in water, then place it in pickle. Putting red-hot metal straight in pickle spatters acid."},
+        {"t": "Use non-ferrous tongs", "d": "Steel tweezers or binding wire in the pickle cause copper to plate out onto your silver as a pink film."},
+        {"t": "Rinse and neutralise", "d": "Rinse in water, then dip in a baking soda solution if the piece has crevices or hollow forms that trap acid."}
+      ],
+      "specs": [
+        ["Pickle ratio", "≈ 60–70 g per litre"],
+        ["Working temp", "50–60 °C"],
+        ["Time", "1–10 min"],
+        ["Replace when", "Deep blue and slow to work"]
+      ],
+      "pitfalls": [
+        "Iron in the pickle (binding wire, steel tweezers) plates copper onto silver.",
+        "Hollow beads and lockets trap pickle, which later leaks out and corrodes. Drill a vent hole and neutralise.",
+        "Pearls, organic gems and many porous stones are damaged by pickle; set them after all heat work."
+      ],
+      "tips": [
+        "The pink copper film can be used deliberately: some smiths copper-plate silver this way before patinating.",
+        "Depletion gilding (the Mesoamerican mise-en-couleur) is just repeated heating and pickling to leach copper from the surface of a gold alloy."
+      ],
+      "safety": [
+        "Wear eye protection. Pickle is mild but still acidic.",
+        "Dispose of spent pickle by neutralising with baking soda and following local rules on copper-bearing waste."
+      ],
+      "eras": ["pre-columbian"],
+      "related": ["annealing", "silver-soldering", "depletion-gilding"]
+    },
+    {
+      "id": "piercing-saw",
+      "discipline": "silver",
+      "title": "Sawing and piercing",
+      "level": 1,
+      "time": "20–60 min",
+      "summary": "The jeweller's saw is the primary cutting tool of the bench. Piercing means cutting interior shapes by drilling a hole, threading the blade through and sawing out the window. Good sawing saves hours of filing.",
+      "tools": ["Jeweller's saw frame (adjustable)", "Saw blades (8/0 to 4)", "Bench pin with V-slot", "Pin vice or flex-shaft drill", "Centre punch", "Beeswax or saw lubricant", "Dividers and scribe"],
+      "materials": ["Sheet silver 0.5–1.5 mm", "Paper template and glue stick"],
+      "steps": [
+        {"t": "Pick the blade", "d": "Choose a blade where 2–3 teeth sit in the thickness of the metal. As a rule: 0.5 mm sheet uses 4/0, 0.8 mm uses 2/0, 1.0 mm uses 1/0, 1.3 mm uses 1, 1.6 mm uses 2."},
+        {"t": "Tension the blade", "d": "Teeth point down toward the handle and outward. Clamp the top, press the frame against the bench pin to shorten it slightly, clamp the bottom and release. The blade should ping with a high note."},
+        {"t": "Transfer the design", "d": "Glue a paper template on, or scribe lines. Centre punch each interior window and drill a hole slightly larger than the blade."},
+        {"t": "Thread and re-tension", "d": "Release one end of the blade, thread it through the drill hole, re-clamp and re-tension."},
+        {"t": "Saw upright and relaxed", "d": "Keep the frame vertical and use the full length of the blade with light, even strokes. Let the blade do the cutting; forward pressure snaps blades."},
+        {"t": "Turn corners on the spot", "d": "At a sharp corner, keep sawing up and down in place while slowly rotating the frame until the blade faces the new direction."},
+        {"t": "Cut on the waste side", "d": "Saw just outside the line so a light file pass brings you exactly to it."}
+      ],
+      "specs": [
+        ["Teeth in metal", "2–3"],
+        ["0.5 mm sheet", "4/0 blade"],
+        ["1.0 mm sheet", "1/0 blade"],
+        ["1.6 mm sheet", "2 blade"],
+        ["Drill for 2/0", "≈ 0.6–0.8 mm"],
+        ["Lubricant", "Beeswax / cut lube"]
+      ],
+      "pitfalls": [
+        "Twisting the frame or pushing sideways breaks blades and cuts at an angle.",
+        "Too fine a blade for thick sheet clogs and binds; too coarse a blade for thin sheet catches and snags.",
+        "Loose blades wander and leave a wavy cut."
+      ],
+      "tips": [
+        "Lubricate the blade every few minutes. It cuts faster and lasts far longer.",
+        "Sit so the bench pin is at roughly armpit height. Most sawing problems are posture problems.",
+        "Stack thin sheets with double-sided tape to cut several identical parts at once."
+      ],
+      "safety": ["Wear eye protection; snapped blades can fly.", "Keep fingers out of the line of the blade's path in the V-slot."],
+      "eras": ["art-nouveau", "arts-crafts"],
+      "related": ["ring-shank", "filing-finishing"]
+    },
+    {
+      "id": "silver-soldering",
+      "discipline": "silver",
+      "title": "Soldering silver: hard, medium, easy",
+      "level": 2,
+      "time": "15–45 min",
+      "summary": "Silver solder is a silver alloy with a lower melting point than the metal it joins. It flows by capillary action into a tight, clean joint. Using a sequence of solders from hard to easy lets you add several joins to one piece without undoing earlier ones.",
+      "tools": ["Torch (air/propane or oxy-propane)", "Soldering block / honeycomb / charcoal", "Third hand with fibre-grip tweezers", "Solder pick (titanium)", "Flux brush", "Snips or saw for solder", "Binding wire (iron, remove before pickling)"],
+      "materials": ["Hard solder (≈ 75% Ag)", "Medium solder (≈ 70% Ag)", "Easy solder (≈ 65% Ag)", "Paste or liquid flux (borax-based)"],
+      "steps": [
+        {"t": "Make a perfect fit", "d": "Solder will not fill gaps. Hold the joint to the light: you should see no light through it. File or saw through the seam until it closes flush."},
+        {"t": "Clean the joint", "d": "Sand or pickle away oxides and grease. Do not touch the joint with oily fingers after cleaning."},
+        {"t": "Flux the joint and solder", "d": "Apply flux to the joint and a short way around it. Cut small paillons (snippets of solder, about 1 × 1 mm) and flux them too."},
+        {"t": "Place solder", "d": "Place paillons straddling the seam, or pick-solder: melt a ball of solder onto your pick and touch it to the joint once the metal is hot."},
+        {"t": "Heat the whole piece, not the solder", "d": "Dry the flux gently so it does not bubble the solder off. Then heat the entire piece. Larger parts need more heat; solder flows toward the hottest point."},
+        {"t": "Watch it flow", "d": "At flow temperature the solder flashes bright and runs along the seam. Remove the flame immediately, or draw the solder along the line with the flame."},
+        {"t": "Quench, pickle, inspect", "d": "Quench, pickle, rinse and check the seam from both sides. A good joint is invisible, with a fine line of solder all the way through."},
+        {"t": "Step down for later joins", "d": "Use hard solder for the first joins (e.g. ring shank), medium for the next (e.g. bezel to back plate) and easy for the last (e.g. jump ring or bail)."}
+      ],
+      "specs": [
+        ["Hard solder flow", "≈ 745–780 °C"],
+        ["Medium solder flow", "≈ 720–750 °C"],
+        ["Easy solder flow", "≈ 700–725 °C"],
+        ["Extra-easy flow", "≈ 670–700 °C"],
+        ["Sterling solidus", "≈ 802 °C"],
+        ["Ideal joint gap", "≈ 0.025–0.05 mm"]
+      ],
+      "pitfalls": [
+        "Heating the solder instead of the piece: the solder balls up and sits on the surface.",
+        "Dirty or poorly fitted joints: solder refuses to flow or leaves pits.",
+        "Too much solder: lumps that need hours of filing and leave a visible line.",
+        "Overheating sterling near its melting range causes surface melt and firescale."
+      ],
+      "tips": [
+        "Use far less solder than you think: one or two small paillons for a ring shank.",
+        "Lay solder on the inside of a ring so cleanup stays off the visible face.",
+        "Easy solder is more yellow and tarnishes faster; save it for small final joins.",
+        "Heat sinks such as wet paper towel or a pair of locking tweezers protect earlier joins."
+      ],
+      "safety": [
+        "Use only cadmium-free solder. Old solders containing cadmium release toxic fumes.",
+        "Ventilate flux fumes, especially with fluoride-containing fluxes.",
+        "Remove iron binding wire before pickling."
+      ],
+      "eras": ["etruscan", "georgian", "arts-crafts"],
+      "related": ["annealing", "pickling", "ring-shank", "bezel-setting"]
+    },
+    {
+      "id": "ring-shank",
+      "discipline": "silver",
+      "title": "Making a band ring to size",
+      "level": 1,
+      "time": "1–2 h",
+      "summary": "A plain band is the first real piece most smiths make, and it practises measuring, sawing, forming, soldering and finishing. The key skill is calculating the blank length from the inner diameter and metal thickness.",
+      "tools": ["Ring mandrel (steel, stepped)", "Rawhide or nylon mallet", "Half-round ring bending pliers", "Saw frame and 2/0 blades", "Needle and hand files", "Torch, block, flux, hard solder", "Ring sizer set"],
+      "materials": ["Sterling strip, e.g. 4 × 1.5 mm", "Hard silver solder"],
+      "steps": [
+        {"t": "Measure the finger", "d": "Use a ring sizer that matches the band width; wide bands need a half size larger. Convert the size to the inner diameter (ID) using the ring size table."},
+        {"t": "Calculate the blank", "d": "Blank length = (ID + metal thickness) × π. For a US 7 (ID 17.3 mm) in 1.5 mm stock: (17.3 + 1.5) × 3.1416 ≈ 59.1 mm. Add about 0.5 mm for the saw cut and filing."},
+        {"t": "Cut and square the ends", "d": "Saw to length and file both ends perfectly square to the long edges."},
+        {"t": "Anneal and form", "d": "Anneal, then bend into a U with ring pliers and bring the ends together so they meet with spring tension pressing them closed."},
+        {"t": "Fit the joint", "d": "Push the ends slightly past each other and back so they snap flush. Saw through the joint once if it shows light."},
+        {"t": "Solder with hard solder", "d": "Flux, place a paillon on the inside of the seam, heat the whole ring evenly and draw the solder through."},
+        {"t": "True round on the mandrel", "d": "After pickling, tap the ring round on the mandrel with a rawhide mallet. Flip the ring often because the mandrel is tapered."},
+        {"t": "Size and finish", "d": "Check size on the mandrel. Stretch slightly by hammering on the mandrel if small. File the seam flush, then sand and polish."}
+      ],
+      "specs": [
+        ["Blank length", "(ID + thickness) × π"],
+        ["US 7 ID", "17.3 mm"],
+        ["UK O ID", "≈ 17.6 mm"],
+        ["Typical band", "2–6 mm × 1.2–2 mm"],
+        ["Wide band (>6 mm)", "Size up ½"],
+        ["Comfort fit", "Dome the inside 0.3–0.5 mm"]
+      ],
+      "pitfalls": [
+        "Using the outer diameter or forgetting the thickness makes the ring too small.",
+        "Not flipping on the tapered mandrel leaves the ring conical.",
+        "A gap in the seam fills with solder and shows as a pale line or a pit."
+      ],
+      "tips": [
+        "Stamp your maker's mark and metal grade (e.g. 925) before soldering, while the strip is flat.",
+        "Leave the ring slightly small and stretch it to size; it is much easier than shrinking.",
+        "Use the Forge tab's ring designer to calculate blank length and metal weight for any size and profile."
+      ],
+      "safety": ["Keep fingers clear of the mandrel when hammering.", "See soldering safety."],
+      "eras": ["roman", "victorian"],
+      "related": ["silver-soldering", "annealing", "piercing-saw", "bezel-setting"]
+    },
+    {
+      "id": "forging-silver",
+      "discipline": "silver",
+      "title": "Forging wire and bar",
+      "level": 2,
+      "time": "30–90 min",
+      "summary": "Forging moves metal with a hammer to thin, spread, taper and thicken it. Unlike bending, forging changes the cross-section, so a round wire can become a flared, tapered or twisted form with real weight and life.",
+      "tools": ["Polished steel bench block or anvil", "Forging (cross-peen) hammer", "Planishing hammer", "Rawhide mallet", "Torch for annealing", "Files and emery"],
+      "materials": ["Sterling round wire 2–4 mm", "or square bar"],
+      "steps": [
+        {"t": "Polish your tools", "d": "Every mark on the hammer and block transfers to the work. Polish faces to a mirror before forging pieces that will be bright finished."},
+        {"t": "Spread with the peen", "d": "Strike with the cross-peen perpendicular to the direction you want the metal to spread. The peen pushes metal sideways from the line of the blow."},
+        {"t": "Taper with angled blows", "d": "To draw a taper, hold the wire at a slight angle on the block and rotate it 90° between blows, working square, then octagon, then round."},
+        {"t": "Anneal often", "d": "Forging work-hardens quickly. Anneal as soon as the metal stops moving or starts to feel springy, roughly every few minutes of hammering."},
+        {"t": "Watch the edges", "d": "Small cracks at edges mean the metal is too hard. Anneal immediately and file the crack out before continuing."},
+        {"t": "Planish smooth", "d": "Finish with light, overlapping blows of a polished planishing hammer to remove peen marks and refine the surface."}
+      ],
+      "specs": [
+        ["Anneal every", "Few minutes of forging"],
+        ["Block finish", "Mirror polished"],
+        ["Hammer weight", "100–450 g for jewellery"],
+        ["Taper sequence", "Square → octagon → round"]
+      ],
+      "pitfalls": [
+        "Hammering hard metal: edge cracks and splits.",
+        "Hitting with the edge of the hammer face leaves crescent marks that are hard to remove.",
+        "Forging thin sections on an unpolished block textures them permanently."
+      ],
+      "tips": [
+        "Forged and hammer-textured cuffs, hooks and torcs are an excellent way to practise hammer control.",
+        "Wrapping masking tape on a hammer face lets you test a blow without marring precious metal."
+      ],
+      "safety": ["Wear eye protection.", "Use hearing protection for long sessions on steel."],
+      "eras": ["celtic", "viking", "bronze-age"],
+      "related": ["annealing", "raising", "wire-drawing"]
+    },
+    {
+      "id": "wire-drawing",
+      "discipline": "silver",
+      "title": "Drawing and making your own wire",
+      "level": 2,
+      "time": "30–90 min",
+      "summary": "Drawing pulls wire through a series of shrinking holes in a draw plate, reducing its diameter and changing its shape. It lets you make any gauge from scrap, harden wire for ear wires, and produce shaped profiles like half-round and square.",
+      "tools": ["Draw plate (round, square, half-round)", "Draw tongs", "Bench vice or draw bench", "Torch for annealing", "File or rolling mill for tapering the tip"],
+      "materials": ["Sterling or fine silver wire / ingot", "Beeswax or draw lube"],
+      "steps": [
+        {"t": "Taper the tip", "d": "File or forge the first 15–20 mm of wire into a gradual point so it passes through the hole and can be gripped from the other side."},
+        {"t": "Lubricate", "d": "Run the wire through beeswax or apply lubricant. Dry drawing tears the surface."},
+        {"t": "Enter from the back", "d": "Draw plates are tapered: wire enters from the back (the side with the larger countersink) and exits from the stamped number side."},
+        {"t": "Pull straight and steady", "d": "Grip with draw tongs and pull in one smooth motion, in line with the hole. Do not let the wire bend sharply at the plate."},
+        {"t": "Step through holes", "d": "Pull through each successive smaller hole. Anneal after every 3–4 holes, or whenever the wire becomes springy."},
+        {"t": "Finish hard or soft", "d": "Stop annealing on the last few passes if you want springy, work-hardened wire for ear wires, clasps or prongs."}
+      ],
+      "specs": [
+        ["Anneal every", "3–4 holes"],
+        ["Enter from", "Back of plate"],
+        ["Reduction per pass", "≈ 0.05–0.1 mm"],
+        ["Hard ear wires", "Draw last 3 holes without anneal"]
+      ],
+      "pitfalls": [
+        "Skipping holes snaps the wire or scores it.",
+        "Pulling at an angle wears the hole oval and produces bent wire.",
+        "Drawing too long without annealing causes the wire to break at the plate."
+      ],
+      "tips": [
+        "Ingots cast from scrap can be rolled square in a rolling mill and then drawn round: the classic way to recycle bench scrap.",
+        "Draw fine silver to 0.3–0.4 mm for filigree and twist two strands for a rope effect."
+      ],
+      "safety": ["Secure the plate firmly; a slipping plate can strike your hands.", "Keep the wire path clear of people behind you."],
+      "eras": ["viking", "etruscan", "byzantine"],
+      "related": ["annealing", "forging-silver", "filigree-basics", "loop-in-loop"]
+    },
+    {
+      "id": "raising",
+      "discipline": "silver",
+      "title": "Raising a vessel",
+      "level": 4,
+      "time": "10–40 h",
+      "summary": "Raising turns a flat disc into a seamless bowl, beaker or cup by hammering it in concentric courses over a steel stake. The metal is compressed and moved upward, row by row, with an anneal between every course. It is the defining skill of the traditional silversmith.",
+      "tools": ["Raising hammers (cross-peen)", "Raising stakes (T-stake, side stakes)", "Sinking block (hardwood with dish)", "Planishing hammers and polished stakes", "Large torch / annealing hearth", "Dividers and height gauge"],
+      "materials": ["Sterling or Britannia silver disc 0.9–1.2 mm", "or copper for practice"],
+      "steps": [
+        {"t": "Size the disc", "d": "A rough guide: disc diameter ≈ height of vessel + widest diameter of the finished form. Practise in copper first."},
+        {"t": "Mark the courses", "d": "Scribe concentric circles about 6–10 mm apart. These guide each course of blows."},
+        {"t": "Sink the base", "d": "Use a sinking block and doming hammer to sink a shallow dish, working in rings from the edge toward the centre."},
+        {"t": "Raise course by course", "d": "Hold the disc at an angle on the stake, with the metal touching the stake just below where you strike. Strike just above the contact point so the metal is pushed down onto the stake. Rotate after every blow and work upward to the rim."},
+        {"t": "Anneal after each course", "d": "One full round of blows is one course. Anneal, pickle and dry before the next."},
+        {"t": "Caulk the rim", "d": "Every few courses, hammer the rim edge-on to thicken it and prevent cracks."},
+        {"t": "Planish", "d": "When the form is reached, planish over a polished stake that matches the curve, with light overlapping blows, to harden and refine the surface."}
+      ],
+      "specs": [
+        ["Disc Ø (rough)", "Height + max Ø"],
+        ["Course spacing", "6–10 mm"],
+        ["Anneal", "Every course"],
+        ["Practice metal", "Copper 1.0 mm"],
+        ["Britannia silver", "95.84% Ag"]
+      ],
+      "pitfalls": [
+        "Pleats or folds form if you try to move too much metal per course.",
+        "Hitting where the metal already touches the stake thins it instead of compressing it.",
+        "Skipping caulking allows rim cracks that run down the body."
+      ],
+      "tips": [
+        "Britannia silver is softer than sterling and favoured by many raisers.",
+        "Mark your hammer blows with consistent rhythm; raising is about steady repetition."
+      ],
+      "safety": ["Use hearing protection.", "Support heavy stakes in a stable stake holder."],
+      "eras": ["georgian", "arts-crafts"],
+      "related": ["annealing", "forging-silver", "repousse"]
+    }
+  ]
+}

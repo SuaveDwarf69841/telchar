@@ -1,0 +1,135 @@
+package com.telchar.codex.ui.screens
+
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Search
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.layout.Arrangement
+import com.telchar.codex.ui.LocalCodex
+import com.telchar.codex.ui.LocalProgress
+import com.telchar.codex.ui.Nav
+import com.telchar.codex.ui.components.Header
+import com.telchar.codex.ui.components.HexBadge
+import com.telchar.codex.ui.components.Plate
+import com.telchar.codex.ui.components.ScreenBox
+import com.telchar.codex.ui.components.Tag
+import com.telchar.codex.ui.components.levelName
+import com.telchar.codex.ui.theme.Forge
+
+@Composable
+fun CodexScreen(nav: Nav) {
+    val codex = LocalCodex.current
+    val mastered by LocalProgress.current.mastered
+    ScreenBox {
+        LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
+            item {
+                Header("The Codex", "${codex.techniques.size} techniques · ${codex.disciplines.size} disciplines") {
+                    IconButton(onClick = nav::search) { Icon(Icons.Outlined.Search, "Search", tint = Forge.Mithril) }
+                }
+            }
+            items(codex.disciplines) { d ->
+                val color = Color(d.accent)
+                val list = codex.techniquesFor(d.id)
+                val done = list.count { it.id in mastered }
+                Plate(
+                    Modifier.padding(horizontal = 16.dp, vertical = 6.dp),
+                    accent = color,
+                    onClick = { nav.discipline(d.id) },
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        HexBadge(d.glyph, color, 52.dp)
+                        Spacer(Modifier.width(14.dp))
+                        Column(Modifier.weight(1f)) {
+                            Text(d.name, style = MaterialTheme.typography.titleLarge, color = Forge.Text)
+                            Text(d.tagline, style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
+                        }
+                    }
+                    Spacer(Modifier.height(12.dp))
+                    LinearProgressIndicator(
+                        progress = { if (list.isEmpty()) 0f else done / list.size.toFloat() },
+                        modifier = Modifier.fillMaxWidth().height(3.dp),
+                        color = color,
+                        trackColor = Forge.Line,
+                        drawStopIndicator = {},
+                    )
+                    Spacer(Modifier.height(6.dp))
+                    Text("$done of ${list.size} mastered", style = MaterialTheme.typography.labelSmall, color = Forge.Faint)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun DisciplineScreen(nav: Nav, id: String) {
+    val codex = LocalCodex.current
+    val d = codex.discipline(id) ?: return
+    val color = Color(d.accent)
+    val all = codex.techniquesFor(id)
+    var levelFilter by remember { mutableIntStateOf(0) }
+    val shown = if (levelFilter == 0) all else all.filter { it.level == levelFilter }
+    ScreenBox {
+        LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
+            item { Header(d.name, d.tagline, accent = color, onBack = { nav.back() }) }
+            item {
+                Text(
+                    d.blurb,
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = Forge.Text.copy(alpha = 0.85f),
+                    modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp),
+                )
+            }
+            item {
+                LazyRow(
+                    contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    item { Tag(if (levelFilter == 0) "● All" else "All", if (levelFilter == 0) color else Forge.Muted) { levelFilter = 0 } }
+                    (1..5).filter { lv -> all.any { it.level == lv } }.forEach { lv ->
+                        item {
+                            Tag(
+                                (if (levelFilter == lv) "● " else "") + levelName(lv),
+                                if (levelFilter == lv) color else Forge.Muted,
+                            ) { levelFilter = lv }
+                        }
+                    }
+                }
+            }
+            items(shown, key = { it.id }) { t ->
+                TechniqueRow(t, nav, Modifier.padding(horizontal = 16.dp, vertical = 6.dp))
+            }
+            if (shown.isEmpty()) {
+                item {
+                    Text(
+                        "More techniques for this path are being forged.",
+                        color = Forge.Muted,
+                        modifier = Modifier.padding(20.dp),
+                    )
+                }
+            }
+        }
+    }
+}

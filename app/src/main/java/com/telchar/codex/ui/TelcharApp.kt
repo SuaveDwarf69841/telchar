@@ -1,0 +1,121 @@
+package com.telchar.codex.ui
+
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.AutoStories
+import androidx.compose.material.icons.outlined.Architecture
+import androidx.compose.material.icons.outlined.Hexagon
+import androidx.compose.material.icons.outlined.HistoryEdu
+import androidx.compose.material.icons.outlined.TableChart
+import androidx.compose.material3.Icon
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.staticCompositionLocalOf
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
+import androidx.navigation.NavGraph.Companion.findStartDestination
+import androidx.navigation.NavHostController
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import com.telchar.codex.data.Codex
+import com.telchar.codex.data.CodexRepository
+import com.telchar.codex.data.ProgressStore
+import com.telchar.codex.ui.forge.ForgeScreen
+import com.telchar.codex.ui.screens.AgesScreen
+import com.telchar.codex.ui.screens.CodexScreen
+import com.telchar.codex.ui.screens.DisciplineScreen
+import com.telchar.codex.ui.screens.EraScreen
+import com.telchar.codex.ui.screens.HallScreen
+import com.telchar.codex.ui.screens.SearchScreen
+import com.telchar.codex.ui.screens.TableScreen
+import com.telchar.codex.ui.screens.TablesScreen
+import com.telchar.codex.ui.screens.TechniqueScreen
+import com.telchar.codex.ui.theme.Forge
+
+val LocalCodex = staticCompositionLocalOf<Codex> { error("Codex not loaded") }
+val LocalProgress = staticCompositionLocalOf<ProgressStore> { error("Progress not loaded") }
+
+private data class Tab(val route: String, val label: String, val icon: ImageVector)
+
+private val tabs = listOf(
+    Tab("hall", "Hall", Icons.Outlined.Hexagon),
+    Tab("codex", "Codex", Icons.Outlined.AutoStories),
+    Tab("ages", "Ages", Icons.Outlined.HistoryEdu),
+    Tab("forge", "Forge", Icons.Outlined.Architecture),
+    Tab("tables", "Tables", Icons.Outlined.TableChart),
+)
+
+/** Navigation actions shared by every screen. */
+class Nav(private val c: NavHostController) {
+    fun back() = c.popBackStack()
+    fun discipline(id: String) = c.navigate("discipline/$id")
+    fun technique(id: String) = c.navigate("technique/$id")
+    fun era(id: String) = c.navigate("era/$id")
+    fun table(id: String) = c.navigate("table/$id")
+    fun search() = c.navigate("search")
+    fun tab(route: String) = c.navigate(route) {
+        popUpTo(c.graph.findStartDestination().id) { saveState = true }
+        launchSingleTop = true
+        restoreState = true
+    }
+}
+
+@Composable
+fun TelcharApp() {
+    val context = LocalContext.current
+    val codex = remember { CodexRepository.load(context.applicationContext) }
+    val progress = remember { ProgressStore(context.applicationContext) }
+    val controller = rememberNavController()
+    val nav = remember(controller) { Nav(controller) }
+    val backStack by controller.currentBackStackEntryAsState()
+    val current = backStack?.destination?.route
+
+    CompositionLocalProvider(LocalCodex provides codex, LocalProgress provides progress) {
+        Scaffold(
+            containerColor = Forge.Void,
+            bottomBar = {
+                NavigationBar(containerColor = Forge.Deep, tonalElevation = androidx.compose.ui.unit.Dp(0f)) {
+                    tabs.forEach { tab ->
+                        NavigationBarItem(
+                            selected = current == tab.route,
+                            onClick = { nav.tab(tab.route) },
+                            icon = { Icon(tab.icon, contentDescription = tab.label) },
+                            label = { Text(tab.label) },
+                            colors = NavigationBarItemDefaults.colors(
+                                selectedIconColor = Forge.Void,
+                                selectedTextColor = Forge.Mithril,
+                                indicatorColor = Forge.Mithril,
+                                unselectedIconColor = Forge.Muted,
+                                unselectedTextColor = Forge.Muted,
+                            ),
+                        )
+                    }
+                }
+            },
+        ) { padding ->
+            NavHost(controller, startDestination = "hall", modifier = Modifier.padding(padding)) {
+                composable("hall") { HallScreen(nav) }
+                composable("codex") { CodexScreen(nav) }
+                composable("ages") { AgesScreen(nav) }
+                composable("forge") { ForgeScreen() }
+                composable("tables") { TablesScreen(nav) }
+                composable("search") { SearchScreen(nav) }
+                composable("discipline/{id}") { DisciplineScreen(nav, it.arguments?.getString("id").orEmpty()) }
+                composable("technique/{id}") { TechniqueScreen(nav, it.arguments?.getString("id").orEmpty()) }
+                composable("era/{id}") { EraScreen(nav, it.arguments?.getString("id").orEmpty()) }
+                composable("table/{id}") { TableScreen(nav, it.arguments?.getString("id").orEmpty()) }
+            }
+        }
+    }
+}
+
