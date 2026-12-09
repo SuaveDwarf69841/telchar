@@ -178,6 +178,10 @@ class StudioState(context: Context) {
     var dragAxis by mutableStateOf(-1)
     var snapMove by mutableStateOf(false)
     var whiteShot by mutableStateOf(true)
+    var sculptAt by mutableStateOf<DoubleArray?>(null)
+    var sculptBrush by mutableStateOf("pull")
+    var sculptR by mutableStateOf(2.0)
+    var sculptK by mutableStateOf(1.0)
     var lesson by mutableStateOf(context.getSharedPreferences("telchar_studio", Context.MODE_PRIVATE).let { p ->
         val l = p.getInt("pendingLesson", -1); if (l >= 0) p.edit().remove("pendingLesson").apply(); l })
     var step by mutableStateOf(0)
@@ -366,7 +370,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
             item {
                 Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        listOf("orbit" to "⟲ Orbit", "move" to "✥ Move", "rotate" to "↻ Rotate", "scale" to "⤢ Scale", "gem" to "◆ Place gems", "measure" to "⟷ Measure").forEach { (k, l) ->
+                        listOf("orbit" to "⟲ Orbit", "move" to "✥ Move", "rotate" to "↻ Rotate", "scale" to "⤢ Scale", "gem" to "◆ Place gems", "sculpt" to "✋ Sculpt", "measure" to "⟷ Measure").forEach { (k, l) ->
                             Chip(l, st.mode == k) { st.mode = k }
                         }
                     }
@@ -382,6 +386,21 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         meshes, overlay, labels, st.cam, st.wire,
                         onCam = { st.cam = it },
                         onDragStart = { x, y, b ->
+                            st.sculptAt = null
+                            if (st.mode == "sculpt") {
+                                val o = st.scene.selected
+                                if (o != null && !o.locked) {
+                                    val r = b.ray(x, y); val one = st.scene.copy(objs = listOf(o))
+                                    val hit = Studio.pick(r[0], r[1], r[2], r[3], r[4], r[5], one, worlds)
+                                    if (hit != null) {
+                                        st.sculptAt = doubleArrayOf(hit.p[0], hit.p[1], hit.p[2], hit.n[0], hit.n[1], hit.n[2])
+                                        if (o.kind != "mesh" || o.x != 0.0 || o.y != 0.0 || o.z != 0.0 || o.rx != 0.0 || o.ry != 0.0 || o.rz != 0.0 || o.sx != 1.0 || o.sy != 1.0 || o.sz != 1.0) {
+                                            val w = worlds[o.id] ?: Studio.world(o)
+                                            st.edit(SObj(o.id, o.name, "mesh", baked = Baked(w), mat = o.mat, gem = o.gem, layer = o.layer, metal = o.metal), false)
+                                        }
+                                    }
+                                }
+                            }
                             // grabbing a gizmo arrow locks that axis for this drag, like Blender and Rhino
                             st.dragAxis = -1
                             val o = st.scene.selected
@@ -405,6 +424,13 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         },
                         onDrag = { dx, dy, b ->
                             val o = st.scene.selected
+                            val at = st.sculptAt
+                            if (st.mode == "sculpt" && at != null && o != null && o.kind == "mesh" && o.baked != null) {
+                                val amt = if (st.sculptBrush == "smooth") 0.35 * st.sculptK else -dy * b.perPx * 0.6 * st.sculptK * (if (st.sculptBrush == "push") -1 else 1)
+                                val n = Studio.sculpt(o.baked.t, at, doubleArrayOf(at[3], at[4], at[5]), st.sculptR, amt, st.sculptBrush)
+                                st.edit(o.copy(baked = Baked(n)))
+                                return@StudioViewport true
+                            }
                             if (o == null || o.locked || st.mode == "orbit" || st.mode == "gem") false
                             else {
                                 val n = dragEdit(o, st.mode, if (st.axis >= 0) st.axis else st.dragAxis, dx, dy, b); val s0 = st.scene
@@ -489,6 +515,23 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         if (st.measure.isNotEmpty()) Chip("Clear measure", false, small = true) { st.measure = emptyList() }
                     }
                     if (st.sectionOn) { val b = stats.bounds; SliderRow("Cut plane", st.sectionAt, b[st.sectionAxis] - 0.5, b[st.sectionAxis + 3] + 0.5, 0.05) { st.sectionAt = it } }
+                }
+            }
+
+            if (st.mode == "sculpt") item {
+                Controls {
+                    Choices(listOf("pull", "push", "smooth"), st.sculptBrush, labels = listOf("▲ Pull", "▼ Push", "≈ Smooth")) { st.sculptBrush = it }
+                    SliderRow("Brush radius", st.sculptR, 0.3, 10.0, 0.1) { st.sculptR = it }
+                    SliderRow("Strength", st.sculptK, 0.1, 3.0, 0.05, "×") { st.sculptK = it }
+                    val tris = sel?.let { (worlds[it.id]?.size ?: 0) / 9 } ?: 0
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Chip("Add detail ×4", false, enabled = sel != null && tris in 1..60000) {
+                            val o = st.scene.selected ?: return@Chip; val w = worlds[o.id] ?: return@Chip
+                            st.edit(SObj(o.id, o.name, "mesh", baked = Baked(Studio.refine(w)), mat = o.mat, gem = o.gem, layer = o.layer, metal = o.metal), false)
+                        }
+                        Text("${"%,d".format(tris)} triangles", color = Forge.Muted, style = MaterialTheme.typography.labelSmall, fontFamily = Mono)
+                    }
+                    Text("Sculpting turns the part into a mesh. Brushes need points to move: add detail until the triangles are smaller than the brush. Like modelling in wax with a warm tool, then cleaning up with a file.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
                 }
             }
 
@@ -849,6 +892,7 @@ private fun modeHint(mode: String, sel: SObj?): String = when (mode) {
     "orbit" -> "DRAG ORBIT · PINCH ZOOM · 2-FINGER PAN · TAP SELECT"
     "gem" -> "TAP A METAL SURFACE TO SET A STONE"
     "measure" -> "TAP TWO POINTS TO MEASURE"
+    "sculpt" -> if (sel == null) "SELECT A PART, THEN DRAG ON IT TO SCULPT" else "DRAG UP OR DOWN ON ${sel.name.uppercase()} TO SCULPT"
     else -> if (sel == null) "TAP AN OBJECT TO SELECT IT" else if (sel.locked) "${sel.name.uppercase()} IS LOCKED" else "DRAG TO ${mode.uppercase()} ${sel.name.uppercase()}"
 }
 

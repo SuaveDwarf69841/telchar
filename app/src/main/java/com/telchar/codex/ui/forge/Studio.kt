@@ -919,6 +919,36 @@ object Studio {
         return out.toDoubleArray()
     }
 
+    /**
+     * Sculpt brush on a world-space soup: every point within radius of the centre moves along the brush normal with a
+     * smooth falloff. The move depends only on position, so welded seams stay closed. "smooth" relaxes instead.
+     */
+    fun sculpt(t: DoubleArray, c: DoubleArray, n: DoubleArray, radius: Double, amount: Double, brush: String): DoubleArray {
+        val r2 = radius * radius
+        if (brush == "smooth") {
+            val ix = Indexed.of(t); val p = ix.p; val out = p.copyOf()
+            val nb = Array(ix.nv) { HashSet<Int>() }
+            for (i in ix.f.indices step 3) for (k in 0 until 3) { val a = ix.f[i + k]; val b = ix.f[i + (k + 1) % 3]; if (a != b) { nb[a] += b; nb[b] += a } }
+            for (i in 0 until ix.nv) {
+                val dx = p[i * 3] - c[0]; val dy = p[i * 3 + 1] - c[1]; val dz = p[i * 3 + 2] - c[2]; val d2 = dx * dx + dy * dy + dz * dz
+                if (d2 >= r2 || nb[i].isEmpty()) continue
+                val w = (1 - d2 / r2).let { it * it } * amount.coerceIn(0.0, 1.0)
+                for (k in 0 until 3) { var sm = 0.0; for (j in nb[i]) sm += p[j * 3 + k]; out[i * 3 + k] = p[i * 3 + k] + w * (sm / nb[i].size - p[i * 3 + k]) }
+            }
+            return ix.soup(out)
+        }
+        val o = t.copyOf(); var i = 0
+        while (i < o.size) {
+            val dx = o[i] - c[0]; val dy = o[i + 1] - c[1]; val dz = o[i + 2] - c[2]; val d2 = dx * dx + dy * dy + dz * dz
+            if (d2 < r2) { val w = (1 - d2 / r2).let { it * it } * amount; o[i] += n[0] * w; o[i + 1] += n[1] * w; o[i + 2] += n[2] * w }
+            i += 3
+        }
+        return o
+    }
+
+    /** Splits every triangle into four without moving anything: more points to sculpt and texture. */
+    fun refine(t: DoubleArray): DoubleArray = Indexed.of(t).split()
+
     /** Reads binary or ASCII STL into a triangle soup (millimetres assumed). */
     fun parseStl(bytes: ByteArray): DoubleArray {
         if (bytes.size >= 84) {
@@ -1206,6 +1236,18 @@ class Indexed(val p: DoubleArray, val f: IntArray) {
             }
             np.size / 3 - 1
         }
+        val nf = IntArray(f.size * 4); var o = 0
+        for (i in f.indices step 3) {
+            val a = f[i]; val b = f[i + 1]; val c = f[i + 2]; val ab = mid(a, b); val bc = mid(b, c); val ca = mid(c, a)
+            for (x in intArrayOf(a, ab, ca, ab, b, bc, ca, bc, c, ab, bc, ca)) nf[o++] = x
+        }
+        return Indexed(np.toDoubleArray(), nf).soup()
+    }
+
+    fun split(): DoubleArray {
+        val mids = HashMap<Long, Int>(); val np = ArrayList<Double>(p.size * 4); p.forEach { np += it }
+        fun key(a: Int, b: Int) = if (a < b) (a.toLong() shl 32) or b.toLong() else (b.toLong() shl 32) or a.toLong()
+        fun mid(a: Int, b: Int) = mids.getOrPut(key(a, b)) { for (d in 0 until 3) np += 0.5 * (p[a * 3 + d] + p[b * 3 + d]); np.size / 3 - 1 }
         val nf = IntArray(f.size * 4); var o = 0
         for (i in f.indices step 3) {
             val a = f[i]; val b = f[i + 1]; val c = f[i + 2]; val ab = mid(a, b); val bc = mid(b, c); val ca = mid(c, a)
