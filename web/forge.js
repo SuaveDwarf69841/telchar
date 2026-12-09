@@ -18,7 +18,9 @@ const SETTINGS = ['bezel', '4-prong', '6-prong', 'flush', 'channel'];
 const P_SHAPES = ['circle', 'oval', 'teardrop', 'shield', 'hexagon', 'marquise', 'cushion'];
 const UK = ['A','A½','B','B½','C','C½','D','D½','E','E½','F','F½','G','G½','H','H½','I','I½','J','J½','K','K½','L','L½','M','M½','N','N½','O','O½','P','P½','Q','Q½','R','R½','S','S½','T','T½','U','U½','V','V½','W','W½','X','X½','Y','Y½','Z','Z½'];
 
-const DEF = { mode: 'ring', us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
+const CUTS3 = ['round', 'oval', 'princess', 'emerald', 'cushion', 'pear', 'marquise', 'heart', 'cabochon', 'none'];
+const HEADS = [['prong4', '4 prong'], ['prong6', '6 prong'], ['basket', 'Basket'], ['bezel', 'Bezel'], ['none', 'None']];
+const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
   pShape: 'teardrop', pW: 18, pH: 26, pT: 1.2, bail: 'tube', border: 'twisted', price: 0, stonePrice: 0, labour: 0 };
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('telchar.' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('telchar.' + k, JSON.stringify(v)); } catch {} } };
 let S = Object.assign({}, DEF, store.get('forge', {}));
@@ -213,6 +215,11 @@ const slider = (key, label, min, max, step, unit = 'mm') => `<label>${''}<span>$
 const select = (key, label, arr) => `<label><span>${label}</span><select data-k="${key}">${arr.map((a, i) => `<option value="${i}" ${+S[key] === i ? 'selected' : ''}>${esc(a[0])}</option>`).join('')}</select></label>`;
 const num = (key, label) => `<label><span>${label}</span><input class="field" style="width:100%;margin:0" type="number" min="0" step="any" inputmode="decimal" data-k="${key}" value="${S[key] || ''}" placeholder="0"></label>`;
 
+function spec3() {
+  const R = build3();
+  return [`TELCHAR FORGE · 3D ring spec`, `Metal: ${R.m[0]}`, `US ${S.us} · ID ${f2(R.id)} mm`, `Metal volume ${f1(R.metalVol)} mm³ · weight ${f2(R.grams)} g`,
+    ...R.bom.map(b => ' - ' + b), ...(R.notes.length ? ['Checks:', ...R.notes.map(n => ' - ' + n)] : []), ...(R.cost ? [`Quote estimate: ${R.cost.toFixed(2)}`] : [])].join('\n');
+}
 function specText(R) {
   return [`TELCHAR FORGE · ${S.mode === 'ring' ? 'Ring' : 'Pendant'} spec`, `Metal: ${R.m[0]}`, ...R.dims.map(([k, v]) => `${k}: ${v}`),
     `Est. metal weight: ${f2(R.grams)} g (volume ${f1(R.vol)} mm³)`, `Wax model ≈ ${f2(R.waxG)} g`,
@@ -221,14 +228,98 @@ function specText(R) {
     ...(R.cost ? [`Quote estimate: ${R.cost.toFixed(2)}`] : [])].join('\n');
 }
 
+// ---------- 3D ring (Forge 2.0) ----------
+const G3 = () => window.TelcharGeo, R3 = () => window.TelcharRender;
+let cam3 = null, scene3 = null;
+function build3() {
+  const D = { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0 };
+  const r = G3().buildRing(D), m = METALS[S.metal], st = STONES[S.stone];
+  const metalVol = r.meshes.reduce((a, x) => a + Math.abs(G3().volume(x.t)), 0);
+  const gemVol = r.gems.reduce((a, x) => a + Math.abs(G3().volume(x.t)), 0);
+  scene3 = [...r.meshes.map(x => ({ ...x, color: m[2] })), ...r.gems.map(x => ({ ...x, color: st[3] }))];
+  const tris = scene3.reduce((a, x) => a + x.t.length / 9, 0);
+  const id = G3().ringId(S.us), notes = [], bom = [];
+  const gd = S.cut3 !== 'none' && S.head !== 'none' ? G3().gemDims(S.cut3, S.stoneMm) : null;
+  const ct = gemVol / 1000 * st[1] * 5 * 1.1;
+  const pd = S.prongD || (gd ? Math.min(1.4, Math.max(0.7, gd.W * 0.13)) : 0);
+  if (S.tBot < 1.2) notes.push('Shank under 1.2 mm thick at the base will bend out of round; 1.4 mm or more is safer.');
+  if (Math.min(S.wTop, S.wBot) < 1.6) notes.push('Bands under 1.6 mm wide are fragile and hard to size.');
+  if (gd && S.head.startsWith('prong') && pd < 0.8) notes.push(`Prongs of ${f1(pd)} mm are thin for a ring; 0.9 mm or more holds better and survives re-tipping.`);
+  if (gd && st[2] < 7) notes.push(`${st[0]} (Mohs ${st[2]}) is soft for a daily ring: a bezel protects it best.`);
+  if (gd && S.head !== 'bezel' && S.setH > gd.pav + 3.5) notes.push('A tall head snags on clothing; lower the setting height or add a basket rail.');
+  if (gd && ['Opal', 'Emerald', 'Tanzanite'].includes(st[0])) notes.push(`${st[0]}: set after all soldering and never pickle or ultrasonic it.`);
+  bom.push(`Shank: ${m[0]} ${S.profile}, ${f1(S.wTop)}→${f1(S.wBot)} mm wide, ${f1(S.tTop)}→${f1(S.tBot)} mm thick, US ${S.us}`);
+  if (gd) {
+    bom.push(`Stone: ${st[0]} ${S.cut3} ${f1(gd.L)}${gd.L !== gd.W ? ' × ' + f1(gd.W) : ''} mm, ≈ ${f2(ct)} ct`);
+    if (S.head.startsWith('prong') || S.head === 'basket') bom.push(`${S.head === 'prong4' ? 4 : 6} prongs Ø ${f1(pd)} mm${S.head === 'basket' ? ' with 2 gallery rails' : ''}; seat bur ${f2(gd.W * 0.95)} mm`);
+    if (S.head === 'bezel') bom.push(`Bezel wall 0.5 mm around ${f1(gd.L)} × ${f1(gd.W)} mm seat`);
+  }
+  bom.push(`Wax / resin model ≈ ${f2(metalVol / 1000)} g · cast ≈ ${f2(metalVol / 1000 * m[1] * 1.4)} g metal with sprue`);
+  const grams = metalVol / 1000 * m[1];
+  const cost = S.price > 0 || S.stonePrice > 0 || S.labour > 0 ? grams * 1.08 * S.price + (gd ? S.stonePrice : 0) + S.labour : 0;
+  return { m, st, id, metalVol, gemVol, ct, tris, notes, bom, grams, cost, gd };
+}
+function draw3() {
+  const cv = document.getElementById('cv3'); if (!cv || !scene3) return;
+  const dpr = window.devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
+  if (cv.width !== w * dpr) { cv.width = w * dpr; cv.height = h * dpr; }
+  const ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const id = G3().ringId(S.us);
+  R3().render(ctx, w, h, scene3, cam3, { wire: S.wire, floorY: -id / 2 - S.tBot - 0.5 });
+}
+function view3() {
+  const R = build3();
+  if (!cam3) cam3 = R3().camera();
+  const allW = METALS.map(m => [m[0], R.metalVol / 1000 * m[1]]);
+  return `<div class="hdr" style="--accent:var(--ember)"><span style="width:12px"></span><div class="t"><div class="eb">Jewellery CAD · 3D</div><h2>The Forge</h2></div></div>
+  <div class="pad" style="margin-bottom:8px">${seg('mode', ['ring3d', 'ring', 'pendant'], ['◉ 3D ring', '◯ Ring plan', '◇ Pendant'])}</div>
+  <div class="cad" style="aspect-ratio:1/1;max-height:420px"><canvas id="cv3" style="width:100%;height:100%;display:block;cursor:grab" aria-label="3D ring model: drag to rotate, pinch or scroll to zoom"></canvas>
+    <div style="position:absolute;left:8px;top:8px" class="lab">${R.tris.toLocaleString()} tris · drag to orbit</div>
+    <div style="position:absolute;left:8px;right:8px;bottom:8px;display:flex;gap:6px;flex-wrap:wrap" class="seg">
+      ${Object.keys(R3().presets).map(k => `<button data-view="${k}">${k}</button>`).join('')}<button data-k="wire" data-v="${!S.wire}" class="${S.wire ? 'on' : ''}">wire</button></div></div>
+  <div class="readout" style="margin-top:8px">
+    <div class="spec"><div class="lab">Metal weight</div><b style="font-size:20px">${f2(R.grams)} g</b></div>
+    <div class="spec"><div class="lab">${R.gd ? 'Centre stone' : 'Metal volume'}</div><b style="font-size:20px">${R.gd ? '≈ ' + f2(R.ct) + ' ct' : f1(R.metalVol) + ' mm³'}</b></div>
+    <div class="spec"><div class="lab">Inner Ø · US ${S.us}</div><b>${f2(R.id)} mm</b></div>
+    <div class="spec"><div class="lab">UK / EU</div><b>${UK[Math.round((R.id * Math.PI - 37.8) / 0.625)] ?? '?'} / ${Math.round(R.id * Math.PI)}</b></div>
+    <div class="spec"><div class="lab">Metal volume</div><b>${f1(R.metalVol)} mm³</b></div>
+    <div class="spec"><div class="lab">Head height</div><b>${R.gd ? f1(S.head === 'bezel' ? R.gd.pav + 0.3 + R.gd.crown : Math.max(R.gd.pav + 0.4, S.setH) + R.gd.crown) + ' mm' : '—'}</b></div>
+    ${R.cost ? `<div class="spec" style="grid-column:1/-1"><div class="lab">Quote estimate</div><b style="font-size:20px">${R.cost.toFixed(2)}</b></div>` : ''}
+  </div>
+  ${R.notes.length ? `<div style="margin-top:12px"><div class="plate" style="--accent:var(--ember)"><div class="eb" style="--accent:var(--ember)">Manufacturability checks</div><ul class="pts" style="--c:var(--ember)">${R.notes.map(n => `<li data-m="!">${esc(n)}</li>`).join('')}</ul></div></div>` : `<div style="margin-top:12px"><div class="plate" style="--accent:var(--mith)"><div class="eb">Manufacturability checks</div><p class="small" style="margin:6px 0 0">All checks pass: walls, prongs and stone choice look workable.</p></div></div>`}
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Shank</div></div>
+  <div class="ctl">${select('metal', 'Metal', METALS)}${slider('us', 'US size', 3, 13, 0.25, '')}
+    <label><span>Profile</span>${seg('profile', Object.keys(G3().PROFILES))}</label>
+    ${slider('wTop', 'Width at top', 1.4, 8, 0.1)}${slider('wBot', 'Width at base', 1.4, 8, 0.1)}${slider('tTop', 'Thickness at top', 1.0, 3.5, 0.1)}${slider('tBot', 'Thickness at base', 1.0, 3.5, 0.1)}</div>
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Centre stone & head</div></div>
+  <div class="ctl"><label><span>Cut</span>${seg('cut3', CUTS3)}</label>
+    ${S.cut3 !== 'none' ? `${select('stone', 'Gem', STONES)}${slider('stoneMm', 'Stone length', 2, 14, 0.1)}
+    <label><span>Head</span>${seg('head', HEADS.map(h => h[0]), HEADS.map(h => h[1]))}</label>
+    ${S.head !== 'bezel' && S.head !== 'none' ? slider('setH', 'Setting height', 2, 8, 0.1) + slider('prongD', 'Prong Ø (0 = auto)', 0, 1.8, 0.05) : ''}` : ''}</div>
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Weight in every metal</div></div>
+  <div class="tbl"><table><thead><tr><th>Metal</th><th>Weight</th></tr></thead><tbody>${allW.map(([n, g]) => `<tr><td>${esc(n)}</td><td>${f2(g)} g</td></tr>`).join('')}</tbody></table></div>
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Bill of materials</div></div>
+  <div class="plate" style="--accent:var(--silver)"><ul class="pts" style="--c:var(--silver);margin:0">${R.bom.map(b => `<li data-m="▸">${esc(b)}</li>`).join('')}</ul></div>
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Quote</div></div>
+  <div class="ctl" style="grid-template-columns:repeat(3,minmax(0,1fr))">${num('price', 'Metal /g')}${num('stonePrice', 'Stone')}${num('labour', 'Labour')}</div>
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Export & designs</div></div>
+  <div class="pad row" style="gap:8px;flex-wrap:wrap"><button class="tag" style="--c:var(--mith)" data-act="stl">Copy STL (metal)</button><button class="tag" style="--c:var(--ember)" data-act="save">Save design</button><button class="tag" style="--c:var(--mith)" data-act="copy">Copy spec sheet</button><button class="tag" style="--c:var(--muted)" data-act="reset">Reset</button><span id="fmsg" class="lab" role="status"></span></div>
+  <p class="pad lab" style="margin-top:8px;text-transform:none">The Android app saves a binary STL file you can send straight to a 3D printer or casting service. The browser preview copies ASCII STL to the clipboard.</p>
+  ${savedList()}`;
+}
+function savedList() {
+  return saved.length ? saved.map((d, i) => `<div class="plate" style="--accent:var(--ember)"><div class="row"><button class="grow" data-load="${i}" style="background:none;border:0;text-align:left;cursor:pointer;padding:0;min-height:44px"><h3>${esc(d.name)}</h3><div class="lab">${esc(d.when)}</div></button><button class="icon" data-del="${i}" aria-label="Delete design" style="color:var(--muted)">✕</button></div></div>`).join('') : '<p class="empty" style="padding-top:8px">Saved designs appear here.</p>';
+}
+
 function view() {
+  if (S.mode === 'ring3d') return view3();
   const R = compute();
   const ringCtl = `${slider('us', 'US size', 3, 13, 0.25, '')}${slider('width', 'Band width', 1.5, 12, 0.1)}${slider('thick', 'Thickness', 0.8, 3, 0.1)}
     <label><span>Profile</span>${seg('profile', Object.keys(PROFILES))}</label>`;
   const pendCtl = `<label><span>Shape</span>${seg('pShape', P_SHAPES)}</label>${slider('pW', 'Width', 8, 40, 0.5)}${slider('pH', 'Height', 8, 50, 0.5)}${slider('pT', 'Sheet', 0.5, 2.5, 0.1)}
     <label><span>Bail</span>${seg('bail', ['tube', 'loop', 'none'])}</label><label><span>Border</span>${seg('border', ['none', 'twisted', 'beaded'])}</label>`;
   return `<div class="hdr" style="--accent:var(--ember)"><span style="width:12px"></span><div class="t"><div class="eb">Jewellery CAD</div><h2>The Forge</h2></div></div>
-  <div class="pad" style="margin-bottom:8px">${seg('mode', ['ring', 'pendant'], ['◯ Ring', '◇ Pendant'])}</div>
+  <div class="pad" style="margin-bottom:8px">${seg('mode', ['ring3d', 'ring', 'pendant'], ['◉ 3D ring', '◯ Ring plan', '◇ Pendant'])}</div>
   <div class="cad" id="cad">${window.TelcharFig(draw(R))}</div>
   <div class="readout" style="margin-top:8px">
     <div class="spec"><div class="lab">Metal weight</div><b style="font-size:20px">${f2(R.grams)} g</b></div>
@@ -250,25 +341,30 @@ function view() {
   <div class="ctl" style="grid-template-columns:repeat(3,minmax(0,1fr))">${num('price', 'Metal /g')}${num('stonePrice', 'Per stone')}${num('labour', 'Labour')}</div>
   <div class="sec" style="--accent:var(--ember)"><div class="eb">Designs</div></div>
   <div class="pad row" style="gap:8px;flex-wrap:wrap"><button class="tag" style="--c:var(--ember)" data-act="save">Save design</button><button class="tag" style="--c:var(--mith)" data-act="copy">Copy spec sheet</button><button class="tag" style="--c:var(--muted)" data-act="reset">Reset</button><span id="fmsg" class="lab" role="status"></span></div>
-  ${saved.length ? saved.map((d, i) => `<div class="plate" style="--accent:var(--ember)"><div class="row"><button class="grow" data-load="${i}" style="background:none;border:0;text-align:left;cursor:pointer;padding:0;min-height:44px"><h3>${esc(d.name)}</h3><div class="lab">${esc(d.when)}</div></button><button class="icon" data-del="${i}" aria-label="Delete design" style="color:var(--muted)">✕</button></div></div>`).join('') : '<p class="empty" style="padding-top:8px">Saved designs appear here.</p>'}`;
+  ${savedList()}`;
 }
 
 let root = null;
 function rerender(keepFocus) {
   if (!root) return;
   const top = root.scrollTop; const active = document.activeElement?.dataset?.k;
-  root.innerHTML = view(); root.scrollTop = top;
+  root.innerHTML = view(); root.scrollTop = top; afterRender();
   if (keepFocus && active) root.querySelector(`input[data-k="${active}"]`)?.focus();
 }
 const commit = () => store.set('forge', S);
+function afterRender() {
+  const cv = document.getElementById('cv3');
+  if (cv && S.mode === 'ring3d') { R3().attach(cv, cam3, draw3); draw3(); }
+}
 function designName() {
+  if (S.mode === 'ring3d') return `US ${S.us} ${S.profile} ${S.head} ring · ${METALS[S.metal][0]}${S.cut3 !== 'none' ? ' · ' + STONES[S.stone][0] + ' ' + S.cut3 : ''}`;
   const m = METALS[S.metal][0];
   if (S.mode === 'ring') return `US ${S.us} ${S.profile} ring · ${m}${S.shape !== 'none' ? ' · ' + STONES[S.stone][0] : ''}`;
   return `${S.pShape} pendant ${S.pW}×${S.pH} · ${m}${S.shape !== 'none' ? ' · ' + STONES[S.stone][0] : ''}`;
 }
 window.TelcharForge = () => view();
 window.TelcharForgeMount = el => {
-  root = el;
+  root = el; afterRender();
   if (el.dataset.forgeBound) return; el.dataset.forgeBound = '1';
   el.addEventListener('input', e => {
     if (location.hash !== '#forge') return;
@@ -276,7 +372,7 @@ window.TelcharForgeMount = el => {
     if (e.target.type === 'range') {
       S[k] = +e.target.value; commit();
       const lab = document.getElementById('v-' + k); if (lab) lab.textContent = S[k] + (['us', 'count'].includes(k) ? '' : ' mm');
-      const R = compute(); document.getElementById('cad').innerHTML = window.TelcharFig(draw(R));
+      if (S.mode === 'ring3d') { build3(); draw3(); } else { const R = compute(); document.getElementById('cad').innerHTML = window.TelcharFig(draw(R)); }
       clearTimeout(window.__ft); window.__ft = setTimeout(() => rerender(true), 250);
     } else if (e.target.type === 'number') { S[k] = Math.max(0, +e.target.value || 0); commit(); clearTimeout(window.__ft); window.__ft = setTimeout(() => rerender(true), 400); }
   });
@@ -285,10 +381,12 @@ window.TelcharForgeMount = el => {
     if (location.hash !== '#forge') return;
     const b = e.target.closest('button'); if (!b) return;
     const msg = t => { const m = document.getElementById('fmsg'); if (m) m.textContent = t; };
+    if (b.dataset.view) { const p = R3().presets[b.dataset.view]; cam3.yaw = p[0]; cam3.pitch = p[1]; draw3(); return; }
     if (b.dataset.k) { const v = b.dataset.v; S[b.dataset.k] = isNaN(+v) ? v : +v; if (b.dataset.k === 'mode' && S.mode === 'pendant' && S.setting === 'channel') S.setting = 'bezel'; commit(); rerender(); return; }
     if (b.dataset.act === 'save') { saved.unshift({ name: designName(), when: new Date().toLocaleString(), s: { ...S } }); saved = saved.slice(0, 30); store.set('forgeSaved', saved); rerender(); msg('Saved'); }
     if (b.dataset.act === 'reset') { S = { ...DEF }; commit(); rerender(); }
-    if (b.dataset.act === 'copy') { const t = specText(compute()); navigator.clipboard?.writeText(t).then(() => msg('Copied'), () => msg('Copy blocked')); }
+    if (b.dataset.act === 'stl') { build3(); const t = G3().stlAscii(scene3.filter(x => x.kind === 'metal'), 'telchar_ring'); navigator.clipboard?.writeText(t).then(() => msg(`STL copied (${(t.length / 1024 | 0)} KB)`), () => msg('Copy blocked')); }
+    if (b.dataset.act === 'copy') { const t = S.mode === 'ring3d' ? spec3() : specText(compute()); navigator.clipboard?.writeText(t).then(() => msg('Copied'), () => msg('Copy blocked')); }
     if (b.dataset.load) { S = { ...DEF, ...saved[+b.dataset.load].s }; commit(); rerender(); }
     if (b.dataset.del) { saved.splice(+b.dataset.del, 1); store.set('forgeSaved', saved); rerender(); }
   });

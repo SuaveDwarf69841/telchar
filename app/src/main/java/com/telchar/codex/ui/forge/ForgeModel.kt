@@ -42,10 +42,10 @@ val SHAPES = linkedMapOf(
 val PROFILES = linkedMapOf("flat" to 1.0, "D-shape" to 0.785, "comfort" to 0.82, "knife" to 0.62)
 val SETTINGS = listOf("bezel", "4-prong", "6-prong", "flush", "channel")
 val PENDANT_SHAPES = listOf("circle", "oval", "teardrop", "shield", "hexagon", "marquise", "cushion")
-private val UK = listOf("A","A½","B","B½","C","C½","D","D½","E","E½","F","F½","G","G½","H","H½","I","I½","J","J½","K","K½","L","L½","M","M½","N","N½","O","O½","P","P½","Q","Q½","R","R½","S","S½","T","T½","U","U½","V","V½","W","W½","X","X½","Y","Y½","Z","Z½")
+internal val UK = listOf("A","A½","B","B½","C","C½","D","D½","E","E½","F","F½","G","G½","H","H½","I","I½","J","J½","K","K½","L","L½","M","M½","N","N½","O","O½","P","P½","Q","Q½","R","R½","S","S½","T","T½","U","U½","V","V½","W","W½","X","X½","Y","Y½","Z","Z½")
 
 data class Design(
-    val mode: String = "ring",
+    val mode: String = "ring3d",
     val us: Double = 7.0,
     val width: Double = 4.0,
     val thick: Double = 1.6,
@@ -65,16 +65,27 @@ data class Design(
     val price: Double = 0.0,
     val stonePrice: Double = 0.0,
     val labour: Double = 0.0,
+    val wTop: Double = 2.4,
+    val wBot: Double = 2.0,
+    val tTop: Double = 1.7,
+    val tBot: Double = 1.5,
+    val head: String = "prong6",
+    val setH: Double = 4.2,
+    val prongD: Double = 0.0,
+    val cut3: String = "round",
 ) {
     fun toJson(): JSONObject = JSONObject()
         .put("mode", mode).put("us", us).put("width", width).put("thick", thick).put("profile", profile)
         .put("metal", metal).put("shape", shape).put("stoneMm", stoneMm).put("stone", stone).put("setting", setting)
         .put("count", count).put("pShape", pShape).put("pW", pW).put("pH", pH).put("pT", pT).put("bail", bail)
         .put("border", border).put("price", price).put("stonePrice", stonePrice).put("labour", labour)
+        .put("wTop", wTop).put("wBot", wBot).put("tTop", tTop).put("tBot", tBot).put("head", head).put("setH", setH)
+        .put("prongD", prongD).put("cut3", cut3)
 
     fun name(): String {
         val m = METALS[metal].name
         val g = if (shape != "none") " · ${GEMS[stone].name}" else ""
+        if (mode == "ring3d") return "US ${fmt(us)} $profile $head ring · $m${if (cut3 != "none") " · ${GEMS[stone].name} $cut3" else ""}"
         return if (mode == "ring") "US ${fmt(us)} $profile ring · $m$g" else "$pShape pendant ${fmt(pW)}×${fmt(pH)} · $m$g"
     }
 
@@ -90,6 +101,9 @@ data class Design(
                 pW = o.optDouble("pW", d.pW), pH = o.optDouble("pH", d.pH), pT = o.optDouble("pT", d.pT), bail = o.optString("bail", d.bail),
                 border = o.optString("border", d.border), price = o.optDouble("price", 0.0), stonePrice = o.optDouble("stonePrice", 0.0),
                 labour = o.optDouble("labour", 0.0),
+                wTop = o.optDouble("wTop", d.wTop), wBot = o.optDouble("wBot", d.wBot), tTop = o.optDouble("tTop", d.tTop),
+                tBot = o.optDouble("tBot", d.tBot), head = o.optString("head", d.head), setH = o.optDouble("setH", d.setH),
+                prongD = o.optDouble("prongD", 0.0), cut3 = o.optString("cut3", d.cut3),
             )
         }
     }

@@ -13,7 +13,7 @@ cycle = sys.argv[1] if len(sys.argv) > 1 else "Development build"
 note = sys.argv[2] if len(sys.argv) > 2 else ""
 merged["build"] = {"cycle": cycle, "note": note}
 (out / "codex.json").write_text(json.dumps(merged, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-for name in ["index.html", "style.css", "app.js", "forge.js"]:
+for name in ["index.html", "style.css", "app.js", "forge.js", "geo3d.js", "render3d.js"]:
     if (src / name).exists():
         shutil.copy(src / name, out / name)
 print("built", out, (out / "codex.json").stat().st_size, "bytes")

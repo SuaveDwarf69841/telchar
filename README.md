@@ -11,7 +11,7 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 - **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and the CAD era, with hallmarks, materials, iconic pieces and linked techniques.
 - **Bench tables:** ring sizes and blank lengths, metals, solders, karat fineness, gemstones for setters, stone weight formulas, wire gauges, saw blades, enamel firing, patinas and burs.
 - **Bench calculators:** ring resizing, metal weight conversion (including wax to metal) and karat alloy mixing.
-- **The Forge:** parametric ring and pendant designer with stone cuts, gems and settings, a dimensioned drawing, metal and carat weight, blank length, bill of materials, smith's notes, quote estimate, saved designs and a shareable spec sheet.
+- **The Forge (3D jewellery CAD):** a rotatable, zoomable 3D ring builder with five shank profiles, tapered width and thickness, US sizes, nine gem cuts, 4-prong, 6-prong, basket and bezel heads, exact metal weight from the mesh in every metal, carat estimate, manufacturability checks and binary STL export for printing or casting. Also a 2D ring plan and pendant designer with dimensioned drawings, bill of materials, quote estimate, saved designs and a shareable spec sheet.
 - **Progress:** mark techniques to study, tick off steps at the bench, and track mastery.
 
 ## Install

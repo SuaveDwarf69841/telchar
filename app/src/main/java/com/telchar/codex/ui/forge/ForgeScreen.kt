@@ -2,6 +2,9 @@ package com.telchar.codex.ui.forge
 
 import android.content.Context
 import android.content.Intent
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -85,15 +88,29 @@ fun ForgeScreen() {
     val saved = remember { mutableStateListOf<SavedDesign>().apply { addAll(store.saved()) } }
     LaunchedEffect(d) { store.saveCurrent(d) }
     val r = remember(d) { d.compute() }
-    val fig = remember(d, r) { d.draw(r) }
+    val fig = remember(d, r) { if (d.mode == "ring3d") null else d.draw(r) }
+    val r3 = remember(d) { if (d.mode == "ring3d") d.compute3() else null }
+    val cam = remember { mutableStateOf(Cam()) }
+    val wire = remember { mutableStateOf(false) }
+    val stlLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("model/stl")) { uri ->
+        val res = r3 ?: return@rememberLauncherForActivityResult
+        if (uri != null) {
+            val ok = runCatching {
+                context.contentResolver.openOutputStream(uri)?.use { it.write(Geo3D.stlBinary(res.scene.filter { m -> m.kind == "metal" }, "ring")) }
+            }.isSuccess
+            Toast.makeText(context, if (ok) "STL saved" else "Could not save STL", Toast.LENGTH_SHORT).show()
+        }
+    }
 
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
             item { Header("The Forge", "Jewellery CAD", accent = Forge.Ember) }
             item {
-                Box16 { Choices(listOf("ring", "pendant"), d.mode, labels = listOf("◯ Ring", "◇ Pendant")) { d = d.copy(mode = it, setting = if (it == "pendant" && d.setting == "channel") "bezel" else d.setting) } }
+                Box16 { Choices(listOf("ring3d", "ring", "pendant"), d.mode, labels = listOf("◉ 3D ring", "◯ Ring plan", "◇ Pendant")) { d = d.copy(mode = it, setting = if (it == "pendant" && d.setting == "channel") "bezel" else d.setting) } }
             }
-            item { FigureView(fig, Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) }
+            if (r3 != null) forge3dItems(d, r3, cam, wire, onChange = { d = it }, onExportStl = { stlLauncher.launch("telchar-ring-us${fmt(d.us)}.stl") })
+            else {
+            item { FigureView(fig!!, Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) }
             item {
                 Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -177,6 +194,7 @@ fun ForgeScreen() {
                     MoneyField("Labour", d.labour, Modifier.weight(1f)) { d = d.copy(labour = it) }
                 }
             }
+            }
             item { Sec("Designs") }
             item {
                 Row(Modifier.padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -186,7 +204,7 @@ fun ForgeScreen() {
                         store.writeSaved(saved)
                     }
                     ActionChip("Share spec", Forge.Mithril) {
-                        val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, d.specText(r))
+                        val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, r3?.let { d.spec3(it) } ?: d.specText(r))
                         context.startActivity(Intent.createChooser(send, "Share spec sheet"))
                     }
                     ActionChip("Reset", Forge.Muted) { d = Design() }
@@ -213,27 +231,27 @@ fun ForgeScreen() {
 }
 
 @Composable
-private fun Box16(content: @Composable () -> Unit) {
+internal fun Box16(content: @Composable () -> Unit) {
     Column(Modifier.padding(horizontal = 16.dp)) { content() }
 }
 
 @Composable
-private fun Sec(title: String) {
+internal fun Sec(title: String) {
     Eyebrow(title, Forge.Ember, Modifier.padding(start = 20.dp, top = 24.dp, bottom = 10.dp))
 }
 
 @Composable
-private fun Controls(content: @Composable () -> Unit) {
+internal fun Controls(content: @Composable () -> Unit) {
     Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) { content() }
 }
 
 @Composable
-private fun Label(text: String) {
+internal fun Label(text: String) {
     Text(text.uppercase(), style = MaterialTheme.typography.labelMedium, color = Forge.Muted, modifier = Modifier.padding(top = 6.dp))
 }
 
 @Composable
-private fun Readout(label: String, value: String, modifier: Modifier = Modifier, big: Boolean = false) {
+internal fun Readout(label: String, value: String, modifier: Modifier = Modifier, big: Boolean = false) {
     Column(
         modifier
             .border(1.dp, Forge.Line, SmallPlate)
@@ -248,7 +266,7 @@ private fun Readout(label: String, value: String, modifier: Modifier = Modifier,
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun Choices(options: List<String>, selected: String, labels: List<String>? = null, onPick: (String) -> Unit) {
+internal fun Choices(options: List<String>, selected: String, labels: List<String>? = null, onPick: (String) -> Unit) {
     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         options.forEachIndexed { i, o ->
             val on = o == selected
@@ -267,7 +285,7 @@ private fun Choices(options: List<String>, selected: String, labels: List<String
 }
 
 @Composable
-private fun SliderRow(label: String, value: Double, min: Double, max: Double, step: Double, unit: String = "mm", onChange: (Double) -> Unit) {
+internal fun SliderRow(label: String, value: Double, min: Double, max: Double, step: Double, unit: String = "mm", onChange: (Double) -> Unit) {
     Column {
         Row(Modifier.fillMaxWidth().padding(top = 6.dp)) {
             Text(label.uppercase(), style = MaterialTheme.typography.labelMedium, color = Forge.Muted, modifier = Modifier.weight(1f))
@@ -283,7 +301,7 @@ private fun SliderRow(label: String, value: Double, min: Double, max: Double, st
 }
 
 @Composable
-private fun MoneyField(label: String, value: Double, modifier: Modifier, onChange: (Double) -> Unit) {
+internal fun MoneyField(label: String, value: Double, modifier: Modifier, onChange: (Double) -> Unit) {
     var text by remember { mutableStateOf(if (value > 0) fmt(value) else "") }
     OutlinedTextField(
         value = text,
@@ -300,7 +318,7 @@ private fun MoneyField(label: String, value: Double, modifier: Modifier, onChang
 }
 
 @Composable
-private fun ActionChip(text: String, color: Color, onClick: () -> Unit) {
+internal fun ActionChip(text: String, color: Color, onClick: () -> Unit) {
     Text(
         text,
         style = MaterialTheme.typography.labelLarge,
