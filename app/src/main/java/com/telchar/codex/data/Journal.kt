@@ -1,0 +1,131 @@
+package com.telchar.codex.data
+
+import android.content.Context
+import androidx.compose.runtime.State
+import androidx.compose.runtime.mutableStateOf
+import org.json.JSONArray
+import org.json.JSONObject
+import java.time.LocalDate
+
+/** A piece the smith made, logged at the bench. */
+data class Piece(
+    val id: Long,
+    val title: String,
+    val date: String,             // ISO date, e.g. 2026-12-10
+    val metal: String = "",
+    val grams: Double = 0.0,
+    val hours: Double = 0.0,
+    val techniques: List<String> = emptyList(),
+    val notes: String = "",
+)
+
+/**
+ * The bench journal: your own notes on each technique, a log of finished pieces, what you looked at
+ * recently and the days you practised. Kept on the phone, and exportable as one JSON file.
+ */
+class JournalStore(context: Context) {
+    private val prefs = context.getSharedPreferences("telchar_journal", Context.MODE_PRIVATE)
+
+    private val _notes = mutableStateOf(readNotes())
+    val notes: State<Map<String, String>> = _notes
+
+    private val _pieces = mutableStateOf(readPieces())
+    val pieces: State<List<Piece>> = _pieces
+
+    private val _recent = mutableStateOf(prefs.getString("recent", "")!!.split(',').filter { it.isNotBlank() })
+    val recent: State<List<String>> = _recent
+
+    private val _days = mutableStateOf(prefs.getStringSet("days", emptySet())!!.toSet())
+    /** ISO dates on which something was practised: a step ticked, a quiz played, a piece logged. */
+    val days: State<Set<String>> = _days
+
+    private val _best = mutableStateOf(prefs.getInt("quizBest", 0))
+    val quizBest: State<Int> = _best
+
+    fun note(techniqueId: String) = _notes.value[techniqueId].orEmpty()
+
+    fun setNote(techniqueId: String, text: String) {
+        _notes.value = if (text.isBlank()) _notes.value - techniqueId else _notes.value + (techniqueId to text)
+        prefs.edit().putString("notes", JSONObject(_notes.value).toString()).apply()
+    }
+
+    fun savePiece(p: Piece) {
+        val list = _pieces.value.filterNot { it.id == p.id } + p
+        _pieces.value = list.sortedByDescending { it.date }
+        writePieces(); practised()
+    }
+
+    fun deletePiece(id: Long) { _pieces.value = _pieces.value.filterNot { it.id == id }; writePieces() }
+
+    fun viewed(techniqueId: String) {
+        val r = (listOf(techniqueId) + _recent.value.filter { it != techniqueId }).take(8)
+        if (r == _recent.value) return
+        _recent.value = r; prefs.edit().putString("recent", r.joinToString(",")).apply()
+    }
+
+    fun practised(day: LocalDate = LocalDate.now()) {
+        val d = day.toString(); if (d in _days.value) return
+        _days.value = _days.value + d; prefs.edit().putStringSet("days", _days.value).apply()
+    }
+
+    fun quizScore(score: Int) {
+        practised()
+        if (score > _best.value) { _best.value = score; prefs.edit().putInt("quizBest", score).apply() }
+    }
+
+    /** Days in a row, ending today or yesterday, with some practice logged. */
+    fun streak(today: LocalDate = LocalDate.now()): Int = Streaks.count(_days.value, today)
+
+    // ---------- storage ----------
+    private fun readNotes(): Map<String, String> = runCatching {
+        val o = JSONObject(prefs.getString("notes", "{}")!!); o.keys().asSequence().associateWith { o.getString(it) }
+    }.getOrDefault(emptyMap())
+
+    private fun readPieces(): List<Piece> = runCatching { Backup.piecesFrom(JSONArray(prefs.getString("pieces", "[]")!!)) }.getOrDefault(emptyList())
+
+    private fun writePieces() { prefs.edit().putString("pieces", Backup.piecesTo(_pieces.value).toString()).apply() }
+
+    /** Everything in the journal and the progress store, as one file to keep or move to a new phone. */
+    fun export(progress: ProgressStore): String = JSONObject()
+        .put("app", "Telchar").put("version", 1).put("exported", LocalDate.now().toString())
+        .put("mastered", JSONArray(progress.mastered.value.sorted()))
+        .put("marked", JSONArray(progress.marked.value.sorted()))
+        .put("steps", JSONArray(progress.stepChecks.value.sorted()))
+        .put("notes", JSONObject(_notes.value))
+        .put("pieces", Backup.piecesTo(_pieces.value))
+        .put("days", JSONArray(_days.value.sorted()))
+        .put("quizBest", _best.value)
+        .toString(2)
+
+    /** Merges a backup into what is here: nothing already on the phone is lost. Returns what came in. */
+    fun import(json: String, progress: ProgressStore): String {
+        val o = JSONObject(json)
+        require(o.optString("app") == "Telchar") { "This isn't a Telchar backup." }
+        fun strings(k: String) = o.optJSONArray(k)?.let { a -> (0 until a.length()).map { a.getString(it) } } ?: emptyList()
+        val m = strings("mastered"); val mk = strings("marked"); val st = strings("steps")
+        progress.addAll(m, mk, st)
+        val n = o.optJSONObject("notes")
+        n?.keys()?.forEach { k -> if (note(k).isBlank()) setNote(k, n.getString(k)) }
+        val ps = o.optJSONArray("pieces")?.let { Backup.piecesFrom(it) } ?: emptyList()
+        val have = _pieces.value.map { it.id }.toSet()
+        ps.filter { it.id !in have }.forEach { savePiece(it) }
+        _days.value = _days.value + strings("days"); prefs.edit().putStringSet("days", _days.value).apply()
+        if (o.optInt("quizBest") > _best.value) { _best.value = o.optInt("quizBest"); prefs.edit().putInt("quizBest", _best.value).apply() }
+        return "${m.size} mastered, ${ps.size} pieces, ${n?.length() ?: 0} notes"
+    }
+}
+
+object Backup {
+    fun piecesTo(list: List<Piece>) = JSONArray(list.map { p ->
+        JSONObject().put("id", p.id).put("title", p.title).put("date", p.date).put("metal", p.metal).put("grams", p.grams)
+            .put("hours", p.hours).put("techniques", JSONArray(p.techniques)).put("notes", p.notes)
+    })
+
+    fun piecesFrom(a: JSONArray): List<Piece> = (0 until a.length()).map { i ->
+        val o = a.getJSONObject(i)
+        Piece(
+            o.getLong("id"), o.optString("title"), o.optString("date"), o.optString("metal"), o.optDouble("grams", 0.0),
+            o.optDouble("hours", 0.0), o.optJSONArray("techniques")?.let { t -> (0 until t.length()).map { t.getString(it) } } ?: emptyList(), o.optString("notes"),
+        )
+    }
+}

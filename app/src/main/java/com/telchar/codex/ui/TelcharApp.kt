@@ -32,6 +32,9 @@ import com.telchar.codex.data.CodexRepository
 import com.telchar.codex.data.ProgressStore
 import com.telchar.codex.ui.forge.ForgeScreen
 import com.telchar.codex.ui.screens.AgesScreen
+import com.telchar.codex.ui.screens.JournalScreen
+import com.telchar.codex.ui.screens.QuizScreen
+import com.telchar.codex.ui.screens.TimersScreen
 import com.telchar.codex.ui.screens.CodexScreen
 import com.telchar.codex.ui.screens.DisciplineScreen
 import com.telchar.codex.ui.screens.EraScreen
@@ -46,6 +49,7 @@ import com.telchar.codex.ui.theme.Forge
 
 val LocalCodex = staticCompositionLocalOf<Codex> { error("Codex not loaded") }
 val LocalProgress = staticCompositionLocalOf<ProgressStore> { error("Progress not loaded") }
+val LocalJournal = staticCompositionLocalOf<com.telchar.codex.data.JournalStore> { error("Journal not loaded") }
 
 private data class Tab(val route: String, val label: String, val icon: ImageVector)
 
@@ -67,6 +71,9 @@ class Nav(private val c: NavHostController) {
     fun search() = c.navigate("search")
     fun path(id: String) = c.navigate("path/$id")
     fun calc(id: String) = c.navigate("calc/$id")
+    fun journal(logFor: String? = null) = c.navigate(if (logFor != null) "journal?log=$logFor" else "journal")
+    fun quiz() = c.navigate("quiz")
+    fun timers() = c.navigate("timers")
     fun tab(route: String) = c.navigate(route) {
         popUpTo(c.graph.findStartDestination().id) { saveState = true }
         launchSingleTop = true
@@ -79,12 +86,13 @@ fun TelcharApp() {
     val context = LocalContext.current
     val codex = remember { CodexRepository.load(context.applicationContext) }
     val progress = remember { ProgressStore(context.applicationContext) }
+    val journal = remember { com.telchar.codex.data.JournalStore(context.applicationContext) }
     val controller = rememberNavController()
     val nav = remember(controller) { Nav(controller) }
     val backStack by controller.currentBackStackEntryAsState()
     val current = backStack?.destination?.route
 
-    CompositionLocalProvider(LocalCodex provides codex, LocalProgress provides progress) {
+    CompositionLocalProvider(LocalCodex provides codex, LocalProgress provides progress, LocalJournal provides journal) {
         Scaffold(
             containerColor = Forge.Void,
             bottomBar = {
@@ -120,6 +128,9 @@ fun TelcharApp() {
                 composable("table/{id}") { TableScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("path/{id}") { PathScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("calc/{id}") { CalcScreen(nav, it.arguments?.getString("id").orEmpty()) }
+                composable("journal?log={log}", arguments = listOf(androidx.navigation.navArgument("log") { nullable = true; defaultValue = null })) { JournalScreen(nav, it.arguments?.getString("log")) }
+                composable("quiz") { QuizScreen(nav) }
+                composable("timers") { TimersScreen(nav) }
             }
         }
         com.telchar.codex.ui.components.UpdatePrompt()

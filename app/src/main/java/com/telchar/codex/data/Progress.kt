@@ -37,5 +37,11 @@ class ProgressStore(context: Context) {
         prefs.edit().putStringSet("steps", _stepChecks.value).apply()
     }
 
+    /** Adds a backup's progress to what is already here. */
+    fun addAll(mastered: Collection<String>, marked: Collection<String>, steps: Collection<String>) {
+        _mastered.value = _mastered.value + mastered; _marked.value = _marked.value + marked; _stepChecks.value = _stepChecks.value + steps
+        prefs.edit().putStringSet("mastered", _mastered.value).putStringSet("marked", _marked.value).putStringSet("steps", _stepChecks.value).apply()
+    }
+
     private fun Set<String>.toggle(id: String) = if (id in this) this - id else this + id
 }

@@ -54,6 +54,10 @@ import java.time.LocalDate
 fun HallScreen(nav: Nav) {
     val codex = LocalCodex.current
     val progress = LocalProgress.current
+    val journal = com.telchar.codex.ui.LocalJournal.current
+    val recent by journal.recent
+    val days by journal.days
+    val pieces by journal.pieces
     val mastered by progress.mastered
     val marked by progress.marked
     val total = codex.techniques.size.coerceAtLeast(1)
@@ -114,6 +118,46 @@ fun HallScreen(nav: Nav) {
                         }
                     }
                 }
+            }
+            item {
+                Column(Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) {
+                    SectionTitle("The workshop", if (days.isNotEmpty()) "${journal.streak()} day streak · ${days.size} days at the bench" else "Practise, time and log your work", accent = Forge.Gold)
+                }
+                LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    item {
+                        Plate(Modifier.width(168.dp), accent = Forge.Mithril, onClick = { nav.quiz() }) {
+                            HexBadge("Q", Forge.Mithril)
+                            Spacer(Modifier.height(10.dp))
+                            Text("Bench Trials", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
+                            Text("Quiz on the figures", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        }
+                    }
+                    item {
+                        Plate(Modifier.width(168.dp), accent = Forge.Gold, onClick = { nav.journal() }) {
+                            HexBadge("J", Forge.Gold)
+                            Spacer(Modifier.height(10.dp))
+                            Text("Bench Journal", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
+                            Text(if (pieces.isEmpty()) "Log what you make" else "${pieces.size} pieces logged", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        }
+                    }
+                    item {
+                        Plate(Modifier.width(168.dp), accent = Forge.Ember, onClick = { nav.timers() }) {
+                            HexBadge("T", Forge.Ember)
+                            Spacer(Modifier.height(10.dp))
+                            Text("Bench Timers", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
+                            Text(com.telchar.codex.ui.screens.RunningTimers.list.size.let { if (it > 0) "$it running" else "Pickle, kiln, patina" }, style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        }
+                    }
+                }
+            }
+            val recentList = recent.mapNotNull { codex.technique(it) }.take(3)
+            if (recentList.isNotEmpty()) {
+                item {
+                    Column(Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) {
+                        SectionTitle("Pick up where you left off", "Recently read", accent = Forge.Silver)
+                    }
+                }
+                items(recentList, key = { "recent-" + it.id }) { t -> TechniqueRow(t, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
             }
             if (codex.paths.isNotEmpty()) {
                 item {

@@ -27,6 +27,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -62,6 +64,8 @@ fun TechniqueScreen(nav: Nav, id: String) {
     val marked by progress.marked
     val checks by progress.stepChecks
     val doneSteps = t.steps.indices.count { "${t.id}#$it" in checks }
+    val journal = com.telchar.codex.ui.LocalJournal.current
+    androidx.compose.runtime.LaunchedEffect(t.id) { journal.viewed(t.id) }
 
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
@@ -186,7 +190,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                             .padding(horizontal = 16.dp, vertical = 4.dp)
                             .border(1.dp, if (done) color.copy(alpha = 0.6f) else Forge.Line, PlateShape)
                             .background(if (done) color.copy(alpha = 0.06f) else Forge.Panel, PlateShape)
-                            .clickable { progress.toggleStep(t.id, i) }
+                            .clickable { progress.toggleStep(t.id, i); journal.practised() }
                             .padding(14.dp),
                     ) {
                         Box(
@@ -224,6 +228,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
             if (t.pitfalls.isNotEmpty()) item { Callout("Common failures", t.pitfalls, Forge.Ember, "✕") }
             if (t.tips.isNotEmpty()) item { Callout("Master's notes", t.tips, Forge.Gold, "✦") }
             if (t.safety.isNotEmpty()) item { Callout("Safety", t.safety, Forge.Rose, "!") }
+            item { BenchNotes(t.id, color) { nav.journal(t.id) } }
             val eras = t.eras.mapNotNull { codex.era(it) }
             if (eras.isNotEmpty()) {
                 item {
@@ -256,6 +261,27 @@ private fun Callout(title: String, items: List<String>, color: Color, mark: Stri
             Eyebrow(title, color = color)
             Spacer(Modifier.height(8.dp))
             items.forEach { Bullet(it, color, mark) }
+        }
+    }
+}
+
+/** The smith's own notes on a technique, saved as they type, and a shortcut to log a piece made with it. */
+@Composable
+private fun BenchNotes(id: String, color: Color, onLog: () -> Unit) {
+    val journal = com.telchar.codex.ui.LocalJournal.current
+    var text by androidx.compose.runtime.saveable.rememberSaveable(id) { androidx.compose.runtime.mutableStateOf(journal.note(id)) }
+    androidx.compose.runtime.LaunchedEffect(text) { kotlinx.coroutines.delay(400); if (text != journal.note(id)) journal.setNote(id, text) }
+    Section("Your bench notes", color)
+    Column(Modifier.padding(horizontal = 16.dp)) {
+        androidx.compose.material3.OutlinedTextField(
+            text, { text = it }, placeholder = { Text("What worked, your temperatures, the supplier, what to try next…", color = Forge.Faint) },
+            modifier = Modifier.fillMaxWidth().heightIn(min = 96.dp),
+            colors = androidx.compose.material3.OutlinedTextFieldDefaults.colors(focusedBorderColor = color, unfocusedBorderColor = Forge.Line, cursorColor = color, focusedTextColor = Forge.Text, unfocusedTextColor = Forge.Text),
+        )
+        Spacer(Modifier.height(10.dp))
+        Plate(accent = Forge.Gold, onClick = onLog) {
+            Text("Log a piece made with this ›", style = MaterialTheme.typography.titleSmall, color = Forge.Gold)
+            Text("Adds it to your bench journal with this technique ticked.", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
         }
     }
 }
