@@ -152,6 +152,7 @@ class StudioState(context: Context) {
     var keepCutter by mutableStateOf(false)
     var shrink by mutableStateOf(0.0)
     var measure by mutableStateOf<List<DoubleArray>>(emptyList())
+    var smooth by mutableStateOf(true)
     var sectionOn by mutableStateOf(false)
     var sectionAxis by mutableStateOf(0)
     var sectionAt by mutableStateOf(0.0)
@@ -175,8 +176,17 @@ class StudioState(context: Context) {
             val w = if (c != null && c.first == o) c.second else runCatching { Studio.world(o) }.getOrDefault(DoubleArray(0)).also { cache[o.id] = o to it }
             out[o.id] = w
         }
-        cache.keys.retainAll(out.keys)
+        cache.keys.retainAll(out.keys); ncache.keys.retainAll(out.keys)
         return out
+    }
+
+    private val ncache = HashMap<Long, Pair<DoubleArray, DoubleArray>>()
+
+    /** Smooth-shading normals for a world mesh, cached against the mesh array itself. */
+    fun normals(id: Long, w: DoubleArray): DoubleArray? {
+        if (w.size / 9 > 60000) return null
+        val c = ncache[id]; if (c != null && c.first === w) return c.second
+        return runCatching { Indexed.of(w).cornerNormals() }.getOrNull()?.also { ncache[id] = w to it }
     }
 }
 
@@ -218,9 +228,34 @@ fun StudioScreen(onMode: (String) -> Unit) {
         }
     }
 
+    val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) {
+            val t = runCatching { context.contentResolver.openInputStream(uri)?.use { Studio.parseStl(it.readBytes()) } }.getOrNull()
+            if (t == null || t.isEmpty()) Toast.makeText(context, "That file is not an STL Telchar can read", Toast.LENGTH_LONG).show()
+            else {
+                val name = uri.lastPathSegment?.substringAfterLast('/')?.substringBeforeLast('.')?.take(24) ?: "Imported"
+                st.change(st.scene.add(SObj(0, name, "mesh", baked = Baked(Studio.recentre(t)))))
+                Toast.makeText(context, "Imported ${"%,d".format(t.size / 9)} triangles", Toast.LENGTH_SHORT).show()
+            }
+        }
+    }
+    val snapLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("image/png")) { uri ->
+        if (uri != null) {
+            val ok = runCatching {
+                val bmp = android.graphics.Bitmap.createBitmap(1600, 1600, android.graphics.Bitmap.Config.ARGB_8888)
+                val s0 = st.scene; val w = st.worlds(s0)
+                val ms = s0.objs.filter { !it.hidden && it.mat != "cutter" }.mapNotNull { o -> w[o.id]?.let { t ->
+                    if (o.mat == "gem") Mesh("gem", o.name, t, argb(GEMS[o.gem].color)) else Mesh("metal", o.name, t, argb(METALS[s0.metal].color), vn = st.normals(o.id, t)) } }
+                Render3D.render(bmp, ms, st.cam, false, 0.0)
+                context.contentResolver.openOutputStream(uri)?.use { bmp.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
+            }.isSuccess
+            Toast.makeText(context, if (ok) "Snapshot saved" else "Could not save snapshot", Toast.LENGTH_SHORT).show()
+        }
+    }
+
     // ---- what the viewport shows ----
     val wallsOn = st.walls && st.wallFor == sc
-    val meshes = remember(sc, worlds, wallsOn, st.wallMap, st.sectionOn, st.sectionAxis, st.sectionAt) {
+    val meshes = remember(sc, worlds, wallsOn, st.wallMap, st.smooth, st.sectionOn, st.sectionAxis, st.sectionAt) {
         val out = ArrayList<Mesh>(); val metalCol = argb(metal.color)
         for (o in sc.objs) {
             if (o.hidden) continue
@@ -233,7 +268,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                 else -> {
                     val th = if (wallsOn) st.wallMap[o.id] else null
                     val base = if (selected) mix(metalCol, 0xFFFF9A3D.toInt(), 0.3f) else metalCol
-                    if (th == null || th.size != w.size / 9 || st.sectionOn) out += Mesh("metal", o.name, w, base)
+                    if (th == null || th.size != w.size / 9 || st.sectionOn) out += Mesh("metal", o.name, w, base, vn = if (st.sectionOn || !st.smooth) null else st.normals(o.id, w))
                     else {
                         val buckets = listOf(0.5 to 0xFFFF3B3B.toInt(), 0.7 to 0xFFFF8A2B.toInt(), 0.9 to 0xFFFFD23F.toInt(), Double.MAX_VALUE to base)
                         val parts = List(buckets.size) { ArrayList<Double>() }
@@ -344,6 +379,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         Render3D.PRESETS.forEach { (k, v) -> Chip(k, false, small = true) { st.cam = st.cam.copy(yaw = v.first, pitch = v.second) } }
                         Chip("frame", false, small = true) { st.cam = frame(st.cam, sc, worlds, sel) }
                         Chip("wire", st.wire, small = true) { st.wire = !st.wire }
+                        Chip("smooth", st.smooth, small = true) { st.smooth = !st.smooth }
                         Chip("walls", st.walls, small = true) {
                             if (st.walls) st.walls = false
                             else {
@@ -546,7 +582,19 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                 pick.forEach { s1 = s1.remove(it.id) }
                                 st.change(s1.copy(sel = sel.id))
                             }
+                            Chip("⇩ Drop onto part below", false) { st.edit(Studio.dropOnto(sel, sc, worlds), false) }
                             Chip("Bake to mesh", false) { worlds[sel.id]?.let { st.change(sc.replace(SObj(sel.id, sel.name, "mesh", baked = Baked(it), mat = sel.mat, gem = sel.gem, layer = sel.layer))) } }
+                        }
+                        if (others.isNotEmpty()) {
+                            Label("Centre over")
+                            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                others.forEach { o ->
+                                    Chip(o.name, false, small = true, color = Forge.Muted) {
+                                        val a = worlds[sel.id]?.let { Studio.boundsOf(it) } ?: return@Chip; val b = worlds[o.id]?.let { Studio.boundsOf(it) } ?: return@Chip
+                                        st.edit(sel.copy(x = sel.x + (b[0] + b[3]) / 2 - (a[0] + a[3]) / 2, z = sel.z + (b[2] + b[5]) / 2 - (a[2] + a[5]) / 2), false)
+                                    }
+                                }
+                            }
                         }
                         Text("Boolean results become editable meshes. Union fuses parts into one casting; subtract cuts seats, holes and engraving; intersect keeps only the overlap.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
                     }
@@ -606,8 +654,11 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         ActionChip("Export metal STL", Forge.Ember) { stlLauncher.launch("telchar-studio.stl") }
                         ActionChip("Export all STL", Forge.Mithril) { stlAll.launch("telchar-studio-all.stl") }
+                        ActionChip("Import STL", Forge.Silver) { importer.launch(arrayOf("*/*")) }
+                        ActionChip("Snapshot PNG", Forge.Gold) { snapLauncher.launch("telchar-studio.png") }
                     }
                     Text("Metal STL leaves out stones and cutters and is scaled up by the shrinkage for casting. Print resin at 25–50 µm layers for jewellery.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
+                    QuotePanel(stats.metalMm3 / 1000 * metal.density, stats.gemCount)
                     LibraryPanel(st)
                 }
             }
@@ -798,6 +849,31 @@ private fun ModifierPanel(o: SObj, st: StudioState) {
             val t = Studio.local(o)
             st.edit(o.copy(kind = "mesh", baked = Baked(t), mods = emptyList(), p = emptyMap()), false)
         }
+    }
+}
+
+@Composable
+private fun QuotePanel(grams: Double, stones: Int) {
+    val ctx = LocalContext.current
+    val prefs = remember { ctx.getSharedPreferences("telchar_studio", Context.MODE_PRIVATE) }
+    var price by remember { mutableStateOf(prefs.getFloat("price", 0f).toDouble()) }
+    var stone by remember { mutableStateOf(prefs.getFloat("stone", 0f).toDouble()) }
+    var labour by remember { mutableStateOf(prefs.getFloat("labour", 0f).toDouble()) }
+    var markup by remember { mutableStateOf(prefs.getFloat("markup", 0f).toDouble()) }
+    fun save() = prefs.edit().putFloat("price", price.toFloat()).putFloat("stone", stone.toFloat()).putFloat("labour", labour.toFloat()).putFloat("markup", markup.toFloat()).apply()
+    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Label("Quote")
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            MoneyField("Metal /g", price, Modifier.weight(1f)) { price = it; save() }
+            MoneyField("Per stone", stone, Modifier.weight(1f)) { stone = it; save() }
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            MoneyField("Labour", labour, Modifier.weight(1f)) { labour = it; save() }
+            MoneyField("Markup %", markup, Modifier.weight(1f)) { markup = it; save() }
+        }
+        val metalCost = grams * 1.08 * price; val stoneCost = stones * stone
+        val total = (metalCost + stoneCost + labour) * (1 + markup / 100)
+        if (total > 0) Readout("Quote: metal (+8% casting loss) ${f2(metalCost)} · stones ${f2(stoneCost)} · labour ${f2(labour)}", f2(total), big = true, modifier = Modifier.fillMaxWidth())
     }
 }
 

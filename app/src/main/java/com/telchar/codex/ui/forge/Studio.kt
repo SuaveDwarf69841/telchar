@@ -77,7 +77,7 @@ object Studio {
         "array" to "Linear array", "polar" to "Polar array", "mirror" to "Mirror", "twist" to "Twist", "taper" to "Taper", "bend" to "Bend to ring",
         "subdiv" to "Subdivide", "smooth" to "Smooth", "hammer" to "Hammer texture", "inflate" to "Inflate", "solidify" to "Shell",
     )
-    val CUTS = listOf("round", "oval", "princess", "emerald", "cushion", "pear", "marquise", "heart", "cabochon")
+    val CUTS = listOf("round", "oval", "princess", "cushion", "emerald", "asscher", "radiant", "baguette", "pear", "marquise", "heart", "trillion", "cabochon")
     val PLATES = listOf("circle", "oval", "square", "cushion", "hexagon", "octagon", "pear", "marquise", "heart", "shield")
 
     fun label(kind: String) = (PRIMITIVES + PARTS + CURVE_KINDS + listOf("mesh" to "Mesh")).firstOrNull { it.first == kind }?.second ?: kind
@@ -847,6 +847,38 @@ object Studio {
         return out.toDoubleArray()
     }
 
+    /** Reads binary or ASCII STL into a triangle soup (millimetres assumed). */
+    fun parseStl(bytes: ByteArray): DoubleArray {
+        if (bytes.size >= 84) {
+            val bb = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN); val n = bb.getInt(80)
+            if (n > 0 && 84L + n.toLong() * 50 == bytes.size.toLong()) {
+                val out = DoubleArray(n * 9)
+                for (i in 0 until n) { val o = 84 + i * 50 + 12; for (k in 0 until 9) out[i * 9 + k] = bb.getFloat(o + k * 4).toDouble() }
+                return out
+            }
+        }
+        val text = String(bytes, Charsets.US_ASCII); val nums = ArrayList<Double>()
+        Regex("vertex\\s+([-+0-9.eE]+)\\s+([-+0-9.eE]+)\\s+([-+0-9.eE]+)").findAll(text).forEach { m -> for (g in 1..3) nums += m.groupValues[g].toDouble() }
+        return DoubleArray(nums.size / 9 * 9) { nums[it] }
+    }
+
+    /** Centres a soup over the origin and rests it on the floor. */
+    fun recentre(t: DoubleArray): DoubleArray { val b = bounds(t); return moved(t, -(b[0] + b[3]) / 2, -b[1], -(b[2] + b[5]) / 2) }
+
+    /** Moves an object straight down until it rests on whatever is below it (or the floor). */
+    fun dropOnto(o: SObj, scene: Scene, worlds: Map<Long, DoubleArray>): SObj {
+        val w = worlds[o.id] ?: world(o); val b = bounds(w)
+        val probes = listOf(doubleArrayOf((b[0] + b[3]) / 2, (b[2] + b[5]) / 2), doubleArrayOf(b[0] * 0.75 + b[3] * 0.25, (b[2] + b[5]) / 2), doubleArrayOf(b[0] * 0.25 + b[3] * 0.75, (b[2] + b[5]) / 2),
+            doubleArrayOf((b[0] + b[3]) / 2, b[2] * 0.75 + b[5] * 0.25), doubleArrayOf((b[0] + b[3]) / 2, b[2] * 0.25 + b[5] * 0.75))
+        val others = scene.copy(objs = scene.objs.filter { it.id != o.id && it.mat != "cutter" })
+        var top = 0.0
+        for (pr in probes) {
+            val h = pick(pr[0], b[1] + 0.01, pr[1], 0.0, -1.0, 0.0, others, worlds) ?: continue
+            top = max(top, h.p[1])
+        }
+        return o.copy(y = o.y + (top - b[1]))
+    }
+
     // ---------------- persistence ----------------
     private fun enc(t: DoubleArray): String {
         val bb = ByteBuffer.allocate(t.size * 4).order(ByteOrder.LITTLE_ENDIAN); t.forEach { bb.putFloat(it.toFloat()) }
@@ -994,6 +1026,34 @@ class Indexed(val p: DoubleArray, val f: IntArray) {
     }
 
     val nv get() = p.size / 3
+
+    /** A normal per triangle corner, averaged over faces within the crease angle so hard edges stay crisp. */
+    fun cornerNormals(creaseDeg: Double = 38.0): DoubleArray {
+        val nt = f.size / 3; val fn = DoubleArray(nt * 3); val un = DoubleArray(nt * 3)
+        for (i in 0 until nt) {
+            val a = f[i * 3] * 3; val b = f[i * 3 + 1] * 3; val c = f[i * 3 + 2] * 3
+            val ux = p[b] - p[a]; val uy = p[b + 1] - p[a + 1]; val uz = p[b + 2] - p[a + 2]
+            val vx = p[c] - p[a]; val vy = p[c + 1] - p[a + 1]; val vz = p[c + 2] - p[a + 2]
+            val nx = uy * vz - uz * vy; val ny = uz * vx - ux * vz; val nz = ux * vy - uy * vx
+            fn[i * 3] = nx; fn[i * 3 + 1] = ny; fn[i * 3 + 2] = nz
+            val l = sqrt(nx * nx + ny * ny + nz * nz).takeIf { it > 0 } ?: 1.0
+            un[i * 3] = nx / l; un[i * 3 + 1] = ny / l; un[i * 3 + 2] = nz / l
+        }
+        val start = IntArray(nv + 1); for (x in f) start[x + 1]++
+        for (i in 0 until nv) start[i + 1] += start[i]
+        val fill = start.copyOf(); val faces = IntArray(f.size); for (i in f.indices) faces[fill[f[i]]++] = i / 3
+        val cosT = cos(creaseDeg * PI / 180); val out = DoubleArray(f.size * 3)
+        for (k in f.indices) {
+            val i = k / 3; val vtx = f[k]; var sx = 0.0; var sy = 0.0; var sz = 0.0
+            for (q in start[vtx] until start[vtx + 1]) {
+                val j = faces[q]
+                if (un[i * 3] * un[j * 3] + un[i * 3 + 1] * un[j * 3 + 1] + un[i * 3 + 2] * un[j * 3 + 2] >= cosT) { sx += fn[j * 3]; sy += fn[j * 3 + 1]; sz += fn[j * 3 + 2] }
+            }
+            val l = sqrt(sx * sx + sy * sy + sz * sz).takeIf { it > 0 } ?: 1.0
+            out[k * 3] = sx / l; out[k * 3 + 1] = sy / l; out[k * 3 + 2] = sz / l
+        }
+        return out
+    }
 
     fun soup(pp: DoubleArray = p): DoubleArray = DoubleArray(f.size * 3) { k -> pp[f[k / 3] * 3 + k % 3] }
 

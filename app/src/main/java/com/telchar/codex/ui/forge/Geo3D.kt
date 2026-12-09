@@ -18,7 +18,8 @@ import kotlin.math.sqrt
    Units are millimetres. The finger axis is Z, the ring lies in the XY plane and its top points to +Y.
    A mesh holds 9 numbers per triangle. Every mesh is a closed surface so volumes are exact and STL export is watertight. */
 
-class Mesh(val kind: String, val part: String, val t: DoubleArray, val color: Int = 0, val count: Int = 0, val melee: Boolean = false)
+/** vn, when given, holds a normal per triangle corner (9 numbers per triangle) for smooth shading. */
+class Mesh(val kind: String, val part: String, val t: DoubleArray, val color: Int = 0, val count: Int = 0, val melee: Boolean = false, val vn: DoubleArray? = null)
 
 data class LayoutInfo(
     val seat: Double = 0.0,
@@ -99,7 +100,14 @@ object Geo3D {
         val pts = mutableListOf<P2>(); val a = wid / 2; val b = len / 2
         when (shape) {
             "round", "circle", "oval", "cabochon" -> for (i in 0 until n) { val t = i.toDouble() / n * TAU; pts += p(a * cos(t), b * sin(t)) }
-            "princess", "square" -> { pts += p(a, -b); pts += p(a, b); pts += p(-a, b); pts += p(-a, -b) }
+            "princess", "square", "baguette" -> { pts += p(a, -b); pts += p(a, b); pts += p(-a, b); pts += p(-a, -b) }
+            "asscher", "radiant" -> { val c = (if (shape == "asscher") 0.22 else 0.14) * wid
+                listOf(p(a, -b + c), p(a, b - c), p(a - c, b), p(-a + c, b), p(-a, b - c), p(-a, -b + c), p(-a + c, -b), p(a - c, -b)).forEach { pts += it } }
+            "trillion" -> { val m = max(3, n / 3)
+                val vs = List(3) { k -> val ang = PI / 2 + k * TAU / 3; p(a * 1.15 * cos(ang), b * 1.15 * sin(ang) - b * 0.15) }
+                for (k in 0 until 3) { val p0 = vs[k]; val p1 = vs[(k + 1) % 3]; val mx = (p0[0] + p1[0]) / 2; val my = (p0[1] + p1[1]) / 2; val ml = hypot(mx, my).takeIf { it > 0 } ?: 1.0
+                    for (i in 0 until m) { val t = i.toDouble() / m; val bul = sin(PI * t) * 0.12 * a
+                        pts += p(p0[0] + (p1[0] - p0[0]) * t + mx / ml * bul, p0[1] + (p1[1] - p0[1]) * t + my / ml * bul) } } }
             "emerald" -> { val c = 0.18 * wid
                 listOf(p(a, -b + c), p(a, b - c), p(a - c, b), p(-a + c, b), p(-a, b - c), p(-a, -b + c), p(-a + c, -b), p(a - c, -b)).forEach { pts += it } }
             "cushion" -> { val r = 0.28 * wid
@@ -212,6 +220,8 @@ object Geo3D {
         "cushion" to doubleArrayOf(0.9, 0.16, 0.45, 0.55), "pear" to doubleArrayOf(0.62, 0.15, 0.43, 0.55),
         "marquise" to doubleArrayOf(0.5, 0.15, 0.43, 0.5), "heart" to doubleArrayOf(0.95, 0.14, 0.45, 0.52),
         "cabochon" to doubleArrayOf(0.75, 0.45, 0.06, 0.0),
+        "baguette" to doubleArrayOf(0.33, 0.12, 0.5, 0.7), "asscher" to doubleArrayOf(1.0, 0.13, 0.45, 0.6),
+        "radiant" to doubleArrayOf(0.8, 0.13, 0.5, 0.62), "trillion" to doubleArrayOf(1.0, 0.12, 0.4, 0.6),
     )
 
     fun gemDims(cut: String, len: Double): GemDims {
@@ -231,8 +241,8 @@ object Geo3D {
                 for (i in 1..5) { val a = i / 6.0 * PI / 2; val r = ring(cos(a), d.girdle + sin(a) * d.crown); t.band(prev, r); prev = r }
                 t.fan(prev, v(0.0, d.girdle + d.crown, 0.0), true); t.fan(bot, v(0.0, -d.girdle - d.pav, 0.0))
             }
-            "emerald", "princess" -> {
-                val steps = if (cut == "emerald") listOf(0.9 to 0.45, 0.78 to 0.8, c[3] to 1.0) else listOf(c[3] to 1.0)
+            "emerald", "princess", "baguette", "asscher" -> {
+                val steps = if (cut == "emerald" || cut == "asscher") listOf(0.9 to 0.45, 0.78 to 0.8, c[3] to 1.0) else listOf(c[3] to 1.0)
                 var prev = top
                 for ((s, h) in steps) { val r = ring(s, d.girdle + d.crown * h); t.band(prev, r); prev = r }
                 t.fan(prev, v(0.0, d.girdle + d.crown, 0.0), true)

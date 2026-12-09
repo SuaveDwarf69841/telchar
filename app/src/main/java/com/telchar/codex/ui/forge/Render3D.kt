@@ -104,18 +104,17 @@ object Render3D {
                     val k = 0.35 + 0.55 * d1 + sparkle
                     r = br * k + 255 * glint; g = bgc * k + 255 * glint; b = bb * k + 255 * glint; alpha = if (marker) 128 else 184
                 } else {
-                    val d1 = max(0.0, nX * L1[0] + nY * L1[1] + nZ * L1[2]); val d2 = max(0.0, nX * L2[0] + nY * L2[1] + nZ * L2[2])
-                    val dn = nX * vx + nY * vy + nZ * vz; val ry = 2 * dn * nY - vy
-                    val env = if (ry > 0.15) 0.95 else if (ry > -0.1) 0.35 + (ry + 0.1) * 2.4 else 0.22 + 0.1 * (1 + ry)
-                    val s1 = max(0.0, reflectDot(nX, nY, nZ, vx, vy, vz, L1)).pow(40)
-                    val s2 = max(0.0, reflectDot(nX, nY, nZ, vx, vy, vz, L2)).pow(18) * 0.5
-                    val k = 0.16 + 0.32 * d1 + 0.12 * d2 + 0.55 * env
-                    r = br * k + 255 * (s1 + s2); g = bgc * k + 255 * (s1 + s2); b = bb * k + 255 * (s1 + s2); alpha = 255
+                    val c0 = metalShade(nX, nY, nZ, vx, vy, vz, br, bgc, bb)
+                    r = ((c0 shr 16) and 255).toDouble(); g = ((c0 shr 8) and 255).toDouble(); b = (c0 and 255).toDouble(); alpha = 255
                 }
                 val argb = (alpha shl 24) or (min(255, r.toInt()) shl 16) or (min(255, g.toInt()) shl 8) or min(255, b.toInt())
                 val o = n * 6
                 pos[o] = pa[0]; pos[o + 1] = pa[1]; pos[o + 2] = pb[0]; pos[o + 3] = pb[1]; pos[o + 4] = pc[0]; pos[o + 5] = pc[1]
-                col[n * 3] = argb; col[n * 3 + 1] = argb; col[n * 3 + 2] = argb
+                val vn = m.vn
+                if (!gem && vn != null && vn.size == t.size) {
+                    // smooth shading: light each corner with its own normal
+                    for (q in 0 until 3) col[n * 3 + q] = metalShade(vn[j + q * 3], vn[j + q * 3 + 1], vn[j + q * 3 + 2], vx, vy, vz, br, bgc, bb)
+                } else { col[n * 3] = argb; col[n * 3 + 1] = argb; col[n * 3 + 2] = argb }
                 depth[n] = (pa[2] + pb[2] + pc[2]) / 3; isGem[n] = gem
                 n++
                 j += 9
@@ -144,6 +143,18 @@ object Render3D {
             c.drawLines(lines, edge)
         }
         return n
+    }
+
+    /** Studio metal: two lights, a soft-box environment and two specular lobes. */
+    private fun metalShade(nX: Double, nY: Double, nZ: Double, vx: Double, vy: Double, vz: Double, br: Int, bgc: Int, bb: Int): Int {
+        val d1 = max(0.0, nX * L1[0] + nY * L1[1] + nZ * L1[2]); val d2 = max(0.0, nX * L2[0] + nY * L2[1] + nZ * L2[2])
+        val dn = nX * vx + nY * vy + nZ * vz; val ry = 2 * dn * nY - vy
+        val env = if (ry > 0.15) 0.95 else if (ry > -0.1) 0.35 + (ry + 0.1) * 2.4 else 0.22 + 0.1 * (1 + ry)
+        val s1 = max(0.0, reflectDot(nX, nY, nZ, vx, vy, vz, L1)).pow(40)
+        val s2 = max(0.0, reflectDot(nX, nY, nZ, vx, vy, vz, L2)).pow(18) * 0.5
+        val k = 0.16 + 0.32 * d1 + 0.12 * d2 + 0.55 * env
+        val r = br * k + 255 * (s1 + s2); val g = bgc * k + 255 * (s1 + s2); val b = bb * k + 255 * (s1 + s2)
+        return (255 shl 24) or (min(255, r.toInt()) shl 16) or (min(255, g.toInt()) shl 8) or min(255, b.toInt())
     }
 
     private fun reflectDot(nx: Double, ny: Double, nz: Double, vx: Double, vy: Double, vz: Double, l: DoubleArray): Double {
