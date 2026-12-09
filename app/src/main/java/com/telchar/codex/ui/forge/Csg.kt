@@ -151,7 +151,7 @@ object Csg {
     )
 
     fun union(a: DoubleArray, b: DoubleArray): DoubleArray {
-        overlappingShells(b)?.let { parts -> var t = a; for (p in parts) t = unionOne(t, p); return t }
+        overlappingShells(b)?.let { parts -> var t = a; for (p in batches(parts)) t = unionOne(t, p); return t }
         return unionOne(a, b)
     }
 
@@ -179,14 +179,25 @@ object Csg {
 
     /** Pieces of [b] whose boxes overlap each other break a single BSP pass, so arrays of cutters go one at a time. */
     private fun overlappingShells(b: DoubleArray): List<DoubleArray>? {
-        val sh = shells(b); if (sh.size < 2 || sh.size > 600) return null
+        val sh = shells(b); if (sh.size < 2 || sh.size > 4000) return null
         val boxes = sh.map { bbox(it) }
         for (i in boxes.indices) for (j in i + 1 until boxes.size) if (overlaps(boxes[i], boxes[j])) return sh
         return null
     }
 
+    /** Packs shells into batches whose members don't touch each other, so each batch can go through in one pass. */
+    private fun batches(parts: List<DoubleArray>): List<DoubleArray> {
+        val out = ArrayList<Pair<ArrayList<DoubleArray>, ArrayList<DoubleArray>>>() // (meshes, their boxes)
+        for (p in parts.sortedByDescending { it.size }) {
+            val bx = bbox(p)
+            val home = out.firstOrNull { (_, boxes) -> boxes.none { overlaps(it, bx) } }
+            if (home != null) { home.first += p; home.second += bx } else out += arrayListOf(p) to arrayListOf(bx)
+        }
+        return out.map { (ms, _) -> if (ms.size == 1) ms[0] else DoubleArray(ms.sumOf { it.size }).also { o -> var k = 0; ms.forEach { m -> System.arraycopy(m, 0, o, k, m.size); k += m.size } } }
+    }
+
     fun subtract(a: DoubleArray, b: DoubleArray): DoubleArray {
-        overlappingShells(b)?.let { parts -> var t = a; for (p in parts) t = subtractOne(t, p); return t }
+        overlappingShells(b)?.let { parts -> var t = a; for (p in batches(parts)) t = subtractOne(t, p); return t }
         return subtractOne(a, b)
     }
 

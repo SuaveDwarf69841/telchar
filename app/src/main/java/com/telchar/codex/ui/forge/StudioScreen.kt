@@ -757,7 +757,8 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                 val parts = grp.filter { it.mat == "metal" }.mapNotNull { o -> worlds[o.id]?.let { o to it } }; if (parts.size < 2) return@Chip
                                 val s0 = st.scene
                                 run("Fusing ${parts.size} parts") {
-                                    var t = parts[0].second; for (k in 1 until parts.size) t = Csg.union(t, parts[k].second)
+                                    val rest = parts.drop(1).map { it.second }
+                                    val t = Csg.union(parts[0].second, DoubleArray(rest.sumOf { it.size }).also { o -> var k = 0; rest.forEach { m -> System.arraycopy(m, 0, o, k, m.size); k += m.size } })
                                     var s1 = s0.replace(SObj(parts[0].first.id, parts[0].first.name, "mesh", Studio.ringTag(parts[0].first), baked = Baked(t), mat = "metal", layer = parts[0].first.layer))
                                     parts.drop(1).forEach { s1 = s1.remove(it.first.id) }
                                     s1.select(parts[0].first.id)
@@ -802,7 +803,8 @@ fun StudioScreen(onMode: (String) -> Unit) {
                             if (sel.mat == "metal" && cutters.isNotEmpty()) Chip("✂ Cut all ${cutters.size} seat cutters", false, color = Forge.Rose) {
                                 val s0 = st.scene; var t = worlds[sel.id] ?: return@Chip; val cs = cutters.mapNotNull { c -> worlds[c.id]?.let { c.id to it } }
                                 run("Cutting seats") {
-                                    for ((_, c) in cs) t = Csg.subtract(t, c)
+                                    // all cutters in one soup: Csg batches the ones that don't touch into single passes
+                                    t = Csg.subtract(t, DoubleArray(cs.sumOf { it.second.size }).also { o -> var k = 0; cs.forEach { (_, m) -> System.arraycopy(m, 0, o, k, m.size); k += m.size } })
                                     var s1 = s0.replace(SObj(sel.id, sel.name, "mesh", Studio.ringTag(sel), baked = Baked(t), mat = "metal", layer = sel.layer, metal = sel.metal))
                                     cs.forEach { (id, _) -> s1 = s1.replace(s1.objs.first { it.id == id }.copy(hidden = true)) }
                                     s1

@@ -12,7 +12,9 @@ object StudioLessons {
     fun unionMetal(s: Scene): Scene {
         val metal = s.objs.filter { it.mat == "metal" && !it.hidden }
         if (metal.size < 2) return s
-        var t = Studio.world(metal[0]); for (k in 1 until metal.size) t = Csg.union(t, Studio.world(metal[k]))
+        // everything else goes in as one soup: Csg batches the pieces that don't touch each other into single passes
+        val rest = metal.drop(1).map { Studio.world(it) }
+        val t = Csg.union(Studio.world(metal[0]), DoubleArray(rest.sumOf { it.size }).also { o -> var k = 0; rest.forEach { m -> System.arraycopy(m, 0, o, k, m.size); k += m.size } })
         var out = s.replace(SObj(metal[0].id, "Casting", "mesh", Studio.ringTag(metal.firstOrNull { Studio.ringUs(it) != null } ?: metal[0]), baked = Baked(t), mat = "metal"))
         metal.drop(1).forEach { out = out.remove(it.id) }
         return out.select(metal[0].id)
@@ -22,7 +24,8 @@ object StudioLessons {
         val target = s.objs.firstOrNull { it.mat == "metal" && !it.hidden } ?: return s
         var t = Studio.world(target)
         val cutters = s.objs.filter { it.mat == "cutter" && !it.hidden }
-        cutters.forEach { t = Csg.subtract(t, Studio.world(it)) }
+        val cw = cutters.map { Studio.world(it) }
+        t = Csg.subtract(t, DoubleArray(cw.sumOf { it.size }).also { o -> var k = 0; cw.forEach { m -> System.arraycopy(m, 0, o, k, m.size); k += m.size } })
         var out = s.replace(SObj(target.id, target.name, "mesh", Studio.ringTag(target), baked = Baked(t), mat = "metal"))
         cutters.forEach { c -> out = out.replace(c.copy(hidden = true)) }
         return out.select(target.id)
