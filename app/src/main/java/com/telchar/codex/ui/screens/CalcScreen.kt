@@ -45,9 +45,18 @@ val CALCULATORS = listOf(
     Calc("resize", "Ring resizing", "How much metal to add or remove to change a ring size."),
     Calc("convert", "Metal weight converter", "Same piece, different metal: convert weights, or wax to metal for casting."),
     Calc("alloy", "Karat alloy mixer", "How much fine gold and alloy to make a target karat."),
+    Calc("sizes", "Ring size converter", "US, UK and Australian letters, European (ISO), Japanese and inside diameter."),
+    Calc("blank", "Ring blank length", "How long to cut the stock for a band of a given size and thickness, and what it weighs."),
+    Calc("weight", "Metal weight by shape", "Sheet, wire, square wire, tube or a cast ball: grams in any metal before you buy or cut."),
+    Calc("gauge", "Wire and sheet gauge", "AWG (Brown & Sharpe) gauge to millimetres and back."),
+    Calc("stone", "Stone carats and size", "Carat weight from millimetres for any cut and gem, or the size that makes a carat weight."),
+    Calc("bezel", "Bezel strip length", "How long to cut bezel strip so it wraps the stone with a tight seam."),
+    Calc("chain", "Chain and jump rings", "How many rings, how much wire and what it weighs for a chain of a given length."),
+    Calc("melt", "Scrap and melt value", "What the precious metal in a piece is worth at today's price."),
+    Calc("quote", "Job quote", "Metal, stones, labour and markup to a price for the customer."),
 )
 
-private fun num(s: String) = s.replace(',', '.').toDoubleOrNull()
+internal fun num(s: String) = s.replace(',', '.').toDoubleOrNull()
 
 @Composable
 fun CalcScreen(nav: Nav, id: String) {
@@ -61,6 +70,15 @@ fun CalcScreen(nav: Nav, id: String) {
                     "resize" -> Resize()
                     "convert" -> Convert()
                     "alloy" -> Alloy()
+                    "sizes" -> SizeConverter()
+                    "blank" -> BlankLength()
+                    "weight" -> ShapeWeight()
+                    "gauge" -> Gauge()
+                    "stone" -> StoneCarats()
+                    "bezel" -> BezelStrip()
+                    "chain" -> ChainCalc()
+                    "melt" -> MeltValue()
+                    "quote" -> JobQuote()
                 }
             }
         }
@@ -68,17 +86,17 @@ fun CalcScreen(nav: Nav, id: String) {
 }
 
 @Composable
-private fun Field(label: String, value: String, onChange: (String) -> Unit) {
+internal fun Field(label: String, value: String, text: Boolean = false, onChange: (String) -> Unit) {
     OutlinedTextField(
         value = value, onValueChange = onChange, label = { Text(label) }, singleLine = true,
-        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
+        keyboardOptions = KeyboardOptions(keyboardType = if (text) KeyboardType.Text else KeyboardType.Decimal),
         modifier = Modifier.fillMaxWidth(),
         colors = OutlinedTextFieldDefaults.colors(focusedBorderColor = Forge.Ember, unfocusedBorderColor = Forge.Line, cursorColor = Forge.Ember),
     )
 }
 
 @Composable
-private fun Result(label: String, value: String) {
+internal fun Result(label: String, value: String) {
     Column(Modifier.fillMaxWidth().border(1.dp, Forge.Line, SmallPlate).background(Forge.Panel, SmallPlate).padding(12.dp)) {
         Text(label.uppercase(), style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
         Spacer(Modifier.height(3.dp))
@@ -88,7 +106,7 @@ private fun Result(label: String, value: String) {
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun MetalPick(label: String, selected: Int, onPick: (Int) -> Unit) {
+internal fun MetalPick(label: String, selected: Int, onPick: (Int) -> Unit) {
     Eyebrow(label, Forge.Ember)
     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         METALS.forEachIndexed { i, m ->
