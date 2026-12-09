@@ -5,6 +5,7 @@ import java.nio.ByteOrder
 import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.atan2
+import kotlin.math.ceil
 import kotlin.math.cos
 import kotlin.math.hypot
 import kotlin.math.max
@@ -37,6 +38,10 @@ data class LayoutInfo(
     val gallery: Double? = null,
     val cathArches: Int = 0,
     val bridgeRails: Int = 0,
+    val engrWhere: String = "",
+    val engrH: Double = 0.0,
+    val engrFit: Boolean = true,
+    val engrLen: Double = 0.0,
 )
 
 /** One set stone, for clearance checks: centre, tangent axis u, half-axes a (along u) and b (along the finger), prong pad. */
@@ -60,6 +65,7 @@ data class RingSpec(
     val pShape3: String = "oval", val pL: Double = 22.0, val pWd: Double = 16.0, val pT: Double = 1.5,
     val eType: String = "stud", val hoopD: Double = 14.0, val hoopT: Double = 1.6, val bezelWall: Double = 0.5,
     val cathedral: Boolean = false, val bridge: Boolean = false,
+    val engr: String = "", val engrH: Double = 0.0, val engrMirror: Boolean = false,
 )
 
 typealias P2 = DoubleArray
@@ -677,6 +683,120 @@ object Geo3D {
     private fun stoneLift(s: RingSpec, d: GemDims) = if (s.head == "bezel") d.pav + 0.3 else max(d.pav + 0.4, s.setH)
 
     fun buildPiece(s: RingSpec, metalColor: Int, gemColor: Int, meleeColor: Int): RingBuild {
+        val b = buildPiece0(s, metalColor, gemColor, meleeColor)
+        val e = engraving(s) ?: return b
+        val dark = (0xFF shl 24) or ((((metalColor shr 16) and 255) * 35 / 100) shl 16) or ((((metalColor shr 8) and 255) * 35 / 100) shl 8) or ((metalColor and 255) * 35 / 100)
+        return RingBuild(b.meshes + Mesh("engrave", "Engraving", e.t, dark), b.info.copy(engrWhere = e.where, engrH = e.h, engrFit = e.fit, engrLen = e.len))
+    }
+
+    // ---------- engraving ----------
+    // A single-stroke block font on a 4 × 6 grid (cap height 6), the way an engraver or laser traces letters. Mirrors G.FONT.
+    private fun pl(vararg xy: Double): List<P2> = (xy.indices step 2).map { p(xy[it], xy[it + 1]) }
+    private val O_ = pl(1.0, 0.0, 0.0, 1.0, 0.0, 5.0, 1.0, 6.0, 3.0, 6.0, 4.0, 5.0, 4.0, 1.0, 3.0, 0.0, 1.0, 0.0)
+    private val P_ = pl(0.0, 0.0, 0.0, 6.0, 3.0, 6.0, 4.0, 5.0, 4.0, 4.0, 3.0, 3.0, 0.0, 3.0)
+    private val FONT: Map<Char, List<List<P2>>> by lazy { mapOf(
+        'A' to listOf(pl(0.0, 0.0, 2.0, 6.0, 4.0, 0.0), pl(1.0, 3.0, 3.0, 3.0)),
+        'B' to listOf(pl(0.0, 0.0, 0.0, 6.0, 3.0, 6.0, 4.0, 5.0, 4.0, 4.0, 3.0, 3.0, 0.0, 3.0), pl(3.0, 3.0, 4.0, 2.0, 4.0, 1.0, 3.0, 0.0, 0.0, 0.0)),
+        'C' to listOf(pl(4.0, 5.0, 3.0, 6.0, 1.0, 6.0, 0.0, 5.0, 0.0, 1.0, 1.0, 0.0, 3.0, 0.0, 4.0, 1.0)),
+        'D' to listOf(pl(0.0, 0.0, 0.0, 6.0, 3.0, 6.0, 4.0, 5.0, 4.0, 1.0, 3.0, 0.0, 0.0, 0.0)),
+        'E' to listOf(pl(4.0, 6.0, 0.0, 6.0, 0.0, 0.0, 4.0, 0.0), pl(0.0, 3.0, 3.0, 3.0)),
+        'F' to listOf(pl(4.0, 6.0, 0.0, 6.0, 0.0, 0.0), pl(0.0, 3.0, 3.0, 3.0)),
+        'G' to listOf(pl(4.0, 5.0, 3.0, 6.0, 1.0, 6.0, 0.0, 5.0, 0.0, 1.0, 1.0, 0.0, 3.0, 0.0, 4.0, 1.0, 4.0, 3.0, 2.0, 3.0)),
+        'H' to listOf(pl(0.0, 0.0, 0.0, 6.0), pl(4.0, 0.0, 4.0, 6.0), pl(0.0, 3.0, 4.0, 3.0)),
+        'I' to listOf(pl(1.0, 6.0, 3.0, 6.0), pl(2.0, 6.0, 2.0, 0.0), pl(1.0, 0.0, 3.0, 0.0)),
+        'J' to listOf(pl(4.0, 6.0, 4.0, 1.0, 3.0, 0.0, 1.0, 0.0, 0.0, 1.0)),
+        'K' to listOf(pl(0.0, 0.0, 0.0, 6.0), pl(4.0, 6.0, 0.0, 2.0), pl(1.0, 3.0, 4.0, 0.0)),
+        'L' to listOf(pl(0.0, 6.0, 0.0, 0.0, 4.0, 0.0)),
+        'M' to listOf(pl(0.0, 0.0, 0.0, 6.0, 2.0, 3.0, 4.0, 6.0, 4.0, 0.0)),
+        'N' to listOf(pl(0.0, 0.0, 0.0, 6.0, 4.0, 0.0, 4.0, 6.0)),
+        'O' to listOf(O_), 'P' to listOf(P_), 'Q' to listOf(O_, pl(2.0, 2.0, 4.0, 0.0)), 'R' to listOf(P_, pl(2.0, 3.0, 4.0, 0.0)),
+        'S' to listOf(pl(4.0, 5.0, 3.0, 6.0, 1.0, 6.0, 0.0, 5.0, 0.0, 4.0, 1.0, 3.0, 3.0, 3.0, 4.0, 2.0, 4.0, 1.0, 3.0, 0.0, 1.0, 0.0, 0.0, 1.0)),
+        'T' to listOf(pl(0.0, 6.0, 4.0, 6.0), pl(2.0, 6.0, 2.0, 0.0)),
+        'U' to listOf(pl(0.0, 6.0, 0.0, 1.0, 1.0, 0.0, 3.0, 0.0, 4.0, 1.0, 4.0, 6.0)),
+        'V' to listOf(pl(0.0, 6.0, 2.0, 0.0, 4.0, 6.0)),
+        'W' to listOf(pl(0.0, 6.0, 1.0, 0.0, 2.0, 4.0, 3.0, 0.0, 4.0, 6.0)),
+        'X' to listOf(pl(0.0, 6.0, 4.0, 0.0), pl(0.0, 0.0, 4.0, 6.0)),
+        'Y' to listOf(pl(0.0, 6.0, 2.0, 3.0, 4.0, 6.0), pl(2.0, 3.0, 2.0, 0.0)),
+        'Z' to listOf(pl(0.0, 6.0, 4.0, 6.0, 0.0, 0.0, 4.0, 0.0)),
+        '0' to listOf(O_, pl(0.0, 1.0, 4.0, 5.0)),
+        '1' to listOf(pl(1.0, 5.0, 2.0, 6.0, 2.0, 0.0), pl(1.0, 0.0, 3.0, 0.0)),
+        '2' to listOf(pl(0.0, 5.0, 1.0, 6.0, 3.0, 6.0, 4.0, 5.0, 4.0, 4.0, 0.0, 0.0, 4.0, 0.0)),
+        '3' to listOf(pl(0.0, 5.0, 1.0, 6.0, 3.0, 6.0, 4.0, 5.0, 4.0, 4.0, 3.0, 3.0, 4.0, 2.0, 4.0, 1.0, 3.0, 0.0, 1.0, 0.0, 0.0, 1.0), pl(1.0, 3.0, 3.0, 3.0)),
+        '4' to listOf(pl(3.0, 0.0, 3.0, 6.0, 0.0, 2.0, 4.0, 2.0)),
+        '5' to listOf(pl(4.0, 6.0, 0.0, 6.0, 0.0, 3.0, 3.0, 3.0, 4.0, 2.0, 4.0, 1.0, 3.0, 0.0, 0.0, 0.0)),
+        '6' to listOf(pl(4.0, 5.0, 3.0, 6.0, 1.0, 6.0, 0.0, 5.0, 0.0, 1.0, 1.0, 0.0, 3.0, 0.0, 4.0, 1.0, 4.0, 2.0, 3.0, 3.0, 0.0, 3.0)),
+        '7' to listOf(pl(0.0, 6.0, 4.0, 6.0, 1.0, 0.0)),
+        '8' to listOf(pl(1.0, 3.0, 0.0, 4.0, 0.0, 5.0, 1.0, 6.0, 3.0, 6.0, 4.0, 5.0, 4.0, 4.0, 3.0, 3.0, 1.0, 3.0, 0.0, 2.0, 0.0, 1.0, 1.0, 0.0, 3.0, 0.0, 4.0, 1.0, 4.0, 2.0, 3.0, 3.0)),
+        '9' to listOf(pl(4.0, 3.0, 1.0, 3.0, 0.0, 4.0, 0.0, 5.0, 1.0, 6.0, 3.0, 6.0, 4.0, 5.0, 4.0, 1.0, 3.0, 0.0, 1.0, 0.0)),
+        '.' to listOf(pl(2.0, 0.0, 2.0, 0.5)), ',' to listOf(pl(2.0, 0.6, 1.5, -0.8)), '-' to listOf(pl(1.0, 3.0, 3.0, 3.0)),
+        '\'' to listOf(pl(2.0, 6.0, 2.0, 4.5)), '/' to listOf(pl(0.0, 0.0, 4.0, 6.0)),
+        '+' to listOf(pl(2.0, 1.5, 2.0, 4.5), pl(0.5, 3.0, 3.5, 3.0)),
+        '&' to listOf(pl(4.0, 0.0, 1.0, 4.0, 1.0, 5.0, 2.0, 6.0, 3.0, 5.0, 3.0, 4.0, 0.0, 2.0, 0.0, 1.0, 1.0, 0.0, 2.0, 0.0, 4.0, 2.0)),
+        '♥' to listOf(pl(2.0, 0.0, 0.0, 3.0, 0.0, 5.0, 1.0, 6.0, 2.0, 5.0, 3.0, 6.0, 4.0, 5.0, 4.0, 3.0, 2.0, 0.0)),
+        '∞' to listOf(pl(2.0, 3.0, 3.0, 4.0, 4.0, 3.5, 4.0, 2.5, 3.0, 2.0, 2.0, 3.0, 1.0, 4.0, 0.0, 3.5, 0.0, 2.5, 1.0, 2.0, 2.0, 3.0)),
+    ) }
+
+    /** Lays a string out as strokes in glyph units (cap height 6); unknown characters become spaces. */
+    fun strokeText(str: String): Pair<List<List<P2>>, Double> {
+        val strokes = mutableListOf<List<P2>>(); var x = 0.0
+        for (ch in str.uppercase()) {
+            FONT[ch]?.forEach { st -> strokes += st.map { p(it[0] + x, it[1]) } }
+            x += if (ch == ' ') 3.5 else 5.5
+        }
+        return strokes to max(0.0, x - 1.5)
+    }
+
+    class Engraving(val t: DoubleArray, val where: String, val h: Double, val fit: Boolean, val len: Double)
+
+    private fun engraveMesh(str: String, h: Double, r: Double, map: (Double, Double) -> V3): Pair<DoubleArray, Double> {
+        val (strokes, width) = strokeText(str); val k = h / 6; val parts = mutableListOf<DoubleArray>()
+        for (st in strokes) {
+            val pts = mutableListOf<P2>()
+            for (i in 0 until st.size - 1) {
+                val a = st[i]; val b = st[i + 1]; val n = max(1, ceil(hypot(b[0] - a[0], b[1] - a[1]) * k / 0.25).toInt())
+                for (j in 0 until n) pts += p(a[0] + (b[0] - a[0]) * j / n, a[1] + (b[1] - a[1]) * j / n)
+            }
+            pts += st.last()
+            val P = pts.map { map((it[0] - width / 2) * k, (it[1] - 3) * k) }.toMutableList()
+            if (P.size == 1) P += v(P[0][0], P[0][1], P[0][2] + r)
+            parts += tube(P, List(P.size) { r }, 6)
+        }
+        return cat(parts) to width * k
+    }
+
+    /** Where the engraving goes for each piece. Engraving is cut after casting, so it is shown as a guide only. */
+    fun engraving(s: RingSpec): Engraving? {
+        val text = s.engr.trim(); if (text.isEmpty()) return null
+        val rin = ringId(s.us) / 2; val glyphW = strokeText(text).second / 6
+        if (s.piece == "ring" || s.piece == "bangle" || (s.piece == "signet" && s.sigStone)) {
+            val bangle = s.piece == "bangle"; val r0 = if (bangle) s.bId / 2 else rin; val w = if (bangle) s.bW else s.wBot
+            val maxH = max(0.6, w - 0.6); val maxL = PI * r0 * 0.9
+            var h = if (s.engrH > 0) min(s.engrH, maxH) else min(1.2, maxH)
+            val fit = glyphW * h <= maxL; if (!fit) h = maxL / glyphW
+            val r = max(0.05, h * 0.07); val rr = r0 + r - 0.04
+            val (t, len) = engraveMesh(text, h, r) { u, vv -> val a = -PI / 2 - u / r0; v(cos(a) * rr, sin(a) * rr, vv) }
+            return Engraving(t, if (bangle) "inside the bangle" else "inside the band", h, fit, len)
+        }
+        if (s.piece == "signet") {
+            val faceTop = rin + max(s.tTop, 1.6) + s.sigT * 0.75 + s.sigT * 0.25; val inW = s.sigW - 1.6; val inL = s.sigL - 1.6
+            var h = if (s.engrH > 0) s.engrH else min(inL * 0.6, inW / max(0.8, glyphW))
+            val fit = glyphW * h <= inW && h <= inL; if (!fit) h = min(inL, inW / glyphW)
+            val r = (h * 0.05).coerceIn(0.08, 0.25); val mir = if (s.engrMirror) -1.0 else 1.0
+            val (t, len) = engraveMesh(text, h, r) { u, vv -> v(mir * u, faceTop - r + 0.05, -vv) }
+            return Engraving(t, if (s.engrMirror) "on the face, mirrored as a seal" else "on the face", h, fit, len)
+        }
+        if (s.piece == "pendant") {
+            val face = shape2(s.pShape3, s.pL, s.pWd); val inW = s.pWd - 3; val maxH = (face.maxOf { it[1] } - face.minOf { it[1] }) * 0.25
+            var h = if (s.engrH > 0) min(s.engrH, maxH) else min(2.5, maxH)
+            val fit = glyphW * h <= inW; if (!fit) h = inW / glyphW
+            val r = (h * 0.06).coerceIn(0.06, 0.2)
+            val (t, len) = engraveMesh(text, h, r) { u, vv -> v(u, -s.pT + r - 0.05, vv) }
+            return Engraving(t, "on the back of the plate", h, fit, len)
+        }
+        return null
+    }
+
+    private fun buildPiece0(s: RingSpec, metalColor: Int, gemColor: Int, meleeColor: Int): RingBuild {
         if (s.piece == "ring") return buildRing(s, metalColor, gemColor, meleeColor)
         val out = mutableListOf<Mesh>()
         var info = LayoutInfo()

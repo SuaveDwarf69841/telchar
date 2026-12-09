@@ -338,6 +338,19 @@ internal fun MoneyField(label: String, value: Double, modifier: Modifier, onChan
 }
 
 @Composable
+internal fun TextRow(label: String, value: String, modifier: Modifier = Modifier, onChange: (String) -> Unit) {
+    var text by remember { mutableStateOf(value) }
+    OutlinedTextField(
+        value = text,
+        onValueChange = { t -> text = t.take(30); onChange(text) },
+        label = { Text(label) },
+        singleLine = true,
+        modifier = modifier.fillMaxWidth(),
+        colors = OutlinedTextFieldDefaults.colors(focusedBorderColor = Forge.Ember, unfocusedBorderColor = Forge.Line, cursorColor = Forge.Ember),
+    )
+}
+
+@Composable
 internal fun ActionChip(text: String, color: Color, onClick: () -> Unit) {
     Text(
         text,

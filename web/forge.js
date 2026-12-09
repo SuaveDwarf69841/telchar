@@ -24,7 +24,7 @@ const PIECES = [['ring', 'Ring'], ['signet', 'Signet'], ['bangle', 'Bangle'], ['
 // typical casting shrinkage from resin or wax model to finished metal, per cent
 const SHRINK = [1.5, 1.5, 1.3, 1.3, 1.3, 1.3, 1.4, 1.3, 2.0, 1.8, 1.5, 1.5, 1.0];
 const STYLES = [['solitaire', 'Solitaire'], ['halo', 'Halo'], ['three', 'Three-stone'], ['eternity', 'Eternity']];
-const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, style: 'solitaire', pave: false, paveDeg: 50, meleeMm: 1.3, meleeGem: 0, sideRatio: 0.6, etern: 'half', eternMm: 2.5, piece: 'ring', sigShape: 'oval', sigL: 12, sigW: 10, sigT: 2.5, sigStone: false, bId: 62, bW: 6, bT: 2.2, cuffGap: 0, pShape3: 'oval', pL: 22, pWd: 16, plT: 1.5, eType: 'stud', hoopD: 14, hoopT: 1.6, shrink: 0, auto: true, bezelWall: 0.5, cathedral: false, bridge: false, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
+const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, style: 'solitaire', pave: false, paveDeg: 50, meleeMm: 1.3, meleeGem: 0, sideRatio: 0.6, etern: 'half', eternMm: 2.5, piece: 'ring', sigShape: 'oval', sigL: 12, sigW: 10, sigT: 2.5, sigStone: false, bId: 62, bW: 6, bT: 2.2, cuffGap: 0, pShape3: 'oval', pL: 22, pWd: 16, plT: 1.5, eType: 'stud', hoopD: 14, hoopT: 1.6, shrink: 0, auto: true, bezelWall: 0.5, cathedral: false, bridge: false, engr: '', engrH: 0, engrMirror: false, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
   pShape: 'teardrop', pW: 18, pH: 26, pT: 1.2, bail: 'tube', border: 'twisted', price: 0, stonePrice: 0, labour: 0 };
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('telchar.' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('telchar.' + k, JSON.stringify(v)); } catch {} } };
 let S = Object.assign({}, DEF, store.get('forge', {}));
@@ -290,17 +290,18 @@ let cam3 = null, scene3 = null, last3 = null;
 window.__forgeS = () => S;
 let hist = [], fut = [], lastJs = null, lastT = 0;
 function build3() { return build3With(autoFit(S)); }
+const shade = (hex, k) => '#' + [1, 3, 5].map(i => Math.round(parseInt(hex.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('');
 function build3With(S) {
   const D = { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0,
-    bezelWall: S.bezelWall, style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm, cathedral: S.cathedral, bridge: S.bridge };
+    bezelWall: S.bezelWall, style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm, cathedral: S.cathedral, bridge: S.bridge, engr: S.engr, engrH: S.engrH, engrMirror: S.engrMirror };
   const piece = S.piece || 'ring';
   Object.assign(D, { piece, sigShape: S.sigShape, sigL: S.sigL, sigW: S.sigW, sigT: S.sigT, sigStone: S.sigStone, bId: S.bId, bW: S.bW, bT: S.bT, cuffGap: S.cuffGap,
     pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, plT: S.plT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT });
   const r = G3().buildPiece(D), m = METALS[S.metal], st = STONES[S.stone], ml = STONES[S.meleeGem];
   last3 = r;
-  const rawVol = r.meshes.reduce((a, x) => a + Math.abs(G3().volume(x.t)), 0), metalVol = Math.max(0, rawVol - r.info.seat);
+  const rawVol = r.meshes.filter(x => x.kind === 'metal').reduce((a, x) => a + Math.abs(G3().volume(x.t)), 0), metalVol = Math.max(0, rawVol - r.info.seat);
   const gemColor = g => g.melee || g.part === 'Eternity stones' ? ml : st;
-  scene3 = [...r.meshes.map(x => ({ ...x, color: m[2] })), ...r.gems.map(x => ({ ...x, color: gemColor(x)[3] }))];
+  scene3 = [...r.meshes.map(x => ({ ...x, color: x.kind === 'engrave' ? shade(m[2], 0.35) : m[2] })), ...r.gems.map(x => ({ ...x, color: gemColor(x)[3] }))];
   const tris = scene3.reduce((a, x) => a + x.t.length / 9, 0);
   const id = G3().ringId(S.us), notes = [], bom = [];
   const note = (t, fix) => notes.push(fix ? { t, label: fix[0], set: fix[1] } : t);
@@ -368,6 +369,12 @@ function build3With(S) {
   const beads = r.meshes.filter(x => /Beads|Halo|Pavé/.test(x.part)).length;
   if (stones > 1) bom.push(`Setting: ${stones} stones in total${r.info.pave?.count ? `, pavé in ${r.info.pave.rows} row${r.info.pave.rows > 1 ? 's' : ''}` : ''}${r.info.halo ? `, halo of ${r.info.halo.count}` : ''}; beads raised and bright-cut`);
   if (r.info.cathedral) bom.push(`${r.info.cathedral.arches ? `Cathedral: ${r.info.cathedral.arches} arches rising from the shoulders to the head` : ''}${r.info.cathedral.arches && r.info.cathedral.bridge ? '; ' : ''}${r.info.cathedral.bridge ? `under-bridge: ${r.info.cathedral.bridge} rails joining the prongs` : ''}`);
+  const eg = r.info.engraving;
+  if (eg) {
+    bom.push(`Engraving "${S.engr.trim().toUpperCase()}" ${eg.where}: ${f1(eg.h)} mm letters over ${f1(eg.len)} mm; cut after casting and polishing`);
+    if (!eg.fit) note(`The engraving is too long for its space, so the letters were shrunk to ${f1(eg.h)} mm.`);
+    if (eg.h < 0.8) note(`Letters under 0.8 mm are hard to read and wear away quickly; shorten the text, or a laser engraver can manage down to about 0.5 mm.`);
+  }
   bom.push(`Wax / resin model ≈ ${f2(metalVol / 1000)} g · cast ≈ ${f2(metalVol / 1000 * m[1] * 1.4)} g metal with sprue`);
   // fit and clearance: measured from the real stone positions
   const C = isRing ? G3().clearance(D, r.info) : null;
@@ -418,7 +425,7 @@ function sizeRange(R) {
 function last3D() {
   const S = autoFit(window.__forgeS());
   return { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0,
-    bezelWall: S.bezelWall, style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm, cathedral: S.cathedral, bridge: S.bridge,
+    bezelWall: S.bezelWall, style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm, cathedral: S.cathedral, bridge: S.bridge, engr: S.engr, engrH: S.engrH, engrMirror: S.engrMirror,
     piece: S.piece, sigShape: S.sigShape, sigL: S.sigL, sigW: S.sigW, sigT: S.sigT, sigStone: S.sigStone, bId: S.bId, bW: S.bW, bT: S.bT, cuffGap: S.cuffGap,
     pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, plT: S.plT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT };
 }
@@ -499,6 +506,11 @@ function view3() {
       ${R.notes.filter(n => typeof n !== 'string').length > 1 ? `<button class="tag" style="--c:var(--mith);margin-top:8px" data-fix="all">Apply all fixes</button>` : ''}</div></div>` : `<div style="margin-top:12px"><div class="plate" style="--accent:var(--mith)"><div class="eb">Manufacturability checks</div><p class="small" style="margin:6px 0 0">All checks pass: walls, prongs and stone choice look workable.</p></div></div>`}
   ${R.C ? fitPanel(R.C) : ''}
   ${controls3()}
+  ${(S.piece || 'ring') !== 'earring' ? `${sec('Engraving')}<div class="ctl">
+    <label><span>Text ${S.piece === 'signet' && !S.sigStone ? '(monogram on the face)' : S.piece === 'pendant' ? '(back of the plate)' : '(inside the band)'}</span><input class="field" style="width:100%;margin:0" type="text" maxlength="30" data-k="engr" value="${esc(S.engr || '')}" placeholder="e.g. A & J 12.12.26 ♥" autocomplete="off"></label>
+    ${slider('engrH', 'Letter height (0 = auto)', 0, 6, 0.1)}
+    ${S.piece === 'signet' && !S.sigStone ? `<label><span>Cut as</span>${seg('engrMirror', [false, true], ['Monogram (reads normally)', 'Seal (mirror image)'])}</label>` : ''}
+    <p class="lab" style="margin:0;text-transform:none">Block capitals, numbers and . , - ' / + & ♥ ∞. Shown as a guide in the model; engraving is cut by hand or laser after casting, so it is not in the STL.</p></div>` : ''}
   ${range.length ? `${sec(R.piece === 'bangle' ? 'Weight across sizes' : 'Weight across ring sizes')}
   <div class="tbl"><table><thead><tr><th>Size</th><th>${esc(R.m[0])}</th></tr></thead><tbody>${range.map(([n, g]) => `<tr><td>${n}</td><td>${f2(g)} g</td></tr>`).join('')}</tbody></table></div>` : ''}
   ${sec('Weight in every metal')}
@@ -592,6 +604,10 @@ window.TelcharForgeMount = el => {
       const lab = document.getElementById('v-' + k); if (lab) lab.textContent = S[k] + (['us', 'count', 'sideRatio'].includes(k) ? '' : ['paveDeg', 'cuffGap'].includes(k) ? ' °' : k === 'shrink' ? ' %' : ' mm');
       if (S.mode === 'ring3d') { build3(); draw3(); } else { const R = compute(); document.getElementById('cad').innerHTML = window.TelcharFig(draw(R)); }
       clearTimeout(window.__ft); window.__ft = setTimeout(() => rerender(true), 250);
+    } else if (e.target.type === 'text') {
+      S[k] = e.target.value.slice(0, 30); commit(true);
+      if (S.mode === 'ring3d') { build3(); draw3(); }
+      clearTimeout(window.__ft); window.__ft = setTimeout(() => { rerender(true); const f = root.querySelector(`input[data-k="${k}"]`); if (f) f.setSelectionRange(f.value.length, f.value.length); }, 700);
     } else if (e.target.type === 'number') { S[k] = Math.max(0, +e.target.value || 0); commit(); clearTimeout(window.__ft); window.__ft = setTimeout(() => rerender(true), 400); }
   });
   el.addEventListener('change', e => { if (location.hash !== '#forge') return; const k = e.target.dataset.k; if (k && e.target.tagName === 'SELECT') { S[k] = +e.target.value; commit(); rerender(); } });

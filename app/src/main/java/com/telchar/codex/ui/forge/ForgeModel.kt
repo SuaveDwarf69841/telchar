@@ -103,6 +103,9 @@ data class Design(
     val bezelWall: Double = 0.5,
     val cathedral: Boolean = false,
     val bridge: Boolean = false,
+    val engr: String = "",
+    val engrH: Double = 0.0,
+    val engrMirror: Boolean = false,
 ) {
     fun toJson(): JSONObject = JSONObject()
         .put("mode", mode).put("us", us).put("width", width).put("thick", thick).put("profile", profile)
@@ -114,7 +117,7 @@ data class Design(
         .put("meleeMm", meleeMm).put("meleeGem", meleeGem).put("sideRatio", sideRatio).put("etern", etern).put("eternMm", eternMm)
         .put("piece", piece).put("sigShape", sigShape).put("sigL", sigL).put("sigW", sigW).put("sigT", sigT).put("sigStone", sigStone)
         .put("bId", bId).put("bW", bW).put("bT", bT).put("cuffGap", cuffGap).put("pShape3", pShape3).put("pL", pL).put("pWd", pWd).put("plT", plT)
-        .put("eType", eType).put("hoopD", hoopD).put("hoopT", hoopT).put("shrink", shrink).put("auto", auto).put("bezelWall", bezelWall).put("cathedral", cathedral).put("bridge", bridge)
+        .put("eType", eType).put("hoopD", hoopD).put("hoopT", hoopT).put("shrink", shrink).put("auto", auto).put("bezelWall", bezelWall).put("cathedral", cathedral).put("bridge", bridge).put("engr", engr).put("engrH", engrH).put("engrMirror", engrMirror)
 
     fun name(): String {
         val m = METALS[metal].name
@@ -158,7 +161,7 @@ data class Design(
                 sigW = o.optDouble("sigW", d.sigW), sigT = o.optDouble("sigT", d.sigT), sigStone = o.optBoolean("sigStone", false),
                 bId = o.optDouble("bId", d.bId), bW = o.optDouble("bW", d.bW), bT = o.optDouble("bT", d.bT), cuffGap = o.optDouble("cuffGap", 0.0),
                 pShape3 = o.optString("pShape3", d.pShape3), pL = o.optDouble("pL", d.pL), pWd = o.optDouble("pWd", d.pWd), plT = o.optDouble("plT", d.plT),
-                eType = o.optString("eType", d.eType), hoopD = o.optDouble("hoopD", d.hoopD), hoopT = o.optDouble("hoopT", d.hoopT), shrink = o.optDouble("shrink", 0.0), auto = o.optBoolean("auto", true), bezelWall = o.optDouble("bezelWall", 0.5), cathedral = o.optBoolean("cathedral", false), bridge = o.optBoolean("bridge", false),
+                eType = o.optString("eType", d.eType), hoopD = o.optDouble("hoopD", d.hoopD), hoopT = o.optDouble("hoopT", d.hoopT), shrink = o.optDouble("shrink", 0.0), auto = o.optBoolean("auto", true), bezelWall = o.optDouble("bezelWall", 0.5), cathedral = o.optBoolean("cathedral", false), bridge = o.optBoolean("bridge", false), engr = o.optString("engr", ""), engrH = o.optDouble("engrH", 0.0), engrMirror = o.optBoolean("engrMirror", false),
             )
         }
     }

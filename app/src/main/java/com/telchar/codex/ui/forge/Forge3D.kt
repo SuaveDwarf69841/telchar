@@ -90,7 +90,7 @@ private fun f2(x: Double) = "%.2f".format(x)
 fun Design.ringSpec() = RingSpec(
     us, profile, wTop, wBot, tTop, tBot, cut3, stoneMm, head, setH, prongD,
     style, style != "eternity" && pave, paveDeg, meleeMm, sideRatio, etern, eternMm,
-    piece, sigShape, sigL, sigW, sigT, sigStone, bId, bW, bT, cuffGap, pShape3, pL, pWd, plT, eType, hoopD, hoopT, bezelWall, cathedral, bridge,
+    piece, sigShape, sigL, sigW, sigT, sigStone, bId, bW, bT, cuffGap, pShape3, pL, pWd, plT, eType, hoopD, hoopT, bezelWall, cathedral, bridge, engr, engrH, engrMirror,
 )
 
 // ---------- auto-fit engine ----------
@@ -229,6 +229,11 @@ fun Design.computeRaw3(): Forge3Result {
     if (info.cathArches > 0 || info.bridgeRails > 0) bom += listOfNotNull(
         if (info.cathArches > 0) "Cathedral: ${info.cathArches} arches rising from the shoulders to the head" else null,
         if (info.bridgeRails > 0) "under-bridge: ${info.bridgeRails} rails joining the prongs" else null).joinToString("; ")
+    if (info.engrWhere.isNotEmpty()) {
+        bom += "Engraving \"${engr.trim().uppercase()}\" ${info.engrWhere}: ${f1(info.engrH)} mm letters over ${f1(info.engrLen)} mm; cut after casting and polishing"
+        if (!info.engrFit) notes += Check("The engraving is too long for its space, so the letters were shrunk to ${f1(info.engrH)} mm.")
+        if (info.engrH < 0.8) notes += Check("Letters under 0.8 mm are hard to read and wear away quickly; shorten the text, or a laser engraver can manage down to about 0.5 mm.")
+    }
     bom += "Wax / resin model ≈ ${f2(metalVol / 1000)} g · cast ≈ ${f2(metalVol / 1000 * m.density * 1.4)} g metal with sprue"
     // fit and clearance, measured from the real stone positions
     val clear = if (isRing) Geo3D.clearance(spec, info) else null
@@ -540,6 +545,21 @@ fun LazyListScope.forge3dItems(
                 }
             }
             if (d.eType == "stud") stoneItems(d, onChange)
+        }
+    }
+    if (d.piece != "earring") {
+        item { Sec("Engraving") }
+        item {
+            Controls {
+                val where = if (d.piece == "signet" && !d.sigStone) "monogram on the face" else if (d.piece == "pendant") "back of the plate" else "inside the band"
+                TextRow("Text ($where)", d.engr) { onChange(d.copy(engr = it)) }
+                SliderRow("Letter height (0 = auto)", d.engrH, 0.0, 6.0, 0.1) { onChange(d.copy(engrH = it)) }
+                if (d.piece == "signet" && !d.sigStone) {
+                    Label("Cut as")
+                    Choices(listOf("mono", "seal"), if (d.engrMirror) "seal" else "mono", labels = listOf("Monogram", "Seal (mirror)")) { onChange(d.copy(engrMirror = it == "seal")) }
+                }
+                Text("Block capitals, numbers and . , - ' / + & ♥ ∞. Shown as a guide in the model; engraving is cut by hand or laser after casting, so it is not in the STL.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
+            }
         }
     }
     val range = d.sizeRange(r)

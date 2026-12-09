@@ -354,6 +354,96 @@ G.cathedral = function (D, d, frame, lift, pd, seat, opt = {}) {
   return out;
 };
 
+// ---------- engraving ----------
+// A single-stroke block font on a 4 × 6 grid (cap height 6), the way an engraver or laser traces letters.
+const O_ = [[1, 0], [0, 1], [0, 5], [1, 6], [3, 6], [4, 5], [4, 1], [3, 0], [1, 0]], P_ = [[0, 0], [0, 6], [3, 6], [4, 5], [4, 4], [3, 3], [0, 3]];
+G.FONT = {
+  A: [[[0, 0], [2, 6], [4, 0]], [[1, 3], [3, 3]]], B: [[[0, 0], [0, 6], [3, 6], [4, 5], [4, 4], [3, 3], [0, 3]], [[3, 3], [4, 2], [4, 1], [3, 0], [0, 0]]],
+  C: [[[4, 5], [3, 6], [1, 6], [0, 5], [0, 1], [1, 0], [3, 0], [4, 1]]], D: [[[0, 0], [0, 6], [3, 6], [4, 5], [4, 1], [3, 0], [0, 0]]],
+  E: [[[4, 6], [0, 6], [0, 0], [4, 0]], [[0, 3], [3, 3]]], F: [[[4, 6], [0, 6], [0, 0]], [[0, 3], [3, 3]]],
+  G: [[[4, 5], [3, 6], [1, 6], [0, 5], [0, 1], [1, 0], [3, 0], [4, 1], [4, 3], [2, 3]]], H: [[[0, 0], [0, 6]], [[4, 0], [4, 6]], [[0, 3], [4, 3]]],
+  I: [[[1, 6], [3, 6]], [[2, 6], [2, 0]], [[1, 0], [3, 0]]], J: [[[4, 6], [4, 1], [3, 0], [1, 0], [0, 1]]],
+  K: [[[0, 0], [0, 6]], [[4, 6], [0, 2]], [[1, 3], [4, 0]]], L: [[[0, 6], [0, 0], [4, 0]]],
+  M: [[[0, 0], [0, 6], [2, 3], [4, 6], [4, 0]]], N: [[[0, 0], [0, 6], [4, 0], [4, 6]]], O: [O_], P: [P_],
+  Q: [O_, [[2, 2], [4, 0]]], R: [P_, [[2, 3], [4, 0]]],
+  S: [[[4, 5], [3, 6], [1, 6], [0, 5], [0, 4], [1, 3], [3, 3], [4, 2], [4, 1], [3, 0], [1, 0], [0, 1]]],
+  T: [[[0, 6], [4, 6]], [[2, 6], [2, 0]]], U: [[[0, 6], [0, 1], [1, 0], [3, 0], [4, 1], [4, 6]]], V: [[[0, 6], [2, 0], [4, 6]]],
+  W: [[[0, 6], [1, 0], [2, 4], [3, 0], [4, 6]]], X: [[[0, 6], [4, 0]], [[0, 0], [4, 6]]], Y: [[[0, 6], [2, 3], [4, 6]], [[2, 3], [2, 0]]],
+  Z: [[[0, 6], [4, 6], [0, 0], [4, 0]]],
+  0: [O_, [[0, 1], [4, 5]]], 1: [[[1, 5], [2, 6], [2, 0]], [[1, 0], [3, 0]]], 2: [[[0, 5], [1, 6], [3, 6], [4, 5], [4, 4], [0, 0], [4, 0]]],
+  3: [[[0, 5], [1, 6], [3, 6], [4, 5], [4, 4], [3, 3], [4, 2], [4, 1], [3, 0], [1, 0], [0, 1]], [[1, 3], [3, 3]]],
+  4: [[[3, 0], [3, 6], [0, 2], [4, 2]]], 5: [[[4, 6], [0, 6], [0, 3], [3, 3], [4, 2], [4, 1], [3, 0], [0, 0]]],
+  6: [[[4, 5], [3, 6], [1, 6], [0, 5], [0, 1], [1, 0], [3, 0], [4, 1], [4, 2], [3, 3], [0, 3]]], 7: [[[0, 6], [4, 6], [1, 0]]],
+  8: [[[1, 3], [0, 4], [0, 5], [1, 6], [3, 6], [4, 5], [4, 4], [3, 3], [1, 3], [0, 2], [0, 1], [1, 0], [3, 0], [4, 1], [4, 2], [3, 3]]],
+  9: [[[4, 3], [1, 3], [0, 4], [0, 5], [1, 6], [3, 6], [4, 5], [4, 1], [3, 0], [1, 0]]],
+  '.': [[[2, 0], [2, 0.5]]], ',': [[[2, 0.6], [1.5, -0.8]]], '-': [[[1, 3], [3, 3]]], "'": [[[2, 6], [2, 4.5]]], '/': [[[0, 0], [4, 6]]],
+  '+': [[[2, 1.5], [2, 4.5]], [[0.5, 3], [3.5, 3]]], '&': [[[4, 0], [1, 4], [1, 5], [2, 6], [3, 5], [3, 4], [0, 2], [0, 1], [1, 0], [2, 0], [4, 2]]],
+  '♥': [[[2, 0], [0, 3], [0, 5], [1, 6], [2, 5], [3, 6], [4, 5], [4, 3], [2, 0]]], '∞': [[[2, 3], [3, 4], [4, 3.5], [4, 2.5], [3, 2], [2, 3], [1, 4], [0, 3.5], [0, 2.5], [1, 2], [2, 3]]],
+};
+// lays a string out as strokes in glyph units (cap height 6); unknown characters become spaces
+G.strokeText = function (str) {
+  const strokes = []; let x = 0;
+  for (const ch of String(str || '').toUpperCase()) {
+    const g = G.FONT[ch];
+    if (g) for (const st of g) strokes.push(st.map(([a, b]) => [a + x, b]));
+    x += ch === ' ' ? 3.5 : 5.5;
+  }
+  return { strokes, width: Math.max(0, x - 1.5) };
+};
+// engraving as thin grooves: strokes are densified and mapped onto a surface by map(u, v) → [point, ...];
+// returned as one mesh for display (engraving is cut after casting, so it is left out of volume and STL)
+G.engraveMesh = function (str, h, map, r) {
+  const { strokes, width } = G.strokeText(str), k = h / 6, parts = [];
+  for (const st of strokes) {
+    const pts = [];
+    for (let i = 0; i < st.length - 1; i++) {
+      const a = st[i], b = st[i + 1], L = Math.hypot(b[0] - a[0], b[1] - a[1]) * k, n = Math.max(1, Math.ceil(L / 0.25));
+      for (let j = 0; j < n; j++) pts.push([a[0] + (b[0] - a[0]) * j / n, a[1] + (b[1] - a[1]) * j / n]);
+    }
+    pts.push(st[st.length - 1]);
+    const P = pts.map(([gx, gy]) => map((gx - width / 2) * k, (gy - 3) * k));
+    if (P.length === 1 || Math.hypot(...P[0].map((x, i) => x - P[P.length - 1][i])) < 1e-6 && P.length === 2) P.push(P[0].map((x, i) => x + (i === 2 ? r : 0)));
+    parts.push(G.tube(P, P.map(() => r), 6));
+  }
+  return { t: cat(parts), width: width * k };
+};
+// where the engraving goes for each piece; returns { mesh, where, h, fit }
+G.engraving = function (D, info) {
+  const text = String(D.engr || '').trim(); if (!text) return null;
+  const piece = D.piece || 'ring', rin = G.ringId(D.us) / 2;
+  const glyphW = G.strokeText(text).width / 6; // width per mm of letter height
+  if (piece === 'ring' || piece === 'bangle' || (piece === 'signet' && D.sigStone)) {
+    // inside the shank, centred opposite the head, reading from inside with the letters' tops toward one edge
+    const r0 = piece === 'bangle' ? D.bId / 2 : rin, W = piece === 'bangle' ? D.bW : D.wBot;
+    const maxH = Math.max(0.6, W - 0.6), maxL = Math.PI * r0 * 0.9;
+    let h = D.engrH > 0 ? Math.min(D.engrH, maxH) : Math.min(1.2, maxH);
+    const fit = glyphW * h <= maxL; if (!fit) h = maxL / glyphW;
+    const r = Math.max(0.05, h * 0.07), rr = r0 + r - 0.04;
+    const m = G.engraveMesh(text, h, (u, v) => { const a = -Math.PI / 2 - u / r0; return [Math.cos(a) * rr, Math.sin(a) * rr, v]; }, r);
+    return { t: m.t, where: piece === 'bangle' ? 'inside the bangle' : 'inside the band', h, fit, len: m.width };
+  }
+  if (piece === 'signet') {
+    // a monogram on the face, as large as the inset face allows; a seal is cut in mirror image
+    const faceTop = rin + Math.max(D.tTop, 1.6) + D.sigT * 0.75 + D.sigT * 0.25, inW = D.sigW - 1.6, inL = D.sigL - 1.6;
+    let h = D.engrH > 0 ? D.engrH : Math.min(inL * 0.6, inW / Math.max(0.8, glyphW));
+    const fit = glyphW * h <= inW && h <= inL; if (!fit) h = Math.min(inL, inW / glyphW);
+    const r = Math.min(0.25, Math.max(0.08, h * 0.05)), mir = D.engrMirror ? -1 : 1;
+    const m = G.engraveMesh(text, h, (u, v) => [mir * u, faceTop - r + 0.05, -v], r);
+    return { t: m.t, where: D.engrMirror ? 'on the face, mirrored as a seal' : 'on the face', h, fit, len: m.width };
+  }
+  if (piece === 'pendant') {
+    // the back of the plate, reading with the bail at the top
+    const zs = []; const out = shape2(D.pShape3, D.pL, D.pWd); for (const p of out) zs.push(p[1]);
+    const inW = D.pWd - 3, maxH = (Math.max(...zs) - Math.min(...zs)) * 0.25;
+    let h = D.engrH > 0 ? Math.min(D.engrH, maxH) : Math.min(2.5, maxH);
+    const fit = glyphW * h <= inW; if (!fit) h = inW / glyphW;
+    const r = Math.min(0.2, Math.max(0.06, h * 0.06));
+    const m = G.engraveMesh(text, h, (u, v) => [u, -D.plT + r - 0.05, v], r);
+    return { t: m.t, where: 'on the back of the plate', h, fit, len: m.width };
+  }
+  return null;
+};
+
 // ---------- clearance analysis ----------
 // Measures the gaps that decide whether a design can be cast and set: stone to stone, seat floors, culets and the halo gallery.
 // Returns metrics plus a list of problems, each with a position for the 3D marker.
@@ -506,6 +596,11 @@ G.mul = function (a, b) {
 const ID3 = [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0];
 
 G.buildPiece = function (D) {
+  const r = buildPiece0(D), e = G.engraving(D, r.info);
+  if (e) { r.meshes.push({ kind: 'engrave', part: 'Engraving', t: e.t }); r.info.engraving = { where: e.where, h: e.h, fit: e.fit, len: e.len }; }
+  return r;
+};
+function buildPiece0(D) {
   const piece = D.piece || 'ring';
   if (piece === 'ring') return G.buildRing(D);
   const meshes = [], gems = [], info = { seat: 0 };
