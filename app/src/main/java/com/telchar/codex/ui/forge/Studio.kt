@@ -1054,6 +1054,20 @@ object Studio {
         .map { (k, list) -> val count = list.sumOf { gemPieces(it) }; StoneLine(k.first, k.second, k.third, count, carats(k.second, k.third, k.first)) }
         .sortedWith(compareBy({ -it.size }, { it.cut }))
 
+    /** Pairs of single stones whose girdles are closer than [minGap] mm (negative means they overlap). Arrays are skipped. */
+    fun stoneClashes(s: Scene, minGap: Double = 0.1): List<Triple<SObj, SObj, Double>> {
+        val g = s.objs.filter { it.mat == "gem" && it.kind == "gem" && !it.hidden && it.mods.isEmpty() }
+        val out = ArrayList<Triple<SObj, SObj, Double>>()
+        for (i in g.indices) for (j in i + 1 until g.size) {
+            val a = g[i]; val b = g[j]
+            val ra = a.n("size") * abs(a.sx) / 2; val rb = b.n("size") * abs(b.sx) / 2
+            val dx = a.x - b.x; val dy = a.y - b.y; val dz = a.z - b.z
+            val d = sqrt(dx * dx + dy * dy + dz * dz) - ra - rb
+            if (d < minGap) out.add(Triple(a, b, d))
+        }
+        return out.sortedBy { it.third }
+    }
+
     // ---------------- persistence ----------------
     private fun enc(t: DoubleArray): String {
         val bb = ByteBuffer.allocate(t.size * 4).order(ByteOrder.LITTLE_ENDIAN); t.forEach { bb.putFloat(it.toFloat()) }

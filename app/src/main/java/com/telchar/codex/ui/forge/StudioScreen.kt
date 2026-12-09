@@ -565,6 +565,15 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         Eyebrow("Stone schedule", color = Forge.Mithril)
                         Spacer(Modifier.height(4.dp))
                         sched.forEach { l -> Text("${l.count} × ${GEMS[l.gem].name} ${l.cut} ${f2(l.size)} mm · ${f2(l.ct)} ct each · ${f2(l.ct * l.count)} ct", color = Forge.Text, style = MaterialTheme.typography.bodySmall, fontFamily = Mono) }
+                        val clashes = remember(sc.objs) { Studio.stoneClashes(sc) }
+                        if (clashes.isNotEmpty()) {
+                            Spacer(Modifier.height(6.dp))
+                            Text("${clashes.size} stone pair${if (clashes.size == 1) "" else "s"} closer than 0.1 mm: girdles that touch chip when set. Tap one to select it.", color = Forge.Ember, style = MaterialTheme.typography.bodySmall)
+                            clashes.take(6).forEach { (a, b, d) ->
+                                Text("${a.name} ↔ ${b.name} · ${if (d < 0) "overlap ${f2(-d)}" else "gap ${f2(d)}"} mm", color = Forge.Text, style = MaterialTheme.typography.bodySmall, fontFamily = Mono,
+                                    modifier = Modifier.clickable { st.change(sc.select(a.id), false) }.padding(vertical = 2.dp))
+                            }
+                        }
                     }
                     if (stats.byMetal.size > 1) Text(stats.byMetal.entries.joinToString(" · ") { (k, v) -> "${METALS[k].name} ${f2(v / 1000 * METALS[k].density)} g" }, color = Forge.Muted, style = MaterialTheme.typography.bodySmall, fontFamily = Mono)
                     Text("Weights add every metal object. Where parts overlap, Union them for an exact figure.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
