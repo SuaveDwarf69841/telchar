@@ -189,6 +189,7 @@ class StudioState(context: Context) {
     var sculptR by mutableStateOf(2.0)
     var sculptK by mutableStateOf(1.0)
     var sculptMirror by mutableStateOf(true)
+    var inscribe by mutableStateOf("FOREVER")
     var lesson by mutableStateOf(context.getSharedPreferences("telchar_studio", Context.MODE_PRIVATE).let { p ->
         val l = p.getInt("pendingLesson", -1); if (l >= 0) p.edit().remove("pendingLesson").apply(); l })
     var step by mutableStateOf(0)
@@ -994,6 +995,7 @@ private val COMMAND_MAP = listOf(
     "Section / ClippingPlane" to "Section view under the viewport",
     "Thickness analysis" to "Walls toggle: red under 0.5 mm",
     "Sculpt / SubD" to "Sculpt mode, Subdivide and Smooth modifiers",
+    "Engrave / Text on surface" to "Lettering part with Flow along curve; ring inscriptions from the band's Object panel",
     "Export STL / OBJ" to "Export: metal STL with shrinkage, all STL, OBJ for rendering",
 )
 
@@ -1125,6 +1127,14 @@ private fun ObjectPanel(o: SObj, st: StudioState) {
         }
         Studio.params(o.kind).forEach { p ->
             SliderRow(p.label, o.n(p.key), p.min, p.max, p.step, p.unit) { st.edit(o.with(p.key, it)) }
+        }
+        if (o.mat == "metal" && Studio.ringUs(o) != null) {
+            Label("Inscription inside the band")
+            TextRowKeyed(o.id + 9_000_000, "Words", st.inscribe) { st.inscribe = it.take(40) }
+            Chip("✎ Engrave inside", false, color = Forge.Rose) {
+                Studio.inscription(o, st.inscribe.ifBlank { "FOREVER" })?.let { c -> st.change(st.scene.add(c).select(o.id)) }
+            }
+            Text("Adds the lettering as a cutter round the palm side of the band, 0.3 mm deep, sized to the band's width. Then use Cut all seat cutters. Machine engravers cut 0.2–0.3 mm; anything shallower wears away.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
         }
         if (o.kind == "gem") {
             val cut = o.s.ifEmpty { "round" }; val ct = Studio.carats(cut, o.n("size"), o.gem)

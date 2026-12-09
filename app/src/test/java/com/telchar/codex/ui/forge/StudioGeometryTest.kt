@@ -125,6 +125,15 @@ class StudioGeometryTest {
         assertTrue(t, t.contains("METAL") && t.contains("STONES") && t.contains("Ring size: US 7.00") && t.contains("3 stones"))
     }
 
+    @Test fun inscriptionCutsIntoTheInsideOfTheBand() {
+        for (profile in listOf("flat", "comfort")) {
+            val band = SObj(1, "b", "shank", mapOf("us" to 7.0, "wTop" to 3.0, "wBot" to 2.5, "tTop" to 1.8, "tBot" to 1.5), s = profile)
+            val bw = Studio.world(band); val iw = Studio.world(Studio.inscription(band, "Forever yours")!!)
+            val removed = Geo3D.volume(bw) - Geo3D.volume(Csg.subtract(bw, iw))
+            assertTrue("$profile removed $removed", removed in 3.0..5.5)
+        }
+    }
+
     @Test fun sceneSurvivesJson() {
         val s = Studio.template("trilogy")
         val r = Studio.fromJson(Studio.toJson(s))

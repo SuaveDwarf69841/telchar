@@ -167,12 +167,20 @@ object Csg {
 
     /** Splits a triangle soup into its connected closed pieces (by shared welded vertices). */
     fun shells(t: DoubleArray): List<DoubleArray> {
+        // triangles join a shell through shared edges, not shared points: two wires that merely touch at an
+        // end (letter strokes, filigree) stay separate solids
         val ix = Indexed.of(t); val nt = ix.f.size / 3; if (nt == 0) return emptyList()
-        val par = IntArray(ix.nv) { it }
+        val par = IntArray(nt) { it }
         fun find(x: Int): Int { var r = x; while (par[r] != r) { par[r] = par[par[r]]; r = par[r] }; return r }
-        for (i in 0 until nt) { val a0 = find(ix.f[i * 3]); for (k in 1..2) { val b0 = find(ix.f[i * 3 + k]); if (a0 != b0) par[b0] = a0 } }
+        val firstTri = HashMap<Long, Int>(nt * 2)
+        for (i in 0 until nt) for (k in 0 until 3) {
+            val a = ix.f[i * 3 + k]; val b = ix.f[i * 3 + (k + 1) % 3]; if (a == b) continue
+            val key = if (a < b) (a.toLong() shl 32) or b.toLong() else (b.toLong() shl 32) or a.toLong()
+            val j = firstTri.putIfAbsent(key, i)
+            if (j != null) { val ra = find(i); val rb = find(j); if (ra != rb) par[rb] = ra }
+        }
         val groups = LinkedHashMap<Int, ArrayList<Int>>()
-        for (i in 0 until nt) groups.getOrPut(find(ix.f[i * 3])) { ArrayList() } += i
+        for (i in 0 until nt) groups.getOrPut(find(i)) { ArrayList() } += i
         if (groups.size == 1) return listOf(t)
         return groups.values.map { tris -> DoubleArray(tris.size * 9).also { o -> tris.forEachIndexed { k, i -> System.arraycopy(t, i * 9, o, k * 9, 9) } } }
     }

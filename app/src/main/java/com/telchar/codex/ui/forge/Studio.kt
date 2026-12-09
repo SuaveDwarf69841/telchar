@@ -520,7 +520,23 @@ object Studio {
             }
             "text" -> {
                 val (strokes, width) = Geo3D.strokeText(o.s.ifEmpty { "TELCHAR" }); val kk = n("h") / 6; val r = n("wire")
-                cat(strokes.map { st ->
+                // a stroke that turns sharply (E, M, W…) is split at the corner, with a ball in the joint: one tube
+                // folding back over itself is not a valid solid and spoils booleans on lettering
+                val runs = ArrayList<List<DoubleArray>>(); val joints = ArrayList<DoubleArray>()
+                for (st in strokes) {
+                    var cur = arrayListOf(st[0])
+                    for (i in 1 until st.size) {
+                        cur += st[i]
+                        if (i < st.size - 1) {
+                            val ax = st[i][0] - st[i - 1][0]; val ay = st[i][1] - st[i - 1][1]; val bx = st[i + 1][0] - st[i][0]; val by = st[i + 1][1] - st[i][1]
+                            val cosT = (ax * bx + ay * by) / max(1e-9, hypot(ax, ay) * hypot(bx, by))
+                            if (cosT < 0.6) { runs += cur; joints += st[i]; cur = arrayListOf(st[i]) }
+                        }
+                    }
+                    runs += cur
+                }
+                val ball = run { val prof = List(7) { i -> val a = PI * i / 6; doubleArrayOf(sin(a) * r, -cos(a) * r) }; lathe(prof, 8) }
+                cat(joints.map { j -> val x = (j[0] - width / 2) * kk; val y = j[1] * kk + r; mapPts(ball) { px, py, pz, o -> o[0] = px + x; o[1] = py + y; o[2] = pz } } + runs.map { st ->
                     val dense = ArrayList<DoubleArray>()
                     for (i in 0 until st.size - 1) { val a = st[i]; val b = st[i + 1]; val c = max(1, ceil(hypot(b[0] - a[0], b[1] - a[1]) * kk / 0.2).toInt()); for (j in 0 until c) dense += doubleArrayOf(a[0] + (b[0] - a[0]) * j / c, a[1] + (b[1] - a[1]) * j / c) }
                     dense += st.last()
@@ -733,6 +749,29 @@ object Studio {
     // ---------------- analysis ----------------
     class Stats(val metalMm3: Double, val gemCt: Double, val gemCount: Int, val bounds: DoubleArray, val tris: Int, val byMetal: Map<Int, Double> = emptyMap()) {
         val grams: Double get() = byMetal.entries.sumOf { (k, v) -> v / 1000 * METALS[k].density }
+    }
+
+    /**
+     * A cutter that engraves [text] round the inside of a ring, centred at the bottom of the band and reading
+     * from inside the ring. Letters are sized to the band's width and cut [depth] mm into the metal.
+     */
+    fun inscription(band: SObj, text: String, depth: Double = 0.3): SObj? {
+        val us = ringUs(band) ?: return null
+        val tag = ringTag(band); val cx = tag["ringCx"] ?: 0.0; val cy = tag["ringCy"] ?: 0.0
+        val width = if (band.kind == "shank") band.n("wBot") else if (band.kind == "strip") band.n("d") else 2.0
+        val h = (width - 0.6).coerceIn(0.8, 2.4); val stroke = (h * 0.09).coerceIn(0.1, 0.25)
+        val raw = local(SObj(0, "t", "text", mapOf("h" to h, "wire" to stroke), s = text.uppercase()))
+        if (raw.isEmpty()) return null
+        val bb = bounds(raw); val mx = (bb[0] + bb[3]) / 2; val my = (bb[1] + bb[4]) / 2
+        // lay the letters on the inside surface: up becomes the ring axis, the face turns toward the centre
+        val laid = mapPts(raw) { x, y, z, o -> o[0] = x - mx; o[1] = -z; o[2] = y - my }
+        val rIn = Geo3D.ringId(us) / 2
+        // a comfort-fit band domes inward across its width, so the letters need extra reach at their edges
+        val reach = depth + if (band.kind == "shank" && band.s == "comfort") 0.25 else 0.0
+        val bent = applyMod(laid, Mod("bend", rIn, reach - stroke))
+        // turn it to the bottom of the band, where it sits against the palm side and is easiest to read
+        val turned = mapPts(bent) { x, y, z, o -> o[0] = -x + cx; o[1] = -y + cy; o[2] = z }
+        return SObj(0, "Inscription", "mesh", baked = Baked(turned), mat = "cutter", layer = 1)
     }
 
     /** A plain-text spec sheet: what a supplier needs to quote stones and casting, and a client needs to approve. */
@@ -1355,9 +1394,9 @@ object Studio {
     fun fingerClearance(s: Scene): List<Pair<SObj, Double>> {
         val band = s.objs.firstOrNull { !it.hidden && it.mat == "metal" && ringUs(it) != null } ?: return emptyList()
         val us = ringUs(band) ?: return emptyList()
-        val bb = if (band.p.containsKey("ringCx")) null else boundsOf(world(band))
         // a tagged mesh stores its ring centre in its own coordinates (it was baked at the origin), so add its move
-        val cx = band.p["ringCx"]?.let { it + band.x } ?: ((bb!![0] + bb[3]) / 2); val cy = band.p["ringCy"]?.let { it + band.y } ?: ((bb!![1] + bb[4]) / 2); val rIn = Geo3D.ringId(us) / 2
+        val tag = if (band.p.containsKey("ringCx")) null else ringTag(band)
+        val cx = band.p["ringCx"]?.let { it + band.x } ?: tag!!.getValue("ringCx"); val cy = band.p["ringCy"]?.let { it + band.y } ?: tag!!.getValue("ringCy"); val rIn = Geo3D.ringId(us) / 2
         return s.objs.filter { it.mat == "gem" && !it.hidden }.map { g ->
             val t = world(g); var best = Double.MAX_VALUE; var i = 0
             while (i < t.size) { val d = hypot(t[i] - cx, t[i + 1] - cy); if (d < best) best = d; i += 3 }
@@ -1377,8 +1416,13 @@ object Studio {
         if (o.p.containsKey("ringUs")) return o.p.filterKeys { it.startsWith("ring") }.toMutableMap().also { m ->
             // the new mesh is baked in world space at the origin: fold this object's move into the stored centre
             m["ringCx"] = (m["ringCx"] ?: 0.0) + o.x; m["ringCy"] = (m["ringCy"] ?: 0.0) + o.y }
-        val us = ringUs(o) ?: return emptyMap(); val bb = boundsOf(world(o))
-        return mapOf("ringUs" to us, "ringCx" to (bb[0] + bb[3]) / 2, "ringCy" to (bb[1] + bb[4]) / 2)
+        val us = ringUs(o) ?: return emptyMap(); val w = world(o); val bb = boundsOf(w)
+        // the hole's centre, not the box's: a band thicker at the top than the bottom has its hole below the box centre
+        val cx = (bb[0] + bb[3]) / 2; val guess = (bb[1] + bb[4]) / 2
+        var top = Double.MAX_VALUE; var bot = -Double.MAX_VALUE; var i = 0
+        while (i < w.size) { if (abs(w[i] - cx) < 0.6) { val y = w[i + 1]; if (y > guess && y < top) top = y; if (y < guess && y > bot) bot = y }; i += 3 }
+        val cy = if (top < Double.MAX_VALUE && bot > -Double.MAX_VALUE) (top + bot) / 2 else guess
+        return mapOf("ringUs" to us, "ringCx" to cx, "ringCy" to cy)
     }
 
     /** The ring size of the scene's band, if it has one: from a shank, a profile ring or a strip bent to a ring. */
