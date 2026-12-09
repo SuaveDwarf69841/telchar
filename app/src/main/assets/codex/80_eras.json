@@ -1,0 +1,2994 @@
+{
+ "eras": [
+  {
+   "id": "bronze-age",
+   "name": "Bronze Age gold",
+   "period": "c. 3000–800 BCE",
+   "start": -3000,
+   "region": "Europe, Near East",
+   "summary": "The first goldsmiths hammered native gold into sheet, lunulae, torcs and spirals, and learned to cast bronze in stone and clay moulds. Gold was worked cold or annealed in charcoal fires, joined by folding, riveting and early soldering.",
+   "hallmarks": [
+    "Sheet gold lunulae and collars with incised geometric lines",
+    "Twisted bar torcs",
+    "Spiral wire rings and hair ornaments",
+    "Repoussé dots and lines punched from the back"
+   ],
+   "materials": [
+    "Native gold",
+    "Bronze",
+    "Amber",
+    "Jet"
+   ],
+   "techniques": [
+    "forging-silver",
+    "annealing",
+    "repousse"
+   ],
+   "iconic": [
+    "Irish gold lunulae",
+    "Mold Cape (Wales)",
+    "Nebra sky disc (gold inlay on bronze)"
+   ],
+   "fig": {
+    "cap": "Motif: Bronze Age gold",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M60,40 C120,120 200,120 260,40",
+      "s": "gold",
+      "w": 4
+     },
+     {
+      "p": "M60,40 C120,100 200,100 260,40",
+      "s": "gold",
+      "w": 2
+     },
+     {
+      "p": "M70,30 L80,50 L60,50 Z",
+      "f": "gold"
+     },
+     {
+      "p": "M250,30 L260,50 L240,50 Z",
+      "f": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mesopotamia",
+   "name": "Mesopotamia and Ur",
+   "period": "c. 2600–500 BCE",
+   "start": -2600,
+   "region": "Sumer, Babylon, Assyria",
+   "summary": "The royal tombs of Ur reveal astonishingly refined goldwork: gold leaf headdresses, carnelian and lapis bead strings, early granulation, filigree and cloisonné-style inlay. Long-distance trade brought lapis lazuli from Afghanistan.",
+   "hallmarks": [
+    "Gold leaf willow and beech leaves on headdresses",
+    "Lapis lazuli and carnelian bead collars",
+    "Early granulation and loop-in-loop chain",
+    "Inlaid cells of stone"
+   ],
+   "materials": [
+    "Gold",
+    "Silver",
+    "Lapis lazuli",
+    "Carnelian"
+   ],
+   "techniques": [
+    "granulation",
+    "loop-in-loop"
+   ],
+   "iconic": [
+    "Queen Puabi's headdress, Ur",
+    "Ram in a Thicket"
+   ],
+   "fig": {
+    "cap": "Motif: Mesopotamia and Ur",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M60,90 C54,60 66,40 76,30 C86,40 98,60 92,90 Z",
+      "f": "gold",
+      "o": 0.85
+     },
+     {
+      "l": [
+       76,
+       34,
+       76,
+       88
+      ],
+      "s": "ember",
+      "w": 1
+     },
+     {
+      "p": "M93,90 C87,60 99,40 109,30 C119,40 131,60 125,90 Z",
+      "f": "gold",
+      "o": 0.85
+     },
+     {
+      "l": [
+       109,
+       34,
+       109,
+       88
+      ],
+      "s": "ember",
+      "w": 1
+     },
+     {
+      "p": "M126,90 C120,60 132,40 142,30 C152,40 164,60 158,90 Z",
+      "f": "gold",
+      "o": 0.85
+     },
+     {
+      "l": [
+       142,
+       34,
+       142,
+       88
+      ],
+      "s": "ember",
+      "w": 1
+     },
+     {
+      "p": "M159,90 C153,60 165,40 175,30 C185,40 197,60 191,90 Z",
+      "f": "gold",
+      "o": 0.85
+     },
+     {
+      "l": [
+       175,
+       34,
+       175,
+       88
+      ],
+      "s": "ember",
+      "w": 1
+     },
+     {
+      "p": "M192,90 C186,60 198,40 208,30 C218,40 230,60 224,90 Z",
+      "f": "gold",
+      "o": 0.85
+     },
+     {
+      "l": [
+       208,
+       34,
+       208,
+       88
+      ],
+      "s": "ember",
+      "w": 1
+     },
+     {
+      "p": "M225,90 C219,60 231,40 241,30 C251,40 263,60 257,90 Z",
+      "f": "gold",
+      "o": 0.85
+     },
+     {
+      "l": [
+       241,
+       34,
+       241,
+       88
+      ],
+      "s": "ember",
+      "w": 1
+     },
+     {
+      "p": "M258,90 C252,60 264,40 274,30 C284,40 296,60 290,90 Z",
+      "f": "gold",
+      "o": 0.85
+     },
+     {
+      "l": [
+       274,
+       34,
+       274,
+       88
+      ],
+      "s": "ember",
+      "w": 1
+     },
+     {
+      "c": [
+       76,
+       104,
+       5
+      ],
+      "f": "blue"
+     },
+     {
+      "c": [
+       109,
+       104,
+       5
+      ],
+      "f": "blue"
+     },
+     {
+      "c": [
+       142,
+       104,
+       5
+      ],
+      "f": "blue"
+     },
+     {
+      "c": [
+       175,
+       104,
+       5
+      ],
+      "f": "blue"
+     },
+     {
+      "c": [
+       208,
+       104,
+       5
+      ],
+      "f": "blue"
+     },
+     {
+      "c": [
+       241,
+       104,
+       5
+      ],
+      "f": "blue"
+     },
+     {
+      "c": [
+       274,
+       104,
+       5
+      ],
+      "f": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ancient-egypt",
+   "name": "Ancient Egypt",
+   "period": "c. 3100–30 BCE",
+   "start": -3100,
+   "region": "Nile valley",
+   "summary": "Egyptian goldsmiths combined gold with coloured stones and glass in cloisonné-like inlay, created broad collars, pectorals and scarabs, and used granulation and wire work. Gold was the flesh of the gods and jewellery carried protective symbols.",
+   "hallmarks": [
+    "Broad wesekh collars of many rows of beads",
+    "Pectorals with inlaid cells of carnelian, turquoise and lapis",
+    "Scarabs, wedjat eyes and lotus motifs",
+    "Inlay set in soldered gold cells"
+   ],
+   "materials": [
+    "Gold",
+    "Electrum",
+    "Carnelian",
+    "Turquoise",
+    "Lapis lazuli",
+    "Faience",
+    "Glass"
+   ],
+   "techniques": [
+    "granulation",
+    "karat-alloying",
+    "cloisonne"
+   ],
+   "iconic": [
+    "Tutankhamun's pectorals and mask",
+    "Treasure of Princess Sithathoriunet"
+   ],
+   "fig": {
+    "cap": "Motif: Ancient Egypt",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M160,30 C190,30 200,60 200,80 C200,110 180,124 160,124 C140,124 120,110 120,80 C120,60 130,30 160,30 Z",
+      "f": "blue",
+      "o": 0.4
+     },
+     {
+      "p": "M160,30 C190,30 200,60 200,80 C200,110 180,124 160,124 C140,124 120,110 120,80 C120,60 130,30 160,30 Z",
+      "s": "gold",
+      "w": 2
+     },
+     {
+      "l": [
+       160,
+       56,
+       160,
+       124
+      ],
+      "s": "gold",
+      "w": 1.5
+     },
+     {
+      "p": "M120,70 C80,50 40,60 20,80 C50,76 80,80 120,90",
+      "s": "gold",
+      "f": "mith",
+      "o": 0.5
+     },
+     {
+      "p": "M200,70 C240,50 280,60 300,80 C270,76 240,80 200,90",
+      "s": "gold",
+      "f": "mith",
+      "o": 0.5
+     },
+     {
+      "c": [
+       160,
+       22,
+       10
+      ],
+      "s": "ember",
+      "f": "ember",
+      "o": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "id": "etruscan",
+   "name": "Etruscan",
+   "period": "c. 700–200 BCE",
+   "start": -700,
+   "region": "Central Italy",
+   "summary": "Etruscan goldsmiths achieved granulation so fine (down to 0.14 mm) that 19th-century jewellers struggled to reproduce it. Their fibulae, earrings and pendants combine granulation, filigree and repoussé in hollow, lightweight forms.",
+   "hallmarks": [
+    "Dust-fine granulation forming patterns and silhouettes",
+    "Hollow repoussé bullae",
+    "Disc and a baule (bag-shaped) earrings",
+    "Animal figures outlined in granules"
+   ],
+   "materials": [
+    "High-karat gold"
+   ],
+   "techniques": [
+    "granulation",
+    "filigree-basics",
+    "silver-soldering"
+   ],
+   "iconic": [
+    "Regolini-Galassi tomb fibula",
+    "Castellani revival pieces (19th c.)"
+   ],
+   "fig": {
+    "cap": "Motif: Etruscan",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M40,110 L160,30 L280,110 Z",
+      "s": "gold",
+      "w": 2
+     },
+     {
+      "c": [
+       160,
+       48,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       146,
+       62,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       174,
+       62,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       132,
+       76,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       160,
+       76,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       188,
+       76,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       118,
+       90,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       146,
+       90,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       174,
+       90,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       202,
+       90,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       104,
+       104,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       132,
+       104,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       160,
+       104,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       188,
+       104,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       216,
+       104,
+       4.5
+      ],
+      "f": "gold"
+     },
+     {
+      "p": "M40,118 L280,118",
+      "s": "gold",
+      "w": 1.5,
+      "d": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "greek-hellenistic",
+   "name": "Greek and Hellenistic",
+   "period": "c. 800–30 BCE",
+   "start": -800,
+   "region": "Greece, Asia Minor, Alexandria",
+   "summary": "Greek work moved from geometric patterns to naturalistic wreaths, Heracles knots and finely articulated chains. In the Hellenistic period coloured stones, glass and enamel joined filigree and granulation.",
+   "hallmarks": [
+    "Heracles (reef) knot clasps",
+    "Gold oak and myrtle leaf wreaths",
+    "Strap necklaces with hanging seed pendants",
+    "Animal-head hoop earrings"
+   ],
+   "materials": [
+    "Gold",
+    "Garnet",
+    "Glass",
+    "Enamel"
+   ],
+   "techniques": [
+    "filigree-basics",
+    "loop-in-loop"
+   ],
+   "iconic": [
+    "Vergina gold larnax and wreaths",
+    "Hellenistic strap necklaces"
+   ],
+   "fig": {
+    "cap": "Motif: Greek and Hellenistic",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M40,60 L280,60",
+      "s": "gold",
+      "w": 2
+     },
+     {
+      "p": "M60,60 C60,120 120,130 160,130 C200,130 260,120 260,60",
+      "s": "gold",
+      "w": 2
+     },
+     {
+      "p": "M70,60 L70,96",
+      "s": "gold",
+      "w": 1.5
+     },
+     {
+      "c": [
+       70,
+       100,
+       5
+      ],
+      "f": "gold"
+     },
+     {
+      "p": "M94,60 L94,96",
+      "s": "gold",
+      "w": 1.5
+     },
+     {
+      "c": [
+       94,
+       100,
+       5
+      ],
+      "f": "gold"
+     },
+     {
+      "p": "M118,60 L118,96",
+      "s": "gold",
+      "w": 1.5
+     },
+     {
+      "c": [
+       118,
+       100,
+       5
+      ],
+      "f": "gold"
+     },
+     {
+      "p": "M142,60 L142,96",
+      "s": "gold",
+      "w": 1.5
+     },
+     {
+      "c": [
+       142,
+       100,
+       5
+      ],
+      "f": "gold"
+     },
+     {
+      "p": "M166,60 L166,96",
+      "s": "gold",
+      "w": 1.5
+     },
+     {
+      "c": [
+       166,
+       100,
+       5
+      ],
+      "f": "gold"
+     },
+     {
+      "p": "M190,60 L190,96",
+      "s": "gold",
+      "w": 1.5
+     },
+     {
+      "c": [
+       190,
+       100,
+       5
+      ],
+      "f": "gold"
+     },
+     {
+      "p": "M214,60 L214,96",
+      "s": "gold",
+      "w": 1.5
+     },
+     {
+      "c": [
+       214,
+       100,
+       5
+      ],
+      "f": "gold"
+     },
+     {
+      "p": "M238,60 L238,96",
+      "s": "gold",
+      "w": 1.5
+     },
+     {
+      "c": [
+       238,
+       100,
+       5
+      ],
+      "f": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "id": "roman",
+   "name": "Roman",
+   "period": "c. 100 BCE–400 CE",
+   "start": -100,
+   "region": "Roman Empire",
+   "summary": "Romans prized coloured gemstones and coins. Rings became signs of status (the gold ring of the equestrian class), intaglio signet rings sealed documents, and opus interrasile (pierced gold) appeared in the late empire.",
+   "hallmarks": [
+    "Heavy gold rings with engraved intaglio gems",
+    "Coins set in gold frames",
+    "Opus interrasile: gold sheet pierced like lace",
+    "Emeralds, pearls and sapphires in collet (bezel) settings"
+   ],
+   "materials": [
+    "Gold",
+    "Emerald",
+    "Pearl",
+    "Garnet",
+    "Onyx intaglios"
+   ],
+   "techniques": [
+    "ring-shank",
+    "bezel-setting",
+    "piercing-saw"
+   ],
+   "iconic": [
+    "Signet rings with carved intaglios",
+    "Pompeii and Herculaneum jewellery"
+   ],
+   "fig": {
+    "cap": "Motif: Roman",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "c": [
+       160,
+       70,
+       50
+      ],
+      "s": "gold",
+      "w": 8
+     },
+     {
+      "r": [
+       132,
+       8,
+       56,
+       40
+      ],
+      "f": "gold"
+     },
+     {
+      "r": [
+       140,
+       14,
+       40,
+       28
+      ],
+      "f": "red",
+      "o": 0.85
+     },
+     {
+      "p": "M152,34 Q160,18 168,34",
+      "s": "gold",
+      "w": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "celtic",
+   "name": "Celtic and La Tène",
+   "period": "c. 500 BCE–600 CE",
+   "start": -500,
+   "region": "Britain, Ireland, Gaul",
+   "summary": "Celtic smiths worked gold and bronze into massive torcs, brooches and armlets with flowing curvilinear La Tène ornament, later interlace and red enamel.",
+   "hallmarks": [
+    "Twisted gold-bar torcs with terminal knobs",
+    "Penannular brooches",
+    "Triskeles and spirals",
+    "Red champlevé enamel on bronze"
+   ],
+   "materials": [
+    "Gold",
+    "Bronze",
+    "Red enamel",
+    "Coral"
+   ],
+   "techniques": [
+    "forging-silver",
+    "twisted-wire",
+    "champleve"
+   ],
+   "iconic": [
+    "Snettisham Great Torc",
+    "Tara Brooch (8th c.)"
+   ],
+   "fig": {
+    "cap": "Motif: Celtic and La Tène",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M70,40 C70,130 250,130 250,40",
+      "s": "gold",
+      "w": 7
+     },
+     {
+      "c": [
+       70,
+       34,
+       10
+      ],
+      "f": "gold"
+     },
+     {
+      "c": [
+       250,
+       34,
+       10
+      ],
+      "f": "gold"
+     },
+     {
+      "p": "M70,40 C70,130 250,130 250,40",
+      "s": "ember",
+      "w": 1,
+      "d": true,
+      "o": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "byzantine",
+   "name": "Byzantine",
+   "period": "c. 330–1453 CE",
+   "start": 330,
+   "region": "Constantinople, Eastern Mediterranean",
+   "summary": "Byzantium perfected gold cloisonné enamel, set cabochon gems and pearls in heavy gold, and made pierced and filigree work for imperial and church use.",
+   "hallmarks": [
+    "Gold cloisonné enamel saints and crosses",
+    "Pearls strung on gold wire hanging from earrings",
+    "Cabochons in high bezels",
+    "Opus interrasile openwork"
+   ],
+   "materials": [
+    "Gold",
+    "Pearls",
+    "Sapphire",
+    "Emerald",
+    "Enamel"
+   ],
+   "techniques": [
+    "cloisonne",
+    "bezel-setting",
+    "filigree-basics"
+   ],
+   "iconic": [
+    "Pala d'Oro, Venice",
+    "Byzantine enkolpia (pectoral crosses)"
+   ],
+   "fig": {
+    "cap": "Motif: Byzantine",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M140,20 L180,20 L180,50 L210,50 L210,90 L180,90 L180,124 L140,124 L140,90 L110,90 L110,50 L140,50 Z",
+      "s": "gold",
+      "f": "blue",
+      "w": 3,
+      "o": 0.6
+     },
+     {
+      "p": "M140,20 L180,20 L180,50 L210,50 L210,90 L180,90 L180,124 L140,124 L140,90 L110,90 L110,50 L140,50 Z",
+      "s": "gold",
+      "w": 3
+     },
+     {
+      "c": [
+       160,
+       70,
+       12
+      ],
+      "f": "red",
+      "o": 0.9
+     },
+     {
+      "c": [
+       125,
+       70,
+       4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       195,
+       70,
+       4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       160,
+       35,
+       4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       160,
+       108,
+       4
+      ],
+      "f": "silver"
+     }
+    ]
+   }
+  },
+  {
+   "id": "viking",
+   "name": "Viking and Norse",
+   "period": "c. 793–1066 CE",
+   "start": 793,
+   "region": "Scandinavia and beyond",
+   "summary": "Silver was currency, and much jewellery was made to be weighed or cut. Norse smiths produced arm rings, tortoise brooches, Thor's hammers and trichinopoly (Viking knit) chains, with animal-style interlace.",
+   "hallmarks": [
+    "Penannular arm rings of twisted rods",
+    "Oval tortoise brooches",
+    "Mjölnir pendants",
+    "Woven wire 'Viking knit' chains",
+    "Gripping-beast animal ornament"
+   ],
+   "materials": [
+    "Silver",
+    "Bronze",
+    "Gilt bronze",
+    "Amber",
+    "Glass beads"
+   ],
+   "techniques": [
+    "twisted-wire",
+    "wire-drawing",
+    "loop-in-loop"
+   ],
+   "iconic": [
+    "Hiddensee treasure",
+    "Cuerdale hoard"
+   ],
+   "fig": {
+    "cap": "Motif: Viking and Norse",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "c": [
+       160,
+       70,
+       46
+      ],
+      "s": "silver",
+      "w": 5
+     },
+     {
+      "c": [
+       160,
+       70,
+       30
+      ],
+      "s": "silver",
+      "w": 2,
+      "d": true
+     },
+     {
+      "p": "M126,36 C140,60 180,80 194,104",
+      "s": "silver",
+      "w": 3
+     },
+     {
+      "l": [
+       160,
+       116,
+       160,
+       136
+      ],
+      "s": "silver",
+      "w": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "medieval",
+   "name": "Medieval Europe",
+   "period": "c. 500–1450",
+   "start": 500,
+   "region": "Europe",
+   "summary": "Church goldsmithing dominated: reliquaries, chalices, crowns. Secular jewellery included ring brooches, posy rings with inscriptions, and gems prized for supposed powers. Gems were polished cabochons; faceting was only just beginning.",
+   "hallmarks": [
+    "Ring brooches with pin across",
+    "Gothic architectural motifs",
+    "Cabochon gems in high collet settings",
+    "Inscribed posy and iconographic rings"
+   ],
+   "materials": [
+    "Gold",
+    "Silver gilt",
+    "Cabochon sapphire and ruby",
+    "Pearl",
+    "Enamel"
+   ],
+   "techniques": [
+    "bezel-setting",
+    "champleve",
+    "hand-engraving"
+   ],
+   "iconic": [
+    "Crown of Princess Blanche",
+    "Middleham Jewel"
+   ],
+   "fig": {
+    "cap": "Motif: Medieval Europe",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M100,124 L100,60 Q100,20 160,14 Q220,20 220,60 L220,124",
+      "s": "gold",
+      "w": 3
+     },
+     {
+      "p": "M130,124 L130,70 Q130,44 160,40 Q190,44 190,70 L190,124",
+      "s": "gold",
+      "w": 2
+     },
+     {
+      "c": [
+       160,
+       80,
+       14
+      ],
+      "f": "red",
+      "o": 0.8
+     },
+     {
+      "c": [
+       160,
+       80,
+       14
+      ],
+      "s": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "id": "renaissance",
+   "name": "Renaissance",
+   "period": "c. 1450–1600",
+   "start": 1450,
+   "region": "Italy, Germany, Spain, England",
+   "summary": "Goldsmiths like Cellini were sculptors in miniature. Enamelled gold pendants with figures, table-cut gems and baroque pearls displayed humanist learning and wealth.",
+   "hallmarks": [
+    "Enamelled figurative pendants",
+    "Table and point-cut stones",
+    "Baroque pearls used as bodies of figures",
+    "Hat badges and portrait cameos"
+   ],
+   "materials": [
+    "Gold",
+    "Enamel",
+    "Table-cut diamonds",
+    "Baroque pearls"
+   ],
+   "techniques": [
+    "champleve",
+    "bezel-setting",
+    "hand-engraving"
+   ],
+   "iconic": [
+    "Canning Jewel",
+    "Cellini's salt cellar",
+    "Cheapside Hoard"
+   ],
+   "fig": {
+    "cap": "Motif: Renaissance",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "r": [
+       120,
+       30,
+       80,
+       70
+      ],
+      "s": "gold",
+      "f": "panel",
+      "w": 3
+     },
+     {
+      "r": [
+       136,
+       46,
+       48,
+       38
+      ],
+      "f": "green",
+      "o": 0.7
+     },
+     {
+      "p": "M120,100 Q160,140 200,100",
+      "s": "gold",
+      "w": 3
+     },
+     {
+      "c": [
+       160,
+       126,
+       7
+      ],
+      "f": "silver"
+     },
+     {
+      "p": "M120,30 Q100,20 96,40 M200,30 Q220,20 224,40",
+      "s": "gold",
+      "w": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "mughal",
+   "name": "Mughal India",
+   "period": "c. 1526–1857",
+   "start": 1526,
+   "region": "Indian subcontinent",
+   "summary": "Mughal jewellery set uncut or lightly polished gems in pure gold using kundan, with brilliant meenakari enamel on the reverse. Jaipur and Delhi workshops remain centres of these techniques.",
+   "hallmarks": [
+    "Kundan: gems set in high-purity gold foil",
+    "Meenakari enamel on the backs",
+    "Carved emeralds and spinels",
+    "Turban ornaments (sarpech)"
+   ],
+   "materials": [
+    "24k gold",
+    "Emerald",
+    "Spinel",
+    "Diamond",
+    "Enamel"
+   ],
+   "techniques": [
+    "filigree-basics",
+    "champleve",
+    "bezel-setting"
+   ],
+   "iconic": [
+    "Shah Jahan's jewelled dagger",
+    "Timur Ruby necklace"
+   ],
+   "fig": {
+    "cap": "Motif: Mughal India",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M160,70 Q177.55165123780745,60.411489227915936 200.0,70.0 Q177.55165123780745,79.58851077208406 160,70",
+      "f": "green",
+      "o": 0.7
+     },
+     {
+      "p": "M160,70 Q179.19099259969582,75.63079062285401 188.2842712474619,98.2842712474619 Q165.63079062285402,89.1909925996958 160,70",
+      "f": "red",
+      "o": 0.7
+     },
+     {
+      "p": "M160,70 Q169.58851077208405,87.55165123780745 160.0,110.0 Q150.41148922791595,87.55165123780745 160,70",
+      "f": "green",
+      "o": 0.7
+     },
+     {
+      "p": "M160,70 Q154.36920937714598,89.1909925996958 131.7157287525381,98.2842712474619 Q140.80900740030418,75.63079062285402 160,70",
+      "f": "red",
+      "o": 0.7
+     },
+     {
+      "p": "M160,70 Q142.44834876219255,79.58851077208406 120.0,70.0 Q142.44834876219255,60.41148922791594 160,70",
+      "f": "green",
+      "o": 0.7
+     },
+     {
+      "p": "M160,70 Q140.80900740030418,64.36920937714599 131.7157287525381,41.7157287525381 Q154.36920937714598,50.809007400304196 160,70",
+      "f": "red",
+      "o": 0.7
+     },
+     {
+      "p": "M160,70 Q150.41148922791592,52.44834876219255 160.0,30.0 Q169.58851077208405,52.448348762192545 160,70",
+      "f": "green",
+      "o": 0.7
+     },
+     {
+      "p": "M160,70 Q165.63079062285402,50.80900740030419 188.2842712474619,41.71572875253809 Q179.19099259969582,64.36920937714598 160,70",
+      "f": "red",
+      "o": 0.7
+     },
+     {
+      "c": [
+       160,
+       70,
+       12
+      ],
+      "f": "blue",
+      "o": 0.8
+     },
+     {
+      "c": [
+       160,
+       70,
+       52
+      ],
+      "s": "gold",
+      "w": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "japan-edo",
+   "name": "Edo Japan metalwork",
+   "period": "c. 1603–1868",
+   "start": 1603,
+   "region": "Japan",
+   "summary": "Sword-fitting makers developed mokume-gane (wood-grain laminated metal) and shakudo and shibuichi alloys that patinate to deep blacks and silvery greys. These techniques shape modern art jewellery and wedding rings.",
+   "hallmarks": [
+    "Mokume-gane wood-grain patterns",
+    "Shakudo (Cu-Au) black patina",
+    "Shibuichi (Cu-Ag) grey patina",
+    "Inlay (zogan) and high relief"
+   ],
+   "materials": [
+    "Shakudo",
+    "Shibuichi",
+    "Copper",
+    "Gold",
+    "Silver"
+   ],
+   "techniques": [
+    "chasing",
+    "etching"
+   ],
+   "iconic": [
+    "Tsuba and menuki sword fittings",
+    "Modern mokume wedding bands"
+   ],
+   "fig": {
+    "cap": "Motif: Edo Japan metalwork",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "r": [
+       60,
+       30,
+       200,
+       80
+      ],
+      "f": "#2A2F38"
+     },
+     {
+      "p": "M60,36 Q110,44 160,36 Q210,28 260,36",
+      "s": "silver",
+      "w": 4,
+      "o": 0.8
+     },
+     {
+      "p": "M60,44 Q110,52 160,44 Q210,36 260,44",
+      "s": "ember",
+      "w": 4,
+      "o": 0.8
+     },
+     {
+      "p": "M60,52 Q110,60 160,52 Q210,44 260,52",
+      "s": "silver",
+      "w": 4,
+      "o": 0.8
+     },
+     {
+      "p": "M60,60 Q110,68 160,60 Q210,52 260,60",
+      "s": "ember",
+      "w": 4,
+      "o": 0.8
+     },
+     {
+      "p": "M60,68 Q110,76 160,68 Q210,60 260,68",
+      "s": "silver",
+      "w": 4,
+      "o": 0.8
+     },
+     {
+      "p": "M60,76 Q110,84 160,76 Q210,68 260,76",
+      "s": "ember",
+      "w": 4,
+      "o": 0.8
+     },
+     {
+      "p": "M60,84 Q110,92 160,84 Q210,76 260,84",
+      "s": "silver",
+      "w": 4,
+      "o": 0.8
+     },
+     {
+      "p": "M60,92 Q110,100 160,92 Q210,84 260,92",
+      "s": "ember",
+      "w": 4,
+      "o": 0.8
+     },
+     {
+      "p": "M60,100 Q110,108 160,100 Q210,92 260,100",
+      "s": "silver",
+      "w": 4,
+      "o": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "id": "georgian",
+   "name": "Georgian",
+   "period": "1714–1837",
+   "start": 1714,
+   "region": "Britain and Europe",
+   "summary": "Candlelight jewellery: rose and old mine cut diamonds closed-back set in silver over gold with foil backing, cannetille gold wirework, mourning rings, and paste (glass) of fine quality.",
+   "hallmarks": [
+    "Closed-back settings with foiled stones",
+    "Silver-topped gold",
+    "Cannetille and repoussé gold",
+    "Riviere necklaces of graduated stones"
+   ],
+   "materials": [
+    "Gold",
+    "Silver",
+    "Old mine and rose-cut diamonds",
+    "Paste",
+    "Foil"
+   ],
+   "techniques": [
+    "bezel-setting",
+    "raising",
+    "silver-soldering",
+    "pave-setting"
+   ],
+   "iconic": [
+    "Girandole earrings",
+    "Mourning rings"
+   ],
+   "fig": {
+    "cap": "Motif: Georgian",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "c": [
+       160,
+       70,
+       22
+      ],
+      "f": "silver",
+      "o": 0.3
+     },
+     {
+      "c": [
+       160,
+       70,
+       22
+      ],
+      "s": "silver",
+      "w": 2
+     },
+     {
+      "c": [
+       200.0,
+       70.0,
+       9
+      ],
+      "f": "silver",
+      "o": 0.25
+     },
+     {
+      "c": [
+       200.0,
+       70.0,
+       9
+      ],
+      "s": "silver"
+     },
+     {
+      "c": [
+       192.3606797749979,
+       93.51141009169893,
+       9
+      ],
+      "f": "silver",
+      "o": 0.25
+     },
+     {
+      "c": [
+       192.3606797749979,
+       93.51141009169893,
+       9
+      ],
+      "s": "silver"
+     },
+     {
+      "c": [
+       172.3606797749979,
+       108.04226065180615,
+       9
+      ],
+      "f": "silver",
+      "o": 0.25
+     },
+     {
+      "c": [
+       172.3606797749979,
+       108.04226065180615,
+       9
+      ],
+      "s": "silver"
+     },
+     {
+      "c": [
+       147.6393202250021,
+       108.04226065180615,
+       9
+      ],
+      "f": "silver",
+      "o": 0.25
+     },
+     {
+      "c": [
+       147.6393202250021,
+       108.04226065180615,
+       9
+      ],
+      "s": "silver"
+     },
+     {
+      "c": [
+       127.63932022500211,
+       93.51141009169893,
+       9
+      ],
+      "f": "silver",
+      "o": 0.25
+     },
+     {
+      "c": [
+       127.63932022500211,
+       93.51141009169893,
+       9
+      ],
+      "s": "silver"
+     },
+     {
+      "c": [
+       120.0,
+       70.0,
+       9
+      ],
+      "f": "silver",
+      "o": 0.25
+     },
+     {
+      "c": [
+       120.0,
+       70.0,
+       9
+      ],
+      "s": "silver"
+     },
+     {
+      "c": [
+       127.6393202250021,
+       46.48858990830108,
+       9
+      ],
+      "f": "silver",
+      "o": 0.25
+     },
+     {
+      "c": [
+       127.6393202250021,
+       46.48858990830108,
+       9
+      ],
+      "s": "silver"
+     },
+     {
+      "c": [
+       147.6393202250021,
+       31.95773934819386,
+       9
+      ],
+      "f": "silver",
+      "o": 0.25
+     },
+     {
+      "c": [
+       147.6393202250021,
+       31.95773934819386,
+       9
+      ],
+      "s": "silver"
+     },
+     {
+      "c": [
+       172.3606797749979,
+       31.957739348193854,
+       9
+      ],
+      "f": "silver",
+      "o": 0.25
+     },
+     {
+      "c": [
+       172.3606797749979,
+       31.957739348193854,
+       9
+      ],
+      "s": "silver"
+     },
+     {
+      "c": [
+       192.3606797749979,
+       46.488589908301066,
+       9
+      ],
+      "f": "silver",
+      "o": 0.25
+     },
+     {
+      "c": [
+       192.3606797749979,
+       46.488589908301066,
+       9
+      ],
+      "s": "silver"
+     }
+    ]
+   }
+  },
+  {
+   "id": "victorian",
+   "name": "Victorian",
+   "period": "1837–1901",
+   "start": 1837,
+   "region": "Britain and Empire",
+   "summary": "A long era with many moods: romantic gold and seed-pearl work, archaeological revival (Castellani), mourning jet, and late-century diamond stars and crescents. Machine production arrived alongside fine hand work.",
+   "hallmarks": [
+    "Hearts, hands, serpents and lockets",
+    "Archaeological revival granulation",
+    "Whitby jet mourning jewellery",
+    "Diamond star and crescent brooches"
+   ],
+   "materials": [
+    "Gold (9–18k)",
+    "Seed pearls",
+    "Jet",
+    "Garnet",
+    "Diamonds"
+   ],
+   "techniques": [
+    "ring-shank",
+    "prong-setting",
+    "coloured-gold"
+   ],
+   "iconic": [
+    "Castellani revival jewels",
+    "Queen Victoria's serpent ring"
+   ],
+   "fig": {
+    "cap": "Motif: Victorian",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M160,120 C100,80 90,40 125,30 C145,25 160,45 160,55 C160,45 175,25 195,30 C230,40 220,80 160,120 Z",
+      "s": "gold",
+      "w": 3
+     },
+     {
+      "c": [
+       160,
+       70,
+       10
+      ],
+      "f": "red",
+      "o": 0.8
+     },
+     {
+      "p": "M100,20 Q160,0 220,20",
+      "s": "silver",
+      "w": 1.5,
+      "d": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "arts-crafts",
+   "name": "Arts and Crafts",
+   "period": "c. 1880–1920",
+   "start": 1880,
+   "region": "Britain, USA",
+   "summary": "A reaction against machine work. Hand-hammered silver, cabochons of humble stones, enamel and visible hammer marks expressed the maker's hand. Guilds and workshops trained craftspeople.",
+   "hallmarks": [
+    "Hand-hammered and planished surfaces",
+    "Cabochon moonstone, turquoise, chrysoprase",
+    "Enamelled plaques",
+    "Simple bezel settings"
+   ],
+   "materials": [
+    "Silver",
+    "Copper",
+    "Enamel",
+    "Cabochons"
+   ],
+   "techniques": [
+    "raising",
+    "bezel-setting",
+    "annealing",
+    "piercing-saw"
+   ],
+   "iconic": [
+    "C.R. Ashbee and the Guild of Handicraft",
+    "Liberty's Cymric range"
+   ],
+   "fig": {
+    "cap": "Motif: Arts and Crafts",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "r": [
+       60,
+       24,
+       200,
+       92
+      ],
+      "f": "metal",
+      "o": 0.25
+     },
+     {
+      "p": "M177.1,89.3 Q183.1,86.3 189.1,89.3",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M209.5,105.4 Q215.5,102.4 221.5,105.4",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M199.1,103.8 Q205.1,100.8 211.1,103.8",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M65.5,67.2 Q71.5,64.2 77.5,67.2",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M237.4,81.9 Q243.4,78.9 249.4,81.9",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M229.4,39.1 Q235.4,36.1 241.4,39.1",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M148.2,49.7 Q154.2,46.7 160.2,49.7",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M162.2,75.9 Q168.2,72.9 174.2,75.9",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M62.5,47.3 Q68.5,44.3 74.5,47.3",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M112.5,103.3 Q118.5,100.3 124.5,103.3",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M204.0,42.8 Q210.0,39.8 216.0,42.8",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M209.9,41.1 Q215.9,38.1 221.9,41.1",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M176.1,40.1 Q182.1,37.1 188.1,40.1",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M60.3,99.7 Q66.3,96.7 72.3,99.7",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M99.4,47.2 Q105.4,44.2 111.4,47.2",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M244.7,99.8 Q250.7,96.8 256.7,99.8",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M114.4,106.9 Q120.4,103.9 126.4,106.9",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M161.4,84.2 Q167.4,81.2 173.4,84.2",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M98.5,105.3 Q104.5,102.3 110.5,105.3",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M189.8,107.3 Q195.8,104.3 201.8,107.3",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M228.0,53.9 Q234.0,50.9 240.0,53.9",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M127.9,43.3 Q133.9,40.3 139.9,43.3",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M87.4,35.2 Q93.4,32.2 99.4,35.2",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M116.7,78.2 Q122.7,75.2 128.7,78.2",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M60.6,84.2 Q66.6,81.2 72.6,84.2",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M123.5,54.8 Q129.5,51.8 135.5,54.8",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M213.9,68.5 Q219.9,65.5 225.9,68.5",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M119.4,68.5 Q125.4,65.5 131.4,68.5",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M192.5,34.6 Q198.5,31.6 204.5,34.6",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M243.3,31.8 Q249.3,28.8 255.3,31.8",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M201.0,97.6 Q207.0,94.6 213.0,97.6",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M63.4,93.0 Q69.4,90.0 75.4,93.0",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M128.8,76.3 Q134.8,73.3 140.8,76.3",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M61.7,33.7 Q67.7,30.7 73.7,33.7",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M94.0,106.4 Q100.0,103.4 106.0,106.4",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M96.9,90.5 Q102.9,87.5 108.9,90.5",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M234.8,105.4 Q240.8,102.4 246.8,105.4",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M124.7,58.4 Q130.7,55.4 136.7,58.4",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M158.6,92.0 Q164.6,89.0 170.6,92.0",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M80.3,89.9 Q86.3,86.9 92.3,89.9",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M209.9,98.8 Q215.9,95.8 221.9,98.8",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M66.9,105.7 Q72.9,102.7 78.9,105.7",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M77.1,57.3 Q83.1,54.3 89.1,57.3",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M174.8,103.4 Q180.8,100.4 186.8,103.4",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M123.9,103.9 Q129.9,100.9 135.9,103.9",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M162.5,55.0 Q168.5,52.0 174.5,55.0",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M119.6,44.2 Q125.6,41.2 131.6,44.2",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M74.7,41.9 Q80.7,38.9 86.7,41.9",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M189.6,109.7 Q195.6,106.7 201.6,109.7",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M90.4,33.9 Q96.4,30.9 102.4,33.9",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M245.5,72.7 Q251.5,69.7 257.5,72.7",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M136.3,49.0 Q142.3,46.0 148.3,49.0",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M171.7,96.1 Q177.7,93.1 183.7,96.1",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M145.7,63.7 Q151.7,60.7 157.7,63.7",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M70.5,103.3 Q76.5,100.3 82.5,103.3",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M66.2,69.5 Q72.2,66.5 78.2,69.5",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M217.6,40.4 Q223.6,37.4 229.6,40.4",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M197.6,106.0 Q203.6,103.0 209.6,106.0",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M178.5,93.0 Q184.5,90.0 190.5,93.0",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M80.0,64.8 Q86.0,61.8 92.0,64.8",
+      "s": "metal",
+      "w": 1,
+      "o": 0.6
+     },
+     {
+      "p": "M120,70 a40,26 0 1,0 80,0 a40,26 0 1,0 -80,0",
+      "f": "blue",
+      "o": 0.5
+     },
+     {
+      "p": "M120,70 a40,26 0 1,0 80,0 a40,26 0 1,0 -80,0",
+      "s": "silver",
+      "w": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "art-nouveau",
+   "name": "Art Nouveau",
+   "period": "c. 1890–1914",
+   "start": 1890,
+   "region": "France, Belgium, Europe",
+   "summary": "Sinuous whiplash lines, women, dragonflies and plants. René Lalique combined plique-à-jour enamel, horn, glass and opals for value of art over value of materials.",
+   "hallmarks": [
+    "Whiplash curves and organic lines",
+    "Plique-à-jour enamel wings",
+    "Horn, ivory and glass beside gold",
+    "Opals and moonstones"
+   ],
+   "materials": [
+    "Gold",
+    "Plique-à-jour enamel",
+    "Opal",
+    "Horn",
+    "Glass"
+   ],
+   "techniques": [
+    "plique-a-jour",
+    "piercing-saw",
+    "chasing"
+   ],
+   "iconic": [
+    "Lalique dragonfly woman corsage ornament",
+    "Fouquet's work with Mucha"
+   ],
+   "fig": {
+    "cap": "Motif: Art Nouveau",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M40,120 C80,20 140,140 180,60 C210,10 250,40 270,80 C280,100 300,90 300,70",
+      "s": "gold",
+      "w": 3
+     },
+     {
+      "p": "M60,120 C100,60 150,120 190,80",
+      "s": "green",
+      "w": 2,
+      "o": 0.8
+     },
+     {
+      "c": [
+       270,
+       80,
+       10
+      ],
+      "f": "mith",
+      "o": 0.5
+     },
+     {
+      "c": [
+       270,
+       80,
+       10
+      ],
+      "s": "mith"
+     }
+    ]
+   }
+  },
+  {
+   "id": "edwardian",
+   "name": "Edwardian / Belle Époque",
+   "period": "1901–1915",
+   "start": 1901,
+   "region": "Britain, France, USA",
+   "summary": "Platinum allowed fine, lace-like settings. White on white: diamonds and pearls in garlands, bows and millegrain edges. Cartier and Fabergé were at their height.",
+   "hallmarks": [
+    "Platinum filigree with millegrain beading",
+    "Garland and bow motifs",
+    "Diamonds and pearls together",
+    "Sautoirs and dog collars"
+   ],
+   "materials": [
+    "Platinum",
+    "Diamond",
+    "Pearl"
+   ],
+   "techniques": [
+    "platinum",
+    "pave-setting",
+    "prong-setting"
+   ],
+   "iconic": [
+    "Cartier garland style",
+    "Fabergé eggs"
+   ],
+   "fig": {
+    "cap": "Motif: Edwardian / Belle Époque",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M40,70 C80,30 120,30 160,70 C200,110 240,110 280,70",
+      "s": "silver",
+      "w": 1.5
+     },
+     {
+      "p": "M40,70 C80,110 120,110 160,70 C200,30 240,30 280,70",
+      "s": "silver",
+      "w": 1.5
+     },
+     {
+      "c": [
+       40,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       56,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       72,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       88,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       104,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       120,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       136,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       152,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       168,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       184,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       200,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       216,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       232,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       248,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       264,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       280,
+       70,
+       2.4
+      ],
+      "f": "silver"
+     },
+     {
+      "c": [
+       160,
+       70,
+       10
+      ],
+      "s": "silver",
+      "f": "mith",
+      "o": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "art-deco",
+   "name": "Art Deco",
+   "period": "c. 1920–1939",
+   "start": 1920,
+   "region": "France, USA, worldwide",
+   "summary": "Geometry and contrast: calibré-cut coloured stones in channel settings, black onyx with diamonds, sunbursts and Egyptian revival after Tutankhamun's tomb was found.",
+   "hallmarks": [
+    "Geometric symmetry and stepped forms",
+    "Calibré sapphires, emeralds and rubies",
+    "Onyx, coral and jade contrast",
+    "Platinum and white gold"
+   ],
+   "materials": [
+    "Platinum",
+    "White gold",
+    "Diamond",
+    "Onyx",
+    "Jade",
+    "Calibré gems"
+   ],
+   "techniques": [
+    "channel-setting",
+    "pave-setting",
+    "coloured-gold"
+   ],
+   "iconic": [
+    "Cartier Tutti Frutti",
+    "Van Cleef & Arpels Mystery Set (1933)"
+   ],
+   "fig": {
+    "cap": "Motif: Art Deco",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M60,120 L260,120",
+      "s": "silver",
+      "w": 2
+     },
+     {
+      "l": [
+       160,
+       120,
+       60.0,
+       120.00000000000001
+      ],
+      "s": "mith",
+      "w": 1
+     },
+     {
+      "l": [
+       160,
+       120,
+       63.407417371093175,
+       94.11809548974792
+      ],
+      "s": "silver",
+      "w": 2
+     },
+     {
+      "l": [
+       160,
+       120,
+       73.39745962155614,
+       69.99999999999999
+      ],
+      "s": "mith",
+      "w": 1
+     },
+     {
+      "l": [
+       160,
+       120,
+       89.28932188134523,
+       49.28932188134526
+      ],
+      "s": "silver",
+      "w": 2
+     },
+     {
+      "l": [
+       160,
+       120,
+       109.99999999999996,
+       33.397459621556166
+      ],
+      "s": "mith",
+      "w": 1
+     },
+     {
+      "l": [
+       160,
+       120,
+       134.11809548974793,
+       23.407417371093175
+      ],
+      "s": "silver",
+      "w": 2
+     },
+     {
+      "l": [
+       160,
+       120,
+       159.99999999999997,
+       20.0
+      ],
+      "s": "mith",
+      "w": 1
+     },
+     {
+      "l": [
+       160,
+       120,
+       185.881904510252,
+       23.40741737109316
+      ],
+      "s": "silver",
+      "w": 2
+     },
+     {
+      "l": [
+       160,
+       120,
+       210.0,
+       33.39745962155614
+      ],
+      "s": "mith",
+      "w": 1
+     },
+     {
+      "l": [
+       160,
+       120,
+       230.71067811865476,
+       49.28932188134523
+      ],
+      "s": "silver",
+      "w": 2
+     },
+     {
+      "l": [
+       160,
+       120,
+       246.60254037844385,
+       69.99999999999996
+      ],
+      "s": "mith",
+      "w": 1
+     },
+     {
+      "l": [
+       160,
+       120,
+       256.5925826289068,
+       94.11809548974793
+      ],
+      "s": "silver",
+      "w": 2
+     },
+     {
+      "l": [
+       160,
+       120,
+       260.0,
+       119.99999999999997
+      ],
+      "s": "mith",
+      "w": 1
+     },
+     {
+      "p": "M110,120 A50,50 0 0,1 210,120",
+      "s": "mith",
+      "w": 2
+     },
+     {
+      "r": [
+       150,
+       40,
+       20,
+       20
+      ],
+      "s": "gold",
+      "w": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "retro",
+   "name": "Retro",
+   "period": "c. 1935–1950",
+   "start": 1935,
+   "region": "USA, France",
+   "summary": "With platinum restricted in wartime, bold rose and yellow gold took over: big bows, scrolls, tank bracelets and synthetic rubies, with sculptural, voluminous forms.",
+   "hallmarks": [
+    "Large rose and yellow gold volumes",
+    "Bows, ribbons and scrolls",
+    "Synthetic rubies, citrines, aquamarines",
+    "Tank and buckle bracelets"
+   ],
+   "materials": [
+    "Rose gold",
+    "Yellow gold",
+    "Synthetic ruby",
+    "Citrine",
+    "Aquamarine"
+   ],
+   "techniques": [
+    "coloured-gold",
+    "forging-silver"
+   ],
+   "iconic": [
+    "Tiffany and Boucheron cocktail jewels"
+   ],
+   "fig": {
+    "cap": "Motif: Retro",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M80,110 C80,40 160,40 160,80 C160,40 240,40 240,110",
+      "s": "rose",
+      "w": 8,
+      "o": 0.8
+     },
+     {
+      "p": "M80,110 C80,40 160,40 160,80 C160,40 240,40 240,110",
+      "s": "gold",
+      "w": 2
+     },
+     {
+      "c": [
+       160,
+       104,
+       9
+      ],
+      "f": "red",
+      "o": 0.85
+     }
+    ]
+   }
+  },
+  {
+   "id": "modernist",
+   "name": "Mid-century Modernism",
+   "period": "c. 1940–1970",
+   "start": 1940,
+   "region": "USA, Scandinavia",
+   "summary": "Studio jewellers treated jewellery as wearable sculpture: forged and constructed silver, biomorphic shapes, and Scandinavian clean lines (Georg Jensen designers, Torun).",
+   "hallmarks": [
+    "Biomorphic and abstract forms",
+    "Forged and constructed silver",
+    "Negative space",
+    "Minimal stones"
+   ],
+   "materials": [
+    "Silver",
+    "Brass",
+    "Copper",
+    "Wood",
+    "Enamel"
+   ],
+   "techniques": [
+    "forging-silver",
+    "piercing-saw",
+    "reticulation"
+   ],
+   "iconic": [
+    "Art Smith",
+    "Torun Bülow-Hübe",
+    "Margaret De Patta"
+   ],
+   "fig": {
+    "cap": "Motif: Mid-century Modernism",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "c": [
+       110,
+       70,
+       40
+      ],
+      "s": "silver",
+      "w": 3
+     },
+     {
+      "r": [
+       160,
+       30,
+       80,
+       80
+      ],
+      "s": "gold",
+      "w": 3
+     },
+     {
+      "l": [
+       70,
+       120,
+       260,
+       20
+      ],
+      "s": "mith",
+      "w": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "modern",
+   "name": "Contemporary and CAD era",
+   "period": "1990–today",
+   "start": 1990,
+   "region": "Worldwide",
+   "summary": "Computer-aided design, 3D-printed resin and wax, laser welding and new materials sit beside traditional handwork. Minimalist bands, flush-set stones, micro-pavé and lab-grown gems are common.",
+   "hallmarks": [
+    "CAD-modelled precision and repeatability",
+    "Micro-pavé and flush settings",
+    "Lab-grown diamonds and gems",
+    "Alternative metals: titanium, tantalum, steel"
+   ],
+   "materials": [
+    "Gold",
+    "Platinum",
+    "Titanium",
+    "Lab-grown diamond"
+   ],
+   "techniques": [
+    "flush-setting",
+    "pave-setting",
+    "tube-setting",
+    "lost-wax-casting"
+   ],
+   "iconic": [
+    "CAD-designed engagement rings",
+    "Contemporary art jewellery"
+   ],
+   "fig": {
+    "cap": "Motif: Contemporary and CAD era",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "c": [
+       160,
+       70,
+       46
+      ],
+      "s": "metal",
+      "w": 10,
+      "o": 0.85
+     },
+     {
+      "c": [
+       160,
+       24,
+       9
+      ],
+      "f": "mith",
+      "o": 0.6
+     },
+     {
+      "c": [
+       160,
+       24,
+       9
+      ],
+      "s": "mith"
+     },
+     {
+      "l": [
+       60,
+       130,
+       60,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       68,
+       130,
+       68,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       76,
+       130,
+       76,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       84,
+       130,
+       84,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       92,
+       130,
+       92,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       100,
+       130,
+       100,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       108,
+       130,
+       108,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       116,
+       130,
+       116,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       124,
+       130,
+       124,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       132,
+       130,
+       132,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       140,
+       130,
+       140,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       148,
+       130,
+       148,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       156,
+       130,
+       156,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       164,
+       130,
+       164,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       172,
+       130,
+       172,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       180,
+       130,
+       180,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       188,
+       130,
+       188,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       196,
+       130,
+       196,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       204,
+       130,
+       204,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       212,
+       130,
+       212,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       220,
+       130,
+       220,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       228,
+       130,
+       228,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       236,
+       130,
+       236,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       244,
+       130,
+       244,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       252,
+       130,
+       252,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     },
+     {
+      "l": [
+       260,
+       130,
+       260,
+       122
+      ],
+      "s": "line",
+      "w": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "pre-columbian",
+   "name": "Pre-Columbian Americas",
+   "period": "c. 1500 BCE–1600 CE",
+   "start": -1500,
+   "region": "Andes, Colombia, Mesoamerica",
+   "summary": "American goldsmiths independently developed lost-wax casting, depletion gilding of tumbaga, and huge sheet gold ornaments. Muisca, Moche, Quimbaya and Mixtec work is astonishingly sophisticated.",
+   "hallmarks": [
+    "Tumbaga with depletion-gilded surfaces",
+    "Lost-wax cast figures and pendants",
+    "Nose ornaments and ear spools",
+    "Sheet gold with repoussé faces"
+   ],
+   "materials": [
+    "Gold",
+    "Tumbaga (Au–Cu)",
+    "Silver",
+    "Turquoise",
+    "Shell"
+   ],
+   "techniques": [
+    "depletion-gilding",
+    "lost-wax-casting",
+    "repousse"
+   ],
+   "iconic": [
+    "Muisca raft (El Dorado)",
+    "Lord of Sipán ornaments",
+    "Mixtec Tomb 7 treasure"
+   ],
+   "fig": {
+    "cap": "Motif: Pre-Columbian Americas",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "p": "M110,30 L210,30 L230,60 L200,120 L120,120 L90,60 Z",
+      "s": "gold",
+      "f": "gold",
+      "w": 3,
+      "o": 0.35
+     },
+     {
+      "p": "M110,30 L210,30 L230,60 L200,120 L120,120 L90,60 Z",
+      "s": "gold",
+      "w": 3
+     },
+     {
+      "c": [
+       140,
+       64,
+       8
+      ],
+      "s": "gold",
+      "w": 2
+     },
+     {
+      "c": [
+       180,
+       64,
+       8
+      ],
+      "s": "gold",
+      "w": 2
+     },
+     {
+      "p": "M140,96 L180,96",
+      "s": "gold",
+      "w": 3
+     },
+     {
+      "p": "M90,60 L60,100 M230,60 L260,100",
+      "s": "gold",
+      "w": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "korea-joseon",
+   "name": "Korea (Silla to Joseon)",
+   "period": "c. 57 BCE–1897 CE",
+   "start": -57,
+   "region": "Korean peninsula",
+   "summary": "Silla gold crowns with jade comma-shaped gogok pendants show astonishing goldwork; later Korean craftsmen developed keum-boo gilding on silver.",
+   "hallmarks": [
+    "Gold crowns with tree and antler uprights",
+    "Jade gogok pendants",
+    "Spangles hung on wire",
+    "Keum-boo gold on silver"
+   ],
+   "materials": [
+    "Gold",
+    "Jade",
+    "Silver"
+   ],
+   "techniques": [
+    "keum-boo"
+   ],
+   "iconic": [
+    "Silla gold crown (Hwangnamdaechong)"
+   ],
+   "fig": {
+    "cap": "Motif: Korea (Silla to Joseon)",
+    "w": 320,
+    "h": 140,
+    "items": [
+     {
+      "c": [
+       160,
+       70,
+       50
+      ],
+      "f": "silver",
+      "o": 0.25
+     },
+     {
+      "c": [
+       160,
+       70,
+       50
+      ],
+      "s": "silver",
+      "w": 2
+     },
+     {
+      "p": "M130,60 C150,30 190,40 190,70 C190,100 150,100 140,80 Z",
+      "f": "gold",
+      "o": 0.9
+     }
+    ]
+   }
+  }
+ ]
+}

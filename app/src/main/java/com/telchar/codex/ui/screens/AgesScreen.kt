@@ -25,6 +25,7 @@ import com.telchar.codex.ui.LocalCodex
 import com.telchar.codex.ui.Nav
 import com.telchar.codex.ui.components.Bullet
 import com.telchar.codex.ui.components.Eyebrow
+import com.telchar.codex.ui.components.FigureView
 import com.telchar.codex.ui.components.Header
 import com.telchar.codex.ui.components.Plate
 import com.telchar.codex.ui.components.ScreenBox
@@ -62,6 +63,10 @@ fun AgesScreen(nav: Nav) {
                     }
                     Column(Modifier.padding(vertical = 6.dp)) {
                         Plate(accent = Forge.Gold, onClick = { nav.era(e.id) }) {
+                            e.figure?.let {
+                                FigureView(it.copy(caption = ""))
+                                Spacer(Modifier.height(10.dp))
+                            }
                             Text(e.period, style = MaterialTheme.typography.labelMedium, color = Forge.Gold)
                             Spacer(Modifier.height(2.dp))
                             Text(e.name, style = MaterialTheme.typography.titleLarge, color = Forge.Text)
@@ -87,6 +92,10 @@ fun EraScreen(nav: Nav, id: String) {
             item { Header(e.name, e.period, accent = Forge.Gold, onBack = { nav.back() }) }
             item {
                 Column(Modifier.padding(horizontal = 20.dp)) {
+                    e.figure?.let {
+                        FigureView(it)
+                        Spacer(Modifier.height(12.dp))
+                    }
                     Text(e.region, style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
                     Spacer(Modifier.height(10.dp))
                     Text(e.summary, style = MaterialTheme.typography.bodyLarge, color = Forge.Text)

@@ -135,7 +135,7 @@ const views = {
   },
   ages() {
     return header('Ages of the Craft', `${C.eras.length} eras · timeline`, '#E8C46A', false) +
-      (C.eras.length ? C.eras.map(e => `<div class="tl"><div class="rail"></div><a class="plate" style="--accent:var(--gold)" href="#e-${e.id}">
+      (C.eras.length ? C.eras.map(e => `<div class="tl"><div class="rail"></div><a class="plate" style="--accent:var(--gold)" href="#e-${e.id}">${e.fig ? `<div style="margin-bottom:10px">${figSvg({...e.fig, cap: ''})}</div>` : ''}
         <div class="lab" style="color:var(--gold)">${esc(e.period)}</div><h3 style="font-size:19px">${esc(e.name)}</h3><div class="lab">${esc(e.region)}</div>
         <p class="muted small" style="margin:6px 0 0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">${esc(e.summary)}</p></a></div>`).join('')
         : '<p class="empty">The chronicle is being written in the next development cycle.</p>');
@@ -144,7 +144,7 @@ const views = {
     const e = era(id); if (!e) return views.ages();
     const ts = [...new Set([...(e.techniques || []), ...C.techniques.filter(t => (t.eras || []).includes(id)).map(t => t.id)])].map(tech).filter(Boolean);
     const pl = (title, items, c, m) => items?.length ? `<div style="margin-top:20px"><div class="plate" style="--accent:${c}"><div class="eb" style="--accent:${c}">${title}</div><ul class="pts" style="--c:${c}">${items.map(x => `<li data-m="${m}">${esc(x)}</li>`).join('')}</ul></div></div>` : '';
-    return header(e.name, e.period, '#E8C46A', true) + `<div class="pad"><div class="lab">${esc(e.region)}</div><p>${esc(e.summary)}</p></div>` +
+    return header(e.name, e.period, '#E8C46A', true) + `<div class="pad">${e.fig ? figSvg(e.fig) : ''}<div class="lab" style="margin-top:12px">${esc(e.region)}</div><p>${esc(e.summary)}</p></div>` +
       pl('How to recognise it', e.hallmarks, '#E8C46A', '◆') +
       (e.materials?.length ? `<div class="sec" style="--accent:var(--gold)"><div class="eb">Materials</div></div><div class="tags">${e.materials.map(x => `<span class="tag" style="--c:var(--silver)">${esc(x)}</span>`).join('')}</div>` : '') +
       pl('Iconic pieces & makers', e.iconic, '#5FE3D6', '▸') +

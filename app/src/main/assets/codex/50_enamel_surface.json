@@ -1,0 +1,1603 @@
+{
+ "techniques": [
+  {
+   "id": "enamel-basics",
+   "discipline": "enamel",
+   "title": "Enamelling fundamentals: prep and firing",
+   "level": 2,
+   "time": "2–4 h",
+   "summary": "Vitreous enamel is finely ground glass fused to metal in a kiln or with a torch. Success depends on spotless metal, thin even coats, counter-enamel to balance stress, and correct firing temperature and time.",
+   "tools": [
+    "Enamelling kiln or torch with trivet",
+    "Sifters (80 mesh)",
+    "Spatula, quill or brush for wet packing",
+    "Firing fork and mesh",
+    "Alundum stones and diamond pads",
+    "Glass brush"
+   ],
+   "materials": [
+    "Copper or fine silver 0.6–1.0 mm",
+    "Lead-free enamels (hard, medium, soft)",
+    "Klyr-fire or gum binder",
+    "Distilled water"
+   ],
+   "steps": [
+    {
+     "t": "Clean the metal",
+     "d": "Anneal to burn off oil, pickle, then scrub with a glass brush or pumice under running water until water sheets without beading (water-break free)."
+    },
+    {
+     "t": "Counter-enamel",
+     "d": "Sift a coat on the back first and fire it. This balances the stress of the front coats so the piece does not warp or crack.",
+     "f": 0
+    },
+    {
+     "t": "Sift or wet-pack thin coats",
+     "d": "Apply thin even coats on the front. Several thin firings beat one thick one."
+    },
+    {
+     "t": "Dry completely",
+     "d": "Dry on top of the kiln until no steam rises. Wet enamel boils and pits."
+    },
+    {
+     "t": "Fire",
+     "d": "Fire at 760–850 °C for 1–3 minutes, through the stages: sugary, orange-peel, then smooth gloss. Remove at full gloss."
+    },
+    {
+     "t": "Clean between firings",
+     "d": "Pickle or brush away firescale on copper edges. Stone flat with an alundum stone under water for a level surface, then refire to gloss."
+    }
+   ],
+   "specs": [
+    [
+     "Firing",
+     "760–850 °C"
+    ],
+    [
+     "Time",
+     "1–3 min"
+    ],
+    [
+     "Mesh",
+     "80 (sifting)"
+    ],
+    [
+     "Metal",
+     "Cu, fine Ag, 18–24k"
+    ],
+    [
+     "Sterling",
+     "Depletion-silver first"
+    ],
+    [
+     "Solder",
+     "Enamelling grade"
+    ]
+   ],
+   "heat": [
+    [
+     "Soft enamel",
+     740,
+     "rose"
+    ],
+    [
+     "Medium enamel",
+     790,
+     "blue"
+    ],
+    [
+     "Hard enamel",
+     830,
+     "mith"
+    ],
+    [
+     "Fine silver melts",
+     962,
+     "red"
+    ]
+   ],
+   "pitfalls": [
+    "Greasy metal: enamel crawls and pops off.",
+    "No counter-enamel: cracking and warping.",
+    "Under-firing: sugary, rough; over-firing: colours burn and thin at edges."
+   ],
+   "tips": [
+    "Keep a sample board of every colour on copper and on silver: transparents look very different over each.",
+    "Use enamelling (IT) solder for joins near enamel, and fire enamel after all soldering."
+   ],
+   "safety": [
+    "Wear a dust mask when sifting; glass powder is a lung hazard.",
+    "Kiln gloves and eye protection when opening a hot kiln."
+   ],
+   "eras": [
+    "byzantine",
+    "renaissance",
+    "art-nouveau"
+   ],
+   "related": [
+    "cloisonne",
+    "champleve",
+    "plique-a-jour"
+   ],
+   "figs": [
+    {
+     "cap": "Enamel is glass fused to metal. Balancing the front with counter-enamel on the back keeps the piece flat.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        90,
+        240,
+        12
+       ],
+       "f": "ember",
+       "o": 0.85
+      },
+      {
+       "r": [
+        40,
+        78,
+        240,
+        12
+       ],
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "r": [
+        40,
+        102,
+        240,
+        8
+       ],
+       "f": "mith",
+       "o": 0.5
+      },
+      {
+       "t": "copper or fine silver base 0.6–1.0 mm",
+       "x": 160,
+       "y": 97,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "front: colour layers, thin coats",
+       "x": 160,
+       "y": 72,
+       "c": "blue",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "counter-enamel on the back stops warping",
+       "x": 160,
+       "y": 124,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        40,
+        140,
+        240,
+        22
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "kiln 760–850 °C · 1–3 min per firing",
+       "x": 160,
+       "y": 155,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cloisonne",
+   "discipline": "enamel",
+   "title": "Cloisonné",
+   "level": 3,
+   "time": "6–30 h",
+   "summary": "Cloisonné builds a pattern of cells from fine flat wire set on edge, then fills each with enamel. Byzantine, Chinese and Japanese masters made it a high art.",
+   "tools": [
+    "Kiln",
+    "Fine tweezers",
+    "Wet-packing tools",
+    "Alundum stones",
+    "Pattern drawing"
+   ],
+   "materials": [
+    "Fine silver or fine gold cloisonné wire (≈ 0.1 × 1 mm)",
+    "Enamelled base piece",
+    "Enamels",
+    "Binder"
+   ],
+   "steps": [
+    {
+     "t": "Base coat",
+     "d": "Counter-enamel the back and fire a clear flux or colour base on the front."
+    },
+    {
+     "t": "Bend the cloisons",
+     "d": "Bend flat wire with tweezers to follow the drawing. Make shapes that stand on their own (curves, loops) so they will not fall over."
+    },
+    {
+     "t": "Set the wires",
+     "d": "Stand the wires on the base with a little binder and fire until they sink slightly into the base coat.",
+     "f": 0
+    },
+    {
+     "t": "Wet-pack each cell",
+     "d": "Fill cells with wet enamel, a little above the wires to allow for shrinkage. Fire. Repeat 3–5 times."
+    },
+    {
+     "t": "Stone level",
+     "d": "Grind the whole surface flat under water so wires and enamel are flush. Refire for gloss or leave matte."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "≈ 0.1 × 1.0 mm"
+    ],
+    [
+     "Wire metal",
+     "Fine Ag / 24k"
+    ],
+    [
+     "Fills",
+     "3–5 firings"
+    ],
+    [
+     "Finish",
+     "Stoned flush"
+    ]
+   ],
+   "pitfalls": [
+    "Wires that fall over during firing: design curves, avoid long straight runs.",
+    "Under-filled cells leave hollows after stoning."
+   ],
+   "tips": [
+    "Chinese cloisonné vases use copper bodies and very thick wires; jewellery uses thinner wires."
+   ],
+   "safety": [
+    "Use a mask when stoning dry; stone wet when possible."
+   ],
+   "eras": [
+    "byzantine",
+    "ancient-egypt"
+   ],
+   "related": [
+    "enamel-basics",
+    "champleve"
+   ],
+   "figs": [
+    {
+     "cap": "Cloisonné: fine flat wires set on edge form cells (cloisons) that hold each colour.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        100,
+        260,
+        14
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "r": [
+        41,
+        62,
+        48,
+        38
+       ],
+       "f": "blue",
+       "o": 0.6
+      },
+      {
+       "r": [
+        91,
+        62,
+        58,
+        38
+       ],
+       "f": "red",
+       "o": 0.6
+      },
+      {
+       "r": [
+        151,
+        62,
+        48,
+        38
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "r": [
+        201,
+        62,
+        48,
+        38
+       ],
+       "f": "blue",
+       "o": 0.6
+      },
+      {
+       "r": [
+        251,
+        62,
+        28,
+        38
+       ],
+       "f": "rose",
+       "o": 0.6
+      },
+      {
+       "r": [
+        39,
+        58,
+        2,
+        42
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        89,
+        58,
+        2,
+        42
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        149,
+        58,
+        2,
+        42
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        199,
+        58,
+        2,
+        42
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        249,
+        58,
+        2,
+        42
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        279,
+        58,
+        2,
+        42
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "cloisons: flat wire on edge, 0.1 × 1 mm",
+       "x": 160,
+       "y": 40,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "cells filled with wet-packed enamel",
+       "x": 160,
+       "y": 134,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "stoned flat & glossed",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "champleve",
+   "discipline": "enamel",
+   "title": "Champlevé and basse-taille",
+   "level": 3,
+   "time": "4–20 h",
+   "summary": "In champlevé the design is cut, etched or cast into the metal and the hollows are filled with enamel. Basse-taille is a variation where the floor of the recess is engraved or textured so it shimmers through transparent enamel.",
+   "tools": [
+    "Etching setup or gravers",
+    "Kiln",
+    "Wet-packing tools",
+    "Alundum stones"
+   ],
+   "materials": [
+    "Copper or fine silver ≥ 1 mm",
+    "Etch resist",
+    "Transparent and opaque enamels"
+   ],
+   "steps": [
+    {
+     "t": "Make the recesses",
+     "d": "Etch 0.3–0.5 mm deep, engrave, or cast the recesses. Keep walls clean and floors level.",
+     "f": 0
+    },
+    {
+     "t": "Texture the floors (basse-taille)",
+     "d": "For basse-taille, engrave or chase the floors with patterns that will glow under transparent enamel."
+    },
+    {
+     "t": "Clean and counter",
+     "d": "Clean water-break free and counter-enamel the back."
+    },
+    {
+     "t": "Fill and fire",
+     "d": "Wet-pack each recess slightly overfull, fire, repeat until level."
+    },
+    {
+     "t": "Stone and finish",
+     "d": "Stone flush, refire for gloss, then polish the metal carefully."
+    }
+   ],
+   "specs": [
+    [
+     "Recess depth",
+     "0.3–0.5 mm"
+    ],
+    [
+     "Metal",
+     "≥ 1 mm"
+    ],
+    [
+     "Enamels",
+     "Transparent for basse-taille"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven recess depth gives uneven colour in transparents.",
+    "Undercut walls trap air bubbles."
+   ],
+   "tips": [
+    "Celtic and medieval champlevé used red enamel on bronze; Limoges perfected it on copper."
+   ],
+   "safety": [
+    "Etching safety applies."
+   ],
+   "eras": [
+    "celtic",
+    "medieval",
+    "renaissance",
+    "mughal"
+   ],
+   "related": [
+    "etching",
+    "enamel-basics",
+    "hand-engraving"
+   ],
+   "figs": [
+    {
+     "cap": "Champlevé: the metal itself is carved or etched away and the hollows are filled with enamel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,60 L80,60 L80,90 L130,90 L130,60 L170,60 L170,90 L240,90 L240,60 L290,60 L290,120 L30,120 Z",
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "r": [
+        80,
+        62,
+        50,
+        28
+       ],
+       "f": "red",
+       "o": 0.6
+      },
+      {
+       "r": [
+        170,
+        62,
+        70,
+        28
+       ],
+       "f": "blue",
+       "o": 0.6
+      },
+      {
+       "t": "recesses etched, engraved or cast",
+       "x": 160,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "enamel fills the recess level with the surface",
+       "x": 160,
+       "y": 146,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plique-a-jour",
+   "discipline": "enamel",
+   "title": "Plique-à-jour",
+   "level": 5,
+   "time": "10–40 h",
+   "summary": "Transparent enamel spans open cells with no backing, so light shines through like stained glass. Lalique's dragonfly wings made it famous. Surface tension holds the enamel in the cells during firing.",
+   "tools": [
+    "Kiln",
+    "Mica sheet or copper foil temporary backing",
+    "Fine wet-packing tools",
+    "Diamond files"
+   ],
+   "materials": [
+    "Fine silver or gold pierced or filigree frame",
+    "Transparent enamels (fine ground)"
+   ],
+   "steps": [
+    {
+     "t": "Make the frame",
+     "d": "Pierce a sheet or build a filigree frame with cells no wider than about 5–6 mm."
+    },
+    {
+     "t": "Choose a method",
+     "d": "Either wet-pack directly into the open cells (surface tension method) or place the frame on mica or a copper foil backing that is removed after firing."
+    },
+    {
+     "t": "Pack thin, fire often",
+     "d": "Pack each cell thinly; fire briefly; repeat, filling gradually to avoid sagging and holes.",
+     "f": 0
+    },
+    {
+     "t": "Remove the backing",
+     "d": "Peel off mica, or etch away copper backing in ferric chloride."
+    },
+    {
+     "t": "Finish both sides",
+     "d": "Stone both faces carefully and refire to gloss."
+    }
+   ],
+   "specs": [
+    [
+     "Cell width",
+     "≤ 5–6 mm"
+    ],
+    [
+     "Enamel",
+     "Transparent, fine"
+    ],
+    [
+     "Frame",
+     "Fine Ag / gold"
+    ]
+   ],
+   "pitfalls": [
+    "Cells too wide: enamel sags or never bridges.",
+    "Heavy coats crack on cooling."
+   ],
+   "tips": [
+    "Start with tiny cells in a pierced fine silver sheet before attempting filigree frames."
+   ],
+   "safety": [
+    "Ferric chloride stains and corrodes: gloves and eye protection."
+   ],
+   "eras": [
+    "art-nouveau"
+   ],
+   "related": [
+    "enamel-basics",
+    "filigree-basics",
+    "piercing-saw"
+   ],
+   "figs": [
+    {
+     "cap": "Plique-à-jour: transparent enamel bridges open cells with no backing, like a tiny stained-glass window.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        40,
+        260,
+        100
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "l": [
+        100,
+        40,
+        100,
+        140
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "l": [
+        170,
+        40,
+        170,
+        140
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "l": [
+        230,
+        40,
+        230,
+        140
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "r": [
+        32,
+        42,
+        66,
+        96
+       ],
+       "f": "blue",
+       "o": 0.35
+      },
+      {
+       "r": [
+        102,
+        42,
+        66,
+        96
+       ],
+       "f": "green",
+       "o": 0.35
+      },
+      {
+       "r": [
+        172,
+        42,
+        56,
+        96
+       ],
+       "f": "rose",
+       "o": 0.35
+      },
+      {
+       "r": [
+        232,
+        42,
+        56,
+        96
+       ],
+       "f": "mith",
+       "o": 0.35
+      },
+      {
+       "l": [
+        50,
+        20,
+        60,
+        36
+       ],
+       "s": "gold",
+       "w": 1,
+       "o": 0.7
+      },
+      {
+       "l": [
+        90,
+        20,
+        100,
+        36
+       ],
+       "s": "gold",
+       "w": 1,
+       "o": 0.7
+      },
+      {
+       "l": [
+        130,
+        20,
+        140,
+        36
+       ],
+       "s": "gold",
+       "w": 1,
+       "o": 0.7
+      },
+      {
+       "l": [
+        170,
+        20,
+        180,
+        36
+       ],
+       "s": "gold",
+       "w": 1,
+       "o": 0.7
+      },
+      {
+       "l": [
+        210,
+        20,
+        220,
+        36
+       ],
+       "s": "gold",
+       "w": 1,
+       "o": 0.7
+      },
+      {
+       "l": [
+        250,
+        20,
+        260,
+        36
+       ],
+       "s": "gold",
+       "w": 1,
+       "o": 0.7
+      },
+      {
+       "t": "light passes through",
+       "x": 160,
+       "y": 16,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "no backing: enamel spans open cells like stained glass",
+       "x": 160,
+       "y": 164,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "repousse",
+   "discipline": "surface",
+   "title": "Repoussé",
+   "level": 3,
+   "time": "4–20 h",
+   "summary": "Repoussé (French for 'pushed back') shapes relief by working sheet metal from the back while it rests in a bed of pitch. It is paired with chasing, done from the front, to sharpen detail.",
+   "tools": [
+    "Pitch bowl and ring",
+    "Chasing pitch",
+    "Chasing hammer",
+    "Repoussé and chasing tools",
+    "Heat gun or torch for pitch"
+   ],
+   "materials": [
+    "Annealed sheet: copper, silver, gold 0.5–0.8 mm"
+   ],
+   "steps": [
+    {
+     "t": "Transfer the design",
+     "d": "Scribe or draw the design on the sheet and outline it lightly with a liner from the front."
+    },
+    {
+     "t": "Set in pitch",
+     "d": "Warm the pitch, press the sheet in back-side up, and let it cool until firm."
+    },
+    {
+     "t": "Push out the forms",
+     "d": "Use doming and modelling tools from the back to raise the forms gradually, working the whole area evenly.",
+     "f": 0
+    },
+    {
+     "t": "Anneal often",
+     "d": "Remove from pitch (warm it), burn off residue, anneal, pickle and reset whenever the metal stiffens."
+    },
+    {
+     "t": "Flip and chase",
+     "d": "Turn the piece front-up in pitch (fill the hollows first) and chase the background down and details crisp."
+    }
+   ],
+   "specs": [
+    [
+     "Sheet",
+     "0.5–0.8 mm"
+    ],
+    [
+     "Pitch",
+     "Firm at room temp"
+    ],
+    [
+     "Anneal",
+     "Every few passes"
+    ]
+   ],
+   "pitfalls": [
+    "Stretching too far in one go tears the sheet.",
+    "Air pockets under the sheet in pitch cause collapse."
+   ],
+   "tips": [
+    "Practise on 0.6 mm copper.",
+    "Pitch can be removed with mineral spirits or by gently burning off."
+   ],
+   "safety": [
+    "Heated pitch fumes are irritating: ventilate and do not burn pitch to smoke."
+   ],
+   "eras": [
+    "bronze-age",
+    "etruscan",
+    "pre-columbian",
+    "art-nouveau"
+   ],
+   "related": [
+    "chasing",
+    "annealing",
+    "raising"
+   ],
+   "figs": [
+    {
+     "cap": "Repoussé: struck from the back into pitch, the sheet stretches into relief.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,140 L300,140",
+       "s": "faint",
+       "w": 1
+      },
+      {
+       "r": [
+        20,
+        100,
+        280,
+        40
+       ],
+       "f": "#5A3E2B",
+       "o": 0.8
+      },
+      {
+       "t": "pitch bowl",
+       "x": 160,
+       "y": 128,
+       "c": "wood",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M40,100 L110,100 Q160,140 210,100 L280,100",
+       "s": "metal",
+       "w": 3
+      },
+      {
+       "r": [
+        152,
+        24,
+        16,
+        52
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M152,76 L160,92 L168,76 Z",
+       "f": "steel"
+      },
+      {
+       "l": [
+        160,
+        10,
+        160,
+        22
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M157.4,16.6 L160,22 L162.6,16.6",
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "t": "work from the back",
+       "x": 220,
+       "y": 40,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "into soft pitch",
+       "x": 220,
+       "y": 52,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "annealed sheet 0.5–0.8 mm",
+       "x": 160,
+       "y": 160,
+       "c": "metal",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chasing",
+   "discipline": "surface",
+   "title": "Chasing",
+   "level": 3,
+   "time": "2–10 h",
+   "summary": "Chasing works the front of the metal with blunt steel tools to draw lines, define edges, sink backgrounds and add texture, without removing any metal.",
+   "tools": [
+    "Chasing hammer",
+    "Liners, planishers, matting, doming and modelling tools",
+    "Pitch bowl or sandbag",
+    "Ring clamp"
+   ],
+   "materials": [
+    "Annealed sheet or formed piece"
+   ],
+   "steps": [
+    {
+     "t": "Hold the tool correctly",
+     "d": "Hold the tool between thumb and fingers, tilted slightly back so it walks toward you along the line as you strike."
+    },
+    {
+     "t": "Strike lightly and rhythmically",
+     "d": "Use rapid, even, light blows. Let the tool glide; do not lift it between blows."
+    },
+    {
+     "t": "Line, then model",
+     "d": "Outline with liners, then refine forms with planishers and modelling tools.",
+     "f": 0
+    },
+    {
+     "t": "Texture the ground",
+     "d": "Matting tools give a textured background that makes polished forms stand out."
+    }
+   ],
+   "specs": [
+    [
+     "Hammer",
+     "Wide flat face"
+    ],
+    [
+     "Tool steel",
+     "Tempered, polished faces"
+    ],
+    [
+     "Rhythm",
+     "Light & rapid"
+    ]
+   ],
+   "pitfalls": [
+    "Tools with sharp edges cut the metal instead of pushing it.",
+    "Heavy blows punch through."
+   ],
+   "tips": [
+    "Make your own tools from tool steel rod: shape, harden and temper to a straw colour."
+   ],
+   "safety": [
+    "Secure the piece well; slipping tools injure the holding hand."
+   ],
+   "eras": [
+    "art-nouveau",
+    "japan-edo"
+   ],
+   "related": [
+    "repousse",
+    "hand-engraving"
+   ],
+   "figs": [
+    {
+     "cap": "A basic chasing kit: liners draw lines, planishers smooth, doming and modelling tools shape, matting tools texture.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M28,36 L35,36 L35,84 L32,91 L28,84 Z",
+       "f": "steel"
+      },
+      {
+       "t": "liner",
+       "x": 38,
+       "y": 110,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M86,36 L100,36 L100,84 L99,91 L88,91 L86,84 Z",
+       "f": "steel"
+      },
+      {
+       "t": "planisher",
+       "x": 96,
+       "y": 110,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M144,36 L158,36 L158,82 Q151,94 144,82 Z",
+       "f": "steel"
+      },
+      {
+       "t": "doming",
+       "x": 154,
+       "y": 110,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M202,36 L216,36 L216,84 L216,91 L202,91 L202,84 Z",
+       "f": "steel"
+      },
+      {
+       "t": "matting",
+       "x": 212,
+       "y": 110,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M260,36 L274,36 L274,82 Q274,91 267,91 Q260,91 260,82 Z",
+       "f": "steel"
+      },
+      {
+       "t": "modelling",
+       "x": 270,
+       "y": 110,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "tool face shapes (side view)",
+       "x": 160,
+       "y": 24,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "chasing hammer: wide flat face, light rapid blows",
+       "x": 160,
+       "y": 150,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M30,128 L46,128",
+       "s": "line",
+       "w": 1
+      },
+      {
+       "p": "M88,128 L104,128",
+       "s": "line",
+       "w": 1
+      },
+      {
+       "p": "M146,128 L162,128",
+       "s": "line",
+       "w": 1
+      },
+      {
+       "p": "M204,128 L220,128",
+       "s": "line",
+       "w": 1
+      },
+      {
+       "p": "M262,128 L278,128",
+       "s": "line",
+       "w": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hand-engraving",
+   "discipline": "surface",
+   "title": "Hand engraving",
+   "level": 4,
+   "time": "Hours to years",
+   "summary": "A sharp graver is pushed through metal, lifting a bright curl and leaving a gleaming cut. Engraving is used for lettering, scrollwork, bright-cut borders and preparing pavé beads.",
+   "tools": [
+    "Gravers: square, onglette, flat, round",
+    "Sharpening jig and fine stones/diamond plates",
+    "Engraver's block or ball vice",
+    "Magnification"
+   ],
+   "materials": [
+    "Copper practice plates",
+    "Silver, gold"
+   ],
+   "steps": [
+    {
+     "t": "Sharpen the face and heel",
+     "d": "Grind the face at ≈ 45° and put a tiny heel of ≈ 1° on the underside. A sharp graver catches on your thumbnail."
+    },
+    {
+     "t": "Hold and enter",
+     "d": "Rest the handle in your palm and guide with your thumb. Enter at ≈ 45° to bite, then lower to ≈ 10–15° to travel.",
+     "f": 0
+    },
+    {
+     "t": "Push, rotate the work",
+     "d": "Push the graver straight and turn the work, not the graver, for curves."
+    },
+    {
+     "t": "Lift out cleanly",
+     "d": "Lower the hand angle and flick the chip out at the end of the cut."
+    },
+    {
+     "t": "Practise straight lines and circles",
+     "d": "Fill copper plates with lines, curves and shading before engraving a piece."
+    }
+   ],
+   "specs": [
+    [
+     "Face angle",
+     "≈ 45°"
+    ],
+    [
+     "Heel",
+     "≈ 1° × 0.5 mm"
+    ],
+    [
+     "Travel angle",
+     "≈ 10–15°"
+    ],
+    [
+     "Practice metal",
+     "Copper"
+    ]
+   ],
+   "pitfalls": [
+    "A dull graver skids and scratches.",
+    "Raising the hand too steeply digs in and breaks tips."
+   ],
+   "tips": [
+    "Pneumatic gravers (GraverMax and similar) shorten the learning curve for hard metals."
+   ],
+   "safety": [
+    "Keep your holding hand behind the graver tip at all times; slips cut deeply."
+   ],
+   "eras": [
+    "roman",
+    "medieval",
+    "renaissance",
+    "victorian"
+   ],
+   "related": [
+    "pave-setting",
+    "chasing",
+    "champleve"
+   ],
+   "figs": [
+    {
+     "cap": "Hand engraving: the graver enters steeply, then is lowered to push a clean bright curl of metal ahead of it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        100,
+        240,
+        40
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "p": "M60,100 Q120,96 170,100",
+       "s": "void",
+       "w": 3
+      },
+      {
+       "p": "M150,40 L250,80 L262,72 L160,30 Z",
+       "f": "steel"
+      },
+      {
+       "p": "M250,80 L270,98 L262,72 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M150,40 L110,20",
+       "s": "wood",
+       "w": 10
+      },
+      {
+       "t": "graver at ≈ 45° to enter, then lower to ≈ 10–15°",
+       "x": 160,
+       "y": 160,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bright cut",
+       "x": 100,
+       "y": 90,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "face 45°, heel 1°",
+       "x": 14,
+       "y": 20,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "etching",
+   "discipline": "surface",
+   "title": "Etching metal",
+   "level": 2,
+   "time": "2–4 h",
+   "summary": "Etching uses a chemical mordant to dissolve unprotected metal, leaving a raised design. It produces fine, detailed relief for pendants, cuffs and champlevé recesses.",
+   "tools": [
+    "Plastic tub",
+    "Packing tape and floating supports",
+    "Fine brushes",
+    "Laser toner transfer or paint pen",
+    "Baking soda for neutralising"
+   ],
+   "materials": [
+    "Copper, brass or silver sheet",
+    "Ferric chloride (Cu, brass) or ferric nitrate (silver)",
+    "Resist: toner, varnish, StazOn ink, vinyl"
+   ],
+   "steps": [
+    {
+     "t": "Clean the metal",
+     "d": "Scrub with pumice and soap until water-break free."
+    },
+    {
+     "t": "Apply resist",
+     "d": "Transfer toner, paint, stamp or apply vinyl resist. Cover the back and edges with tape."
+    },
+    {
+     "t": "Float face down",
+     "d": "Float the piece face down in the mordant, supported by tape or foam, so debris falls away.",
+     "f": 0
+    },
+    {
+     "t": "Check depth",
+     "d": "Check every 15 minutes with a needle. 0.2–0.4 mm is typical."
+    },
+    {
+     "t": "Neutralise and clean",
+     "d": "Rinse, neutralise in baking soda solution, and remove resist with acetone or steel wool."
+    }
+   ],
+   "specs": [
+    [
+     "Copper mordant",
+     "Ferric chloride"
+    ],
+    [
+     "Silver mordant",
+     "Ferric nitrate"
+    ],
+    [
+     "Depth",
+     "0.2–0.4 mm"
+    ],
+    [
+     "Time",
+     "30–90 min"
+    ]
+   ],
+   "pitfalls": [
+    "Undercutting if left too long: fine lines disappear.",
+    "Bubbles under the surface stop etching locally."
+   ],
+   "tips": [
+    "Electro-etching with a low-voltage power supply and copper sulphate is safer and gives crisp results."
+   ],
+   "safety": [
+    "Never pour mordant down the drain; it contains dissolved copper.",
+    "Gloves and eye protection."
+   ],
+   "eras": [
+    "japan-edo",
+    "modern"
+   ],
+   "related": [
+    "champleve",
+    "reticulation"
+   ],
+   "figs": [
+    {
+     "cap": "Etching: a resist protects the design while the mordant dissolves the exposed metal.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        70,
+        240,
+        30
+       ],
+       "f": "ember",
+       "o": 0.7
+      },
+      {
+       "r": [
+        40,
+        60,
+        60,
+        10
+       ],
+       "f": "blue",
+       "o": 0.8
+      },
+      {
+       "r": [
+        140,
+        60,
+        40,
+        10
+       ],
+       "f": "blue",
+       "o": 0.8
+      },
+      {
+       "r": [
+        220,
+        60,
+        60,
+        10
+       ],
+       "f": "blue",
+       "o": 0.8
+      },
+      {
+       "p": "M100,70 L100,78 L140,78 L140,70",
+       "s": "void"
+      },
+      {
+       "r": [
+        100,
+        70,
+        40,
+        8
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        180,
+        70,
+        40,
+        8
+       ],
+       "f": "void"
+      },
+      {
+       "t": "resist (tape, toner, varnish)",
+       "x": 160,
+       "y": 50,
+       "c": "blue",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "copper",
+       "x": 160,
+       "y": 90,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "open areas bitten away",
+       "x": 160,
+       "y": 122,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "ferric chloride · face down · 30–60 min",
+       "x": 160,
+       "y": 140,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reticulation",
+   "discipline": "surface",
+   "title": "Reticulation",
+   "level": 3,
+   "time": "1–2 h",
+   "summary": "Reticulation heats a sheet of sterling (or special reticulation silver) to the edge of melting so the surface wrinkles into organic ridges and valleys. Each piece is unique.",
+   "tools": [
+    "Large torch with bushy flame",
+    "Charcoal or soldering block",
+    "Pickle",
+    "Tweezers"
+   ],
+   "materials": [
+    "Sterling or 80/20 reticulation silver 0.6–1.0 mm"
+   ],
+   "steps": [
+    {
+     "t": "Build a fine-silver skin",
+     "d": "Heat and pickle the sheet 5–7 times. Each cycle removes copper from the surface, leaving a fine-silver skin.",
+     "f": 0
+    },
+    {
+     "t": "Heat to the edge",
+     "d": "Heat the whole sheet evenly until it glows, then focus on one area until the surface flashes and starts to move."
+    },
+    {
+     "t": "Drive the melt",
+     "d": "Move the flame slowly across the sheet so the molten core ripples the skin. Control flame distance to control texture."
+    },
+    {
+     "t": "Cool and use",
+     "d": "Let it cool, pickle, then saw and form the sheet. It is brittle in places; anneal and form gently."
+    }
+   ],
+   "specs": [
+    [
+     "Alloy",
+     "Sterling or 80/20 Ag/Cu"
+    ],
+    [
+     "Skin cycles",
+     "5–7"
+    ],
+    [
+     "Sheet",
+     "0.6–1.0 mm"
+    ]
+   ],
+   "pitfalls": [
+    "Holes appear if the sheet is too thin or the flame lingers.",
+    "Without a good skin the sheet melts flat."
+   ],
+   "tips": [
+    "Reticulated sheet is beautiful for cuffs and pendants with a bezel-set stone."
+   ],
+   "safety": [
+    "Large flame: clear the area and work on a fireproof surface."
+   ],
+   "heat": [
+    [
+     "Depletion cycles",
+     650,
+     "muted"
+    ],
+    [
+     "Surface moves",
+     880,
+     "ember"
+    ],
+    [
+     "Fine silver skin melts",
+     962,
+     "red"
+    ]
+   ],
+   "eras": [
+    "modernist"
+   ],
+   "related": [
+    "annealing",
+    "depletion-gilding"
+   ],
+   "figs": [
+    {
+     "cap": "Reticulation: a fine-silver skin over sterling stays solid while the core melts, wrinkling into a landscape.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        90,
+        260,
+        30
+       ],
+       "f": "metal",
+       "o": 0.3
+      },
+      {
+       "p": "M30,90 Q35.9,64.5 41.9,75.0 Q46.3,75.1 50.8,82.7 Q55.1,77.8 59.5,82.1 Q66.1,68.5 72.7,73.4 Q79.2,83.3 85.7,88.5 Q91.1,71.1 96.4,84.5 Q103.9,66.2 111.4,79.9 Q115.6,82.3 119.9,89.2 Q124.8,67.3 129.6,74.4 Q138.5,65.8 147.4,75.6 Q155.3,70.0 163.1,79.4 Q167.5,67.1 171.9,73.2 Q179.9,73.4 188.0,80.6 Q195.5,74.1 203.0,81.1 Q211.8,79.5 220.6,86.0 Q228.0,69.8 235.5,82.5 Q243.9,64.0 252.2,77.8 Q256.9,68.8 261.6,80.4 Q266.6,77.4 271.5,81.8 Q279.5,77.6 287.5,87.3 Q296.7,67.3 306.0,78.3 L290,120 L30,120 Z",
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "t": "fine silver skin",
+       "x": 80,
+       "y": 66,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "molten sterling core moves beneath",
+       "x": 160,
+       "y": 140,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "skin wrinkles into ridges",
+       "x": 160,
+       "y": 154,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

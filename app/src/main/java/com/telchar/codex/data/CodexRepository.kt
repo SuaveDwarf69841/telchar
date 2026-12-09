@@ -144,6 +144,7 @@ object CodexRepository {
         materials = optJSONArray("materials").strings(),
         techniques = optJSONArray("techniques").strings(),
         iconic = optJSONArray("iconic").strings(),
+        figure = optJSONObject("fig")?.let { f -> parseFigures(JSONArray().put(f)).firstOrNull() },
     )
 
     private fun JSONObject.toTable(): RefTable {

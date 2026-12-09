@@ -61,6 +61,7 @@ data class Era(
     val materials: List<String>,
     val techniques: List<String>,
     val iconic: List<String>,
+    val figure: Figure? = null,
 )
 
 data class RefTable(
