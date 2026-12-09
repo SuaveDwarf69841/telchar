@@ -12,6 +12,8 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalDensity
 import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.atan2
 import kotlin.math.cos
 import kotlin.math.max
 import kotlin.math.min
@@ -103,8 +105,16 @@ object Render3D {
                     val d1 = max(0.0, nX * L1[0] + nY * L1[1] + nZ * L1[2])
                     val glint = max(0.0, reflectDot(nX, nY, nZ, vx, vy, vz, L1)).pow(24)
                     val sparkle = if (((j.toLong() * 2654435761L) and 0xFFFFFFFFL) % 7 == 0L) 0.35 else 0.0
-                    val k = 0.35 + 0.55 * d1 + sparkle
-                    r = br * k + 255 * glint; g = bgc * k + 255 * glint; b = bb * k + 255 * glint; alpha = if (marker) 128 else 184
+                    // contrast pattern: facets that reflect the soft-box read bright, those that face the room read dark
+                    val dn = nX * vx + nY * vy + nZ * vz; val rx = 2 * dn * nX - vx; val ry = 2 * dn * nY - vy; val rz = 2 * dn * nZ - vz
+                    val box = if (ry > 0.35) 0.45 else if (ry > 0.0) 0.1 + ry else -0.12
+                    val k = 0.3 + 0.45 * d1 + sparkle + box
+                    // fire: pale stones throw a little spectral colour at grazing angles, like dispersion
+                    val pale = min(br, min(bgc, bb)) > 170
+                    val fire = if (pale && !marker) (1 - abs(dn)).pow(2) * 0.55 else 0.0
+                    val hue = (atan2(rz, rx) / PI + 1) * 3 // 0..6 round the colour wheel
+                    val fr = fire * 255 * hueRamp(hue); val fg = fire * 255 * hueRamp(hue + 4); val fb = fire * 255 * hueRamp(hue + 2)
+                    r = br * k + 255 * glint + fr; g = bgc * k + 255 * glint + fg; b = bb * k + 255 * glint + fb; alpha = if (marker) 128 else 196
                 } else {
                     val c0 = metalShade(nX, nY, nZ, vx, vy, vz, br, bgc, bb)
                     r = ((c0 shr 16) and 255).toDouble(); g = ((c0 shr 8) and 255).toDouble(); b = (c0 and 255).toDouble(); alpha = 255
@@ -158,6 +168,9 @@ object Render3D {
         val r = br * k + 255 * (s1 + s2); val g = bgc * k + 255 * (s1 + s2); val b = bb * k + 255 * (s1 + s2)
         return (255 shl 24) or (min(255, r.toInt()) shl 16) or (min(255, g.toInt()) shl 8) or min(255, b.toInt())
     }
+
+    /** 0..1 red channel of a hue wheel at h (0..6); shift h by 2 or 4 for blue and green. */
+    private fun hueRamp(h0: Double): Double { val h = ((h0 % 6) + 6) % 6; return (abs(h - 3) - 1).coerceIn(0.0, 1.0) }
 
     private fun reflectDot(nx: Double, ny: Double, nz: Double, vx: Double, vy: Double, vz: Double, l: DoubleArray): Double {
         val d = nx * l[0] + ny * l[1] + nz * l[2]
