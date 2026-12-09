@@ -36,6 +36,13 @@ fun TablesScreen(nav: Nav) {
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header("Bench Tables", "Reference data", accent = Forge.Silver) }
+            if (codex.glossary.isNotEmpty()) item {
+                Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = Forge.Ember, onClick = { nav.glossary() }) {
+                    Text("Glossary of the bench", style = MaterialTheme.typography.titleMedium, color = Forge.Text)
+                    Spacer(Modifier.height(2.dp))
+                    Text("${codex.glossary.size} words every jeweller uses, each linked to the technique that explains it.", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                }
+            }
             item { Eyebrow("Bench calculators", Forge.Ember, Modifier.padding(start = 20.dp, top = 8.dp, bottom = 8.dp)) }
             CALCULATORS.forEach { c ->
                 item(key = "calc-${c.id}") {

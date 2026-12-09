@@ -4,7 +4,7 @@ Exits non-zero on errors; prints warnings for dangling links."""
 import json, pathlib, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/codex"
-data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": []}
+data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": []}
 errors, warnings = [], []
 for f in sorted(root.glob("*.json")):
     try:
@@ -57,6 +57,17 @@ for tb in data["tables"]:
     for i, row in enumerate(tb["rows"]):
         if len(row) != n:
             errors.append(f"table {tb['id']} row {i}: {len(row)} cells, expected {n}")
+
+seen_terms = set()
+for g in data["glossary"]:
+    if not g.get("term") or not g.get("def"):
+        errors.append(f"glossary entry missing term/def: {g}")
+    if g.get("term", "").lower() in seen_terms:
+        errors.append(f"glossary term repeated: {g['term']}")
+    seen_terms.add(g.get("term", "").lower())
+    for r in g.get("see", []):
+        if r not in tech:
+            errors.append(f"glossary {g.get('term')}: technique '{r}' not found")
 
 strict = "--strict" in sys.argv
 for w in warnings:

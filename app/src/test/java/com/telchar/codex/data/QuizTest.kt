@@ -18,6 +18,11 @@ class QuizTest {
         assertTrue(codex.eras.size >= 10)
     }
 
+    @Test fun glossaryLoadsAndLinksResolve() {
+        assertTrue(codex.glossary.size >= 80)
+        codex.glossary.forEach { g -> g.see.forEach { assertTrue("${g.term} links to $it", codex.technique(it) != null) } }
+    }
+
     @Test fun everyRoundIsFullAndFair() {
         repeat(40) { seed ->
             val qs = Quiz.round(codex.techniques, codex.techniques, codex.eras, 10, seed.toLong())

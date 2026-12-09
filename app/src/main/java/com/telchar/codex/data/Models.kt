@@ -82,12 +82,16 @@ data class LearningPath(
     val steps: List<String>,
 )
 
+/** A word from the bench, with the techniques that explain it. */
+data class Term(val term: String, val definition: String, val see: List<String>)
+
 data class Codex(
     val disciplines: List<Discipline>,
     val paths: List<LearningPath>,
     val techniques: List<Technique>,
     val eras: List<Era>,
     val tables: List<RefTable>,
+    val glossary: List<Term> = emptyList(),
 ) {
     private val techById = techniques.associateBy { it.id }
     private val eraById = eras.associateBy { it.id }

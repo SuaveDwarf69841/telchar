@@ -73,6 +73,7 @@ class Nav(private val c: NavHostController) {
     fun calc(id: String) = c.navigate("calc/$id")
     fun journal(logFor: String? = null) = c.navigate(if (logFor != null) "journal?log=$logFor" else "journal")
     fun quiz() = c.navigate("quiz")
+    fun glossary() = c.navigate("glossary")
     fun timers() = c.navigate("timers")
     fun tab(route: String) = c.navigate(route) {
         popUpTo(c.graph.findStartDestination().id) { saveState = true }
@@ -130,6 +131,7 @@ fun TelcharApp() {
                 composable("calc/{id}") { CalcScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("journal?log={log}", arguments = listOf(androidx.navigation.navArgument("log") { nullable = true; defaultValue = null })) { JournalScreen(nav, it.arguments?.getString("log")) }
                 composable("quiz") { QuizScreen(nav) }
+                composable("glossary") { com.telchar.codex.ui.screens.GlossaryScreen(nav) }
                 composable("timers") { TimersScreen(nav) }
             }
         }

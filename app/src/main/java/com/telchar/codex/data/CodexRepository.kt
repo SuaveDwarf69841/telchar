@@ -31,6 +31,7 @@ object CodexRepository {
         val techniques = mutableListOf<Technique>()
         val eras = mutableListOf<Era>()
         val tables = mutableListOf<RefTable>()
+        val glossary = mutableListOf<Term>()
         for (text in texts) {
             val root = JSONObject(text)
             root.optJSONArray("disciplines")?.forEachObject { disciplines += it.toDiscipline() }
@@ -44,8 +45,9 @@ object CodexRepository {
             root.optJSONArray("techniques")?.forEachObject { techniques += it.toTechnique() }
             root.optJSONArray("eras")?.forEachObject { eras += it.toEra() }
             root.optJSONArray("tables")?.forEachObject { tables += it.toTable() }
+            root.optJSONArray("glossary")?.forEachObject { glossary += Term(it.getString("term"), it.getString("def"), it.optJSONArray("see").strings()) }
         }
-        return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables)
+        return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables, glossary = glossary.sortedBy { it.term.lowercase() })
     }
 
     private inline fun JSONArray.forEachObject(block: (JSONObject) -> Unit) {

@@ -48,10 +48,11 @@ fun SearchScreen(nav: Nav) {
     }.sortedByDescending { if (hit(it.title)) 1 else 0 }
     val eras = codex.eras.filter { hit(it.name, it.summary, it.region, it.hallmarks.joinToString(), it.iconic.joinToString()) }
     val tables = codex.tables.filter { hit(it.title, it.note, it.rows.flatten().joinToString()) }
+    val words = codex.glossary.filter { hit(it.term, it.definition) }.sortedByDescending { if (hit(it.term)) 1 else 0 }
 
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
-            item { Header("Search the Codex", "Techniques · ages · tables", onBack = { nav.back() }) }
+            item { Header("Search the Codex", "Techniques · words · ages · tables", onBack = { nav.back() }) }
             item {
                 OutlinedTextField(
                     value = q,
@@ -66,9 +67,11 @@ fun SearchScreen(nav: Nav) {
                     ),
                 )
             }
-            if (terms.isNotEmpty() && techs.isEmpty() && eras.isEmpty() && tables.isEmpty()) {
+            if (terms.isNotEmpty() && techs.isEmpty() && eras.isEmpty() && tables.isEmpty() && words.isEmpty()) {
                 item { Text("Nothing in the codex matches \"$q\".", color = Forge.Muted, modifier = Modifier.padding(20.dp)) }
             }
+            if (words.isNotEmpty()) item { Eyebrow("Glossary · ${words.size}", Forge.Ember, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
+            items(words.take(6), key = { "g" + it.term }) { w -> TermPlate(w, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
             if (techs.isNotEmpty()) item { Eyebrow("Techniques · ${techs.size}", Forge.Mithril, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
             items(techs, key = { "t" + it.id }) { TechniqueRow(it, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
             if (eras.isNotEmpty()) item { Eyebrow("Ages · ${eras.size}", Forge.Gold, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
