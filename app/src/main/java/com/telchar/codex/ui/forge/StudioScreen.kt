@@ -186,6 +186,7 @@ class StudioState(context: Context) {
     var sculptBrush by mutableStateOf("pull")
     var sculptR by mutableStateOf(2.0)
     var sculptK by mutableStateOf(1.0)
+    var sculptMirror by mutableStateOf(true)
     var lesson by mutableStateOf(context.getSharedPreferences("telchar_studio", Context.MODE_PRIVATE).let { p ->
         val l = p.getInt("pendingLesson", -1); if (l >= 0) p.edit().remove("pendingLesson").apply(); l })
     var step by mutableStateOf(0)
@@ -450,7 +451,12 @@ fun StudioScreen(onMode: (String) -> Unit) {
                             val at = st.sculptAt
                             if (st.mode == "sculpt" && at != null && o != null && o.kind == "mesh" && o.baked != null) {
                                 val amt = if (st.sculptBrush == "smooth") 0.35 * st.sculptK else -dy * b.perPx * 0.6 * st.sculptK * (if (st.sculptBrush == "push") -1 else 1)
-                                val n = Studio.sculpt(o.baked.t, at, doubleArrayOf(at[3], at[4], at[5]), st.sculptR, amt, st.sculptBrush)
+                                var n = Studio.sculpt(o.baked.t, at, doubleArrayOf(at[3], at[4], at[5]), st.sculptR, amt, st.sculptBrush)
+                                if (st.sculptMirror) {
+                                    // the same stroke on the far side of the piece's centre line, so both halves stay matched
+                                    val bb = Studio.boundsOf(o.baked.t); val cx = (bb[0] + bb[3]) / 2
+                                    if (abs(at[0] - cx) > st.sculptR * 0.5) n = Studio.sculpt(n, doubleArrayOf(2 * cx - at[0], at[1], at[2]), doubleArrayOf(-at[3], at[4], at[5]), st.sculptR, amt, st.sculptBrush)
+                                }
                                 st.edit(o.copy(baked = Baked(n)))
                                 return@StudioViewport true
                             }
@@ -544,6 +550,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
             if (st.mode == "sculpt") item {
                 Controls {
                     Choices(listOf("pull", "push", "smooth"), st.sculptBrush, labels = listOf("▲ Pull", "▼ Push", "≈ Smooth")) { st.sculptBrush = it }
+                    Choices(listOf("on", "off"), if (st.sculptMirror) "on" else "off", labels = listOf("⇋ Mirror X on", "Mirror off")) { st.sculptMirror = it == "on" }
                     SliderRow("Brush radius", st.sculptR, 0.3, 10.0, 0.1) { st.sculptR = it }
                     SliderRow("Strength", st.sculptK, 0.1, 3.0, 0.05, "×") { st.sculptK = it }
                     val tris = sel?.let { (worlds[it.id]?.size ?: 0) / 9 } ?: 0
