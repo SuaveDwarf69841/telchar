@@ -190,6 +190,17 @@ class StudioGeometryTest {
         }
     }
 
+    @Test fun clawTipsStopJustOverTheCrown() {
+        val s = Studio.template("solitaire"); val g = s.objs.first { it.kind == "gem" }
+        val table = Studio.boundsOf(Studio.world(g))[4]
+        val d = Geo3D.gemDims(g.s.ifEmpty { "round" }, g.n("size"))
+        s.objs.filter { it.kind == "prong" }.forEach { p ->
+            val top = Studio.boundsOf(Studio.world(p))[4]
+            assertTrue("${p.name} tip $top should clear the girdle", top > g.y + d.girdle + 0.2)
+            assertTrue("${p.name} tip $top should sit below the table $table", top < table - 0.3)
+        }
+    }
+
     @Test fun sceneSurvivesJson() {
         val s = Studio.template("trilogy")
         val r = Studio.fromJson(Studio.toJson(s))

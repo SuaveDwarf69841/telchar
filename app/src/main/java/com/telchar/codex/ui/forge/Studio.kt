@@ -1052,8 +1052,9 @@ object Studio {
                     // nearest outline point in that direction
                     val q = outline.maxByOrNull { it[0] * cos(a) + it[1] * sin(a) }!!
                     val rr = hypot(q[0], q[1]); val ox = q[0] / rr * (rr + pr * 0.35); val oz = q[1] / rr * (rr + pr * 0.35)
-                    val h = d.pav + d.girdle + d.crown * 0.55 + 0.5
-                    child("prong", "Prong ${i + 1}", ox, -d.pav - 0.5, oz, mapOf("r" to pr, "h" to h + 0.5, "lean" to 0.0))
+                    // a real claw stops just over the bezel facets: about a third of the crown above the girdle, dome included
+                    val tipR = pr * 0.85; val top = d.girdle + max(0.3, d.crown * 0.35)
+                    child("prong", "Prong ${i + 1}", ox, -d.pav - 0.5, oz, mapOf("r" to pr, "h" to top + d.pav + 0.5 - tipR, "lean" to 0.0, "tip" to 0.85))
                 }
             }
             "bezel" -> listOf(child("bezel", "Bezel", 0.0, -d.pav * 0.6, 0.0, mapOf("size" to size * 1.01, "wall" to 0.5, "h" to d.pav * 0.6 + d.girdle + d.crown * 0.45)))
