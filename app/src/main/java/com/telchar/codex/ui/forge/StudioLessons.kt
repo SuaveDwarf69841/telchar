@@ -140,5 +140,24 @@ object StudioLessons {
             ),
         ),
         WAVE,
+        Lesson(
+            "Full eternity band", "Stone setting · shared-claw and pavé",
+            "One stone, one seat cutter and a polar array do the work of twenty-six hand-placed stones.",
+            listOf(
+                LessonStep("Clear the scene.", "Clear scene") { Scene(metal = it.metal) },
+                LessonStep("Add a flat band, US 6.5, 3 mm wide and 2 mm thick all round. An eternity band can't be resized afterwards, so the size is fixed now.", "Add band") {
+                    it.add(SObj(0, "Band", "shank", mapOf("us" to 6.5, "wTop" to 3.0, "wBot" to 3.0, "tTop" to 2.0, "tBot" to 2.0), s = "flat"))
+                },
+                LessonStep("Work out the count. The outside circumference is (ID + 2 × thickness) × π ≈ 66.9 mm. Each 2.2 mm stone needs 0.25 mm for the claw between it and the next, so 66.9 ÷ 2.45 = 27.3: round down to 26 so the gaps stay even.", "Add 26 stones") { s ->
+                    val rOut = Geo3D.ringId(6.5) / 2 + 2.0
+                    s.add(SObj(0, "Eternity stones", "gem", mapOf("size" to 2.2), s = "round", mat = "gem", mods = listOf(Mod("polar", 26.0, rOut - 0.35, 360.0, 2))))
+                },
+                LessonStep("The girdle sits 0.35 mm under the surface so there's metal to raise beads or push claws over. Add one seat cutter and give it the same polar array: every seat lines up with its stone.", "Add cutters") { s ->
+                    s.objs.lastOrNull { it.kind == "gem" }?.let { g -> s.addAll(Studio.gemKit(g.copy(mods = emptyList()), "cutter").map { it.copy(mods = g.mods) }).select(g.id) } ?: s
+                },
+                LessonStep("Cut all 26 seats in one subtraction.", "Cut seats", ::cutAll),
+                LessonStep("Open the readouts: the stone schedule should read 26 × 2.20 mm and about 1 ct in total, with no clashes, and the finger clearance check stays quiet because the culets are over 0.5 mm above the finger."),
+            ),
+        ),
     )
 }

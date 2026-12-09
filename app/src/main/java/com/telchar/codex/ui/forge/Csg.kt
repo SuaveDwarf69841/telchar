@@ -151,6 +151,11 @@ object Csg {
     )
 
     fun union(a: DoubleArray, b: DoubleArray): DoubleArray {
+        overlappingShells(b)?.let { parts -> var t = a; for (p in parts) t = unionOne(t, p); return t }
+        return unionOne(a, b)
+    }
+
+    private fun unionOne(a: DoubleArray, b: DoubleArray): DoubleArray {
         val ba = bbox(a); val bb = bbox(b); if (!overlaps(ba, bb)) return a + b
         val pa = polys(a); val pb = polys(b); val box = common(ba, bb)
         val (aIn, aOut) = partition(pa, box); val (bIn, bOut) = partition(pb, box)
@@ -160,7 +165,32 @@ object Csg {
         return tris(aOut + a1 + bOut + b1)
     }
 
+    /** Splits a triangle soup into its connected closed pieces (by shared welded vertices). */
+    fun shells(t: DoubleArray): List<DoubleArray> {
+        val ix = Indexed.of(t); val nt = ix.f.size / 3; if (nt == 0) return emptyList()
+        val par = IntArray(ix.nv) { it }
+        fun find(x: Int): Int { var r = x; while (par[r] != r) { par[r] = par[par[r]]; r = par[r] }; return r }
+        for (i in 0 until nt) { val a0 = find(ix.f[i * 3]); for (k in 1..2) { val b0 = find(ix.f[i * 3 + k]); if (a0 != b0) par[b0] = a0 } }
+        val groups = LinkedHashMap<Int, ArrayList<Int>>()
+        for (i in 0 until nt) groups.getOrPut(find(ix.f[i * 3])) { ArrayList() } += i
+        if (groups.size == 1) return listOf(t)
+        return groups.values.map { tris -> DoubleArray(tris.size * 9).also { o -> tris.forEachIndexed { k, i -> System.arraycopy(t, i * 9, o, k * 9, 9) } } }
+    }
+
+    /** Pieces of [b] whose boxes overlap each other break a single BSP pass, so arrays of cutters go one at a time. */
+    private fun overlappingShells(b: DoubleArray): List<DoubleArray>? {
+        val sh = shells(b); if (sh.size < 2 || sh.size > 600) return null
+        val boxes = sh.map { bbox(it) }
+        for (i in boxes.indices) for (j in i + 1 until boxes.size) if (overlaps(boxes[i], boxes[j])) return sh
+        return null
+    }
+
     fun subtract(a: DoubleArray, b: DoubleArray): DoubleArray {
+        overlappingShells(b)?.let { parts -> var t = a; for (p in parts) t = subtractOne(t, p); return t }
+        return subtractOne(a, b)
+    }
+
+    private fun subtractOne(a: DoubleArray, b: DoubleArray): DoubleArray {
         val ba = bbox(a); val bb = bbox(b); if (!overlaps(ba, bb)) return a.copyOf()
         val pa = polys(a); val pb = polys(b); val box = common(ba, bb)
         val (aIn, aOut) = partition(pa, box); val (bIn, _) = partition(pb, box)
