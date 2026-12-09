@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "telchar_forge"
+version = "1.0.0"
+name = "Telchar Forge"
+tagline = "Parametric jewellery CAD, gem faceting and studio rendering"
+maintainer = "Telchar"
+type = "add-on"
+
+website = "https://github.com/suavedwarf69841/telchar"
+tags = ["Modeling", "Mesh", "Render", "Import-Export"]
+
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Export STL models, facet diagrams and gem designs"

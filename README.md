@@ -13,6 +13,7 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 - **Bench calculators:** ring resizing, metal weight conversion (including wax to metal) and karat alloy mixing.
 - **The Forge (3D jewellery CAD):** a rotatable, zoomable 3D ring builder with five shank profiles, tapered width and thickness, US sizes, nine gem cuts, 4-prong, 6-prong, 4 and 6 prong basket and bezel heads, halo, three-stone, half and full eternity layouts and pavé shoulders with automatic stone placement and shared beads, total carat weight, signet, bangle and cuff, pendant, stud and hoop earring builders, weight across a size range, casting shrinkage compensation on export, undo and redo, exact metal weight from the mesh in every metal, carat estimate, manufacturability checks and binary STL export for printing or casting. Also a 2D ring plan and pendant designer with dimensioned drawings, bill of materials, quote estimate, saved designs and a shareable spec sheet.
 - **Progress:** mark techniques to study, tick off steps at the bench, and track mastery.
+- **Telchar Forge for Blender:** the desktop companion in [`blender/`](blender/README.md). Blender skinned in the Telchar palette as a full jewellery CAD, with parametric shanks, heads, halos, eternity and pavé, a GemCAD-style facet designer with cutting diagrams, a light return and fire ray tracer, weights and spec sheets, a render studio, and the same millimetre STL as the app.
 
 ## Install
 
