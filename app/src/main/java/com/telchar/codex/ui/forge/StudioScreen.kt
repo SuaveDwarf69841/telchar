@@ -282,10 +282,20 @@ fun StudioScreen(onMode: (String) -> Unit) {
         }
     }
 
+    val objLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("model/obj")) { uri ->
+        if (uri != null) {
+            val text = Studio.toObj(sc, worlds)
+            val ok = runCatching { context.contentResolver.openOutputStream(uri)?.use { it.write(text.toByteArray()) } }.isSuccess
+            Toast.makeText(context, if (ok) "OBJ saved: metal and stones as separate objects" else "Could not save OBJ", Toast.LENGTH_SHORT).show()
+        }
+    }
+
     val importer = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
         if (uri != null) {
-            val t = runCatching { context.contentResolver.openInputStream(uri)?.use { Studio.parseStl(it.readBytes()) } }.getOrNull()
-            if (t == null || t.isEmpty()) Toast.makeText(context, "That file is not an STL Telchar can read", Toast.LENGTH_LONG).show()
+            val t = runCatching {
+                context.contentResolver.openInputStream(uri)?.use { val b = it.readBytes(); if (uri.toString().lowercase().endsWith(".obj") || String(b, 0, minOf(b.size, 400)).lines().any { l -> l.startsWith("v ") }) Studio.parseObj(String(b)) else Studio.parseStl(b) }
+            }.getOrNull()
+            if (t == null || t.isEmpty()) Toast.makeText(context, "That file is not an STL or OBJ Telchar can read", Toast.LENGTH_LONG).show()
             else {
                 val name = uri.lastPathSegment?.substringAfterLast('/')?.substringBeforeLast('.')?.take(24) ?: "Imported"
                 st.change(st.scene.add(SObj(0, name, "mesh", baked = Baked(Studio.recentre(t)))))
@@ -881,11 +891,12 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                         ActionChip("Export metal STL", Forge.Ember) { stlLauncher.launch("telchar-studio.stl") }
                         ActionChip("Export all STL", Forge.Mithril) { stlAll.launch("telchar-studio-all.stl") }
-                        ActionChip("Import STL", Forge.Silver) { importer.launch(arrayOf("*/*")) }
+                        ActionChip("Export OBJ for rendering", Forge.Mithril) { objLauncher.launch("telchar-studio.obj") }
+                        ActionChip("Import STL / OBJ", Forge.Silver) { importer.launch(arrayOf("*/*")) }
                         ActionChip("Snapshot PNG", Forge.Gold) { snapLauncher.launch("telchar-studio.png") }
                         Chip(if (st.whiteShot) "Product shot: white" else "Product shot: dark", st.whiteShot, small = true, color = Forge.Gold) { st.whiteShot = !st.whiteShot }
                     }
-                    Text("Metal STL leaves out stones and cutters and is scaled up by the shrinkage for casting. Print resin at 25–50 µm layers for jewellery.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
+                    Text("Metal STL leaves out stones and cutters and is scaled up by the shrinkage for casting. Print resin at 25–50 µm layers for jewellery. OBJ keeps every part separate with its metal or stone as the material name, ready for Blender, KeyShot or a render app.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
                     QuotePanel(stats.grams, stats.gemCount)
                     LibraryPanel(st)
                 }

@@ -996,6 +996,38 @@ object Studio {
     fun refine(t: DoubleArray): DoubleArray = Indexed.of(t).split()
 
     /** Reads binary or ASCII STL into a triangle soup (millimetres assumed). */
+    /** Wavefront OBJ of every visible object, one `o` per object, material named for its metal or gem so Blender and KeyShot can assign looks. Y up, millimetres. */
+    fun toObj(s: Scene, worlds: Map<Long, DoubleArray>): String {
+        val sb = StringBuilder("# Telchar Forge Studio · millimetres, Y up\n"); var base = 1
+        for (o in s.objs) {
+            if (o.hidden || o.mat == "cutter") continue
+            val t = worlds[o.id] ?: continue
+            val ix = Indexed.of(t)
+            sb.append("o ").append(o.name.replace(Regex("\\s+"), "_")).append('_').append(o.id).append('\n')
+            val mat = if (o.mat == "gem") "gem_" + GEMS[o.gem.coerceIn(0, GEMS.lastIndex)].name else "metal_" + METALS[(if (o.metal >= 0) o.metal else s.metal).coerceIn(0, METALS.lastIndex)].name
+            sb.append("usemtl ").append(mat.replace(Regex("[^A-Za-z0-9_]"), "_")).append('\n')
+            for (i in 0 until ix.nv) sb.append("v %.5f %.5f %.5f\n".format(java.util.Locale.ROOT, ix.p[i * 3], ix.p[i * 3 + 1], ix.p[i * 3 + 2]))
+            for (f in 0 until ix.f.size / 3) sb.append("f ").append(ix.f[f * 3] + base).append(' ').append(ix.f[f * 3 + 1] + base).append(' ').append(ix.f[f * 3 + 2] + base).append('\n')
+            base += ix.nv
+        }
+        return sb.toString()
+    }
+
+    /** Reads the vertices and faces of an OBJ (polygons are fanned into triangles; normals and UVs are ignored). */
+    fun parseObj(text: String): DoubleArray {
+        val v = ArrayList<Double>(); val out = ArrayList<Double>()
+        for (raw in text.lineSequence()) {
+            val line = raw.trim()
+            if (line.startsWith("v ")) { val p = line.substring(2).trim().split(Regex("\\s+")); if (p.size >= 3) p.take(3).forEach { v.add(it.toDoubleOrNull() ?: 0.0) } }
+            else if (line.startsWith("f ")) {
+                val n = v.size / 3
+                val ids = line.substring(2).trim().split(Regex("\\s+")).mapNotNull { it.substringBefore('/').toIntOrNull()?.let { k -> if (k < 0) n + k else k - 1 } }.filter { it in 0 until n }
+                for (k in 1 until ids.size - 1) for (q in intArrayOf(ids[0], ids[k], ids[k + 1])) { out.add(v[q * 3]); out.add(v[q * 3 + 1]); out.add(v[q * 3 + 2]) }
+            }
+        }
+        return out.toDoubleArray()
+    }
+
     fun parseStl(bytes: ByteArray): DoubleArray {
         if (bytes.size >= 84) {
             val bb = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN); val n = bb.getInt(80)
