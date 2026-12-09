@@ -86,6 +86,15 @@ class StudioGeometryTest {
         assertEquals(w.values.sumOf { Geo3D.volume(it) }, Geo3D.volume(back), 0.5)
     }
 
+    @Test fun cutListGivesBenchLengths() {
+        val s = Scene().add(SObj(0, "Ring", "jumpring", mapOf("id" to 4.0, "wire" to 0.8))).add(SObj(0, "Strip", "strip", mapOf("w" to 59.7, "h" to 1.7, "d" to 4.0, "res" to 0.4)))
+        val c = Studio.cutList(s)
+        assertEquals(4.8 * PI, c.first { it.part == "Ring" }.length, 0.01)
+        assertEquals(59.7, c.first { it.part == "Strip" }.length, 0.01)
+        val halo = Studio.cutList(Studio.template("filigree"))
+        assertTrue(halo.any { it.part == "Scrolls" && it.qty == 6 })
+    }
+
     @Test fun sceneSurvivesJson() {
         val s = Studio.template("trilogy")
         val r = Studio.fromJson(Studio.toJson(s))

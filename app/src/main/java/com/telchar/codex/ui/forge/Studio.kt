@@ -755,6 +755,43 @@ object Studio {
 
     fun gemPieces(o: SObj): Int = o.mods.filter { it.on }.fold(1) { n, m -> when (m.type) { "array", "polar" -> n * m.a.toInt().coerceAtLeast(1); "mirror" -> n * 2; else -> n } }
 
+    class CutItem(val part: String, val stock: String, val length: Double, val qty: Int)
+
+    /**
+     * What to cut from stock to make the piece by hand: wire lengths and sheet blanks, with a little spare
+     * where the bench needs it (vise grip for twists, solder overlap for bezels). Lengths are along the midline.
+     */
+    fun cutList(s: Scene): List<CutItem> = s.objs.filter { !it.hidden && it.mat == "metal" }.mapNotNull { o ->
+        val q = (o.mods.filter { it.on }.fold(1) { n, m -> when (m.type) { "array", "polar", "alongpath" -> n * m.a.toInt().coerceAtLeast(1); "mirror" -> n * 2; else -> n } })
+        fun f(x: Double) = "%.1f".format(java.util.Locale.ROOT, x)
+        fun helix(len: Double, r: Double, pitch: Double) = len * sqrt(1 + (2 * PI * r / max(0.1, pitch)).let { it * it })
+        when (o.kind) {
+            "strip" -> CutItem(o.name, "sheet ${f(o.n("h"))} mm thick, ${f(o.n("d"))} mm wide", o.n("w"), q)
+            "plate" -> CutItem(o.name, "sheet ${f(o.n("t"))} mm, blank ${f(o.n("l"))} × ${f(o.n("w"))} mm", o.n("l"), q)
+            "shank" -> { val t = (o.n("tTop") + o.n("tBot")) / 2
+                CutItem(o.name, "bar ${f(max(o.n("wTop"), o.n("wBot")))} × ${f(max(o.n("tTop"), o.n("tBot")))} mm, forge the taper", (Geo3D.ringId(o.n("us")) + t) * PI, q) }
+            "bezel" -> CutItem(o.name, "bezel strip ${f(o.n("h"))} mm high, ${f(o.n("wall"))} mm thick", (o.n("size") + o.n("wall")) * PI + 0.5, q)
+            "gallery" -> CutItem(o.name, "round wire Ø${f(o.n("wire"))}", (o.n("size") + o.n("wire")) * PI, q)
+            "jumpring" -> CutItem(o.name, "round wire Ø${f(o.n("wire"))}, coil on a ${f(o.n("id"))} mm mandrel", (o.n("id") + o.n("wire")) * PI, q)
+            "prong" -> CutItem(o.name, "round wire Ø${f(o.n("r") * 2)}", o.n("h") + 2.0, q)
+            "bead" -> { val r = o.n("r"); val wire = max(0.3, min(1.0, r)) // melt a short length of wire into a ball
+                CutItem(o.name, "round wire Ø${f(wire)}, melt into a ${f(r * 2)} mm granule", 4.0 / 3 * r * r * r / ((wire / 2) * (wire / 2)), q) }
+            "twist" -> { val n = o.n("strands").toInt().coerceAtLeast(1)
+                CutItem(o.name, "$n × round wire Ø${f(o.n("wire"))}, twisted (+15 mm for the vise)", helix(o.n("len"), o.n("wire") / 2, o.n("pitch")) + 15, q * n) }
+            "rope" -> { val n = o.n("strands").toInt().coerceAtLeast(1)
+                CutItem(o.name, "$n × round wire Ø${f(o.n("wire"))}, twisted (+15 mm for the vise)", helix(2 * PI * o.n("R"), o.n("wire") / 2, o.n("pitch")) + 15, q * n) }
+            "beadwire" -> CutItem(o.name, "beaded wire Ø${f(o.n("bead"))}", 2 * PI * o.n("R"), q)
+            "scroll" -> CutItem(o.name, "round wire Ø${f(o.n("wire"))}, flattened for filigree", PI * o.n("size") / 2 * o.n("turns"), q)
+            "chain" -> { val a = (o.n("l") - o.n("wire")) / 2; val b = (o.n("w") - o.n("wire")) / 2
+                val per = PI * (3 * (a + b) - sqrt((3 * a + b) * (a + 3 * b))) // Ramanujan's ellipse perimeter
+                CutItem(o.name, "round wire Ø${f(o.n("wire"))}, ${o.n("links").toInt()} links", per, q * o.n("links").toInt()) }
+            "bail" -> CutItem(o.name, "round wire Ø${f(o.n("wire"))}", 2 * o.n("l") + o.n("w") * PI / 2, q)
+            "tube" -> CutItem(o.name, "tube Ø${f(o.n("r") * 2)} × ${f(o.n("wall"))} wall", o.n("h"), q)
+            else -> null
+        }
+    }.groupBy { Triple(it.part.replace(Regex("\\s*\\d+$"), ""), it.stock, (it.length * 10).roundToInt()) } // Prong 1…6 become 6 × Prong
+        .map { (k, l) -> CutItem(if (l.size > 1) k.first + "s" else l[0].part, k.second, l[0].length, l.sumOf { it.qty }) }
+
     /** Wall thickness per triangle: ray from the centroid straight in, distance to the far side. NaN where no hit. */
     fun thickness(t: DoubleArray, limit: Int = 3500): DoubleArray {
         val n = t.size / 9; val out = DoubleArray(n) { Double.NaN }

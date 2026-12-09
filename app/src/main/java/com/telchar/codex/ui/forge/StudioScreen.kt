@@ -590,6 +590,13 @@ fun StudioScreen(onMode: (String) -> Unit) {
                             }
                         }
                     }
+                    val cuts = remember(sc.objs) { Studio.cutList(sc) }
+                    if (cuts.isNotEmpty()) Plate(accent = Forge.Gold, padding = 12.dp) {
+                        Eyebrow("Bench cut list · to make it by hand", color = Forge.Gold)
+                        Spacer(Modifier.height(4.dp))
+                        cuts.forEach { c -> Text("${if (c.qty > 1) "${c.qty} × " else ""}${f1(c.length)} mm · ${c.stock} · ${c.part}", color = Forge.Text, style = MaterialTheme.typography.bodySmall, fontFamily = Mono) }
+                        Text("Lengths run along the middle of the metal. Cut 2–3 mm long and file to fit.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
+                    }
                     if (stats.byMetal.size > 1) Text(stats.byMetal.entries.joinToString(" · ") { (k, v) -> "${METALS[k].name} ${f2(v / 1000 * METALS[k].density)} g" }, color = Forge.Muted, style = MaterialTheme.typography.bodySmall, fontFamily = Mono)
                     Text("Weights add every metal object. Where parts overlap, Union them for an exact figure.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
                     Choices(METALS.map { it.name }, metal.name) { n -> st.change(sc.copy(metal = METALS.indexOfFirst { it.name == n })) }
