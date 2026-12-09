@@ -1,0 +1,1420 @@
+{
+ "techniques": [
+  {
+   "id": "lost-wax-casting",
+   "discipline": "casting",
+   "title": "Lost-wax (investment) casting",
+   "level": 3,
+   "time": "1–2 days",
+   "summary": "A wax or printed model is sprued, invested in plaster-based investment, burnt out to leave a cavity, and filled with molten metal by gravity, vacuum or centrifugal force. It reproduces fine detail and is the backbone of modern production.",
+   "tools": [
+    "Rubber sprue base and steel flask",
+    "Vacuum investing machine",
+    "Burnout kiln with programmer",
+    "Vacuum caster or centrifuge",
+    "Crucible and torch or induction melter",
+    "Flask tongs, quench bucket"
+   ],
+   "materials": [
+    "Carving or injection wax / castable resin",
+    "Gypsum-bonded investment",
+    "Casting grain (fresh + ≤ 50% clean scrap)",
+    "Borax"
+   ],
+   "steps": [
+    {
+     "t": "Sprue the model",
+     "d": "Attach sprues to the thickest part of the model, angled about 45° to the trunk. Sprue diameter should be at least as thick as the section it feeds.",
+     "f": 0
+    },
+    {
+     "t": "Weigh the wax",
+     "d": "Weigh tree minus base. Metal needed ≈ wax weight × metal density (wax ≈ 1.0), plus 30–50% for the button and sprues."
+    },
+    {
+     "t": "Invest",
+     "d": "Mix investment at the maker's water ratio (≈ 38–40 ml per 100 g), vacuum, pour into the flask, vacuum again, and let it set for 1–2 hours."
+    },
+    {
+     "t": "Burn out",
+     "d": "Run the burnout: dewax at ≈ 150 °C, hold at ≈ 370 °C, burn out at ≈ 730 °C (longer for resin), then cool to flask temperature.",
+     "f": 1
+    },
+    {
+     "t": "Melt and cast",
+     "d": "Melt the metal with borax under a reducing flame and pour/spin at casting temperature (≈ 1000–1050 °C for sterling) into the flask at its target temperature."
+    },
+    {
+     "t": "Quench and devest",
+     "d": "Wait 5–10 minutes, quench the flask in water to break out the investment, then pickle and clean the tree."
+    }
+   ],
+   "specs": [
+    [
+     "Water ratio",
+     "≈ 38–40 ml / 100 g"
+    ],
+    [
+     "Burnout peak",
+     "≈ 730 °C"
+    ],
+    [
+     "Flask (sterling)",
+     "≈ 480–540 °C"
+    ],
+    [
+     "Cast sterling",
+     "≈ 1000–1050 °C"
+    ],
+    [
+     "Metal estimate",
+     "Wax g × density"
+    ],
+    [
+     "Sprue angle",
+     "≈ 45°"
+    ]
+   ],
+   "heat": [
+    [
+     "Dewax",
+     150,
+     "muted"
+    ],
+    [
+     "Hold",
+     370,
+     "gold"
+    ],
+    [
+     "Flask temp (Ag)",
+     510,
+     "ember"
+    ],
+    [
+     "Burnout",
+     730,
+     "flame"
+    ],
+    [
+     "Pour sterling",
+     1030,
+     "red"
+    ]
+   ],
+   "pitfalls": [
+    "Shrinkage porosity: sprue too thin or attached to a thin section.",
+    "Gas porosity: overheated metal or too much reused scrap.",
+    "Fins: investment cracked by a fast burnout."
+   ],
+   "tips": [
+    "Use the Forge designer's wax weight to estimate metal and cost before carving.",
+    "Never reuse more than about half old metal."
+   ],
+   "safety": [
+    "Investment dust contains silica: mix with a respirator.",
+    "Wear face shield, leather apron and closed shoes when casting."
+   ],
+   "eras": [
+    "pre-columbian",
+    "modern"
+   ],
+   "related": [
+    "cad-printing",
+    "cuttlebone-casting",
+    "karat-alloying"
+   ],
+   "figs": [
+    {
+     "cap": "Wax models are sprued at about 45° onto a central trunk, then invested in a steel flask.",
+     "w": 320,
+     "h": 190,
+     "items": [
+      {
+       "p": "M110,170 L110,40 Q110,20 130,20 L190,20 Q210,20 210,40 L210,170",
+       "s": "steel",
+       "w": 2,
+       "d": true
+      },
+      {
+       "r": [
+        100,
+        160,
+        120,
+        14
+       ],
+       "f": "rose",
+       "o": 0.5
+      },
+      {
+       "p": "M160,160 L160,50",
+       "s": "blue",
+       "w": 5
+      },
+      {
+       "l": [
+        160,
+        60,
+        130,
+        48
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "c": [
+        124,
+        42,
+        7
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        160,
+        80,
+        190,
+        68
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "c": [
+        196,
+        62,
+        7
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        160,
+        100,
+        130,
+        88
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "c": [
+        124,
+        82,
+        7
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        160,
+        120,
+        190,
+        108
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "c": [
+        196,
+        102,
+        7
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        160,
+        140,
+        130,
+        128
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "c": [
+        124,
+        122,
+        7
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "t": "wax tree on rubber base",
+       "x": 160,
+       "y": 186,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "sprues at 45°",
+       "x": 312,
+       "y": 64,
+       "c": "blue",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "flask filled with",
+       "x": 312,
+       "y": 110,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "investment",
+       "x": 312,
+       "y": 122,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "A typical gypsum-investment burnout schedule: dewax, hold, full burnout, then cool to casting temperature.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        30,
+        160,
+        300,
+        160
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "l": [
+        30,
+        160,
+        30,
+        30
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "p": "M30.0,156.6 L50.0,134.5 L80.0,134.5 L100.0,97.1 L140.0,97.1 L170.0,35.9 L230.0,35.9 L260.0,75.0 L290.0,75.0",
+       "s": "ember",
+       "w": 2.2
+      },
+      {
+       "t": "dewax 150°",
+       "x": 64.0,
+       "y": 125.5,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "370° hold",
+       "x": 120.0,
+       "y": 88.1,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "730° burnout",
+       "x": 200.0,
+       "y": 26.89999999999999,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "flask",
+       "x": 270.0,
+       "y": 66.0,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "hours",
+       "x": 300,
+       "y": 174,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "°C",
+       "x": 34,
+       "y": 30,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "0",
+       "x": 30,
+       "y": 172,
+       "c": "faint",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "2",
+       "x": 70,
+       "y": 172,
+       "c": "faint",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "4",
+       "x": 110,
+       "y": 172,
+       "c": "faint",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "6",
+       "x": 150,
+       "y": 172,
+       "c": "faint",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "8",
+       "x": 190,
+       "y": 172,
+       "c": "faint",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "10",
+       "x": 230,
+       "y": 172,
+       "c": "faint",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "12",
+       "x": 270,
+       "y": 172,
+       "c": "faint",
+       "a": "m",
+       "z": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuttlebone-casting",
+   "discipline": "casting",
+   "title": "Cuttlefish-bone casting",
+   "level": 2,
+   "time": "1–2 h",
+   "summary": "A simple, ancient method: carve a shape into the soft side of a cuttlefish bone, bind two halves together and pour molten metal. The bone's growth rings leave a distinctive organic texture.",
+   "tools": [
+    "Cuttlefish bones",
+    "Fine saw and carving tools",
+    "Binding wire",
+    "Crucible and torch",
+    "Charcoal or brick to stand the mould"
+   ],
+   "materials": [
+    "Silver, gold or brass scrap",
+    "Borax",
+    "Talc or fine charcoal dust"
+   ],
+   "steps": [
+    {
+     "t": "Flatten two faces",
+     "d": "Saw the bone in half and rub both soft faces flat on sandpaper so they meet perfectly."
+    },
+    {
+     "t": "Carve the cavity",
+     "d": "Carve the design into one half. Keep forms at least 1.5 mm thick and avoid deep undercuts.",
+     "f": 0
+    },
+    {
+     "t": "Add funnel and vents",
+     "d": "Carve a wide pour funnel and fine air vents scratched up from the extremities."
+    },
+    {
+     "t": "Bind and pour",
+     "d": "Dust with talc or charcoal, bind tightly, stand upright, melt the metal with borax and pour in one smooth motion."
+    },
+    {
+     "t": "Clean up",
+     "d": "Cut off the sprue, pickle and finish, keeping the bone texture where you like it."
+    }
+   ],
+   "specs": [
+    [
+     "Min thickness",
+     "≈ 1.5 mm"
+    ],
+    [
+     "Metal",
+     "Ag, Au, brass"
+    ],
+    [
+     "Mould",
+     "Single use"
+    ]
+   ],
+   "pitfalls": [
+    "Shallow funnels cause the metal to freeze before filling.",
+    "Damp bone spits metal."
+   ],
+   "tips": [
+    "Dry the bone overnight before casting."
+   ],
+   "safety": [
+    "Pour over sand or a tray, never over your lap."
+   ],
+   "eras": [
+    "bronze-age"
+   ],
+   "related": [
+    "lost-wax-casting"
+   ],
+   "figs": [
+    {
+     "cap": "Cuttlefish-bone casting: carve the cavity into a split bone, bind it, and pour molten metal into the funnel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,40 Q160,10 280,40 L280,150 Q160,170 40,150 Z",
+       "f": "metal",
+       "o": 0.18
+      },
+      {
+       "l": [
+        160,
+        24,
+        160,
+        160
+       ],
+       "s": "muted",
+       "w": 1,
+       "d": true
+      },
+      {
+       "p": "M140,24 L180,24 L170,60 L150,60 Z",
+       "f": "void"
+      },
+      {
+       "p": "M150,60 Q130,80 140,110 Q160,140 180,110 Q190,80 170,60 Z",
+       "f": "void"
+      },
+      {
+       "p": "M150,60 Q130,80 140,110 Q160,140 180,110 Q190,80 170,60 Z",
+       "s": "ember",
+       "w": 1.4
+      },
+      {
+       "p": "M60,60 Q100,56 120,62",
+       "s": "faint",
+       "w": 1
+      },
+      {
+       "p": "M66,74 Q104,70 120,76",
+       "s": "faint",
+       "w": 1
+      },
+      {
+       "p": "M72,88 Q108,84 120,90",
+       "s": "faint",
+       "w": 1
+      },
+      {
+       "p": "M78,102 Q112,98 120,104",
+       "s": "faint",
+       "w": 1
+      },
+      {
+       "p": "M84,116 Q116,112 120,118",
+       "s": "faint",
+       "w": 1
+      },
+      {
+       "p": "M90,130 Q120,126 120,132",
+       "s": "faint",
+       "w": 1
+      },
+      {
+       "t": "pour funnel",
+       "x": 190,
+       "y": 30,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "carved cavity",
+       "x": 190,
+       "y": 100,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "soft growth rings give texture",
+       "x": 40,
+       "y": 170,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "cuttlebone halves",
+       "x": 40,
+       "y": 30,
+       "c": "metal",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "c": [
+        268,
+        60,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        268,
+        120,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "air vents",
+       "x": 270,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cad-printing",
+   "discipline": "casting",
+   "title": "CAD design and 3D printing for casting",
+   "level": 3,
+   "time": "Hours",
+   "summary": "Modern jewellers model pieces in CAD, print them in castable resin or wax, and cast them by lost-wax. CAD gives exact stone seats, repeatable sizes and photoreal previews for clients.",
+   "tools": [
+    "CAD software (e.g. Rhino with MatrixGold, or other jewellery CAD)",
+    "Resin printer with castable resin, or wax printer",
+    "UV cure station",
+    "Burnout kiln with resin schedule"
+   ],
+   "materials": [
+    "Castable resin or printable wax",
+    "Resin-compatible investment"
+   ],
+   "steps": [
+    {
+     "t": "Model to real tolerances",
+     "d": "Keep walls ≥ 0.6–0.8 mm for silver and gold, prongs ≥ 0.8 mm, and model stone seats from real stone dimensions.",
+     "f": 0
+    },
+    {
+     "t": "Shrinkage and finishing allowance",
+     "d": "Allow roughly 1–2% shrink for metal and about 0.1–0.2 mm extra for cleanup on visible surfaces."
+    },
+    {
+     "t": "Orient and support",
+     "d": "Orient so supports touch non-visible surfaces, and print at fine layer heights (25–50 µm)."
+    },
+    {
+     "t": "Wash and cure",
+     "d": "Wash and fully cure resin. Under-cured resin causes casting defects."
+    },
+    {
+     "t": "Burn out on a resin schedule",
+     "d": "Use a longer, slower resin burnout with higher holds; resin expands and must burn cleanly."
+    }
+   ],
+   "specs": [
+    [
+     "Min wall",
+     "0.6–0.8 mm"
+    ],
+    [
+     "Min prong",
+     "≈ 0.8 mm"
+    ],
+    [
+     "Layer",
+     "25–50 µm"
+    ],
+    [
+     "Shrink",
+     "≈ 1–2%"
+    ]
+   ],
+   "pitfalls": [
+    "Paper-thin walls that look fine on screen fail to cast.",
+    "Resin ash and cracked investment from a fast burnout."
+   ],
+   "tips": [
+    "Use the Forge tab to rough out proportions and weights before modelling in full CAD."
+   ],
+   "safety": [
+    "Wear nitrile gloves; uncured resin sensitises skin."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "lost-wax-casting",
+    "pave-setting"
+   ],
+   "figs": [
+    {
+     "cap": "CAD to metal: model, print in castable resin or wax, then lost-wax cast.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        40,
+        80,
+        90
+       ],
+       "s": "mith",
+       "w": 1.4
+      },
+      {
+       "p": "M50,110 L70,60 L90,110 Z",
+       "s": "mith",
+       "w": 1.2
+      },
+      {
+       "t": "CAD model",
+       "x": 70,
+       "y": 146,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        130,
+        40,
+        70,
+        90
+       ],
+       "s": "blue",
+       "w": 1.4
+      },
+      {
+       "l": [
+        130,
+        110,
+        200,
+        110
+       ],
+       "s": "blue",
+       "w": 1
+      },
+      {
+       "r": [
+        150,
+        70,
+        30,
+        40
+       ],
+       "f": "blue",
+       "o": 0.35
+      },
+      {
+       "t": "resin / wax print",
+       "x": 165,
+       "y": 146,
+       "c": "blue",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        220,
+        40,
+        70,
+        90
+       ],
+       "s": "ember",
+       "w": 1.4
+      },
+      {
+       "r": [
+        240,
+        70,
+        30,
+        40
+       ],
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "t": "cast metal",
+       "x": 255,
+       "y": 146,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        112,
+        85,
+        128,
+        85
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M122.6,87.6 L128,85 L122.6,82.4",
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "l": [
+        202,
+        85,
+        218,
+        85
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M212.6,87.6 L218,85 L212.6,82.4",
+       "s": "ember",
+       "w": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "filing-finishing",
+   "discipline": "finishing",
+   "title": "Filing, sanding and polishing",
+   "level": 1,
+   "time": "30 min – hours",
+   "summary": "A clean finish is built in steps: file to shape, sand through progressively finer grits, then polish with compounds. Each step should only remove the scratches left by the one before.",
+   "tools": [
+    "Hand files: cut 0 and 2, needle files",
+    "Sanding sticks and emery 240–1200",
+    "Flex shaft with mops and radial bristle discs",
+    "Polishing motor",
+    "Tripoli and rouge compounds",
+    "Ultrasonic cleaner"
+   ],
+   "materials": [
+    "Abrasives",
+    "Polishing compounds",
+    "Degreaser"
+   ],
+   "steps": [
+    {
+     "t": "File to form",
+     "d": "File in one direction on the push stroke. Use the right profile (flat, half-round, barrette) for each surface."
+    },
+    {
+     "t": "Sand in sequence",
+     "d": "240 → 400 → 600 → 1200 grit, changing direction 90° at each grit so you can see when the previous scratches are gone.",
+     "f": 0
+    },
+    {
+     "t": "Pre-polish",
+     "d": "Tripoli on a stiff mop removes fine sanding marks. Work below the centre line of the wheel, with the piece's edges trailing."
+    },
+    {
+     "t": "Clean between compounds",
+     "d": "Wash or ultrasonic clean thoroughly. Carrying tripoli onto the rouge mop ruins the final finish."
+    },
+    {
+     "t": "High polish",
+     "d": "Rouge on a soft mop for mirror shine, or stop at a satin finish with a fine scratch pad or glass brush."
+    }
+   ],
+   "specs": [
+    [
+     "Grit steps",
+     "240 → 400 → 600 → 1200"
+    ],
+    [
+     "Pre-polish",
+     "Tripoli"
+    ],
+    [
+     "Final",
+     "Rouge"
+    ],
+    [
+     "Satin",
+     "Scotch-Brite / glass brush"
+    ]
+   ],
+   "pitfalls": [
+    "Skipping grits leaves deep scratches that polish cannot remove.",
+    "Long chains caught in the polishing wheel are dangerous and get destroyed."
+   ],
+   "tips": [
+    "Polish parts before final assembly when they are hard to reach afterwards.",
+    "Brass-brush with soapy water for a soft satin glow on silver."
+   ],
+   "safety": [
+    "Never polish chains on a motor.",
+    "Tie back hair, no gloves near the wheel, wear a dust mask and eye protection."
+   ],
+   "eras": [
+    "arts-crafts",
+    "modern"
+   ],
+   "related": [
+    "patina",
+    "piercing-saw"
+   ],
+   "figs": [
+    {
+     "cap": "Finishing sequence: file, then progressively finer abrasives, then polishing compounds.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        26,
+        121.0,
+        28,
+        29.0
+       ],
+       "f": "steel",
+       "o": 0.75
+      },
+      {
+       "t": "file",
+       "x": 40,
+       "y": 166,
+       "c": "steel",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        66,
+        107.5,
+        28,
+        42.5
+       ],
+       "f": "faint",
+       "o": 0.75
+      },
+      {
+       "t": "240",
+       "x": 80,
+       "y": 166,
+       "c": "faint",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        106,
+        94.0,
+        28,
+        56.0
+       ],
+       "f": "muted",
+       "o": 0.75
+      },
+      {
+       "t": "400",
+       "x": 120,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        146,
+        80.5,
+        28,
+        69.5
+       ],
+       "f": "silver",
+       "o": 0.75
+      },
+      {
+       "t": "600",
+       "x": 160,
+       "y": 166,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        67.0,
+        28,
+        83.0
+       ],
+       "f": "silver",
+       "o": 0.75
+      },
+      {
+       "t": "1200",
+       "x": 200,
+       "y": 166,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        226,
+        53.5,
+        28,
+        96.5
+       ],
+       "f": "gold",
+       "o": 0.75
+      },
+      {
+       "t": "tripoli",
+       "x": 240,
+       "y": 166,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        266,
+        40.0,
+        28,
+        110.0
+       ],
+       "f": "mith",
+       "o": 0.75
+      },
+      {
+       "t": "rouge",
+       "x": 280,
+       "y": 166,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "each step removes the scratches of the last",
+       "x": 160,
+       "y": 24,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        30,
+        40,
+        290,
+        40
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M284.6,42.6 L290,40 L284.6,37.4",
+       "s": "ember",
+       "w": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "patina",
+   "discipline": "finishing",
+   "title": "Patina with liver of sulphur",
+   "level": 1,
+   "time": "20 min",
+   "summary": "Liver of sulphur (potassium sulphide) darkens silver and copper, adding depth to textures and recesses. Controlling time and temperature gives colours from gold through blue to black.",
+   "tools": [
+    "Glass bowls",
+    "Plastic or copper tongs",
+    "Brass brush",
+    "Polishing cloth or 0000 steel wool"
+   ],
+   "materials": [
+    "Liver of sulphur (lump or gel)",
+    "Warm water",
+    "Baking soda",
+    "Micro-crystalline wax"
+   ],
+   "steps": [
+    {
+     "t": "Degrease",
+     "d": "Clean the piece with soapy water. Fingerprints block patina."
+    },
+    {
+     "t": "Mix a warm bath",
+     "d": "Dissolve a pea-sized lump in a cup of warm (not boiling) water. Warmer is faster and darker."
+    },
+    {
+     "t": "Dip and watch",
+     "d": "Dip, lift, rinse and check. Stop when you reach the colour you want.",
+     "f": 0
+    },
+    {
+     "t": "Neutralise",
+     "d": "Rinse in baking soda water to stop the reaction."
+    },
+    {
+     "t": "Highlight and seal",
+     "d": "Rub high points back with a cloth or steel wool, then seal with micro-crystalline wax."
+    }
+   ],
+   "specs": [
+    [
+     "Water",
+     "Warm, ≈ 50 °C"
+    ],
+    [
+     "Strength",
+     "Pea-sized / cup"
+    ],
+    [
+     "Stop bath",
+     "Baking soda"
+    ]
+   ],
+   "pitfalls": [
+    "Boiling water flakes the patina.",
+    "Stones like pearls, opals and turquoise are damaged by the solution."
+   ],
+   "tips": [
+    "Patina before setting porous stones, after all soldering."
+   ],
+   "safety": [
+    "Smells of rotten eggs: ventilate.",
+    "Neutralise before disposal."
+   ],
+   "eras": [
+    "arts-crafts",
+    "modernist"
+   ],
+   "related": [
+    "filing-finishing",
+    "reticulation"
+   ],
+   "figs": [
+    {
+     "cap": "Liver of sulphur develops through a sequence of colours; pull the piece out when you reach the one you want.",
+     "w": 320,
+     "h": 160,
+     "items": [
+      {
+       "r": [
+        22,
+        60,
+        36,
+        50
+       ],
+       "f": "#C9D6E3"
+      },
+      {
+       "t": "clean",
+       "x": 40,
+       "y": 128,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        64,
+        60,
+        36,
+        50
+       ],
+       "f": "#E0C070"
+      },
+      {
+       "t": "gold",
+       "x": 82,
+       "y": 128,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        106,
+        60,
+        36,
+        50
+       ],
+       "f": "#C07040"
+      },
+      {
+       "t": "bronze",
+       "x": 124,
+       "y": 128,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        148,
+        60,
+        36,
+        50
+       ],
+       "f": "#8060A0"
+      },
+      {
+       "t": "purple",
+       "x": 166,
+       "y": 128,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        190,
+        60,
+        36,
+        50
+       ],
+       "f": "#4060B0"
+      },
+      {
+       "t": "blue",
+       "x": 208,
+       "y": 128,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        232,
+        60,
+        36,
+        50
+       ],
+       "f": "#404850"
+      },
+      {
+       "t": "grey",
+       "x": 250,
+       "y": 128,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        274,
+        60,
+        36,
+        50
+       ],
+       "f": "#15181C"
+      },
+      {
+       "t": "black",
+       "x": 292,
+       "y": 128,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "liver of sulphur on silver: dip time and temperature",
+       "x": 160,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        30,
+        146,
+        290,
+        146
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M284.6,148.6 L290,146 L284.6,143.4",
+       "s": "ember",
+       "w": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "loop-in-loop",
+   "discipline": "finishing",
+   "title": "Loop-in-loop chain",
+   "level": 2,
+   "time": "6–20 h",
+   "summary": "One of the oldest chain techniques, found at Ur and in Roman, Viking and Etruscan work. Fused fine-silver rings are stretched into ovals, folded and looped through each other to make flexible, strong chains like single, double and Spiga weaves.",
+   "tools": [
+    "Mandrel and saw for jump rings",
+    "Torch and charcoal for fusing",
+    "Round-nose and flat pliers",
+    "Tapered steel needle or awl",
+    "Wooden draw plate"
+   ],
+   "materials": [
+    "Fine silver wire 0.5–0.8 mm"
+   ],
+   "steps": [
+    {
+     "t": "Make and fuse rings",
+     "d": "Coil wire on a mandrel, saw into rings, close tightly and fuse each joint with a torch (fine silver fuses without solder)."
+    },
+    {
+     "t": "Stretch into ovals",
+     "d": "Stretch each ring into a long oval on round-nose pliers or two rods."
+    },
+    {
+     "t": "Fold",
+     "d": "Fold each oval in half to make a U with two loops at its ends."
+    },
+    {
+     "t": "Loop through",
+     "d": "Pass each new U through the two loops of the previous link, then fold its ends up. Open loops with an awl as you go.",
+     "f": 0
+    },
+    {
+     "t": "Draw the chain",
+     "d": "Pull the finished chain through a wooden draw plate to even it out and tighten the weave."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "Fine Ag 0.5–0.8 mm"
+    ],
+    [
+     "Join",
+     "Fused, no solder"
+    ],
+    [
+     "Finish",
+     "Wooden draw plate"
+    ]
+   ],
+   "pitfalls": [
+    "Unevenly sized rings give a lumpy chain.",
+    "Sterling rings need solder; fine silver fuses cleanly."
+   ],
+   "tips": [
+    "Double loop-in-loop passes each link through two previous links for a denser chain."
+   ],
+   "safety": [
+    "See soldering safety; fusing uses a hot, small flame."
+   ],
+   "eras": [
+    "mesopotamia",
+    "viking",
+    "greek-hellenistic",
+    "etruscan"
+   ],
+   "related": [
+    "wire-drawing",
+    "twisted-wire"
+   ],
+   "figs": [
+    {
+     "cap": "Loop-in-loop: each fused, folded oval passes through the loops of the one before, an ancient chain technique.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,90 C40,60 90,60 90,90 C90,120 40,120 40,90 Z",
+       "s": "metal",
+       "w": 2.2
+      },
+      {
+       "p": "M80,90 C80,60 130,60 130,90 C130,120 80,120 80,90 Z",
+       "s": "gold",
+       "w": 2.2
+      },
+      {
+       "p": "M120,90 C120,60 170,60 170,90 C170,120 120,120 120,90 Z",
+       "s": "metal",
+       "w": 2.2
+      },
+      {
+       "p": "M160,90 C160,60 210,60 210,90 C210,120 160,120 160,90 Z",
+       "s": "gold",
+       "w": 2.2
+      },
+      {
+       "p": "M200,90 C200,60 250,60 250,90 C250,120 200,120 200,90 Z",
+       "s": "metal",
+       "w": 2.2
+      },
+      {
+       "p": "M240,90 C240,60 290,60 290,90 C290,120 240,120 240,90 Z",
+       "s": "gold",
+       "w": 2.2
+      },
+      {
+       "t": "fused rings → ovals → folded → looped through",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "single loop-in-loop",
+       "x": 160,
+       "y": 30,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
