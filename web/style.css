@@ -139,3 +139,10 @@ select{font:16px var(--body);color:var(--ink);background:var(--panel);border:1px
 .readout .spec b{color:var(--ember)}
 .empty{padding:20px;color:var(--muted)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* figures */
+.figs{display:grid;gap:12px;padding:0 16px}
+.fig{margin:0}
+.fig svg{display:block;width:100%;height:auto;background:#060a0e;border:1px solid var(--line);clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px))}
+.fig figcaption{font:12px/1.45 var(--mono);color:var(--muted);margin-top:6px}
+.step .fig{margin-top:10px}

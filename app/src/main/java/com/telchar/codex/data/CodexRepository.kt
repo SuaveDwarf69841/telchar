@@ -59,7 +59,7 @@ object CodexRepository {
 
     private fun JSONObject.toTechnique(): Technique {
         val steps = mutableListOf<Step>()
-        optJSONArray("steps")?.forEachObject { steps += Step(it.getString("t"), it.getString("d")) }
+        optJSONArray("steps")?.forEachObject { steps += Step(it.getString("t"), it.getString("d"), it.optInt("f", -1)) }
         val specs = mutableListOf<Spec>()
         optJSONArray("specs")?.let { arr ->
             for (i in 0 until arr.length()) {
@@ -83,7 +83,54 @@ object CodexRepository {
             safety = optJSONArray("safety").strings(),
             eras = optJSONArray("eras").strings(),
             related = optJSONArray("related").strings(),
+            figures = parseFigures(optJSONArray("figs")),
+            heat = parseHeat(optJSONArray("heat")),
         )
+    }
+
+    private fun parseHeat(arr: JSONArray?): List<HeatMark> {
+        if (arr == null) return emptyList()
+        return List(arr.length()) {
+            val h = arr.getJSONArray(it)
+            HeatMark(h.getString(0), h.getInt(1), h.optString(2, "ember"))
+        }
+    }
+
+    private fun parseFigures(arr: JSONArray?): List<Figure> {
+        if (arr == null) return emptyList()
+        val out = mutableListOf<Figure>()
+        arr.forEachObject { f ->
+            val items = mutableListOf<FigItem>()
+            f.optJSONArray("items")?.forEachObject { o -> figItem(o)?.let { items += it } }
+            out += Figure(f.optString("cap"), f.optDouble("w", 320.0).toFloat(), f.optDouble("h", 180.0).toFloat(), items)
+        }
+        return out
+    }
+
+    /** Circles, rects and lines are turned into SVG path strings so the renderer only handles paths and text. */
+    private fun figItem(o: JSONObject): FigItem? {
+        if (o.has("t")) {
+            return FigText(
+                o.getString("t"), o.optDouble("x").toFloat(), o.optDouble("y").toFloat(),
+                o.optString("c", "ink"), o.optString("a", "s"), o.optDouble("z", 11.0).toFloat(),
+            )
+        }
+        val d = when {
+            o.has("p") -> o.getString("p")
+            o.has("c") -> o.getJSONArray("c").let { a ->
+                val cx = a.getDouble(0); val cy = a.getDouble(1); val r = a.getDouble(2)
+                "M${cx - r},$cy a$r,$r 0 1,0 ${2 * r},0 a$r,$r 0 1,0 ${-2 * r},0 Z"
+            }
+            o.has("r") -> o.getJSONArray("r").let { a ->
+                val x = a.getDouble(0); val y = a.getDouble(1); val w = a.getDouble(2); val h = a.getDouble(3)
+                "M$x,$y h$w v$h h${-w} Z"
+            }
+            o.has("l") -> o.getJSONArray("l").let { a -> "M${a.getDouble(0)},${a.getDouble(1)} L${a.getDouble(2)},${a.getDouble(3)}" }
+            else -> return null
+        }
+        val fill = if (o.has("f")) o.getString("f") else null
+        val stroke = if (o.has("s")) o.getString("s") else if (fill == null) "ink" else null
+        return FigPath(d, stroke, fill, o.optDouble("w", 1.5).toFloat(), o.optBoolean("d", false), o.optDouble("o", 1.0).toFloat())
     }
 
     private fun JSONObject.toEra() = Era(

@@ -17,6 +17,37 @@ const ICON = {
   markOn: '<svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.5-6 4.5z" fill="currentColor"/></svg>',
   ok: '<svg viewBox="0 0 24 24"><path d="M12 2.8l2.4 1.8 3-.1.9 2.8 2.4 1.8-.9 2.9.9 2.9-2.4 1.8-.9 2.8-3-.1L12 21.2l-2.4-1.8-3 .1-.9-2.8-2.4-1.8.9-2.9-.9-2.9 2.4-1.8.9-2.8 3 .1z"/><path d="M8.5 12l2.3 2.3 4.7-4.7"/></svg>'
 };
+const FC = { mith:'#5FE3D6', ember:'#FF9A3D', gold:'#E8C46A', silver:'#D9E2EA', rose:'#F08BA0', muted:'#8A97A6', faint:'#5A6675', line:'#2F4357', panel:'#16202B',
+  void:'#07090D', ink:'#E8EEF4', flame:'#FF6B3D', steel:'#7F8C99', wood:'#8B6A4A', metal:'#C9D6E3', blue:'#8FA8FF', green:'#B7E36B', red:'#FF6B5B' };
+const fc = c => c == null ? 'none' : (FC[c] || (/^#[0-9a-f]{3,8}$/i.test(c) ? c : '#E8EEF4'));
+function figSvg(f) {
+  const w = f.w || 320, h = f.h || 180;
+  const body = (f.items || []).map(o => {
+    if (o.t != null) return `<text x="${+o.x}" y="${+o.y}" fill="${fc(o.c || 'ink')}" font-size="${+(o.z || 11)}" text-anchor="${{m:'middle',e:'end'}[o.a] || 'start'}" font-family="IBM Plex Mono,monospace">${esc(o.t)}</text>`;
+    const st = o.s !== undefined ? o.s : (o.f !== undefined ? null : 'ink');
+    const attrs = `fill="${fc(o.f)}" stroke="${fc(st)}" stroke-width="${+(o.w || 1.5)}" stroke-linecap="round" stroke-linejoin="round"${o.d ? ' stroke-dasharray="4 4"' : ''}${o.o != null ? ` opacity="${+o.o}"` : ''}`;
+    if (o.p) return `<path d="${esc(o.p)}" ${attrs}/>`;
+    if (o.c) return `<circle cx="${+o.c[0]}" cy="${+o.c[1]}" r="${+o.c[2]}" ${attrs}/>`;
+    if (o.r) return `<rect x="${+o.r[0]}" y="${+o.r[1]}" width="${+o.r[2]}" height="${+o.r[3]}" ${attrs}/>`;
+    if (o.l) return `<line x1="${+o.l[0]}" y1="${+o.l[1]}" x2="${+o.l[2]}" y2="${+o.l[3]}" ${attrs}/>`;
+    return '';
+  }).join('');
+  return `<figure class="fig"><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(f.cap)}">${body}</svg>${f.cap ? `<figcaption>${esc(f.cap)}</figcaption>` : ''}</figure>`;
+}
+function heatSvg(marks) {
+  const m = [...marks].sort((a, b) => a[1] - b[1]);
+  const maxT = Math.max(1200, (m.at(-1)?.[1] || 0) + 100), W = 340, row = 22, H = m.length * row + 46, bar = H - 24, X = t => 8 + (W - 16) * t / maxT;
+  const step = maxT > 1400 ? 500 : 400, tv = []; for (let t = 0; t <= maxT; t += step) tv.push(t);
+  const ticks = tv.map(t => `<text x="${X(t)}" y="${bar + 18}" fill="#8A97A6" font-size="10" text-anchor="${t ? (X(t) > W - 30 ? 'end' : 'middle') : 'start'}">${t}°</text>`).join('');
+  const pts = m.map(([l, t, c], i) => { const x = X(t), y = 14 + i * row, col = fc(c || 'ember'), label = `${l} · ${t}°C`, tw = label.length * 6.7;
+    const right = x + 7 + tw <= W - 4 || (x - 7 - tw < 4 && W - x > x);
+    const tx = right ? Math.min(x + 7, W - 4 - tw) : Math.max(x - 7, tw + 4);
+    return `<line x1="${x}" y1="${y}" x2="${x}" y2="${bar}" stroke="${col}" stroke-opacity=".6" stroke-dasharray="4 4"/><circle cx="${x}" cy="${y}" r="3" fill="${col}"/>
+      <text x="${tx}" y="${y + 4}" fill="${col}" font-size="11" text-anchor="${right ? 'start' : 'end'}">${esc(label)}</text>`; }).join('');
+  return `<figure class="fig"><svg viewBox="0 0 ${W} ${H}" font-family="IBM Plex Mono,monospace" role="img" aria-label="Heat scale">
+    <defs><linearGradient id="hg"><stop offset="0" stop-color="#1A2230"/><stop offset=".42" stop-color="#3A1410"/><stop offset=".55" stop-color="#8E1F12"/><stop offset=".7" stop-color="#D9481C"/><stop offset=".85" stop-color="#FF9A3D"/><stop offset="1" stop-color="#FFE8B0"/></linearGradient></defs>
+    <rect x="8" y="${bar}" width="${W - 16}" height="6" fill="url(#hg)"/>${ticks}${pts}</svg></figure>`;
+}
 const pips = n => `<span class="pips">${[1,2,3,4,5].map(i => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</span>`;
 const acc = d => d ? d.accent : '#5FE3D6';
 const disc = id => C.disciplines.find(d => d.id === id);
@@ -83,17 +114,21 @@ const views = {
     const list = (title, items, c, m) => items?.length ? `<div style="margin-top:20px"><div class="plate" style="--accent:${c}"><div class="eb" style="--accent:${c}">${title}</div>
       <ul class="pts" style="--c:${c}">${items.map(x => `<li data-m="${m}">${esc(x)}</li>`).join('')}</ul></div></div>` : '';
     const eras = (t.eras || []).map(era).filter(Boolean), rel = (t.related || []).map(tech).filter(Boolean);
+    const stepFigs = new Set(t.steps.map(s => s.f).filter(x => x != null));
+    const freeFigs = (t.figs || []).filter((_, i) => !stepFigs.has(i));
     return header(t.title, d?.name || 'Technique', a, true, `<span class="togs">
         <button class="icon ${P.marked.has(t.id) ? 'on' : ''}" style="--c:var(--rose);color:${P.marked.has(t.id) ? 'var(--rose)' : 'var(--muted)'}" data-mark="${t.id}" aria-label="Mark to study">${P.marked.has(t.id) ? ICON.markOn : ICON.mark}</button>
         <button class="icon" style="color:${P.mastered.has(t.id) ? 'var(--mith)' : 'var(--muted)'}" data-master="${t.id}" aria-label="Mastered">${ICON.ok}</button></span>`) +
       `<div class="pad" style="--accent:${a}"><div>${pips(t.level)} <span class="lab" style="color:var(--ember);margin-left:8px">${LEVELS[t.level]}</span> <span class="lab" style="margin-left:10px">⏱ ${esc(t.time)}</span></div>
       <p style="margin:12px 0 0">${esc(t.summary)}</p></div>` +
+      (freeFigs.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Visual guide</div></div><div class="figs">${freeFigs.map(figSvg).join('')}</div>` : '') +
+      (t.heat?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Heat map</div></div><div class="figs">${heatSvg(t.heat)}</div>` : '') +
       (t.specs?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Specifications</div></div><div class="specs" style="--accent:${a}">${t.specs.map(([k, v]) => `<div class="spec"><div class="lab">${esc(k)}</div><b>${esc(v)}</b></div>`).join('')}</div>` : '') +
       (t.tools?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Tools</div></div><div class="tags">${t.tools.map(x => `<span class="tag" style="--c:var(--silver)">${esc(x)}</span>`).join('')}</div>` : '') +
       (t.materials?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Materials</div></div><div class="tags">${t.materials.map(x => `<span class="tag" style="--c:var(--gold)">${esc(x)}</span>`).join('')}</div>` : '') +
       (t.steps?.length ? `<div class="sec row" style="--accent:${a}"><div class="eb grow">Bench procedure</div><button class="lab" data-reset="${t.id}" style="background:none;border:0;cursor:pointer;min-height:32px">${done}/${t.steps.length}${done ? ' ↺' : ''}</button></div>` +
         t.steps.map((s, i) => { const on = P.steps.has(`${t.id}#${i}`);
-          return `<button class="step ${on ? 'done' : ''}" style="--accent:${a}" data-step="${t.id}#${i}"><span class="n">${on ? '✓' : String(i + 1).padStart(2, '0')}</span><span class="grow"><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p></span></button>`; }).join('') : '') +
+          return `<button class="step ${on ? 'done' : ''}" style="--accent:${a}" data-step="${t.id}#${i}"><span class="n">${on ? '✓' : String(i + 1).padStart(2, '0')}</span><span class="grow"><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p>${s.f != null && t.figs?.[s.f] ? figSvg(t.figs[s.f]) : ''}</span></button>`; }).join('') : '') +
       list('Common failures', t.pitfalls, '#FF9A3D', '✕') + list("Master's notes", t.tips, '#E8C46A', '✦') + list('Safety', t.safety, '#F08BA0', '!') +
       (eras.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Seen in the ages</div></div><div class="tags">${eras.map(e => `<a class="tag" style="--c:var(--gold)" href="#e-${e.id}">${esc(e.name)}</a>`).join('')}</div>` : '') +
       (rel.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Related techniques</div></div>${rel.map(techRow).join('')}` : '');

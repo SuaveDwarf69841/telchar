@@ -1,0 +1,1220 @@
+{
+ "techniques": [
+  {
+   "id": "karat-alloying",
+   "discipline": "gold",
+   "title": "Alloying your own karat gold",
+   "level": 3,
+   "time": "1–2 h",
+   "summary": "Making karat gold from fine gold and a master alloy (or from silver and copper) gives you control over colour, hardness and cost, and lets you recycle scrap accurately. The maths is simple; the care is in clean melting and pouring.",
+   "tools": [
+    "Digital scale (0.01 g)",
+    "Melting crucible with handle (dedicated to gold)",
+    "Oxy-propane or large air-propane torch",
+    "Ingot mould (open or wire/sheet)",
+    "Rolling mill",
+    "Borax or melting flux"
+   ],
+   "materials": [
+    "Fine gold (24k) grain",
+    "Master alloy for the target colour",
+    "or fine silver + copper",
+    "Borax"
+   ],
+   "steps": [
+    {
+     "t": "Calculate the charge",
+     "d": "For a target karat K and total weight W: fine gold needed = W × K ÷ 24, alloy = W − gold. To alloy down existing 24k of weight G: alloy to add = G × (24 ÷ K − 1). Example: 10 g of 18k needs 7.50 g fine gold + 2.50 g alloy.",
+     "f": 0
+    },
+    {
+     "t": "Weigh everything",
+     "d": "Weigh to 0.01 g. Add a few hundredths extra gold (e.g. aim for 750.5 parts per thousand) so tiny losses never put the metal under the legal fineness."
+    },
+    {
+     "t": "Prepare crucible and mould",
+     "d": "Glaze the crucible with borax. Warm the ingot mould with the torch (to roughly 100–200 °C) and coat it lightly with oil or soot so the ingot releases and does not crack."
+    },
+    {
+     "t": "Melt alloy first, then gold",
+     "d": "Melt the lower-melting alloy or add everything together with a pinch of borax. Heat with a reducing (slightly fuel-rich) flame to avoid oxidising the copper."
+    },
+    {
+     "t": "Stir and pour",
+     "d": "When the metal is fully liquid, spinning and mirror-bright, stir with a graphite or carbon rod and pour in one smooth stream into the mould without removing the flame from the crucible lip.",
+     "f": 1
+    },
+    {
+     "t": "Anneal, then roll gradually",
+     "d": "Quench the ingot, anneal, and roll in small reductions (about 10% per pass), annealing every few passes. Check edges for cracks and file them out immediately."
+    }
+   ],
+   "specs": [
+    [
+     "24k",
+     "999 ‰ Au"
+    ],
+    [
+     "22k",
+     "916 ‰"
+    ],
+    [
+     "18k",
+     "750 ‰"
+    ],
+    [
+     "14k",
+     "585 ‰"
+    ],
+    [
+     "10k",
+     "417 ‰"
+    ],
+    [
+     "9k",
+     "375 ‰"
+    ],
+    [
+     "Fine gold melts",
+     "1064 °C"
+    ],
+    [
+     "Pour above liquidus",
+     "≈ +100 °C"
+    ]
+   ],
+   "heat": [
+    [
+     "Anneal yellow 18k",
+     650,
+     "muted"
+    ],
+    [
+     "18k yellow liquidus",
+     925,
+     "gold"
+    ],
+    [
+     "Pour 18k",
+     1030,
+     "ember"
+    ],
+    [
+     "Fine gold melts",
+     1064,
+     "red"
+    ]
+   ],
+   "pitfalls": [
+    "Porous ingots from oxidised copper, dirty scrap or a cold mould.",
+    "Cracks from rolling too much per pass or rolling an unannealed ingot.",
+    "Mixing unknown scrap (solder, white gold, filled metal) into a fresh alloy contaminates it permanently."
+   ],
+   "tips": [
+    "Buy master alloys from a refiner; they are deoxidised and give reliable colour and workability.",
+    "Keep gold scrap of each karat and colour in labelled jars.",
+    "Red and rose golds should be quenched straight from annealing; slow cooling can leave them brittle."
+   ],
+   "safety": [
+    "Wear eye protection and closed shoes when pouring; molten metal spatters on damp moulds.",
+    "Never pour into a cold, wet or rusty mould."
+   ],
+   "eras": [
+    "ancient-egypt",
+    "pre-columbian"
+   ],
+   "related": [
+    "gold-soldering",
+    "coloured-gold",
+    "annealing"
+   ],
+   "figs": [
+    {
+     "cap": "Karat is parts of fine gold per 24. The rest of the alloy sets colour, hardness and melting point.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "24k",
+       "x": 30,
+       "y": 31,
+       "c": "gold",
+       "a": "e",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        20,
+        240.0,
+        14
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "r": [
+        280.0,
+        20,
+        0.0,
+        14
+       ],
+       "f": "metal",
+       "o": 0.35
+      },
+      {
+       "t": "99.9%",
+       "x": 286,
+       "y": 31,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "22k",
+       "x": 30,
+       "y": 55,
+       "c": "gold",
+       "a": "e",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        44,
+        219.84,
+        14
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "r": [
+        259.84000000000003,
+        44,
+        20.15999999999999,
+        14
+       ],
+       "f": "metal",
+       "o": 0.35
+      },
+      {
+       "t": "91.6%",
+       "x": 286,
+       "y": 55,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "18k",
+       "x": 30,
+       "y": 79,
+       "c": "gold",
+       "a": "e",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        68,
+        180.0,
+        14
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "r": [
+        220.0,
+        68,
+        60.0,
+        14
+       ],
+       "f": "metal",
+       "o": 0.35
+      },
+      {
+       "t": "75.0%",
+       "x": 286,
+       "y": 79,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "14k",
+       "x": 30,
+       "y": 103,
+       "c": "gold",
+       "a": "e",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        92,
+        140.39999999999998,
+        14
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "r": [
+        180.39999999999998,
+        92,
+        99.60000000000001,
+        14
+       ],
+       "f": "metal",
+       "o": 0.35
+      },
+      {
+       "t": "58.5%",
+       "x": 286,
+       "y": 103,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "10k",
+       "x": 30,
+       "y": 127,
+       "c": "gold",
+       "a": "e",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        116,
+        100.08,
+        14
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "r": [
+        140.07999999999998,
+        116,
+        139.92,
+        14
+       ],
+       "f": "metal",
+       "o": 0.35
+      },
+      {
+       "t": "41.7%",
+       "x": 286,
+       "y": 127,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "9k",
+       "x": 30,
+       "y": 151,
+       "c": "gold",
+       "a": "e",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        140,
+        90.0,
+        14
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "r": [
+        130.0,
+        140,
+        150.0,
+        14
+       ],
+       "f": "metal",
+       "o": 0.35
+      },
+      {
+       "t": "37.5%",
+       "x": 286,
+       "y": 151,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "fine gold",
+       "x": 40,
+       "y": 168,
+       "c": "gold",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "alloy (Ag, Cu, Zn, Pd…)",
+       "x": 280,
+       "y": 168,
+       "c": "metal",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Melt under flame with a pinch of borax and pour while fully liquid into a warmed, lightly oiled ingot mould.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,120 L280,120 L280,140 L40,140 Z",
+       "f": "steel",
+       "o": 0.6
+      },
+      {
+       "r": [
+        70,
+        112,
+        180,
+        8
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        72,
+        113,
+        120,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M210,30 L250,30 L244,74 L216,74 Z",
+       "s": "metal",
+       "f": "panel"
+      },
+      {
+       "c": [
+        230,
+        64,
+        9
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M226,76 Q214,96 200,112",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M139.9,29.5 L152.0,36.5 L148.0,43.5 L135.9,36.5 Z",
+       "f": "steel"
+      },
+      {
+       "p": "M153.0,34.8 Q177.9,42.3 189.8,63.0 Q165.9,63.0 147.0,45.2 Z",
+       "f": "flame",
+       "o": 0.3
+      },
+      {
+       "p": "M153.0,34.8 Q177.9,42.3 189.8,63.0 Q165.9,63.0 147.0,45.2 Z",
+       "s": "flame",
+       "w": 1
+      },
+      {
+       "p": "M151.8,37.0 Q162.5,41.4 166.7,49.7 Q157.5,50.1 148.2,43.0 Z",
+       "f": "blue",
+       "o": 0.85
+      },
+      {
+       "t": "crucible + borax",
+       "x": 204,
+       "y": 24,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "warmed, oiled ingot mould",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "pour in one steady stream",
+       "x": 20,
+       "y": 100,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gold-soldering",
+   "discipline": "gold",
+   "title": "Soldering gold with karat solders",
+   "level": 3,
+   "time": "20–45 min",
+   "summary": "Gold solders are made to match a karat and colour. Using the right karat solder keeps the piece at its stamped fineness and makes seams invisible. Gold is more forgiving than silver because it conducts heat less, so it reaches temperature faster and stays hot locally.",
+   "tools": [
+    "Small torch tip",
+    "Soldering block / honeycomb",
+    "Fibre-grip tweezers",
+    "Titanium solder pick",
+    "Fine flux brush"
+   ],
+   "materials": [
+    "Karat solder: hard, medium, easy in matching colour",
+    "Borax-based or white paste flux"
+   ],
+   "steps": [
+    {
+     "t": "Match karat and colour",
+     "d": "Choose solder of the same karat as the work (e.g. 18k yellow hard for 18k yellow). Lower-karat solder can make the piece fail assay and leaves a visible line."
+    },
+    {
+     "t": "Fit and clean",
+     "d": "Fit as tightly as for silver. Gold oxidises less, but grease and polishing compound still block solder flow."
+    },
+    {
+     "t": "Flux lightly",
+     "d": "Use a thin coat of flux. Gold heats locally, so heavy flux bubbles and moves small paillons."
+    },
+    {
+     "t": "Heat with a smaller flame",
+     "d": "Gold conducts heat less than silver, so a smaller, more focused flame works. Still bring the whole joint area up together."
+    },
+    {
+     "t": "Watch for flow, then stop",
+     "d": "Gold solder flows with a quick bright flash. Stop heating immediately; overheating causes pitting and can melt fine details."
+    },
+    {
+     "t": "Quench and pickle",
+     "d": "Quench (red golds while still hot to avoid brittleness), pickle, rinse and inspect."
+    }
+   ],
+   "specs": [
+    [
+     "18k Y hard flow",
+     "≈ 800 °C"
+    ],
+    [
+     "18k Y medium",
+     "≈ 760 °C"
+    ],
+    [
+     "18k Y easy",
+     "≈ 720 °C"
+    ],
+    [
+     "14k Y hard",
+     "≈ 765 °C"
+    ],
+    [
+     "Paillon size",
+     "≈ 0.5 × 0.5 mm"
+    ],
+    [
+     "Joint gap",
+     "< 0.05 mm"
+    ]
+   ],
+   "heat": [
+    [
+     "14k Y easy flows",
+     705,
+     "gold"
+    ],
+    [
+     "18k Y easy flows",
+     720,
+     "gold"
+    ],
+    [
+     "18k Y medium flows",
+     760,
+     "ember"
+    ],
+    [
+     "18k Y hard flows",
+     800,
+     "flame"
+    ],
+    [
+     "18k Y solidus",
+     895,
+     "red"
+    ]
+   ],
+   "pitfalls": [
+    "Using silver solder on gold: grey line, fails assay.",
+    "Overheating nickel white gold makes it crack; keep heat even and avoid fast local heating.",
+    "Solder pits caused by zinc boiling out of overheated easy solder."
+   ],
+   "tips": [
+    "Solder flow temperatures vary by maker; the figures here are typical. Check your supplier's data sheet.",
+    "Plumb (karat-correct) solder is required in many hallmarking systems.",
+    "For platinum use platinum solders or fusion welding instead."
+   ],
+   "safety": [
+    "Cadmium-free solders only.",
+    "Ventilate flux fumes."
+   ],
+   "eras": [
+    "georgian",
+    "edwardian"
+   ],
+   "related": [
+    "karat-alloying",
+    "silver-soldering",
+    "coloured-gold"
+   ]
+  },
+  {
+   "id": "coloured-gold",
+   "discipline": "gold",
+   "title": "Coloured golds: yellow, rose, green, white",
+   "level": 3,
+   "time": "Reference + 1 h test",
+   "summary": "Gold's colour comes from the metals it is alloyed with. Knowing the colour chemistry lets you design multi-colour pieces (like the Russian three-gold rings or Victorian 'Black Hills' work) and choose alloys that will behave well at the bench.",
+   "tools": [
+    "Scale",
+    "Crucible and torch",
+    "Rolling mill",
+    "Polishing kit"
+   ],
+   "materials": [
+    "Fine gold",
+    "Fine silver",
+    "Copper",
+    "Palladium or nickel white master alloy"
+   ],
+   "steps": [
+    {
+     "t": "Learn the triangle",
+     "d": "Within the gold–silver–copper system, more silver moves toward green-yellow, more copper toward rose and red. Equal silver and copper gives classic yellow.",
+     "f": 0
+    },
+    {
+     "t": "Typical 18k recipes",
+     "d": "Yellow: 75 Au / 12.5 Ag / 12.5 Cu. Rose: 75 Au / 3–5 Ag / 20–22 Cu. Red: 75 Au / 25 Cu. Green: 75 Au / 25 Ag. White: 75 Au + palladium (and silver), or nickel-based master alloy."
+    },
+    {
+     "t": "Plan heat for mixed colours",
+     "d": "When joining different colours, use the solder of the colour you most need hidden, and solder the highest-melting colour first."
+    },
+    {
+     "t": "Rhodium or not",
+     "d": "Many white golds are faintly yellow and are rhodium plated for a bright white. Palladium white golds are whiter and hypoallergenic; nickel whites are harder and springier but can trigger allergies."
+    },
+    {
+     "t": "Test and record",
+     "d": "Melt small test buttons, roll them flat, polish, and keep them as a colour library with the recipe stamped or noted."
+    }
+   ],
+   "specs": [
+    [
+     "Green 18k",
+     "Au 75 / Ag 25"
+    ],
+    [
+     "Yellow 18k",
+     "Au 75 / Ag 12.5 / Cu 12.5"
+    ],
+    [
+     "Rose 18k",
+     "Au 75 / Ag ≈5 / Cu ≈20"
+    ],
+    [
+     "Red 18k",
+     "Au 75 / Cu 25"
+    ],
+    [
+     "White 18k",
+     "Au 75 / Pd + Ag"
+    ],
+    [
+     "Purple gold",
+     "AuAl₂ ≈ 19k, brittle"
+    ]
+   ],
+   "pitfalls": [
+    "Red and rose golds become brittle if cooled slowly after annealing (ordering). Quench them.",
+    "Nickel white golds crack when stressed or overheated; anneal more often.",
+    "Intermetallic 'purple' and 'blue' golds cannot be formed, only cast and cut or set as inlays."
+   ],
+   "tips": [
+    "Russian or 'trinity' rings combine three interlocked bands of white, yellow and rose gold.",
+    "Victorian and American 'Black Hills' gold uses green and rose leaves on yellow."
+   ],
+   "safety": [
+    "Nickel is a common skin allergen: label nickel white gold clearly for customers."
+   ],
+   "eras": [
+    "victorian",
+    "art-deco"
+   ],
+   "related": [
+    "karat-alloying",
+    "gold-soldering"
+   ],
+   "figs": [
+    {
+     "cap": "For 18k, the 25% alloy decides the colour: silver pushes green, copper pushes red, palladium or nickel bleaches to white.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160.0,18.0 L30.0,160.0 L290.0,160.0 Z",
+       "s": "line",
+       "w": 1.2
+      },
+      {
+       "t": "Au",
+       "x": 160,
+       "y": 12,
+       "c": "gold",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "Ag",
+       "x": 22,
+       "y": 174,
+       "c": "silver",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "t": "Cu",
+       "x": 298,
+       "y": 174,
+       "c": "ember",
+       "a": "e",
+       "z": 11
+      },
+      {
+       "c": [
+        160,
+        96,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "yellow",
+       "x": 160,
+       "y": 112,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        108,
+        124,
+        5
+       ],
+       "f": "green"
+      },
+      {
+       "t": "green",
+       "x": 108,
+       "y": 140,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        214,
+        124,
+        5
+       ],
+       "f": "rose"
+      },
+      {
+       "t": "rose / red",
+       "x": 214,
+       "y": 140,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        160,
+        68,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "white (Pd/Ni)",
+       "x": 160,
+       "y": 84,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "purple: AuAl₂ (brittle)",
+       "x": 314,
+       "y": 40,
+       "c": "rose",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "blue: AuIn₂",
+       "x": 314,
+       "y": 54,
+       "c": "blue",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "platinum",
+   "discipline": "gold",
+   "title": "Working platinum",
+   "level": 4,
+   "time": "Varies",
+   "summary": "Platinum is dense, white, tough and hypoallergenic. It melts at 1768 °C, so it needs hotter flames, special eye protection and separate tools. Instead of soldering, platinum is often fusion-welded, or joined with platinum solders that still flow above 1000 °C.",
+   "tools": [
+    "Oxy-hydrogen or oxy-propane torch",
+    "Shade 4–5 (didymium is not enough) welding glasses",
+    "Dedicated files, emery and polishing wheels",
+    "Zirconia or ceramic soldering surface",
+    "Laser or pulse-arc welder (optional)"
+   ],
+   "materials": [
+    "Pt950/Ir, Pt950/Ru, Pt950/Co (casting)",
+    "Platinum solders (≈ 1000–1700 °C flow)"
+   ],
+   "steps": [
+    {
+     "t": "Keep it clean",
+     "d": "Iron filings, silver or gold contamination cause weak, discoloured welds. Use separate files and sanding sticks, and clean the bench."
+    },
+    {
+     "t": "Protect your eyes",
+     "d": "Platinum at welding heat emits intense visible and UV light. Wear shade 4–5 welding glasses, not standard didymium glasses."
+    },
+    {
+     "t": "No flux, no pickle",
+     "d": "Platinum does not oxidise when heated, so flux and pickle are not needed."
+    },
+    {
+     "t": "Join by welding or high solder",
+     "d": "Tightly fit the joint. Either fuse it with a small, very hot flame or laser, or use 1500 °C platinum solder for the first join and step down for later ones."
+    },
+    {
+     "t": "Polish with care",
+     "d": "Platinum smears rather than cuts. Use a sequence of fine abrasives and platinum-specific polishing compounds; finishes take longer than gold."
+    }
+   ],
+   "specs": [
+    [
+     "Pt melts",
+     "1768 °C"
+    ],
+    [
+     "Density Pt950",
+     "≈ 20.1–21.4 g/cm³"
+    ],
+    [
+     "Eye protection",
+     "Shade 4–5"
+    ],
+    [
+     "Solder grades",
+     "1000–1700 °C"
+    ],
+    [
+     "Anneal",
+     "≈ 1000 °C"
+    ],
+    [
+     "Hallmark",
+     "950 / PT950"
+    ]
+   ],
+   "heat": [
+    [
+     "Pt 1000 solder",
+     1000,
+     "gold"
+    ],
+    [
+     "Anneal Pt950",
+     1000,
+     "muted"
+    ],
+    [
+     "Pt 1500 solder",
+     1500,
+     "ember"
+    ],
+    [
+     "Pt melts",
+     1768,
+     "red"
+    ]
+   ],
+   "pitfalls": [
+    "Contamination from shared tools leads to cracks and grey spots.",
+    "Standard didymium glasses do not protect against platinum's glare.",
+    "Under-heating platinum solder leaves cold, weak joints."
+   ],
+   "tips": [
+    "Platinum heads are often fitted on gold shanks for diamond rings: weld or solder the head first, then join to the gold with a gold solder.",
+    "Platinum holds prongs extremely well: metal moves rather than snapping."
+   ],
+   "safety": [
+    "Shade 4–5 eye protection is mandatory.",
+    "Ventilate when using hydrogen generators."
+   ],
+   "eras": [
+    "edwardian",
+    "art-deco"
+   ],
+   "related": [
+    "prong-setting",
+    "gold-soldering"
+   ]
+  },
+  {
+   "id": "depletion-gilding",
+   "discipline": "gold",
+   "title": "Depletion gilding (mise en couleur)",
+   "level": 3,
+   "time": "1–3 h",
+   "summary": "An ancient technique used across the Americas on tumbaga (gold–copper alloy) and in Europe on low-karat gold. Repeated heating and pickling remove copper from the surface, leaving a skin of almost pure gold over a cheaper core.",
+   "tools": [
+    "Torch",
+    "Pickle pot",
+    "Brass brush",
+    "Burnisher (steel or agate)"
+   ],
+   "materials": [
+    "Low-karat gold or tumbaga (Au–Cu)",
+    "Pickle",
+    "Soapy water"
+   ],
+   "steps": [
+    {
+     "t": "Heat to oxidise",
+     "d": "Heat the finished piece to a dull red, until the surface darkens with copper oxide.",
+     "f": 0
+    },
+    {
+     "t": "Pickle",
+     "d": "Quench and pickle until the oxide is gone. The surface becomes slightly paler and matte."
+    },
+    {
+     "t": "Repeat 6–15 times",
+     "d": "Each cycle removes more copper and leaves a thicker gold-rich layer. The surface will look progressively more golden."
+    },
+    {
+     "t": "Brass brush and burnish",
+     "d": "Brass brush with soapy water, then burnish. The enriched surface is porous; burnishing compacts it to a rich, warm gold."
+    }
+   ],
+   "specs": [
+    [
+     "Cycles",
+     "6–15"
+    ],
+    [
+     "Heat",
+     "Dull red"
+    ],
+    [
+     "Layer",
+     "A few µm"
+    ],
+    [
+     "Classic alloy",
+     "Tumbaga"
+    ]
+   ],
+   "pitfalls": [
+    "Heavy filing or polishing afterwards cuts through the thin enriched layer.",
+    "Too much heat can melt filigree detail."
+   ],
+   "tips": [
+    "The same idea on sterling (depletion silvering) builds fine silver on the surface, which helps keum-boo and reduces firescale."
+   ],
+   "safety": [
+    "See pickling safety."
+   ],
+   "eras": [
+    "pre-columbian"
+   ],
+   "related": [
+    "pickling",
+    "keum-boo",
+    "karat-alloying"
+   ],
+   "figs": [
+    {
+     "cap": "Depletion gilding removes copper from the surface so a low-gold alloy looks like pure gold.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        60,
+        260,
+        70
+       ],
+       "f": "ember",
+       "o": 0.35
+      },
+      {
+       "r": [
+        30,
+        60,
+        260,
+        10
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        30,
+        120,
+        260,
+        10
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "tumbaga core: Au + Cu",
+       "x": 160,
+       "y": 100,
+       "c": "ember",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "gold-enriched skin",
+       "x": 160,
+       "y": 54,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "heat → copper oxidises → pickle dissolves it → repeat",
+       "x": 160,
+       "y": 156,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "burnish to close the porous surface",
+       "x": 160,
+       "y": 172,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        300,
+        40,
+        300,
+        62
+       ],
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "p": "M297.4,56.6 L300,62 L302.6,56.6",
+       "s": "gold",
+       "w": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "keum-boo",
+   "discipline": "gold",
+   "title": "Keum-boo: gold foil on silver",
+   "level": 2,
+   "time": "1–2 h",
+   "summary": "A Korean technique for bonding thin 24k gold foil onto fine silver with heat and pressure alone. It gives rich, warm gold accents on silver without solder or plating.",
+   "tools": [
+    "Hot plate or kiln shelf with torch",
+    "Agate and steel burnishers",
+    "Fine scissors or craft punches",
+    "Tweezers",
+    "Brass brush"
+   ],
+   "materials": [
+    "24k keum-boo foil (≈ 0.025 mm)",
+    "Fine silver or depletion-silvered sterling"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the silver",
+     "d": "Use fine silver, or bring up a fine silver surface on sterling by heating and pickling it 5–8 times (depletion silvering). Clean with a brass brush and soapy water."
+    },
+    {
+     "t": "Cut the foil",
+     "d": "Cut shapes between paper so the foil does not stick to the scissors."
+    },
+    {
+     "t": "Heat the silver",
+     "d": "Place the piece on a hot plate until it reaches about 260–370 °C. Pre-burnish one spot to check the foil bonds.",
+     "f": 0
+    },
+    {
+     "t": "Lay and burnish",
+     "d": "Place the foil with tweezers, then press from the centre outward with an agate burnisher using firm, rolling pressure. Do not drag."
+    },
+    {
+     "t": "Burnish the edges",
+     "d": "Go around every edge until no lifting remains. Allow to cool, then brass brush."
+    }
+   ],
+   "specs": [
+    [
+     "Silver temp",
+     "≈ 260–370 °C"
+    ],
+    [
+     "Foil",
+     "24k ≈ 0.025 mm"
+    ],
+    [
+     "Substrate",
+     "Fine silver"
+    ],
+    [
+     "Depletion cycles",
+     "5–8"
+    ]
+   ],
+   "pitfalls": [
+    "Foil won't stick to sterling copper oxide; depletion silver first.",
+    "Dragging the burnisher tears the foil."
+   ],
+   "tips": [
+    "Patinate with liver of sulphur after keum-boo: silver darkens, gold stays bright, a striking contrast."
+   ],
+   "safety": [
+    "Hot plate surfaces cause serious burns; work with tweezers."
+   ],
+   "eras": [
+    "korea-joseon"
+   ],
+   "related": [
+    "depletion-gilding",
+    "annealing"
+   ],
+   "figs": [
+    {
+     "cap": "Keum-boo: 24k foil diffuses into hot fine silver under burnishing pressure, with no solder at all.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        130,
+        260,
+        24
+       ],
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "t": "hot plate ≈ 260–370 °C",
+       "x": 160,
+       "y": 170,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        90,
+        116,
+        140,
+        14
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        120,
+        112,
+        70,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M210,40 L170,108",
+       "s": "wood",
+       "w": 6
+      },
+      {
+       "c": [
+        168,
+        110,
+        4
+       ],
+       "f": "mith"
+      },
+      {
+       "t": "agate burnisher",
+       "x": 216,
+       "y": 36,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "24k foil ≈ 0.025 mm",
+       "x": 104,
+       "y": 100,
+       "c": "gold",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "fine silver",
+       "x": 160,
+       "y": 126,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

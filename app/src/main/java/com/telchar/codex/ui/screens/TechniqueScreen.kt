@@ -38,6 +38,8 @@ import com.telchar.codex.ui.LocalProgress
 import com.telchar.codex.ui.Nav
 import com.telchar.codex.ui.components.Bullet
 import com.telchar.codex.ui.components.Eyebrow
+import com.telchar.codex.ui.components.FigureView
+import com.telchar.codex.ui.components.HeatScale
 import com.telchar.codex.ui.components.Header
 import com.telchar.codex.ui.components.LevelPips
 import com.telchar.codex.ui.components.Plate
@@ -92,6 +94,20 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                     Spacer(Modifier.height(12.dp))
                     Text(t.summary, style = MaterialTheme.typography.bodyLarge, color = Forge.Text)
+                }
+            }
+            val stepFigs = t.steps.map { it.figure }.toSet()
+            val freeFigs = t.figures.filterIndexed { i, _ -> i !in stepFigs }
+            if (freeFigs.isNotEmpty()) {
+                item { Section("Visual guide", color) }
+                freeFigs.forEachIndexed { i, f ->
+                    item(key = "fig$i") { FigureView(f, Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
+                }
+            }
+            if (t.heat.isNotEmpty()) {
+                item {
+                    Section("Heat map", color)
+                    HeatScale(t.heat, Modifier.padding(horizontal = 16.dp))
                 }
             }
             if (t.specs.isNotEmpty()) {
@@ -184,6 +200,10 @@ fun TechniqueScreen(nav: Nav, id: String) {
                             )
                             Spacer(Modifier.height(4.dp))
                             Text(s.detail, style = MaterialTheme.typography.bodyMedium, color = Forge.Text.copy(alpha = 0.78f))
+                            t.figures.getOrNull(s.figure)?.let { fig ->
+                                Spacer(Modifier.height(10.dp))
+                                FigureView(fig)
+                            }
                         }
                     }
                 }

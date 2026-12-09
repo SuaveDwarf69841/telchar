@@ -1,0 +1,2821 @@
+{
+ "techniques": [
+  {
+   "id": "bezel-setting",
+   "discipline": "setting",
+   "title": "Bezel setting a cabochon",
+   "level": 2,
+   "time": "2–4 h",
+   "summary": "A bezel is a thin wall of metal that surrounds the stone and is pushed and burnished over its edge. It is the most secure and protective setting, suits soft stones and cabochons, and is the classic first setting to learn.",
+   "tools": [
+    "Bezel pusher (steel or brass)",
+    "Rocker / hand burnisher",
+    "Flat and half-round files",
+    "Bezel mandrel",
+    "Saw and 2/0 blades",
+    "Dental floss (to lift a stone during fitting)"
+   ],
+   "materials": [
+    "Fine silver bezel wire 0.3–0.4 mm × 3–5 mm",
+    "Sterling back plate 0.6–0.8 mm",
+    "Hard and medium solder",
+    "Cabochon"
+   ],
+   "steps": [
+    {
+     "t": "Choose bezel height",
+     "d": "The wall must rise past the point where the cabochon starts curving in, usually about one third of the stone's height. Too high hides the stone and wrinkles; too low will not hold.",
+     "f": 0
+    },
+    {
+     "t": "Measure the strip",
+     "d": "Wrap a paper strip around the stone at the base, mark the overlap and add the bezel thickness × π (≈ 1 mm for 0.3 mm wire). For a round stone: length ≈ (diameter + bezel thickness) × π."
+    },
+    {
+     "t": "Solder the bezel ring",
+     "d": "Square the ends, bend them to meet under tension and solder with hard solder. Check the stone drops in snugly with no rocking and no forcing."
+    },
+    {
+     "t": "Shape and true",
+     "d": "True the bezel on a mandrel. File or sand the bottom perfectly flat on a sheet of sandpaper on glass."
+    },
+    {
+     "t": "Solder to the back plate",
+     "d": "Solder the bezel to the plate with medium solder, placing paillons on the inside of the wall. Saw away the excess plate and file flush."
+    },
+    {
+     "t": "Finish before setting",
+     "d": "Do all sanding, soldering, pickling and most polishing now. Heat and pickle can damage many stones once set."
+    },
+    {
+     "t": "Push the wall",
+     "d": "Place the stone and push the bezel at 12, 6, 3 and 9 o'clock, then at the diagonals, then in between, gradually walking the metal down.",
+     "f": 1
+    },
+    {
+     "t": "Burnish and clean up",
+     "d": "Burnish around the edge with a rocking motion until the wall is smooth and tight. Clean marks on the top edge with a fine file or a pumice wheel, keeping away from the stone."
+    }
+   ],
+   "specs": [
+    [
+     "Bezel wire",
+     "Fine Ag 0.3–0.4 mm"
+    ],
+    [
+     "Bezel height",
+     "≈ ⅓ stone height"
+    ],
+    [
+     "Strip length",
+     "(Ø + t) × π"
+    ],
+    [
+     "Push order",
+     "N S E W, diagonals"
+    ],
+    [
+     "Back plate",
+     "0.6–0.8 mm"
+    ],
+    [
+     "Mohs ok",
+     "All, incl. soft"
+    ]
+   ],
+   "pitfalls": [
+    "A bezel that is too tall wrinkles and buckles when pushed.",
+    "A loose stone rattles; a tight one cracks. Aim for a snug slide.",
+    "Pushing one side all the way first moves the stone off centre."
+   ],
+   "tips": [
+    "Cut a window in the back plate behind transparent stones to let light through and save metal.",
+    "Put a bed of fine sawdust under porous or uneven-backed stones to lift them to height."
+   ],
+   "safety": [
+    "Pushers slip: keep the other hand's fingers behind the work, not in front."
+   ],
+   "eras": [
+    "roman",
+    "byzantine",
+    "medieval",
+    "arts-crafts"
+   ],
+   "related": [
+    "silver-soldering",
+    "tube-setting",
+    "prong-setting"
+   ],
+   "figs": [
+    {
+     "cap": "Cross-section: the bezel wall must rise past the point where the stone starts curving inward.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        130,
+        200,
+        8
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M80,130 L80,92 Q82,86 90,84",
+       "s": "metal",
+       "w": 4
+      },
+      {
+       "p": "M240,130 L240,92 Q238,86 230,84",
+       "s": "metal",
+       "w": 4
+      },
+      {
+       "p": "M84,128 Q84,70 160,62 Q236,70 236,128 Z",
+       "f": "mith",
+       "o": 0.25
+      },
+      {
+       "p": "M84,128 Q84,70 160,62 Q236,70 236,128",
+       "s": "mith",
+       "w": 1.4
+      },
+      {
+       "l": [
+        270,
+        90,
+        270,
+        130
+       ],
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "l": [
+        266,
+        90,
+        274,
+        90
+       ],
+       "s": "ember"
+      },
+      {
+       "l": [
+        266,
+        130,
+        274,
+        130
+       ],
+       "s": "ember"
+      },
+      {
+       "t": "bezel height",
+       "x": 316,
+       "y": 152,
+       "c": "ember",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "≈ ⅓ of stone",
+       "x": 316,
+       "y": 164,
+       "c": "ember",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "cabochon",
+       "x": 160,
+       "y": 100,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "back plate / seat",
+       "x": 140,
+       "y": 152,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "burnished over the curve",
+       "x": 160,
+       "y": 40,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        110,
+        50,
+        88,
+        80
+       ],
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "p": "M89.1,74.1 L88,80 L93.3,77.2",
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "l": [
+        210,
+        50,
+        232,
+        80
+       ],
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "p": "M226.7,77.2 L232,80 L230.9,74.1",
+       "s": "gold",
+       "w": 1.6
+      }
+     ]
+    },
+    {
+     "cap": "Setting order: push opposite points first so the stone stays centred, then close the gaps between.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        58
+       ],
+       "s": "metal",
+       "w": 5
+      },
+      {
+       "c": [
+        160,
+        90,
+        52
+       ],
+       "f": "mith",
+       "o": 0.18
+      },
+      {
+       "c": [
+        160.0,
+        14.0,
+        10
+       ],
+       "s": "ember",
+       "w": 1.3
+      },
+      {
+       "t": "1",
+       "x": 160.0,
+       "y": 18.0,
+       "c": "ember",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        160.0,
+        20.0,
+        160.0,
+        28.0
+       ],
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "p": "M158.3,24.4 L160.0,28.0 L161.7,24.4",
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "c": [
+        160.0,
+        166.0,
+        10
+       ],
+       "s": "ember",
+       "w": 1.3
+      },
+      {
+       "t": "2",
+       "x": 160.0,
+       "y": 170.0,
+       "c": "ember",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        160.0,
+        160.0,
+        160.0,
+        152.0
+       ],
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "p": "M161.7,155.6 L160.0,152.0 L158.3,155.6",
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "c": [
+        236.0,
+        90.0,
+        10
+       ],
+       "s": "ember",
+       "w": 1.3
+      },
+      {
+       "t": "3",
+       "x": 236.0,
+       "y": 94.0,
+       "c": "ember",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        230.0,
+        90.0,
+        222.0,
+        90.0
+       ],
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "p": "M225.6,88.3 L222.0,90.0 L225.6,91.7",
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "c": [
+        84.0,
+        90.00000000000001,
+        10
+       ],
+       "s": "ember",
+       "w": 1.3
+      },
+      {
+       "t": "4",
+       "x": 84.0,
+       "y": 94.00000000000001,
+       "c": "ember",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        90.0,
+        90.00000000000001,
+        98.0,
+        90.00000000000001
+       ],
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "p": "M94.4,91.7 L98.0,90.00000000000001 L94.4,88.3",
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "c": [
+        213.74011537017762,
+        36.259884629822395,
+        10
+       ],
+       "s": "gold",
+       "w": 1.3
+      },
+      {
+       "t": "5",
+       "x": 213.74011537017762,
+       "y": 40.259884629822395,
+       "c": "gold",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        209.49747468305833,
+        40.50252531694168,
+        203.84062043356596,
+        46.159379566434055
+       ],
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M205.2,42.4 L203.84062043356596,46.159379566434055 L207.6,44.8",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "c": [
+        106.2598846298224,
+        143.74011537017762,
+        10
+       ],
+       "s": "gold",
+       "w": 1.3
+      },
+      {
+       "t": "6",
+       "x": 106.2598846298224,
+       "y": 147.74011537017762,
+       "c": "gold",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        110.50252531694167,
+        139.49747468305833,
+        116.15937956643405,
+        133.84062043356596
+       ],
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M114.8,137.6 L116.15937956643405,133.84062043356596 L112.4,135.2",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "c": [
+        213.74011537017762,
+        143.7401153701776,
+        10
+       ],
+       "s": "gold",
+       "w": 1.3
+      },
+      {
+       "t": "7",
+       "x": 213.74011537017762,
+       "y": 147.7401153701776,
+       "c": "gold",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        209.49747468305833,
+        139.49747468305833,
+        203.84062043356596,
+        133.84062043356596
+       ],
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M207.6,135.2 L203.84062043356596,133.84062043356596 L205.2,137.6",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "c": [
+        106.25988462982238,
+        36.259884629822395,
+        10
+       ],
+       "s": "gold",
+       "w": 1.3
+      },
+      {
+       "t": "8",
+       "x": 106.25988462982238,
+       "y": 40.259884629822395,
+       "c": "gold",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        110.50252531694167,
+        40.50252531694168,
+        116.15937956643404,
+        46.159379566434055
+       ],
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M112.4,44.8 L116.15937956643404,46.159379566434055 L114.8,42.4",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "t": "push N, S, E, W first",
+       "x": 14,
+       "y": 170,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "then the diagonals",
+       "x": 306,
+       "y": 170,
+       "c": "gold",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prong-setting",
+   "discipline": "setting",
+   "title": "Prong (claw) setting a faceted stone",
+   "level": 3,
+   "time": "1–3 h",
+   "summary": "Prongs hold a faceted stone with the least metal, letting the most light in. Accurate seats are everything: the notch in each prong must match the angles of the stone's crown and pavilion and sit at the same height on every prong.",
+   "tools": [
+    "Hart or setting burs sized to the stone",
+    "Flex-shaft or micromotor",
+    "Setting pliers / prong pusher",
+    "Cup burs",
+    "Fine files",
+    "Optivisor or microscope",
+    "Ring clamp"
+   ],
+   "materials": [
+    "Prong head (4 or 6 claws) or soldered wire prongs",
+    "Faceted stone"
+   ],
+   "steps": [
+    {
+     "t": "Check the head",
+     "d": "The stone's girdle should sit just inside the prongs with the table level. The prongs must be long enough to bend over the crown."
+    },
+    {
+     "t": "Mark the girdle height",
+     "d": "Set dividers and scribe a line on each prong where the girdle will sit, so the culet clears the base and the table sits where you want it."
+    },
+    {
+     "t": "Cut the seats",
+     "d": "With a setting bur slightly smaller than the stone, cut a notch on each prong at the line. Cut about one third to one half of the prong thickness.",
+     "f": 0
+    },
+    {
+     "t": "Test and adjust",
+     "d": "Drop the stone in. It should sit level and snap into all seats. Adjust high or low seats with a small hart bur."
+    },
+    {
+     "t": "Close opposite pairs",
+     "d": "Push prongs in opposite pairs (as in bezel setting) with pliers or a pusher until they grip the crown."
+    },
+    {
+     "t": "Trim and round",
+     "d": "Trim prongs to length, file their tops to shape, then use a cup bur to round each tip smooth so it will not catch."
+    }
+   ],
+   "specs": [
+    [
+     "Seat depth",
+     "⅓–½ prong thickness"
+    ],
+    [
+     "Bur Ø",
+     "≈ stone Ø − 5%"
+    ],
+    [
+     "Prongs",
+     "4 for squares, 6 for rounds"
+    ],
+    [
+     "Prong Ø (1 ct)",
+     "≈ 1.0–1.2 mm"
+    ],
+    [
+     "Check",
+     "Level table, culet clear"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven seat heights tip the stone.",
+    "Cutting seats too deep weakens prongs; they snap later.",
+    "Pushing a prong against a corner of a princess cut chips the stone: protect corners with V-prongs."
+   ],
+   "tips": [
+    "Platinum prongs are tougher; gold prongs need more thickness.",
+    "Use a microscope or a 10× loupe for the final check."
+   ],
+   "safety": [
+    "Wear eye protection when using burs."
+   ],
+   "eras": [
+    "victorian",
+    "edwardian",
+    "modern"
+   ],
+   "related": [
+    "bezel-setting",
+    "platinum",
+    "pave-setting"
+   ],
+   "figs": [
+    {
+     "cap": "Prong seat: a bur cuts a notch matching the stone's crown and pavilion angles, just below the prong tips.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M119,150 L119,40 Q125,32 131,40 L131,150",
+       "s": "metal",
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "p": "M189,150 L189,40 Q195,32 201,40 L201,150",
+       "s": "metal",
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "p": "M129.0,82.0 L142.6,72.7 L177.4,72.7 L191.0,82.0 L160.0,108.7 Z",
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "p": "M129.0,82.0 L142.6,72.7 L177.4,72.7 L191.0,82.0 L160.0,108.7 Z",
+       "s": "mith",
+       "w": 1.2
+      },
+      {
+       "l": [
+        129.0,
+        82,
+        191.0,
+        82
+       ],
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "p": "M131,82 L125,73 L125,91 Z",
+       "f": "void"
+      },
+      {
+       "p": "M189,82 L195,73 L195,91 Z",
+       "f": "void"
+      },
+      {
+       "t": "seat ⅓–½ of",
+       "x": 10,
+       "y": 112,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "prong thickness",
+       "x": 10,
+       "y": 124,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        60,
+        104,
+        118,
+        84
+       ],
+       "s": "ember",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "girdle sits in the notch",
+       "x": 160,
+       "y": 22,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "culet clears the base",
+       "x": 160,
+       "y": 170,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "tips bend over",
+       "x": 212,
+       "y": 58,
+       "c": "gold",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "the crown",
+       "x": 212,
+       "y": 70,
+       "c": "gold",
+       "a": "s",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flush-setting",
+   "discipline": "setting",
+   "title": "Flush (gypsy) setting",
+   "level": 3,
+   "time": "30–60 min per stone",
+   "summary": "In a flush setting the stone sits in a drilled hole with its table level with the surface, held by a fine burnished lip. It is sleek, durable and ideal for rings, but suits only hard stones because burnishing pressure is high.",
+   "tools": [
+    "Twist drills",
+    "Ball and hart burs",
+    "Flat-faced flush-setting punch or burnisher",
+    "Graver for clean-up",
+    "Ring clamp or thermoplastic"
+   ],
+   "materials": [
+    "Metal at least 1.5 × stone depth thick",
+    "Hard faceted stones (Mohs 8+)"
+   ],
+   "steps": [
+    {
+     "t": "Drill a pilot",
+     "d": "Drill a pilot hole about 50% of the girdle diameter, straight down."
+    },
+    {
+     "t": "Open with a ball bur",
+     "d": "Open the top of the hole with a ball bur close to the girdle size, to create a cone."
+    },
+    {
+     "t": "Cut the seat",
+     "d": "Use a hart bur slightly smaller than the girdle (by 0.1–0.2 mm) to cut a seat so the girdle sits just below the surface.",
+     "f": 0
+    },
+    {
+     "t": "Snap in the stone",
+     "d": "Press the stone in. It should click and sit level with the table at or just below the surface."
+    },
+    {
+     "t": "Burnish the lip",
+     "d": "Burnish a thin ring of metal over the girdle all the way round, working in small arcs, then refine with a graver or burnisher to a crisp edge."
+    }
+   ],
+   "specs": [
+    [
+     "Seat Ø",
+     "Girdle − 0.1–0.2 mm"
+    ],
+    [
+     "Pilot drill",
+     "≈ 50% girdle"
+    ],
+    [
+     "Metal depth",
+     "≥ 1.5 × stone depth"
+    ],
+    [
+     "Stones",
+     "Mohs 8+ only"
+    ]
+   ],
+   "pitfalls": [
+    "Soft stones fracture under burnishing pressure.",
+    "A seat that is too large leaves the stone loose; there is no way to add metal."
+   ],
+   "tips": [
+    "Flush settings are popular in men's rings and on modern minimalist pieces."
+   ],
+   "safety": [
+    "Eye protection for drilling and bur work."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "pave-setting",
+    "prong-setting"
+   ],
+   "figs": [
+    {
+     "cap": "Flush (gypsy) setting: the girdle drops just below the surface and a fine lip of metal is burnished over it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        70,
+        260,
+        80
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "p": "M128,70 L140,90 L140,110 L160,150 L180,110 L180,90 L192,70 Z",
+       "f": "void"
+      },
+      {
+       "p": "M130.0,82.0 L143.2,73.0 L176.8,73.0 L190.0,82.0 L160.0,107.8 Z",
+       "f": "mith",
+       "o": 0.35
+      },
+      {
+       "p": "M130.0,82.0 L143.2,73.0 L176.8,73.0 L190.0,82.0 L160.0,107.8 Z",
+       "s": "mith",
+       "w": 1.2
+      },
+      {
+       "l": [
+        130.0,
+        82,
+        190.0,
+        82
+       ],
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "p": "M124,70 Q132,72 136,80",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "p": "M196,70 Q188,72 184,80",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "t": "burnished lip",
+       "x": 210,
+       "y": 60,
+       "c": "gold",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "girdle just below surface",
+       "x": 30,
+       "y": 60,
+       "c": "mith",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "hole: 0.1–0.2 mm smaller than girdle",
+       "x": 160,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pave-setting",
+   "discipline": "setting",
+   "title": "Bead and pavé setting",
+   "level": 4,
+   "time": "Many hours",
+   "summary": "Pavé covers a surface with small stones held by tiny beads of metal raised from the surrounding metal with a graver. It is one of the most demanding settings, requiring precise layout, drilling, seat cutting and graver work.",
+   "tools": [
+    "Onglette and flat gravers",
+    "Beading tools (sized cups)",
+    "Setting burs",
+    "Micro drills",
+    "Microscope (strongly recommended)",
+    "Engraving block or ball vice"
+   ],
+   "materials": [
+    "Metal ≥ 1.2–1.5 mm thick",
+    "Calibrated melee stones (1–2 mm)"
+   ],
+   "steps": [
+    {
+     "t": "Lay out the grid",
+     "d": "Mark stone centres in an offset (honeycomb) grid with about 0.1–0.2 mm between girdles.",
+     "f": 0
+    },
+    {
+     "t": "Drill and cut seats",
+     "d": "Drill each position, then cut a seat with a setting bur matched to the stone so the girdle sits just below the surface."
+    },
+    {
+     "t": "Place the stones",
+     "d": "Set the stones in their seats, level and tight."
+    },
+    {
+     "t": "Raise the beads",
+     "d": "With an onglette graver, cut into the metal between stones and push a sliver forward over the girdles. Each bead normally holds 2–3 stones."
+    },
+    {
+     "t": "Form the beads",
+     "d": "Round each bead with a beading tool, rocking it gently to form a dome."
+    },
+    {
+     "t": "Bright-cut the borders",
+     "d": "Cut clean bright walls around the stone field with a flat graver for a sparkling, crisp finish."
+    }
+   ],
+   "specs": [
+    [
+     "Girdle gap",
+     "0.1–0.2 mm"
+    ],
+    [
+     "Stones",
+     "1–2 mm melee"
+    ],
+    [
+     "Bead holds",
+     "2–3 stones"
+    ],
+    [
+     "Gravers",
+     "Onglette, flat"
+    ],
+    [
+     "Magnification",
+     "10–20×"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven layout makes the field look messy and leaves weak beads.",
+    "Forcing beads too hard chips stone edges."
+   ],
+   "tips": [
+    "Practise raising beads on copper sheet before touching gold.",
+    "Micro-pavé uses the same method with stones under 1 mm under a microscope."
+   ],
+   "safety": [
+    "Gravers slip: always cut away from your hand and keep it behind the graver tip."
+   ],
+   "eras": [
+    "georgian",
+    "edwardian",
+    "modern"
+   ],
+   "related": [
+    "flush-setting",
+    "hand-engraving",
+    "channel-setting"
+   ],
+   "figs": [
+    {
+     "cap": "Pavé layout: stones in an offset grid with raised metal beads shared between neighbours.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        20,
+        280,
+        140
+       ],
+       "f": "metal",
+       "o": 0.12
+      },
+      {
+       "c": [
+        50,
+        42.0,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        50,
+        42.0,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        50,
+        42.0,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        82,
+        42.0,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        82,
+        42.0,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        82,
+        42.0,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        114,
+        42.0,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        114,
+        42.0,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        114,
+        42.0,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        146,
+        42.0,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        146,
+        42.0,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        146,
+        42.0,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        178,
+        42.0,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        178,
+        42.0,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        178,
+        42.0,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        210,
+        42.0,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        210,
+        42.0,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        210,
+        42.0,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        242,
+        42.0,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        242,
+        42.0,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        242,
+        42.0,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        274,
+        42.0,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        274,
+        42.0,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        274,
+        42.0,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        66,
+        68.62,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        66,
+        68.62,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        66,
+        68.62,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        98,
+        68.62,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        98,
+        68.62,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        98,
+        68.62,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        130,
+        68.62,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        130,
+        68.62,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        130,
+        68.62,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        162,
+        68.62,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        162,
+        68.62,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        162,
+        68.62,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        194,
+        68.62,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        194,
+        68.62,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        194,
+        68.62,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        226,
+        68.62,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        226,
+        68.62,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        226,
+        68.62,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        258,
+        68.62,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        258,
+        68.62,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        258,
+        68.62,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        290,
+        68.62,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        290,
+        68.62,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        290,
+        68.62,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        50,
+        95.24000000000001,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        50,
+        95.24000000000001,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        50,
+        95.24000000000001,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        82,
+        95.24000000000001,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        82,
+        95.24000000000001,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        82,
+        95.24000000000001,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        114,
+        95.24000000000001,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        114,
+        95.24000000000001,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        114,
+        95.24000000000001,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        146,
+        95.24000000000001,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        146,
+        95.24000000000001,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        146,
+        95.24000000000001,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        178,
+        95.24000000000001,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        178,
+        95.24000000000001,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        178,
+        95.24000000000001,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        210,
+        95.24000000000001,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        210,
+        95.24000000000001,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        210,
+        95.24000000000001,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        242,
+        95.24000000000001,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        242,
+        95.24000000000001,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        242,
+        95.24000000000001,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        274,
+        95.24000000000001,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        274,
+        95.24000000000001,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        274,
+        95.24000000000001,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        66,
+        121.86,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        66,
+        121.86,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        66,
+        121.86,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        98,
+        121.86,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        98,
+        121.86,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        98,
+        121.86,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        130,
+        121.86,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        130,
+        121.86,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        130,
+        121.86,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        162,
+        121.86,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        162,
+        121.86,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        162,
+        121.86,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        194,
+        121.86,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        194,
+        121.86,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        194,
+        121.86,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        226,
+        121.86,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        226,
+        121.86,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        226,
+        121.86,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        258,
+        121.86,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        258,
+        121.86,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        258,
+        121.86,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        290,
+        121.86,
+        13.0
+       ],
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "c": [
+        290,
+        121.86,
+        13.0
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "c": [
+        290,
+        121.86,
+        7.15
+       ],
+       "s": "mith",
+       "w": 0.6,
+       "o": 0.6
+      },
+      {
+       "c": [
+        66.0,
+        42.0,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        58.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        98.0,
+        42.0,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        74.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        90.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        130.0,
+        42.0,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        106.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        122.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        162.0,
+        42.0,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        138.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        154.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        194.0,
+        42.0,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        170.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        186.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        226.0,
+        42.0,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        202.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        218.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        258.0,
+        42.0,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        234.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        250.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        266.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        282.0,
+        55.31,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        82.0,
+        68.62,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        58.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        74.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        114.0,
+        68.62,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        90.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        106.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        146.0,
+        68.62,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        122.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        138.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        178.0,
+        68.62,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        154.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        170.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        210.0,
+        68.62,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        186.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        202.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        242.0,
+        68.62,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        218.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        234.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        274.0,
+        68.62,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        250.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        266.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        282.0,
+        81.93,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        66.0,
+        95.24000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        58.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        98.0,
+        95.24000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        74.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        90.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        130.0,
+        95.24000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        106.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        122.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        162.0,
+        95.24000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        138.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        154.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        194.0,
+        95.24000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        170.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        186.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        226.0,
+        95.24000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        202.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        218.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        258.0,
+        95.24000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        234.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        250.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        266.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        282.0,
+        108.55000000000001,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        82.0,
+        121.86,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        114.0,
+        121.86,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        146.0,
+        121.86,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        178.0,
+        121.86,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        210.0,
+        121.86,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        242.0,
+        121.86,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        274.0,
+        121.86,
+        2.6
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "each bead holds 2–3 stones",
+       "x": 160,
+       "y": 174,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "channel-setting",
+   "discipline": "setting",
+   "title": "Channel setting",
+   "level": 4,
+   "time": "2–5 h",
+   "summary": "A row of stones held girdle to girdle between two parallel metal walls. A groove cut into each wall grips the girdles, so no metal shows between stones. It is a classic for eternity bands.",
+   "tools": [
+    "Hart and bearing burs",
+    "Channel-setting punches or hammer handpiece",
+    "Flat graver",
+    "Microscope"
+   ],
+   "materials": [
+    "Channel walls ≥ 0.8 mm thick",
+    "Calibrated stones of identical size"
+   ],
+   "steps": [
+    {
+     "t": "Check the channel width",
+     "d": "The walls should be slightly narrower than the stones' girdle diameter so the girdles bite into both walls."
+    },
+    {
+     "t": "Cut the groove",
+     "d": "Using a hart or bearing bur, cut a continuous groove along each inner wall at the same height.",
+     "f": 0
+    },
+    {
+     "t": "Snap in the stones",
+     "d": "Spring the walls slightly apart or tilt each stone in so its girdle enters both grooves. Stones should touch girdle to girdle."
+    },
+    {
+     "t": "Close the walls",
+     "d": "Gently hammer or push the top of each wall inward along its length with a punch, a little at a time on alternating sides."
+    },
+    {
+     "t": "Clean the walls",
+     "d": "Bright-cut the top edges with a flat graver and polish carefully."
+    }
+   ],
+   "specs": [
+    [
+     "Walls",
+     "≥ 0.8 mm"
+    ],
+    [
+     "Stone sizes",
+     "Identical, calibrated"
+    ],
+    [
+     "Groove depth",
+     "≈ 0.2–0.3 mm"
+    ],
+    [
+     "Closing",
+     "Alternate sides"
+    ]
+   ],
+   "pitfalls": [
+    "Stones of slightly different sizes leave gaps or crack each other.",
+    "Hammering too hard chips girdles."
+   ],
+   "tips": [
+    "Princess and baguette cuts make continuous lines; rounds give a scalloped look."
+   ],
+   "safety": [
+    "Eye protection when burring and hammering."
+   ],
+   "eras": [
+    "art-deco",
+    "modern"
+   ],
+   "related": [
+    "pave-setting",
+    "prong-setting"
+   ],
+   "figs": [
+    {
+     "cap": "Channel setting: a groove cut along both walls grips the girdles of a row of stones, with no metal between them.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        60,
+        30,
+        100
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "r": [
+        250,
+        60,
+        30,
+        100
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "r": [
+        40,
+        150,
+        240,
+        10
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "p": "M70,92 L82,92 L82,100 L70,100 Z",
+       "f": "void"
+      },
+      {
+       "p": "M250,92 L238,92 L238,100 L250,100 Z",
+       "f": "void"
+      },
+      {
+       "p": "M75.0,96.0 L109.0,75.6 L211.0,75.6 L245.0,96.0 L160.0,147.0 Z",
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "p": "M75.0,96.0 L109.0,75.6 L211.0,75.6 L245.0,96.0 L160.0,147.0 Z",
+       "s": "mith",
+       "w": 1.2
+      },
+      {
+       "l": [
+        75.0,
+        96,
+        245.0,
+        96
+       ],
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "p": "M70,60 Q74,72 80,84",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M250,60 Q246,72 240,84",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "groove for girdle",
+       "x": 160,
+       "y": 120,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "walls hammered closed",
+       "x": 160,
+       "y": 48,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "stones touch girdle to girdle",
+       "x": 160,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tube-setting",
+   "discipline": "setting",
+   "title": "Tube setting",
+   "level": 2,
+   "time": "1–2 h",
+   "summary": "A tube setting is a round bezel made from heavy-walled tubing. A seat is cut inside the tube and the rim is rolled over the girdle. It is a quick, clean way to set small faceted stones and a natural step from bezel setting.",
+   "tools": [
+    "Setting burs",
+    "Bezel pusher or burnisher",
+    "Doming punch (for rolling the rim)",
+    "Flex shaft",
+    "Ring clamp"
+   ],
+   "materials": [
+    "Heavy-walled tubing (wall ≥ 0.5 mm)",
+    "Faceted round stone"
+   ],
+   "steps": [
+    {
+     "t": "Choose the tube",
+     "d": "The inner diameter should be about 85% of the stone's diameter, so the girdle sits on a seat cut into the wall."
+    },
+    {
+     "t": "Solder the tube",
+     "d": "Cut the tube to length, file square and solder to the piece."
+    },
+    {
+     "t": "Cut the seat",
+     "d": "Use a setting bur the size of the stone to cut a seat just below the rim, deep enough that the table sits below the top of the tube.",
+     "f": 0
+    },
+    {
+     "t": "Roll the rim over",
+     "d": "Set the stone, then press a doming punch or burnisher onto the rim in a circular motion to roll the metal evenly over the girdle."
+    },
+    {
+     "t": "Clean up",
+     "d": "File or graver the outer rim crisp and polish."
+    }
+   ],
+   "specs": [
+    [
+     "Tube ID",
+     "≈ 0.85 × stone Ø"
+    ],
+    [
+     "Wall",
+     "≥ 0.5 mm"
+    ],
+    [
+     "Rim above table",
+     "≈ 0.3–0.5 mm"
+    ]
+   ],
+   "pitfalls": [
+    "Thin tubes collapse instead of rolling over.",
+    "Seats cut too deep leave the stone sunk and dark."
+   ],
+   "tips": [
+    "Tube settings are great for earring studs and for adding stones to forged pieces."
+   ],
+   "safety": [
+    "Eye protection when burring."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "bezel-setting",
+    "prong-setting"
+   ],
+   "figs": [
+    {
+     "cap": "Tube setting: a seat is cut inside heavy tubing and the rim is rolled over the girdle all the way round.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,130 L100,80 L220,80 L220,130",
+       "s": "metal",
+       "w": 10,
+       "o": 0.85
+      },
+      {
+       "p": "M104,80 L216,80",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M108.0,92.0 L130.9,76.4 L189.1,76.4 L212.0,92.0 L160.0,136.7 Z",
+       "f": "mith",
+       "o": 0.2
+      },
+      {
+       "p": "M108.0,92.0 L130.9,76.4 L189.1,76.4 L212.0,92.0 L160.0,136.7 Z",
+       "s": "mith",
+       "w": 1.2
+      },
+      {
+       "l": [
+        108.0,
+        92,
+        212.0,
+        92
+       ],
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "p": "M96,78 Q100,70 110,72",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M224,78 Q220,70 210,72",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "seat cut with a setting bur",
+       "x": 160,
+       "y": 152,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "tube wall burnished over",
+       "x": 160,
+       "y": 40,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "ID ≈ 0.85 × stone Ø",
+       "x": 160,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

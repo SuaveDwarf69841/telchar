@@ -1,0 +1,1666 @@
+{
+ "techniques": [
+  {
+   "id": "filigree-basics",
+   "discipline": "filigree",
+   "title": "Filigree: frames and scrolls",
+   "level": 3,
+   "time": "4–20 h",
+   "summary": "Filigree builds open lace from fine twisted and flattened wire fitted inside a heavier frame and soldered with powdered solder. It flourished in Etruscan, Byzantine, Indian, Portuguese (Viana) and Mexican work and is still practised by masters worldwide.",
+   "tools": [
+    "Fine round-nose and flat tweezers",
+    "Rolling mill",
+    "Hand drill for twisting",
+    "Fine charcoal or mica soldering surface",
+    "Small torch tip",
+    "Solder powder sifter"
+   ],
+   "materials": [
+    "Fine silver frame wire 0.8–1.0 mm",
+    "Fine silver infill wire 0.3–0.4 mm",
+    "Filigree solder powder (mixed with flux)",
+    "Liquid flux / gum tragacanth"
+   ],
+   "steps": [
+    {
+     "t": "Make the frame",
+     "d": "Bend the outer frame from heavier wire and solder it closed with hard solder. Flatten it on a steel block so it lies dead flat."
+    },
+    {
+     "t": "Prepare the infill",
+     "d": "Anneal fine wire, twist two strands tightly in a hand drill, anneal again and roll lightly flat. The twist gives the classic beaded look.",
+     "f": 1
+    },
+    {
+     "t": "Form the elements",
+     "d": "Coil scrolls, S-shapes, Cs, hearts and teardrops with fine tweezers. Make each motif in batches so they are identical."
+    },
+    {
+     "t": "Pack the frame",
+     "d": "Fit the motifs tightly inside the frame so they press against each other and the frame. Tension holds them in place before soldering.",
+     "f": 0
+    },
+    {
+     "t": "Apply powdered solder",
+     "d": "Paint flux over the panel and sift a light dusting of filigree solder powder over it. The powder lodges at the contact points."
+    },
+    {
+     "t": "Flash solder",
+     "d": "Heat the whole panel evenly from below or with a broad flame until the solder flashes. Stop immediately; fine wire melts fast."
+    },
+    {
+     "t": "Dome or assemble",
+     "d": "Panels can be domed gently, joined into beads and earrings, or soldered onto a backing."
+    }
+   ],
+   "specs": [
+    [
+     "Frame wire",
+     "0.8–1.0 mm"
+    ],
+    [
+     "Infill wire",
+     "0.3–0.4 mm, twisted"
+    ],
+    [
+     "Metal",
+     "Fine silver / 22k"
+    ],
+    [
+     "Solder",
+     "Powdered, easy–medium"
+    ]
+   ],
+   "pitfalls": [
+    "Loose motifs fall out or leave gaps that solder cannot bridge.",
+    "Too much solder powder floods the lace and fills the openings.",
+    "Localised heat melts the fine wire instantly; heat broadly."
+   ],
+   "tips": [
+    "Fine silver is softer and does not firescale, which is why most filigree uses it.",
+    "Oaxaca and Portuguese filigree often use pre-made solder filings mixed with borax."
+   ],
+   "safety": [
+    "Ventilate flux fumes.",
+    "Fine wire scraps are sharp; keep the bench tidy."
+   ],
+   "eras": [
+    "etruscan",
+    "byzantine",
+    "mughal"
+   ],
+   "related": [
+    "twisted-wire",
+    "granulation",
+    "wire-drawing"
+   ],
+   "figs": [
+    {
+     "cap": "A filigree panel: a heavy frame of plain wire, filled with scrolls of twisted and flattened fine wire.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,14 C230,14 296,60 296,92 C296,130 230,168 160,168 C90,168 24,130 24,92 C24,60 90,14 160,14 Z",
+       "s": "metal",
+       "w": 4
+      },
+      {
+       "p": "M144.0,92.0 L143.3,97.3 L141.7,102.3 L139.4,107.0 L136.4,111.2 L132.9,114.9 L128.8,117.9 L124.4,120.2 L119.7,121.8 L114.9,122.7 L110.0,122.7 L105.2,122.0 L100.7,120.6 L96.5,118.5 L92.7,115.8 L89.4,112.6 L86.7,108.9 L84.7,104.9 L83.3,100.7 L82.6,96.3 L82.6,92.0 L83.2,87.8 L84.5,83.7 L86.4,80.0 L88.9,76.6 L91.8,73.8 L95.0,71.4 L98.6,69.6 L102.3,68.4 L106.2,67.8 L110.0,67.9 L113.7,68.5 L117.3,69.7 L120.5,71.4 L123.4,73.5 L125.9,76.1 L127.9,79.0 L129.5,82.1 L130.5,85.3 L130.9,88.7 L130.9,92.0 L130.3,95.2 L129.2,98.2 L127.7,101.0 L125.8,103.5 L123.6,105.6 L121.1,107.3 L118.4,108.5 L115.6,109.3 L112.8,109.7 L110.0,109.6 L107.3,109.0 L104.8,108.1 L102.5,106.8 L100.4,105.2 L98.7,103.3 L97.4,101.2 L96.4,98.9 L95.8,96.6 L95.6,94.3 L95.7,92.0 L96.2,89.8 L97.0,87.8 L98.1,86.0 L99.5,84.4 L101.1,83.1 L102.8,82.0 L104.6,81.3 L106.4,80.9 L108.2,80.8 L110.0,81.0 L111.7,81.4 L113.2,82.2 L114.6,83.1 L115.7,84.2 L116.6,85.4 L117.3,86.7 L117.8,88.0 L118.0,89.4 L118.0,90.7 L117.7,92.0 L117.3,93.2 L116.7,94.2 L116.0,95.1 L115.2,95.8 L114.3,96.3 L113.4,96.7 L112.5,96.8 L111.6,96.9",
+       "s": "rose",
+       "w": 1.6
+      },
+      {
+       "p": "M176.0,92.0 L176.7,97.3 L178.3,102.3 L180.6,107.0 L183.6,111.2 L187.1,114.9 L191.2,117.9 L195.6,120.2 L200.3,121.8 L205.1,122.7 L210.0,122.7 L214.8,122.0 L219.3,120.6 L223.5,118.5 L227.3,115.8 L230.6,112.6 L233.3,108.9 L235.3,104.9 L236.7,100.7 L237.4,96.3 L237.4,92.0 L236.8,87.8 L235.5,83.7 L233.6,80.0 L231.1,76.6 L228.2,73.8 L225.0,71.4 L221.4,69.6 L217.7,68.4 L213.8,67.8 L210.0,67.9 L206.3,68.5 L202.7,69.7 L199.5,71.4 L196.6,73.5 L194.1,76.1 L192.1,79.0 L190.5,82.1 L189.5,85.3 L189.1,88.7 L189.1,92.0 L189.7,95.2 L190.8,98.2 L192.3,101.0 L194.2,103.5 L196.4,105.6 L198.9,107.3 L201.6,108.5 L204.4,109.3 L207.2,109.7 L210.0,109.6 L212.7,109.0 L215.2,108.1 L217.5,106.8 L219.6,105.2 L221.3,103.3 L222.6,101.2 L223.6,98.9 L224.2,96.6 L224.4,94.3 L224.3,92.0 L223.8,89.8 L223.0,87.8 L221.9,86.0 L220.5,84.4 L218.9,83.1 L217.2,82.0 L215.4,81.3 L213.6,80.9 L211.8,80.8 L210.0,81.0 L208.3,81.4 L206.8,82.2 L205.4,83.1 L204.3,84.2 L203.4,85.4 L202.7,86.7 L202.2,88.0 L202.0,89.4 L202.0,90.7 L202.3,92.0 L202.7,93.2 L203.3,94.2 L204.0,95.1 L204.8,95.8 L205.7,96.3 L206.6,96.7 L207.5,96.8 L208.4,96.9",
+       "s": "rose",
+       "w": 1.6
+      },
+      {
+       "p": "M182.0,48.0 L181.5,51.4 L180.4,54.6 L178.9,57.6 L177.0,60.3 L174.6,62.6 L172.0,64.5 L169.2,66.0 L166.2,66.9 L163.1,67.4 L160.0,67.4 L157.0,66.9 L154.2,66.0 L151.5,64.6 L149.2,62.9 L147.2,60.8 L145.6,58.5 L144.3,56.0 L143.5,53.4 L143.1,50.7 L143.2,48.0 L143.7,45.4 L144.5,43.0 L145.7,40.7 L147.2,38.7 L149.0,37.0 L151.0,35.7 L153.2,34.6 L155.4,34.0 L157.7,33.7 L160.0,33.8 L162.2,34.2 L164.2,35.0 L166.1,36.0 L167.7,37.3 L169.1,38.9 L170.2,40.6 L171.0,42.4 L171.5,44.3 L171.7,46.1 L171.6,48.0 L171.2,49.8 L170.5,51.4 L169.7,52.9 L168.6,54.2 L167.3,55.3 L165.9,56.1 L164.4,56.7 L162.9,57.1 L161.5,57.2 L160.0,57.0 L158.6,56.6 L157.4,56.1 L156.3,55.3 L155.3,54.5 L154.5,53.5 L154.0,52.4 L153.6,51.3 L153.4,50.1 L153.4,49.0 L153.6,48.0 L153.9,47.0 L154.4,46.2 L155.0,45.4 L155.6,44.8 L156.4,44.4 L157.1,44.1 L157.9,43.9 L158.7,43.9 L159.4,44.0 L160.0,44.2 L160.6,44.5 L161.0,44.9",
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "p": "M138.0,136.0 L138.5,139.4 L139.6,142.6 L141.1,145.6 L143.0,148.3 L145.4,150.6 L148.0,152.5 L150.8,154.0 L153.8,154.9 L156.9,155.4 L160.0,155.4 L163.0,154.9 L165.8,154.0 L168.5,152.6 L170.8,150.9 L172.8,148.8 L174.4,146.5 L175.7,144.0 L176.5,141.4 L176.9,138.7 L176.8,136.0 L176.3,133.4 L175.5,131.0 L174.3,128.7 L172.8,126.7 L171.0,125.0 L169.0,123.7 L166.8,122.6 L164.6,122.0 L162.3,121.7 L160.0,121.8 L157.8,122.2 L155.8,123.0 L153.9,124.0 L152.3,125.3 L150.9,126.9 L149.8,128.6 L149.0,130.4 L148.5,132.3 L148.3,134.1 L148.4,136.0 L148.8,137.8 L149.5,139.4 L150.3,140.9 L151.4,142.2 L152.7,143.3 L154.1,144.1 L155.6,144.7 L157.1,145.1 L158.5,145.2 L160.0,145.0 L161.4,144.6 L162.6,144.1 L163.7,143.3 L164.7,142.5 L165.5,141.5 L166.0,140.4 L166.4,139.3 L166.6,138.1 L166.6,137.0 L166.4,136.0 L166.1,135.0 L165.6,134.2 L165.0,133.4 L164.4,132.8 L163.6,132.4 L162.9,132.1 L162.1,131.9 L161.3,131.9 L160.6,132.0 L160.0,132.2 L159.4,132.5 L159.0,132.9",
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "t": "frame wire 0.8–1.0 mm",
+       "x": 160,
+       "y": 178,
+       "c": "metal",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Infill wire: two fine wires twisted tight, then rolled flat into a beaded ribbon that catches light.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,50 Q25,40 30,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M20,50 Q25,60 30,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M30,50 Q35,40 40,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M30,50 Q35,60 40,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M40,50 Q45,40 50,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M40,50 Q45,60 50,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M50,50 Q55,40 60,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M50,50 Q55,60 60,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M60,50 Q65,40 70,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M60,50 Q65,60 70,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M70,50 Q75,40 80,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M70,50 Q75,60 80,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M80,50 Q85,40 90,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M80,50 Q85,60 90,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M90,50 Q95,40 100,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M90,50 Q95,60 100,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M100,50 Q105,40 110,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M100,50 Q105,60 110,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M110,50 Q115,40 120,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M110,50 Q115,60 120,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M120,50 Q125,40 130,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M120,50 Q125,60 130,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M130,50 Q135,40 140,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M130,50 Q135,60 140,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M140,50 Q145,40 150,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M140,50 Q145,60 150,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "p": "M150,50 Q155,40 160,50",
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "p": "M150,50 Q155,60 160,50",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "l": [
+        170,
+        50,
+        194,
+        50
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M188.6,52.6 L194,50 L188.6,47.4",
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M204,44 L212,56",
+       "s": "metal",
+       "w": 1.5
+      },
+      {
+       "p": "M214,44 L222,56",
+       "s": "metal",
+       "w": 1.5
+      },
+      {
+       "p": "M224,44 L232,56",
+       "s": "metal",
+       "w": 1.5
+      },
+      {
+       "p": "M234,44 L242,56",
+       "s": "metal",
+       "w": 1.5
+      },
+      {
+       "p": "M244,44 L252,56",
+       "s": "metal",
+       "w": 1.5
+      },
+      {
+       "p": "M254,44 L262,56",
+       "s": "metal",
+       "w": 1.5
+      },
+      {
+       "p": "M264,44 L272,56",
+       "s": "metal",
+       "w": 1.5
+      },
+      {
+       "p": "M274,44 L282,56",
+       "s": "metal",
+       "w": 1.5
+      },
+      {
+       "p": "M284,44 L292,56",
+       "s": "metal",
+       "w": 1.5
+      },
+      {
+       "p": "M294,44 L302,56",
+       "s": "metal",
+       "w": 1.5
+      },
+      {
+       "r": [
+        204,
+        44,
+        100,
+        12
+       ],
+       "s": "metal",
+       "w": 1
+      },
+      {
+       "t": "twist 2 × 0.3 mm fine Ag",
+       "x": 90,
+       "y": 80,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "roll flat",
+       "x": 254,
+       "y": 80,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        80,
+        130,
+        8
+       ],
+       "f": "metal"
+      },
+      {
+       "c": [
+        96,
+        130,
+        8
+       ],
+       "f": "rose",
+       "o": 0.8
+      },
+      {
+       "t": "twisted",
+       "x": 88,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M210,124 Q250,116 290,124 L290,136 Q250,144 210,136 Z",
+       "f": "metal"
+      },
+      {
+       "t": "flattened: ribbed ribbon",
+       "x": 250,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "granulation",
+   "discipline": "filigree",
+   "title": "Granulation",
+   "level": 5,
+   "time": "Many hours",
+   "summary": "Granulation decorates a surface with tiny metal spheres fused in place without visible solder. Etruscan goldsmiths perfected it in the 7th century BCE with granules as small as 0.14 mm. The secret is a copper salt that forms a tiny alloy where each granule touches the base.",
+   "tools": [
+    "Charcoal block",
+    "Sieves or graded screens",
+    "Fine brush",
+    "Torch with very soft flame or kiln",
+    "Magnification"
+   ],
+   "materials": [
+    "22k gold or fine silver",
+    "Copper carbonate or copper hydroxide",
+    "Organic glue (gum tragacanth or hide glue)",
+    "Flux"
+   ],
+   "steps": [
+    {
+     "t": "Make granules",
+     "d": "Cut equal snippets of wire, scatter them on a charcoal block (or in charcoal powder) and heat until each melts into a sphere. Sort by size with sieves.",
+     "f": 0
+    },
+    {
+     "t": "Prepare the bonding paste",
+     "d": "Mix copper carbonate or hydroxide with an organic glue and a drop of flux. On heating, the glue chars, reducing the copper salt to pure copper at each contact point."
+    },
+    {
+     "t": "Place the granules",
+     "d": "With a fine brush dipped in the paste, place each granule on the clean base metal. Let it dry completely."
+    },
+    {
+     "t": "Fuse by diffusion",
+     "d": "Heat the whole piece slowly and evenly. Just below the base metal's melting point, the copper forms a low-melting alloy with the gold or silver, and the granule fuses with a minute neck.",
+     "f": 1
+    },
+    {
+     "t": "Cool and inspect",
+     "d": "Cool slowly, then inspect under magnification. A good join shows a small fillet at the base with no solder flooding."
+    }
+   ],
+   "specs": [
+    [
+     "Granule Ø",
+     "0.2–1 mm (Etruscan ≈ 0.14 mm)"
+    ],
+    [
+     "Ag–Cu eutectic",
+     "779 °C"
+    ],
+    [
+     "Base metal",
+     "22k gold / fine silver"
+    ],
+    [
+     "Bond",
+     "Diffusion, no solder"
+    ]
+   ],
+   "heat": [
+    [
+     "Glue chars, Cu reduces",
+     600,
+     "muted"
+    ],
+    [
+     "Ag–Cu eutectic",
+     779,
+     "ember"
+    ],
+    [
+     "Fine silver melts",
+     962,
+     "rose"
+    ],
+    [
+     "22k gold fusing zone",
+     940,
+     "gold"
+    ]
+   ],
+   "pitfalls": [
+    "Too much heat melts granules into blobs.",
+    "Uneven granules look clumsy; sort carefully.",
+    "Dirty surfaces prevent fusion completely."
+   ],
+   "tips": [
+    "Practise in fine silver, then move to high-karat gold.",
+    "Fusing in a kiln at controlled temperature gives more even results than a torch."
+   ],
+   "safety": [
+    "Wear eye protection.",
+    "Copper salts are toxic if swallowed: keep away from food."
+   ],
+   "eras": [
+    "etruscan",
+    "ancient-egypt"
+   ],
+   "related": [
+    "filigree-basics",
+    "karat-alloying"
+   ],
+   "figs": [
+    {
+     "cap": "Making granules: equal snippets of wire melt into near-perfect spheres in dimples on a charcoal block.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        120,
+        280,
+        30
+       ],
+       "f": "faint",
+       "o": 0.8
+      },
+      {
+       "t": "charcoal block with dimples",
+       "x": 160,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M30,120 Q40,132 50,120",
+       "f": "void"
+      },
+      {
+       "r": [
+        37,
+        112,
+        6,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M60,120 Q70,132 80,120",
+       "f": "void"
+      },
+      {
+       "r": [
+        67,
+        112,
+        6,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M90,120 Q100,132 110,120",
+       "f": "void"
+      },
+      {
+       "r": [
+        97,
+        112,
+        6,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M120,120 Q130,132 140,120",
+       "f": "void"
+      },
+      {
+       "r": [
+        127,
+        112,
+        6,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M150,120 Q160,132 170,120",
+       "f": "void"
+      },
+      {
+       "c": [
+        160,
+        116,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M180,120 Q190,132 200,120",
+       "f": "void"
+      },
+      {
+       "c": [
+        190,
+        116,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M210,120 Q220,132 230,120",
+       "f": "void"
+      },
+      {
+       "c": [
+        220,
+        116,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M240,120 Q250,132 260,120",
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        116,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M270,120 Q280,132 290,120",
+       "f": "void"
+      },
+      {
+       "c": [
+        280,
+        116,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M284.1,56.5 L272.0,63.5 L268.0,56.5 L280.1,49.5 Z",
+       "f": "steel"
+      },
+      {
+       "p": "M273.0,65.2 Q247.4,86.9 218.0,90.0 Q235.4,66.1 267.0,54.8 Z",
+       "f": "flame",
+       "o": 0.3
+      },
+      {
+       "p": "M273.0,65.2 Q247.4,86.9 218.0,90.0 Q235.4,66.1 267.0,54.8 Z",
+       "s": "flame",
+       "w": 1
+      },
+      {
+       "p": "M271.8,63.0 Q259.5,71.8 248.2,72.6 Q254.5,63.2 268.2,57.0 Z",
+       "f": "blue",
+       "o": 0.85
+      },
+      {
+       "t": "cut wire snippets",
+       "x": 40,
+       "y": 100,
+       "c": "gold",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "melt → spheres",
+       "x": 210,
+       "y": 100,
+       "c": "gold",
+       "a": "s",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Granules are fused by a tiny local alloy formed from copper salt at the contact point, not by solder.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        110,
+        280,
+        30
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "c": [
+        50,
+        96,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M42,110 Q50,104 58,110 Z",
+       "f": "ember",
+       "o": 0.9
+      },
+      {
+       "c": [
+        90,
+        96,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M82,110 Q90,104 98,110 Z",
+       "f": "ember",
+       "o": 0.9
+      },
+      {
+       "c": [
+        130,
+        96,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M122,110 Q130,104 138,110 Z",
+       "f": "ember",
+       "o": 0.9
+      },
+      {
+       "c": [
+        170,
+        96,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M162,110 Q170,104 178,110 Z",
+       "f": "ember",
+       "o": 0.9
+      },
+      {
+       "c": [
+        210,
+        96,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M202,110 Q210,104 218,110 Z",
+       "f": "ember",
+       "o": 0.9
+      },
+      {
+       "c": [
+        250,
+        96,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M242,110 Q250,104 258,110 Z",
+       "f": "ember",
+       "o": 0.9
+      },
+      {
+       "t": "eutectic neck: Cu salt → Cu–Au/Ag alloy",
+       "x": 160,
+       "y": 160,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "no solder, only diffusion",
+       "x": 160,
+       "y": 174,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "Ag–Cu eutectic 779 °C",
+       "x": 160,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "twisted-wire",
+   "discipline": "filigree",
+   "title": "Twisted and patterned wire",
+   "level": 1,
+   "time": "20–40 min",
+   "summary": "Twisting two or more wires creates rope, herringbone and ladder patterns that are the raw material of filigree, chain borders and bezel trims. It is simple, fast and an easy first project in decorative wire.",
+   "tools": [
+    "Bench vice",
+    "Hand drill or cordless drill with hook",
+    "Rolling mill",
+    "Torch for annealing"
+   ],
+   "materials": [
+    "Two or more lengths of round wire 0.4–1.0 mm"
+   ],
+   "steps": [
+    {
+     "t": "Anneal and fold",
+     "d": "Anneal the wire, fold it in half and clamp both ends in a vice. Hook the loop into the drill."
+    },
+    {
+     "t": "Twist under tension",
+     "d": "Turn the drill steadily while pulling back to keep tension. Stop when the twist is tight and even."
+    },
+    {
+     "t": "Try variations",
+     "d": "Twist a twisted pair again in the opposite direction (reverse twist) for herringbone, or twist square wire for a sharp spiral.",
+     "f": 0
+    },
+    {
+     "t": "Flatten for ladder",
+     "d": "Anneal and roll a twisted pair through the mill for a flat ribbed ladder ribbon."
+    },
+    {
+     "t": "Use or store",
+     "d": "Anneal twisted wire before bending it into bezels, borders or scrolls."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "0.4–1.0 mm"
+    ],
+    [
+     "Anneal",
+     "Before and after"
+    ],
+    [
+     "Twist count",
+     "Tight & even"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven twist from inconsistent tension.",
+    "Over-twisting breaks wires near the vice."
+   ],
+   "tips": [
+    "Mix copper and silver strands for a bi-colour rope."
+   ],
+   "safety": [
+    "Wear eye protection: a snapped wire under tension whips back."
+   ],
+   "eras": [
+    "viking",
+    "celtic"
+   ],
+   "related": [
+    "filigree-basics",
+    "wire-drawing"
+   ],
+   "figs": [
+    {
+     "cap": "Twisted wire patterns: rope, reverse twist and flattened ladder, all from the same two wires.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "single twist (rope)",
+       "x": 14,
+       "y": 16,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "reverse twist (herringbone)",
+       "x": 14,
+       "y": 66,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "ladder: twisted pair flattened",
+       "x": 14,
+       "y": 116,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "p": "M14,30 Q19,22 24,30 Q29,38 34,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M24,30 Q29,22 34,30 Q39,38 44,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M34,30 Q39,22 44,30 Q49,38 54,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M44,30 Q49,22 54,30 Q59,38 64,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M54,30 Q59,22 64,30 Q69,38 74,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M64,30 Q69,22 74,30 Q79,38 84,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M74,30 Q79,22 84,30 Q89,38 94,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M84,30 Q89,22 94,30 Q99,38 104,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M94,30 Q99,22 104,30 Q109,38 114,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M104,30 Q109,22 114,30 Q119,38 124,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M114,30 Q119,22 124,30 Q129,38 134,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M124,30 Q129,22 134,30 Q139,38 144,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M134,30 Q139,22 144,30 Q149,38 154,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M144,30 Q149,22 154,30 Q159,38 164,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M154,30 Q159,22 164,30 Q169,38 174,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M164,30 Q169,22 174,30 Q179,38 184,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M174,30 Q179,22 184,30 Q189,38 194,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M184,30 Q189,22 194,30 Q199,38 204,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M194,30 Q199,22 204,30 Q209,38 214,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M204,30 Q209,22 214,30 Q219,38 224,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M214,30 Q219,22 224,30 Q229,38 234,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M224,30 Q229,22 234,30 Q239,38 244,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M234,30 Q239,22 244,30 Q249,38 254,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M244,30 Q249,22 254,30 Q259,38 264,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M254,30 Q259,22 264,30 Q269,38 274,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M264,30 Q269,22 274,30 Q279,38 284,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M274,30 Q279,22 284,30 Q289,38 294,30",
+       "s": "rose",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M284,30 Q289,22 294,30 Q299,38 304,30",
+       "s": "metal",
+       "w": 1.6,
+       "o": 0.9
+      },
+      {
+       "p": "M14,80 L22,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M14,86 L22,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M24,80 L32,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M24,86 L32,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M34,80 L42,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M34,86 L42,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M44,80 L52,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M44,86 L52,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M54,80 L62,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M54,86 L62,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M64,80 L72,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M64,86 L72,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M74,80 L82,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M74,86 L82,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M84,80 L92,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M84,86 L92,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M94,80 L102,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M94,86 L102,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M104,80 L112,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M104,86 L112,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M114,80 L122,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M114,86 L122,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M124,80 L132,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M124,86 L132,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M134,80 L142,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M134,86 L142,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M144,80 L152,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M144,86 L152,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M154,80 L162,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M154,86 L162,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M164,80 L172,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M164,86 L172,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M174,80 L182,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M174,86 L182,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M184,80 L192,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M184,86 L192,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M194,80 L202,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M194,86 L202,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M204,80 L212,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M204,86 L212,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M214,80 L222,86",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M214,86 L222,80",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M224,80 L232,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M224,86 L232,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M234,80 L242,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M234,86 L242,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M244,80 L252,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M244,86 L252,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M254,80 L262,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M254,86 L262,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M264,80 L272,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M264,86 L272,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M274,80 L282,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M274,86 L282,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "p": "M284,80 L292,74",
+       "s": "rose",
+       "w": 1.8
+      },
+      {
+       "p": "M284,86 L292,92",
+       "s": "metal",
+       "w": 1.8
+      },
+      {
+       "r": [
+        14,
+        124,
+        280,
+        14
+       ],
+       "s": "metal",
+       "w": 1.2
+      },
+      {
+       "l": [
+        16,
+        124,
+        22,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        26,
+        124,
+        32,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        36,
+        124,
+        42,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        46,
+        124,
+        52,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        56,
+        124,
+        62,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        66,
+        124,
+        72,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        76,
+        124,
+        82,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        86,
+        124,
+        92,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        96,
+        124,
+        102,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        106,
+        124,
+        112,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        116,
+        124,
+        122,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        126,
+        124,
+        132,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        136,
+        124,
+        142,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        146,
+        124,
+        152,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        156,
+        124,
+        162,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        166,
+        124,
+        172,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        176,
+        124,
+        182,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        186,
+        124,
+        192,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        196,
+        124,
+        202,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        206,
+        124,
+        212,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        216,
+        124,
+        222,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        226,
+        124,
+        232,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        236,
+        124,
+        242,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        246,
+        124,
+        252,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        256,
+        124,
+        262,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        266,
+        124,
+        272,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        276,
+        124,
+        282,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "l": [
+        286,
+        124,
+        292,
+        138
+       ],
+       "s": "metal",
+       "w": 1.4
+      },
+      {
+       "t": "hand drill + vice, keep tension",
+       "x": 160,
+       "y": 170,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

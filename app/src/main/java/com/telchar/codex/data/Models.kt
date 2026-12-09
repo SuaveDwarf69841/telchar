@@ -9,9 +9,26 @@ data class Discipline(
     val accent: Long,
 )
 
-data class Step(val title: String, val detail: String)
+data class Step(val title: String, val detail: String, val figure: Int = -1)
 
 data class Spec(val key: String, val value: String)
+
+/** A vector diagram defined in content JSON, drawn on a w × h canvas. */
+data class Figure(val caption: String, val w: Float, val h: Float, val items: List<FigItem>)
+
+sealed interface FigItem
+data class FigPath(
+    val d: String,
+    val stroke: String?,
+    val fill: String?,
+    val width: Float,
+    val dashed: Boolean,
+    val opacity: Float,
+) : FigItem
+data class FigText(val text: String, val x: Float, val y: Float, val color: String, val anchor: String, val size: Float) : FigItem
+
+/** A point on the heat scale for a technique, e.g. "Hard solder flows" at 760 °C. */
+data class HeatMark(val label: String, val tempC: Int, val color: String)
 
 data class Technique(
     val id: String,
@@ -29,6 +46,8 @@ data class Technique(
     val safety: List<String>,
     val eras: List<String>,
     val related: List<String>,
+    val figures: List<Figure> = emptyList(),
+    val heat: List<HeatMark> = emptyList(),
 )
 
 data class Era(

@@ -1,326 +1,2854 @@
 {
-  "techniques": [
+ "techniques": [
+  {
+   "id": "annealing",
+   "discipline": "silver",
+   "title": "Annealing sterling and fine silver",
+   "level": 1,
+   "time": "5 min per piece",
+   "summary": "Hammering, bending, rolling and drawing work-harden silver until it cracks. Annealing heats the metal so its crystal grains reform and it becomes soft again. Every forming technique in the codex depends on it.",
+   "tools": [
+    "Air/propane or oxy-propane torch",
+    "Soldering block or charcoal block",
+    "Annealing pan with pumice",
+    "Brass or steel tweezers",
+    "Quench bowl of water",
+    "Dim workspace or shade"
+   ],
+   "materials": [
+    "Sterling silver (925)",
+    "Fine silver (999)",
+    "Flux or firescale preventer (optional)"
+   ],
+   "steps": [
     {
-      "id": "annealing",
-      "discipline": "silver",
-      "title": "Annealing sterling and fine silver",
-      "level": 1,
-      "time": "5 min per piece",
-      "summary": "Hammering, bending, rolling and drawing work-harden silver until it cracks. Annealing heats the metal so its crystal grains reform and it becomes soft again. Every forming technique in the codex depends on it.",
-      "tools": ["Air/propane or oxy-propane torch", "Soldering block or charcoal block", "Annealing pan with pumice", "Brass or steel tweezers", "Quench bowl of water", "Dim workspace or shade"],
-      "materials": ["Sterling silver (925)", "Fine silver (999)", "Flux or firescale preventer (optional)"],
-      "steps": [
-        {"t": "Clean and degrease", "d": "Remove oil, marker and tape residue. Grease burns on and leaves dark marks that hide the colour you need to judge temperature."},
-        {"t": "Dim the light", "d": "Annealing temperature is judged by colour. In bright light you will overshoot. Shade the block or turn off overhead lights."},
-        {"t": "Optional firescale protection", "d": "For sterling that will be polished, coat with a firescale preventer (e.g. boric acid in alcohol, or a commercial product) and burn the alcohol off."},
-        {"t": "Heat evenly with a bushy flame", "d": "Use a soft, bushy flame and keep it moving over the whole piece. Thin edges heat first, so bias the flame toward the thickest area."},
-        {"t": "Watch for the colour", "d": "Sterling: heat until a dull cherry red just appears (about 600–650 °C) and hold it there for a few seconds. Fine silver can be taken to the same dull red; it does not form firescale."},
-        {"t": "Cool and quench", "d": "Sterling: let it lose its red colour (go to black heat, roughly 15–30 seconds) and then quench in water. Quenching too hot can crack sterling. Fine silver can be quenched at any point after the glow."},
-        {"t": "Pickle", "d": "Place in warm pickle to remove flux and surface oxide, then rinse. The metal is now soft and ready to form."}
-      ],
-      "specs": [
-        ["Sterling anneal", "600–650 °C (dull red)"],
-        ["Fine silver anneal", "≈ 600 °C"],
-        ["Sterling melting range", "802–893 °C"],
-        ["Fine silver melts", "961.8 °C"],
-        ["Quench sterling at", "Black heat, no visible glow"],
-        ["Re-anneal when", "Metal springs back or work stops moving it"]
-      ],
-      "pitfalls": [
-        "Overheating to a bright orange causes grain growth: the surface turns orange-peel textured and the metal becomes brittle.",
-        "Quenching sterling at red heat can cause stress cracks, especially in thick or work-hardened pieces.",
-        "Annealing in bright light leads to melted edges and fine wire.",
-        "Firescale (copper oxide below the surface) appears as purple-grey clouds after polishing on sterling heated repeatedly without protection."
-      ],
-      "tips": [
-        "A permanent marker line burns off at roughly annealing temperature, a useful indicator in daylight.",
-        "Coil long wire into a tight bundle before annealing so it heats evenly and the ends do not melt.",
-        "Bend the metal by hand afterwards: it should feel noticeably dead and soft. If it springs, anneal again.",
-        "Fine silver work-hardens more slowly than sterling and is often used for bezels and filigree for that reason."
-      ],
-      "safety": [
-        "Work on a fireproof surface with a clear area and no flammables.",
-        "Never quench into pickle directly; it spatters acid. Quench in water first.",
-        "Ventilate when burning off flux, firescale preventer or marker."
-      ],
-      "eras": ["bronze-age", "georgian", "arts-crafts"],
-      "related": ["silver-soldering", "pickling", "forging-silver"]
+     "t": "Clean and degrease",
+     "d": "Remove oil, marker and tape residue. Grease burns on and leaves dark marks that hide the colour you need to judge temperature."
     },
     {
-      "id": "pickling",
-      "discipline": "silver",
-      "title": "Pickling and cleaning after heat",
-      "level": 1,
-      "time": "3–10 min",
-      "summary": "Pickle is a warm, mild acid that dissolves flux glass and copper oxides after soldering or annealing. Clean metal solders better, finishes faster and shows you what you are doing.",
-      "tools": ["Small slow cooker or pickle pot", "Copper-free tweezers (brass, plastic or bamboo)", "Rinse bowl", "Baking soda for neutralising"],
-      "materials": ["Sodium bisulfate (pH down / Sparex type)", "or citric acid", "Distilled or tap water"],
-      "steps": [
-        {"t": "Mix the pickle", "d": "Dissolve sodium bisulfate at roughly 1 tablespoon per cup of warm water (around 60–70 g/L), or citric acid at a similar ratio. Always add the powder to the water."},
-        {"t": "Keep it warm, not boiling", "d": "Warm pickle (about 50–60 °C) works in minutes; cold pickle works too but can take much longer."},
-        {"t": "Quench first", "d": "Quench the hot piece in water, then place it in pickle. Putting red-hot metal straight in pickle spatters acid."},
-        {"t": "Use non-ferrous tongs", "d": "Steel tweezers or binding wire in the pickle cause copper to plate out onto your silver as a pink film."},
-        {"t": "Rinse and neutralise", "d": "Rinse in water, then dip in a baking soda solution if the piece has crevices or hollow forms that trap acid."}
-      ],
-      "specs": [
-        ["Pickle ratio", "≈ 60–70 g per litre"],
-        ["Working temp", "50–60 °C"],
-        ["Time", "1–10 min"],
-        ["Replace when", "Deep blue and slow to work"]
-      ],
-      "pitfalls": [
-        "Iron in the pickle (binding wire, steel tweezers) plates copper onto silver.",
-        "Hollow beads and lockets trap pickle, which later leaks out and corrodes. Drill a vent hole and neutralise.",
-        "Pearls, organic gems and many porous stones are damaged by pickle; set them after all heat work."
-      ],
-      "tips": [
-        "The pink copper film can be used deliberately: some smiths copper-plate silver this way before patinating.",
-        "Depletion gilding (the Mesoamerican mise-en-couleur) is just repeated heating and pickling to leach copper from the surface of a gold alloy."
-      ],
-      "safety": [
-        "Wear eye protection. Pickle is mild but still acidic.",
-        "Dispose of spent pickle by neutralising with baking soda and following local rules on copper-bearing waste."
-      ],
-      "eras": ["pre-columbian"],
-      "related": ["annealing", "silver-soldering", "depletion-gilding"]
+     "t": "Dim the light",
+     "d": "Annealing temperature is judged by colour. In bright light you will overshoot. Shade the block or turn off overhead lights."
     },
     {
-      "id": "piercing-saw",
-      "discipline": "silver",
-      "title": "Sawing and piercing",
-      "level": 1,
-      "time": "20–60 min",
-      "summary": "The jeweller's saw is the primary cutting tool of the bench. Piercing means cutting interior shapes by drilling a hole, threading the blade through and sawing out the window. Good sawing saves hours of filing.",
-      "tools": ["Jeweller's saw frame (adjustable)", "Saw blades (8/0 to 4)", "Bench pin with V-slot", "Pin vice or flex-shaft drill", "Centre punch", "Beeswax or saw lubricant", "Dividers and scribe"],
-      "materials": ["Sheet silver 0.5–1.5 mm", "Paper template and glue stick"],
-      "steps": [
-        {"t": "Pick the blade", "d": "Choose a blade where 2–3 teeth sit in the thickness of the metal. As a rule: 0.5 mm sheet uses 4/0, 0.8 mm uses 2/0, 1.0 mm uses 1/0, 1.3 mm uses 1, 1.6 mm uses 2."},
-        {"t": "Tension the blade", "d": "Teeth point down toward the handle and outward. Clamp the top, press the frame against the bench pin to shorten it slightly, clamp the bottom and release. The blade should ping with a high note."},
-        {"t": "Transfer the design", "d": "Glue a paper template on, or scribe lines. Centre punch each interior window and drill a hole slightly larger than the blade."},
-        {"t": "Thread and re-tension", "d": "Release one end of the blade, thread it through the drill hole, re-clamp and re-tension."},
-        {"t": "Saw upright and relaxed", "d": "Keep the frame vertical and use the full length of the blade with light, even strokes. Let the blade do the cutting; forward pressure snaps blades."},
-        {"t": "Turn corners on the spot", "d": "At a sharp corner, keep sawing up and down in place while slowly rotating the frame until the blade faces the new direction."},
-        {"t": "Cut on the waste side", "d": "Saw just outside the line so a light file pass brings you exactly to it."}
-      ],
-      "specs": [
-        ["Teeth in metal", "2–3"],
-        ["0.5 mm sheet", "4/0 blade"],
-        ["1.0 mm sheet", "1/0 blade"],
-        ["1.6 mm sheet", "2 blade"],
-        ["Drill for 2/0", "≈ 0.6–0.8 mm"],
-        ["Lubricant", "Beeswax / cut lube"]
-      ],
-      "pitfalls": [
-        "Twisting the frame or pushing sideways breaks blades and cuts at an angle.",
-        "Too fine a blade for thick sheet clogs and binds; too coarse a blade for thin sheet catches and snags.",
-        "Loose blades wander and leave a wavy cut."
-      ],
-      "tips": [
-        "Lubricate the blade every few minutes. It cuts faster and lasts far longer.",
-        "Sit so the bench pin is at roughly armpit height. Most sawing problems are posture problems.",
-        "Stack thin sheets with double-sided tape to cut several identical parts at once."
-      ],
-      "safety": ["Wear eye protection; snapped blades can fly.", "Keep fingers out of the line of the blade's path in the V-slot."],
-      "eras": ["art-nouveau", "arts-crafts"],
-      "related": ["ring-shank", "filing-finishing"]
+     "t": "Optional firescale protection",
+     "d": "For sterling that will be polished, coat with a firescale preventer (e.g. boric acid in alcohol, or a commercial product) and burn the alcohol off."
     },
     {
-      "id": "silver-soldering",
-      "discipline": "silver",
-      "title": "Soldering silver: hard, medium, easy",
-      "level": 2,
-      "time": "15–45 min",
-      "summary": "Silver solder is a silver alloy with a lower melting point than the metal it joins. It flows by capillary action into a tight, clean joint. Using a sequence of solders from hard to easy lets you add several joins to one piece without undoing earlier ones.",
-      "tools": ["Torch (air/propane or oxy-propane)", "Soldering block / honeycomb / charcoal", "Third hand with fibre-grip tweezers", "Solder pick (titanium)", "Flux brush", "Snips or saw for solder", "Binding wire (iron, remove before pickling)"],
-      "materials": ["Hard solder (≈ 75% Ag)", "Medium solder (≈ 70% Ag)", "Easy solder (≈ 65% Ag)", "Paste or liquid flux (borax-based)"],
-      "steps": [
-        {"t": "Make a perfect fit", "d": "Solder will not fill gaps. Hold the joint to the light: you should see no light through it. File or saw through the seam until it closes flush."},
-        {"t": "Clean the joint", "d": "Sand or pickle away oxides and grease. Do not touch the joint with oily fingers after cleaning."},
-        {"t": "Flux the joint and solder", "d": "Apply flux to the joint and a short way around it. Cut small paillons (snippets of solder, about 1 × 1 mm) and flux them too."},
-        {"t": "Place solder", "d": "Place paillons straddling the seam, or pick-solder: melt a ball of solder onto your pick and touch it to the joint once the metal is hot."},
-        {"t": "Heat the whole piece, not the solder", "d": "Dry the flux gently so it does not bubble the solder off. Then heat the entire piece. Larger parts need more heat; solder flows toward the hottest point."},
-        {"t": "Watch it flow", "d": "At flow temperature the solder flashes bright and runs along the seam. Remove the flame immediately, or draw the solder along the line with the flame."},
-        {"t": "Quench, pickle, inspect", "d": "Quench, pickle, rinse and check the seam from both sides. A good joint is invisible, with a fine line of solder all the way through."},
-        {"t": "Step down for later joins", "d": "Use hard solder for the first joins (e.g. ring shank), medium for the next (e.g. bezel to back plate) and easy for the last (e.g. jump ring or bail)."}
-      ],
-      "specs": [
-        ["Hard solder flow", "≈ 745–780 °C"],
-        ["Medium solder flow", "≈ 720–750 °C"],
-        ["Easy solder flow", "≈ 700–725 °C"],
-        ["Extra-easy flow", "≈ 670–700 °C"],
-        ["Sterling solidus", "≈ 802 °C"],
-        ["Ideal joint gap", "≈ 0.025–0.05 mm"]
-      ],
-      "pitfalls": [
-        "Heating the solder instead of the piece: the solder balls up and sits on the surface.",
-        "Dirty or poorly fitted joints: solder refuses to flow or leaves pits.",
-        "Too much solder: lumps that need hours of filing and leave a visible line.",
-        "Overheating sterling near its melting range causes surface melt and firescale."
-      ],
-      "tips": [
-        "Use far less solder than you think: one or two small paillons for a ring shank.",
-        "Lay solder on the inside of a ring so cleanup stays off the visible face.",
-        "Easy solder is more yellow and tarnishes faster; save it for small final joins.",
-        "Heat sinks such as wet paper towel or a pair of locking tweezers protect earlier joins."
-      ],
-      "safety": [
-        "Use only cadmium-free solder. Old solders containing cadmium release toxic fumes.",
-        "Ventilate flux fumes, especially with fluoride-containing fluxes.",
-        "Remove iron binding wire before pickling."
-      ],
-      "eras": ["etruscan", "georgian", "arts-crafts"],
-      "related": ["annealing", "pickling", "ring-shank", "bezel-setting"]
+     "t": "Heat evenly with a bushy flame",
+     "d": "Use a soft, bushy flame and keep it moving over the whole piece. Thin edges heat first, so bias the flame toward the thickest area."
     },
     {
-      "id": "ring-shank",
-      "discipline": "silver",
-      "title": "Making a band ring to size",
-      "level": 1,
-      "time": "1–2 h",
-      "summary": "A plain band is the first real piece most smiths make, and it practises measuring, sawing, forming, soldering and finishing. The key skill is calculating the blank length from the inner diameter and metal thickness.",
-      "tools": ["Ring mandrel (steel, stepped)", "Rawhide or nylon mallet", "Half-round ring bending pliers", "Saw frame and 2/0 blades", "Needle and hand files", "Torch, block, flux, hard solder", "Ring sizer set"],
-      "materials": ["Sterling strip, e.g. 4 × 1.5 mm", "Hard silver solder"],
-      "steps": [
-        {"t": "Measure the finger", "d": "Use a ring sizer that matches the band width; wide bands need a half size larger. Convert the size to the inner diameter (ID) using the ring size table."},
-        {"t": "Calculate the blank", "d": "Blank length = (ID + metal thickness) × π. For a US 7 (ID 17.3 mm) in 1.5 mm stock: (17.3 + 1.5) × 3.1416 ≈ 59.1 mm. Add about 0.5 mm for the saw cut and filing."},
-        {"t": "Cut and square the ends", "d": "Saw to length and file both ends perfectly square to the long edges."},
-        {"t": "Anneal and form", "d": "Anneal, then bend into a U with ring pliers and bring the ends together so they meet with spring tension pressing them closed."},
-        {"t": "Fit the joint", "d": "Push the ends slightly past each other and back so they snap flush. Saw through the joint once if it shows light."},
-        {"t": "Solder with hard solder", "d": "Flux, place a paillon on the inside of the seam, heat the whole ring evenly and draw the solder through."},
-        {"t": "True round on the mandrel", "d": "After pickling, tap the ring round on the mandrel with a rawhide mallet. Flip the ring often because the mandrel is tapered."},
-        {"t": "Size and finish", "d": "Check size on the mandrel. Stretch slightly by hammering on the mandrel if small. File the seam flush, then sand and polish."}
-      ],
-      "specs": [
-        ["Blank length", "(ID + thickness) × π"],
-        ["US 7 ID", "17.3 mm"],
-        ["UK O ID", "≈ 17.6 mm"],
-        ["Typical band", "2–6 mm × 1.2–2 mm"],
-        ["Wide band (>6 mm)", "Size up ½"],
-        ["Comfort fit", "Dome the inside 0.3–0.5 mm"]
-      ],
-      "pitfalls": [
-        "Using the outer diameter or forgetting the thickness makes the ring too small.",
-        "Not flipping on the tapered mandrel leaves the ring conical.",
-        "A gap in the seam fills with solder and shows as a pale line or a pit."
-      ],
-      "tips": [
-        "Stamp your maker's mark and metal grade (e.g. 925) before soldering, while the strip is flat.",
-        "Leave the ring slightly small and stretch it to size; it is much easier than shrinking.",
-        "Use the Forge tab's ring designer to calculate blank length and metal weight for any size and profile."
-      ],
-      "safety": ["Keep fingers clear of the mandrel when hammering.", "See soldering safety."],
-      "eras": ["roman", "victorian"],
-      "related": ["silver-soldering", "annealing", "piercing-saw", "bezel-setting"]
+     "t": "Watch for the colour",
+     "d": "Sterling: heat until a dull cherry red just appears (about 600–650 °C) and hold it there for a few seconds. Fine silver can be taken to the same dull red; it does not form firescale."
     },
     {
-      "id": "forging-silver",
-      "discipline": "silver",
-      "title": "Forging wire and bar",
-      "level": 2,
-      "time": "30–90 min",
-      "summary": "Forging moves metal with a hammer to thin, spread, taper and thicken it. Unlike bending, forging changes the cross-section, so a round wire can become a flared, tapered or twisted form with real weight and life.",
-      "tools": ["Polished steel bench block or anvil", "Forging (cross-peen) hammer", "Planishing hammer", "Rawhide mallet", "Torch for annealing", "Files and emery"],
-      "materials": ["Sterling round wire 2–4 mm", "or square bar"],
-      "steps": [
-        {"t": "Polish your tools", "d": "Every mark on the hammer and block transfers to the work. Polish faces to a mirror before forging pieces that will be bright finished."},
-        {"t": "Spread with the peen", "d": "Strike with the cross-peen perpendicular to the direction you want the metal to spread. The peen pushes metal sideways from the line of the blow."},
-        {"t": "Taper with angled blows", "d": "To draw a taper, hold the wire at a slight angle on the block and rotate it 90° between blows, working square, then octagon, then round."},
-        {"t": "Anneal often", "d": "Forging work-hardens quickly. Anneal as soon as the metal stops moving or starts to feel springy, roughly every few minutes of hammering."},
-        {"t": "Watch the edges", "d": "Small cracks at edges mean the metal is too hard. Anneal immediately and file the crack out before continuing."},
-        {"t": "Planish smooth", "d": "Finish with light, overlapping blows of a polished planishing hammer to remove peen marks and refine the surface."}
-      ],
-      "specs": [
-        ["Anneal every", "Few minutes of forging"],
-        ["Block finish", "Mirror polished"],
-        ["Hammer weight", "100–450 g for jewellery"],
-        ["Taper sequence", "Square → octagon → round"]
-      ],
-      "pitfalls": [
-        "Hammering hard metal: edge cracks and splits.",
-        "Hitting with the edge of the hammer face leaves crescent marks that are hard to remove.",
-        "Forging thin sections on an unpolished block textures them permanently."
-      ],
-      "tips": [
-        "Forged and hammer-textured cuffs, hooks and torcs are an excellent way to practise hammer control.",
-        "Wrapping masking tape on a hammer face lets you test a blow without marring precious metal."
-      ],
-      "safety": ["Wear eye protection.", "Use hearing protection for long sessions on steel."],
-      "eras": ["celtic", "viking", "bronze-age"],
-      "related": ["annealing", "raising", "wire-drawing"]
+     "t": "Cool and quench",
+     "d": "Sterling: let it lose its red colour (go to black heat, roughly 15–30 seconds) and then quench in water. Quenching too hot can crack sterling. Fine silver can be quenched at any point after the glow."
     },
     {
-      "id": "wire-drawing",
-      "discipline": "silver",
-      "title": "Drawing and making your own wire",
-      "level": 2,
-      "time": "30–90 min",
-      "summary": "Drawing pulls wire through a series of shrinking holes in a draw plate, reducing its diameter and changing its shape. It lets you make any gauge from scrap, harden wire for ear wires, and produce shaped profiles like half-round and square.",
-      "tools": ["Draw plate (round, square, half-round)", "Draw tongs", "Bench vice or draw bench", "Torch for annealing", "File or rolling mill for tapering the tip"],
-      "materials": ["Sterling or fine silver wire / ingot", "Beeswax or draw lube"],
-      "steps": [
-        {"t": "Taper the tip", "d": "File or forge the first 15–20 mm of wire into a gradual point so it passes through the hole and can be gripped from the other side."},
-        {"t": "Lubricate", "d": "Run the wire through beeswax or apply lubricant. Dry drawing tears the surface."},
-        {"t": "Enter from the back", "d": "Draw plates are tapered: wire enters from the back (the side with the larger countersink) and exits from the stamped number side."},
-        {"t": "Pull straight and steady", "d": "Grip with draw tongs and pull in one smooth motion, in line with the hole. Do not let the wire bend sharply at the plate."},
-        {"t": "Step through holes", "d": "Pull through each successive smaller hole. Anneal after every 3–4 holes, or whenever the wire becomes springy."},
-        {"t": "Finish hard or soft", "d": "Stop annealing on the last few passes if you want springy, work-hardened wire for ear wires, clasps or prongs."}
-      ],
-      "specs": [
-        ["Anneal every", "3–4 holes"],
-        ["Enter from", "Back of plate"],
-        ["Reduction per pass", "≈ 0.05–0.1 mm"],
-        ["Hard ear wires", "Draw last 3 holes without anneal"]
-      ],
-      "pitfalls": [
-        "Skipping holes snaps the wire or scores it.",
-        "Pulling at an angle wears the hole oval and produces bent wire.",
-        "Drawing too long without annealing causes the wire to break at the plate."
-      ],
-      "tips": [
-        "Ingots cast from scrap can be rolled square in a rolling mill and then drawn round: the classic way to recycle bench scrap.",
-        "Draw fine silver to 0.3–0.4 mm for filigree and twist two strands for a rope effect."
-      ],
-      "safety": ["Secure the plate firmly; a slipping plate can strike your hands.", "Keep the wire path clear of people behind you."],
-      "eras": ["viking", "etruscan", "byzantine"],
-      "related": ["annealing", "forging-silver", "filigree-basics", "loop-in-loop"]
-    },
-    {
-      "id": "raising",
-      "discipline": "silver",
-      "title": "Raising a vessel",
-      "level": 4,
-      "time": "10–40 h",
-      "summary": "Raising turns a flat disc into a seamless bowl, beaker or cup by hammering it in concentric courses over a steel stake. The metal is compressed and moved upward, row by row, with an anneal between every course. It is the defining skill of the traditional silversmith.",
-      "tools": ["Raising hammers (cross-peen)", "Raising stakes (T-stake, side stakes)", "Sinking block (hardwood with dish)", "Planishing hammers and polished stakes", "Large torch / annealing hearth", "Dividers and height gauge"],
-      "materials": ["Sterling or Britannia silver disc 0.9–1.2 mm", "or copper for practice"],
-      "steps": [
-        {"t": "Size the disc", "d": "A rough guide: disc diameter ≈ height of vessel + widest diameter of the finished form. Practise in copper first."},
-        {"t": "Mark the courses", "d": "Scribe concentric circles about 6–10 mm apart. These guide each course of blows."},
-        {"t": "Sink the base", "d": "Use a sinking block and doming hammer to sink a shallow dish, working in rings from the edge toward the centre."},
-        {"t": "Raise course by course", "d": "Hold the disc at an angle on the stake, with the metal touching the stake just below where you strike. Strike just above the contact point so the metal is pushed down onto the stake. Rotate after every blow and work upward to the rim."},
-        {"t": "Anneal after each course", "d": "One full round of blows is one course. Anneal, pickle and dry before the next."},
-        {"t": "Caulk the rim", "d": "Every few courses, hammer the rim edge-on to thicken it and prevent cracks."},
-        {"t": "Planish", "d": "When the form is reached, planish over a polished stake that matches the curve, with light overlapping blows, to harden and refine the surface."}
-      ],
-      "specs": [
-        ["Disc Ø (rough)", "Height + max Ø"],
-        ["Course spacing", "6–10 mm"],
-        ["Anneal", "Every course"],
-        ["Practice metal", "Copper 1.0 mm"],
-        ["Britannia silver", "95.84% Ag"]
-      ],
-      "pitfalls": [
-        "Pleats or folds form if you try to move too much metal per course.",
-        "Hitting where the metal already touches the stake thins it instead of compressing it.",
-        "Skipping caulking allows rim cracks that run down the body."
-      ],
-      "tips": [
-        "Britannia silver is softer than sterling and favoured by many raisers.",
-        "Mark your hammer blows with consistent rhythm; raising is about steady repetition."
-      ],
-      "safety": ["Use hearing protection.", "Support heavy stakes in a stable stake holder."],
-      "eras": ["georgian", "arts-crafts"],
-      "related": ["annealing", "forging-silver", "repousse"]
+     "t": "Pickle",
+     "d": "Place in warm pickle to remove flux and surface oxide, then rinse. The metal is now soft and ready to form."
     }
-  ]
+   ],
+   "specs": [
+    [
+     "Sterling anneal",
+     "600–650 °C (dull red)"
+    ],
+    [
+     "Fine silver anneal",
+     "≈ 600 °C"
+    ],
+    [
+     "Sterling melting range",
+     "802–893 °C"
+    ],
+    [
+     "Fine silver melts",
+     "961.8 °C"
+    ],
+    [
+     "Quench sterling at",
+     "Black heat, no visible glow"
+    ],
+    [
+     "Re-anneal when",
+     "Metal springs back or work stops moving it"
+    ]
+   ],
+   "pitfalls": [
+    "Overheating to a bright orange causes grain growth: the surface turns orange-peel textured and the metal becomes brittle.",
+    "Quenching sterling at red heat can cause stress cracks, especially in thick or work-hardened pieces.",
+    "Annealing in bright light leads to melted edges and fine wire.",
+    "Firescale (copper oxide below the surface) appears as purple-grey clouds after polishing on sterling heated repeatedly without protection."
+   ],
+   "tips": [
+    "A permanent marker line burns off at roughly annealing temperature, a useful indicator in daylight.",
+    "Coil long wire into a tight bundle before annealing so it heats evenly and the ends do not melt.",
+    "Bend the metal by hand afterwards: it should feel noticeably dead and soft. If it springs, anneal again.",
+    "Fine silver work-hardens more slowly than sterling and is often used for bezels and filigree for that reason."
+   ],
+   "safety": [
+    "Work on a fireproof surface with a clear area and no flammables.",
+    "Never quench into pickle directly; it spatters acid. Quench in water first.",
+    "Ventilate when burning off flux, firescale preventer or marker."
+   ],
+   "eras": [
+    "bronze-age",
+    "georgian",
+    "arts-crafts"
+   ],
+   "related": [
+    "silver-soldering",
+    "pickling",
+    "forging-silver"
+   ],
+   "figs": [
+    {
+     "cap": "Annealing lets the crushed grain structure recrystallise into new, even grains.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        14,
+        28,
+        136,
+        104
+       ],
+       "s": "line"
+      },
+      {
+       "r": [
+        170,
+        28,
+        136,
+        104
+       ],
+       "s": "line"
+      },
+      {
+       "p": "M14.0,32.0 L38.9,33.5 L38.9,40.0 L14.0,41.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M38.9,32.0 L66.0,33.5 L66.0,40.0 L38.9,41.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M66.0,32.0 L96.5,33.5 L96.5,40.0 L66.0,41.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M96.5,32.0 L127.3,33.5 L127.3,40.0 L96.5,41.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M127.3,32.0 L150.0,33.5 L150.0,40.0 L127.3,41.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M14.0,40.0 L47.5,41.5 L47.5,48.0 L14.0,49.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M47.5,40.0 L73.1,41.5 L73.1,48.0 L47.5,49.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M73.1,40.0 L98.4,41.5 L98.4,48.0 L73.1,49.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M98.4,40.0 L134.3,41.5 L134.3,48.0 L98.4,49.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M134.3,40.0 L150.0,41.5 L150.0,48.0 L134.3,49.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M14.0,48.0 L25.9,49.5 L25.9,56.0 L14.0,57.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M25.9,48.0 L56.9,49.5 L56.9,56.0 L25.9,57.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M56.9,48.0 L81.0,49.5 L81.0,56.0 L56.9,57.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M81.0,48.0 L111.9,49.5 L111.9,56.0 L81.0,57.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M111.9,48.0 L146.0,49.5 L146.0,56.0 L111.9,57.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M146.0,48.0 L150.0,49.5 L150.0,56.0 L146.0,57.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M14.0,56.0 L30.6,57.5 L30.6,64.0 L14.0,65.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M30.6,56.0 L53.5,57.5 L53.5,64.0 L30.6,65.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M53.5,56.0 L86.1,57.5 L86.1,64.0 L53.5,65.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M86.1,56.0 L116.4,57.5 L116.4,64.0 L86.1,65.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M116.4,56.0 L142.6,57.5 L142.6,64.0 L116.4,65.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M142.6,56.0 L150.0,57.5 L150.0,64.0 L142.6,65.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M14.0,64.0 L25.3,65.5 L25.3,72.0 L14.0,73.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M25.3,64.0 L57.4,65.5 L57.4,72.0 L25.3,73.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M57.4,64.0 L91.7,65.5 L91.7,72.0 L57.4,73.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M91.7,64.0 L123.7,65.5 L123.7,72.0 L91.7,73.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M123.7,64.0 L150.0,65.5 L150.0,72.0 L123.7,73.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M14.0,72.0 L39.3,73.5 L39.3,80.0 L14.0,81.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M39.3,72.0 L67.5,73.5 L67.5,80.0 L39.3,81.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M67.5,72.0 L102.6,73.5 L102.6,80.0 L67.5,81.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M102.6,72.0 L136.9,73.5 L136.9,80.0 L102.6,81.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M136.9,72.0 L150.0,73.5 L150.0,80.0 L136.9,81.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M14.0,80.0 L36.3,81.5 L36.3,88.0 L14.0,89.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M36.3,80.0 L71.8,81.5 L71.8,88.0 L36.3,89.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M71.8,80.0 L99.9,81.5 L99.9,88.0 L71.8,89.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M99.9,80.0 L130.7,81.5 L130.7,88.0 L99.9,89.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M130.7,80.0 L150.0,81.5 L150.0,88.0 L130.7,89.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M14.0,88.0 L31.3,89.5 L31.3,96.0 L14.0,97.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M31.3,88.0 L58.2,89.5 L58.2,96.0 L31.3,97.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M58.2,88.0 L88.4,89.5 L88.4,96.0 L58.2,97.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M88.4,88.0 L118.5,89.5 L118.5,96.0 L88.4,97.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M118.5,88.0 L150.0,89.5 L150.0,96.0 L118.5,97.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M14.0,96.0 L35.4,97.5 L35.4,104.0 L14.0,105.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M35.4,96.0 L69.4,97.5 L69.4,104.0 L35.4,105.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M69.4,96.0 L105.2,97.5 L105.2,104.0 L69.4,105.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M105.2,96.0 L136.6,97.5 L136.6,104.0 L105.2,105.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M136.6,96.0 L150.0,97.5 L150.0,104.0 L136.6,105.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M14.0,104.0 L32.3,105.5 L32.3,112.0 L14.0,113.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M32.3,104.0 L67.0,105.5 L67.0,112.0 L32.3,113.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M67.0,104.0 L96.9,105.5 L96.9,112.0 L67.0,113.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M96.9,104.0 L128.9,105.5 L128.9,112.0 L96.9,113.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M128.9,104.0 L150.0,105.5 L150.0,112.0 L128.9,113.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M14.0,112.0 L27.4,113.5 L27.4,120.0 L14.0,121.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M27.4,112.0 L53.4,113.5 L53.4,120.0 L27.4,121.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M53.4,112.0 L76.3,113.5 L76.3,120.0 L53.4,121.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M76.3,112.0 L110.2,113.5 L110.2,120.0 L76.3,121.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M110.2,112.0 L146.1,113.5 L146.1,120.0 L110.2,121.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M146.1,112.0 L150.0,113.5 L150.0,120.0 L146.1,121.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M14.0,120.0 L25.7,121.5 L25.7,128.0 L14.0,129.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M25.7,120.0 L49.8,121.5 L49.8,128.0 L25.7,129.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M49.8,120.0 L76.0,121.5 L76.0,128.0 L49.8,129.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M76.0,120.0 L108.7,121.5 L108.7,128.0 L76.0,129.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M108.7,120.0 L142.9,121.5 L142.9,128.0 L108.7,129.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M142.9,120.0 L150.0,121.5 L150.0,128.0 L142.9,129.0 Z",
+       "s": "metal",
+       "w": 0.8,
+       "o": 0.7
+      },
+      {
+       "p": "M185.5,41.5 L176.0,47.0 L170.0,41.5 L170.0,30.5 L176.0,28.0 L185.5,30.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M204.8,41.5 L195.2,47.0 L185.7,41.5 L185.7,30.5 L195.2,28.0 L204.8,30.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M224.0,41.5 L214.5,47.0 L205.0,41.5 L205.0,30.5 L214.5,28.0 L224.0,30.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M243.3,41.5 L233.8,47.0 L224.2,41.5 L224.2,30.5 L233.8,28.0 L243.3,30.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M262.5,41.5 L253.0,47.0 L243.5,41.5 L243.5,30.5 L253.0,28.0 L262.5,30.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M281.8,41.5 L272.2,47.0 L262.7,41.5 L262.7,30.5 L272.2,28.0 L281.8,30.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M301.0,41.5 L291.5,47.0 L282.0,41.5 L282.0,30.5 L291.5,28.0 L301.0,30.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M306.0,41.5 L306.0,47.0 L301.2,41.5 L301.2,30.5 L306.0,28.0 L306.0,30.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M195.1,58.0 L185.6,63.5 L176.0,58.0 L176.0,47.0 L185.6,41.5 L195.1,47.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M214.3,58.0 L204.8,63.5 L195.3,58.0 L195.3,47.0 L204.8,41.5 L214.3,47.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M233.6,58.0 L224.1,63.5 L214.5,58.0 L214.5,47.0 L224.1,41.5 L233.6,47.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M252.8,58.0 L243.3,63.5 L233.8,58.0 L233.8,47.0 L243.3,41.5 L252.8,47.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M272.1,58.0 L262.6,63.5 L253.0,58.0 L253.0,47.0 L262.6,41.5 L272.1,47.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M291.3,58.0 L281.8,63.5 L272.3,58.0 L272.3,47.0 L281.8,41.5 L291.3,47.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M306.0,58.0 L301.1,63.5 L291.5,58.0 L291.5,47.0 L301.1,41.5 L306.0,47.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M306.0,58.0 L306.0,63.5 L306.0,58.0 L306.0,47.0 L306.0,41.5 L306.0,47.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M185.5,74.5 L176.0,80.0 L170.0,74.5 L170.0,63.5 L176.0,58.0 L185.5,63.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M204.8,74.5 L195.2,80.0 L185.7,74.5 L185.7,63.5 L195.2,58.0 L204.8,63.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M224.0,74.5 L214.5,80.0 L205.0,74.5 L205.0,63.5 L214.5,58.0 L224.0,63.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M243.3,74.5 L233.8,80.0 L224.2,74.5 L224.2,63.5 L233.8,58.0 L243.3,63.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M262.5,74.5 L253.0,80.0 L243.5,74.5 L243.5,63.5 L253.0,58.0 L262.5,63.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M281.8,74.5 L272.2,80.0 L262.7,74.5 L262.7,63.5 L272.2,58.0 L281.8,63.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M301.0,74.5 L291.5,80.0 L282.0,74.5 L282.0,63.5 L291.5,58.0 L301.0,63.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M306.0,74.5 L306.0,80.0 L301.2,74.5 L301.2,63.5 L306.0,58.0 L306.0,63.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M195.1,91.0 L185.6,96.5 L176.0,91.0 L176.0,80.0 L185.6,74.5 L195.1,80.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M214.3,91.0 L204.8,96.5 L195.3,91.0 L195.3,80.0 L204.8,74.5 L214.3,80.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M233.6,91.0 L224.1,96.5 L214.5,91.0 L214.5,80.0 L224.1,74.5 L233.6,80.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M252.8,91.0 L243.3,96.5 L233.8,91.0 L233.8,80.0 L243.3,74.5 L252.8,80.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M272.1,91.0 L262.6,96.5 L253.0,91.0 L253.0,80.0 L262.6,74.5 L272.1,80.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M291.3,91.0 L281.8,96.5 L272.3,91.0 L272.3,80.0 L281.8,74.5 L291.3,80.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M306.0,91.0 L301.1,96.5 L291.5,91.0 L291.5,80.0 L301.1,74.5 L306.0,80.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M306.0,91.0 L306.0,96.5 L306.0,91.0 L306.0,80.0 L306.0,74.5 L306.0,80.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M185.5,107.5 L176.0,113.0 L170.0,107.5 L170.0,96.5 L176.0,91.0 L185.5,96.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M204.8,107.5 L195.2,113.0 L185.7,107.5 L185.7,96.5 L195.2,91.0 L204.8,96.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M224.0,107.5 L214.5,113.0 L205.0,107.5 L205.0,96.5 L214.5,91.0 L224.0,96.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M243.3,107.5 L233.8,113.0 L224.2,107.5 L224.2,96.5 L233.8,91.0 L243.3,96.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M262.5,107.5 L253.0,113.0 L243.5,107.5 L243.5,96.5 L253.0,91.0 L262.5,96.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M281.8,107.5 L272.2,113.0 L262.7,107.5 L262.7,96.5 L272.2,91.0 L281.8,96.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M301.0,107.5 L291.5,113.0 L282.0,107.5 L282.0,96.5 L291.5,91.0 L301.0,96.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M306.0,107.5 L306.0,113.0 L301.2,107.5 L301.2,96.5 L306.0,91.0 L306.0,96.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M195.1,124.0 L185.6,129.5 L176.0,124.0 L176.0,113.0 L185.6,107.5 L195.1,113.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M214.3,124.0 L204.8,129.5 L195.3,124.0 L195.3,113.0 L204.8,107.5 L214.3,113.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M233.6,124.0 L224.1,129.5 L214.5,124.0 L214.5,113.0 L224.1,107.5 L233.6,113.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M252.8,124.0 L243.3,129.5 L233.8,124.0 L233.8,113.0 L243.3,107.5 L252.8,113.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M272.1,124.0 L262.6,129.5 L253.0,124.0 L253.0,113.0 L262.6,107.5 L272.1,113.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M291.3,124.0 L281.8,129.5 L272.3,124.0 L272.3,113.0 L281.8,107.5 L291.3,113.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M306.0,124.0 L301.1,129.5 L291.5,124.0 L291.5,113.0 L301.1,107.5 L306.0,113.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M306.0,124.0 L306.0,129.5 L306.0,124.0 L306.0,113.0 L306.0,107.5 L306.0,113.0 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M185.5,132.0 L176.0,132.0 L170.0,132.0 L170.0,129.5 L176.0,124.0 L185.5,129.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M204.8,132.0 L195.2,132.0 L185.7,132.0 L185.7,129.5 L195.2,124.0 L204.8,129.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M224.0,132.0 L214.5,132.0 L205.0,132.0 L205.0,129.5 L214.5,124.0 L224.0,129.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M243.3,132.0 L233.8,132.0 L224.2,132.0 L224.2,129.5 L233.8,124.0 L243.3,129.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M262.5,132.0 L253.0,132.0 L243.5,132.0 L243.5,129.5 L253.0,124.0 L262.5,129.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M281.8,132.0 L272.2,132.0 L262.7,132.0 L262.7,129.5 L272.2,124.0 L281.8,129.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M301.0,132.0 L291.5,132.0 L282.0,132.0 L282.0,129.5 L291.5,124.0 L301.0,129.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "p": "M306.0,132.0 L306.0,132.0 L301.2,132.0 L301.2,129.5 L306.0,124.0 L306.0,129.5 Z",
+       "s": "mith",
+       "w": 0.8,
+       "o": 0.8
+      },
+      {
+       "t": "WORK-HARDENED",
+       "x": 82,
+       "y": 150,
+       "c": "metal",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "grains squashed, springy",
+       "x": 82,
+       "y": 165,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "ANNEALED",
+       "x": 238,
+       "y": 150,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "new equal grains, soft",
+       "x": 238,
+       "y": 165,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "650°C",
+       "x": 160,
+       "y": 12,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        140,
+        20,
+        180,
+        20
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M174.6,22.6 L180,20 L174.6,17.4",
+       "s": "ember",
+       "w": 1.6
+      }
+     ]
+    }
+   ],
+   "heat": [
+    [
+     "Fine silver anneal",
+     600,
+     "gold"
+    ],
+    [
+     "Sterling anneal (dull red)",
+     650,
+     "ember"
+    ],
+    [
+     "Sterling solidus",
+     802,
+     "red"
+    ],
+    [
+     "Sterling liquidus",
+     893,
+     "red"
+    ],
+    [
+     "Fine silver melts",
+     962,
+     "rose"
+    ]
+   ]
+  },
+  {
+   "id": "pickling",
+   "discipline": "silver",
+   "title": "Pickling and cleaning after heat",
+   "level": 1,
+   "time": "3–10 min",
+   "summary": "Pickle is a warm, mild acid that dissolves flux glass and copper oxides after soldering or annealing. Clean metal solders better, finishes faster and shows you what you are doing.",
+   "tools": [
+    "Small slow cooker or pickle pot",
+    "Copper-free tweezers (brass, plastic or bamboo)",
+    "Rinse bowl",
+    "Baking soda for neutralising"
+   ],
+   "materials": [
+    "Sodium bisulfate (pH down / Sparex type)",
+    "or citric acid",
+    "Distilled or tap water"
+   ],
+   "steps": [
+    {
+     "t": "Mix the pickle",
+     "d": "Dissolve sodium bisulfate at roughly 1 tablespoon per cup of warm water (around 60–70 g/L), or citric acid at a similar ratio. Always add the powder to the water."
+    },
+    {
+     "t": "Keep it warm, not boiling",
+     "d": "Warm pickle (about 50–60 °C) works in minutes; cold pickle works too but can take much longer."
+    },
+    {
+     "t": "Quench first",
+     "d": "Quench the hot piece in water, then place it in pickle. Putting red-hot metal straight in pickle spatters acid."
+    },
+    {
+     "t": "Use non-ferrous tongs",
+     "d": "Steel tweezers or binding wire in the pickle cause copper to plate out onto your silver as a pink film."
+    },
+    {
+     "t": "Rinse and neutralise",
+     "d": "Rinse in water, then dip in a baking soda solution if the piece has crevices or hollow forms that trap acid."
+    }
+   ],
+   "specs": [
+    [
+     "Pickle ratio",
+     "≈ 60–70 g per litre"
+    ],
+    [
+     "Working temp",
+     "50–60 °C"
+    ],
+    [
+     "Time",
+     "1–10 min"
+    ],
+    [
+     "Replace when",
+     "Deep blue and slow to work"
+    ]
+   ],
+   "pitfalls": [
+    "Iron in the pickle (binding wire, steel tweezers) plates copper onto silver.",
+    "Hollow beads and lockets trap pickle, which later leaks out and corrodes. Drill a vent hole and neutralise.",
+    "Pearls, organic gems and many porous stones are damaged by pickle; set them after all heat work."
+   ],
+   "tips": [
+    "The pink copper film can be used deliberately: some smiths copper-plate silver this way before patinating.",
+    "Depletion gilding (the Mesoamerican mise-en-couleur) is just repeated heating and pickling to leach copper from the surface of a gold alloy."
+   ],
+   "safety": [
+    "Wear eye protection. Pickle is mild but still acidic.",
+    "Dispose of spent pickle by neutralising with baking soda and following local rules on copper-bearing waste."
+   ],
+   "eras": [
+    "pre-columbian"
+   ],
+   "related": [
+    "annealing",
+    "silver-soldering",
+    "depletion-gilding"
+   ],
+   "figs": [
+    {
+     "cap": "Warm pickle, non-ferrous tongs. Iron in the pot plates pink copper onto silver.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M80,60 L80,150 Q80,160 90,160 L230,160 Q240,160 240,150 L240,60",
+       "s": "steel",
+       "w": 2.5
+      },
+      {
+       "r": [
+        82,
+        86,
+        156,
+        72
+       ],
+       "f": "blue",
+       "o": 0.18
+      },
+      {
+       "l": [
+        82,
+        86,
+        238,
+        86
+       ],
+       "s": "blue",
+       "w": 1.2
+      },
+      {
+       "r": [
+        130,
+        140,
+        60,
+        10
+       ],
+       "f": "metal"
+      },
+      {
+       "t": "silver",
+       "x": 160,
+       "y": 134,
+       "c": "metal",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "≈ 55 °C",
+       "x": 150,
+       "y": 104,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "sodium bisulfate",
+       "x": 150,
+       "y": 118,
+       "c": "blue",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        206,
+        30,
+        176,
+        140
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "l": [
+        220,
+        30,
+        184,
+        140
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "✓ plastic / bamboo",
+       "x": 314,
+       "y": 24,
+       "c": "green",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "or brass tongs",
+       "x": 314,
+       "y": 36,
+       "c": "green",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "l": [
+        50,
+        50,
+        110,
+        128
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "t": "✕ steel",
+       "x": 10,
+       "y": 22,
+       "c": "red",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "plates copper",
+       "x": 10,
+       "y": 36,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "p": "M60,174 L260,174",
+       "s": "flame",
+       "w": 2,
+       "d": true
+      },
+      {
+       "t": "warm, never boiling",
+       "x": 160,
+       "y": 172,
+       "c": "flame",
+       "a": "m",
+       "z": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "piercing-saw",
+   "discipline": "silver",
+   "title": "Sawing and piercing",
+   "level": 1,
+   "time": "20–60 min",
+   "summary": "The jeweller's saw is the primary cutting tool of the bench. Piercing means cutting interior shapes by drilling a hole, threading the blade through and sawing out the window. Good sawing saves hours of filing.",
+   "tools": [
+    "Jeweller's saw frame (adjustable)",
+    "Saw blades (8/0 to 4)",
+    "Bench pin with V-slot",
+    "Pin vice or flex-shaft drill",
+    "Centre punch",
+    "Beeswax or saw lubricant",
+    "Dividers and scribe"
+   ],
+   "materials": [
+    "Sheet silver 0.5–1.5 mm",
+    "Paper template and glue stick"
+   ],
+   "steps": [
+    {
+     "t": "Pick the blade",
+     "d": "Choose a blade where 2–3 teeth sit in the thickness of the metal. As a rule: 0.5 mm sheet uses 4/0, 0.8 mm uses 2/0, 1.0 mm uses 1/0, 1.3 mm uses 1, 1.6 mm uses 2.",
+     "f": 1
+    },
+    {
+     "t": "Tension the blade",
+     "d": "Teeth point down toward the handle and outward. Clamp the top, press the frame against the bench pin to shorten it slightly, clamp the bottom and release. The blade should ping with a high note.",
+     "f": 0
+    },
+    {
+     "t": "Transfer the design",
+     "d": "Glue a paper template on, or scribe lines. Centre punch each interior window and drill a hole slightly larger than the blade."
+    },
+    {
+     "t": "Thread and re-tension",
+     "d": "Release one end of the blade, thread it through the drill hole, re-clamp and re-tension."
+    },
+    {
+     "t": "Saw upright and relaxed",
+     "d": "Keep the frame vertical and use the full length of the blade with light, even strokes. Let the blade do the cutting; forward pressure snaps blades."
+    },
+    {
+     "t": "Turn corners on the spot",
+     "d": "At a sharp corner, keep sawing up and down in place while slowly rotating the frame until the blade faces the new direction."
+    },
+    {
+     "t": "Cut on the waste side",
+     "d": "Saw just outside the line so a light file pass brings you exactly to it."
+    }
+   ],
+   "specs": [
+    [
+     "Teeth in metal",
+     "2–3"
+    ],
+    [
+     "0.5 mm sheet",
+     "4/0 blade"
+    ],
+    [
+     "1.0 mm sheet",
+     "1/0 blade"
+    ],
+    [
+     "1.6 mm sheet",
+     "2 blade"
+    ],
+    [
+     "Drill for 2/0",
+     "≈ 0.6–0.8 mm"
+    ],
+    [
+     "Lubricant",
+     "Beeswax / cut lube"
+    ]
+   ],
+   "pitfalls": [
+    "Twisting the frame or pushing sideways breaks blades and cuts at an angle.",
+    "Too fine a blade for thick sheet clogs and binds; too coarse a blade for thin sheet catches and snags.",
+    "Loose blades wander and leave a wavy cut."
+   ],
+   "tips": [
+    "Lubricate the blade every few minutes. It cuts faster and lasts far longer.",
+    "Sit so the bench pin is at roughly armpit height. Most sawing problems are posture problems.",
+    "Stack thin sheets with double-sided tape to cut several identical parts at once."
+   ],
+   "safety": [
+    "Wear eye protection; snapped blades can fly.",
+    "Keep fingers out of the line of the blade's path in the V-slot."
+   ],
+   "eras": [
+    "art-nouveau",
+    "arts-crafts"
+   ],
+   "related": [
+    "ring-shank",
+    "filing-finishing"
+   ],
+   "figs": [
+    {
+     "cap": "Mount the blade with teeth pointing down toward the handle and outward from the frame.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M200,26 L70,26 L70,150 L200,150",
+       "s": "steel",
+       "w": 4
+      },
+      {
+       "r": [
+        64,
+        150,
+        12,
+        30
+       ],
+       "f": "wood"
+      },
+      {
+       "r": [
+        194,
+        20,
+        12,
+        12
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        194,
+        144,
+        12,
+        12
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        200,
+        32,
+        200,
+        144
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "c": [
+        262,
+        88,
+        38
+       ],
+       "s": "mith",
+       "w": 1.2,
+       "d": true
+      },
+      {
+       "l": [
+        204,
+        88,
+        224,
+        88
+       ],
+       "s": "mith",
+       "w": 1,
+       "d": true
+      },
+      {
+       "p": "M252,54 L252,56 L262,65 L252,65 L262,74 L252,74 L262,83 L252,83 L262,92 L252,92 L262,101 L252,101 L262,110 L252,110 L262,119 L252,119",
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        248,
+        54,
+        248,
+        120
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        280,
+        62,
+        280,
+        112
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M277.4,106.6 L280,112 L282.6,106.6",
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "t": "teeth point",
+       "x": 232,
+       "y": 138,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "DOWN, out",
+       "x": 232,
+       "y": 150,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "blade",
+       "x": 196,
+       "y": 70,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "frame",
+       "x": 92,
+       "y": 20,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "handle",
+       "x": 82,
+       "y": 176,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "tension it:",
+       "x": 84,
+       "y": 110,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "blade pings",
+       "x": 84,
+       "y": 122,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Choose a blade so two or three teeth sit across the metal's thickness.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        120,
+        58,
+        160,
+        42
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "t": "sheet thickness",
+       "x": 200,
+       "y": 118,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        96,
+        20,
+        10,
+        140
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M106,22 L106,24 L114,37 L106,37 L114,50 L106,50 L114,63 L106,63 L114,76 L106,76 L114,89 L106,89 L114,102 L106,102 L114,115 L106,115 L114,128 L106,128 L114,141 L106,141 L114,154 L106,154 L114,167",
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        80,
+        58,
+        80,
+        100
+       ],
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "l": [
+        76,
+        58,
+        84,
+        58
+       ],
+       "s": "ember"
+      },
+      {
+       "l": [
+        76,
+        100,
+        84,
+        100
+       ],
+       "s": "ember"
+      },
+      {
+       "t": "2–3",
+       "x": 72,
+       "y": 82,
+       "c": "ember",
+       "a": "e",
+       "z": 11
+      },
+      {
+       "t": "teeth",
+       "x": 72,
+       "y": 95,
+       "c": "ember",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "0.5 mm → 4/0",
+       "x": 200,
+       "y": 140,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "1.0 mm → 1/0",
+       "x": 200,
+       "y": 155,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "1.6 mm → 2",
+       "x": 200,
+       "y": 170,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "silver-soldering",
+   "discipline": "silver",
+   "title": "Soldering silver: hard, medium, easy",
+   "level": 2,
+   "time": "15–45 min",
+   "summary": "Silver solder is a silver alloy with a lower melting point than the metal it joins. It flows by capillary action into a tight, clean joint. Using a sequence of solders from hard to easy lets you add several joins to one piece without undoing earlier ones.",
+   "tools": [
+    "Torch (air/propane or oxy-propane)",
+    "Soldering block / honeycomb / charcoal",
+    "Third hand with fibre-grip tweezers",
+    "Solder pick (titanium)",
+    "Flux brush",
+    "Snips or saw for solder",
+    "Binding wire (iron, remove before pickling)"
+   ],
+   "materials": [
+    "Hard solder (≈ 75% Ag)",
+    "Medium solder (≈ 70% Ag)",
+    "Easy solder (≈ 65% Ag)",
+    "Paste or liquid flux (borax-based)"
+   ],
+   "steps": [
+    {
+     "t": "Make a perfect fit",
+     "d": "Solder will not fill gaps. Hold the joint to the light: you should see no light through it. File or saw through the seam until it closes flush."
+    },
+    {
+     "t": "Clean the joint",
+     "d": "Sand or pickle away oxides and grease. Do not touch the joint with oily fingers after cleaning."
+    },
+    {
+     "t": "Flux the joint and solder",
+     "d": "Apply flux to the joint and a short way around it. Cut small paillons (snippets of solder, about 1 × 1 mm) and flux them too."
+    },
+    {
+     "t": "Place solder",
+     "d": "Place paillons straddling the seam, or pick-solder: melt a ball of solder onto your pick and touch it to the joint once the metal is hot."
+    },
+    {
+     "t": "Heat the whole piece, not the solder",
+     "d": "Dry the flux gently so it does not bubble the solder off. Then heat the entire piece. Larger parts need more heat; solder flows toward the hottest point."
+    },
+    {
+     "t": "Watch it flow",
+     "d": "At flow temperature the solder flashes bright and runs along the seam. Remove the flame immediately, or draw the solder along the line with the flame."
+    },
+    {
+     "t": "Quench, pickle, inspect",
+     "d": "Quench, pickle, rinse and check the seam from both sides. A good joint is invisible, with a fine line of solder all the way through."
+    },
+    {
+     "t": "Step down for later joins",
+     "d": "Use hard solder for the first joins (e.g. ring shank), medium for the next (e.g. bezel to back plate) and easy for the last (e.g. jump ring or bail)."
+    }
+   ],
+   "specs": [
+    [
+     "Hard solder flow",
+     "≈ 745–780 °C"
+    ],
+    [
+     "Medium solder flow",
+     "≈ 720–750 °C"
+    ],
+    [
+     "Easy solder flow",
+     "≈ 700–725 °C"
+    ],
+    [
+     "Extra-easy flow",
+     "≈ 670–700 °C"
+    ],
+    [
+     "Sterling solidus",
+     "≈ 802 °C"
+    ],
+    [
+     "Ideal joint gap",
+     "≈ 0.025–0.05 mm"
+    ]
+   ],
+   "pitfalls": [
+    "Heating the solder instead of the piece: the solder balls up and sits on the surface.",
+    "Dirty or poorly fitted joints: solder refuses to flow or leaves pits.",
+    "Too much solder: lumps that need hours of filing and leave a visible line.",
+    "Overheating sterling near its melting range causes surface melt and firescale."
+   ],
+   "tips": [
+    "Use far less solder than you think: one or two small paillons for a ring shank.",
+    "Lay solder on the inside of a ring so cleanup stays off the visible face.",
+    "Easy solder is more yellow and tarnishes faster; save it for small final joins.",
+    "Heat sinks such as wet paper towel or a pair of locking tweezers protect earlier joins."
+   ],
+   "safety": [
+    "Use only cadmium-free solder. Old solders containing cadmium release toxic fumes.",
+    "Ventilate flux fumes, especially with fluoride-containing fluxes.",
+    "Remove iron binding wire before pickling."
+   ],
+   "eras": [
+    "etruscan",
+    "georgian",
+    "arts-crafts"
+   ],
+   "related": [
+    "annealing",
+    "pickling",
+    "ring-shank",
+    "bezel-setting"
+   ],
+   "figs": [
+    {
+     "cap": "Solder needs a joint so tight no light passes, then it wicks along by capillary action.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        14,
+        60,
+        40,
+        18
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        54,
+        60,
+        40,
+        18
+       ],
+       "f": "metal"
+      },
+      {
+       "l": [
+        54,
+        60,
+        54,
+        78
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "✓ closed",
+       "x": 54.0,
+       "y": 124,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        116,
+        60,
+        40,
+        18
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        164,
+        60,
+        40,
+        18
+       ],
+       "f": "metal"
+      },
+      {
+       "l": [
+        160.0,
+        40,
+        160.0,
+        100
+       ],
+       "s": "gold",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160.0,
+        42,
+        160.0,
+        98
+       ],
+       "s": "gold",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160.0,
+        44,
+        160.0,
+        96
+       ],
+       "s": "gold",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "c": [
+        160.0,
+        54,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "✕ gap",
+       "x": 160.0,
+       "y": 124,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "seam",
+       "x": 54,
+       "y": 52,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        222,
+        40,
+        84,
+        60
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "l": [
+        264,
+        40,
+        264,
+        100
+       ],
+       "s": "void",
+       "w": 1.4
+      },
+      {
+       "r": [
+        259,
+        49,
+        10,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        259,
+        65,
+        10,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        259,
+        81,
+        10,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "paillons straddle",
+       "x": 264,
+       "y": 120,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "the seam",
+       "x": 264,
+       "y": 134,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "Heat the whole piece. Solder flows toward heat.",
+       "x": 160,
+       "y": 165,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "heat": [
+    [
+     "Anneal",
+     650,
+     "muted"
+    ],
+    [
+     "Extra-easy flows",
+     685,
+     "green"
+    ],
+    [
+     "Easy flows",
+     712,
+     "gold"
+    ],
+    [
+     "Medium flows",
+     735,
+     "ember"
+    ],
+    [
+     "Hard flows",
+     765,
+     "flame"
+    ],
+    [
+     "Sterling solidus",
+     802,
+     "red"
+    ]
+   ]
+  },
+  {
+   "id": "ring-shank",
+   "discipline": "silver",
+   "title": "Making a band ring to size",
+   "level": 1,
+   "time": "1–2 h",
+   "summary": "A plain band is the first real piece most smiths make, and it practises measuring, sawing, forming, soldering and finishing. The key skill is calculating the blank length from the inner diameter and metal thickness.",
+   "tools": [
+    "Ring mandrel (steel, stepped)",
+    "Rawhide or nylon mallet",
+    "Half-round ring bending pliers",
+    "Saw frame and 2/0 blades",
+    "Needle and hand files",
+    "Torch, block, flux, hard solder",
+    "Ring sizer set"
+   ],
+   "materials": [
+    "Sterling strip, e.g. 4 × 1.5 mm",
+    "Hard silver solder"
+   ],
+   "steps": [
+    {
+     "t": "Measure the finger",
+     "d": "Use a ring sizer that matches the band width; wide bands need a half size larger. Convert the size to the inner diameter (ID) using the ring size table."
+    },
+    {
+     "t": "Calculate the blank",
+     "d": "Blank length = (ID + metal thickness) × π. For a US 7 (ID 17.3 mm) in 1.5 mm stock: (17.3 + 1.5) × 3.1416 ≈ 59.1 mm. Add about 0.5 mm for the saw cut and filing."
+    },
+    {
+     "t": "Cut and square the ends",
+     "d": "Saw to length and file both ends perfectly square to the long edges."
+    },
+    {
+     "t": "Anneal and form",
+     "d": "Anneal, then bend into a U with ring pliers and bring the ends together so they meet with spring tension pressing them closed."
+    },
+    {
+     "t": "Fit the joint",
+     "d": "Push the ends slightly past each other and back so they snap flush. Saw through the joint once if it shows light."
+    },
+    {
+     "t": "Solder with hard solder",
+     "d": "Flux, place a paillon on the inside of the seam, heat the whole ring evenly and draw the solder through."
+    },
+    {
+     "t": "True round on the mandrel",
+     "d": "After pickling, tap the ring round on the mandrel with a rawhide mallet. Flip the ring often because the mandrel is tapered."
+    },
+    {
+     "t": "Size and finish",
+     "d": "Check size on the mandrel. Stretch slightly by hammering on the mandrel if small. File the seam flush, then sand and polish."
+    }
+   ],
+   "specs": [
+    [
+     "Blank length",
+     "(ID + thickness) × π"
+    ],
+    [
+     "US 7 ID",
+     "17.3 mm"
+    ],
+    [
+     "UK O ID",
+     "≈ 17.6 mm"
+    ],
+    [
+     "Typical band",
+     "2–6 mm × 1.2–2 mm"
+    ],
+    [
+     "Wide band (>6 mm)",
+     "Size up ½"
+    ],
+    [
+     "Comfort fit",
+     "Dome the inside 0.3–0.5 mm"
+    ]
+   ],
+   "pitfalls": [
+    "Using the outer diameter or forgetting the thickness makes the ring too small.",
+    "Not flipping on the tapered mandrel leaves the ring conical.",
+    "A gap in the seam fills with solder and shows as a pale line or a pit."
+   ],
+   "tips": [
+    "Stamp your maker's mark and metal grade (e.g. 925) before soldering, while the strip is flat.",
+    "Leave the ring slightly small and stretch it to size; it is much easier than shrinking.",
+    "Use the Forge tab's ring designer to calculate blank length and metal weight for any size and profile."
+   ],
+   "safety": [
+    "Keep fingers clear of the mandrel when hammering.",
+    "See soldering safety."
+   ],
+   "eras": [
+    "roman",
+    "victorian"
+   ],
+   "related": [
+    "silver-soldering",
+    "annealing",
+    "piercing-saw",
+    "bezel-setting"
+   ],
+   "figs": [
+    {
+     "cap": "Measure the blank along the neutral axis, the centre of the metal's thickness, not the inside or outside.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        78,
+        92,
+        50
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "c": [
+        78,
+        92,
+        40
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        78,
+        92,
+        45
+       ],
+       "s": "ember",
+       "w": 1,
+       "d": true
+      },
+      {
+       "l": [
+        38,
+        92,
+        118,
+        92
+       ],
+       "s": "mith",
+       "w": 1.2
+      },
+      {
+       "t": "ID",
+       "x": 78,
+       "y": 86,
+       "c": "mith",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        118,
+        92,
+        128,
+        92
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "T",
+       "x": 136,
+       "y": 96,
+       "c": "gold",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "t": "neutral axis",
+       "x": 78,
+       "y": 156,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        160,
+        80,
+        150,
+        14
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "l": [
+        160,
+        104,
+        310,
+        104
+       ],
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "l": [
+        160,
+        100,
+        160,
+        108
+       ],
+       "s": "ember"
+      },
+      {
+       "l": [
+        310,
+        100,
+        310,
+        108
+       ],
+       "s": "ember"
+      },
+      {
+       "t": "L = (ID + T) × π",
+       "x": 235,
+       "y": 122,
+       "c": "ember",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "US 7 · 1.5 mm stock",
+       "x": 235,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "(17.3 + 1.5) × π ≈ 59.1 mm",
+       "x": 235,
+       "y": 155,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "flat blank",
+       "x": 235,
+       "y": 72,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forging-silver",
+   "discipline": "silver",
+   "title": "Forging wire and bar",
+   "level": 2,
+   "time": "30–90 min",
+   "summary": "Forging moves metal with a hammer to thin, spread, taper and thicken it. Unlike bending, forging changes the cross-section, so a round wire can become a flared, tapered or twisted form with real weight and life.",
+   "tools": [
+    "Polished steel bench block or anvil",
+    "Forging (cross-peen) hammer",
+    "Planishing hammer",
+    "Rawhide mallet",
+    "Torch for annealing",
+    "Files and emery"
+   ],
+   "materials": [
+    "Sterling round wire 2–4 mm",
+    "or square bar"
+   ],
+   "steps": [
+    {
+     "t": "Polish your tools",
+     "d": "Every mark on the hammer and block transfers to the work. Polish faces to a mirror before forging pieces that will be bright finished."
+    },
+    {
+     "t": "Spread with the peen",
+     "d": "Strike with the cross-peen perpendicular to the direction you want the metal to spread. The peen pushes metal sideways from the line of the blow."
+    },
+    {
+     "t": "Taper with angled blows",
+     "d": "To draw a taper, hold the wire at a slight angle on the block and rotate it 90° between blows, working square, then octagon, then round."
+    },
+    {
+     "t": "Anneal often",
+     "d": "Forging work-hardens quickly. Anneal as soon as the metal stops moving or starts to feel springy, roughly every few minutes of hammering."
+    },
+    {
+     "t": "Watch the edges",
+     "d": "Small cracks at edges mean the metal is too hard. Anneal immediately and file the crack out before continuing."
+    },
+    {
+     "t": "Planish smooth",
+     "d": "Finish with light, overlapping blows of a polished planishing hammer to remove peen marks and refine the surface."
+    }
+   ],
+   "specs": [
+    [
+     "Anneal every",
+     "Few minutes of forging"
+    ],
+    [
+     "Block finish",
+     "Mirror polished"
+    ],
+    [
+     "Hammer weight",
+     "100–450 g for jewellery"
+    ],
+    [
+     "Taper sequence",
+     "Square → octagon → round"
+    ]
+   ],
+   "pitfalls": [
+    "Hammering hard metal: edge cracks and splits.",
+    "Hitting with the edge of the hammer face leaves crescent marks that are hard to remove.",
+    "Forging thin sections on an unpolished block textures them permanently."
+   ],
+   "tips": [
+    "Forged and hammer-textured cuffs, hooks and torcs are an excellent way to practise hammer control.",
+    "Wrapping masking tape on a hammer face lets you test a blow without marring precious metal."
+   ],
+   "safety": [
+    "Wear eye protection.",
+    "Use hearing protection for long sessions on steel."
+   ],
+   "eras": [
+    "celtic",
+    "viking",
+    "bronze-age"
+   ],
+   "related": [
+    "annealing",
+    "raising",
+    "wire-drawing"
+   ],
+   "figs": [
+    {
+     "cap": "Spread with the cross-peen, then draw a taper by working square, octagonal, then round.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        30,
+        140,
+        22
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "l": [
+        60,
+        30,
+        60,
+        52
+       ],
+       "s": "void",
+       "w": 2
+      },
+      {
+       "l": [
+        80,
+        30,
+        80,
+        52
+       ],
+       "s": "void",
+       "w": 2
+      },
+      {
+       "l": [
+        100,
+        30,
+        100,
+        52
+       ],
+       "s": "void",
+       "w": 2
+      },
+      {
+       "l": [
+        120,
+        30,
+        120,
+        52
+       ],
+       "s": "void",
+       "w": 2
+      },
+      {
+       "l": [
+        90,
+        26,
+        90,
+        10
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M92.6,15.4 L90,10 L87.4,15.4",
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "l": [
+        90,
+        56,
+        90,
+        72
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M87.4,66.6 L90,72 L92.6,66.6",
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "t": "peen lines",
+       "x": 176,
+       "y": 30,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "metal spreads at",
+       "x": 176,
+       "y": 46,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "90° to the peen",
+       "x": 176,
+       "y": 58,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "p": "M46.0,114.0 L74.0,114.0 L74.0,142.0 L46.0,142.0 Z",
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "t": "square",
+       "x": 60,
+       "y": 162,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        86,
+        128,
+        132,
+        128
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M126.6,130.6 L132,128 L126.6,125.4",
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M172.9,133.4 L165.4,140.9 L154.6,140.9 L147.1,133.4 L147.1,122.6 L154.6,115.1 L165.4,115.1 L172.9,122.6 Z",
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "t": "octagon",
+       "x": 160,
+       "y": 162,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        186,
+        128,
+        232,
+        128
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M226.6,130.6 L232,128 L226.6,125.4",
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "c": [
+        260,
+        128,
+        15
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "t": "round",
+       "x": 260,
+       "y": 162,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wire-drawing",
+   "discipline": "silver",
+   "title": "Drawing and making your own wire",
+   "level": 2,
+   "time": "30–90 min",
+   "summary": "Drawing pulls wire through a series of shrinking holes in a draw plate, reducing its diameter and changing its shape. It lets you make any gauge from scrap, harden wire for ear wires, and produce shaped profiles like half-round and square.",
+   "tools": [
+    "Draw plate (round, square, half-round)",
+    "Draw tongs",
+    "Bench vice or draw bench",
+    "Torch for annealing",
+    "File or rolling mill for tapering the tip"
+   ],
+   "materials": [
+    "Sterling or fine silver wire / ingot",
+    "Beeswax or draw lube"
+   ],
+   "steps": [
+    {
+     "t": "Taper the tip",
+     "d": "File or forge the first 15–20 mm of wire into a gradual point so it passes through the hole and can be gripped from the other side."
+    },
+    {
+     "t": "Lubricate",
+     "d": "Run the wire through beeswax or apply lubricant. Dry drawing tears the surface."
+    },
+    {
+     "t": "Enter from the back",
+     "d": "Draw plates are tapered: wire enters from the back (the side with the larger countersink) and exits from the stamped number side."
+    },
+    {
+     "t": "Pull straight and steady",
+     "d": "Grip with draw tongs and pull in one smooth motion, in line with the hole. Do not let the wire bend sharply at the plate."
+    },
+    {
+     "t": "Step through holes",
+     "d": "Pull through each successive smaller hole. Anneal after every 3–4 holes, or whenever the wire becomes springy."
+    },
+    {
+     "t": "Finish hard or soft",
+     "d": "Stop annealing on the last few passes if you want springy, work-hardened wire for ear wires, clasps or prongs."
+    }
+   ],
+   "specs": [
+    [
+     "Anneal every",
+     "3–4 holes"
+    ],
+    [
+     "Enter from",
+     "Back of plate"
+    ],
+    [
+     "Reduction per pass",
+     "≈ 0.05–0.1 mm"
+    ],
+    [
+     "Hard ear wires",
+     "Draw last 3 holes without anneal"
+    ]
+   ],
+   "pitfalls": [
+    "Skipping holes snaps the wire or scores it.",
+    "Pulling at an angle wears the hole oval and produces bent wire.",
+    "Drawing too long without annealing causes the wire to break at the plate."
+   ],
+   "tips": [
+    "Ingots cast from scrap can be rolled square in a rolling mill and then drawn round: the classic way to recycle bench scrap.",
+    "Draw fine silver to 0.3–0.4 mm for filigree and twist two strands for a rope effect."
+   ],
+   "safety": [
+    "Secure the plate firmly; a slipping plate can strike your hands.",
+    "Keep the wire path clear of people behind you."
+   ],
+   "eras": [
+    "viking",
+    "etruscan",
+    "byzantine"
+   ],
+   "related": [
+    "annealing",
+    "forging-silver",
+    "filigree-basics",
+    "loop-in-loop"
+   ],
+   "figs": [
+    {
+     "cap": "Wire enters the wide back of each tapered hole and is pulled straight out the numbered front.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        140,
+        20,
+        40,
+        140
+       ],
+       "f": "steel",
+       "o": 0.9
+      },
+      {
+       "p": "M140,70 L180,86 L180,94 L140,110 Z",
+       "f": "void"
+      },
+      {
+       "r": [
+        20,
+        80,
+        124,
+        20
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M144,80 L176,87 L176,93 L144,100 Z",
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "r": [
+        176,
+        87,
+        80,
+        6
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M250,78 L282,86 M250,102 L282,94",
+       "s": "steel",
+       "w": 4
+      },
+      {
+       "l": [
+        262,
+        72,
+        306,
+        72
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M300.6,74.6 L306,72 L300.6,69.4",
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "t": "BACK: enter",
+       "x": 160,
+       "y": 14,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "FRONT: numbers",
+       "x": 160,
+       "y": 174,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "tapered hole",
+       "x": 196,
+       "y": 120,
+       "c": "mith",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "wax + anneal every 3–4 holes",
+       "x": 20,
+       "y": 130,
+       "c": "gold",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "tongs",
+       "x": 270,
+       "y": 132,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raising",
+   "discipline": "silver",
+   "title": "Raising a vessel",
+   "level": 4,
+   "time": "10–40 h",
+   "summary": "Raising turns a flat disc into a seamless bowl, beaker or cup by hammering it in concentric courses over a steel stake. The metal is compressed and moved upward, row by row, with an anneal between every course. It is the defining skill of the traditional silversmith.",
+   "tools": [
+    "Raising hammers (cross-peen)",
+    "Raising stakes (T-stake, side stakes)",
+    "Sinking block (hardwood with dish)",
+    "Planishing hammers and polished stakes",
+    "Large torch / annealing hearth",
+    "Dividers and height gauge"
+   ],
+   "materials": [
+    "Sterling or Britannia silver disc 0.9–1.2 mm",
+    "or copper for practice"
+   ],
+   "steps": [
+    {
+     "t": "Size the disc",
+     "d": "A rough guide: disc diameter ≈ height of vessel + widest diameter of the finished form. Practise in copper first."
+    },
+    {
+     "t": "Mark the courses",
+     "d": "Scribe concentric circles about 6–10 mm apart. These guide each course of blows."
+    },
+    {
+     "t": "Sink the base",
+     "d": "Use a sinking block and doming hammer to sink a shallow dish, working in rings from the edge toward the centre."
+    },
+    {
+     "t": "Raise course by course",
+     "d": "Hold the disc at an angle on the stake, with the metal touching the stake just below where you strike. Strike just above the contact point so the metal is pushed down onto the stake. Rotate after every blow and work upward to the rim."
+    },
+    {
+     "t": "Anneal after each course",
+     "d": "One full round of blows is one course. Anneal, pickle and dry before the next."
+    },
+    {
+     "t": "Caulk the rim",
+     "d": "Every few courses, hammer the rim edge-on to thicken it and prevent cracks."
+    },
+    {
+     "t": "Planish",
+     "d": "When the form is reached, planish over a polished stake that matches the curve, with light overlapping blows, to harden and refine the surface."
+    }
+   ],
+   "specs": [
+    [
+     "Disc Ø (rough)",
+     "Height + max Ø"
+    ],
+    [
+     "Course spacing",
+     "6–10 mm"
+    ],
+    [
+     "Anneal",
+     "Every course"
+    ],
+    [
+     "Practice metal",
+     "Copper 1.0 mm"
+    ],
+    [
+     "Britannia silver",
+     "95.84% Ag"
+    ]
+   ],
+   "pitfalls": [
+    "Pleats or folds form if you try to move too much metal per course.",
+    "Hitting where the metal already touches the stake thins it instead of compressing it.",
+    "Skipping caulking allows rim cracks that run down the body."
+   ],
+   "tips": [
+    "Britannia silver is softer than sterling and favoured by many raisers.",
+    "Mark your hammer blows with consistent rhythm; raising is about steady repetition."
+   ],
+   "safety": [
+    "Use hearing protection.",
+    "Support heavy stakes in a stable stake holder."
+   ],
+   "eras": [
+    "georgian",
+    "arts-crafts"
+   ],
+   "related": [
+    "annealing",
+    "forging-silver",
+    "repousse"
+   ],
+   "figs": [
+    {
+     "cap": "Each blow pushes metal down onto the stake just below it, compressing and lifting the wall.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M110,150 L130,110 Q160,96 190,110 L210,150",
+       "s": "steel",
+       "f": "steel",
+       "o": 0.5
+      },
+      {
+       "p": "M60,60 Q110,70 140,104 Q160,118 180,104 Q220,60 280,52",
+       "s": "metal",
+       "w": 5
+      },
+      {
+       "c": [
+        150,
+        108,
+        3
+       ],
+       "f": "mith"
+      },
+      {
+       "t": "contact on stake",
+       "x": 86,
+       "y": 132,
+       "c": "mith",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "r": [
+        214,
+        18,
+        46,
+        20
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        234,
+        38,
+        6,
+        40
+       ],
+       "f": "wood"
+      },
+      {
+       "l": [
+        222,
+        44,
+        202,
+        74
+       ],
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "p": "M202.8,68.1 L202,74 L207.2,71.0",
+       "s": "ember",
+       "w": 1.6
+      },
+      {
+       "t": "strike just above",
+       "x": 316,
+       "y": 128,
+       "c": "ember",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "the contact line",
+       "x": 316,
+       "y": 140,
+       "c": "ember",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "rotate after every blow",
+       "x": 20,
+       "y": 24,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "anneal after every course",
+       "x": 20,
+       "y": 38,
+       "c": "gold",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "T-stake",
+       "x": 160,
+       "y": 170,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Profile through a raise: disc, sunk dish, mid courses and finished beaker.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        20,
+        150,
+        300,
+        150
+       ],
+       "s": "metal",
+       "w": 3,
+       "o": 0.35
+      },
+      {
+       "p": "M40,150 Q160,170 280,150",
+       "s": "metal",
+       "w": 2,
+       "d": true,
+       "o": 0.5
+      },
+      {
+       "p": "M70,110 Q80,150 160,156 Q240,150 250,110",
+       "s": "mith",
+       "w": 2,
+       "o": 0.7
+      },
+      {
+       "p": "M96,40 Q92,140 160,152 Q228,140 224,40",
+       "s": "ember",
+       "w": 2.5
+      },
+      {
+       "t": "disc",
+       "x": 300,
+       "y": 144,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "sunk",
+       "x": 286,
+       "y": 170,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "mid-raise",
+       "x": 262,
+       "y": 104,
+       "c": "mith",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "final form",
+       "x": 232,
+       "y": 40,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
