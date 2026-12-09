@@ -612,7 +612,7 @@ object Studio {
             "polar" -> { val c = m.a.toInt().coerceIn(1, 120); val spread = m.c.coerceIn(1.0, 360.0) * PI / 180
                 val step = if (spread >= TAU - 1e-6) spread / c else spread / max(1, c - 1)
                 cat(List(c) { i -> val a = i * step - (if (spread >= TAU - 1e-6) 0.0 else spread / 2); rotAxis(moved(t0, if (ax == 0) 0.0 else m.b, if (ax == 0) m.b else 0.0, 0.0), ax, a) }) }
-            "mirror" -> { val off = m.b
+            "mirror" -> { val off = m.a
                 val mir = flipWinding(mapPts(t0) { x, y, z, q -> q[0] = x; q[1] = y; q[2] = z; q[ax] = 2 * off - q[ax] }); cat(listOf(t0, mir)) }
             "twist" -> { val bb = bounds(t0); val lo = bb[ax]; val span = max(1e-6, bb[ax + 3] - lo); val deg = m.a * PI / 180
                 val a1 = (ax + 1) % 3; val a2 = (ax + 2) % 3

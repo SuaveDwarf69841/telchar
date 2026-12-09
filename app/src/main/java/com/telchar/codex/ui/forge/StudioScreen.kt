@@ -920,8 +920,7 @@ private fun placeGem(sc: Scene, hit: Studio.Hit, st: StudioState): Scene {
     val g = SObj(0, "Stone $n", "gem", mapOf("size" to st.brushSize), s = st.brushCut, mat = "gem", gem = st.brushGem, x = p[0], y = p[1], z = p[2], rx = rx, ry = ry, rz = rz, layer = 1)
     var s = sc.add(g)
     val placed = s.selected!!
-    if (st.brushCutter) s = s.addAll(Studio.gemKit(placed, "cutter").map { it.copy(name = "Cutter $n") })
-    return s.copy(sel = placed.id)
+    return if (st.brushCutter) withKit(s, placed, Studio.gemKit(placed, "cutter").map { it.copy(name = "Cutter $n") }) else s.copy(sel = placed.id)
 }
 
 @OptIn(ExperimentalLayoutApi::class)

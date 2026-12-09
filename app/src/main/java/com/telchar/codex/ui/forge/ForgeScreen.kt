@@ -135,11 +135,11 @@ fun ForgeScreen() {
             if (r3 != null) item {
                 Column(Modifier.padding(horizontal = 16.dp, vertical = 10.dp)) {
                     ActionChip("✦ Open this piece in Studio for free-form editing", Forge.Ember) {
-                        val parts = r3.scene.filter { it.kind == "metal" || it.kind == "gem" }
+                        val parts = r3.scene.filter { it.kind == "metal" || it.kind == "gem" || it.kind == "engrave" }
                         var sc = Scene(metal = d.metal)
                         parts.forEachIndexed { i, m ->
                             val gem = m.kind == "gem"
-                            sc = sc.add(SObj(0, m.part.ifBlank { if (gem) "Stone ${i + 1}" else "Metal ${i + 1}" }.replaceFirstChar { it.uppercase() }, "mesh", baked = Baked(m.t), mat = if (gem) "gem" else "metal", gem = if (gem) (if (m.melee) d.meleeGem else d.stone) else 0))
+                            sc = sc.add(SObj(0, m.part.ifBlank { if (gem) "Stone ${i + 1}" else "Metal ${i + 1}" }.replaceFirstChar { it.uppercase() }, "mesh", baked = Baked(m.t), mat = if (gem) "gem" else if (m.kind == "engrave") "cutter" else "metal", gem = if (gem) (if (m.melee) d.meleeGem else d.stone) else 0))
                         }
                         StudioStore(context.applicationContext).save(Studio.settle(sc.copy(sel = null)))
                         d = d.copy(mode = "studio")
