@@ -141,6 +141,30 @@ object StudioLessons {
         ),
         WAVE,
         Lesson(
+            "Bezel-set cabochon pendant", "Stone setting · bezel and tube setting",
+            "The oldest setting there is: a strip of fine metal wrapped round the stone and pushed over its dome.",
+            listOf(
+                LessonStep("Clear the scene.", "Clear scene") { Scene(metal = it.metal) },
+                LessonStep("Cut the back plate first: an oval 15.5 × 12.5 mm from 0.7 mm sheet. It is 3.5 mm bigger than the stone so there's a ledge for the bezel to stand on.", "Add back plate") {
+                    it.add(SObj(0, "Back plate", "plate", mapOf("l" to 15.5, "w" to 12.5, "t" to 0.7, "bevel" to 0.2), s = "oval"))
+                },
+                LessonStep("Lay a 12 × 9 mm oval cabochon flat on the plate. Cabochons have no pavilion to seat, so the stone rests on the back plate.", "Add cabochon") {
+                    it.add(SObj(0, "Cabochon", "gem", mapOf("size" to 12.0), s = "cabochon", mat = "gem", gem = 0, y = 0.7 + 0.68))
+                },
+                LessonStep("Wrap the bezel: fine silver or 22k, 0.5 mm thick, sunk 0.1 mm into the plate where the solder will run. Only the bottom third of the dome is covered: enough to hold, and the pusher needs metal to move.", "Add bezel") { s ->
+                    s.objs.lastOrNull { it.kind == "gem" }?.let { g ->
+                        val k = Studio.gemKit(g, "bezel").first()
+                        s.add(k.copy(y = 0.6, p = k.p + ("h" to 2.2))).select(g.id)
+                    } ?: s
+                },
+                LessonStep("Open the readouts: the bench cut list gives the bezel strip length to cut. Measure it with a strip of paper round the real stone too: cabochons vary.", null),
+                LessonStep("Add a bail: a 3 mm jump ring from 0.9 mm wire, overlapping the plate edge by 0.6 mm so the solder joint has contact.", "Add bail") {
+                    it.add(SObj(0, "Bail", "jumpring", mapOf("id" to 3.0, "wire" to 0.9), z = -7.75 - 2.4 + 0.6, y = 0.35, ry = 90.0))
+                },
+                LessonStep("Fuse the metal into one piece for casting, or keep the parts separate if you're fabricating it.", "Union metal", ::unionMetal),
+            ),
+        ),
+        Lesson(
             "Full eternity band", "Stone setting · shared-claw and pavé",
             "One stone, one seat cutter and a polar array do the work of twenty-six hand-placed stones.",
             listOf(

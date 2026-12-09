@@ -770,7 +770,9 @@ object Studio {
             "plate" -> CutItem(o.name, "sheet ${f(o.n("t"))} mm, blank ${f(o.n("l"))} × ${f(o.n("w"))} mm", o.n("l"), q)
             "shank" -> { val t = (o.n("tTop") + o.n("tBot")) / 2
                 CutItem(o.name, "bar ${f(max(o.n("wTop"), o.n("wBot")))} × ${f(max(o.n("tTop"), o.n("tBot")))} mm, forge the taper", (Geo3D.ringId(o.n("us")) + t) * PI, q) }
-            "bezel" -> CutItem(o.name, "bezel strip ${f(o.n("h"))} mm high, ${f(o.n("wall"))} mm thick", (o.n("size") + o.n("wall")) * PI + 0.5, q)
+            "bezel" -> { val bb = boundsOf(base(o)); val a = (bb[3] - bb[0] - o.n("wall")) / 2; val b = (bb[5] - bb[2] - o.n("wall")) / 2
+                // midline perimeter of the cup (Ramanujan, exact for circles), plus a hair for the solder seam
+                CutItem(o.name, "bezel strip ${f(o.n("h"))} mm high, ${f(o.n("wall"))} mm thick", PI * (3 * (a + b) - sqrt((3 * a + b) * (a + 3 * b))) + 0.3, q) }
             "gallery" -> CutItem(o.name, "round wire Ø${f(o.n("wire"))}", (o.n("size") + o.n("wire")) * PI, q)
             "jumpring" -> CutItem(o.name, "round wire Ø${f(o.n("wire"))}, coil on a ${f(o.n("id"))} mm mandrel", (o.n("id") + o.n("wire")) * PI, q)
             "prong" -> CutItem(o.name, "round wire Ø${f(o.n("r") * 2)}", o.n("h") + 2.0, q)

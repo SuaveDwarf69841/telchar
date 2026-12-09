@@ -145,6 +145,7 @@ fun studioLessonFor(techniqueId: String): Int? = when (techniqueId) {
     "filigree-basics", "twisted-wire", "granulation" -> 3
     "hand-engraving", "etching" -> 4
     "chasing", "repousse" -> 5
+    "bezel-setting", "tube-setting" -> 6
     else -> null
 }
 
