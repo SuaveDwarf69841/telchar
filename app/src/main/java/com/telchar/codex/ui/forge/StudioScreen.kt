@@ -585,7 +585,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         Eyebrow("Stone schedule", color = Forge.Mithril)
                         Spacer(Modifier.height(4.dp))
                         sched.forEach { l -> Text("${l.count} × ${GEMS[l.gem].name} ${l.cut} ${f2(l.size)} mm · ${f2(l.ct)} ct each · ${f2(l.ct * l.count)} ct", color = Forge.Text, style = MaterialTheme.typography.bodySmall, fontFamily = Mono) }
-                        val tight = remember(sc.objs) { Studio.fingerClearance(sc).filter { it.second < 0.5 } }
+                        val tight = remember(sc.objs, worlds) { Studio.fingerClearance(sc, worlds).filter { it.second < 0.5 } }
                         tight.take(4).forEach { (g, d) ->
                             Text("${g.name}: ${if (d < 0) "pokes ${f2(-d)} mm through the inside of the band" else "only ${f2(d)} mm above the finger"}. Keep culets at least 0.5 mm clear: raise the stone or the head.",
                                 color = Forge.Ember, style = MaterialTheme.typography.bodySmall, modifier = Modifier.clickable { st.change(sc.select(g.id), false) }.padding(vertical = 2.dp))

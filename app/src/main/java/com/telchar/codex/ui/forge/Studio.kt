@@ -1391,14 +1391,14 @@ object Studio {
     }
 
     /** For a ring: how close each stone comes to the finger, in mm (inside surface of the band). Negative means it pokes through. */
-    fun fingerClearance(s: Scene): List<Pair<SObj, Double>> {
+    fun fingerClearance(s: Scene, worlds: Map<Long, DoubleArray> = emptyMap()): List<Pair<SObj, Double>> {
         val band = s.objs.firstOrNull { !it.hidden && it.mat == "metal" && ringUs(it) != null } ?: return emptyList()
         val us = ringUs(band) ?: return emptyList()
         // a tagged mesh stores its ring centre in its own coordinates (it was baked at the origin), so add its move
         val tag = if (band.p.containsKey("ringCx")) null else ringTag(band)
         val cx = band.p["ringCx"]?.let { it + band.x } ?: tag!!.getValue("ringCx"); val cy = band.p["ringCy"]?.let { it + band.y } ?: tag!!.getValue("ringCy"); val rIn = Geo3D.ringId(us) / 2
         return s.objs.filter { it.mat == "gem" && !it.hidden }.map { g ->
-            val t = world(g); var best = Double.MAX_VALUE; var i = 0
+            val t = worlds[g.id] ?: world(g); var best = Double.MAX_VALUE; var i = 0
             while (i < t.size) { val d = hypot(t[i] - cx, t[i + 1] - cy); if (d < best) best = d; i += 3 }
             g to best - rIn
         }.sortedBy { it.second }
