@@ -21,11 +21,10 @@ import kotlin.math.sqrt
 
 /* Forge 3D renderer: painter's-algorithm software renderer with studio metal shading. Mirrors web/render3d.js. */
 
-data class Cam(val yaw: Double = -0.6, val pitch: Double = 0.35, val dist: Double = 60.0)
+data class Cam(val yaw: Double = -0.6, val pitch: Double = 0.35, val dist: Double = 60.0, val tx: Double = 0.0, val ty: Double = 2.0, val tz: Double = 0.0)
 
 object Render3D {
     val PRESETS = linkedMapOf("iso" to (-0.6 to 0.35), "front" to (0.0 to 0.0), "side" to (-PI / 2 to 0.0), "top" to (0.0 to PI / 2 - 0.001))
-    private val TARGET = doubleArrayOf(0.0, 2.0, 0.0)
     private val L1 = norm(0.4, 0.8, 0.45)
     private val L2 = norm(-0.6, 0.2, -0.5)
     private fun norm(x: Double, y: Double, z: Double): DoubleArray { val l = sqrt(x * x + y * y + z * z); return doubleArrayOf(x / l, y / l, z / l) }
@@ -43,7 +42,7 @@ object Render3D {
 
         val cy = cos(cam.yaw); val sy = sin(cam.yaw); val cp = cos(cam.pitch); val sp = sin(cam.pitch)
         val back = doubleArrayOf(sy * cp, sp, cy * cp); val right = doubleArrayOf(cy, 0.0, -sy); val up = doubleArrayOf(-sy * sp, cp, -cy * sp)
-        val ex = TARGET[0] + back[0] * cam.dist; val ey = TARGET[1] + back[1] * cam.dist; val ez = TARGET[2] + back[2] * cam.dist
+        val ex = cam.tx + back[0] * cam.dist; val ey = cam.ty + back[1] * cam.dist; val ez = cam.tz + back[2] * cam.dist
         val f = min(w, h) * 1.6
         val out = FloatArray(3)
         fun proj(x: Double, y: Double, z: Double): FloatArray {
@@ -160,7 +159,7 @@ fun Viewport3D(scene: List<Mesh>, cam: MutableState<Cam>, wire: Boolean, floorY:
                 cam.value = c.copy(
                     yaw = c.yaw - pan.x / density * 0.012,
                     pitch = (c.pitch + pan.y / density * 0.012).coerceIn(-1.5, 1.55),
-                    dist = (c.dist / zoom).coerceIn(18.0, 160.0),
+                    dist = (c.dist / zoom).coerceIn(18.0, 320.0),
                 )
             }
         },

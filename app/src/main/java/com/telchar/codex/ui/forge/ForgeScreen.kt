@@ -58,6 +58,7 @@ import org.json.JSONArray
 import org.json.JSONObject
 import java.text.DateFormat
 import java.util.Date
+import kotlin.math.max
 import kotlin.math.roundToInt
 
 private data class SavedDesign(val name: String, val time: Long, val design: Design)
@@ -91,12 +92,24 @@ fun ForgeScreen() {
     val fig = remember(d, r) { if (d.mode == "ring3d") null else d.draw(r) }
     val r3 = remember(d) { if (d.mode == "ring3d") d.compute3() else null }
     val cam = remember { mutableStateOf(Cam()) }
+    // frame each piece when it changes
+    LaunchedEffect(d.piece, d.mode) { r3?.info?.target?.let { t -> cam.value = Cam(dist = max(30.0, r3.info.size * 2.5), tx = t[0], ty = t[1], tz = t[2]) } ?: run { cam.value = Cam() } }
+    // undo / redo: quick successive changes (a slider drag) coalesce into one step
+    val hist = remember { mutableStateListOf<Design>() }
+    val fut = remember { mutableStateListOf<Design>() }
+    var lastChange by remember { mutableStateOf(0L) }
+    fun change(n: Design) {
+        if (n == d) return
+        val now = System.currentTimeMillis()
+        if (now - lastChange > 700) { hist.add(d); if (hist.size > 60) hist.removeAt(0) }
+        fut.clear(); lastChange = now; d = n
+    }
     val wire = remember { mutableStateOf(false) }
     val stlLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("model/stl")) { uri ->
         val res = r3 ?: return@rememberLauncherForActivityResult
         if (uri != null) {
             val ok = runCatching {
-                context.contentResolver.openOutputStream(uri)?.use { it.write(Geo3D.stlBinary(res.scene.filter { m -> m.kind == "metal" }, "ring")) }
+                context.contentResolver.openOutputStream(uri)?.use { it.write(Geo3D.stlBinary(res.scene.filter { m -> m.kind == "metal" }, d.piece, 1 + d.shrink / 100)) }
             }.isSuccess
             Toast.makeText(context, if (ok) "STL saved" else "Could not save STL", Toast.LENGTH_SHORT).show()
         }
@@ -106,9 +119,15 @@ fun ForgeScreen() {
         LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
             item { Header("The Forge", "Jewellery CAD", accent = Forge.Ember) }
             item {
-                Box16 { Choices(listOf("ring3d", "ring", "pendant"), d.mode, labels = listOf("◉ 3D ring", "◯ Ring plan", "◇ Pendant")) { d = d.copy(mode = it, setting = if (it == "pendant" && d.setting == "channel") "bezel" else d.setting) } }
+                Box16 { Choices(listOf("ring3d", "ring", "pendant"), d.mode, labels = listOf("◉ 3D CAD", "◯ Ring plan", "◇ Pendant plan")) { d = d.copy(mode = it, setting = if (it == "pendant" && d.setting == "channel") "bezel" else d.setting) } }
             }
-            if (r3 != null) forge3dItems(d, r3, cam, wire, onChange = { d = it }, onExportStl = { stlLauncher.launch("telchar-ring-us${fmt(d.us)}.stl") })
+            if (r3 != null) forge3dItems(
+                d, r3, cam, wire, onChange = { change(it) },
+                onExportStl = { stlLauncher.launch("telchar-${d.piece}${if (d.piece == "ring" || d.piece == "signet") "-us" + fmt(d.us) else ""}.stl") },
+                canUndo = hist.isNotEmpty(), canRedo = fut.isNotEmpty(),
+                onUndo = { if (hist.isNotEmpty()) { fut.add(d); d = hist.removeAt(hist.lastIndex); lastChange = 0L } },
+                onRedo = { if (fut.isNotEmpty()) { hist.add(d); d = fut.removeAt(fut.lastIndex); lastChange = 0L } },
+            )
             else {
             item { FigureView(fig!!, Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) }
             item {
@@ -207,14 +226,14 @@ fun ForgeScreen() {
                         val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, r3?.let { d.spec3(it) } ?: d.specText(r))
                         context.startActivity(Intent.createChooser(send, "Share spec sheet"))
                     }
-                    ActionChip("Reset", Forge.Muted) { d = Design() }
+                    ActionChip("Reset", Forge.Muted) { change(Design()) }
                 }
             }
             if (saved.isEmpty()) item {
                 Text("Saved designs appear here.", color = Forge.Muted, modifier = Modifier.padding(20.dp))
             }
             itemsIndexed(saved, key = { _, s -> s.time }) { i, s ->
-                Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = Forge.Ember, onClick = { d = s.design }) {
+                Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = Forge.Ember, onClick = { change(s.design) }) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
                             Text(s.name, style = MaterialTheme.typography.titleMedium, color = Forge.Text)

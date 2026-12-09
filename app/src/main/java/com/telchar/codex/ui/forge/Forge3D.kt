@@ -53,7 +53,13 @@ data class Forge3Result(
     val cost: Double,
     val dims: GemDims?,
     val headHeight: Double,
+    val piece: String = "ring",
+    val pair: Int = 1,
+    val info: LayoutInfo = LayoutInfo(),
 )
+
+/** Typical casting shrinkage from resin or wax model to finished metal, per cent, by METALS index. */
+val SHRINK = listOf(1.5, 1.5, 1.3, 1.3, 1.3, 1.3, 1.4, 1.3, 2.0, 1.8, 1.5, 1.5, 1.0)
 
 private fun hexColor(s: String): Int = (0xFF shl 24) or s.removePrefix("#").toInt(16)
 private fun f1(x: Double) = "%.1f".format(x)
@@ -62,11 +68,12 @@ private fun f2(x: Double) = "%.2f".format(x)
 fun Design.ringSpec() = RingSpec(
     us, profile, wTop, wBot, tTop, tBot, cut3, stoneMm, head, setH, prongD,
     style, style != "eternity" && pave, paveDeg, meleeMm, sideRatio, etern, eternMm,
+    piece, sigShape, sigL, sigW, sigT, sigStone, bId, bW, bT, cuffGap, pShape3, pL, pWd, pT, eType, hoopD, hoopT,
 )
 
 fun Design.compute3(): Forge3Result {
     val m = METALS[metal]; val st = GEMS[stone]; val ml = GEMS[meleeGem]; val spec = ringSpec()
-    val build = Geo3D.buildRing(spec, hexColor(m.color), hexColor(st.color), hexColor(ml.color))
+    val build = Geo3D.buildPiece(spec, hexColor(m.color), hexColor(st.color), hexColor(ml.color))
     val scene = build.meshes; val info = build.info
     val rawVol = scene.filter { it.kind == "metal" }.sumOf { abs(Geo3D.volume(it.t)) }
     val metalVol = max(0.0, rawVol - info.seat)
@@ -76,28 +83,58 @@ fun Design.compute3(): Forge3Result {
     }
     val ct = groups.firstOrNull { it.part == "Centre stone" }?.ct ?: 0.0
     val tcw = groups.sumOf { it.ct }; val stones = groups.sumOf { it.count }
-    val eter = style == "eternity"
-    val gd = if (!eter && cut3 != "none" && head != "none") Geo3D.gemDims(cut3, stoneMm) else null
+    val isRing = piece == "ring"; val eter = isRing && style == "eternity"
+    val hasStone = isRing || piece == "pendant" || (piece == "earring" && eType == "stud") || (piece == "signet" && sigStone)
+    val gd = if (hasStone && !eter && cut3 != "none" && head != "none") Geo3D.gemDims(cut3, stoneMm) else null
     val pd = if (prongD > 0) prongD else gd?.let { Geo3D.autoProng(it) } ?: 0.0
     val notes = mutableListOf<String>(); val bom = mutableListOf<String>()
-    if (tBot < 1.2) notes += "Shank under 1.2 mm thick at the base will bend out of round; 1.4 mm or more is safer."
-    if (min(wTop, wBot) < 1.6) notes += "Bands under 1.6 mm wide are fragile and hard to size."
+    if ((isRing || piece == "signet") && tBot < 1.2) notes += "Shank under 1.2 mm thick at the base will bend out of round; 1.4 mm or more is safer."
+    if (isRing && min(wTop, wBot) < 1.6) notes += "Bands under 1.6 mm wide are fragile and hard to size."
     if (gd != null && head.startsWith("prong") && pd < 0.8) notes += "Prongs of ${f1(pd)} mm are thin for a ring; 0.9 mm or more holds better and survives re-tipping."
     if (gd != null && st.mohs < 7) notes += "${st.name} (Mohs ${fmt(st.mohs)}) is soft for a daily ring: a bezel protects it best."
     if (gd != null && head != "bezel" && setH > gd.pav + 3.5) notes += "A tall head snags on clothing; lower the setting height or choose a basket head."
     if (gd != null && st.name in listOf("Opal", "Emerald", "Tanzanite")) notes += "${st.name}: set after all soldering and never pickle or ultrasonic it."
-    val usesMelee = !eter && (style == "halo" || pave)
+    val usesMelee = isRing && !eter && (style == "halo" || pave)
     if (usesMelee && meleeMm < 1.0) notes += "Melee under 1.0 mm is slow to set and hard to match; 1.1 to 1.5 mm is the trade standard."
     if (usesMelee && ml.mohs < 7.5) notes += "${ml.name} melee (Mohs ${fmt(ml.mohs)}) will scuff and chip in pavé; diamond, moissanite, sapphire or ruby wear far better."
-    if (!eter && pave && info.paveCount == 0) notes += "The band is too narrow for ${f1(meleeMm)} mm pavé: widen the top to at least ${f1(meleeMm + 0.7)} mm or use smaller melee."
-    if (!eter && pave && info.paveCount > 0 && tTop < 1.6) notes += "Pavé needs depth for the seats: make the shank at least 1.6 mm thick at the top."
+    if (isRing && !eter && pave && info.paveCount == 0) notes += "The band is too narrow for ${f1(meleeMm)} mm pavé: widen the top to at least ${f1(meleeMm + 0.7)} mm or use smaller melee."
+    if (isRing && !eter && pave && info.paveCount > 0 && tTop < 1.6) notes += "Pavé needs depth for the seats: make the shank at least 1.6 mm thick at the top."
     if (eter) {
         if (info.eternCount == 0) notes += "Stones of ${f1(eternMm)} mm don't fit this band: widen it to ${f1(eternMm + 0.8)} mm."
         else if (eternMm > min(wTop, wBot) - 0.6) notes += "Leave at least 0.3 mm of metal each side of eternity stones."
         if (etern == "full") notes += "A full eternity cannot be resized: confirm the finger size with a sizing gauge before casting."
     }
-    if (tcw > 1.2 && tTop < 1.8) notes += "${f2(tcw)} ct on top is heavy: thicken the top of the shank to 1.8 mm or more so it does not spin or bend."
-    bom += "Shank: ${m.name} $profile, ${f1(wTop)}→${f1(wBot)} mm wide, ${f1(tTop)}→${f1(tBot)} mm thick, US ${fmt(us)}"
+    if (isRing && tcw > 1.2 && tTop < 1.8) notes += "${f2(tcw)} ct on top is heavy: thicken the top of the shank to 1.8 mm or more so it does not spin or bend."
+    when (piece) {
+        "signet" -> {
+            if (sigT < 1.5) notes += "A face under 1.5 mm deep is too shallow for a seal; allow 2 mm or more for deep intaglio engraving."
+            if (sigW > sigL * 1.25) notes += "A face much wider than it is long overhangs the finger; most signets are as long as or longer than they are wide."
+            notes += "Seals are engraved in reverse (mirror image) so the impression reads correctly in wax."
+            bom += "Signet face: $sigShape ${f1(sigL)} × ${f1(sigW)} mm, ${f1(sigT)} mm deep, ${f1(info.faceArea)} mm² to engrave"
+        }
+        "bangle" -> {
+            if (bT < 1.6) notes += "Bangles under 1.6 mm thick dent and go oval in wear; 2 mm or more is safer."
+            if (cuffGap > 0 && cuffGap < 25) notes += "A cuff opening under 25° is hard to slip over the wrist; most cuffs open 25° to 40°."
+            if (cuffGap == 0.0 && bId < 58) notes += "A closed bangle must pass over the knuckles: measure the hand at its widest with the fingers together."
+            if (cuffGap > 0) notes += "Work-harden a cuff after shaping (planish or tumble) so it keeps its spring."
+            bom += "${if (cuffGap > 0) "Cuff" else "Bangle"}: ${m.name} $profile stock ${f1(bW)} × ${f1(bT)} mm, cut ${f1(PI * (bId + bT) * (1 - cuffGap / 360) + if (cuffGap > 0) 0.0 else 0.5)} mm"
+        }
+        "pendant" -> {
+            if (pT < 0.8) notes += "Plates under 0.8 mm flex and dent; use 1.0 mm or more."
+            if (gd != null && gd.w > pWd - 2) notes += "The stone nearly fills the plate: leave at least 1 mm of metal around the setting."
+            bom += "Plate: ${m.name} $pShape3 ${f1(pL)} × ${f1(pWd)} mm, ${f1(pT)} mm thick"
+            bom += "Bail: 1.1 mm wire jump ring, 4.2 mm OD, soldered closed"
+        }
+        "earring" -> {
+            if (eType == "hoop") {
+                if (hoopT < 1.2) notes += "Hoops under 1.2 mm wire bend easily; use 1.5 mm or more, or hollow tube for big hoops."
+                bom += "2 × hoop ${f1(hoopD)} mm Ø in ${f1(hoopT)} mm wire, ${f1(PI * hoopD * 0.94)} mm each"
+                bom += "2 × 0.8 mm latch posts"
+            } else bom += "2 × 0.8 mm (20 ga) posts, 10 mm long, with friction or screw backs"
+            if (gd != null && gd.l > 9) notes += "Studs over 9 mm tip forward on the ear: add a larger back or a post nearer the top."
+        }
+    }
+    if (isRing || piece == "signet") bom += "Shank: ${m.name} $profile, ${f1(wTop)}→${f1(wBot)} mm wide, ${f1(tTop)}→${f1(tBot)} mm thick, US ${fmt(us)}"
     if (gd != null) {
         bom += "Centre: ${st.name} $cut3 ${f1(gd.l)}${if (gd.l != gd.w) " × " + f1(gd.w) else ""} mm, ≈ ${f2(ct)} ct"
         if (head.startsWith("prong") || head.startsWith("basket"))
@@ -113,16 +150,29 @@ fun Design.compute3(): Forge3Result {
         (if (info.paveCount > 0) ", pavé in ${info.paveRows} row${if (info.paveRows > 1) "s" else ""}" else "") +
         (if (info.haloCount > 0) ", halo of ${info.haloCount}" else "") + "; beads raised and bright-cut"
     bom += "Wax / resin model ≈ ${f2(metalVol / 1000)} g · cast ≈ ${f2(metalVol / 1000 * m.density * 1.4)} g metal with sprue"
-    val grams = metalVol / 1000 * m.density
-    val cost = if (price > 0 || stonePrice > 0 || labour > 0) grams * 1.08 * price + (if (gd != null) stonePrice else 0.0) + labour else 0.0
+    val pair = if (info.pair) 2 else 1
+    val grams = metalVol / 1000 * m.density * pair
+    val cost = if (price > 0 || stonePrice > 0 || labour > 0) grams * 1.08 * price + (if (gd != null) stonePrice * pair else 0.0) + labour else 0.0
     val headH = gd?.let { Geo3D.lift(spec, it) + it.crown } ?: 0.0
-    return Forge3Result(scene, m, st, Geo3D.ringId(us), metalVol, ct, tcw, stones, groups, scene.sumOf { it.t.size / 9 }, grams, notes, bom, cost, gd, headH)
+    return Forge3Result(scene, m, st, Geo3D.ringId(us), metalVol * pair, ct, tcw * pair, stones * pair, groups, scene.sumOf { it.t.size / 9 }, grams, notes, bom, cost, gd, headH, piece, pair, info)
+}
+
+/** Weight of this design across a range of sizes, in the chosen metal. */
+fun Design.sizeRange(r: Forge3Result): List<Pair<String, Double>> {
+    fun vol(spec: RingSpec): Double { val b = Geo3D.buildPiece(spec, 0, 0, 0); return b.meshes.filter { it.kind == "metal" }.sumOf { abs(Geo3D.volume(it.t)) } - b.info.seat }
+    val spec = ringSpec(); val cur = vol(spec); val base = r.metalVol / r.pair; val dens = r.metal.density
+    return when (piece) {
+        "ring", "signet" -> (4..12).map { u -> "US $u · ${f1(Geo3D.ringId(u.toDouble()))} mm" to (base + vol(spec.copy(us = u.toDouble())) - cur) / 1000 * dens }
+        "bangle" -> listOf(54, 57, 60, 63, 66, 69, 72).map { dd -> "$dd mm ID" to (base + vol(spec.copy(bId = dd.toDouble())) - cur) / 1000 * dens }
+        else -> emptyList()
+    }
 }
 
 fun Design.spec3(r: Forge3Result): String = buildList {
-    add("TELCHAR FORGE · 3D ring spec")
+    add("TELCHAR FORGE · 3D $piece spec")
     add("Metal: ${r.metal.name}")
-    add("US ${fmt(us)} · ID ${f2(r.id)} mm")
+    if (piece == "ring" || piece == "signet") add("US ${fmt(us)} · ID ${f2(r.id)} mm")
+    if (shrink > 0) add("STL scaled ${f2(100 + shrink)}% for casting shrinkage")
     add("Metal volume ${f1(r.metalVol)} mm³ · weight ${f2(r.grams)} g")
     r.bom.forEach { add(" - $it") }
     if (r.notes.isNotEmpty()) { add("Checks:"); r.notes.forEach { add(" - $it") } }
@@ -133,35 +183,62 @@ fun Design.spec3(r: Forge3Result): String = buildList {
 fun LazyListScope.forge3dItems(
     d: Design, r: Forge3Result, cam: MutableState<Cam>, wire: MutableState<Boolean>,
     onChange: (Design) -> Unit, onExportStl: () -> Unit,
+    canUndo: Boolean = false, canRedo: Boolean = false, onUndo: () -> Unit = {}, onRedo: () -> Unit = {},
 ) {
     item {
+        Box(Modifier.padding(horizontal = 16.dp)) {
+            Choices(Geo3D.PIECES.map { it.first }, d.piece, labels = Geo3D.PIECES.map { it.second }) { onChange(d.copy(piece = it)) }
+        }
+    }
+    item {
         Box(Modifier.padding(horizontal = 16.dp, vertical = 8.dp).fillMaxWidth().aspectRatio(1f).border(1.dp, Forge.Line)) {
-            Viewport3D(r.scene, cam, wire.value, -r.id / 2 - d.tBot - 0.5, Modifier.fillMaxWidth().aspectRatio(1f))
+            Viewport3D(r.scene, cam, wire.value, r.info.floorY ?: (-r.id / 2 - d.tBot - 0.5), Modifier.fillMaxWidth().aspectRatio(1f))
             Text("${"%,d".format(r.tris)} TRIS · DRAG TO ORBIT · PINCH TO ZOOM", style = MaterialTheme.typography.labelSmall, fontFamily = Mono, color = Forge.Muted, modifier = Modifier.padding(8.dp))
             Row(Modifier.align(Alignment.BottomStart).padding(8.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 Render3D.PRESETS.forEach { (k, v) -> ViewChip(k, false) { cam.value = cam.value.copy(yaw = v.first, pitch = v.second) } }
                 ViewChip("wire", wire.value) { wire.value = !wire.value }
+            }
+            Row(Modifier.align(Alignment.TopEnd).padding(6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                ViewChip("↶", false, enabled = canUndo) { onUndo() }
+                ViewChip("↷", false, enabled = canRedo) { onRedo() }
             }
         }
     }
     item {
         Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                Readout("Metal weight", "${f2(r.grams)} g", big = true, modifier = Modifier.weight(1f))
+                Readout(if (r.pair > 1) "Metal weight · pair" else "Metal weight", "${f2(r.grams)} g", big = true, modifier = Modifier.weight(1f))
                 Readout(
                     if (r.stones > 1) "Total carat · ${r.stones} stones" else if (r.dims != null) "Centre stone" else "Metal volume",
                     if (r.stones > 0) "≈ ${f2(r.tcw)} ct" else "${f1(r.metalVol)} mm³", big = true, modifier = Modifier.weight(1f),
                 )
             }
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                Readout("Inner Ø · US ${fmt(d.us)}", "${f2(r.id)} mm", modifier = Modifier.weight(1f))
-                val uk = UK.getOrElse(((r.id * PI - 37.8) / 0.625).roundToInt()) { "?" }
-                Readout("UK / EU", "$uk / ${(r.id * PI).roundToInt()}", modifier = Modifier.weight(1f))
+                when (r.piece) {
+                    "ring", "signet" -> {
+                        Readout("Inner Ø · US ${fmt(d.us)}", "${f2(r.id)} mm", modifier = Modifier.weight(1f))
+                        val uk = UK.getOrElse(((r.id * PI - 37.8) / 0.625).roundToInt()) { "?" }
+                        Readout("UK / EU", "$uk / ${(r.id * PI).roundToInt()}", modifier = Modifier.weight(1f))
+                    }
+                    "bangle" -> {
+                        Readout("Inner Ø", "${f1(d.bId)} mm", modifier = Modifier.weight(1f))
+                        Readout("Inner circumference", "${f1(d.bId * PI)} mm", modifier = Modifier.weight(1f))
+                    }
+                    "pendant" -> {
+                        Readout("Size", "${f1(d.pL)} × ${f1(d.pWd)} mm", modifier = Modifier.weight(1f))
+                        Readout("Plate", "${f1(d.pT)} mm", modifier = Modifier.weight(1f))
+                    }
+                    else -> {
+                        Readout("Per earring", "${f2(r.grams / 2)} g", modifier = Modifier.weight(1f))
+                        Readout(if (d.eType == "hoop") "Hoop" else "Post", if (d.eType == "hoop") "${f1(d.hoopD)} mm Ø" else "0.8 × 10 mm", modifier = Modifier.weight(1f))
+                    }
+                }
             }
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 if (r.stones > 1 && r.dims != null) Readout("Centre stone", "≈ ${f2(r.ct)} ct", modifier = Modifier.weight(1f))
                 else Readout("Metal volume", "${f1(r.metalVol)} mm³", modifier = Modifier.weight(1f))
-                Readout("Head height", if (r.dims != null) "${f1(r.headHeight)} mm" else "—", modifier = Modifier.weight(1f))
+                if (r.dims != null) Readout("Head height", "${f1(r.headHeight)} mm", modifier = Modifier.weight(1f))
+                else Readout("Wax model", "${f2(r.metalVol / 1000)} g", modifier = Modifier.weight(1f))
             }
             if (r.cost > 0) Readout("Quote estimate", f2(r.cost), big = true, modifier = Modifier.fillMaxWidth())
         }
@@ -176,68 +253,156 @@ fun LazyListScope.forge3dItems(
             }
         }
     }
-    item { Sec("Shank") }
-    item {
-        Controls {
-            Label("Metal")
-            Choices(METALS.map { it.name }, METALS[d.metal].name) { n -> onChange(d.copy(metal = METALS.indexOfFirst { it.name == n })) }
-            SliderRow("US size", d.us, 3.0, 13.0, 0.25, "") { onChange(d.copy(us = it)) }
-            Label("Profile")
-            Choices(Geo3D.PROFILES3.keys.toList(), d.profile) { onChange(d.copy(profile = it)) }
-            SliderRow("Width at top", d.wTop, 1.4, 8.0, 0.1) { onChange(d.copy(wTop = it)) }
-            SliderRow("Width at base", d.wBot, 1.4, 8.0, 0.1) { onChange(d.copy(wBot = it)) }
-            SliderRow("Thickness at top", d.tTop, 1.0, 3.5, 0.1) { onChange(d.copy(tTop = it)) }
-            SliderRow("Thickness at base", d.tBot, 1.0, 3.5, 0.1) { onChange(d.copy(tBot = it)) }
-        }
-    }
-    item { Sec("Style") }
-    item {
-        Controls {
-            Label("Layout")
-            Choices(Geo3D.STYLES.map { it.first }, d.style, labels = Geo3D.STYLES.map { it.second }) { onChange(d.copy(style = it)) }
-        }
-    }
-    if (d.style == "eternity") {
-        item { Sec("Eternity stones") }
+    when (d.piece) {
+        "ring" -> {
+        item { Sec("Shank") }
         item {
             Controls {
-                Label("Coverage")
-                Choices(listOf("half", "full"), d.etern, labels = listOf("Half eternity", "Full eternity")) { onChange(d.copy(etern = it)) }
-                Label("Gem")
-                Choices(GEMS.map { it.name }, GEMS[d.meleeGem].name) { n -> onChange(d.copy(meleeGem = GEMS.indexOfFirst { it.name == n })) }
-                SliderRow("Stone size", d.eternMm, 1.0, 5.0, 0.05) { onChange(d.copy(eternMm = it)) }
+                Label("Metal")
+                Choices(METALS.map { it.name }, METALS[d.metal].name) { n -> onChange(d.copy(metal = METALS.indexOfFirst { it.name == n })) }
+                SliderRow("US size", d.us, 3.0, 13.0, 0.25, "") { onChange(d.copy(us = it)) }
+                Label("Profile")
+                Choices(Geo3D.PROFILES3.keys.toList(), d.profile) { onChange(d.copy(profile = it)) }
+                SliderRow("Width at top", d.wTop, 1.4, 8.0, 0.1) { onChange(d.copy(wTop = it)) }
+                SliderRow("Width at base", d.wBot, 1.4, 8.0, 0.1) { onChange(d.copy(wBot = it)) }
+                SliderRow("Thickness at top", d.tTop, 1.0, 3.5, 0.1) { onChange(d.copy(tTop = it)) }
+                SliderRow("Thickness at base", d.tBot, 1.0, 3.5, 0.1) { onChange(d.copy(tBot = it)) }
             }
         }
-    } else {
-        item { Sec("Centre stone & head") }
+        item { Sec("Style") }
         item {
             Controls {
-                Label("Cut")
-                Choices(Geo3D.CUTS3, d.cut3) { onChange(d.copy(cut3 = it)) }
-                if (d.cut3 != "none") {
+                Label("Layout")
+                Choices(Geo3D.STYLES.map { it.first }, d.style, labels = Geo3D.STYLES.map { it.second }) { onChange(d.copy(style = it)) }
+            }
+        }
+        if (d.style == "eternity") {
+            item { Sec("Eternity stones") }
+            item {
+                Controls {
+                    Label("Coverage")
+                    Choices(listOf("half", "full"), d.etern, labels = listOf("Half eternity", "Full eternity")) { onChange(d.copy(etern = it)) }
                     Label("Gem")
-                    Choices(GEMS.map { it.name }, GEMS[d.stone].name) { n -> onChange(d.copy(stone = GEMS.indexOfFirst { it.name == n })) }
-                    SliderRow("Stone length", d.stoneMm, 2.0, 14.0, 0.1) { onChange(d.copy(stoneMm = it)) }
-                    Label("Head")
-                    Choices(Geo3D.HEADS.map { it.first }, d.head, labels = Geo3D.HEADS.map { it.second }) { onChange(d.copy(head = it)) }
-                    if (d.head != "bezel" && d.head != "none") {
-                        SliderRow("Setting height", d.setH, 2.0, 8.0, 0.1) { onChange(d.copy(setH = it)) }
-                        SliderRow("Prong Ø (0 = auto)", d.prongD, 0.0, 1.8, 0.05) { onChange(d.copy(prongD = it)) }
+                    Choices(GEMS.map { it.name }, GEMS[d.meleeGem].name) { n -> onChange(d.copy(meleeGem = GEMS.indexOfFirst { it.name == n })) }
+                    SliderRow("Stone size", d.eternMm, 1.0, 5.0, 0.05) { onChange(d.copy(eternMm = it)) }
+                }
+            }
+        } else {
+            item { Sec("Centre stone & head") }
+            item {
+                Controls {
+                    Label("Cut")
+                    Choices(Geo3D.CUTS3, d.cut3) { onChange(d.copy(cut3 = it)) }
+                    if (d.cut3 != "none") {
+                        Label("Gem")
+                        Choices(GEMS.map { it.name }, GEMS[d.stone].name) { n -> onChange(d.copy(stone = GEMS.indexOfFirst { it.name == n })) }
+                        SliderRow("Stone length", d.stoneMm, 2.0, 14.0, 0.1) { onChange(d.copy(stoneMm = it)) }
+                        Label("Head")
+                        Choices(Geo3D.HEADS.map { it.first }, d.head, labels = Geo3D.HEADS.map { it.second }) { onChange(d.copy(head = it)) }
+                        if (d.head != "bezel" && d.head != "none") {
+                            SliderRow("Setting height", d.setH, 2.0, 8.0, 0.1) { onChange(d.copy(setH = it)) }
+                            SliderRow("Prong Ø (0 = auto)", d.prongD, 0.0, 1.8, 0.05) { onChange(d.copy(prongD = it)) }
+                        }
+                        if (d.style == "three") SliderRow("Side stones (× centre)", d.sideRatio, 0.3, 0.9, 0.05, "") { onChange(d.copy(sideRatio = it)) }
                     }
-                    if (d.style == "three") SliderRow("Side stones (× centre)", d.sideRatio, 0.3, 0.9, 0.05, "") { onChange(d.copy(sideRatio = it)) }
+                }
+            }
+            item { Sec("Accent melee") }
+            item {
+                Controls {
+                    Label("Pavé shoulders")
+                    Choices(listOf("off", "on"), if (d.pave) "on" else "off", labels = listOf("Off", "On")) { onChange(d.copy(pave = it == "on")) }
+                    if (d.pave) SliderRow("Pavé length", d.paveDeg, 15.0, 150.0, 5.0, "°") { onChange(d.copy(paveDeg = it)) }
+                    if (d.pave || d.style == "halo") {
+                        Label("Melee gem")
+                        Choices(GEMS.map { it.name }, GEMS[d.meleeGem].name) { n -> onChange(d.copy(meleeGem = GEMS.indexOfFirst { it.name == n })) }
+                        SliderRow("Melee size", d.meleeMm, 0.8, 2.5, 0.05) { onChange(d.copy(meleeMm = it)) }
+                    }
                 }
             }
         }
-        item { Sec("Accent melee") }
+        }
+        "signet" -> {
+            item { Sec("Shank") }
+            item {
+                Controls {
+                    MetalChoice(d, onChange)
+                    SliderRow("US size", d.us, 3.0, 13.0, 0.25, "") { onChange(d.copy(us = it)) }
+                    Label("Profile")
+                    Choices(Geo3D.PROFILES3.keys.toList(), d.profile) { onChange(d.copy(profile = it)) }
+                    SliderRow("Width at base", d.wBot, 1.4, 8.0, 0.1) { onChange(d.copy(wBot = it)) }
+                    SliderRow("Thickness at top", d.tTop, 1.0, 3.5, 0.1) { onChange(d.copy(tTop = it)) }
+                    SliderRow("Thickness at base", d.tBot, 1.0, 3.5, 0.1) { onChange(d.copy(tBot = it)) }
+                }
+            }
+            item { Sec("Signet face") }
+            item {
+                Controls {
+                    Label("Shape")
+                    Choices(Geo3D.SIGNETS, d.sigShape) { onChange(d.copy(sigShape = it)) }
+                    SliderRow("Face length", d.sigL, 6.0, 22.0, 0.5) { onChange(d.copy(sigL = it)) }
+                    SliderRow("Face width", d.sigW, 6.0, 22.0, 0.5) { onChange(d.copy(sigW = it)) }
+                    SliderRow("Face depth", d.sigT, 0.8, 5.0, 0.1) { onChange(d.copy(sigT = it)) }
+                    Label("Set a stone in the face")
+                    Choices(listOf("no", "yes"), if (d.sigStone) "yes" else "no", labels = listOf("No", "Yes")) { onChange(d.copy(sigStone = it == "yes")) }
+                }
+            }
+            if (d.sigStone) stoneItems(d, onChange)
+        }
+        "bangle" -> {
+            item { Sec("Bangle") }
+            item {
+                Controls {
+                    MetalChoice(d, onChange)
+                    Label("Profile")
+                    Choices(Geo3D.PROFILES3.keys.toList(), d.profile) { onChange(d.copy(profile = it)) }
+                    SliderRow("Inner diameter", d.bId, 45.0, 80.0, 0.5) { onChange(d.copy(bId = it)) }
+                    SliderRow("Width", d.bW, 1.5, 30.0, 0.5) { onChange(d.copy(bW = it)) }
+                    SliderRow("Thickness", d.bT, 1.0, 5.0, 0.1) { onChange(d.copy(bT = it)) }
+                    SliderRow("Cuff opening (0 = closed)", d.cuffGap, 0.0, 90.0, 1.0, "°") { onChange(d.copy(cuffGap = it)) }
+                }
+            }
+        }
+        "pendant" -> {
+            item { Sec("Pendant plate") }
+            item {
+                Controls {
+                    MetalChoice(d, onChange)
+                    Label("Shape")
+                    Choices(Geo3D.PENDANTS, d.pShape3) { onChange(d.copy(pShape3 = it)) }
+                    SliderRow("Length", d.pL, 8.0, 50.0, 0.5) { onChange(d.copy(pL = it)) }
+                    SliderRow("Width", d.pWd, 8.0, 40.0, 0.5) { onChange(d.copy(pWd = it)) }
+                    SliderRow("Thickness", d.pT, 0.5, 3.0, 0.1) { onChange(d.copy(pT = it)) }
+                }
+            }
+            stoneItems(d, onChange)
+        }
+        else -> {
+            item { Sec("Earring (pair)") }
+            item {
+                Controls {
+                    MetalChoice(d, onChange)
+                    Label("Type")
+                    Choices(listOf("stud", "hoop"), d.eType, labels = listOf("Stud", "Hoop")) { onChange(d.copy(eType = it)) }
+                    if (d.eType == "hoop") {
+                        SliderRow("Hoop diameter", d.hoopD, 8.0, 60.0, 0.5) { onChange(d.copy(hoopD = it)) }
+                        SliderRow("Wire thickness", d.hoopT, 0.8, 4.0, 0.1) { onChange(d.copy(hoopT = it)) }
+                    }
+                }
+            }
+            if (d.eType == "stud") stoneItems(d, onChange)
+        }
+    }
+    val range = d.sizeRange(r)
+    if (range.isNotEmpty()) {
+        item { Sec(if (d.piece == "bangle") "Weight across sizes" else "Weight across ring sizes") }
         item {
-            Controls {
-                Label("Pavé shoulders")
-                Choices(listOf("off", "on"), if (d.pave) "on" else "off", labels = listOf("Off", "On")) { onChange(d.copy(pave = it == "on")) }
-                if (d.pave) SliderRow("Pavé length", d.paveDeg, 15.0, 150.0, 5.0, "°") { onChange(d.copy(paveDeg = it)) }
-                if (d.pave || d.style == "halo") {
-                    Label("Melee gem")
-                    Choices(GEMS.map { it.name }, GEMS[d.meleeGem].name) { n -> onChange(d.copy(meleeGem = GEMS.indexOfFirst { it.name == n })) }
-                    SliderRow("Melee size", d.meleeMm, 0.8, 2.5, 0.05) { onChange(d.copy(meleeMm = it)) }
+            Plate(Modifier.padding(horizontal = 16.dp), accent = Forge.Mithril) {
+                range.forEach { (label, g) ->
+                    Row(Modifier.fillMaxWidth().padding(vertical = 3.dp)) {
+                        Text(label, color = Forge.Text, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.weight(1f))
+                        Text("${f2(g)} g", fontFamily = Mono, color = Forge.Muted, style = MaterialTheme.typography.bodyMedium)
+                    }
                 }
             }
         }
@@ -263,6 +428,21 @@ fun LazyListScope.forge3dItems(
             MoneyField("Labour", d.labour, Modifier.weight(1f)) { onChange(d.copy(labour = it)) }
         }
     }
+    item { Sec("Casting shrinkage") }
+    item {
+        Controls {
+            val typ = SHRINK.getOrElse(d.metal) { 1.5 }; val sc = 1 + d.shrink / 100
+            SliderRow("Scale the STL up by", d.shrink, 0.0, 3.0, 0.05, "%") { onChange(d.copy(shrink = it)) }
+            val ringish = d.piece == "ring" || d.piece == "signet"
+            Text(
+                "Metal shrinks as it cools in the flask. Typical for ${r.metal.name}: about ${fmt(typ)}%. " +
+                    if (d.shrink > 0) "The STL is exported at ${f2(sc * 100)}%" + (if (ringish) ", so the print has an inner Ø of ${f2(r.id * sc)} mm and casts back to ${f2(r.id)} mm." else ".")
+                    else "At 0% the STL is the finished size, for direct metal printing or a service that compensates for you.",
+                color = Forge.Muted, style = MaterialTheme.typography.bodySmall,
+            )
+            if (d.shrink != typ) ActionChip("Use ${fmt(typ)}%", Forge.Mithril) { onChange(d.copy(shrink = typ)) }
+        }
+    }
     item { Sec("Export") }
     item {
         Column(Modifier.padding(horizontal = 16.dp)) {
@@ -276,14 +456,41 @@ fun LazyListScope.forge3dItems(
 }
 
 @Composable
-private fun ViewChip(text: String, on: Boolean, onClick: () -> Unit) {
+private fun MetalChoice(d: Design, onChange: (Design) -> Unit) {
+    Label("Metal")
+    Choices(METALS.map { it.name }, METALS[d.metal].name) { n -> onChange(d.copy(metal = METALS.indexOfFirst { it.name == n })) }
+}
+
+private fun LazyListScope.stoneItems(d: Design, onChange: (Design) -> Unit) {
+    item { Sec("Stone") }
+    item {
+        Controls {
+            Label("Cut")
+            Choices(Geo3D.CUTS3, d.cut3) { onChange(d.copy(cut3 = it)) }
+            if (d.cut3 != "none") {
+                Label("Gem")
+                Choices(GEMS.map { it.name }, GEMS[d.stone].name) { n -> onChange(d.copy(stone = GEMS.indexOfFirst { it.name == n })) }
+                SliderRow("Stone length", d.stoneMm, 2.0, 14.0, 0.1) { onChange(d.copy(stoneMm = it)) }
+                Label("Head")
+                Choices(Geo3D.HEADS.map { it.first }, d.head, labels = Geo3D.HEADS.map { it.second }) { onChange(d.copy(head = it)) }
+                if (d.head != "bezel" && d.head != "none") {
+                    SliderRow("Setting height", d.setH, 2.0, 8.0, 0.1) { onChange(d.copy(setH = it)) }
+                    SliderRow("Prong Ø (0 = auto)", d.prongD, 0.0, 1.8, 0.05) { onChange(d.copy(prongD = it)) }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun ViewChip(text: String, on: Boolean, enabled: Boolean = true, onClick: () -> Unit) {
     Text(
         text, fontFamily = Mono, style = MaterialTheme.typography.labelMedium,
-        color = if (on) Forge.Ember else Forge.Text,
+        color = if (!enabled) Forge.Faint else if (on) Forge.Ember else Forge.Text,
         modifier = Modifier
             .background(Color(0xCC0B1016))
             .border(1.dp, if (on) Forge.Ember else Forge.Line)
-            .clickable(onClick = onClick)
+            .clickable(enabled = enabled, onClick = onClick)
             .padding(horizontal = 12.dp, vertical = 9.dp),
     )
 }

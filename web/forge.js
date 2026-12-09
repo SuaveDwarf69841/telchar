@@ -20,8 +20,11 @@ const UK = ['A','A½','B','B½','C','C½','D','D½','E','E½','F','F½','G','G½
 
 const CUTS3 = ['round', 'oval', 'princess', 'emerald', 'cushion', 'pear', 'marquise', 'heart', 'cabochon', 'none'];
 const HEADS = [['prong4', '4 prong'], ['prong6', '6 prong'], ['basket4', 'Basket 4'], ['basket', 'Basket 6'], ['bezel', 'Bezel'], ['none', 'None']];
+const PIECES = [['ring', 'Ring'], ['signet', 'Signet'], ['bangle', 'Bangle'], ['pendant', 'Pendant'], ['earring', 'Earring']];
+// typical casting shrinkage from resin or wax model to finished metal, per cent
+const SHRINK = [1.5, 1.5, 1.3, 1.3, 1.3, 1.3, 1.4, 1.3, 2.0, 1.8, 1.5, 1.5, 1.0];
 const STYLES = [['solitaire', 'Solitaire'], ['halo', 'Halo'], ['three', 'Three-stone'], ['eternity', 'Eternity']];
-const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, style: 'solitaire', pave: false, paveDeg: 50, meleeMm: 1.3, meleeGem: 0, sideRatio: 0.6, etern: 'half', eternMm: 2.5, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
+const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, style: 'solitaire', pave: false, paveDeg: 50, meleeMm: 1.3, meleeGem: 0, sideRatio: 0.6, etern: 'half', eternMm: 2.5, piece: 'ring', sigShape: 'oval', sigL: 12, sigW: 10, sigT: 2.5, sigStone: false, bId: 62, bW: 6, bT: 2.2, cuffGap: 0, pShape3: 'oval', pL: 22, pWd: 16, pT: 1.5, eType: 'stud', hoopD: 14, hoopT: 1.6, shrink: 0, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
   pShape: 'teardrop', pW: 18, pH: 26, pT: 1.2, bail: 'tube', border: 'twisted', price: 0, stonePrice: 0, labour: 0 };
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('telchar.' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('telchar.' + k, JSON.stringify(v)); } catch {} } };
 let S = Object.assign({}, DEF, store.get('forge', {}));
@@ -218,7 +221,7 @@ const num = (key, label) => `<label><span>${label}</span><input class="field" st
 
 function spec3() {
   const R = build3();
-  return [`TELCHAR FORGE · 3D ring spec`, `Metal: ${R.m[0]}`, `US ${S.us} · ID ${f2(R.id)} mm`, `Metal volume ${f1(R.metalVol)} mm³ · weight ${f2(R.grams)} g`,
+  return [`TELCHAR FORGE · 3D ${R.piece} spec`, `Metal: ${R.m[0]}`, ...(R.piece === 'ring' || R.piece === 'signet' ? [`US ${S.us} · ID ${f2(R.id)} mm`] : []), ...(S.shrink ? [`STL scaled ${f2(100 + S.shrink)}% for casting shrinkage`] : []), `Metal volume ${f1(R.metalVol)} mm³ · weight ${f2(R.grams)} g`,
     ...R.bom.map(b => ' - ' + b), ...(R.notes.length ? ['Checks:', ...R.notes.map(n => ' - ' + n)] : []), ...(R.cost ? [`Quote estimate: ${R.cost.toFixed(2)}`] : [])].join('\n');
 }
 function specText(R) {
@@ -231,11 +234,16 @@ function specText(R) {
 
 // ---------- 3D ring (Forge 2.0) ----------
 const G3 = () => window.TelcharGeo, R3 = () => window.TelcharRender;
-let cam3 = null, scene3 = null;
+let cam3 = null, scene3 = null, last3 = null;
+let hist = [], fut = [], lastJs = null, lastT = 0;
 function build3() {
   const D = { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0,
     style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm };
-  const r = G3().buildRing(D), m = METALS[S.metal], st = STONES[S.stone], ml = STONES[S.meleeGem];
+  const piece = S.piece || 'ring';
+  Object.assign(D, { piece, sigShape: S.sigShape, sigL: S.sigL, sigW: S.sigW, sigT: S.sigT, sigStone: S.sigStone, bId: S.bId, bW: S.bW, bT: S.bT, cuffGap: S.cuffGap,
+    pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, pT: S.pT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT });
+  const r = G3().buildPiece(D), m = METALS[S.metal], st = STONES[S.stone], ml = STONES[S.meleeGem];
+  last3 = r;
   const rawVol = r.meshes.reduce((a, x) => a + Math.abs(G3().volume(x.t)), 0), metalVol = Math.max(0, rawVol - r.info.seat);
   const gemColor = g => g.melee || g.part === 'Eternity stones' ? ml : st;
   scene3 = [...r.meshes.map(x => ({ ...x, color: m[2] })), ...r.gems.map(x => ({ ...x, color: gemColor(x)[3] }))];
@@ -245,27 +253,53 @@ function build3() {
   const groups = r.gems.map(g => ({ part: g.part, count: g.count, ct: ctOf(g), gem: gemColor(g) }));
   const centre = groups.find(g => g.part === 'Centre stone'), ct = centre ? centre.ct : 0, tcw = groups.reduce((a, g) => a + g.ct, 0);
   const stones = groups.reduce((a, g) => a + g.count, 0);
-  const eter = S.style === 'eternity';
-  const gd = !eter && S.cut3 !== 'none' && S.head !== 'none' ? G3().gemDims(S.cut3, S.stoneMm) : null;
+  const isRing = piece === 'ring', eter = isRing && S.style === 'eternity';
+  const hasStone = isRing || piece === 'pendant' || (piece === 'earring' && S.eType === 'stud') || (piece === 'signet' && S.sigStone);
+  const gd = hasStone && !eter && S.cut3 !== 'none' && S.head !== 'none' ? G3().gemDims(S.cut3, S.stoneMm) : null;
   const pd = S.prongD || (gd ? Math.min(1.4, Math.max(0.7, gd.W * 0.13)) : 0);
-  if (S.tBot < 1.2) notes.push('Shank under 1.2 mm thick at the base will bend out of round; 1.4 mm or more is safer.');
-  if (Math.min(S.wTop, S.wBot) < 1.6) notes.push('Bands under 1.6 mm wide are fragile and hard to size.');
+  if ((isRing || piece === 'signet') && S.tBot < 1.2) notes.push('Shank under 1.2 mm thick at the base will bend out of round; 1.4 mm or more is safer.');
+  if (isRing && Math.min(S.wTop, S.wBot) < 1.6) notes.push('Bands under 1.6 mm wide are fragile and hard to size.');
   if (gd && S.head.startsWith('prong') && pd < 0.8) notes.push(`Prongs of ${f1(pd)} mm are thin for a ring; 0.9 mm or more holds better and survives re-tipping.`);
   if (gd && st[2] < 7) notes.push(`${st[0]} (Mohs ${st[2]}) is soft for a daily ring: a bezel protects it best.`);
   if (gd && S.head !== 'bezel' && S.setH > gd.pav + 3.5) notes.push('A tall head snags on clothing; lower the setting height or choose a basket head.');
   if (gd && ['Opal', 'Emerald', 'Tanzanite'].includes(st[0])) notes.push(`${st[0]}: set after all soldering and never pickle or ultrasonic it.`);
-  const usesMelee = !eter && (S.style === 'halo' || S.pave);
+  const usesMelee = isRing && !eter && (S.style === 'halo' || S.pave);
   if (usesMelee && S.meleeMm < 1.0) notes.push('Melee under 1.0 mm is slow to set and hard to match; 1.1 to 1.5 mm is the trade standard.');
   if (usesMelee && ml[2] < 7.5) notes.push(`${ml[0]} melee (Mohs ${ml[2]}) will scuff and chip in pavé; diamond, moissanite, sapphire or ruby wear far better.`);
-  if (S.pave && !eter && r.info.pave && !r.info.pave.count) notes.push(`The band is too narrow for ${f1(S.meleeMm)} mm pavé: widen the top to at least ${f1(S.meleeMm + 0.7)} mm or use smaller melee.`);
-  if (S.pave && !eter && r.info.pave?.count && S.tTop < 1.6) notes.push('Pavé needs depth for the seats: make the shank at least 1.6 mm thick at the top.');
+  if (isRing && S.pave && !eter && r.info.pave && !r.info.pave.count) notes.push(`The band is too narrow for ${f1(S.meleeMm)} mm pavé: widen the top to at least ${f1(S.meleeMm + 0.7)} mm or use smaller melee.`);
+  if (isRing && S.pave && !eter && r.info.pave?.count && S.tTop < 1.6) notes.push('Pavé needs depth for the seats: make the shank at least 1.6 mm thick at the top.');
   if (eter) {
     if (!r.info.eternity.count) notes.push(`Stones of ${f1(S.eternMm)} mm don't fit this band: widen it to ${f1(S.eternMm + 0.8)} mm.`);
     else if (S.eternMm > Math.min(S.wTop, S.wBot) - 0.6) notes.push('Leave at least 0.3 mm of metal each side of eternity stones.');
     if (S.etern === 'full') notes.push('A full eternity cannot be resized: confirm the finger size with a sizing gauge before casting.');
   }
-  if (tcw > 1.2 && S.tTop < 1.8) notes.push(`${f2(tcw)} ct on top is heavy: thicken the top of the shank to 1.8 mm or more so it does not spin or bend.`);
-  bom.push(`Shank: ${m[0]} ${S.profile}, ${f1(S.wTop)}→${f1(S.wBot)} mm wide, ${f1(S.tTop)}→${f1(S.tBot)} mm thick, US ${S.us}`);
+  if (isRing && tcw > 1.2 && S.tTop < 1.8) notes.push(`${f2(tcw)} ct on top is heavy: thicken the top of the shank to 1.8 mm or more so it does not spin or bend.`);
+  if (piece === 'signet') {
+    if (S.sigT < 1.5) notes.push('A face under 1.5 mm deep is too shallow for a seal; allow 2 mm or more for deep intaglio engraving.');
+    if (S.sigW > S.sigL * 1.25) notes.push('A face much wider than it is long overhangs the finger; most signets are as long as or longer than they are wide.');
+    notes.push('Seals are engraved in reverse (mirror image) so the impression reads correctly in wax.');
+    bom.push(`Signet face: ${S.sigShape} ${f1(S.sigL)} × ${f1(S.sigW)} mm, ${f1(S.sigT)} mm deep, ${f1(r.info.face.area)} mm² to engrave`);
+  }
+  if (piece === 'bangle') {
+    if (S.bT < 1.6) notes.push('Bangles under 1.6 mm thick dent and go oval in wear; 2 mm or more is safer.');
+    if (S.cuffGap > 0 && S.cuffGap < 25) notes.push('A cuff opening under 25° is hard to slip over the wrist; most cuffs open 25° to 40°.');
+    if (S.cuffGap === 0 && S.bId < 58) notes.push('A closed bangle must pass over the knuckles: measure the hand at its widest with the fingers together.');
+    if (S.cuffGap > 0) notes.push('Work-harden a cuff after shaping (planish or tumble) so it keeps its spring.');
+    bom.push(`${S.cuffGap > 0 ? 'Cuff' : 'Bangle'}: ${m[0]} ${S.profile} stock ${f1(S.bW)} × ${f1(S.bT)} mm, cut ${f1(Math.PI * (S.bId + S.bT) * (1 - S.cuffGap / 360) + (S.cuffGap > 0 ? 0 : 0.5))} mm`);
+  }
+  if (piece === 'pendant') {
+    if (S.pT < 0.8) notes.push('Plates under 0.8 mm flex and dent; use 1.0 mm or more.');
+    if (gd && gd.W > S.pWd - 2) notes.push('The stone nearly fills the plate: leave at least 1 mm of metal around the setting.');
+    bom.push(`Plate: ${m[0]} ${S.pShape3} ${f1(S.pL)} × ${f1(S.pWd)} mm, ${f1(S.pT)} mm thick`, 'Bail: 1.1 mm wire jump ring, 4.2 mm OD, soldered closed');
+  }
+  if (piece === 'earring') {
+    if (S.eType === 'hoop') {
+      if (S.hoopT < 1.2) notes.push('Hoops under 1.2 mm tube bend easily; use 1.5 mm or more, or hollow tube for big hoops.');
+      bom.push(`2 × hoop ${f1(S.hoopD)} mm Ø in ${f1(S.hoopT)} mm wire, ${f1(Math.PI * S.hoopD * 0.94)} mm each`, '2 × 0.8 mm latch posts');
+    } else bom.push('2 × 0.8 mm (20 ga) posts, 10 mm long, with friction or screw backs');
+    if (gd && gd.L > 9) notes.push('Studs over 9 mm tip forward on the ear: add a larger back or a post nearer the top.');
+  }
+  if (isRing || piece === 'signet') bom.push(`Shank: ${m[0]} ${S.profile}, ${f1(S.wTop)}→${f1(S.wBot)} mm wide, ${f1(S.tTop)}→${f1(S.tBot)} mm thick, US ${S.us}`);
   if (gd) {
     bom.push(`Centre: ${st[0]} ${S.cut3} ${f1(gd.L)}${gd.L !== gd.W ? ' × ' + f1(gd.W) : ''} mm, ≈ ${f2(ct)} ct`);
     if (S.head.startsWith('prong') || S.head.startsWith('basket')) bom.push(`${S.head.endsWith('4') ? 4 : 6} prongs Ø ${f1(pd)} mm${S.head.startsWith('basket') ? ' with 2 gallery rails' : ''}; seat bur ${f2(gd.W * 0.95)} mm`);
@@ -279,63 +313,112 @@ function build3() {
   const beads = r.meshes.filter(x => /Beads|Halo|Pavé/.test(x.part)).length;
   if (stones > 1) bom.push(`Setting: ${stones} stones in total${r.info.pave?.count ? `, pavé in ${r.info.pave.rows} row${r.info.pave.rows > 1 ? 's' : ''}` : ''}${r.info.halo ? `, halo of ${r.info.halo.count}` : ''}; beads raised and bright-cut`);
   bom.push(`Wax / resin model ≈ ${f2(metalVol / 1000)} g · cast ≈ ${f2(metalVol / 1000 * m[1] * 1.4)} g metal with sprue`);
-  const grams = metalVol / 1000 * m[1];
-  const cost = S.price > 0 || S.stonePrice > 0 || S.labour > 0 ? grams * 1.08 * S.price + (gd ? S.stonePrice : 0) + S.labour : 0;
-  return { m, st, id, metalVol, ct, tcw, stones, groups, tris, notes, bom, grams, cost, gd, eter, beads };
+  const pair = r.info.pair ? 2 : 1;
+  const grams = metalVol / 1000 * m[1] * pair;
+  const cost = S.price > 0 || S.stonePrice > 0 || S.labour > 0 ? grams * 1.08 * S.price + (gd ? S.stonePrice * pair : 0) + S.labour : 0;
+  return { m, st, id, metalVol: metalVol * pair, ct, tcw: tcw * pair, stones: stones * pair, groups, tris, notes, bom, grams, cost, gd, eter, beads, piece, pair, info: r.info };
 }
 function draw3() {
   const cv = document.getElementById('cv3'); if (!cv || !scene3) return;
   const dpr = window.devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
   if (cv.width !== w * dpr) { cv.width = w * dpr; cv.height = h * dpr; }
   const ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  const id = G3().ringId(S.us);
-  R3().render(ctx, w, h, scene3, cam3, { wire: S.wire, floorY: -id / 2 - S.tBot - 0.5 });
+  const id = G3().ringId(S.us), fy = last3?.info?.floorY ?? -id / 2 - S.tBot - 0.5;
+  R3().render(ctx, w, h, scene3, cam3, { wire: S.wire, floorY: fy });
 }
-function view3() {
-  const R = build3();
-  if (!cam3) cam3 = R3().camera();
-  const allW = METALS.map(m => [m[0], R.metalVol / 1000 * m[1]]);
-  return `<div class="hdr" style="--accent:var(--ember)"><span style="width:12px"></span><div class="t"><div class="eb">Jewellery CAD · 3D</div><h2>The Forge</h2></div></div>
-  <div class="pad" style="margin-bottom:8px">${seg('mode', ['ring3d', 'ring', 'pendant'], ['◉ 3D ring', '◯ Ring plan', '◇ Pendant'])}</div>
-  <div class="cad" style="aspect-ratio:1/1;max-height:420px"><canvas id="cv3" style="width:100%;height:100%;display:block;cursor:grab" aria-label="3D ring model: drag to rotate, pinch or scroll to zoom"></canvas>
-    <div style="position:absolute;left:8px;top:8px" class="lab">${R.tris.toLocaleString()} tris · drag to orbit</div>
-    <div style="position:absolute;left:8px;right:8px;bottom:8px;display:flex;gap:6px;flex-wrap:wrap" class="seg">
-      ${Object.keys(R3().presets).map(k => `<button data-view="${k}">${k}</button>`).join('')}<button data-k="wire" data-v="${!S.wire}" class="${S.wire ? 'on' : ''}">wire</button></div></div>
-  <div class="readout" style="margin-top:8px">
-    <div class="spec"><div class="lab">Metal weight</div><b style="font-size:20px">${f2(R.grams)} g</b></div>
-    <div class="spec"><div class="lab">${R.stones > 1 ? 'Total carat · ' + R.stones + ' stones' : R.gd ? 'Centre stone' : 'Metal volume'}</div><b style="font-size:20px">${R.stones ? '≈ ' + f2(R.tcw) + ' ct' : f1(R.metalVol) + ' mm³'}</b></div>
-    <div class="spec"><div class="lab">Inner Ø · US ${S.us}</div><b>${f2(R.id)} mm</b></div>
-    <div class="spec"><div class="lab">UK / EU</div><b>${UK[Math.round((R.id * Math.PI - 37.8) / 0.625)] ?? '?'} / ${Math.round(R.id * Math.PI)}</b></div>
-    <div class="spec"><div class="lab">${R.stones > 1 && R.gd ? 'Centre stone' : 'Metal volume'}</div><b>${R.stones > 1 && R.gd ? '≈ ' + f2(R.ct) + ' ct' : f1(R.metalVol) + ' mm³'}</b></div>
-    <div class="spec"><div class="lab">Head height</div><b>${R.gd ? f1(S.head === 'bezel' ? R.gd.pav + 0.3 + R.gd.crown : Math.max(R.gd.pav + 0.4, S.setH) + R.gd.crown) + ' mm' : '—'}</b></div>
-    ${R.cost ? `<div class="spec" style="grid-column:1/-1"><div class="lab">Quote estimate</div><b style="font-size:20px">${R.cost.toFixed(2)}</b></div>` : ''}
-  </div>
-  ${R.notes.length ? `<div style="margin-top:12px"><div class="plate" style="--accent:var(--ember)"><div class="eb" style="--accent:var(--ember)">Manufacturability checks</div><ul class="pts" style="--c:var(--ember)">${R.notes.map(n => `<li data-m="!">${esc(n)}</li>`).join('')}</ul></div></div>` : `<div style="margin-top:12px"><div class="plate" style="--accent:var(--mith)"><div class="eb">Manufacturability checks</div><p class="small" style="margin:6px 0 0">All checks pass: walls, prongs and stone choice look workable.</p></div></div>`}
-  <div class="sec" style="--accent:var(--ember)"><div class="eb">Shank</div></div>
-  <div class="ctl">${select('metal', 'Metal', METALS)}${slider('us', 'US size', 3, 13, 0.25, '')}
-    <label><span>Profile</span>${seg('profile', Object.keys(G3().PROFILES))}</label>
-    ${slider('wTop', 'Width at top', 1.4, 8, 0.1)}${slider('wBot', 'Width at base', 1.4, 8, 0.1)}${slider('tTop', 'Thickness at top', 1.0, 3.5, 0.1)}${slider('tBot', 'Thickness at base', 1.0, 3.5, 0.1)}</div>
-  <div class="sec" style="--accent:var(--ember)"><div class="eb">Style</div></div>
-  <div class="ctl"><label><span>Layout</span>${seg('style', STYLES.map(x => x[0]), STYLES.map(x => x[1]))}</label></div>
-  ${S.style === 'eternity' ? `<div class="sec" style="--accent:var(--ember)"><div class="eb">Eternity stones</div></div>
-  <div class="ctl"><label><span>Coverage</span>${seg('etern', ['half', 'full'], ['Half eternity', 'Full eternity'])}</label>${select('meleeGem', 'Gem', STONES)}${slider('eternMm', 'Stone size', 1.0, 5.0, 0.05)}</div>` : `
-  <div class="sec" style="--accent:var(--ember)"><div class="eb">Centre stone & head</div></div>
-  <div class="ctl"><label><span>Cut</span>${seg('cut3', CUTS3)}</label>
+function fitCam(R) {
+  cam3 = R3().camera();
+  if (R.info.target) { cam3.target = R.info.target.slice(); cam3.dist = Math.max(30, R.info.size * 2.5); }
+}
+function sizeRange(R) {
+  const m = R.m, base = R.metalVol / R.pair;
+  const vol = over => { const r = G3().buildPiece({ ...last3D(), ...over }); return r.meshes.reduce((a, x) => a + Math.abs(G3().volume(x.t)), 0) - (r.info.seat || 0); };
+  const cur = vol({});
+  if (R.piece === 'ring' || R.piece === 'signet') return [4, 5, 6, 7, 8, 9, 10, 11, 12].map(us => [`US ${us} · ${f1(G3().ringId(us))} mm`, (base + vol({ us }) - cur) / 1000 * m[1]]);
+  if (R.piece === 'bangle') return [54, 57, 60, 63, 66, 69, 72].map(d => [`${d} mm ID`, (base + vol({ bId: d }) - cur) / 1000 * m[1]]);
+  return [];
+}
+function last3D() {
+  return { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0,
+    style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm,
+    piece: S.piece, sigShape: S.sigShape, sigL: S.sigL, sigW: S.sigW, sigT: S.sigT, sigStone: S.sigStone, bId: S.bId, bW: S.bW, bT: S.bT, cuffGap: S.cuffGap,
+    pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, pT: S.pT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT };
+}
+const stoneCtl = (withStyle) => `<div class="ctl"><label><span>Cut</span>${seg('cut3', CUTS3)}</label>
     ${S.cut3 !== 'none' ? `${select('stone', 'Gem', STONES)}${slider('stoneMm', 'Stone length', 2, 14, 0.1)}
     <label><span>Head</span>${seg('head', HEADS.map(h => h[0]), HEADS.map(h => h[1]))}</label>
     ${S.head !== 'bezel' && S.head !== 'none' ? slider('setH', 'Setting height', 2, 8, 0.1) + slider('prongD', 'Prong Ø (0 = auto)', 0, 1.8, 0.05) : ''}
-    ${S.style === 'three' ? slider('sideRatio', 'Side stones (× centre)', 0.3, 0.9, 0.05, '') : ''}` : ''}</div>
-  <div class="sec" style="--accent:var(--ember)"><div class="eb">Accent melee</div></div>
+    ${withStyle && S.style === 'three' ? slider('sideRatio', 'Side stones (× centre)', 0.3, 0.9, 0.05, '') : ''}` : ''}</div>`;
+const sec = t => `<div class="sec" style="--accent:var(--ember)"><div class="eb">${t}</div></div>`;
+function controls3() {
+  const p = S.piece || 'ring', metal = select('metal', 'Metal', METALS);
+  const shank = (extra = '') => `${sec('Shank')}<div class="ctl">${metal}${slider('us', 'US size', 3, 13, 0.25, '')}
+    <label><span>Profile</span>${seg('profile', Object.keys(G3().PROFILES))}</label>${extra}</div>`;
+  if (p === 'ring') return `${shank(slider('wTop', 'Width at top', 1.4, 8, 0.1) + slider('wBot', 'Width at base', 1.4, 8, 0.1) + slider('tTop', 'Thickness at top', 1.0, 3.5, 0.1) + slider('tBot', 'Thickness at base', 1.0, 3.5, 0.1))}
+  ${sec('Style')}<div class="ctl"><label><span>Layout</span>${seg('style', STYLES.map(x => x[0]), STYLES.map(x => x[1]))}</label></div>
+  ${S.style === 'eternity' ? `${sec('Eternity stones')}
+  <div class="ctl"><label><span>Coverage</span>${seg('etern', ['half', 'full'], ['Half eternity', 'Full eternity'])}</label>${select('meleeGem', 'Gem', STONES)}${slider('eternMm', 'Stone size', 1.0, 5.0, 0.05)}</div>` : `
+  ${sec('Centre stone & head')}${stoneCtl(true)}
+  ${sec('Accent melee')}
   <div class="ctl"><label><span>Pavé shoulders</span>${seg('pave', [false, true], ['Off', 'On'])}</label>
     ${S.pave ? slider('paveDeg', 'Pavé length', 15, 150, 5, '°') : ''}
-    ${S.pave || S.style === 'halo' ? select('meleeGem', 'Melee gem', STONES) + slider('meleeMm', 'Melee size', 0.8, 2.5, 0.05) : ''}</div>`}
-  <div class="sec" style="--accent:var(--ember)"><div class="eb">Weight in every metal</div></div>
+    ${S.pave || S.style === 'halo' ? select('meleeGem', 'Melee gem', STONES) + slider('meleeMm', 'Melee size', 0.8, 2.5, 0.05) : ''}</div>`}`;
+  if (p === 'signet') return `${shank(slider('wBot', 'Width at base', 1.4, 8, 0.1) + slider('tTop', 'Thickness at top', 1.0, 3.5, 0.1) + slider('tBot', 'Thickness at base', 1.0, 3.5, 0.1))}
+  ${sec('Signet face')}<div class="ctl"><label><span>Shape</span>${seg('sigShape', G3().SIGNETS)}</label>${slider('sigL', 'Face length', 6, 22, 0.5)}${slider('sigW', 'Face width', 6, 22, 0.5)}${slider('sigT', 'Face depth', 0.8, 5, 0.1)}
+    <label><span>Set a stone in the face</span>${seg('sigStone', [false, true], ['No', 'Yes'])}</label></div>
+  ${S.sigStone ? sec('Stone') + stoneCtl(false) : ''}`;
+  if (p === 'bangle') return `${sec('Bangle')}<div class="ctl">${metal}<label><span>Profile</span>${seg('profile', Object.keys(G3().PROFILES))}</label>
+    ${slider('bId', 'Inner diameter', 45, 80, 0.5)}${slider('bW', 'Width', 1.5, 30, 0.5)}${slider('bT', 'Thickness', 1.0, 5, 0.1)}${slider('cuffGap', 'Cuff opening (0 = closed)', 0, 90, 1, '°')}</div>`;
+  if (p === 'pendant') return `${sec('Pendant plate')}<div class="ctl">${metal}<label><span>Shape</span>${seg('pShape3', G3().PENDANTS)}</label>
+    ${slider('pL', 'Length', 8, 50, 0.5)}${slider('pWd', 'Width', 8, 40, 0.5)}${slider('pT', 'Thickness', 0.5, 3, 0.1)}</div>
+  ${sec('Stone')}${stoneCtl(false)}`;
+  return `${sec('Earring (pair)')}<div class="ctl">${metal}<label><span>Type</span>${seg('eType', ['stud', 'hoop'], ['Stud', 'Hoop'])}</label>
+    ${S.eType === 'hoop' ? slider('hoopD', 'Hoop diameter', 8, 60, 0.5) + slider('hoopT', 'Wire thickness', 0.8, 4, 0.1) : ''}</div>
+  ${S.eType === 'stud' ? sec('Stone') + stoneCtl(false) : ''}`;
+}
+function view3() {
+  const R = build3();
+  if (!cam3) fitCam(R);
+  const allW = METALS.map(m => [m[0], R.metalVol / 1000 * m[1]]);
+  const range = sizeRange(R), sc = 1 + S.shrink / 100, typ = SHRINK[S.metal];
+  const ringish = R.piece === 'ring' || R.piece === 'signet';
+  const headH = R.gd ? f1(S.head === 'bezel' ? R.gd.pav + 0.3 + R.gd.crown : Math.max(R.gd.pav + 0.4, S.setH) + R.gd.crown) + ' mm' : '—';
+  const sizeCells = ringish ? `<div class="spec"><div class="lab">Inner Ø · US ${S.us}</div><b>${f2(R.id)} mm</b></div>
+    <div class="spec"><div class="lab">UK / EU</div><b>${UK[Math.round((R.id * Math.PI - 37.8) / 0.625)] ?? '?'} / ${Math.round(R.id * Math.PI)}</b></div>`
+    : R.piece === 'bangle' ? `<div class="spec"><div class="lab">Inner Ø</div><b>${f1(S.bId)} mm</b></div><div class="spec"><div class="lab">Inner circumference</div><b>${f1(S.bId * Math.PI)} mm</b></div>`
+    : R.piece === 'pendant' ? `<div class="spec"><div class="lab">Size</div><b>${f1(S.pL)} × ${f1(S.pWd)} mm</b></div><div class="spec"><div class="lab">Plate</div><b>${f1(S.pT)} mm</b></div>`
+    : `<div class="spec"><div class="lab">Per earring</div><b>${f2(R.grams / 2)} g</b></div><div class="spec"><div class="lab">${S.eType === 'hoop' ? 'Hoop' : 'Post'}</div><b>${S.eType === 'hoop' ? f1(S.hoopD) + ' mm Ø' : '0.8 × 10 mm'}</b></div>`;
+  return `<div class="hdr" style="--accent:var(--ember)"><span style="width:12px"></span><div class="t"><div class="eb">Jewellery CAD · 3D</div><h2>The Forge</h2></div></div>
+  <div class="pad" style="margin-bottom:8px">${seg('mode', ['ring3d', 'ring', 'pendant'], ['◉ 3D CAD', '◯ Ring plan', '◇ Pendant plan'])}</div>
+  <div class="pad" style="margin-bottom:8px">${seg('piece', PIECES.map(x => x[0]), PIECES.map(x => x[1]))}</div>
+  <div class="cad" style="aspect-ratio:1/1;max-height:420px"><canvas id="cv3" style="width:100%;height:100%;display:block;cursor:grab" aria-label="3D model: drag to rotate, pinch or scroll to zoom"></canvas>
+    <div style="position:absolute;left:8px;top:8px" class="lab">${R.tris.toLocaleString()} tris · drag to orbit</div>
+    <div style="position:absolute;right:8px;top:4px;display:flex;gap:6px" class="seg"><button data-act="undo" aria-label="Undo" ${hist.length ? '' : 'disabled'}>↶</button><button data-act="redo" aria-label="Redo" ${fut.length ? '' : 'disabled'}>↷</button></div>
+    <div style="position:absolute;left:8px;right:8px;bottom:8px;display:flex;gap:6px;flex-wrap:wrap" class="seg">
+      ${Object.keys(R3().presets).map(k => `<button data-view="${k}">${k}</button>`).join('')}<button data-k="wire" data-v="${!S.wire}" class="${S.wire ? 'on' : ''}">wire</button></div></div>
+  <div class="readout" style="margin-top:8px">
+    <div class="spec"><div class="lab">Metal weight${R.pair > 1 ? ' · pair' : ''}</div><b style="font-size:20px">${f2(R.grams)} g</b></div>
+    <div class="spec"><div class="lab">${R.stones > 1 ? 'Total carat · ' + R.stones + ' stones' : R.gd ? 'Centre stone' : 'Metal volume'}</div><b style="font-size:20px">${R.stones ? '≈ ' + f2(R.tcw) + ' ct' : f1(R.metalVol) + ' mm³'}</b></div>
+    ${sizeCells}
+    <div class="spec"><div class="lab">${R.stones > 1 && R.gd ? 'Centre stone' : 'Metal volume'}</div><b>${R.stones > 1 && R.gd ? '≈ ' + f2(R.ct) + ' ct' : f1(R.metalVol) + ' mm³'}</b></div>
+    <div class="spec"><div class="lab">${R.gd ? 'Head height' : 'Wax model'}</div><b>${R.gd ? headH : f2(R.metalVol / 1000) + ' g'}</b></div>
+    ${R.cost ? `<div class="spec" style="grid-column:1/-1"><div class="lab">Quote estimate</div><b style="font-size:20px">${R.cost.toFixed(2)}</b></div>` : ''}
+  </div>
+  ${R.notes.length ? `<div style="margin-top:12px"><div class="plate" style="--accent:var(--ember)"><div class="eb" style="--accent:var(--ember)">Manufacturability checks</div><ul class="pts" style="--c:var(--ember)">${R.notes.map(n => `<li data-m="!">${esc(n)}</li>`).join('')}</ul></div></div>` : `<div style="margin-top:12px"><div class="plate" style="--accent:var(--mith)"><div class="eb">Manufacturability checks</div><p class="small" style="margin:6px 0 0">All checks pass: walls, prongs and stone choice look workable.</p></div></div>`}
+  ${controls3()}
+  ${range.length ? `${sec(R.piece === 'bangle' ? 'Weight across sizes' : 'Weight across ring sizes')}
+  <div class="tbl"><table><thead><tr><th>Size</th><th>${esc(R.m[0])}</th></tr></thead><tbody>${range.map(([n, g]) => `<tr><td>${n}</td><td>${f2(g)} g</td></tr>`).join('')}</tbody></table></div>` : ''}
+  ${sec('Weight in every metal')}
   <div class="tbl"><table><thead><tr><th>Metal</th><th>Weight</th></tr></thead><tbody>${allW.map(([n, g]) => `<tr><td>${esc(n)}</td><td>${f2(g)} g</td></tr>`).join('')}</tbody></table></div>
-  <div class="sec" style="--accent:var(--ember)"><div class="eb">Bill of materials</div></div>
+  ${sec('Bill of materials')}
   <div class="plate" style="--accent:var(--silver)"><ul class="pts" style="--c:var(--silver);margin:0">${R.bom.map(b => `<li data-m="▸">${esc(b)}</li>`).join('')}</ul></div>
-  <div class="sec" style="--accent:var(--ember)"><div class="eb">Quote</div></div>
+  ${sec('Quote')}
   <div class="ctl" style="grid-template-columns:repeat(3,minmax(0,1fr))">${num('price', 'Metal /g')}${num('stonePrice', 'Stone')}${num('labour', 'Labour')}</div>
-  <div class="sec" style="--accent:var(--ember)"><div class="eb">Export & designs</div></div>
+  ${sec('Casting shrinkage')}
+  <div class="ctl">${slider('shrink', 'Scale the STL up by', 0, 3, 0.05, '%')}
+    <p class="small" style="margin:0">Metal shrinks as it cools in the flask. Typical for ${esc(R.m[0])}: about ${typ}%. ${S.shrink > 0 ? `The STL is exported at ${f2(sc * 100)}%${ringish ? `, so the print has an inner Ø of ${f2(R.id * sc)} mm and casts back to ${f2(R.id)} mm` : ''}.` : 'At 0% the STL is the finished size, for direct metal printing or a service that compensates for you.'}</p>
+    ${S.shrink !== typ ? `<button class="tag" style="--c:var(--mith);justify-self:start" data-k="shrink" data-v="${typ}">Use ${typ}%</button>` : ''}</div>
+  ${sec('Export & designs')}
   <div class="pad row" style="gap:8px;flex-wrap:wrap"><button class="tag" style="--c:var(--mith)" data-act="stl">Copy STL (metal)</button><button class="tag" style="--c:var(--ember)" data-act="save">Save design</button><button class="tag" style="--c:var(--mith)" data-act="copy">Copy spec sheet</button><button class="tag" style="--c:var(--muted)" data-act="reset">Reset</button><span id="fmsg" class="lab" role="status"></span></div>
   <p class="pad lab" style="margin-top:8px;text-transform:none">The Android app saves a binary STL file you can send straight to a 3D printer or casting service. The browser preview copies ASCII STL to the clipboard.</p>
   ${savedList()}`;
@@ -384,12 +467,20 @@ function rerender(keepFocus) {
   root.innerHTML = view(); root.scrollTop = top; afterRender();
   if (keepFocus && active) root.querySelector(`input[data-k="${active}"]`)?.focus();
 }
-const commit = () => store.set('forge', S);
+// slider drags coalesce into one undo step; every other change is its own step
+const commit = (drag = false) => {
+  const js = JSON.stringify(S), now = Date.now();
+  if (lastJs && js !== lastJs) { if (!drag || now - lastT > 700 || !lastDrag) { hist.push(lastJs); if (hist.length > 60) hist.shift(); } fut = []; }
+  lastJs = js; lastT = now; lastDrag = drag; store.set('forge', S);
+};
+let lastDrag = false;
+lastJs = JSON.stringify(S);
 function afterRender() {
   const cv = document.getElementById('cv3');
   if (cv && S.mode === 'ring3d') { R3().attach(cv, cam3, draw3); draw3(); }
 }
 function designName() {
+  if (S.mode === 'ring3d' && S.piece && S.piece !== 'ring') return `${{ signet: `US ${S.us} ${S.sigShape} signet`, bangle: `${S.bId} mm ${S.cuffGap ? 'cuff' : 'bangle'}`, pendant: `${S.pShape3} pendant ${S.pL}×${S.pWd}`, earring: S.eType === 'hoop' ? `${S.hoopD} mm hoops` : 'stud earrings' }[S.piece]} · ${METALS[S.metal][0]}`;
   if (S.mode === 'ring3d') return `US ${S.us} ${S.profile} ${S.head} ring · ${METALS[S.metal][0]}${S.cut3 !== 'none' ? ' · ' + STONES[S.stone][0] + ' ' + S.cut3 : ''}`;
   const m = METALS[S.metal][0];
   if (S.mode === 'ring') return `US ${S.us} ${S.profile} ring · ${m}${S.shape !== 'none' ? ' · ' + STONES[S.stone][0] : ''}`;
@@ -403,8 +494,8 @@ window.TelcharForgeMount = el => {
     if (location.hash !== '#forge') return;
     const k = e.target.dataset.k; if (!k) return;
     if (e.target.type === 'range') {
-      S[k] = +e.target.value; commit();
-      const lab = document.getElementById('v-' + k); if (lab) lab.textContent = S[k] + (['us', 'count'].includes(k) ? '' : ' mm');
+      S[k] = +e.target.value; commit(true);
+      const lab = document.getElementById('v-' + k); if (lab) lab.textContent = S[k] + (['us', 'count', 'sideRatio'].includes(k) ? '' : ['paveDeg', 'cuffGap'].includes(k) ? ' °' : k === 'shrink' ? ' %' : ' mm');
       if (S.mode === 'ring3d') { build3(); draw3(); } else { const R = compute(); document.getElementById('cad').innerHTML = window.TelcharFig(draw(R)); }
       clearTimeout(window.__ft); window.__ft = setTimeout(() => rerender(true), 250);
     } else if (e.target.type === 'number') { S[k] = Math.max(0, +e.target.value || 0); commit(); clearTimeout(window.__ft); window.__ft = setTimeout(() => rerender(true), 400); }
@@ -415,10 +506,15 @@ window.TelcharForgeMount = el => {
     const b = e.target.closest('button'); if (!b) return;
     const msg = t => { const m = document.getElementById('fmsg'); if (m) m.textContent = t; };
     if (b.dataset.view) { const p = R3().presets[b.dataset.view]; cam3.yaw = p[0]; cam3.pitch = p[1]; draw3(); return; }
-    if (b.dataset.k) { const v = b.dataset.v; S[b.dataset.k] = v === 'true' ? true : v === 'false' ? false : isNaN(+v) ? v : +v; if (b.dataset.k === 'mode' && S.mode === 'pendant' && S.setting === 'channel') S.setting = 'bezel'; commit(); rerender(); return; }
+    if (b.dataset.k) { const v = b.dataset.v; S[b.dataset.k] = v === 'true' ? true : v === 'false' ? false : isNaN(+v) ? v : +v; if (b.dataset.k === 'mode' && S.mode === 'pendant' && S.setting === 'channel') S.setting = 'bezel'; if (b.dataset.k === 'piece') cam3 = null; commit(); rerender(); return; }
+    if (b.dataset.act === 'undo' || b.dataset.act === 'redo') {
+      const from = b.dataset.act === 'undo' ? hist : fut, to = b.dataset.act === 'undo' ? fut : hist;
+      if (from.length) { to.push(JSON.stringify(S)); const prevPiece = S.piece; S = JSON.parse(from.pop()); lastJs = JSON.stringify(S); lastT = 0; store.set('forge', S); if (S.piece !== prevPiece) cam3 = null; rerender(); }
+      return;
+    }
     if (b.dataset.act === 'save') { saved.unshift({ name: designName(), when: new Date().toLocaleString(), s: { ...S } }); saved = saved.slice(0, 30); store.set('forgeSaved', saved); rerender(); msg('Saved'); }
     if (b.dataset.act === 'reset') { S = { ...DEF }; commit(); rerender(); }
-    if (b.dataset.act === 'stl') { build3(); const t = G3().stlAscii(scene3.filter(x => x.kind === 'metal'), 'telchar_ring'); navigator.clipboard?.writeText(t).then(() => msg(`STL copied (${(t.length / 1024 | 0)} KB)`), () => msg('Copy blocked')); }
+    if (b.dataset.act === 'stl') { build3(); const t = G3().stlAscii(scene3.filter(x => x.kind === 'metal'), 'telchar_' + (S.piece || 'ring'), 1 + S.shrink / 100); navigator.clipboard?.writeText(t).then(() => msg(`STL copied (${(t.length / 1024 | 0)} KB)`), () => msg('Copy blocked')); }
     if (b.dataset.act === 'copy') { const t = S.mode === 'ring3d' ? spec3() : specText(compute()); navigator.clipboard?.writeText(t).then(() => msg('Copied'), () => msg('Copy blocked')); }
     if (b.dataset.load) { S = { ...DEF, ...saved[+b.dataset.load].s }; commit(); rerender(); }
     if (b.dataset.del) { saved.splice(+b.dataset.del, 1); store.set('forgeSaved', saved); rerender(); }

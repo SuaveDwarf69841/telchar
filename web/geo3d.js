@@ -133,14 +133,19 @@ G.PROFILES = {
 };
 G.ringId = us => 11.63 + 0.8128 * us;
 // profile points are (u, v): u = 0 at the finger, 1 at the outside; v across the band width from -0.5 to 0.5
-G.shank = function (D, segs = 96) {
-  const id = G.ringId(D.us), rin = id / 2, prof = G.ccw(G.PROFILES[D.profile] || G.PROFILES['D-shape']), rings = [];
-  for (let i = 0; i < segs; i++) {
-    const ang = Math.PI / 2 + i / segs * TAU, s = (1 - Math.cos(ang - Math.PI / 2)) / 2; // 0 at top, 1 at bottom
+G.shank = function (D, segs = 96, opt = {}) {
+  // opt.idMm overrides the ring size (bangles); opt.gapDeg opens the band at the bottom (cuffs)
+  const rin = (opt.idMm || G.ringId(D.us)) / 2, prof = G.ccw(G.PROFILES[D.profile] || G.PROFILES['D-shape']), rings = [];
+  const gap = (opt.gapDeg || 0) * Math.PI / 180, open = gap > 0, a0 = open ? -Math.PI / 2 + gap / 2 : Math.PI / 2, span = TAU - gap;
+  const m = open ? segs + 1 : segs;
+  for (let i = 0; i < m; i++) {
+    const ang = a0 + i / segs * span, s = (1 - Math.cos(ang - Math.PI / 2)) / 2; // 0 at top, 1 at bottom
     const W = D.wTop + (D.wBot - D.wTop) * s, T = D.tTop + (D.tBot - D.tTop) * s, c = Math.cos(ang), sn = Math.sin(ang);
     rings.push(prof.map(([u, v]) => { const r = rin + u * T; return [c * r, sn * r, v * W]; }));
   }
-  const t = []; for (let i = 0; i < segs; i++) band(t, rings[i], rings[(i + 1) % segs]);
+  const t = []; for (let i = 0; i < m - 1; i++) band(t, rings[i], rings[i + 1]);
+  if (open) { const cen = r => r.reduce((a, p) => [a[0] + p[0] / r.length, a[1] + p[1] / r.length, a[2] + p[2] / r.length], [0, 0, 0]); fan(t, rings[0], cen(rings[0]), true); fan(t, rings[m - 1], cen(rings[m - 1])); }
+  else band(t, rings[m - 1], rings[0]);
   return G.orient(t);
 };
 
@@ -300,13 +305,116 @@ G.buildRing = function (D) {
   return { meshes, gems, info };
 };
 
+// ---------- cycle 8: more pieces ----------
+// torus arc in the local XY plane (axis Z), radius R, tube r, from angle a0 to a1; closed ring when the span is 2π
+G.torus = function (R, r, a0 = 0, a1 = TAU, segs = 48, n = 10) {
+  const closed = Math.abs(a1 - a0 - TAU) < 1e-6, t = [], rings = [], m = closed ? segs : segs + 1;
+  for (let i = 0; i < m; i++) {
+    const a = a0 + (a1 - a0) * i / segs, c = Math.cos(a), s = Math.sin(a);
+    rings.push(Array.from({ length: n }, (_, k) => { const th = k / n * TAU, rr = R + r * Math.cos(th); return [c * rr, s * rr, r * Math.sin(th)]; }));
+  }
+  for (let i = 0; i < m - 1; i++) band(t, rings[i], rings[i + 1]);
+  if (closed) band(t, rings[m - 1], rings[0]);
+  else { const e0 = [Math.cos(a0) * R, Math.sin(a0) * R, 0], e1 = [Math.cos(a1) * R, Math.sin(a1) * R, 0]; fan(t, rings[0], e0, true); fan(t, rings[m - 1], e1); }
+  return G.orient(t);
+};
+// slab with a bevelled top edge: outline in XZ, from y = -t to y = 0
+G.slab = function (outline, th, bevel = 0.35) {
+  const t = [], o = G.ccw(outline), inset = G.offset(o, -bevel), c = [o.reduce((s, p) => s + p[0], 0) / o.length, o.reduce((s, p) => s + p[1], 0) / o.length];
+  const b0 = o.map(p => [p[0], -th, p[1]]), b1 = o.map(p => [p[0], -Math.min(bevel, th * 0.4), p[1]]), b2 = inset.map(p => [p[0], 0, p[1]]);
+  band(t, b0, b1); band(t, b1, b2); fan(t, b2, [c[0], 0, c[1]], true); fan(t, b0, [c[0], -th, c[1]]);
+  return G.orient(t);
+};
+G.SIGNETS = ['oval', 'round', 'cushion', 'octagon', 'square'];
+G.PENDANTS = ['oval', 'circle', 'pear', 'cushion', 'hexagon', 'octagon', 'heart'];
+const shape2 = (s, L, W) => s === 'octagon' ? Array.from({ length: 8 }, (_, i) => { const a = (i + 0.5) / 8 * TAU; return [W / 2 * Math.cos(a) / Math.cos(Math.PI / 8), L / 2 * Math.sin(a) / Math.cos(Math.PI / 8)]; })
+  : s === 'square' ? G.outline('cushion', L, W).map(p => p) : G.outline(s === 'circle' ? 'round' : s, L, W, 64);
+// a gem in a head, at local origin with its base plate; returns metal + gem in head frame
+function setStone(D, frame) {
+  const g = G.gem(D.cut, D.stoneMm), d = g.dims, lift = D.head === 'bezel' ? d.pav + 0.3 : Math.max(d.pav + 0.4, D.setH);
+  const f = G.mul(frame, [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, lift, 0]);
+  const metal = G.head(D.head, D.cut, D.stoneMm, -lift - 0.4, { prongD: D.prongD || undefined }).map(m => G.transform(m, f));
+  return { metal, gem: G.transform(g.t, f), d, lift };
+}
+// compose two 3x4 transforms: apply b then a
+G.mul = function (a, b) {
+  const col = i => [b[i], b[i + 1], b[i + 2]], ap = v => [a[0] * v[0] + a[3] * v[1] + a[6] * v[2], a[1] * v[0] + a[4] * v[1] + a[7] * v[2], a[2] * v[0] + a[5] * v[1] + a[8] * v[2]];
+  const u = ap(col(0)), v = ap(col(3)), w = ap(col(6)), o = ap(col(9));
+  return [...u, ...v, ...w, o[0] + a[9], o[1] + a[10], o[2] + a[11]];
+};
+const ID3 = [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0];
+
+G.buildPiece = function (D) {
+  const piece = D.piece || 'ring';
+  if (piece === 'ring') return G.buildRing(D);
+  const meshes = [], gems = [], info = { seat: 0 };
+  const addStone = (frame, part = 'Centre stone') => {
+    if (D.cut === 'none' || D.head === 'none') return null;
+    const s = setStone(D, frame); s.metal.forEach(t => meshes.push({ kind: 'metal', part: 'Head', t })); gems.push({ kind: 'gem', part, t: s.gem, count: 1 }); return s;
+  };
+  if (piece === 'signet') {
+    const id = G.ringId(D.us), rin = id / 2;
+    const faceW = D.sigW, faceL = D.sigL, depth = D.sigT;
+    // the shank widens into the face: top width and thickness follow the face
+    // the shoulders flare: the shank's top thickness rises to carry the face
+    const S2 = { ...D, wTop: faceL * 0.9, tTop: Math.max(D.tTop, 1.6) + depth * 0.75 };
+    meshes.push({ kind: 'metal', part: 'Shank', t: G.shank(S2) });
+    const out = shape2(D.sigShape, faceL, faceW), yTop = rin + S2.tTop + depth * 0.25;
+    // face block: from inside the shank up to the face, in the radial frame at the top
+    const sag = rin + S2.tTop - Math.sqrt(Math.max(0, (rin + S2.tTop) ** 2 - (faceW / 2) ** 2));
+    const block = G.slab(out, depth * 0.25 + sag + 0.6, 0.4);
+    meshes.push({ kind: 'metal', part: 'Signet face', t: G.transform(block, G.radialFrame(Math.PI / 2, yTop)) });
+    info.face = { L: faceL, W: faceW, area: Math.abs(out.reduce((s, a, i) => { const b = out[(i + 1) % out.length]; return s + a[0] * b[1] - b[0] * a[1]; }, 0)) / 2 };
+    // the face block's foot overlaps the shank: remove that overlap from the metal volume
+    info.seat = faceL * 0.9 * faceW * 0.7 * (0.6 + sag * 0.5) * 0.85;
+    // a signet stone sinks into the face: girdle just below the face, bezel lip just above it
+    if (D.sigStone && D.cut !== 'none') { const d = G.gemDims(D.cut, D.stoneMm), l = D.head === 'bezel' ? d.pav + 0.3 : Math.max(d.pav + 0.4, D.setH); addStone(G.radialFrame(Math.PI / 2, yTop - l - 0.2)); }
+    info.target = [0, rin * 0.3, 0]; info.size = id + 2 * depth + 4; info.floorY = -rin - D.tBot - 0.5;
+    return { meshes, gems, info };
+  }
+  if (piece === 'bangle') {
+    const B = { ...D, wTop: D.bW, wBot: D.bW, tTop: D.bT, tBot: D.bT };
+    meshes.push({ kind: 'metal', part: D.cuffGap > 0 ? 'Cuff' : 'Bangle', t: G.shank(B, 160, { idMm: D.bId, gapDeg: D.cuffGap }) });
+    info.target = [0, 0, 0]; info.size = D.bId + 2 * D.bT; info.floorY = -D.bId / 2 - D.bT - 0.5;
+    return { meshes, gems, info };
+  }
+  if (piece === 'pendant') {
+    const out = shape2(D.pShape3, D.pL, D.pWd);
+    meshes.push({ kind: 'metal', part: 'Plate', t: G.slab(out, D.pT, Math.min(0.5, D.pT * 0.35)) });
+    const zTop = Math.max(...out.map(p => p[1])), R = 2.1, r = 0.55;
+    // bail: a jump ring standing on the top edge, the chain runs along X
+    meshes.push({ kind: 'metal', part: 'Bail', t: G.transform(G.torus(R, r, 0, TAU, 32, 8), [0, 0, 1, 0, 1, 0, 1, 0, 0, 0, -D.pT / 2, zTop + R - r * 0.6]) });
+    addStone(ID3);
+    info.target = [0, 0, 2]; info.size = Math.max(D.pL + 2 * R, D.pWd) + 4; info.floorY = -D.pT - 0.3;
+    return { meshes, gems, info };
+  }
+  if (piece === 'earring') {
+    if (D.eType === 'hoop') {
+      const R = D.hoopD / 2, r = D.hoopT / 2, g = 0.35;
+      meshes.push({ kind: 'metal', part: 'Hoop', t: G.torus(R, r, Math.PI / 2 + g, Math.PI / 2 + TAU - g, 64, 10) });
+      const a = [Math.cos(Math.PI / 2 + g) * R, Math.sin(Math.PI / 2 + g) * R, 0], b = [Math.cos(Math.PI / 2 - g) * R, Math.sin(Math.PI / 2 - g) * R, 0];
+      meshes.push({ kind: 'metal', part: 'Post', t: G.rod(a, [b[0] - 0.2, b[1], 0], 0.4, 8, false) });
+      info.target = [0, 0, 0]; info.size = D.hoopD + 6; info.floorY = -R - r - 0.5;
+    } else {
+      const s = addStone(ID3);
+      const baseY = s ? -0.4 : 0, rr = s ? Math.max(1.2, s.d.W * 0.3) : 1.5;
+      meshes.push({ kind: 'metal', part: 'Base', t: G.extrude(G.outline('round', rr * 2, rr * 2, 20), baseY - 0.6, baseY) });
+      meshes.push({ kind: 'metal', part: 'Post', t: G.rod([0, baseY - 0.5, 0], [0, baseY - 10.5, 0], 0.4, 8, false) });
+      info.target = [0, (s ? s.lift : 0) / 2 - 4, 0]; info.size = 16 + (s ? s.d.L : 0); info.floorY = baseY - 11;
+    }
+    info.pair = true;
+    return { meshes, gems, info };
+  }
+  return { meshes, gems, info };
+};
+
 // ---------- STL ----------
-G.stlAscii = function (meshes, name = 'telchar') {
+G.stlAscii = function (meshes, name = 'telchar', scale = 1) {
   const lines = [`solid ${name}`];
   for (const m of meshes) { const t = m.t; for (let i = 0; i < t.length; i += 9) {
     const ux = t[i + 3] - t[i], uy = t[i + 4] - t[i + 1], uz = t[i + 5] - t[i + 2], vx = t[i + 6] - t[i], vy = t[i + 7] - t[i + 1], vz = t[i + 8] - t[i + 2];
     let nx = uy * vz - uz * vy, ny = uz * vx - ux * vz, nz = ux * vy - uy * vx; const l = Math.hypot(nx, ny, nz) || 1;
-    lines.push(` facet normal ${(nx / l).toFixed(5)} ${(ny / l).toFixed(5)} ${(nz / l).toFixed(5)}`, '  outer loop', `   vertex ${t[i].toFixed(4)} ${t[i + 1].toFixed(4)} ${t[i + 2].toFixed(4)}`, `   vertex ${t[i + 3].toFixed(4)} ${t[i + 4].toFixed(4)} ${t[i + 5].toFixed(4)}`, `   vertex ${t[i + 6].toFixed(4)} ${t[i + 7].toFixed(4)} ${t[i + 8].toFixed(4)}`, '  endloop', ' endfacet'); } }
+    lines.push(` facet normal ${(nx / l).toFixed(5)} ${(ny / l).toFixed(5)} ${(nz / l).toFixed(5)}`, '  outer loop', `   vertex ${(t[i] * scale).toFixed(4)} ${(t[i + 1] * scale).toFixed(4)} ${(t[i + 2] * scale).toFixed(4)}`, `   vertex ${(t[i + 3] * scale).toFixed(4)} ${(t[i + 4] * scale).toFixed(4)} ${(t[i + 5] * scale).toFixed(4)}`, `   vertex ${(t[i + 6] * scale).toFixed(4)} ${(t[i + 7] * scale).toFixed(4)} ${(t[i + 8] * scale).toFixed(4)}`, '  endloop', ' endfacet'); } }
   lines.push(`endsolid ${name}`); return lines.join('\n');
 };
 

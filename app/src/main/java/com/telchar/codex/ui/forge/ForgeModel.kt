@@ -81,6 +81,24 @@ data class Design(
     val sideRatio: Double = 0.6,
     val etern: String = "half",
     val eternMm: Double = 2.5,
+    val piece: String = "ring",
+    val sigShape: String = "oval",
+    val sigL: Double = 12.0,
+    val sigW: Double = 10.0,
+    val sigT: Double = 2.5,
+    val sigStone: Boolean = false,
+    val bId: Double = 62.0,
+    val bW: Double = 6.0,
+    val bT: Double = 2.2,
+    val cuffGap: Double = 0.0,
+    val pShape3: String = "oval",
+    val pL: Double = 22.0,
+    val pWd: Double = 16.0,
+    val pT: Double = 1.5,
+    val eType: String = "stud",
+    val hoopD: Double = 14.0,
+    val hoopT: Double = 1.6,
+    val shrink: Double = 0.0,
 ) {
     fun toJson(): JSONObject = JSONObject()
         .put("mode", mode).put("us", us).put("width", width).put("thick", thick).put("profile", profile)
@@ -90,10 +108,22 @@ data class Design(
         .put("wTop", wTop).put("wBot", wBot).put("tTop", tTop).put("tBot", tBot).put("head", head).put("setH", setH)
         .put("prongD", prongD).put("cut3", cut3).put("style", style).put("pave", pave).put("paveDeg", paveDeg)
         .put("meleeMm", meleeMm).put("meleeGem", meleeGem).put("sideRatio", sideRatio).put("etern", etern).put("eternMm", eternMm)
+        .put("piece", piece).put("sigShape", sigShape).put("sigL", sigL).put("sigW", sigW).put("sigT", sigT).put("sigStone", sigStone)
+        .put("bId", bId).put("bW", bW).put("bT", bT).put("cuffGap", cuffGap).put("pShape3", pShape3).put("pL", pL).put("pWd", pWd).put("pT", pT)
+        .put("eType", eType).put("hoopD", hoopD).put("hoopT", hoopT).put("shrink", shrink)
 
     fun name(): String {
         val m = METALS[metal].name
         val g = if (shape != "none") " · ${GEMS[stone].name}" else ""
+        if (mode == "ring3d" && piece != "ring") {
+            val what = when (piece) {
+                "signet" -> "US ${fmt(us)} $sigShape signet"
+                "bangle" -> "${fmt(bId)} mm ${if (cuffGap > 0) "cuff" else "bangle"}"
+                "pendant" -> "$pShape3 pendant ${fmt(pL)}×${fmt(pWd)}"
+                else -> if (eType == "hoop") "${fmt(hoopD)} mm hoops" else "stud earrings"
+            }
+            return "$what · $m"
+        }
         if (mode == "ring3d") {
             if (style == "eternity") return "US ${fmt(us)} $etern eternity · $m · ${GEMS[meleeGem].name} ${fmt(eternMm)} mm"
             val label = mapOf("solitaire" to "", "halo" to " halo", "three" to " three-stone")[style] ?: ""
@@ -120,6 +150,11 @@ data class Design(
                 style = o.optString("style", d.style), pave = o.optBoolean("pave", false), paveDeg = o.optDouble("paveDeg", d.paveDeg),
                 meleeMm = o.optDouble("meleeMm", d.meleeMm), meleeGem = o.optInt("meleeGem", 0).coerceIn(0, GEMS.lastIndex),
                 sideRatio = o.optDouble("sideRatio", d.sideRatio), etern = o.optString("etern", d.etern), eternMm = o.optDouble("eternMm", d.eternMm),
+                piece = o.optString("piece", d.piece), sigShape = o.optString("sigShape", d.sigShape), sigL = o.optDouble("sigL", d.sigL),
+                sigW = o.optDouble("sigW", d.sigW), sigT = o.optDouble("sigT", d.sigT), sigStone = o.optBoolean("sigStone", false),
+                bId = o.optDouble("bId", d.bId), bW = o.optDouble("bW", d.bW), bT = o.optDouble("bT", d.bT), cuffGap = o.optDouble("cuffGap", 0.0),
+                pShape3 = o.optString("pShape3", d.pShape3), pL = o.optDouble("pL", d.pL), pWd = o.optDouble("pWd", d.pWd), pT = o.optDouble("pT", d.pT),
+                eType = o.optString("eType", d.eType), hoopD = o.optDouble("hoopD", d.hoopD), hoopT = o.optDouble("hoopT", d.hoopT), shrink = o.optDouble("shrink", 0.0),
             )
         }
     }

@@ -27,6 +27,11 @@ data class LayoutInfo(
     val eternCount: Int = 0,
     val sideCut: String = "",
     val sideL: Double = 0.0,
+    val faceArea: Double = 0.0,
+    val target: DoubleArray? = null,
+    val size: Double = 0.0,
+    val floorY: Double? = null,
+    val pair: Boolean = false,
 )
 
 class RingBuild(val meshes: List<Mesh>, val info: LayoutInfo)
@@ -40,6 +45,10 @@ data class RingSpec(
     val cut: String, val stoneMm: Double, val head: String, val setH: Double, val prongD: Double,
     val style: String = "solitaire", val pave: Boolean = false, val paveDeg: Double = 50.0, val meleeMm: Double = 1.3,
     val sideRatio: Double = 0.6, val etern: String = "half", val eternMm: Double = 2.5,
+    val piece: String = "ring", val sigShape: String = "oval", val sigL: Double = 12.0, val sigW: Double = 10.0, val sigT: Double = 2.5,
+    val sigStone: Boolean = false, val bId: Double = 62.0, val bW: Double = 6.0, val bT: Double = 2.2, val cuffGap: Double = 0.0,
+    val pShape3: String = "oval", val pL: Double = 22.0, val pWd: Double = 16.0, val pT: Double = 1.5,
+    val eType: String = "stud", val hoopD: Double = 14.0, val hoopT: Double = 1.6,
 )
 
 typealias P2 = DoubleArray
@@ -244,14 +253,21 @@ object Geo3D {
 
     fun ringId(us: Double) = 11.63 + 0.8128 * us
 
-    fun shank(s: RingSpec, segs: Int = 96): DoubleArray {
-        val rin = ringId(s.us) / 2; val prof = ccw(PROFILES3[s.profile] ?: PROFILES3.getValue("D-shape"))
-        val rings = List(segs) { i ->
-            val ang = PI / 2 + i.toDouble() / segs * TAU; val k = (1 - cos(ang - PI / 2)) / 2
+    /** idMm overrides the ring size (bangles); gapDeg opens the band at the bottom (cuffs). */
+    fun shank(s: RingSpec, segs: Int = 96, idMm: Double = 0.0, gapDeg: Double = 0.0): DoubleArray {
+        val rin = (if (idMm > 0) idMm else ringId(s.us)) / 2; val prof = ccw(PROFILES3[s.profile] ?: PROFILES3.getValue("D-shape"))
+        val gap = gapDeg * PI / 180; val open = gap > 0; val a0 = if (open) -PI / 2 + gap / 2 else PI / 2; val span = TAU - gap
+        val m = if (open) segs + 1 else segs
+        val rings = List(m) { i ->
+            val ang = a0 + i.toDouble() / segs * span; val k = (1 - cos(ang - PI / 2)) / 2
             val w = s.wTop + (s.wBot - s.wTop) * k; val th = s.tTop + (s.tBot - s.tTop) * k; val c = cos(ang); val sn = sin(ang)
             prof.map { q -> val r = rin + q[0] * th; v(c * r, sn * r, q[1] * w) }
         }
-        val t = TriBuf(); for (i in 0 until segs) t.band(rings[i], rings[(i + 1) % segs])
+        val t = TriBuf(); for (i in 0 until m - 1) t.band(rings[i], rings[i + 1])
+        if (open) {
+            fun cen(r: List<V3>) = v(r.sumOf { it[0] } / r.size, r.sumOf { it[1] } / r.size, r.sumOf { it[2] } / r.size)
+            t.fan(rings[0], cen(rings[0]), true); t.fan(rings[m - 1], cen(rings[m - 1]))
+        } else t.band(rings[m - 1], rings[0])
         return t.done()
     }
 
@@ -454,8 +470,112 @@ object Geo3D {
         return RingBuild(out, info.copy(seat = seat))
     }
 
+    // ---------- cycle 8: more pieces ----------
+    val SIGNETS = listOf("oval", "round", "cushion", "octagon", "square")
+    val PENDANTS = listOf("oval", "circle", "pear", "cushion", "hexagon", "octagon", "heart")
+    val PIECES = listOf("ring" to "Ring", "signet" to "Signet", "bangle" to "Bangle", "pendant" to "Pendant", "earring" to "Earring")
+    private val ID3 = doubleArrayOf(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0)
+
+    /** Torus arc in the local XY plane (axis Z); closed when the span is a full turn. */
+    fun torus(bigR: Double, r: Double, a0: Double = 0.0, a1: Double = TAU, segs: Int = 48, n: Int = 10): DoubleArray {
+        val closed = abs(a1 - a0 - TAU) < 1e-6; val m = if (closed) segs else segs + 1; val t = TriBuf()
+        val rings = List(m) { i ->
+            val a = a0 + (a1 - a0) * i / segs; val c = cos(a); val s = sin(a)
+            List(n) { k -> val th = k.toDouble() / n * TAU; val rr = bigR + r * cos(th); v(c * rr, s * rr, r * sin(th)) }
+        }
+        for (i in 0 until m - 1) t.band(rings[i], rings[i + 1])
+        if (closed) t.band(rings[m - 1], rings[0])
+        else { t.fan(rings[0], v(cos(a0) * bigR, sin(a0) * bigR, 0.0), true); t.fan(rings[m - 1], v(cos(a1) * bigR, sin(a1) * bigR, 0.0)) }
+        return t.done()
+    }
+
+    /** Slab with a bevelled top edge: outline in XZ, from y = -th to y = 0. */
+    fun slab(outline: List<P2>, th: Double, bevel: Double = 0.35): DoubleArray {
+        val t = TriBuf(); val o = ccw(outline); val inset = offset(o, -bevel)
+        val cx = o.sumOf { it[0] } / o.size; val cz = o.sumOf { it[1] } / o.size
+        val b0 = o.map { v(it[0], -th, it[1]) }; val b1 = o.map { v(it[0], -min(bevel, th * 0.4), it[1]) }; val b2 = inset.map { v(it[0], 0.0, it[1]) }
+        t.band(b0, b1); t.band(b1, b2); t.fan(b2, v(cx, 0.0, cz), true); t.fan(b0, v(cx, -th, cz))
+        return t.done()
+    }
+
+    private fun shape2(s: String, len: Double, wid: Double): List<P2> = when (s) {
+        "octagon" -> List(8) { i -> val a = (i + 0.5) / 8 * TAU; p(wid / 2 * cos(a) / cos(PI / 8), len / 2 * sin(a) / cos(PI / 8)) }
+        "square" -> outline("cushion", len, wid)
+        "circle" -> outline("round", len, wid, 64)
+        else -> outline(s, len, wid, 64)
+    }
+
+    /** Compose two 3x4 transforms: apply b, then a. */
+    fun mul(a: DoubleArray, b: DoubleArray): DoubleArray {
+        fun ap(x: Double, y: Double, z: Double) = doubleArrayOf(a[0] * x + a[3] * y + a[6] * z, a[1] * x + a[4] * y + a[7] * z, a[2] * x + a[5] * y + a[8] * z)
+        val u = ap(b[0], b[1], b[2]); val vv = ap(b[3], b[4], b[5]); val w = ap(b[6], b[7], b[8]); val o = ap(b[9], b[10], b[11])
+        return doubleArrayOf(u[0], u[1], u[2], vv[0], vv[1], vv[2], w[0], w[1], w[2], o[0] + a[9], o[1] + a[10], o[2] + a[11])
+    }
+
+    private fun stoneLift(s: RingSpec, d: GemDims) = if (s.head == "bezel") d.pav + 0.3 else max(d.pav + 0.4, s.setH)
+
+    fun buildPiece(s: RingSpec, metalColor: Int, gemColor: Int, meleeColor: Int): RingBuild {
+        if (s.piece == "ring") return buildRing(s, metalColor, gemColor, meleeColor)
+        val out = mutableListOf<Mesh>()
+        var info = LayoutInfo()
+        fun addStone(frame: DoubleArray): GemDims? {
+            if (s.cut == "none" || s.head == "none") return null
+            val d = gemDims(s.cut, s.stoneMm); val lift = stoneLift(s, d)
+            val f = mul(frame, doubleArrayOf(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, lift, 0.0))
+            head(s.head, s.cut, s.stoneMm, -lift - 0.4, s.prongD).forEach { out += Mesh("metal", "Head", transform(it, f), metalColor) }
+            out += Mesh("gem", "Centre stone", transform(gem(s.cut, s.stoneMm), f), gemColor, 1)
+            return d
+        }
+        when (s.piece) {
+            "signet" -> {
+                val rin = ringId(s.us) / 2
+                // the shoulders flare: the shank's top thickness rises to carry the face
+                val s2 = s.copy(wTop = s.sigL * 0.9, tTop = max(s.tTop, 1.6) + s.sigT * 0.75)
+                out += Mesh("metal", "Shank", shank(s2), metalColor)
+                val face = shape2(s.sigShape, s.sigL, s.sigW); val yTop = rin + s2.tTop + s.sigT * 0.25
+                val ro = rin + s2.tTop; val sag = ro - sqrt(max(0.0, ro * ro - (s.sigW / 2) * (s.sigW / 2)))
+                out += Mesh("metal", "Signet face", transform(slab(face, s.sigT * 0.25 + sag + 0.6, 0.4), radialFrame(PI / 2, yTop)), metalColor)
+                val area = abs(face.indices.sumOf { i -> val b = face[(i + 1) % face.size]; face[i][0] * b[1] - b[0] * face[i][1] }) / 2
+                if (s.sigStone && s.cut != "none") { val d = gemDims(s.cut, s.stoneMm); addStone(radialFrame(PI / 2, yTop - stoneLift(s, d) - 0.2)) }
+                info = info.copy(seat = s.sigL * 0.9 * s.sigW * 0.7 * (0.6 + sag * 0.5) * 0.85, faceArea = area,
+                    target = doubleArrayOf(0.0, rin * 0.3, 0.0), size = ringId(s.us) + 2 * s.sigT + 4, floorY = -rin - s.tBot - 0.5)
+            }
+            "bangle" -> {
+                val b = s.copy(wTop = s.bW, wBot = s.bW, tTop = s.bT, tBot = s.bT)
+                out += Mesh("metal", if (s.cuffGap > 0) "Cuff" else "Bangle", shank(b, 160, s.bId, s.cuffGap), metalColor)
+                info = info.copy(target = doubleArrayOf(0.0, 0.0, 0.0), size = s.bId + 2 * s.bT, floorY = -s.bId / 2 - s.bT - 0.5)
+            }
+            "pendant" -> {
+                val face = shape2(s.pShape3, s.pL, s.pWd)
+                out += Mesh("metal", "Plate", slab(face, s.pT, min(0.5, s.pT * 0.35)), metalColor)
+                val zTop = face.maxOf { it[1] }; val bigR = 2.1; val r = 0.55
+                out += Mesh("metal", "Bail", transform(torus(bigR, r, 0.0, TAU, 32, 8), doubleArrayOf(0.0, 0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0, -s.pT / 2, zTop + bigR - r * 0.6)), metalColor)
+                addStone(ID3)
+                info = info.copy(target = doubleArrayOf(0.0, 0.0, 2.0), size = max(s.pL + 2 * bigR, s.pWd) + 4, floorY = -s.pT - 0.3)
+            }
+            "earring" -> {
+                if (s.eType == "hoop") {
+                    val bigR = s.hoopD / 2; val r = s.hoopT / 2; val g = 0.35
+                    out += Mesh("metal", "Hoop", torus(bigR, r, PI / 2 + g, PI / 2 + TAU - g, 64, 10), metalColor)
+                    val a = v(cos(PI / 2 + g) * bigR, sin(PI / 2 + g) * bigR, 0.0); val b = v(cos(PI / 2 - g) * bigR - 0.2, sin(PI / 2 - g) * bigR, 0.0)
+                    out += Mesh("metal", "Post", rod(a, b, 0.4, 8, false), metalColor)
+                    info = info.copy(target = doubleArrayOf(0.0, 0.0, 0.0), size = s.hoopD + 6, floorY = -bigR - r - 0.5)
+                } else {
+                    val d = addStone(ID3)
+                    val baseY = if (d != null) -0.4 else 0.0; val rr = if (d != null) max(1.2, d.w * 0.3) else 1.5
+                    out += Mesh("metal", "Base", extrude(outline("round", rr * 2, rr * 2, 20), baseY - 0.6, baseY), metalColor)
+                    out += Mesh("metal", "Post", rod(v(0.0, baseY - 0.5, 0.0), v(0.0, baseY - 10.5, 0.0), 0.4, 8, false), metalColor)
+                    val lift = d?.let { stoneLift(s, it) } ?: 0.0
+                    info = info.copy(target = doubleArrayOf(0.0, lift / 2 - 4, 0.0), size = 16 + (d?.l ?: 0.0), floorY = baseY - 11)
+                }
+                info = info.copy(pair = true)
+            }
+        }
+        return RingBuild(out, info)
+    }
+
     // ---------- binary STL ----------
-    fun stlBinary(meshes: List<Mesh>, name: String = "telchar"): ByteArray {
+    fun stlBinary(meshes: List<Mesh>, name: String = "telchar", scale: Double = 1.0): ByteArray {
         val count = meshes.sumOf { it.t.size / 9 }
         val buf = ByteBuffer.allocate(84 + count * 50).order(ByteOrder.LITTLE_ENDIAN)
         val header = "Telchar Forge $name (mm)".toByteArray().copyOf(80)
@@ -468,7 +588,7 @@ object Geo3D {
                 var nx = uy * vz - uz * vy; var ny = uz * vx - ux * vz; var nz = ux * vy - uy * vx
                 val l = sqrt(nx * nx + ny * ny + nz * nz).takeIf { it > 0 } ?: 1.0; nx /= l; ny /= l; nz /= l
                 buf.putFloat(nx.toFloat()); buf.putFloat(ny.toFloat()); buf.putFloat(nz.toFloat())
-                for (k in 0 until 9) buf.putFloat(t[i + k].toFloat())
+                for (k in 0 until 9) buf.putFloat((t[i + k] * scale).toFloat())
                 buf.putShort(0)
                 i += 9
             }
