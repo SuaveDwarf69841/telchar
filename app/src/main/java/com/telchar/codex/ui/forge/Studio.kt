@@ -1026,6 +1026,43 @@ object Studio {
         return settle(s)
     }
 
+    /** The ring size of the scene's band, if it has one: from a shank, a profile ring or a strip bent to a ring. */
+    fun ringSize(s: Scene): Double? {
+        s.objs.firstOrNull { it.kind == "shank" || it.kind == "sweepring" }?.let { return it.n("us") }
+        s.objs.firstOrNull { o -> o.mods.any { it.type == "bend" && it.on } }?.let { o ->
+            val b = o.mods.first { it.type == "bend" }; val rin = b.a + b.b + (if (o.kind == "strip" || o.kind == "box") 0.0 else 0.0)
+            return ((rin * 2 - 11.63) / 0.8128)
+        }
+        return null
+    }
+
+    /**
+     * Resizes a ring design: bands get the new size and everything sitting above the band moves up or down with
+     * its top, so heads and stones stay seated. The floor contact stays put.
+     */
+    fun resizeRing(s: Scene, us: Double): Scene {
+        val old = ringSize(s) ?: return s
+        val dr = (Geo3D.ringId(us) - Geo3D.ringId(old)) / 2
+        if (abs(dr) < 1e-9) return s
+        val bands = s.objs.filter { o -> o.kind == "shank" || o.kind == "sweepring" || o.mods.any { it.type == "bend" && it.on } }
+        val centre = bands.firstOrNull()?.y ?: 0.0
+        return s.copy(objs = s.objs.map { o ->
+            when {
+                o in bands -> {
+                    var n = o.copy(y = o.y + dr)
+                    if (o.kind == "shank" || o.kind == "sweepring") n = n.with("us", us)
+                    if (o.mods.any { it.type == "bend" }) {
+                        n = n.copy(mods = n.mods.map { m -> if (m.type == "bend") m.copy(a = m.a + dr) else m })
+                        if (o.kind == "strip" || o.kind == "box") n = n.with("w", o.n("w") + TAU * dr)
+                    }
+                    n
+                }
+                o.y > centre + 0.5 -> o.copy(y = o.y + 2 * dr)
+                else -> o.copy(y = o.y + dr)
+            }
+        })
+    }
+
     /** Lifts the whole scene so its lowest point rests on the floor. */
     fun settle(s: Scene): Scene {
         val vis = s.objs.filter { !it.hidden && it.mat != "cutter" }; if (vis.isEmpty()) return s

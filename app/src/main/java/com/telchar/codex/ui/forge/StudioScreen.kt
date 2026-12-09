@@ -126,6 +126,24 @@ private val MOD_NOTES = mapOf(
     "solidify" to "Hollows the solid with an inner wall, to save metal in big castings. Add a vent hole with a Boolean.",
 )
 
+/** Opens The Forge in Studio mode with a lesson ready, from anywhere in the app (for example a Codex technique). */
+fun openStudioLesson(context: Context, lesson: Int) {
+    val forge = context.getSharedPreferences("telchar_forge", Context.MODE_PRIVATE)
+    val cur = runCatching { JSONObject(forge.getString("current", "{}") ?: "{}") }.getOrDefault(JSONObject())
+    forge.edit().putString("current", cur.put("mode", "studio").toString()).apply()
+    context.getSharedPreferences("telchar_studio", Context.MODE_PRIVATE).edit().putInt("pendingLesson", lesson).apply()
+}
+
+/** Which Studio lesson practises a Codex technique, if any. */
+fun studioLessonFor(techniqueId: String): Int? = when (techniqueId) {
+    "prong-setting", "cad-printing", "lost-wax-casting" -> 0
+    "pave-setting", "channel-setting", "flush-setting" -> 1
+    "ring-shank", "forging-silver", "annealing" -> 2
+    "filigree-basics", "twisted-wire", "granulation" -> 3
+    "hand-engraving", "etching" -> 4
+    else -> null
+}
+
 class StudioState(context: Context) {
     val store = StudioStore(context)
     var scene by mutableStateOf(store.load())
@@ -159,7 +177,8 @@ class StudioState(context: Context) {
     var addMode by mutableStateOf(false)
     var dragAxis by mutableStateOf(-1)
     var snapMove by mutableStateOf(false)
-    var lesson by mutableStateOf(-1)
+    var lesson by mutableStateOf(context.getSharedPreferences("telchar_studio", Context.MODE_PRIVATE).let { p ->
+        val l = p.getInt("pendingLesson", -1); if (l >= 0) p.edit().remove("pendingLesson").apply(); l })
     var step by mutableStateOf(0)
     var sectionOn by mutableStateOf(false)
     var sectionAxis by mutableStateOf(0)
@@ -487,6 +506,10 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     if (stats.byMetal.size > 1) Text(stats.byMetal.entries.joinToString(" · ") { (k, v) -> "${METALS[k].name} ${f2(v / 1000 * METALS[k].density)} g" }, color = Forge.Muted, style = MaterialTheme.typography.bodySmall, fontFamily = Mono)
                     Text("Weights add every metal object. Where parts overlap, Union them for an exact figure.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
                     Choices(METALS.map { it.name }, metal.name) { n -> st.change(sc.copy(metal = METALS.indexOfFirst { it.name == n })) }
+                    Studio.ringSize(sc)?.let { us ->
+                        SliderRow("Ring size (whole design)", (us * 4).roundToInt() / 4.0, 2.0, 16.0, 0.25, "US") { n -> st.change(Studio.resizeRing(st.scene, n), true) }
+                        Text("Inside Ø ${f2(Geo3D.ringId(us))} mm · UK ${UK.getOrElse(((Geo3D.ringId(us) * PI - 37.8) / 0.625).roundToInt()) { "?" }} · EU ${(Geo3D.ringId(us) * PI).roundToInt()}. The head and stones ride up or down with the top of the band.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
+                    }
                 }
             }
 
