@@ -274,13 +274,29 @@ object Geo3D {
     fun autoProng(d: GemDims) = min(1.4, max(0.7, d.w * 0.13))
 
     // ---------- heads ----------
-    fun head(kind: String, cut: String, len: Double, baseY: Double, prongD: Double): List<DoubleArray> {
+    /** Where a part standing on the band ends, in a head's local frame: (x, z, prong Ø) -> point seated into the band. */
+    class Seat(val depth: Double, val at: (Double, Double, Double) -> DoubleArray)
+
+    fun seatFn(s: RingSpec, ang: Double, rf: Double, sink: Double = 0.35): Seat {
+        val rin = ringId(s.us) / 2; val (w, th) = shankAt(s, ang)
+        return Seat(th * 0.7) { x, z, pd ->
+            val lim = max(0.0, w / 2 - max(0.25, pd * 0.5)); val zc = z.coerceIn(-lim, lim)
+            val rs = rin + surf(s.profile, zc / w) * th - min(sink, th * 0.4)
+            val xc = x.coerceIn(-rs * 0.9, rs * 0.9)
+            doubleArrayOf(xc, sqrt(max(0.0, rs * rs - xc * xc)) - rf, zc)
+        }
+    }
+
+    fun head(kind: String, cut: String, len: Double, baseY: Double, prongD: Double, seat: Seat? = null): List<DoubleArray> {
         val d = gemDims(cut, len); val out = mutableListOf<DoubleArray>()
         val base = ccw(outline(if (cut == "cabochon") "oval" else cut, len, d.w, 32))
         if (kind == "bezel") {
             val inner = offset(base, 0.05); val outer = offset(base, 0.55)
-            out += extrude(outer, baseY, d.girdle + max(0.35, d.crown * (if (cut == "cabochon") 0.4 else 0.3)), inner)
-            out += extrude(inner, baseY, min(-d.pav - 0.1, baseY + 0.5))
+            // seat the cup: drop its base until the edges across the band reach the metal (never through the finger hole)
+            var by = baseY
+            if (seat != null) { val c = seat.at(0.0, 0.0, 0.0)[1]; val e = seat.at(outer.maxOf { abs(it[0]) }, 0.0, 0.0)[1]; by = min(c, max(e, c - seat.depth)) }
+            out += extrude(outer, by, d.girdle + max(0.35, d.crown * (if (cut == "cabochon") 0.4 else 0.3)), inner)
+            out += extrude(inner, by, min(-d.pav - 0.1, by + 0.5))
         } else if (kind.startsWith("prong") || kind.startsWith("basket")) {
             val n = if (kind == "prong4" || kind == "basket4") 4 else 6
             val pd = if (prongD > 0) prongD else autoProng(d)
@@ -288,7 +304,7 @@ object Geo3D {
                 val (x, z, nx, nz) = c.toList()
                 val tip = v(x + nx * pd * 0.25, d.girdle + d.crown * 0.45, z + nz * pd * 0.25)
                 val mid = v(x * 0.9 + nx * pd * 0.55, -d.pav * 0.35, z * 0.9 + nz * pd * 0.55)
-                val foot = v(x * 0.45, baseY, z * 0.45)
+                val foot = seat?.at?.invoke(x * 0.45, z * 0.45, pd) ?: v(x * 0.45, baseY, z * 0.45)
                 out += rod(foot, mid, pd / 2, 8, false); out += rod(mid, tip, pd / 2, 8, true)
             }
             if (kind.startsWith("basket")) for ((h, s) in listOf(-d.pav * 0.3 to 0.95, -d.pav * 0.75 to 0.6)) {
@@ -388,7 +404,7 @@ object Geo3D {
     private class Halo(val gems: DoubleArray, val metal: List<DoubleArray>, val count: Int, val seat: Double, val outerHalf: Double)
 
     /** A halo of melee around the centre stone, in the head's local frame (girdle at origin, table up). */
-    private fun halo(cut: String, len: Double, m: Double, pd: Double, baseY: Double): Halo {
+    private fun halo(cut: String, len: Double, m: Double, pd: Double, baseY: Double, seat: Seat? = null): Halo {
         val d = gemDims(cut, len); val md = gemDims("round", m)
         val base = ccw(outline(if (cut == "cabochon") "oval" else cut, len, d.w, 48))
         val path = offset(base, pd * 0.6 + 0.25 + m / 2); val n = max(8, (perimeter(path) / (m + 0.2)).toInt())
@@ -404,7 +420,7 @@ object Geo3D {
             k += 2
         }
         val s8 = resample(path, 8)
-        for (q in listOf(s8[1], s8[3], s8[5], s8[7])) metal += rod(v(q[0], hy - md.pav - 0.2, q[1]), v(q[0] * 0.4, baseY, q[1] * 0.4), 0.45, 8, false)
+        for (q in listOf(s8[1], s8[3], s8[5], s8[7])) metal += rod(v(q[0], hy - md.pav - 0.2, q[1]), seat?.at?.invoke(q[0] * 0.4, q[1] * 0.4, 0.9) ?: v(q[0] * 0.4, baseY, q[1] * 0.4), 0.45, 8, false)
         val outer = offset(path, m / 2 + 0.2)
         return Halo(cat(pts.map { translate(tmpl, it[0], hy, it[1]) }), metal, n, n * volume(tmpl) * 0.6, outer.maxOf { abs(it[0]) })
     }
@@ -431,11 +447,12 @@ object Geo3D {
             val d = gemDims(s.cut, s.stoneMm); val lift = lift(s, d); val baseY = -lift - 0.4
             val frame = radialFrame(PI / 2, rTopOut + lift)
             val pd = if (s.prongD > 0) s.prongD else autoProng(d)
-            head(s.head, s.cut, s.stoneMm, baseY, s.prongD).forEach { out += Mesh("metal", "Head", transform(it, frame), metalColor) }
+            val seat = seatFn(s, PI / 2, rTopOut + lift)
+            head(s.head, s.cut, s.stoneMm, baseY, s.prongD, seat).forEach { out += Mesh("metal", "Head", transform(it, frame), metalColor) }
             out += Mesh("gem", "Centre stone", transform(gem(s.cut, s.stoneMm), frame), gemColor, 1)
             clear = d.w / 2 + if (s.head == "bezel") 0.55 else pd * 0.6
             if (s.style == "halo") {
-                val h = halo(s.cut, s.stoneMm, s.meleeMm, if (s.head == "bezel") 0.9 else pd, baseY)
+                val h = halo(s.cut, s.stoneMm, s.meleeMm, if (s.head == "bezel") 0.9 else pd, baseY, seat)
                 out += Mesh("gem", "Halo melee", transform(h.gems, frame), meleeColor, h.count, melee = true)
                 h.metal.forEach { out += Mesh("metal", "Halo", transform(it, frame), metalColor) }
                 seat += h.seat; clear = h.outerHalf; info = info.copy(haloCount = h.count)
@@ -447,9 +464,9 @@ object Geo3D {
                 val sideClear = clear + 0.25 + sd.w / 2 + spd * 0.6
                 val sg = gem(sCut, sL); val sideGems = mutableListOf<DoubleArray>()
                 for (side in listOf(-1, 1)) {
-                    val f = radialFrame(PI / 2 + side * sideClear / (rTopOut + sLift * 0.6), rTopOut + sLift)
+                    val ang = PI / 2 + side * sideClear / (rTopOut + sLift * 0.6); val f = radialFrame(ang, rTopOut + sLift)
                     sideGems += transform(sg, f)
-                    head("prong4", sCut, sL, -sLift - 0.4, 0.0).forEach { out += Mesh("metal", "Side heads", transform(it, f), metalColor) }
+                    head("prong4", sCut, sL, -sLift - 0.4, 0.0, seatFn(s, ang, rTopOut + sLift)).forEach { out += Mesh("metal", "Side heads", transform(it, f), metalColor) }
                 }
                 out += Mesh("gem", "Side stones", cat(sideGems), gemColor, 2)
                 info = info.copy(sideCut = sCut, sideL = sL)

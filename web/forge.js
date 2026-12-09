@@ -24,7 +24,7 @@ const PIECES = [['ring', 'Ring'], ['signet', 'Signet'], ['bangle', 'Bangle'], ['
 // typical casting shrinkage from resin or wax model to finished metal, per cent
 const SHRINK = [1.5, 1.5, 1.3, 1.3, 1.3, 1.3, 1.4, 1.3, 2.0, 1.8, 1.5, 1.5, 1.0];
 const STYLES = [['solitaire', 'Solitaire'], ['halo', 'Halo'], ['three', 'Three-stone'], ['eternity', 'Eternity']];
-const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, style: 'solitaire', pave: false, paveDeg: 50, meleeMm: 1.3, meleeGem: 0, sideRatio: 0.6, etern: 'half', eternMm: 2.5, piece: 'ring', sigShape: 'oval', sigL: 12, sigW: 10, sigT: 2.5, sigStone: false, bId: 62, bW: 6, bT: 2.2, cuffGap: 0, pShape3: 'oval', pL: 22, pWd: 16, pT: 1.5, eType: 'stud', hoopD: 14, hoopT: 1.6, shrink: 0, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
+const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, style: 'solitaire', pave: false, paveDeg: 50, meleeMm: 1.3, meleeGem: 0, sideRatio: 0.6, etern: 'half', eternMm: 2.5, piece: 'ring', sigShape: 'oval', sigL: 12, sigW: 10, sigT: 2.5, sigStone: false, bId: 62, bW: 6, bT: 2.2, cuffGap: 0, pShape3: 'oval', pL: 22, pWd: 16, plT: 1.5, eType: 'stud', hoopD: 14, hoopT: 1.6, shrink: 0, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
   pShape: 'teardrop', pW: 18, pH: 26, pT: 1.2, bail: 'tube', border: 'twisted', price: 0, stonePrice: 0, labour: 0 };
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('telchar.' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('telchar.' + k, JSON.stringify(v)); } catch {} } };
 let S = Object.assign({}, DEF, store.get('forge', {}));
@@ -222,7 +222,7 @@ const num = (key, label) => `<label><span>${label}</span><input class="field" st
 function spec3() {
   const R = build3();
   return [`TELCHAR FORGE · 3D ${R.piece} spec`, `Metal: ${R.m[0]}`, ...(R.piece === 'ring' || R.piece === 'signet' ? [`US ${S.us} · ID ${f2(R.id)} mm`] : []), ...(S.shrink ? [`STL scaled ${f2(100 + S.shrink)}% for casting shrinkage`] : []), `Metal volume ${f1(R.metalVol)} mm³ · weight ${f2(R.grams)} g`,
-    ...R.bom.map(b => ' - ' + b), ...(R.notes.length ? ['Checks:', ...R.notes.map(n => ' - ' + n)] : []), ...(R.cost ? [`Quote estimate: ${R.cost.toFixed(2)}`] : [])].join('\n');
+    ...R.bom.map(b => ' - ' + b), ...(R.notes.length ? ['Checks:', ...R.notes.map(n => ' - ' + (n.t || n))] : []), ...(R.cost ? [`Quote estimate: ${R.cost.toFixed(2)}`] : [])].join('\n');
 }
 function specText(R) {
   return [`TELCHAR FORGE · ${S.mode === 'ring' ? 'Ring' : 'Pendant'} spec`, `Metal: ${R.m[0]}`, ...R.dims.map(([k, v]) => `${k}: ${v}`),
@@ -241,7 +241,7 @@ function build3() {
     style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm };
   const piece = S.piece || 'ring';
   Object.assign(D, { piece, sigShape: S.sigShape, sigL: S.sigL, sigW: S.sigW, sigT: S.sigT, sigStone: S.sigStone, bId: S.bId, bW: S.bW, bT: S.bT, cuffGap: S.cuffGap,
-    pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, pT: S.pT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT });
+    pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, plT: S.plT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT });
   const r = G3().buildPiece(D), m = METALS[S.metal], st = STONES[S.stone], ml = STONES[S.meleeGem];
   last3 = r;
   const rawVol = r.meshes.reduce((a, x) => a + Math.abs(G3().volume(x.t)), 0), metalVol = Math.max(0, rawVol - r.info.seat);
@@ -249,6 +249,7 @@ function build3() {
   scene3 = [...r.meshes.map(x => ({ ...x, color: m[2] })), ...r.gems.map(x => ({ ...x, color: gemColor(x)[3] }))];
   const tris = scene3.reduce((a, x) => a + x.t.length / 9, 0);
   const id = G3().ringId(S.us), notes = [], bom = [];
+  const note = (t, fix) => notes.push(fix ? { t, label: fix[0], set: fix[1] } : t);
   const ctOf = g => Math.abs(G3().volume(g.t)) / 1000 * gemColor(g)[1] * 5 * 1.1;
   const groups = r.gems.map(g => ({ part: g.part, count: g.count, ct: ctOf(g), gem: gemColor(g) }));
   const centre = groups.find(g => g.part === 'Centre stone'), ct = centre ? centre.ct : 0, tcw = groups.reduce((a, g) => a + g.ct, 0);
@@ -257,44 +258,44 @@ function build3() {
   const hasStone = isRing || piece === 'pendant' || (piece === 'earring' && S.eType === 'stud') || (piece === 'signet' && S.sigStone);
   const gd = hasStone && !eter && S.cut3 !== 'none' && S.head !== 'none' ? G3().gemDims(S.cut3, S.stoneMm) : null;
   const pd = S.prongD || (gd ? Math.min(1.4, Math.max(0.7, gd.W * 0.13)) : 0);
-  if ((isRing || piece === 'signet') && S.tBot < 1.2) notes.push('Shank under 1.2 mm thick at the base will bend out of round; 1.4 mm or more is safer.');
-  if (isRing && Math.min(S.wTop, S.wBot) < 1.6) notes.push('Bands under 1.6 mm wide are fragile and hard to size.');
-  if (gd && S.head.startsWith('prong') && pd < 0.8) notes.push(`Prongs of ${f1(pd)} mm are thin for a ring; 0.9 mm or more holds better and survives re-tipping.`);
-  if (gd && st[2] < 7) notes.push(`${st[0]} (Mohs ${st[2]}) is soft for a daily ring: a bezel protects it best.`);
-  if (gd && S.head !== 'bezel' && S.setH > gd.pav + 3.5) notes.push('A tall head snags on clothing; lower the setting height or choose a basket head.');
+  if ((isRing || piece === 'signet') && S.tBot < 1.2) note('Shank under 1.2 mm thick at the base will bend out of round; 1.4 mm or more is safer.', ['Thicken base to 1.4 mm', { tBot: 1.4 }]);
+  if (isRing && Math.min(S.wTop, S.wBot) < 1.6) note('Bands under 1.6 mm wide are fragile and hard to size.', ['Widen to 1.8 mm', { wTop: Math.max(S.wTop, 1.8), wBot: Math.max(S.wBot, 1.8) }]);
+  if (gd && S.head.startsWith('prong') && pd < 0.8) note(`Prongs of ${f1(pd)} mm are thin for a ring; 0.9 mm or more holds better and survives re-tipping.`, ['Use 0.9 mm prongs', { prongD: 0.9 }]);
+  if (gd && st[2] < 7) note(`${st[0]} (Mohs ${st[2]}) is soft for a daily ring: a bezel protects it best.`, ['Switch to a bezel', { head: 'bezel' }]);
+  if (gd && S.head !== 'bezel' && S.setH > gd.pav + 3.5) note('A tall head snags on clothing; lower the setting height or choose a basket head.', [`Lower to ${f1(gd.pav + 2)} mm`, { setH: Math.round((gd.pav + 2) * 10) / 10 }]);
   if (gd && ['Opal', 'Emerald', 'Tanzanite'].includes(st[0])) notes.push(`${st[0]}: set after all soldering and never pickle or ultrasonic it.`);
   const usesMelee = isRing && !eter && (S.style === 'halo' || S.pave);
-  if (usesMelee && S.meleeMm < 1.0) notes.push('Melee under 1.0 mm is slow to set and hard to match; 1.1 to 1.5 mm is the trade standard.');
-  if (usesMelee && ml[2] < 7.5) notes.push(`${ml[0]} melee (Mohs ${ml[2]}) will scuff and chip in pavé; diamond, moissanite, sapphire or ruby wear far better.`);
-  if (isRing && S.pave && !eter && r.info.pave && !r.info.pave.count) notes.push(`The band is too narrow for ${f1(S.meleeMm)} mm pavé: widen the top to at least ${f1(S.meleeMm + 0.7)} mm or use smaller melee.`);
-  if (isRing && S.pave && !eter && r.info.pave?.count && S.tTop < 1.6) notes.push('Pavé needs depth for the seats: make the shank at least 1.6 mm thick at the top.');
+  if (usesMelee && S.meleeMm < 1.0) note('Melee under 1.0 mm is slow to set and hard to match; 1.1 to 1.5 mm is the trade standard.', ['Use 1.1 mm melee', { meleeMm: 1.1 }]);
+  if (usesMelee && ml[2] < 7.5) note(`${ml[0]} melee (Mohs ${ml[2]}) will scuff and chip in pavé; diamond, moissanite, sapphire or ruby wear far better.`, ['Use diamond melee', { meleeGem: 0 }]);
+  if (isRing && S.pave && !eter && r.info.pave && !r.info.pave.count) note(`The band is too narrow for ${f1(S.meleeMm)} mm pavé: widen the top to at least ${f1(S.meleeMm + 0.7)} mm or use smaller melee.`, [`Widen top to ${f1(Math.ceil((S.meleeMm + 0.7) * 10) / 10)} mm`, { wTop: Math.ceil((S.meleeMm + 0.7) * 10) / 10 }]);
+  if (isRing && S.pave && !eter && r.info.pave?.count && S.tTop < 1.6) note('Pavé needs depth for the seats: make the shank at least 1.6 mm thick at the top.', ['Thicken top to 1.6 mm', { tTop: 1.6 }]);
   if (eter) {
-    if (!r.info.eternity.count) notes.push(`Stones of ${f1(S.eternMm)} mm don't fit this band: widen it to ${f1(S.eternMm + 0.8)} mm.`);
-    else if (S.eternMm > Math.min(S.wTop, S.wBot) - 0.6) notes.push('Leave at least 0.3 mm of metal each side of eternity stones.');
+    if (!r.info.eternity.count) note(`Stones of ${f1(S.eternMm)} mm don't fit this band: widen it to ${f1(S.eternMm + 0.8)} mm.`, [`Widen band to ${f1(S.eternMm + 0.8)} mm`, { wTop: Math.ceil((S.eternMm + 0.8) * 10) / 10, wBot: Math.ceil((S.eternMm + 0.8) * 10) / 10 }]);
+    else if (S.eternMm > Math.min(S.wTop, S.wBot) - 0.6) note('Leave at least 0.3 mm of metal each side of eternity stones.', [`Widen band to ${f1(S.eternMm + 0.6)} mm`, { wTop: Math.ceil((S.eternMm + 0.6) * 10) / 10, wBot: Math.ceil((S.eternMm + 0.6) * 10) / 10 }]);
     if (S.etern === 'full') notes.push('A full eternity cannot be resized: confirm the finger size with a sizing gauge before casting.');
   }
-  if (isRing && tcw > 1.2 && S.tTop < 1.8) notes.push(`${f2(tcw)} ct on top is heavy: thicken the top of the shank to 1.8 mm or more so it does not spin or bend.`);
+  if (isRing && tcw > 1.2 && S.tTop < 1.8) note(`${f2(tcw)} ct on top is heavy: thicken the top of the shank to 1.8 mm or more so it does not spin or bend.`, ['Thicken top to 1.8 mm', { tTop: 1.8 }]);
   if (piece === 'signet') {
-    if (S.sigT < 1.5) notes.push('A face under 1.5 mm deep is too shallow for a seal; allow 2 mm or more for deep intaglio engraving.');
-    if (S.sigW > S.sigL * 1.25) notes.push('A face much wider than it is long overhangs the finger; most signets are as long as or longer than they are wide.');
+    if (S.sigT < 1.5) note('A face under 1.5 mm deep is too shallow for a seal; allow 2 mm or more for deep intaglio engraving.', ['Deepen face to 2 mm', { sigT: 2 }]);
+    if (S.sigW > S.sigL * 1.25) note('A face much wider than it is long overhangs the finger; most signets are as long as or longer than they are wide.', ['Match width to length', { sigW: S.sigL }]);
     notes.push('Seals are engraved in reverse (mirror image) so the impression reads correctly in wax.');
     bom.push(`Signet face: ${S.sigShape} ${f1(S.sigL)} × ${f1(S.sigW)} mm, ${f1(S.sigT)} mm deep, ${f1(r.info.face.area)} mm² to engrave`);
   }
   if (piece === 'bangle') {
-    if (S.bT < 1.6) notes.push('Bangles under 1.6 mm thick dent and go oval in wear; 2 mm or more is safer.');
-    if (S.cuffGap > 0 && S.cuffGap < 25) notes.push('A cuff opening under 25° is hard to slip over the wrist; most cuffs open 25° to 40°.');
+    if (S.bT < 1.6) note('Bangles under 1.6 mm thick dent and go oval in wear; 2 mm or more is safer.', ['Thicken to 2 mm', { bT: 2 }]);
+    if (S.cuffGap > 0 && S.cuffGap < 25) note('A cuff opening under 25° is hard to slip over the wrist; most cuffs open 25° to 40°.', ['Open to 30°', { cuffGap: 30 }]);
     if (S.cuffGap === 0 && S.bId < 58) notes.push('A closed bangle must pass over the knuckles: measure the hand at its widest with the fingers together.');
     if (S.cuffGap > 0) notes.push('Work-harden a cuff after shaping (planish or tumble) so it keeps its spring.');
     bom.push(`${S.cuffGap > 0 ? 'Cuff' : 'Bangle'}: ${m[0]} ${S.profile} stock ${f1(S.bW)} × ${f1(S.bT)} mm, cut ${f1(Math.PI * (S.bId + S.bT) * (1 - S.cuffGap / 360) + (S.cuffGap > 0 ? 0 : 0.5))} mm`);
   }
   if (piece === 'pendant') {
-    if (S.pT < 0.8) notes.push('Plates under 0.8 mm flex and dent; use 1.0 mm or more.');
-    if (gd && gd.W > S.pWd - 2) notes.push('The stone nearly fills the plate: leave at least 1 mm of metal around the setting.');
-    bom.push(`Plate: ${m[0]} ${S.pShape3} ${f1(S.pL)} × ${f1(S.pWd)} mm, ${f1(S.pT)} mm thick`, 'Bail: 1.1 mm wire jump ring, 4.2 mm OD, soldered closed');
+    if (S.plT < 0.8) note('Plates under 0.8 mm flex and dent; use 1.0 mm or more.', ['Thicken to 1 mm', { plT: 1 }]);
+    if (gd && gd.W > S.pWd - 2) note('The stone nearly fills the plate: leave at least 1 mm of metal around the setting.', ['Widen the plate', { pWd: Math.ceil(gd.W + 2.5) }]);
+    bom.push(`Plate: ${m[0]} ${S.pShape3} ${f1(S.pL)} × ${f1(S.pWd)} mm, ${f1(S.plT)} mm thick`, 'Bail: 1.1 mm wire jump ring, 4.2 mm OD, soldered closed');
   }
   if (piece === 'earring') {
     if (S.eType === 'hoop') {
-      if (S.hoopT < 1.2) notes.push('Hoops under 1.2 mm tube bend easily; use 1.5 mm or more, or hollow tube for big hoops.');
+      if (S.hoopT < 1.2) note('Hoops under 1.2 mm tube bend easily; use 1.5 mm or more, or hollow tube for big hoops.', ['Use 1.5 mm wire', { hoopT: 1.5 }]);
       bom.push(`2 × hoop ${f1(S.hoopD)} mm Ø in ${f1(S.hoopT)} mm wire, ${f1(Math.PI * S.hoopD * 0.94)} mm each`, '2 × 0.8 mm latch posts');
     } else bom.push('2 × 0.8 mm (20 ga) posts, 10 mm long, with friction or screw backs');
     if (gd && gd.L > 9) notes.push('Studs over 9 mm tip forward on the ear: add a larger back or a post nearer the top.');
@@ -342,7 +343,7 @@ function last3D() {
   return { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0,
     style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm,
     piece: S.piece, sigShape: S.sigShape, sigL: S.sigL, sigW: S.sigW, sigT: S.sigT, sigStone: S.sigStone, bId: S.bId, bW: S.bW, bT: S.bT, cuffGap: S.cuffGap,
-    pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, pT: S.pT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT };
+    pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, plT: S.plT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT };
 }
 const stoneCtl = (withStyle) => `<div class="ctl"><label><span>Cut</span>${seg('cut3', CUTS3)}</label>
     ${S.cut3 !== 'none' ? `${select('stone', 'Gem', STONES)}${slider('stoneMm', 'Stone length', 2, 14, 0.1)}
@@ -370,7 +371,7 @@ function controls3() {
   if (p === 'bangle') return `${sec('Bangle')}<div class="ctl">${metal}<label><span>Profile</span>${seg('profile', Object.keys(G3().PROFILES))}</label>
     ${slider('bId', 'Inner diameter', 45, 80, 0.5)}${slider('bW', 'Width', 1.5, 30, 0.5)}${slider('bT', 'Thickness', 1.0, 5, 0.1)}${slider('cuffGap', 'Cuff opening (0 = closed)', 0, 90, 1, '°')}</div>`;
   if (p === 'pendant') return `${sec('Pendant plate')}<div class="ctl">${metal}<label><span>Shape</span>${seg('pShape3', G3().PENDANTS)}</label>
-    ${slider('pL', 'Length', 8, 50, 0.5)}${slider('pWd', 'Width', 8, 40, 0.5)}${slider('pT', 'Thickness', 0.5, 3, 0.1)}</div>
+    ${slider('pL', 'Length', 8, 50, 0.5)}${slider('pWd', 'Width', 8, 40, 0.5)}${slider('plT', 'Thickness', 0.5, 3, 0.1)}</div>
   ${sec('Stone')}${stoneCtl(false)}`;
   return `${sec('Earring (pair)')}<div class="ctl">${metal}<label><span>Type</span>${seg('eType', ['stud', 'hoop'], ['Stud', 'Hoop'])}</label>
     ${S.eType === 'hoop' ? slider('hoopD', 'Hoop diameter', 8, 60, 0.5) + slider('hoopT', 'Wire thickness', 0.8, 4, 0.1) : ''}</div>
@@ -386,7 +387,7 @@ function view3() {
   const sizeCells = ringish ? `<div class="spec"><div class="lab">Inner Ø · US ${S.us}</div><b>${f2(R.id)} mm</b></div>
     <div class="spec"><div class="lab">UK / EU</div><b>${UK[Math.round((R.id * Math.PI - 37.8) / 0.625)] ?? '?'} / ${Math.round(R.id * Math.PI)}</b></div>`
     : R.piece === 'bangle' ? `<div class="spec"><div class="lab">Inner Ø</div><b>${f1(S.bId)} mm</b></div><div class="spec"><div class="lab">Inner circumference</div><b>${f1(S.bId * Math.PI)} mm</b></div>`
-    : R.piece === 'pendant' ? `<div class="spec"><div class="lab">Size</div><b>${f1(S.pL)} × ${f1(S.pWd)} mm</b></div><div class="spec"><div class="lab">Plate</div><b>${f1(S.pT)} mm</b></div>`
+    : R.piece === 'pendant' ? `<div class="spec"><div class="lab">Size</div><b>${f1(S.pL)} × ${f1(S.pWd)} mm</b></div><div class="spec"><div class="lab">Plate</div><b>${f1(S.plT)} mm</b></div>`
     : `<div class="spec"><div class="lab">Per earring</div><b>${f2(R.grams / 2)} g</b></div><div class="spec"><div class="lab">${S.eType === 'hoop' ? 'Hoop' : 'Post'}</div><b>${S.eType === 'hoop' ? f1(S.hoopD) + ' mm Ø' : '0.8 × 10 mm'}</b></div>`;
   return `<div class="hdr" style="--accent:var(--ember)"><span style="width:12px"></span><div class="t"><div class="eb">Jewellery CAD · 3D</div><h2>The Forge</h2></div></div>
   <div class="pad" style="margin-bottom:8px">${seg('mode', ['ring3d', 'ring', 'pendant'], ['◉ 3D CAD', '◯ Ring plan', '◇ Pendant plan'])}</div>
@@ -404,7 +405,8 @@ function view3() {
     <div class="spec"><div class="lab">${R.gd ? 'Head height' : 'Wax model'}</div><b>${R.gd ? headH : f2(R.metalVol / 1000) + ' g'}</b></div>
     ${R.cost ? `<div class="spec" style="grid-column:1/-1"><div class="lab">Quote estimate</div><b style="font-size:20px">${R.cost.toFixed(2)}</b></div>` : ''}
   </div>
-  ${R.notes.length ? `<div style="margin-top:12px"><div class="plate" style="--accent:var(--ember)"><div class="eb" style="--accent:var(--ember)">Manufacturability checks</div><ul class="pts" style="--c:var(--ember)">${R.notes.map(n => `<li data-m="!">${esc(n)}</li>`).join('')}</ul></div></div>` : `<div style="margin-top:12px"><div class="plate" style="--accent:var(--mith)"><div class="eb">Manufacturability checks</div><p class="small" style="margin:6px 0 0">All checks pass: walls, prongs and stone choice look workable.</p></div></div>`}
+  ${R.notes.length ? `<div style="margin-top:12px"><div class="plate" style="--accent:var(--ember)"><div class="eb" style="--accent:var(--ember)">Manufacturability checks</div><ul class="pts" style="--c:var(--ember)">${R.notes.map((n, i) => typeof n === 'string' ? `<li data-m="!">${esc(n)}</li>` : `<li data-m="!">${esc(n.t)} <button class="tag" style="--c:var(--mith);margin-left:4px" data-fix="${i}">${esc(n.label)}</button></li>`).join('')}</ul>
+      ${R.notes.filter(n => typeof n !== 'string').length > 1 ? `<button class="tag" style="--c:var(--mith);margin-top:8px" data-fix="all">Apply all fixes</button>` : ''}</div></div>` : `<div style="margin-top:12px"><div class="plate" style="--accent:var(--mith)"><div class="eb">Manufacturability checks</div><p class="small" style="margin:6px 0 0">All checks pass: walls, prongs and stone choice look workable.</p></div></div>`}
   ${controls3()}
   ${range.length ? `${sec(R.piece === 'bangle' ? 'Weight across sizes' : 'Weight across ring sizes')}
   <div class="tbl"><table><thead><tr><th>Size</th><th>${esc(R.m[0])}</th></tr></thead><tbody>${range.map(([n, g]) => `<tr><td>${n}</td><td>${f2(g)} g</td></tr>`).join('')}</tbody></table></div>` : ''}
@@ -443,7 +445,7 @@ function view() {
     ${R.dims.map(([k, v]) => `<div class="spec"><div class="lab">${esc(k)}</div><b>${esc(v)}</b></div>`).join('')}
     ${R.cost ? `<div class="spec" style="grid-column:1/-1"><div class="lab">Quote estimate (metal +8% loss, stones, labour)</div><b style="font-size:20px">${R.cost.toFixed(2)}</b></div>` : ''}
   </div>
-  ${R.notes.length ? `<div style="margin-top:12px"><div class="plate" style="--accent:var(--ember)"><div class="eb" style="--accent:var(--ember)">Smith's notes</div><ul class="pts" style="--c:var(--ember)">${R.notes.map(n => `<li data-m="!">${esc(n)}</li>`).join('')}</ul></div></div>` : ''}
+  ${R.notes.length ? `<div style="margin-top:12px"><div class="plate" style="--accent:var(--ember)"><div class="eb" style="--accent:var(--ember)">Smith's notes</div><ul class="pts" style="--c:var(--ember)">${R.notes.map(n => `<li data-m="!">${esc(n.t || n)}</li>`).join('')}</ul></div></div>` : ''}
   <div class="sec" style="--accent:var(--ember)"><div class="eb">${S.mode === 'ring' ? 'Band' : 'Form'}</div></div>
   <div class="ctl">${select('metal', 'Metal', METALS)}${S.mode === 'ring' ? ringCtl : pendCtl}</div>
   <div class="sec" style="--accent:var(--ember)"><div class="eb">Stone</div></div>
@@ -507,6 +509,19 @@ window.TelcharForgeMount = el => {
     const msg = t => { const m = document.getElementById('fmsg'); if (m) m.textContent = t; };
     if (b.dataset.view) { const p = R3().presets[b.dataset.view]; cam3.yaw = p[0]; cam3.pitch = p[1]; draw3(); return; }
     if (b.dataset.k) { const v = b.dataset.v; S[b.dataset.k] = v === 'true' ? true : v === 'false' ? false : isNaN(+v) ? v : +v; if (b.dataset.k === 'mode' && S.mode === 'pendant' && S.setting === 'channel') S.setting = 'bezel'; if (b.dataset.k === 'piece') cam3 = null; commit(); rerender(); return; }
+    if (b.dataset.fix) {
+      if (b.dataset.fix === 'all') {
+        // apply every fix, keeping the larger value where two fixes size the same part, until the checks settle
+        const grow = ['wTop', 'wBot', 'tTop', 'tBot', 'bT', 'plT', 'hoopT', 'prongD', 'sigT', 'pWd', 'meleeMm'];
+        for (let pass = 0; pass < 4; pass++) {
+          const fx = build3().notes.filter(n => typeof n !== 'string'); if (!fx.length) break;
+          const merged = {};
+          for (const n of fx) for (const [k, v] of Object.entries(n.set)) merged[k] = grow.includes(k) && k in merged ? Math.max(merged[k], v) : v;
+          for (const [k, v] of Object.entries(merged)) S[k] = grow.includes(k) && typeof S[k] === 'number' && k !== 'meleeMm' ? Math.max(S[k], v) : v;
+        }
+      } else { const n = build3().notes[+b.dataset.fix]; if (n && typeof n !== 'string') Object.assign(S, n.set); }
+      commit(); rerender(); return;
+    }
     if (b.dataset.act === 'undo' || b.dataset.act === 'redo') {
       const from = b.dataset.act === 'undo' ? hist : fut, to = b.dataset.act === 'undo' ? fut : hist;
       if (from.length) { to.push(JSON.stringify(S)); const prevPiece = S.piece; S = JSON.parse(from.pop()); lastJs = JSON.stringify(S); lastT = 0; store.set('forge', S); if (S.piece !== prevPiece) cam3 = null; rerender(); }

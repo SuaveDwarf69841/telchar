@@ -155,15 +155,18 @@ G.head = function (kind, cut, L, baseY, opt = {}) {
   const d = G.gemDims(cut, L), out = [], base = G.ccw(G.outline(cut === 'cabochon' ? 'oval' : cut, L, d.W, 32));
   if (kind === 'bezel') {
     const wall = opt.wall ?? 0.5, inner = G.offset(base, 0.05), outer = G.offset(base, 0.05 + wall);
-    out.push(G.extrude(outer, baseY, d.girdle + Math.max(0.35, d.crown * (cut === 'cabochon' ? 0.4 : 0.3)), inner));
-    out.push(G.extrude(inner, baseY, Math.min(-d.pav - 0.1, baseY + 0.5)));
+    // seat the cup: drop its base until the edges across the band reach the metal (never through the finger hole)
+    let by = baseY;
+    if (opt.seat) { const c = opt.seat(0, 0, 0), e = opt.seat(Math.max(...outer.map(p => Math.abs(p[0]))), 0, 0); by = Math.min(c[1], Math.max(e[1], c[1] - opt.seatDepth)); }
+    out.push(G.extrude(outer, by, d.girdle + Math.max(0.35, d.crown * (cut === 'cabochon' ? 0.4 : 0.3)), inner));
+    out.push(G.extrude(inner, by, Math.min(-d.pav - 0.1, by + 0.5)));
   } else if (kind.startsWith('prong') || kind.startsWith('basket')) {
     const n = kind === 'prong4' || kind === 'basket4' ? 4 : 6, pd = opt.prongD ?? Math.min(1.4, Math.max(0.7, d.W * 0.13));
     const corners = cornerPoints(base, n, cut);
     for (const [x, z, nx, nz] of corners) {
       const tip = [x + nx * pd * 0.25, d.girdle + d.crown * 0.45, z + nz * pd * 0.25];
       const mid = [x * 0.9 + nx * pd * 0.55, -d.pav * 0.35, z * 0.9 + nz * pd * 0.55];
-      const foot = [x * 0.45, baseY, z * 0.45];
+      const foot = opt.seat ? opt.seat(x * 0.45, z * 0.45, pd) : [x * 0.45, baseY, z * 0.45];
       out.push(G.rod(foot, mid, pd / 2, 8, false), G.rod(mid, tip, pd / 2, 8, true));
     }
     if (kind.startsWith('basket')) {
@@ -236,7 +239,7 @@ G.paveRun = function (D, a0, a1, m, opt = {}) {
   return { gems: cat(gems), metal: cat(metal), count: count * rows, rows, fit, seat: count * rows * gv * 0.7, tmplVol: gv };
 };
 // a halo of melee around the centre stone, in the head's local frame (girdle at origin, table up)
-G.halo = function (cut, L, m, pd, baseY) {
+G.halo = function (cut, L, m, pd, baseY, seat) {
   const d = G.gemDims(cut, L), md = G.gemDims('round', m);
   const base = G.ccw(G.outline(cut === 'cabochon' ? 'oval' : cut, L, d.W, 48));
   const path = G.offset(base, pd * 0.6 + 0.25 + m / 2), P = G.perimeter(path), pitch = m + 0.2, n = Math.max(8, Math.floor(P / pitch));
@@ -249,9 +252,23 @@ G.halo = function (cut, L, m, pd, baseY) {
     for (const s of [1, -1]) metal.push(G.sphere([c[0] + nx * s * m / 2, hy + md.girdle + br * 0.2, c[1] + nz * s * m / 2], br, 4));
   }
   const s8 = G.resample(path, 8);
-  for (const p of [s8[1], s8[3], s8[5], s8[7]]) metal.push(G.rod([p[0], hy - md.pav - 0.2, p[1]], [p[0] * 0.4, baseY, p[1] * 0.4], 0.45, 8, false));
+  for (const p of [s8[1], s8[3], s8[5], s8[7]]) metal.push(G.rod([p[0], hy - md.pav - 0.2, p[1]], seat ? seat(p[0] * 0.4, p[1] * 0.4, 0.9) : [p[0] * 0.4, baseY, p[1] * 0.4], 0.45, 8, false));
   const outer = G.offset(path, m / 2 + 0.2);
   return { gems: cat(gems), metal, count: n, seat: n * G.volume(tmpl) * 0.6, outerHalf: Math.max(...outer.map(p => Math.abs(p[0]))) };
+};
+
+// Where a part standing on the band should end, in the local frame of a head at angle ang and radius Rf:
+// the point (x, z) is pulled inside the band's width and dropped until it sits `sink` mm into the outer surface.
+G.seatFn = function (D, ang, Rf, sink = 0.35) {
+  const rin = G.ringId(D.us) / 2, { W, T } = G.shankAt(D, ang);
+  const fn = (x, z, pd = 0) => {
+    const lim = Math.max(0, W / 2 - Math.max(0.25, pd * 0.5)), zc = Math.max(-lim, Math.min(lim, z));
+    const rs = rin + G.surf(D.profile, zc / W) * T - Math.min(sink, T * 0.4);
+    const xc = Math.max(-rs * 0.9, Math.min(rs * 0.9, x));
+    return [xc, Math.sqrt(Math.max(0, rs * rs - xc * xc)) - Rf, zc];
+  };
+  fn.depth = T * 0.7;
+  return fn;
 };
 
 // ---------- full ring assembly ----------
@@ -274,10 +291,11 @@ G.buildRing = function (D) {
     const frame = G.radialFrame(Math.PI / 2, rTopOut + lift), baseY = -lift - 0.4;
     const pd = D.prongD || Math.min(1.4, Math.max(0.7, d.W * 0.13));
     gems.push({ kind: 'gem', part: 'Centre stone', t: G.transform(g.t, frame), count: 1 });
-    for (const m of G.head(D.head, D.cut, D.stoneMm, baseY, { prongD: D.prongD || undefined })) meshes.push({ kind: 'metal', part: 'Head', t: G.transform(m, frame) });
+    const seat = G.seatFn(D, Math.PI / 2, rTopOut + lift);
+    for (const m of G.head(D.head, D.cut, D.stoneMm, baseY, { prongD: D.prongD || undefined, seat, seatDepth: seat.depth })) meshes.push({ kind: 'metal', part: 'Head', t: G.transform(m, frame) });
     clear = d.W / 2 + (D.head === 'bezel' ? 0.55 : pd * 0.6);
     if (style === 'halo') {
-      const h = G.halo(D.cut, D.stoneMm, D.meleeMm, D.head === 'bezel' ? 0.9 : pd, baseY);
+      const h = G.halo(D.cut, D.stoneMm, D.meleeMm, D.head === 'bezel' ? 0.9 : pd, baseY, seat);
       gems.push({ kind: 'gem', part: 'Halo melee', t: G.transform(h.gems, frame), count: h.count, melee: true });
       for (const m of h.metal) meshes.push({ kind: 'metal', part: 'Halo', t: G.transform(m, frame) });
       info.seat += h.seat; info.halo = h; clear = h.outerHalf;
@@ -289,7 +307,8 @@ G.buildRing = function (D) {
       for (const side of [-1, 1]) {
         const ang = Math.PI / 2 + side * sideClear / (rTopOut + sLift * 0.6), f = G.radialFrame(ang, rTopOut + sLift);
         sGroup.push(G.transform(sg.t, f));
-        for (const m of G.head('prong4', sCut, sL, -sLift - 0.4, {})) meshes.push({ kind: 'metal', part: 'Side heads', t: G.transform(m, f) });
+        const sSeat = G.seatFn(D, ang, rTopOut + sLift);
+        for (const m of G.head('prong4', sCut, sL, -sLift - 0.4, { seat: sSeat, seatDepth: sSeat.depth })) meshes.push({ kind: 'metal', part: 'Side heads', t: G.transform(m, f) });
       }
       gems.push({ kind: 'gem', part: 'Side stones', t: cat(sGroup), count: 2, cut: sCut, size: sL });
       info.side = { cut: sCut, L: sL, W: sd.W, pd: spd };
@@ -380,12 +399,12 @@ G.buildPiece = function (D) {
   }
   if (piece === 'pendant') {
     const out = shape2(D.pShape3, D.pL, D.pWd);
-    meshes.push({ kind: 'metal', part: 'Plate', t: G.slab(out, D.pT, Math.min(0.5, D.pT * 0.35)) });
+    meshes.push({ kind: 'metal', part: 'Plate', t: G.slab(out, D.plT, Math.min(0.5, D.plT * 0.35)) });
     const zTop = Math.max(...out.map(p => p[1])), R = 2.1, r = 0.55;
     // bail: a jump ring standing on the top edge, the chain runs along X
-    meshes.push({ kind: 'metal', part: 'Bail', t: G.transform(G.torus(R, r, 0, TAU, 32, 8), [0, 0, 1, 0, 1, 0, 1, 0, 0, 0, -D.pT / 2, zTop + R - r * 0.6]) });
+    meshes.push({ kind: 'metal', part: 'Bail', t: G.transform(G.torus(R, r, 0, TAU, 32, 8), [0, 0, 1, 0, 1, 0, 1, 0, 0, 0, -D.plT / 2, zTop + R - r * 0.6]) });
     addStone(ID3);
-    info.target = [0, 0, 2]; info.size = Math.max(D.pL + 2 * R, D.pWd) + 4; info.floorY = -D.pT - 0.3;
+    info.target = [0, 0, 2]; info.size = Math.max(D.pL + 2 * R, D.pWd) + 4; info.floorY = -D.plT - 0.3;
     return { meshes, gems, info };
   }
   if (piece === 'earring') {

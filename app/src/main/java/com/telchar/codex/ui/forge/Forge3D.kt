@@ -28,11 +28,32 @@ import com.telchar.codex.ui.theme.Forge
 import com.telchar.codex.ui.theme.Mono
 import kotlin.math.PI
 import kotlin.math.abs
+import kotlin.math.ceil
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
 
 /* Forge 3D: parametric ring with a real mesh. Mirrors build3() / view3() in web/forge.js. */
+
+/** A manufacturability check, with an optional one-tap fix. */
+class Check(val text: String, val label: String? = null, val fix: ((Design) -> Design)? = null)
+
+/** Apply every fix, keeping the larger size where two fixes size the same part, until the checks settle. */
+fun Design.applyAllFixes(): Design {
+    var d = this
+    repeat(4) {
+        val fx = d.compute3().notes.filter { it.fix != null }
+        if (fx.isEmpty()) return d
+        var n = d
+        for (c in fx) {
+            val f = c.fix!!(n)
+            // fixes only ever grow band sizes, so keep the larger of each
+            n = f.copy(wTop = max(f.wTop, n.wTop), wBot = max(f.wBot, n.wBot), tTop = max(f.tTop, n.tTop), tBot = max(f.tBot, n.tBot))
+        }
+        d = n
+    }
+    return d
+}
 
 data class StoneGroup(val part: String, val count: Int, val ct: Double, val gem: Gem)
 
@@ -48,7 +69,7 @@ data class Forge3Result(
     val groups: List<StoneGroup>,
     val tris: Int,
     val grams: Double,
-    val notes: List<String>,
+    val notes: List<Check>,
     val bom: List<String>,
     val cost: Double,
     val dims: GemDims?,
@@ -87,51 +108,51 @@ fun Design.compute3(): Forge3Result {
     val hasStone = isRing || piece == "pendant" || (piece == "earring" && eType == "stud") || (piece == "signet" && sigStone)
     val gd = if (hasStone && !eter && cut3 != "none" && head != "none") Geo3D.gemDims(cut3, stoneMm) else null
     val pd = if (prongD > 0) prongD else gd?.let { Geo3D.autoProng(it) } ?: 0.0
-    val notes = mutableListOf<String>(); val bom = mutableListOf<String>()
-    if ((isRing || piece == "signet") && tBot < 1.2) notes += "Shank under 1.2 mm thick at the base will bend out of round; 1.4 mm or more is safer."
-    if (isRing && min(wTop, wBot) < 1.6) notes += "Bands under 1.6 mm wide are fragile and hard to size."
-    if (gd != null && head.startsWith("prong") && pd < 0.8) notes += "Prongs of ${f1(pd)} mm are thin for a ring; 0.9 mm or more holds better and survives re-tipping."
-    if (gd != null && st.mohs < 7) notes += "${st.name} (Mohs ${fmt(st.mohs)}) is soft for a daily ring: a bezel protects it best."
-    if (gd != null && head != "bezel" && setH > gd.pav + 3.5) notes += "A tall head snags on clothing; lower the setting height or choose a basket head."
-    if (gd != null && st.name in listOf("Opal", "Emerald", "Tanzanite")) notes += "${st.name}: set after all soldering and never pickle or ultrasonic it."
+    val notes = mutableListOf<Check>(); val bom = mutableListOf<String>()
+    if ((isRing || piece == "signet") && tBot < 1.2) notes += Check("Shank under 1.2 mm thick at the base will bend out of round; 1.4 mm or more is safer.", "Thicken base to 1.4 mm", { it.copy(tBot = 1.4) })
+    if (isRing && min(wTop, wBot) < 1.6) notes += Check("Bands under 1.6 mm wide are fragile and hard to size.", "Widen to 1.8 mm", { it.copy(wTop = max(it.wTop, 1.8), wBot = max(it.wBot, 1.8)) })
+    if (gd != null && head.startsWith("prong") && pd < 0.8) notes += Check("Prongs of ${f1(pd)} mm are thin for a ring; 0.9 mm or more holds better and survives re-tipping.", "Use 0.9 mm prongs", { it.copy(prongD = 0.9) })
+    if (gd != null && st.mohs < 7) notes += Check("${st.name} (Mohs ${fmt(st.mohs)}) is soft for a daily ring: a bezel protects it best.", "Switch to a bezel", { it.copy(head = "bezel") })
+    if (gd != null && head != "bezel" && setH > gd.pav + 3.5) notes += Check("A tall head snags on clothing; lower the setting height or choose a basket head.", "Lower to ${f1(gd!!.pav + 2)} mm", { it.copy(setH = ((gd!!.pav + 2) * 10).roundToInt() / 10.0) })
+    if (gd != null && st.name in listOf("Opal", "Emerald", "Tanzanite")) notes += Check("${st.name}: set after all soldering and never pickle or ultrasonic it.")
     val usesMelee = isRing && !eter && (style == "halo" || pave)
-    if (usesMelee && meleeMm < 1.0) notes += "Melee under 1.0 mm is slow to set and hard to match; 1.1 to 1.5 mm is the trade standard."
-    if (usesMelee && ml.mohs < 7.5) notes += "${ml.name} melee (Mohs ${fmt(ml.mohs)}) will scuff and chip in pavé; diamond, moissanite, sapphire or ruby wear far better."
-    if (isRing && !eter && pave && info.paveCount == 0) notes += "The band is too narrow for ${f1(meleeMm)} mm pavé: widen the top to at least ${f1(meleeMm + 0.7)} mm or use smaller melee."
-    if (isRing && !eter && pave && info.paveCount > 0 && tTop < 1.6) notes += "Pavé needs depth for the seats: make the shank at least 1.6 mm thick at the top."
+    if (usesMelee && meleeMm < 1.0) notes += Check("Melee under 1.0 mm is slow to set and hard to match; 1.1 to 1.5 mm is the trade standard.", "Use 1.1 mm melee", { it.copy(meleeMm = 1.1) })
+    if (usesMelee && ml.mohs < 7.5) notes += Check("${ml.name} melee (Mohs ${fmt(ml.mohs)}) will scuff and chip in pavé; diamond, moissanite, sapphire or ruby wear far better.", "Use diamond melee", { it.copy(meleeGem = 0) })
+    if (isRing && !eter && pave && info.paveCount == 0) notes += Check("The band is too narrow for ${f1(meleeMm)} mm pavé: widen the top to at least ${f1(meleeMm + 0.7)} mm or use smaller melee.", "Widen top to ${f1(ceil((meleeMm + 0.7) * 10) / 10)} mm", { it.copy(wTop = ceil((meleeMm + 0.7) * 10) / 10) })
+    if (isRing && !eter && pave && info.paveCount > 0 && tTop < 1.6) notes += Check("Pavé needs depth for the seats: make the shank at least 1.6 mm thick at the top.", "Thicken top to 1.6 mm", { it.copy(tTop = 1.6) })
     if (eter) {
-        if (info.eternCount == 0) notes += "Stones of ${f1(eternMm)} mm don't fit this band: widen it to ${f1(eternMm + 0.8)} mm."
-        else if (eternMm > min(wTop, wBot) - 0.6) notes += "Leave at least 0.3 mm of metal each side of eternity stones."
-        if (etern == "full") notes += "A full eternity cannot be resized: confirm the finger size with a sizing gauge before casting."
+        if (info.eternCount == 0) notes += Check("Stones of ${f1(eternMm)} mm don't fit this band: widen it to ${f1(eternMm + 0.8)} mm.", "Widen band to ${f1(eternMm + 0.8)} mm", { it.copy(wTop = ceil((eternMm + 0.8) * 10) / 10, wBot = ceil((eternMm + 0.8) * 10) / 10) })
+        else if (eternMm > min(wTop, wBot) - 0.6) notes += Check("Leave at least 0.3 mm of metal each side of eternity stones.", "Widen band to ${f1(eternMm + 0.6)} mm", { it.copy(wTop = ceil((eternMm + 0.6) * 10) / 10, wBot = ceil((eternMm + 0.6) * 10) / 10) })
+        if (etern == "full") notes += Check("A full eternity cannot be resized: confirm the finger size with a sizing gauge before casting.")
     }
-    if (isRing && tcw > 1.2 && tTop < 1.8) notes += "${f2(tcw)} ct on top is heavy: thicken the top of the shank to 1.8 mm or more so it does not spin or bend."
+    if (isRing && tcw > 1.2 && tTop < 1.8) notes += Check("${f2(tcw)} ct on top is heavy: thicken the top of the shank to 1.8 mm or more so it does not spin or bend.", "Thicken top to 1.8 mm", { it.copy(tTop = 1.8) })
     when (piece) {
         "signet" -> {
-            if (sigT < 1.5) notes += "A face under 1.5 mm deep is too shallow for a seal; allow 2 mm or more for deep intaglio engraving."
-            if (sigW > sigL * 1.25) notes += "A face much wider than it is long overhangs the finger; most signets are as long as or longer than they are wide."
-            notes += "Seals are engraved in reverse (mirror image) so the impression reads correctly in wax."
+            if (sigT < 1.5) notes += Check("A face under 1.5 mm deep is too shallow for a seal; allow 2 mm or more for deep intaglio engraving.", "Deepen face to 2 mm", { it.copy(sigT = 2.0) })
+            if (sigW > sigL * 1.25) notes += Check("A face much wider than it is long overhangs the finger; most signets are as long as or longer than they are wide.", "Match width to length", { it.copy(sigW = it.sigL) })
+            notes += Check("Seals are engraved in reverse (mirror image) so the impression reads correctly in wax.")
             bom += "Signet face: $sigShape ${f1(sigL)} × ${f1(sigW)} mm, ${f1(sigT)} mm deep, ${f1(info.faceArea)} mm² to engrave"
         }
         "bangle" -> {
-            if (bT < 1.6) notes += "Bangles under 1.6 mm thick dent and go oval in wear; 2 mm or more is safer."
-            if (cuffGap > 0 && cuffGap < 25) notes += "A cuff opening under 25° is hard to slip over the wrist; most cuffs open 25° to 40°."
-            if (cuffGap == 0.0 && bId < 58) notes += "A closed bangle must pass over the knuckles: measure the hand at its widest with the fingers together."
-            if (cuffGap > 0) notes += "Work-harden a cuff after shaping (planish or tumble) so it keeps its spring."
+            if (bT < 1.6) notes += Check("Bangles under 1.6 mm thick dent and go oval in wear; 2 mm or more is safer.", "Thicken to 2 mm", { it.copy(bT = 2.0) })
+            if (cuffGap > 0 && cuffGap < 25) notes += Check("A cuff opening under 25° is hard to slip over the wrist; most cuffs open 25° to 40°.", "Open to 30°", { it.copy(cuffGap = 30.0) })
+            if (cuffGap == 0.0 && bId < 58) notes += Check("A closed bangle must pass over the knuckles: measure the hand at its widest with the fingers together.")
+            if (cuffGap > 0) notes += Check("Work-harden a cuff after shaping (planish or tumble) so it keeps its spring.")
             bom += "${if (cuffGap > 0) "Cuff" else "Bangle"}: ${m.name} $profile stock ${f1(bW)} × ${f1(bT)} mm, cut ${f1(PI * (bId + bT) * (1 - cuffGap / 360) + if (cuffGap > 0) 0.0 else 0.5)} mm"
         }
         "pendant" -> {
-            if (plT < 0.8) notes += "Plates under 0.8 mm flex and dent; use 1.0 mm or more."
-            if (gd != null && gd.w > pWd - 2) notes += "The stone nearly fills the plate: leave at least 1 mm of metal around the setting."
+            if (plT < 0.8) notes += Check("Plates under 0.8 mm flex and dent; use 1.0 mm or more.", "Thicken to 1 mm", { it.copy(plT = 1.0) })
+            if (gd != null && gd.w > pWd - 2) notes += Check("The stone nearly fills the plate: leave at least 1 mm of metal around the setting.", "Widen the plate", { it.copy(pWd = ceil(gd!!.w + 2.5)) })
             bom += "Plate: ${m.name} $pShape3 ${f1(pL)} × ${f1(pWd)} mm, ${f1(plT)} mm thick"
             bom += "Bail: 1.1 mm wire jump ring, 4.2 mm OD, soldered closed"
         }
         "earring" -> {
             if (eType == "hoop") {
-                if (hoopT < 1.2) notes += "Hoops under 1.2 mm wire bend easily; use 1.5 mm or more, or hollow tube for big hoops."
+                if (hoopT < 1.2) notes += Check("Hoops under 1.2 mm wire bend easily; use 1.5 mm or more, or hollow tube for big hoops.", "Use 1.5 mm wire", { it.copy(hoopT = 1.5) })
                 bom += "2 × hoop ${f1(hoopD)} mm Ø in ${f1(hoopT)} mm wire, ${f1(PI * hoopD * 0.94)} mm each"
                 bom += "2 × 0.8 mm latch posts"
             } else bom += "2 × 0.8 mm (20 ga) posts, 10 mm long, with friction or screw backs"
-            if (gd != null && gd.l > 9) notes += "Studs over 9 mm tip forward on the ear: add a larger back or a post nearer the top."
+            if (gd != null && gd.l > 9) notes += Check("Studs over 9 mm tip forward on the ear: add a larger back or a post nearer the top.")
         }
     }
     if (isRing || piece == "signet") bom += "Shank: ${m.name} $profile, ${f1(wTop)}→${f1(wBot)} mm wide, ${f1(tTop)}→${f1(tBot)} mm thick, US ${fmt(us)}"
@@ -175,7 +196,7 @@ fun Design.spec3(r: Forge3Result): String = buildList {
     if (shrink > 0) add("STL scaled ${f2(100 + shrink)}% for casting shrinkage")
     add("Metal volume ${f1(r.metalVol)} mm³ · weight ${f2(r.grams)} g")
     r.bom.forEach { add(" - $it") }
-    if (r.notes.isNotEmpty()) { add("Checks:"); r.notes.forEach { add(" - $it") } }
+    if (r.notes.isNotEmpty()) { add("Checks:"); r.notes.forEach { add(" - ${it.text}") } }
     if (r.cost > 0) add("Quote estimate: ${f2(r.cost)}")
 }.joinToString("\n")
 
@@ -249,7 +270,11 @@ fun LazyListScope.forge3dItems(
                 Eyebrow("Manufacturability checks", color = if (r.notes.isEmpty()) Forge.Mithril else Forge.Ember)
                 Spacer(Modifier.height(6.dp))
                 if (r.notes.isEmpty()) Text("All checks pass: walls, prongs and stone choice look workable.", color = Forge.Text, style = MaterialTheme.typography.bodyMedium)
-                r.notes.forEach { Bullet(it, Forge.Ember, "!") }
+                r.notes.forEach { c ->
+                    Bullet(c.text, Forge.Ember, "!")
+                    if (c.fix != null && c.label != null) Box(Modifier.padding(start = 22.dp, bottom = 6.dp)) { ActionChip(c.label, Forge.Mithril) { onChange(c.fix.invoke(d)) } }
+                }
+                if (r.notes.count { it.fix != null } > 1) Box(Modifier.padding(top = 6.dp)) { ActionChip("Apply all fixes", Forge.Mithril) { onChange(d.applyAllFixes()) } }
             }
         }
     }
