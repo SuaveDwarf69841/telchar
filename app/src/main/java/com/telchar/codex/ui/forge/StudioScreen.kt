@@ -151,6 +151,10 @@ class StudioState(context: Context) {
     var boolOp by mutableStateOf("subtract")
     var keepCutter by mutableStateOf(false)
     var shrink by mutableStateOf(0.0)
+    var measure by mutableStateOf<List<DoubleArray>>(emptyList())
+    var sectionOn by mutableStateOf(false)
+    var sectionAxis by mutableStateOf(0)
+    var sectionAt by mutableStateOf(0.0)
     private val cache = HashMap<Long, Pair<SObj, DoubleArray>>()
 
     fun change(n: Scene, coalesce: Boolean = false) {
@@ -216,11 +220,12 @@ fun StudioScreen(onMode: (String) -> Unit) {
 
     // ---- what the viewport shows ----
     val wallsOn = st.walls && st.wallFor == sc
-    val meshes = remember(sc, worlds, wallsOn, st.wallMap) {
+    val meshes = remember(sc, worlds, wallsOn, st.wallMap, st.sectionOn, st.sectionAxis, st.sectionAt) {
         val out = ArrayList<Mesh>(); val metalCol = argb(metal.color)
         for (o in sc.objs) {
             if (o.hidden) continue
-            val w = worlds[o.id] ?: continue
+            val w0 = worlds[o.id] ?: continue
+            val w = if (st.sectionOn) Studio.section(w0, st.sectionAxis, st.sectionAt) else w0
             val selected = o.id == sc.sel
             when (o.mat) {
                 "gem" -> out += Mesh("gem", o.name, w, if (selected) mix(argb(GEMS[o.gem].color), 0xFFFF9A3D.toInt(), 0.35f) else argb(GEMS[o.gem].color))
@@ -228,7 +233,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                 else -> {
                     val th = if (wallsOn) st.wallMap[o.id] else null
                     val base = if (selected) mix(metalCol, 0xFFFF9A3D.toInt(), 0.3f) else metalCol
-                    if (th == null || th.size != w.size / 9) out += Mesh("metal", o.name, w, base)
+                    if (th == null || th.size != w.size / 9 || st.sectionOn) out += Mesh("metal", o.name, w, base)
                     else {
                         val buckets = listOf(0.5 to 0xFFFF3B3B.toInt(), 0.7 to 0xFFFF8A2B.toInt(), 0.9 to 0xFFFFD23F.toInt(), Double.MAX_VALUE to base)
                         val parts = List(buckets.size) { ArrayList<Double>() }
@@ -243,8 +248,10 @@ fun StudioScreen(onMode: (String) -> Unit) {
         }
         out
     }
-    val overlay = remember(sc, worlds, st.axis, st.mode) {
+    val overlay = remember(sc, worlds, st.axis, st.mode, st.measure) {
         val segs = ArrayList<Seg>()
+        st.measure.forEach { p -> val k = 0.6; for (a in 0 until 3) { val q = doubleArrayOf(p[0], p[1], p[2], p[0], p[1], p[2]); q[a] -= k; q[3 + a] += k; segs += Seg(q, 0xFF5FE3D6.toInt()) } }
+        if (st.measure.size == 2) { val a = st.measure[0]; val b = st.measure[1]; segs += Seg(doubleArrayOf(a[0], a[1], a[2], b[0], b[1], b[2]), 0xFF5FE3D6.toInt()) }
         if (sel != null && !sel.hidden) {
             val w = worlds[sel.id]
             if (w != null && w.isNotEmpty()) {
@@ -267,10 +274,14 @@ fun StudioScreen(onMode: (String) -> Unit) {
         }
         segs
     }
-    val labels = remember(sc, worlds) {
+    val labels = remember(sc, worlds, st.measure) {
         val w = sel?.let { worlds[it.id] }
-        if (sel == null || w == null || w.isEmpty()) emptyList()
-        else { val b = Studio.boundsOf(w); listOf(doubleArrayOf(b[3], b[4], b[5]) to "${f1(b[3] - b[0])}×${f1(b[4] - b[1])}×${f1(b[5] - b[2])}") }
+        val out = ArrayList<Pair<DoubleArray, String>>()
+        if (sel != null && w != null && w.isNotEmpty()) { val b = Studio.boundsOf(w); out += doubleArrayOf(b[3], b[4], b[5]) to "${f1(b[3] - b[0])}×${f1(b[4] - b[1])}×${f1(b[5] - b[2])}" }
+        if (st.measure.size == 2) { val a = st.measure[0]; val b = st.measure[1]
+            val d = kotlin.math.sqrt((a[0] - b[0]) * (a[0] - b[0]) + (a[1] - b[1]) * (a[1] - b[1]) + (a[2] - b[2]) * (a[2] - b[2]))
+            out += doubleArrayOf((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2) to "${f2(d)} mm" }
+        out
     }
 
     ScreenBox {
@@ -282,7 +293,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
             item {
                 Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        listOf("orbit" to "⟲ Orbit", "move" to "✥ Move", "rotate" to "↻ Rotate", "scale" to "⤢ Scale", "gem" to "◆ Place gems").forEach { (k, l) ->
+                        listOf("orbit" to "⟲ Orbit", "move" to "✥ Move", "rotate" to "↻ Rotate", "scale" to "⤢ Scale", "gem" to "◆ Place gems", "measure" to "⟷ Measure").forEach { (k, l) ->
                             Chip(l, st.mode == k) { st.mode = k }
                         }
                     }
@@ -306,7 +317,10 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         onDragEnd = { },
                         onTap = { r ->
                             val s = st.scene; val w = st.worlds(s)
-                            if (st.mode == "gem") {
+                            if (st.mode == "measure") {
+                                val hit = Studio.pick(r[0], r[1], r[2], r[3], r[4], r[5], s, w)
+                                if (hit != null) st.measure = if (st.measure.size >= 2) listOf(hit.p) else st.measure + listOf(hit.p)
+                            } else if (st.mode == "gem") {
                                 val hit = Studio.pick(r[0], r[1], r[2], r[3], r[4], r[5], s, w, metalOnly = true)
                                 if (hit == null) Toast.makeText(context, "Tap on a metal surface to set a stone", Toast.LENGTH_SHORT).show()
                                 else st.change(placeGem(s, hit, st))
@@ -352,6 +366,20 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         Box(Modifier.width(12.dp).height(12.dp).background(c)); Text(t, color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
                     }
                     if (!wallsOn) Text("Tap walls again after edits", color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+                }
+            }
+
+            item {
+                Column(Modifier.padding(horizontal = 16.dp, vertical = 4.dp)) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Chip(if (st.sectionOn) "✂ Section on" else "✂ Section view", st.sectionOn, small = true) {
+                            st.sectionOn = !st.sectionOn
+                            if (st.sectionOn) { val b = stats.bounds; st.sectionAt = (b[st.sectionAxis] + b[st.sectionAxis + 3]) / 2 }
+                        }
+                        if (st.sectionOn) listOf("X", "Y", "Z").forEachIndexed { k, l -> Chip(l, st.sectionAxis == k, small = true, color = AXIS_COLORS[k]) { st.sectionAxis = k; val b = stats.bounds; st.sectionAt = (b[k] + b[k + 3]) / 2 } }
+                        if (st.measure.isNotEmpty()) Chip("Clear measure", false, small = true) { st.measure = emptyList() }
+                    }
+                    if (st.sectionOn) { val b = stats.bounds; SliderRow("Cut plane", st.sectionAt, b[st.sectionAxis] - 0.5, b[st.sectionAxis + 3] + 0.5, 0.05) { st.sectionAt = it } }
                 }
             }
 
@@ -444,11 +472,11 @@ fun StudioScreen(onMode: (String) -> Unit) {
             }
 
             // ---------- gem brush ----------
-            if (st.mode == "gem" || sel?.mat == "gem") {
+            run {
                 item { Sec("Stone brush") }
                 item {
                     Controls {
-                        Text("In Place gems mode, tap any metal surface: a stone is set square to the surface with its girdle just above it.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
+                        Text("Used by Place gems (tap a metal surface), Pavé along curve and Pavé field. Stones sit square to the surface with the girdle just above it.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
                         Label("Cut")
                         Choices(Studio.CUTS, st.brushCut) { st.brushCut = it }
                         SliderRow("Stone size", st.brushSize, 0.7, 12.0, 0.05) { st.brushSize = it }
@@ -500,6 +528,16 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                     s1
                                 }
                             }
+                            if (sel.mat == "metal") Chip("◆ Pavé field from this view", false, color = Forge.Mithril) {
+                                val t = worlds[sel.id] ?: return@Chip; val b = CamBasis(st.cam, 1f, 1f); val dir = doubleArrayOf(-b.back[0], -b.back[1], -b.back[2])
+                                val s0 = st.scene; val cut = st.brushCut; val size = st.brushSize; val gem = st.brushGem; val lift = st.brushLift; val cutters = st.brushCutter
+                                run("Laying pavé") {
+                                    val gems = Studio.paveField(t, dir, cut, size, 0.15, gem, lift)
+                                    var s1 = s0.addAll(gems)
+                                    if (cutters) s1 = s1.addAll(gems.map { g -> SObj(0, "Cutter " + g.name.removePrefix("Pavé "), "cutter", mapOf("size" to size, "hole" to 0.5, "depth" to 4.0), s = cut, mat = "cutter", x = g.x, y = g.y, z = g.z, rx = g.rx, ry = g.ry, rz = g.rz, layer = 1) })
+                                    s1.copy(sel = sel.id)
+                                }
+                            }
                             Chip("Join (no boolean)", false) {
                                 val pick = others.filter { it.mat == sel.mat && !it.hidden }
                                 if (pick.isEmpty()) return@Chip
@@ -545,7 +583,8 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     Text(when (o.mat) { "gem" -> "◆"; "cutter" -> "✂"; else -> "▣" }, color = when (o.mat) { "gem" -> Forge.Mithril; "cutter" -> Forge.Rose; else -> Forge.Gold }, modifier = Modifier.width(22.dp))
                     Column(Modifier.weight(1f)) {
                         Text(o.name, color = if (o.hidden) Forge.Faint else Forge.Text, style = MaterialTheme.typography.bodyMedium)
-                        Text(Studio.label(o.kind) + (if (o.mods.isNotEmpty()) " · " + o.mods.joinToString(" › ") { m -> Studio.MODS.firstOrNull { it.first == m.type }?.second ?: m.type } else ""), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+                        val wt = worlds[o.id]?.let { kotlin.math.abs(Geo3D.volume(it)) } ?: 0.0
+                        Text((when (o.mat) { "metal" -> "${f2(wt / 1000 * metal.density)} g · "; "gem" -> "${f2(wt / 1000 * GEMS[o.gem].sg / 0.2)} ct · "; else -> "" }) + Studio.label(o.kind) + (if (o.mods.isNotEmpty()) " · " + o.mods.joinToString(" › ") { m -> Studio.MODS.firstOrNull { it.first == m.type }?.second ?: m.type } else ""), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
                     }
                     Text(if (o.hidden) "◌" else "◉", color = Forge.Muted, modifier = Modifier.clickable { st.change(sc.replace(o.copy(hidden = !o.hidden))) }.padding(8.dp))
                     Text(if (o.locked) "🔒" else "🔓", color = Forge.Muted, modifier = Modifier.clickable { st.change(sc.replace(o.copy(locked = !o.locked))) }.padding(8.dp))
@@ -604,6 +643,7 @@ private val SKETCH_PRESETS = mapOf(
 private fun modeHint(mode: String, sel: SObj?): String = when (mode) {
     "orbit" -> "DRAG ORBIT · PINCH ZOOM · 2-FINGER PAN · TAP SELECT"
     "gem" -> "TAP A METAL SURFACE TO SET A STONE"
+    "measure" -> "TAP TWO POINTS TO MEASURE"
     else -> if (sel == null) "TAP AN OBJECT TO SELECT IT" else if (sel.locked) "${sel.name.uppercase()} IS LOCKED" else "DRAG TO ${mode.uppercase()} ${sel.name.uppercase()}"
 }
 

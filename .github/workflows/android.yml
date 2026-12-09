@@ -46,3 +46,21 @@ jobs:
             Latest automatic build of Telchar from `main` (run ${{ github.run_number }}).
             Download **Telchar.apk** on your Android phone and open it to install (allow "install unknown apps" when asked).
           files: Telchar.apk
+      - name: Remove previous Studio preview
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release delete preview --cleanup-tag -y --repo ${{ github.repository }} || true
+      - name: Publish Studio preview
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: preview
+          target_commitish: ${{ github.event.pull_request.head.sha }}
+          name: Telchar preview (pull request build)
+          prerelease: true
+          make_latest: false
+          body: |
+            Test build of pull request #${{ github.event.pull_request.number }} (run ${{ github.run_number }}), not yet merged into main.
+            Download **Telchar.apk** on your Android phone and open it to install.
+          files: Telchar.apk
