@@ -472,7 +472,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
             }
 
             // ---------- gem brush ----------
-            run {
+            if (sc.objs.isNotEmpty() || st.mode == "gem") {
                 item { Sec("Stone brush") }
                 item {
                     Controls {
