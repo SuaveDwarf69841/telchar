@@ -88,6 +88,10 @@ fun ForgeScreen() {
     var d by remember { mutableStateOf(store.current()) }
     val saved = remember { mutableStateListOf<SavedDesign>().apply { addAll(store.saved()) } }
     LaunchedEffect(d) { store.saveCurrent(d) }
+    if (d.mode == "studio") {
+        StudioScreen(onMode = { d = d.copy(mode = it) })
+        return
+    }
     val r = remember(d) { d.compute() }
     val fig = remember(d, r) { if (d.mode == "ring3d") null else d.draw(r) }
     val r3 = remember(d) { if (d.mode == "ring3d") d.compute3() else null }
@@ -119,7 +123,7 @@ fun ForgeScreen() {
         LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
             item { Header("The Forge", "Jewellery CAD", accent = Forge.Ember) }
             item {
-                Box16 { Choices(listOf("ring3d", "ring", "pendant"), d.mode, labels = listOf("◉ 3D CAD", "◯ Ring plan", "◇ Pendant plan")) { d = d.copy(mode = it, setting = if (it == "pendant" && d.setting == "channel") "bezel" else d.setting) } }
+                Box16 { Choices(listOf("ring3d", "studio", "ring", "pendant"), d.mode, labels = listOf("◉ Builder", "✦ Studio", "◯ Ring plan", "◇ Pendant plan")) { d = d.copy(mode = it, setting = if (it == "pendant" && d.setting == "channel") "bezel" else d.setting) } }
             }
             if (r3 != null) forge3dItems(
                 d, r3, cam, wire, onChange = { change(it) },
@@ -128,6 +132,21 @@ fun ForgeScreen() {
                 onUndo = { if (hist.isNotEmpty()) { fut.add(d); d = hist.removeAt(hist.lastIndex); lastChange = 0L } },
                 onRedo = { if (fut.isNotEmpty()) { hist.add(d); d = fut.removeAt(fut.lastIndex); lastChange = 0L } },
             )
+            if (r3 != null) item {
+                Column(Modifier.padding(horizontal = 16.dp, vertical = 10.dp)) {
+                    ActionChip("✦ Open this piece in Studio for free-form editing", Forge.Ember) {
+                        val parts = r3.scene.filter { it.kind == "metal" || it.kind == "gem" }
+                        var sc = Scene(metal = d.metal)
+                        parts.forEachIndexed { i, m ->
+                            val gem = m.kind == "gem"
+                            sc = sc.add(SObj(0, m.part.ifBlank { if (gem) "Stone ${i + 1}" else "Metal ${i + 1}" }.replaceFirstChar { it.uppercase() }, "mesh", baked = Baked(m.t), mat = if (gem) "gem" else "metal", gem = if (gem) (if (m.melee) d.meleeGem else d.stone) else 0))
+                        }
+                        StudioStore(context.applicationContext).save(Studio.settle(sc.copy(sel = null)))
+                        d = d.copy(mode = "studio")
+                    }
+                    Text("Studio turns the built piece into editable meshes: add parts, booleans, textures and more.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp))
+                }
+            }
             else {
             item { FigureView(fig!!, Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) }
             item {

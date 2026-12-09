@@ -1,0 +1,808 @@
+package com.telchar.codex.ui.forge
+
+import android.content.Context
+import android.widget.Toast
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.unit.dp
+import com.telchar.codex.ui.components.Bullet
+import com.telchar.codex.ui.components.Eyebrow
+import com.telchar.codex.ui.components.Header
+import com.telchar.codex.ui.components.Plate
+import com.telchar.codex.ui.components.ScreenBox
+import com.telchar.codex.ui.components.SmallPlate
+import com.telchar.codex.ui.theme.Forge
+import com.telchar.codex.ui.theme.Mono
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import org.json.JSONObject
+import java.io.File
+import kotlin.math.PI
+import kotlin.math.abs
+import kotlin.math.exp
+import kotlin.math.max
+import kotlin.math.min
+import kotlin.math.roundToInt
+
+/* Forge Studio screen: free-form jewellery CAD. */
+
+class StudioStore(context: Context) {
+    private val file = File(context.filesDir, "studio_scene.json")
+    private val lib = File(context.filesDir, "studio_library.json")
+    fun load(): Scene = runCatching { Studio.fromJson(JSONObject(file.readText())) }.getOrNull() ?: Studio.template("solitaire")
+    fun save(s: Scene) { runCatching { file.writeText(Studio.toJson(s).toString()) } }
+    fun library(): List<Pair<String, JSONObject>> = runCatching {
+        val o = JSONObject(lib.readText()); val a = o.getJSONArray("items")
+        List(a.length()) { i -> val it = a.getJSONObject(i); it.getString("name") to it.getJSONObject("scene") }
+    }.getOrDefault(emptyList())
+    fun writeLibrary(items: List<Pair<String, JSONObject>>) {
+        val a = org.json.JSONArray(); items.forEach { (n, s) -> a.put(JSONObject().put("name", n).put("scene", s)) }
+        runCatching { lib.writeText(JSONObject().put("items", a).toString()) }
+    }
+}
+
+private fun argb(hex: String): Int = (0xFF shl 24) or hex.removePrefix("#").toInt(16)
+private fun mix(c: Int, d: Int, k: Float): Int {
+    fun ch(x: Int, s: Int) = (x shr s) and 255
+    fun m(s: Int) = (ch(c, s) * (1 - k) + ch(d, s) * k).roundToInt().coerceIn(0, 255)
+    return (0xFF shl 24) or (m(16) shl 16) or (m(8) shl 8) or m(0)
+}
+private fun f2(x: Double) = "%.2f".format(x)
+private fun f1(x: Double) = "%.1f".format(x)
+
+/** Bench notes shown with each kind: how the CAD part maps to real work at the bench. */
+private val NOTES = mapOf(
+    "shank" to "A ring shank is the band itself. Keep the base at least 1.3 mm thick in silver and 1.2 mm in gold so it doesn't bend out of round. Taper the width toward the base for comfort.",
+    "gem" to "Gems are modelled girdle-centred with the table facing up. A real stone needs a seat about 0.05 mm bigger than its girdle; use a seat cutter for that, then Boolean subtract it from the metal.",
+    "prong" to "Prongs are usually 0.15 × stone diameter, with a minimum of 0.7 mm for castings. Leave about 0.5 mm above the girdle to fold over the crown.",
+    "bezel" to "A bezel wall of 0.4 to 0.6 mm burnishes well. Its height should cover the girdle and about a third of the crown so the stone is held but not drowned.",
+    "gallery" to "A gallery rail ties the prongs together under the stone, adds strength and lets light and cleaning fluid through.",
+    "cutter" to "Seat cutters are the CAD version of a setting bur. Place them where stones go, then select the metal and use Cut all cutters. They never count toward weight or export.",
+    "twist" to "Twisted wire is made at the bench by twisting two or more annealed round wires in a vice and a hand drill. Pitch controls how tight the twist is.",
+    "scroll" to "Filigree scrolls are bent from flattened, twisted fine silver wire with round-nose pliers, then sweat-soldered with powdered solder.",
+    "rope" to "A rope border frames filigree and hides the joint between the panel and the back plate.",
+    "beadwire" to "Beaded wire is drawn through a beading tool. In CAD the beads must overlap slightly so the casting stays one piece.",
+    "text" to "Lettering is built from rounded strokes. Subtract it from a surface to engrave, or union it to make raised lettering. Keep strokes 0.25 mm or more for casting.",
+    "bead" to "Granules and beads in filigree and granulation work are about 0.3 to 1.0 mm. Make sure each bead touches the surface it sits on.",
+    "jumpring" to "Jump rings are measured by inside diameter and wire gauge. For pendants, use at least 0.8 mm wire.",
+    "bail" to "A bail must pass the chain's clasp: allow at least 3 mm inside for fine chains and 4 mm or more for heavier chains.",
+    "revolve" to "Revolve spins your sketched profile round the vertical axis: domes, cups, beads, collets and bezel settings all start this way.",
+    "extrude" to "Extrude lifts a closed outline into a plate, like sawing a shape from sheet. Add a bevel for a softened top edge.",
+    "wire" to "Wire on path bends round wire along your curve, the same way you would shape wire with pliers to a drawing.",
+    "sweepring" to "Ring from profile sweeps the cross-section you draw all round the finger: x is across the finger, y is outward. The flat bottom edge sits on the finger.",
+    "railsweep" to "Rail sweep runs a tapering oval section along your rail: tendrils, vines and freeform wire work.",
+    "plate" to "Plates are the starting point for pendants, signet faces and back plates. 0.8 mm is the usual minimum for a pierced plate.",
+    "heart" to "A domed heart is die-struck or dapped at the bench. Here the dome is part of the solid, so its weight is exact.",
+    "leaf" to "Leaves are chased and repoussé at the bench. Veins here are raised wires you can keep or subtract for an engraved look.",
+)
+
+private val MOD_NOTES = mapOf(
+    "array" to "Copies the object in a straight line: count, spacing along the axis, and a rise on the next axis.",
+    "polar" to "Copies round an axis: halos, flower petals, prong sets, gallery holes.",
+    "mirror" to "Adds a mirrored copy across the chosen axis at the offset.",
+    "twist" to "Twists the object along an axis, like twisting square wire.",
+    "taper" to "Scales the far end of the object, for tapering shanks and tendrils.",
+    "bend" to "Wraps the X axis round a ring of the given radius: model a flat band, then bend it to size.",
+    "subdiv" to "Smooths a blocky shape by splitting every face into four and relaxing it. Use before Hammer for a fine texture.",
+    "smooth" to "Relaxes the surface without shrinking it much (Taubin smoothing).",
+    "hammer" to "Planishing-hammer texture. Needs a fine mesh: subdivide first.",
+    "inflate" to "Pushes every point outward (or inward if negative) along the surface normal.",
+    "solidify" to "Hollows the solid with an inner wall, to save metal in big castings. Add a vent hole with a Boolean.",
+)
+
+class StudioState(context: Context) {
+    val store = StudioStore(context)
+    var scene by mutableStateOf(store.load())
+    val hist = mutableStateListOf<Scene>()
+    val fut = mutableStateListOf<Scene>()
+    private var last = 0L
+    var mode by mutableStateOf("orbit")
+    var axis by mutableStateOf(-1)
+    var cam by mutableStateOf(Cam(yaw = -0.6, pitch = 0.35, dist = 75.0, tx = 0.0, ty = 12.0, tz = 0.0, user = true))
+    var wire by mutableStateOf(false)
+    var walls by mutableStateOf(false)
+    var wallMap by mutableStateOf<Map<Long, DoubleArray>>(emptyMap())
+    var wallFor by mutableStateOf<Scene?>(null)
+    var busy by mutableStateOf<String?>(null)
+    var brushCut by mutableStateOf("round")
+    var brushSize by mutableStateOf(1.5)
+    var brushGem by mutableStateOf(0)
+    var brushLift by mutableStateOf(0.1)
+    var brushCutter by mutableStateOf(true)
+    var sketch by mutableStateOf<List<Pair<Double, Double>>>(listOf(0.0 to 0.0, 4.0 to 0.0, 4.5 to 2.0, 3.0 to 4.0, 0.0 to 4.5))
+    var sketchKind by mutableStateOf("revolve")
+    var sketchRange by mutableStateOf(10.0)
+    var snap by mutableStateOf(0.25)
+    var boolOp by mutableStateOf("subtract")
+    var keepCutter by mutableStateOf(false)
+    var shrink by mutableStateOf(0.0)
+    private val cache = HashMap<Long, Pair<SObj, DoubleArray>>()
+
+    fun change(n: Scene, coalesce: Boolean = false) {
+        if (n == scene) return
+        val now = System.currentTimeMillis()
+        if (!coalesce || now - last > 700) { hist.add(scene); if (hist.size > 80) hist.removeAt(0) }
+        fut.clear(); last = if (coalesce) now else 0L; scene = n
+    }
+    fun undo() { if (hist.isNotEmpty()) { fut.add(scene); scene = hist.removeAt(hist.lastIndex); last = 0L } }
+    fun redo() { if (fut.isNotEmpty()) { hist.add(scene); scene = fut.removeAt(fut.lastIndex); last = 0L } }
+    fun edit(o: SObj, coalesce: Boolean = true) = change(scene.replace(o), coalesce)
+
+    /** World meshes for every object, recomputing only those that changed. */
+    fun worlds(s: Scene): Map<Long, DoubleArray> {
+        val out = HashMap<Long, DoubleArray>()
+        for (o in s.objs) {
+            val c = cache[o.id]
+            val w = if (c != null && c.first == o) c.second else runCatching { Studio.world(o) }.getOrDefault(DoubleArray(0)).also { cache[o.id] = o to it }
+            out[o.id] = w
+        }
+        cache.keys.retainAll(out.keys)
+        return out
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun StudioScreen(onMode: (String) -> Unit) {
+    val context = LocalContext.current
+    val st = remember { StudioState(context.applicationContext) }
+    val scope = rememberCoroutineScope()
+    val sc = st.scene
+    val worlds = remember(sc.objs) { st.worlds(sc) }
+    val stats = remember(sc, worlds) { Studio.stats(sc, worlds) }
+    val metal = METALS[sc.metal]
+    val sel = sc.selected
+    LaunchedEffect(sc) { delay(500); withContext(Dispatchers.IO) { st.store.save(sc) } }
+
+    fun run(label: String, work: () -> Scene?) {
+        if (st.busy != null) return
+        st.busy = label
+        scope.launch {
+            val r = withContext(Dispatchers.Default) { runCatching { Csg.deep(work) } }
+            st.busy = null
+            r.onSuccess { it?.let { n -> st.change(n) } }.onFailure { Toast.makeText(context, "$label failed: ${it.message ?: it.javaClass.simpleName}", Toast.LENGTH_LONG).show() }
+        }
+    }
+
+    val stlLauncher = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("model/stl")) { uri ->
+        if (uri != null) {
+            val ms = sc.objs.filter { !it.hidden && it.mat == "metal" }.mapNotNull { worlds[it.id] }.map { Mesh("metal", "", it) }
+            val ok = runCatching { context.contentResolver.openOutputStream(uri)?.use { it.write(Geo3D.stlBinary(ms, "studio", 1 + st.shrink / 100)) } }.isSuccess
+            Toast.makeText(context, if (ok) "STL saved" else "Could not save STL", Toast.LENGTH_SHORT).show()
+        }
+    }
+    val stlAll = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("model/stl")) { uri ->
+        if (uri != null) {
+            val ms = sc.objs.filter { !it.hidden && it.mat != "cutter" }.mapNotNull { worlds[it.id] }.map { Mesh("metal", "", it) }
+            val ok = runCatching { context.contentResolver.openOutputStream(uri)?.use { it.write(Geo3D.stlBinary(ms, "studio-all", 1.0)) } }.isSuccess
+            Toast.makeText(context, if (ok) "STL saved" else "Could not save STL", Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    // ---- what the viewport shows ----
+    val wallsOn = st.walls && st.wallFor == sc
+    val meshes = remember(sc, worlds, wallsOn, st.wallMap) {
+        val out = ArrayList<Mesh>(); val metalCol = argb(metal.color)
+        for (o in sc.objs) {
+            if (o.hidden) continue
+            val w = worlds[o.id] ?: continue
+            val selected = o.id == sc.sel
+            when (o.mat) {
+                "gem" -> out += Mesh("gem", o.name, w, if (selected) mix(argb(GEMS[o.gem].color), 0xFFFF9A3D.toInt(), 0.35f) else argb(GEMS[o.gem].color))
+                "cutter" -> out += Mesh("marker", o.name, w, if (selected) 0xFFFF6B4A.toInt() else 0xFFE0315A.toInt())
+                else -> {
+                    val th = if (wallsOn) st.wallMap[o.id] else null
+                    val base = if (selected) mix(metalCol, 0xFFFF9A3D.toInt(), 0.3f) else metalCol
+                    if (th == null || th.size != w.size / 9) out += Mesh("metal", o.name, w, base)
+                    else {
+                        val buckets = listOf(0.5 to 0xFFFF3B3B.toInt(), 0.7 to 0xFFFF8A2B.toInt(), 0.9 to 0xFFFFD23F.toInt(), Double.MAX_VALUE to base)
+                        val parts = List(buckets.size) { ArrayList<Double>() }
+                        for (i in 0 until w.size / 9) {
+                            val v = th[i]; val b = if (v.isNaN()) buckets.lastIndex else buckets.indexOfFirst { v < it.first }
+                            for (k in 0 until 9) parts[b] += w[i * 9 + k]
+                        }
+                        parts.forEachIndexed { i, l -> if (l.isNotEmpty()) out += Mesh("metal", o.name, l.toDoubleArray(), buckets[i].second) }
+                    }
+                }
+            }
+        }
+        out
+    }
+    val overlay = remember(sc, worlds, st.axis, st.mode) {
+        val segs = ArrayList<Seg>()
+        if (sel != null && !sel.hidden) {
+            val w = worlds[sel.id]
+            if (w != null && w.isNotEmpty()) {
+                val b = Studio.boundsOf(w); val c = 0xCCFF9A3D.toInt()
+                val xs = doubleArrayOf(b[0], b[3]); val ys = doubleArrayOf(b[1], b[4]); val zs = doubleArrayOf(b[2], b[5])
+                for (i in 0..1) for (j in 0..1) {
+                    segs += Seg(doubleArrayOf(xs[0], ys[i], zs[j], xs[1], ys[i], zs[j]), c)
+                    segs += Seg(doubleArrayOf(xs[i], ys[0], zs[j], xs[i], ys[1], zs[j]), c)
+                    segs += Seg(doubleArrayOf(xs[i], ys[j], zs[0], xs[i], ys[j], zs[1]), c)
+                }
+                val L = max(4.0, max(b[3] - b[0], max(b[4] - b[1], b[5] - b[2])) * 0.7)
+                val cols = intArrayOf(0xFFFF5A5A.toInt(), 0xFF6BE36B.toInt(), 0xFF5AA0FF.toInt())
+                for (k in 0 until 3) {
+                    if (st.axis >= 0 && st.axis != k) continue
+                    val a = doubleArrayOf(sel.x, sel.y, sel.z, sel.x, sel.y, sel.z); a[3 + k] += L
+                    if (st.axis == k) a[k] -= L
+                    segs += Seg(a, cols[k])
+                }
+            }
+        }
+        segs
+    }
+    val labels = remember(sc, worlds) {
+        val w = sel?.let { worlds[it.id] }
+        if (sel == null || w == null || w.isEmpty()) emptyList()
+        else { val b = Studio.boundsOf(w); listOf(doubleArrayOf(b[3], b[4], b[5]) to "${f1(b[3] - b[0])}×${f1(b[4] - b[1])}×${f1(b[5] - b[2])}") }
+    }
+
+    ScreenBox {
+        LazyColumn(contentPadding = PaddingValues(bottom = 40.dp)) {
+            item { Header("Forge Studio", "Jewellery CAD", accent = Forge.Ember) }
+            item { Box16 { Choices(listOf("ring3d", "studio", "ring", "pendant"), "studio", labels = listOf("◉ Builder", "✦ Studio", "◯ Ring plan", "◇ Pendant plan")) { onMode(it) } } }
+
+            // ---------- viewport ----------
+            item {
+                Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        listOf("orbit" to "⟲ Orbit", "move" to "✥ Move", "rotate" to "↻ Rotate", "scale" to "⤢ Scale", "gem" to "◆ Place gems").forEach { (k, l) ->
+                            Chip(l, st.mode == k) { st.mode = k }
+                        }
+                    }
+                    if (st.mode in listOf("move", "rotate", "scale")) Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        listOf(-1 to "Free", 0 to "X", 1 to "Y", 2 to "Z").forEach { (k, l) -> Chip(l, st.axis == k, color = if (k < 0) Forge.Ember else AXIS_COLORS[k]) { st.axis = k } }
+                    }
+                }
+            }
+            item {
+                Box(Modifier.padding(horizontal = 16.dp).fillMaxWidth().aspectRatio(0.95f).border(1.dp, Forge.Line)) {
+                    StudioViewport(
+                        meshes, overlay, labels, st.cam, st.wire,
+                        onCam = { st.cam = it },
+                        onDrag = { dx, dy, b ->
+                            val o = st.scene.selected
+                            if (o == null || o.locked || st.mode == "orbit" || st.mode == "gem") false
+                            else {
+                                st.edit(dragEdit(o, st.mode, st.axis, dx, dy, b)); true
+                            }
+                        },
+                        onDragEnd = { },
+                        onTap = { r ->
+                            val s = st.scene; val w = st.worlds(s)
+                            if (st.mode == "gem") {
+                                val hit = Studio.pick(r[0], r[1], r[2], r[3], r[4], r[5], s, w, metalOnly = true)
+                                if (hit == null) Toast.makeText(context, "Tap on a metal surface to set a stone", Toast.LENGTH_SHORT).show()
+                                else st.change(placeGem(s, hit, st))
+                            } else {
+                                val hit = Studio.pick(r[0], r[1], r[2], r[3], r[4], r[5], s, w)
+                                st.change(s.copy(sel = hit?.id))
+                            }
+                        },
+                        modifier = Modifier.fillMaxWidth().aspectRatio(0.95f),
+                    )
+                    Column(Modifier.padding(8.dp)) {
+                        Text("${"%,d".format(stats.tris)} TRIS · ${sc.objs.size} OBJECTS", style = MaterialTheme.typography.labelSmall, fontFamily = Mono, color = Forge.Muted)
+                        Text(modeHint(st.mode, sel), style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        st.busy?.let { Text("⚙ $it…", style = MaterialTheme.typography.labelMedium, color = Forge.Ember) }
+                    }
+                    Row(Modifier.align(Alignment.TopEnd).padding(6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Chip("↶", false, enabled = st.hist.isNotEmpty()) { st.undo() }
+                        Chip("↷", false, enabled = st.fut.isNotEmpty()) { st.redo() }
+                    }
+                    FlowRow(Modifier.align(Alignment.BottomStart).padding(6.dp), horizontalArrangement = Arrangement.spacedBy(5.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                        Render3D.PRESETS.forEach { (k, v) -> Chip(k, false, small = true) { st.cam = st.cam.copy(yaw = v.first, pitch = v.second) } }
+                        Chip("frame", false, small = true) { st.cam = frame(st.cam, sc, worlds, sel) }
+                        Chip("wire", st.wire, small = true) { st.wire = !st.wire }
+                        Chip("walls", st.walls, small = true) {
+                            if (st.walls) st.walls = false
+                            else {
+                                st.walls = true
+                                if (st.wallFor != st.scene && st.busy == null) {
+                                    val s = st.scene; val w = st.worlds(s); st.busy = "Measuring walls"
+                                    scope.launch {
+                                        val m = withContext(Dispatchers.Default) { s.objs.filter { !it.hidden && it.mat == "metal" }.associate { it.id to Studio.thickness(w[it.id] ?: DoubleArray(0)) } }
+                                        st.wallMap = m; st.wallFor = s; st.busy = null
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            if (st.walls) item {
+                Row(Modifier.padding(horizontal = 16.dp, vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
+                    listOf("< 0.5" to Color(0xFFFF3B3B), "< 0.7" to Color(0xFFFF8A2B), "< 0.9 mm" to Color(0xFFFFD23F)).forEach { (t, c) ->
+                        Box(Modifier.width(12.dp).height(12.dp).background(c)); Text(t, color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+                    }
+                    if (!wallsOn) Text("Tap walls again after edits", color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+                }
+            }
+
+            // ---------- readouts ----------
+            item {
+                Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Readout("Metal · ${metal.name}", "${f2(stats.metalMm3 / 1000 * metal.density)} g", big = true, modifier = Modifier.weight(1f))
+                        Readout("Stones", if (stats.gemCount > 0) "${stats.gemCount} · ${f2(stats.gemCt)} ct" else "none", big = true, modifier = Modifier.weight(1f))
+                    }
+                    val b = stats.bounds
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Readout("Size W×H×D", "${f1(b[3] - b[0])}×${f1(b[4] - b[1])}×${f1(b[5] - b[2])} mm", modifier = Modifier.weight(1f))
+                        Readout("Volume · wax", "${f1(stats.metalMm3)} mm³ · ${f2(stats.metalMm3 / 1000 * 1.0)} g", modifier = Modifier.weight(1f))
+                    }
+                    Text("Weights add every metal object. Where parts overlap, Union them for an exact figure.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
+                    Choices(METALS.map { it.name }, metal.name) { n -> st.change(sc.copy(metal = METALS.indexOfFirst { it.name == n })) }
+                }
+            }
+
+            // ---------- add ----------
+            item { Sec("Add") }
+            item {
+                Controls {
+                    Label("Primitives")
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Studio.PRIMITIVES.forEach { (k, l) -> Chip("+ $l", false) { st.change(addNew(sc, k)) } }
+                    }
+                    Label("Jewellery parts")
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Studio.PARTS.forEach { (k, l) -> Chip("+ $l", false) { st.change(addNew(sc, k)) } }
+                    }
+                    Label("Start from")
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Studio.TEMPLATES.forEach { (k, l) -> Chip(l, false, color = Forge.Mithril) { st.change(Studio.template(k)); st.cam = frame(st.cam, Studio.template(k), null, null) } }
+                        Chip("Empty scene", false, color = Forge.Muted) { st.change(Scene(metal = sc.metal)) }
+                    }
+                }
+            }
+
+            // ---------- sketch ----------
+            item { Sec("Sketch · curves") }
+            item {
+                val curveSel = sel?.takeIf { it.kind in CURVE_SET }
+                val pts = curveSel?.pts ?: st.sketch
+                val kind = curveSel?.kind ?: st.sketchKind
+                Controls {
+                    Text(
+                        if (curveSel != null) "Editing the curve of “${curveSel.name}”. Changes show live." else "Tap to add points, drag to move them, tap near the line to insert. Then make a solid from it.",
+                        color = Forge.Muted, style = MaterialTheme.typography.bodySmall,
+                    )
+                    if (curveSel == null) Choices(Studio.CURVE_KINDS.map { it.first }, st.sketchKind, labels = Studio.CURVE_KINDS.map { it.second }) { st.sketchKind = it }
+                    Box(Modifier.fillMaxWidth().aspectRatio(1f).border(1.dp, Forge.Line).background(Forge.Deep)) {
+                        SketchPad(
+                            pts, st.sketchRange, st.snap, closed = kind in listOf("extrude", "sweepring") || (kind == "wire" && (curveSel?.n("closed") ?: 0.0) > 0.5),
+                            axis = kind == "revolve",
+                            onChange = { n -> if (curveSel != null) st.edit(curveSel.copy(pts = n)) else st.sketch = n },
+                            modifier = Modifier.fillMaxWidth().aspectRatio(1f),
+                        )
+                        Text("±${fmt(st.sketchRange)} mm · snap ${if (st.snap > 0) fmt(st.snap) + " mm" else "off"}", style = MaterialTheme.typography.labelSmall, fontFamily = Mono, color = Forge.Muted, modifier = Modifier.padding(8.dp))
+                    }
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        listOf(5.0, 10.0, 20.0, 40.0).forEach { r -> Chip("±${fmt(r)}", st.sketchRange == r, small = true) { st.sketchRange = r } }
+                        listOf(0.0, 0.1, 0.25, 0.5, 1.0).forEach { s -> Chip(if (s == 0.0) "free" else "${fmt(s)}", st.snap == s, small = true) { st.snap = s } }
+                    }
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        fun set(n: List<Pair<Double, Double>>) { if (curveSel != null) st.edit(curveSel.copy(pts = n), false) else st.sketch = n }
+                        Chip("Undo point", false) { if (pts.isNotEmpty()) set(pts.dropLast(1)) }
+                        Chip("Clear", false) { set(emptyList()) }
+                        Chip("Mirror ⇆", false) { set(pts + pts.reversed().map { -it.first to it.second }.filter { abs(it.first) > 1e-6 }) }
+                        Chip("Flip ⇅", false) { set(pts.map { it.first to -it.second }) }
+                        Chip("Smooth", false) { set(Studio.spline(pts.map { doubleArrayOf(it.first, it.second) }, false, 2).map { it[0] to it[1] }) }
+                        Chip("Presets", false, color = Forge.Mithril) { set(SKETCH_PRESETS[kind] ?: pts) }
+                        if (curveSel == null) {
+                            Chip("✦ Make ${Studio.label(st.sketchKind)}", false, color = Forge.Ember) {
+                                st.change(addNew(sc, st.sketchKind, pts = st.sketch))
+                            }
+                            Chip("◆ Pavé along curve", false, color = Forge.Mithril) {
+                                val gems = Studio.gemsAlongRail(st.sketch, st.brushCut, st.brushSize, 0.15, st.brushGem)
+                                if (gems.isEmpty()) Toast.makeText(context, "Draw a rail with two or more points first", Toast.LENGTH_SHORT).show()
+                                else {
+                                    var s = sc.addAll(gems.map { it.copy(layer = 1) })
+                                    if (st.brushCutter) s = s.addAll(gems.map { g -> SObj(0, "Cutter " + g.name.removePrefix("Pavé "), "cutter", mapOf("size" to g.n("size"), "hole" to 0.5, "depth" to 4.0), s = g.s, mat = "cutter", x = g.x, y = g.y, z = g.z, rx = g.rx, ry = g.ry, rz = g.rz, layer = 1) })
+                                    st.change(s)
+                                }
+                            }
+                        } else Chip("Copy to new sketch", false) { st.sketch = curveSel.pts; st.sketchKind = curveSel.kind }
+                    }
+                }
+            }
+
+            // ---------- gem brush ----------
+            if (st.mode == "gem" || sel?.mat == "gem") {
+                item { Sec("Stone brush") }
+                item {
+                    Controls {
+                        Text("In Place gems mode, tap any metal surface: a stone is set square to the surface with its girdle just above it.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
+                        Label("Cut")
+                        Choices(Studio.CUTS, st.brushCut) { st.brushCut = it }
+                        SliderRow("Stone size", st.brushSize, 0.7, 12.0, 0.05) { st.brushSize = it }
+                        SliderRow("Girdle above surface", st.brushLift, -1.5, 2.0, 0.05) { st.brushLift = it }
+                        Label("Gem")
+                        Choices(GEMS.map { it.name }, GEMS[st.brushGem].name) { n -> st.brushGem = GEMS.indexOfFirst { it.name == n } }
+                        Choices(listOf("yes", "no"), if (st.brushCutter) "yes" else "no", labels = listOf("Add seat cutters", "Stones only")) { st.brushCutter = it == "yes" }
+                    }
+                }
+            }
+
+            // ---------- selected object ----------
+            if (sel != null) {
+                item { Sec("Object · ${Studio.label(sel.kind)}") }
+                item { ObjectPanel(sel, st) }
+                item { Sec("Transform") }
+                item { TransformPanel(sel, st) }
+                item { Sec("Modifiers") }
+                item { ModifierPanel(sel, st) }
+                item { Sec("Operations") }
+                item {
+                    Controls {
+                        val others = sc.objs.filter { it.id != sel.id }
+                        Label("Boolean with")
+                        Choices(listOf("union", "subtract", "intersect"), st.boolOp, labels = listOf("∪ Union", "− Subtract", "∩ Intersect")) { st.boolOp = it }
+                        if (others.isEmpty()) Text("Add a second object to combine.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
+                        FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            others.forEach { o ->
+                                Chip(o.name, false, color = if (o.mat == "cutter") Forge.Rose else Forge.Mithril) {
+                                    val s0 = st.scene; val wa = worlds[sel.id] ?: return@Chip; val wb = worlds[o.id] ?: return@Chip; val op = st.boolOp; val keep = st.keepCutter
+                                    run("Boolean ${op}") {
+                                        val t = when (op) { "union" -> Csg.union(wa, wb); "intersect" -> Csg.intersect(wa, wb); else -> Csg.subtract(wa, wb) }
+                                        val baked = SObj(sel.id, sel.name, "mesh", baked = Baked(t), mat = sel.mat, gem = sel.gem, layer = sel.layer)
+                                        val s1 = s0.replace(baked)
+                                        if (keep) s1.replace(o.copy(hidden = true)) else s1.remove(o.id).copy(sel = sel.id)
+                                    }
+                                }
+                            }
+                        }
+                        Choices(listOf("del", "keep"), if (st.keepCutter) "keep" else "del", labels = listOf("Delete the other", "Keep it hidden")) { st.keepCutter = it == "keep" }
+                        val cutters = sc.objs.filter { it.mat == "cutter" && !it.hidden }
+                        FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            if (sel.mat == "metal" && cutters.isNotEmpty()) Chip("✂ Cut all ${cutters.size} seat cutters", false, color = Forge.Rose) {
+                                val s0 = st.scene; var t = worlds[sel.id] ?: return@Chip; val cs = cutters.mapNotNull { c -> worlds[c.id]?.let { c.id to it } }
+                                run("Cutting seats") {
+                                    for ((_, c) in cs) t = Csg.subtract(t, c)
+                                    var s1 = s0.replace(SObj(sel.id, sel.name, "mesh", baked = Baked(t), mat = "metal", layer = sel.layer))
+                                    cs.forEach { (id, _) -> s1 = s1.replace(s1.objs.first { it.id == id }.copy(hidden = true)) }
+                                    s1
+                                }
+                            }
+                            Chip("Join (no boolean)", false) {
+                                val pick = others.filter { it.mat == sel.mat && !it.hidden }
+                                if (pick.isEmpty()) return@Chip
+                                val t = (listOf(sel) + pick).mapNotNull { worlds[it.id] }.reduce { a, b -> a + b }
+                                var s1 = sc.replace(SObj(sel.id, sel.name, "mesh", baked = Baked(t), mat = sel.mat, gem = sel.gem, layer = sel.layer))
+                                pick.forEach { s1 = s1.remove(it.id) }
+                                st.change(s1.copy(sel = sel.id))
+                            }
+                            Chip("Bake to mesh", false) { worlds[sel.id]?.let { st.change(sc.replace(SObj(sel.id, sel.name, "mesh", baked = Baked(it), mat = sel.mat, gem = sel.gem, layer = sel.layer))) } }
+                        }
+                        Text("Boolean results become editable meshes. Union fuses parts into one casting; subtract cuts seats, holes and engraving; intersect keeps only the overlap.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
+                    }
+                }
+                if (sel.mat == "gem" && sel.kind == "gem") {
+                    item { Sec("Setting this stone") }
+                    item {
+                        Controls {
+                            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                listOf(3, 4, 6, 8).forEach { k -> Chip("+ $k prongs", false) { st.change(sc.addAll(Studio.gemKit(sel, "prongs", k)).copy(sel = sel.id)) } }
+                                Chip("+ Bezel", false) { st.change(sc.addAll(Studio.gemKit(sel, "bezel")).copy(sel = sel.id)) }
+                                Chip("+ Gallery", false) { st.change(sc.addAll(Studio.gemKit(sel, "gallery")).copy(sel = sel.id)) }
+                                Chip("+ Seat cutter", false, color = Forge.Rose) { st.change(sc.addAll(Studio.gemKit(sel, "cutter")).copy(sel = sel.id)) }
+                            }
+                            val d = Geo3D.gemDims(sel.s.ifEmpty { "round" }, sel.n("size"))
+                            Text("Girdle ${f2(d.l)} × ${f2(d.w)} mm · crown ${f2(d.crown)} · pavilion ${f2(d.pav)} mm. Prongs default to ${f2(Geo3D.autoProng(d))} mm.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall, fontFamily = Mono)
+                        }
+                    }
+                }
+            }
+
+            // ---------- outliner ----------
+            item { Sec("Objects") }
+            items(sc.objs, key = { it.id }) { o ->
+                val on = o.id == sc.sel
+                Row(
+                    Modifier.padding(horizontal = 16.dp, vertical = 3.dp).fillMaxWidth()
+                        .border(1.dp, if (on) Forge.Ember else Forge.Line, SmallPlate)
+                        .background(if (on) Forge.Ember.copy(alpha = 0.08f) else Forge.Panel, SmallPlate)
+                        .clickable { st.change(sc.copy(sel = if (on) null else o.id)) }
+                        .padding(horizontal = 10.dp, vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(when (o.mat) { "gem" -> "◆"; "cutter" -> "✂"; else -> "▣" }, color = when (o.mat) { "gem" -> Forge.Mithril; "cutter" -> Forge.Rose; else -> Forge.Gold }, modifier = Modifier.width(22.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text(o.name, color = if (o.hidden) Forge.Faint else Forge.Text, style = MaterialTheme.typography.bodyMedium)
+                        Text(Studio.label(o.kind) + (if (o.mods.isNotEmpty()) " · " + o.mods.joinToString(" › ") { m -> Studio.MODS.firstOrNull { it.first == m.type }?.second ?: m.type } else ""), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+                    }
+                    Text(if (o.hidden) "◌" else "◉", color = Forge.Muted, modifier = Modifier.clickable { st.change(sc.replace(o.copy(hidden = !o.hidden))) }.padding(8.dp))
+                    Text(if (o.locked) "🔒" else "🔓", color = Forge.Muted, modifier = Modifier.clickable { st.change(sc.replace(o.copy(locked = !o.locked))) }.padding(8.dp))
+                }
+            }
+            item {
+                Row(Modifier.padding(horizontal = 16.dp, vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Chip("Show all", false, small = true) { st.change(sc.copy(objs = sc.objs.map { it.copy(hidden = false) })) }
+                    Chip("Hide cutters", false, small = true) { st.change(sc.copy(objs = sc.objs.map { if (it.mat == "cutter") it.copy(hidden = true) else it })) }
+                    Chip("Settle on floor", false, small = true) { st.change(Studio.settle(sc)) }
+                }
+            }
+
+            // ---------- export & library ----------
+            item { Sec("Export · library") }
+            item {
+                Controls {
+                    SliderRow("Casting shrinkage", st.shrink, 0.0, 4.0, 0.1, "%") { st.shrink = it }
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        ActionChip("Export metal STL", Forge.Ember) { stlLauncher.launch("telchar-studio.stl") }
+                        ActionChip("Export all STL", Forge.Mithril) { stlAll.launch("telchar-studio-all.stl") }
+                    }
+                    Text("Metal STL leaves out stones and cutters and is scaled up by the shrinkage for casting. Print resin at 25–50 µm layers for jewellery.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
+                    LibraryPanel(st)
+                }
+            }
+            item { Sec("Bench notes") }
+            item {
+                Plate(Modifier.padding(horizontal = 16.dp), accent = Forge.Ember) {
+                    Eyebrow("Studio workflow", color = Forge.Ember)
+                    Spacer(Modifier.height(6.dp))
+                    listOf(
+                        "Block the piece out with primitives and parts, or start from a template.",
+                        "Draw profiles and rails in the sketch pad: revolve for cups and domes, extrude for plates, sweep for custom shanks and tendrils.",
+                        "Stack modifiers: arrays for repeats, bend to wrap a flat design round the finger, subdivide and hammer for organic finishes.",
+                        "Set stones by tapping the surface in Place gems mode; add prongs, bezels and galleries from the stone's panel.",
+                        "Cut seats with the cutters, union everything into one solid, then check walls before exporting.",
+                    ).forEach { Bullet(it, Forge.Ember) }
+                }
+            }
+        }
+    }
+}
+
+private val AXIS_COLORS = listOf(Color(0xFFFF5A5A), Color(0xFF6BE36B), Color(0xFF5AA0FF))
+private val CURVE_SET = setOf("revolve", "extrude", "wire", "sweepring", "railsweep")
+
+private val SKETCH_PRESETS = mapOf(
+    "revolve" to listOf(0.0 to 0.0, 3.5 to 0.0, 4.0 to 0.6, 3.6 to 2.4, 2.6 to 3.4, 0.0 to 3.8),
+    "extrude" to listOf(0.0 to 6.0, 3.0 to 3.0, 6.0 to 0.0, 3.0 to -3.0, 0.0 to -6.0, -3.0 to -3.0, -6.0 to 0.0, -3.0 to 3.0),
+    "wire" to listOf(-8.0 to 0.0, -4.0 to 4.0, 0.0 to 0.0, 4.0 to -4.0, 8.0 to 0.0),
+    "sweepring" to listOf(-2.0 to 0.0, 2.0 to 0.0, 2.2 to 0.8, 1.2 to 1.9, 0.0 to 2.2, -1.2 to 1.9, -2.2 to 0.8),
+    "railsweep" to listOf(-8.0 to -2.0, -4.0 to 3.0, 1.0 to 1.0, 4.0 to 5.0, 7.0 to 2.0),
+)
+
+private fun modeHint(mode: String, sel: SObj?): String = when (mode) {
+    "orbit" -> "DRAG ORBIT · PINCH ZOOM · 2-FINGER PAN · TAP SELECT"
+    "gem" -> "TAP A METAL SURFACE TO SET A STONE"
+    else -> if (sel == null) "TAP AN OBJECT TO SELECT IT" else if (sel.locked) "${sel.name.uppercase()} IS LOCKED" else "DRAG TO ${mode.uppercase()} ${sel.name.uppercase()}"
+}
+
+/** Applies a one-finger drag to the selection. */
+private fun dragEdit(o: SObj, mode: String, axis: Int, dx: Float, dy: Float, b: CamBasis): SObj = when (mode) {
+    "move" -> {
+        val k = b.perPx
+        var mx = (b.right[0] * dx - b.up[0] * dy) * k; var my = (b.right[1] * dx - b.up[1] * dy) * k; var mz = (b.right[2] * dx - b.up[2] * dy) * k
+        if (axis >= 0) {
+            // move along the axis by how far the drag runs along its screen direction
+            val ax = doubleArrayOf(0.0, 0.0, 0.0); ax[axis] = 1.0
+            val sx = ax[0] * b.right[0] + ax[1] * b.right[1] + ax[2] * b.right[2]; val sy = -(ax[0] * b.up[0] + ax[1] * b.up[1] + ax[2] * b.up[2])
+            val l = kotlin.math.sqrt(sx * sx + sy * sy).takeIf { it > 0.05 } ?: 1.0
+            val amt = (dx * sx + dy * sy) / l * k / l
+            mx = ax[0] * amt; my = ax[1] * amt; mz = ax[2] * amt
+        }
+        o.copy(x = o.x + mx, y = o.y + my, z = o.z + mz)
+    }
+    "rotate" -> {
+        val a = dx * 0.5
+        when (axis) { 0 -> o.copy(rx = wrap(o.rx + dy * 0.5)); 2 -> o.copy(rz = wrap(o.rz - a)); else -> o.copy(ry = wrap(o.ry + a)) }
+    }
+    "scale" -> {
+        val f = exp(-dy * 0.004 + dx * 0.004)
+        when (axis) { 0 -> o.copy(sx = (o.sx * f).coerceIn(-20.0, 20.0)); 1 -> o.copy(sy = (o.sy * f).coerceIn(-20.0, 20.0)); 2 -> o.copy(sz = (o.sz * f).coerceIn(-20.0, 20.0))
+            else -> o.copy(sx = (o.sx * f).coerceIn(-20.0, 20.0), sy = (o.sy * f).coerceIn(-20.0, 20.0), sz = (o.sz * f).coerceIn(-20.0, 20.0)) }
+    }
+    else -> o
+}
+
+private fun wrap(d: Double): Double { var x = d % 360; if (x > 180) x -= 360; if (x < -180) x += 360; return x }
+
+private fun frame(cam: Cam, sc: Scene, worlds: Map<Long, DoubleArray>?, only: SObj?): Cam {
+    val list = (if (only != null) listOf(only) else sc.objs.filter { !it.hidden }).map { worlds?.get(it.id) ?: runCatching { Studio.world(it) }.getOrDefault(DoubleArray(0)) }.filter { it.isNotEmpty() }
+    if (list.isEmpty()) return cam
+    val b = Studio.boundsOf(list.reduce { a, c -> a + c })
+    val diag = kotlin.math.sqrt((b[3] - b[0]) * (b[3] - b[0]) + (b[4] - b[1]) * (b[4] - b[1]) + (b[5] - b[2]) * (b[5] - b[2]))
+    return cam.copy(tx = (b[0] + b[3]) / 2, ty = (b[1] + b[4]) / 2, tz = (b[2] + b[5]) / 2, dist = max(12.0, diag * 2.0), user = true)
+}
+
+private fun addNew(sc: Scene, kind: String, pts: List<Pair<Double, Double>> = emptyList()): Scene {
+    val count = sc.objs.count { it.kind == kind } + 1
+    val mat = when (kind) { "gem" -> "gem"; "cutter" -> "cutter"; else -> "metal" }
+    val s = when (kind) { "plate" -> "oval"; "shank" -> "comfort"; "gem", "bezel", "gallery", "cutter" -> "round"; "text" -> "LOVE"; else -> "" }
+    var o = SObj(0, "${Studio.label(kind)} $count", kind, s = s, pts = pts, mat = mat)
+    if (kind in setOf("torus", "jumpring", "shank", "rope", "beadwire", "sweepring")) o = o.copy(z = 0.0)
+    o = if (mat == "metal") Studio.drop(o) else o.copy(y = 6.0)
+    // place new parts beside the current selection rather than inside it
+    sc.selected?.let { cur -> val w = runCatching { Studio.boundsOf(Studio.world(cur)) }.getOrNull(); if (w != null && kind !in setOf("gem", "prong", "cutter", "bead")) o = o.copy(x = w[3] + 4 + (Studio.boundsOf(Studio.world(o)).let { (it[3] - it[0]) / 2 })) }
+    return sc.add(o)
+}
+
+private fun placeGem(sc: Scene, hit: Studio.Hit, st: StudioState): Scene {
+    val d = Geo3D.gemDims(st.brushCut, st.brushSize)
+    val (rx, ry, rz) = Studio.alignY(hit.n)
+    val off = d.girdle + st.brushLift
+    val p = doubleArrayOf(hit.p[0] + hit.n[0] * off, hit.p[1] + hit.n[1] * off, hit.p[2] + hit.n[2] * off)
+    val n = sc.objs.count { it.kind == "gem" } + 1
+    val g = SObj(0, "Stone $n", "gem", mapOf("size" to st.brushSize), s = st.brushCut, mat = "gem", gem = st.brushGem, x = p[0], y = p[1], z = p[2], rx = rx, ry = ry, rz = rz, layer = 1)
+    var s = sc.add(g)
+    val placed = s.selected!!
+    if (st.brushCutter) s = s.addAll(Studio.gemKit(placed, "cutter").map { it.copy(name = "Cutter $n") })
+    return s.copy(sel = placed.id)
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun ObjectPanel(o: SObj, st: StudioState) {
+    Controls {
+        TextRowKeyed(o.id, "Name", o.name) { st.edit(o.copy(name = it.ifBlank { o.name })) }
+        Label("Material")
+        Choices(listOf("metal", "gem", "cutter"), o.mat, labels = listOf("▣ Metal", "◆ Stone", "✂ Cutter")) { st.edit(o.copy(mat = it), false) }
+        if (o.mat == "gem") Choices(GEMS.map { it.name }, GEMS[o.gem].name) { n -> st.edit(o.copy(gem = GEMS.indexOfFirst { it.name == n }), false) }
+        when (o.kind) {
+            "gem", "bezel", "gallery", "cutter" -> { Label("Cut"); Choices(Studio.CUTS, o.s.ifEmpty { "round" }) { st.edit(o.copy(s = it), false) } }
+            "plate" -> { Label("Shape"); Choices(Studio.PLATES, o.s.ifEmpty { "oval" }) { st.edit(o.copy(s = it), false) } }
+            "shank" -> { Label("Profile"); Choices(Geo3D.PROFILES3.keys.toList(), o.s.ifEmpty { "D-shape" }) { st.edit(o.copy(s = it), false) } }
+            "text" -> TextRowKeyed(o.id + 7_000_000, "Text", o.s) { st.edit(o.copy(s = it)) }
+        }
+        Studio.params(o.kind).forEach { p ->
+            SliderRow(p.label, o.n(p.key), p.min, p.max, p.step, p.unit) { st.edit(o.with(p.key, it)) }
+        }
+        if (o.kind == "shank") Text("US ${fmt(o.n("us"))} · inside Ø ${f2(Geo3D.ringId(o.n("us")))} mm", color = Forge.Muted, style = MaterialTheme.typography.bodySmall, fontFamily = Mono)
+        if (o.kind == "mesh") Text("A baked mesh of ${"%,d".format((o.baked?.t?.size ?: 0) / 9)} triangles. Move, rotate, scale and add modifiers as usual.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
+        NOTES[o.kind]?.let { Plate(accent = Forge.Mithril) { Eyebrow("At the bench", color = Forge.Mithril); Spacer(Modifier.height(4.dp)); Text(it, color = Forge.Text, style = MaterialTheme.typography.bodySmall) } }
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            val sc = st.scene
+            Chip("Duplicate", false) { st.change(sc.add(o.copy(name = o.name + " copy", x = o.x + 2))) }
+            Chip("Mirror copy X", false) { st.change(sc.add(o.copy(name = o.name + " mirror", x = -o.x, sx = -o.sx, ry = -o.ry, rz = -o.rz))) }
+            Chip("Drop to floor", false) { st.edit(Studio.drop(o), false) }
+            Chip("Centre", false) { st.edit(o.copy(x = 0.0, z = 0.0), false) }
+            Chip("Delete", false, color = Forge.Rose) { st.change(sc.remove(o.id)) }
+        }
+    }
+}
+
+@Composable
+private fun TransformPanel(o: SObj, st: StudioState) {
+    Controls {
+        SliderRow("Position X", o.x, -60.0, 60.0, 0.05) { st.edit(o.copy(x = it)) }
+        SliderRow("Position Y", o.y, -60.0, 60.0, 0.05) { st.edit(o.copy(y = it)) }
+        SliderRow("Position Z", o.z, -60.0, 60.0, 0.05) { st.edit(o.copy(z = it)) }
+        SliderRow("Rotate X", o.rx, -180.0, 180.0, 1.0, "°") { st.edit(o.copy(rx = it)) }
+        SliderRow("Rotate Y", o.ry, -180.0, 180.0, 1.0, "°") { st.edit(o.copy(ry = it)) }
+        SliderRow("Rotate Z", o.rz, -180.0, 180.0, 1.0, "°") { st.edit(o.copy(rz = it)) }
+        val u = (abs(o.sx) + abs(o.sy) + abs(o.sz)) / 3
+        SliderRow("Scale (uniform)", u, 0.05, 6.0, 0.01, "×") { k -> val f = k / max(1e-6, u); st.edit(o.copy(sx = o.sx * f, sy = o.sy * f, sz = o.sz * f)) }
+        SliderRow("Scale X", o.sx, -6.0, 6.0, 0.01, "×") { st.edit(o.copy(sx = if (abs(it) < 0.01) 0.01 else it)) }
+        SliderRow("Scale Y", o.sy, -6.0, 6.0, 0.01, "×") { st.edit(o.copy(sy = if (abs(it) < 0.01) 0.01 else it)) }
+        SliderRow("Scale Z", o.sz, -6.0, 6.0, 0.01, "×") { st.edit(o.copy(sz = if (abs(it) < 0.01) 0.01 else it)) }
+        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            Chip("Reset rotation", false, small = true) { st.edit(o.copy(rx = 0.0, ry = 0.0, rz = 0.0), false) }
+            Chip("Reset scale", false, small = true) { st.edit(o.copy(sx = 1.0, sy = 1.0, sz = 1.0), false) }
+            Chip("Snap 90°", false, small = true) { fun s(a: Double) = (a / 90).roundToInt() * 90.0; st.edit(o.copy(rx = s(o.rx), ry = s(o.ry), rz = s(o.rz)), false) }
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun ModifierPanel(o: SObj, st: StudioState) {
+    Controls {
+        o.mods.forEachIndexed { i, m ->
+            Plate(accent = Forge.Mithril, padding = 12.dp) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(Studio.MODS.firstOrNull { it.first == m.type }?.second ?: m.type, color = if (m.on) Forge.Text else Forge.Faint, style = MaterialTheme.typography.titleSmall, modifier = Modifier.weight(1f))
+                    fun set(n: Mod?) { val l = o.mods.toMutableList(); if (n == null) l.removeAt(i) else l[i] = n; st.edit(o.copy(mods = l), n != null && n.type == m.type && n.on == m.on && n.axis == m.axis) }
+                    Text(if (m.on) "on" else "off", color = Forge.Ember, modifier = Modifier.clickable { set(m.copy(on = !m.on)) }.padding(6.dp))
+                    if (i > 0) Text("▲", color = Forge.Muted, modifier = Modifier.clickable { val l = o.mods.toMutableList(); l.add(i - 1, l.removeAt(i)); st.edit(o.copy(mods = l), false) }.padding(6.dp))
+                    Text("✕", color = Forge.Rose, modifier = Modifier.clickable { set(null) }.padding(6.dp))
+                }
+                MOD_NOTES[m.type]?.let { Text(it, color = Forge.Muted, style = MaterialTheme.typography.bodySmall) }
+                if (m.type in setOf("array", "polar", "mirror", "twist", "taper")) Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    listOf("X", "Y", "Z").forEachIndexed { k, l -> Chip(l, m.axis == k, small = true, color = AXIS_COLORS[k]) { val ms = o.mods.toMutableList(); ms[i] = m.copy(axis = k); st.edit(o.copy(mods = ms), false) } }
+                }
+                Studio.modParams(m).forEachIndexed { k, (label, range, step) ->
+                    val value = when (k) { 0 -> m.a; 1 -> m.b; else -> m.c }
+                    SliderRow(label, value, range.first, range.second, step, "") { nv ->
+                        val ms = o.mods.toMutableList(); ms[i] = when (k) { 0 -> m.copy(a = nv); 1 -> m.copy(b = nv); else -> m.copy(c = nv) }; st.edit(o.copy(mods = ms))
+                    }
+                }
+            }
+        }
+        Label("Add modifier")
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Studio.MODS.forEach { (k, l) -> Chip("+ $l", false, small = true) { st.edit(o.copy(mods = o.mods + Studio.newMod(k)), false) } }
+        }
+        if (o.mods.isNotEmpty()) Chip("Apply all modifiers", false, color = Forge.Ember) {
+            val t = Studio.local(o)
+            st.edit(o.copy(kind = "mesh", baked = Baked(t), mods = emptyList(), p = emptyMap()), false)
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun LibraryPanel(st: StudioState) {
+    var items by remember { mutableStateOf(st.store.library()) }
+    var name by remember { mutableStateOf("") }
+    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Label("Design library")
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            TextRow("Design name", name, Modifier.weight(1f)) { name = it }
+        }
+        ActionChip("Save to library", Forge.Ember) {
+            val n = name.ifBlank { "Design ${items.size + 1}" }
+            items = listOf(n to Studio.toJson(st.scene)) + items.filter { it.first != n }
+            st.store.writeLibrary(items)
+        }
+        items.forEach { (n, js) ->
+            Row(
+                Modifier.fillMaxWidth().border(1.dp, Forge.Line, SmallPlate).background(Forge.Panel, SmallPlate).padding(horizontal = 10.dp, vertical = 8.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(n, color = Forge.Text, modifier = Modifier.weight(1f))
+                Text("Open", color = Forge.Ember, modifier = Modifier.clickable { st.change(Studio.fromJson(js)) }.padding(6.dp))
+                Text("✕", color = Forge.Rose, modifier = Modifier.clickable { items = items.filter { it.first != n }; st.store.writeLibrary(items) }.padding(6.dp))
+            }
+        }
+    }
+}
+
+@Composable
+private fun TextRowKeyed(key: Long, label: String, value: String, onChange: (String) -> Unit) {
+    androidx.compose.runtime.key(key) { TextRow(label, value, Modifier, onChange) }
+}
+
+@Composable
+internal fun Chip(text: String, on: Boolean, enabled: Boolean = true, small: Boolean = false, color: Color = Forge.Ember, onClick: () -> Unit) {
+    val c = if (!enabled) Forge.Faint else if (on) color else Forge.Muted
+    Text(
+        text,
+        style = if (small) MaterialTheme.typography.labelSmall else MaterialTheme.typography.labelLarge,
+        color = if (on) color else if (enabled && color != Forge.Ember) color.copy(alpha = 0.9f) else c,
+        modifier = Modifier
+            .border(1.dp, if (on) color else Forge.Line, SmallPlate)
+            .background(if (on) color.copy(alpha = 0.12f) else Forge.Panel.copy(alpha = 0.85f), SmallPlate)
+            .clickable(enabled = enabled, onClick = onClick)
+            .padding(horizontal = if (small) 8.dp else 11.dp, vertical = if (small) 6.dp else 9.dp),
+    )
+}
+
