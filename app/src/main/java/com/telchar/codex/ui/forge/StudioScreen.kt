@@ -920,9 +920,50 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     ).forEach { Bullet(it, Forge.Ember) }
                 }
             }
+            item {
+                var open by remember { mutableStateOf(false) }
+                Plate(Modifier.padding(horizontal = 16.dp, vertical = 8.dp).clickable { open = !open }, accent = Forge.Mithril) {
+                    Eyebrow(if (open) "Coming from desktop CAD? ▴" else "Coming from desktop CAD? ▾", color = Forge.Mithril)
+                    if (open) {
+                        Spacer(Modifier.height(6.dp))
+                        Text("Where the usual desktop jewellery-CAD commands live here:", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
+                        Spacer(Modifier.height(4.dp))
+                        COMMAND_MAP.forEach { (theirs, ours) ->
+                            Row(Modifier.padding(vertical = 2.dp)) {
+                                Text(theirs, color = Forge.Text, style = MaterialTheme.typography.bodySmall, fontFamily = Mono, modifier = Modifier.weight(0.42f))
+                                Text(ours, color = Forge.Muted, style = MaterialTheme.typography.bodySmall, modifier = Modifier.weight(0.58f))
+                            }
+                        }
+                    }
+                }
+            }
         }
     }
 }
+
+/** Common desktop CAD commands and where the same job is done in the Studio. */
+private val COMMAND_MAP = listOf(
+    "BooleanUnion / Difference" to "Operations: Union, Subtract, Intersect, or Cut all seat cutters",
+    "Revolve, ExtrudeCrv" to "Sketch pad, then Make Revolve or Extrude",
+    "Sweep1 / Sweep2" to "Sketch pad: Ring from profile, Rail sweep",
+    "Loft" to "Sketch pad: draw A, then B, then Loft A→B",
+    "ArrayLinear / ArrayPolar" to "Modifiers: Linear array, Polar array",
+    "ArrayCrv" to "Modifiers: Array on curve, then Use the sketch as curve",
+    "FlowAlongSrf / Flow" to "Modifiers: Flow along curve",
+    "Bend, Twist, Taper" to "Modifiers of the same names; Bend to ring wraps a flat strip on size",
+    "Shell / OffsetSrf solid" to "Modifiers: Shell",
+    "Ring / Shank builder" to "Add: Ring shank, with profile, US size and top and bottom widths",
+    "Head / Prong builder" to "Select a stone: + Prongs, + Bezel, + Gallery, + Halo, + Basket",
+    "Pavé / Gems on surface" to "Operations: Pavé field from this view, or Place gems mode",
+    "Gems on curve" to "Gem with Array on curve, or the stone brush",
+    "Cutter / Seat" to "Select a stone: + Seat cutter, then Cut all",
+    "Volume / Weight" to "Readouts: weight in every alloy, two-tone split, stone schedule",
+    "Ring resize" to "Readouts: Ring size slider moves the head with the band",
+    "Section / ClippingPlane" to "Section view under the viewport",
+    "Thickness analysis" to "Walls toggle: red under 0.5 mm",
+    "Sculpt / SubD" to "Sculpt mode, Subdivide and Smooth modifiers",
+    "Export STL / OBJ" to "Export: metal STL with shrinkage, all STL, OBJ for rendering",
+)
 
 private val AXIS_COLORS = listOf(Color(0xFFFF5A5A), Color(0xFF6BE36B), Color(0xFF5AA0FF))
 private val CURVE_SET = setOf("revolve", "extrude", "wire", "sweepring", "railsweep", "loft")
