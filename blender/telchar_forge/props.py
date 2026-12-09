@@ -21,7 +21,8 @@ PROFILES = [("D", "D shape", "Flat inside, domed outside"), ("COMFORT", "Comfort
             ("COURT", "Court", "Full court, heavy dome"), ("FLAT", "Flat", "Square edges, slight chamfer"),
             ("FLAT_COURT", "Flat court", "Flat top, comfort inside"), ("KNIFE", "Knife edge", "Peaked ridge")]
 KINDS = [("NONE", "None", ""), ("SHANK", "Shank", ""), ("GEM", "Gem", ""), ("PRONGS", "Prong head", ""),
-         ("BEZEL", "Bezel", ""), ("CUTTER", "Cutter", ""), ("FRAME", "Frame", "")]
+         ("BEZEL", "Bezel", ""), ("CUTTER", "Cutter", ""), ("FRAME", "Frame", ""), ("BAIL", "Bail", ""),
+         ("POST", "Earring post", ""), ("CHAIN", "Chain", "")]
 FINISHES = [("POLISHED", "High polish", ""), ("SATIN", "Satin", ""), ("BRUSHED", "Brushed", ""),
             ("MATTE", "Sandblast matte", ""), ("HAMMERED", "Hammered", "")]
 
@@ -34,8 +35,22 @@ def rebuild(obj):
     try:
         bm = bmesh.new()
         if t.kind == "SHANK":
+            ell = (t.oval_w / 2, t.oval_h / 2) if t.oval_w > 0 and t.oval_h > 0 else None
             geom.shank(bm, t.us, t.width_top, t.width_bottom, t.thick_top, t.thick_bottom, t.profile, t.segments, t.gap,
-                       t.flat_top)
+                       t.flat_top, t.shoulder, ell, t.gap_bottom)
+        elif t.kind == "BAIL":
+            geom.bail(bm, t.bail_h, t.bail_w, t.wire, t.bail_style)
+        elif t.kind == "POST":
+            geom.earring_post(bm, t.post_len, t.wire)
+            if t.with_back:
+                b2 = bmesh.new()
+                geom.butterfly_back(b2, t.wire)
+                bmesh.ops.translate(b2, vec=(0, 0, -t.post_len * 0.64 - 0.2), verts=b2.verts[:])
+                tmp = bpy.data.meshes.new("tmp")
+                b2.to_mesh(tmp)
+                b2.free()
+                bm.from_mesh(tmp)
+                bpy.data.meshes.remove(tmp)
         elif t.kind == "GEM":
             d = design_of(obj)
             if t.shape != "cabochon" and not any(x.enabled for x in d.tiers):
@@ -163,6 +178,21 @@ class TelcharObject(bpy.types.PropertyGroup):
                        description="Open the band (degrees) for a bypass or an adjustable ring", update=_up)
     flat_top: FloatProperty(name="Signet flat", min=0, max=10, default=0, unit="LENGTH", update=_up,
                             description="Shave this much off the top of the band to make a flat signet face")
+    shoulder: FloatProperty(name="Cathedral lift", min=0, max=8, default=0, unit="LENGTH", update=_up,
+                            description="Raise the shoulders into cathedral arches that rise to the head")
+    oval_w: FloatProperty(name="Inside width", min=0, max=120, default=0, unit="LENGTH", update=_up,
+                          description="Bangles and cuffs: inside width of the oval (0 = round, sized by US size)")
+    oval_h: FloatProperty(name="Inside height", min=0, max=120, default=0, unit="LENGTH", update=_up)
+    gap_bottom: BoolProperty(name="Gap at bottom", default=False, update=_up,
+                             description="Open the band underneath (cuffs) instead of on top (bypass rings)")
+    # findings
+    bail_h: FloatProperty(name="Inside height", min=1, max=30, default=5.0, unit="LENGTH", update=_up)
+    bail_w: FloatProperty(name="Inside width", min=0.5, max=20, default=3.0, unit="LENGTH", update=_up)
+    wire: FloatProperty(name="Wire Ø", min=0.3, max=5, default=0.9, unit="LENGTH", update=_up)
+    bail_style: EnumProperty(name="Style", items=[("LOOP", "Loop", "Teardrop loop"), ("TUBE", "Tube", "Tube bail")],
+                             update=_up)
+    post_len: FloatProperty(name="Post length", min=5, max=20, default=10.5, unit="LENGTH", update=_up)
+    with_back: BoolProperty(name="Butterfly back", default=True, update=_up)
     # gem
     gem: EnumProperty(name="Stone", items=data.gem_items(), default="0", update=_gem_mat)
     shape: EnumProperty(name="Shape", items=SHAPES, default="round", update=_up)

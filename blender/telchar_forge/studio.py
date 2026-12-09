@@ -1,5 +1,5 @@
 """Materials, lighting rigs, cameras and render presets for jewellery."""
-from math import atan, radians, tau
+from math import atan, cos, pi, radians, sin, tau
 import bpy
 from mathutils import Vector
 from . import data
@@ -327,12 +327,16 @@ def build_studio(scene, rig="SOFTBOX"):
     import bmesh
     bm = bmesh.new()
     k = 12 * s
-    vs = [bm.verts.new(v) for v in ((-k, -k, 0), (k, -k, 0), (k, k * 0.35, 0), (-k, k * 0.35, 0),
-                                     (k, k * 0.6, k * 0.25), (-k, k * 0.6, k * 0.25), (k, k * 0.75, k), (-k, k * 0.75, k))]
-    bm.faces.new((vs[0], vs[1], vs[2], vs[3]))
-    bm.faces.new((vs[3], vs[2], vs[4], vs[5]))
-    bm.faces.new((vs[5], vs[4], vs[6], vs[7]))
-    for f in bm.faces:
+    # seamless sweep: dead flat under the piece, then a quarter-circle cove up to a back wall
+    prof = [(-k, 0.0), (-k * 0.3, 0.0), (0.0, 0.0), (k * 0.3, 0.0)]
+    rc = k * 0.4
+    for i in range(1, 13):
+        a = (pi / 2) * i / 12
+        prof.append((k * 0.3 + sin(a) * rc, rc - cos(a) * rc))
+    prof.append((k * 0.3 + rc, k))
+    rows = [[bm.verts.new((x, y, z)) for x in (-k, k)] for y, z in prof]
+    for r0, r1 in zip(rows, rows[1:]):
+        f = bm.faces.new((r0[0], r0[1], r1[1], r1[0]))
         f.smooth = True
     bm.to_mesh(me)
     bm.free()
@@ -340,9 +344,6 @@ def build_studio(scene, rig="SOFTBOX"):
     fl["telchar_rig"] = True
     fl.location = (c.x, c.y, lo_z - 0.01)
     col.objects.link(fl)
-    mod = fl.modifiers.new("Soft", "SUBSURF")
-    mod.levels = 3
-    mod.render_levels = 3
     fm, nt, b, out = _new_mat("Telchar · Floor " + rig)
     fcol = {"FORGE": (0.008, 0.01, 0.014, 1), "CATALOGUE": (0.9, 0.9, 0.9, 1), "SOFTBOX": (0.32, 0.33, 0.35, 1)}[rig]
     _inp(b, "Base Color", fcol)

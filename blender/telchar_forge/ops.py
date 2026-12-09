@@ -1021,7 +1021,181 @@ class TELCHAR_OT_engrave(bpy.types.Operator):
         return {"FINISHED"}
 
 
-CLASSES = (TELCHAR_OT_check_walls, TELCHAR_OT_check_stones, TELCHAR_OT_engrave, TELCHAR_OT_setup_scene, TELCHAR_OT_apply_theme, TELCHAR_OT_add_shank, TELCHAR_OT_add_gem,
+class TELCHAR_OT_add_bangle(bpy.types.Operator):
+    bl_idname = "telchar.add_bangle"
+    bl_label = "Bangle / cuff"
+    bl_description = "Oval bangle sized to the hand, or an open cuff"
+    bl_options = {"REGISTER", "UNDO"}
+
+    size: EnumProperty(name="Size", items=[("S", "Small", "58 × 48 mm inside"), ("M", "Medium", "62 × 52 mm inside"),
+                                           ("L", "Large", "66 × 55 mm inside")], default="M")
+    cuff: BoolProperty(name="Open cuff", default=False)
+
+    def execute(self, context):
+        w, h = {"S": (58, 48), "M": (62, 52), "L": (66, 55)}[self.size]
+        obj = _new_obj(context, ("Cuff " if self.cuff else "Bangle ") + self.size, "SHANK")
+        t = obj.telchar
+        props._busy.add(obj.name)
+        t.oval_w, t.oval_h = w, h
+        t.width_top = t.width_bottom = 8.0 if self.cuff else 5.0
+        t.thick_top = t.thick_bottom = 1.8 if self.cuff else 2.2
+        t.profile = "D" if self.cuff else "COURT"
+        t.segments = 256
+        t.gap, t.gap_bottom = (70.0, True) if self.cuff else (0.0, False)
+        props._busy.discard(obj.name)
+        props.rebuild(obj)
+        studio.assign_metal(obj, int(t.metal), t.finish)
+        obj.location = context.scene.cursor.location
+        _select_only(context, obj)
+        return {"FINISHED"}
+
+
+def _top_of(obj):
+    """The pendant's top in its own design view: pieces are drawn flat, hanging towards -Y."""
+    mw = obj.matrix_world
+    me = obj.data if obj.type == "MESH" else None
+    if me and me.vertices:
+        far = max(me.vertices, key=lambda v: v.co.y)
+        return mw @ Vector((0.0, far.co.y, 0.0))
+    pts = [mw @ Vector(c) for c in obj.bound_box]
+    return Vector((0, max(p.y for p in pts), 0))
+
+
+class TELCHAR_OT_add_bail(bpy.types.Operator):
+    bl_idname = "telchar.add_bail"
+    bl_label = "Pendant bail"
+    bl_description = "A loop or tube bail on top of the active piece, sized for the chain"
+    bl_options = {"REGISTER", "UNDO"}
+
+    style: EnumProperty(items=[("LOOP", "Loop", ""), ("TUBE", "Tube", "")], default="LOOP")
+
+    def execute(self, context):
+        act = context.active_object
+        obj = _new_obj(context, "Bail", "BAIL")
+        props._busy.add(obj.name)
+        obj.telchar.bail_style = self.style
+        props._busy.discard(obj.name)
+        props.rebuild(obj)
+        if act is not None and act != obj:
+            # bails rise out of the top edge of a flat-drawn pendant, the loop square to its face
+            obj.matrix_world = Matrix.Translation(_top_of(act) - act.matrix_world.to_3x3() @ Vector(
+                (0, obj.telchar.wire * 0.4, 0))) @ act.matrix_world.to_3x3().to_4x4() @ Matrix.Rotation(-pi / 2, 4, "X")
+            obj.parent = act
+            obj.matrix_parent_inverse = act.matrix_world.inverted()
+            if act.telchar.kind not in ("GEM", "CUTTER", "NONE"):
+                obj.telchar.metal = act.telchar.metal
+        else:
+            obj.location = context.scene.cursor.location
+        studio.assign_metal(obj, int(obj.telchar.metal), obj.telchar.finish)
+        _select_only(context, obj)
+        return {"FINISHED"}
+
+
+class TELCHAR_OT_add_post(bpy.types.Operator):
+    bl_idname = "telchar.add_post"
+    bl_label = "Stud post"
+    bl_description = "Turn the selected stones or heads into studs: a post with a groove and a butterfly back under each"
+    bl_options = {"REGISTER", "UNDO"}
+
+    pair: BoolProperty(name="Make a pair", default=True, description="Add a mirrored twin 20 mm to the side")
+
+    def execute(self, context):
+        sel = [o for o in context.selected_objects if o.telchar.kind not in ("CUTTER", "POST")] or []
+        if not sel:
+            obj = _new_obj(context, "Stud post", "POST")
+            props.rebuild(obj)
+            obj.location = context.scene.cursor.location
+            studio.assign_metal(obj, int(obj.telchar.metal), obj.telchar.finish)
+            return {"FINISHED"}
+        for o in sel:
+            pts = [o.matrix_world @ Vector(c) for c in o.bound_box]
+            bottom = min(p.z for p in pts)
+            c = sum(pts, Vector()) / 8
+            post = _new_obj(context, f"Post · {o.name}", "POST")
+            props.rebuild(post)
+            post.location = (c.x, c.y, bottom + 0.1)
+            post.parent = o
+            post.matrix_parent_inverse = o.matrix_world.inverted()
+            studio.assign_metal(post, int(post.telchar.metal), post.telchar.finish)
+        if self.pair:
+            roots = {o if o.parent is None or o.parent not in sel else o.parent for o in sel}
+            for r in roots:
+                tree = [r] + list(r.children_recursive)
+                mapping = {}
+                for o in tree:
+                    cpy = o.copy()
+                    _col(context).objects.link(cpy)
+                    mapping[o] = cpy
+                for o, cpy in mapping.items():
+                    if o.parent in mapping:
+                        cpy.parent = mapping[o.parent]
+                mapping[r].location.x += 20
+        return {"FINISHED"}
+
+
+class TELCHAR_OT_chain(bpy.types.Operator):
+    bl_idname = "telchar.chain"
+    bl_label = "Chain"
+    bl_description = "Cable chain of round-wire links along the selected curve, or straight if no curve is selected"
+    bl_options = {"REGISTER", "UNDO"}
+
+    wire: FloatProperty(name="Wire Ø", default=0.6, min=0.2, max=4, unit="LENGTH")
+    length: FloatProperty(name="Link length", default=4.0, min=1, max=30, unit="LENGTH")
+    width: FloatProperty(name="Link width", default=2.8, min=0.8, max=20, unit="LENGTH")
+    total: FloatProperty(name="Chain length", default=450, min=10, max=1200, unit="LENGTH",
+                         description="Used when no curve is selected (450 mm = 18 inch)")
+
+    def execute(self, context):
+        from . import geom
+        curve = next((o for o in context.selected_objects if o.type == "CURVE"), None)
+        pts = None
+        if curve:
+            dg = context.evaluated_depsgraph_get()
+            ev = curve.evaluated_get(dg)
+            me = ev.to_mesh()
+            pts = [curve.matrix_world @ v.co for v in me.vertices]
+            ev.to_mesh_clear()
+        if not pts or len(pts) < 2:
+            o = context.scene.cursor.location
+            pts = [o + Vector((0, 0, 0)), o + Vector((self.total, 0, 0))]
+        seg = [(pts[i + 1] - pts[i]).length for i in range(len(pts) - 1)]
+        tot = sum(seg)
+        pitch = self.length - 2 * self.wire  # inside length: each link nests into the next
+        n = max(1, int(tot // pitch))
+        bm = bmesh.new()
+        geom.oval_link(bm, self.length, self.width, self.wire)
+        me = bpy.data.meshes.new("Chain link")
+        bm.to_mesh(me)
+        bm.free()
+        col = _col(context, "Chain")
+        mat = studio.metal_material(4)
+        me.materials.append(mat)
+        for k in range(n):
+            d = (k + 0.5) * pitch
+            acc, i = 0.0, 0
+            while i < len(seg) - 1 and acc + seg[i] < d:
+                acc += seg[i]
+                i += 1
+            p = pts[i].lerp(pts[i + 1], (d - acc) / seg[i] if seg[i] else 0)
+            tng = (pts[i + 1] - pts[i]).normalized()
+            q = tng.to_track_quat("X", "Z")
+            rot = q.to_matrix().to_4x4() @ Matrix.Rotation(pi / 2 * (k % 2), 4, "X")
+            o = bpy.data.objects.new(f"Link {k + 1:03d}", me)
+            o.telchar.kind = "CHAIN"
+            o.matrix_world = Matrix.Translation(p) @ rot
+            col.objects.link(o)
+        vol = 0.0
+        bm = bmesh.new()
+        bm.from_mesh(me)
+        vol = bm.calc_volume() * n
+        bm.free()
+        g = data.grams(vol, data.METALS[4][1])
+        self.report({"INFO"}, f"{n} links · {n * pitch:.0f} mm · {g:.2f} g in 18k")
+        return {"FINISHED"}
+
+
+CLASSES = (TELCHAR_OT_add_bangle, TELCHAR_OT_add_bail, TELCHAR_OT_add_post, TELCHAR_OT_chain,
+           TELCHAR_OT_check_walls, TELCHAR_OT_check_stones, TELCHAR_OT_engrave, TELCHAR_OT_setup_scene, TELCHAR_OT_apply_theme, TELCHAR_OT_add_shank, TELCHAR_OT_add_gem,
            TELCHAR_OT_load_preset, TELCHAR_OT_tier_edit, TELCHAR_OT_export_diagram, TELCHAR_OT_design_io,
            TELCHAR_OT_light_return, TELCHAR_OT_optimise, TELCHAR_OT_add_setting, TELCHAR_OT_cut_seats,
            TELCHAR_OT_halo, TELCHAR_OT_eternity, TELCHAR_OT_pave_curve, TELCHAR_OT_studio, TELCHAR_OT_turntable,

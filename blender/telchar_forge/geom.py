@@ -41,10 +41,15 @@ def profile_points(kind, w, t, k=12):
 
 
 def shank(bm, us, width_top, width_bottom, thick_top, thick_bottom, profile="D", segments=128, gap_deg=0.0,
-          flat_top=0.0):
-    """A ring band lying in the XZ plane, finger along Y, top of the ring at +Z."""
+          flat_top=0.0, shoulder=0.0, ellipse=None, gap_bottom=False):
+    """A ring band lying in the XZ plane, finger along Y, top of the ring at +Z.
+
+    ellipse=(half_width, half_height) makes an oval band (bangles, cuffs); shoulder lifts the
+    outside near the top into cathedral shoulders that rise to meet a head.
+    """
     from .data import us_to_diameter
     r = us_to_diameter(us) / 2
+    ea, eb = ellipse if ellipse else (r, r)
     rings = []
     seg = segments
     closed = gap_deg <= 0
@@ -52,14 +57,22 @@ def shank(bm, us, width_top, width_bottom, thick_top, thick_bottom, profile="D",
     span = tau - (2 * a0 if not closed else 0.0)
     count = seg if closed else seg + 1
     for j in range(count):
-        th = a0 + span * j / seg
+        th = a0 + span * j / seg + (pi if gap_bottom else 0.0)
         m = (1 + cos(th)) / 2  # 1 at the top, 0 at the bottom
         w = width_bottom + (width_top - width_bottom) * m
         t = thick_bottom + (thick_top - thick_bottom) * m
+        if shoulder > 0:
+            # cathedral: a smooth rise peaking either side of the head, flat on the very top
+            from math import exp
+            d = min(th % tau, tau - th % tau)  # angle from the top
+            t += shoulder * exp(-((d - 0.38) / 0.22) ** 2)
+        px, pz = sin(th) * ea, cos(th) * eb
+        nx, nz = sin(th) * eb, cos(th) * ea
+        nl = sqrt(nx * nx + nz * nz) or 1.0
+        nx, nz = nx / nl, nz / nl
         ring = []
         for u, v in profile_points(profile, w, t):
-            rr = r + v
-            ring.append(bm.verts.new((sin(th) * rr, u, cos(th) * rr)))
+            ring.append(bm.verts.new((px + nx * v, u, pz + nz * v)))
         rings.append(ring)
     n = len(rings[0])
     last = len(rings) if closed else len(rings) - 1
@@ -309,4 +322,70 @@ def halo_frame(bm, loop2d, z, width, height):
         [Vector((p.x, p.y, z)) for p in inner],
     ]
     loft(bm, loops, closed_profile=True)
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
+
+
+# ---------------------------------------------------------------- findings
+def oval_link(bm, length, width, wire, sides=12, seg=40):
+    """One chain link: an oval (stadium) of round wire in the XZ plane, long axis along X."""
+    a = max(0.0, (length - width) / 2)
+    r = (width - wire) / 2
+    loop = []
+    for i in range(seg):
+        t = tau * i / seg
+        x = (a if cos(t) >= 0 else -a) + r * cos(t)
+        loop.append(Vector((x, 0, r * sin(t))))
+    ring_tube(bm, loop, wire / 2, sides)
+
+
+def bail(bm, inner_h, inner_w, wire, style="LOOP"):
+    """Pendant bail standing on +Z, the chain runs along X through it."""
+    if style == "TUBE":
+        # a short tube: chain threads straight through
+        r_in = inner_w / 2
+        loops = []
+        for k, (rr, y) in enumerate(((r_in, -inner_h / 2), (r_in + wire, -inner_h / 2), (r_in + wire, inner_h / 2),
+                                     (r_in, inner_h / 2))):
+            loops.append([Vector((y, sin(tau * i / 48) * rr, cos(tau * i / 48) * rr + r_in + wire)) for i in range(48)])
+        loft(bm, loops, closed_profile=True)
+        bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
+        return
+    # teardrop loop in the YZ plane, rising from a small solder pad
+    pts = []
+    n = 56
+    for i in range(n):
+        t = tau * i / n
+        y = sin(t) * (inner_w / 2 + wire / 2)
+        z = (1 - cos(t)) / 2 * (inner_h + wire)
+        y *= 0.55 + 0.45 * (1 - cos(t)) / 2 + 0.25 * sin(t / 2) ** 2
+        pts.append(Vector((0, y, z)))
+    ring_tube(bm, pts, wire / 2, 12)
+    sphere(bm, Vector((0, 0, 0)), wire * 0.75, 16, 10)
+
+
+def earring_post(bm, length=10.5, dia=0.8, pad=2.4, notch=True):
+    """A stud post going down -Z from a round solder pad, with the groove that holds the back."""
+    import bmesh as _b
+    _b.ops.create_cone(bm, cap_ends=True, segments=24, radius1=pad / 2, radius2=pad / 2, depth=0.35,
+                       matrix=Matrix.Translation((0, 0, -0.175)))
+    path = [Vector((0, 0, -0.3)), Vector((0, 0, -length * 0.6)), Vector((0, 0, -length * 0.62)),
+            Vector((0, 0, -length * 0.66)), Vector((0, 0, -length))]
+    radii = [dia / 2, dia / 2, dia / 2 * (0.75 if notch else 1), dia / 2, dia / 2]
+    tube(bm, path, dia / 2, sides=16, radii=radii)
+    sphere(bm, path[-1], dia / 2, 16, 8)
+
+
+def butterfly_back(bm, dia=0.8, size=5.0):
+    """Friction back: a plate with two curled wings and a centre hole for the post."""
+    plate = []
+    for i in range(40):
+        t = tau * i / 40
+        plate.append(Vector((cos(t) * size / 2, sin(t) * size / 2 * 0.62, 0)))
+    loops = [[p for p in plate], [p + Vector((0, 0, 0.35)) for p in plate]]
+    loft(bm, loops, closed_profile=False, cap=True)
+    for side in (-1, 1):
+        curl = [Vector((side * size * 0.12 + side * 0.9 * sin(tau * k / 20 * 0.85), 0,
+                        0.35 + 0.9 * (1 - cos(tau * k / 20 * 0.85)))) for k in range(21)]
+        tube(bm, [Vector((c.x, -size * 0.28, c.z)) for c in curl], 0.18, sides=8)
+        tube(bm, [Vector((c.x, size * 0.28, c.z)) for c in curl], 0.18, sides=8)
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])

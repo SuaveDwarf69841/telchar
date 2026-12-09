@@ -51,7 +51,13 @@ class TELCHAR_PT_build(_P, bpy.types.Panel):
     def draw(self, context):
         L = self.layout
         st = context.scene.telchar
-        L.operator("telchar.add_shank", icon="MESH_TORUS")
+        r = L.row(align=True)
+        r.operator("telchar.add_shank", icon="MESH_TORUS")
+        r.operator_menu_enum("telchar.add_bangle", "size", text="Bangle", icon="MESH_CIRCLE")
+        r = L.row(align=True)
+        r.operator("telchar.add_bail", text="Bail", icon="LINKED")
+        r.operator("telchar.add_post", text="Studs", icon="PINNED")
+        r.operator("telchar.chain", text="Chain", icon="LINK_BLEND")
         box = L.box()
         box.label(text="Stone", icon="SHADING_RENDERED")
         box.prop(st, "preset", text="Cut")
@@ -93,7 +99,12 @@ class TELCHAR_PT_object(_P, bpy.types.Panel):
             c.prop(t, "thick_top")
             c.prop(t, "thick_bottom")
             L.prop(t, "flat_top")
+            L.prop(t, "shoulder")
+            c = L.column(align=True)
+            c.prop(t, "oval_w")
+            c.prop(t, "oval_h")
             L.prop(t, "gap")
+            L.prop(t, "gap_bottom")
             L.prop(t, "segments")
             L.operator("telchar.engrave", icon="FONT_DATA")
         elif k == "GEM":
@@ -111,6 +122,15 @@ class TELCHAR_PT_object(_P, bpy.types.Panel):
             box.label(text=f"{dims} · ≈ {t.carats:.3f} ct", icon="INFO")
             box.label(text=f"Depth {t.crown_h + t.pav_d:.2f} mm ({(t.crown_h + t.pav_d) / t.size * 100:.1f}%) · "
                            f"RI {g[4]} · SG {g[1]}")
+        elif k == "BAIL":
+            L.prop(t, "bail_style")
+            L.prop(t, "bail_h")
+            L.prop(t, "bail_w")
+            L.prop(t, "wire")
+        elif k == "POST":
+            L.prop(t, "post_len")
+            L.prop(t, "wire")
+            L.prop(t, "with_back")
         elif k in ("PRONGS", "BEZEL", "CUTTER"):
             L.prop(t, "target", text="Stone")
             if k == "PRONGS":
@@ -331,6 +351,12 @@ class TELCHAR_MT_add(bpy.types.Menu):
     def draw(self, context):
         L = self.layout
         L.operator("telchar.add_shank", icon="MESH_TORUS")
+        L.operator("telchar.add_bangle", text="Bangle", icon="MESH_CIRCLE")
+        L.operator("telchar.add_bangle", text="Open cuff", icon="MESH_CIRCLE").cuff = True
+        L.operator("telchar.add_bail", icon="LINKED")
+        L.operator("telchar.add_post", icon="PINNED")
+        L.operator("telchar.chain", icon="LINK_BLEND")
+        L.separator()
         L.operator("telchar.add_gem", text="Stone in prongs", icon="SHADING_RENDERED").head = "PRONGS"
         L.operator("telchar.add_gem", text="Stone in bezel", icon="MESH_CYLINDER").head = "BEZEL"
         L.operator("telchar.add_gem", text="Loose stone", icon="MESH_ICOSPHERE").head = "NONE"
