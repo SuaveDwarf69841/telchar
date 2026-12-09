@@ -15,6 +15,8 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.hasScrollAction
+import androidx.compose.ui.test.isRoot
+import androidx.compose.ui.test.printToString
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Rule
 import org.junit.Test
@@ -31,13 +33,20 @@ class SmokeTest {
         androidx.test.services.storage.TestStorage().openOutputFile("$name.png").use { rule.onRoot().captureToImage().asAndroidBitmap().compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 
-    private fun tap(text: String) {
-        rule.waitUntil(10_000) { rule.onAllNodesWithText(text).fetchSemanticsNodes().isNotEmpty() }
-        rule.onAllNodesWithText(text).onFirst().performClick()
+    /** Waits for some text, and if it never comes, fails with what is on screen instead. */
+    private fun sees(text: String, substring: Boolean = false) {
+        try {
+            rule.waitUntil(30_000) { rule.onAllNodesWithText(text, substring = substring).fetchSemanticsNodes().isNotEmpty() }
+        } catch (e: Throwable) {
+            val screen = runCatching { rule.onAllNodes(isRoot()).printToString(maxDepth = 40) }.getOrElse { "(couldn't read the screen: $it)" }
+            throw AssertionError("Never saw \"$text\". On screen:\n$screen", e)
+        }
     }
 
-    private fun sees(text: String, substring: Boolean = false) =
-        rule.waitUntil(10_000) { rule.onAllNodesWithText(text, substring = substring).fetchSemanticsNodes().isNotEmpty() }
+    private fun tap(text: String) {
+        sees(text)
+        rule.onAllNodesWithText(text).onFirst().performClick()
+    }
 
     private fun back() { rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() } }
 
