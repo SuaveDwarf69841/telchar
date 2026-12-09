@@ -99,7 +99,7 @@ object Studio {
         "plate" -> mapOf("l" to 20.0, "w" to 15.0, "t" to 1.2, "bevel" to 0.35)
         "shank" -> mapOf("us" to 7.0, "wTop" to 3.0, "wBot" to 2.2, "tTop" to 1.8, "tBot" to 1.5, "gap" to 0.0)
         "gem" -> mapOf("size" to 6.5)
-        "prong" -> mapOf("r" to 0.45, "h" to 5.0, "lean" to 0.0)
+        "prong" -> mapOf("r" to 0.45, "h" to 5.0, "lean" to 0.0, "tip" to 0.85)
         "bezel" -> mapOf("size" to 6.5, "wall" to 0.5, "h" to 3.0)
         "gallery" -> mapOf("size" to 6.5, "wire" to 0.5, "drop" to 1.8)
         "bead" -> mapOf("r" to 0.6)
@@ -137,7 +137,7 @@ object Studio {
         "plate" -> listOf(Param("l", "Length", 2.0, 80.0, 0.5), Param("w", "Width", 2.0, 80.0, 0.5), Param("t", "Thickness", 0.3, 8.0, 0.05), Param("bevel", "Edge bevel", 0.0, 2.0, 0.05))
         "shank" -> listOf(Param("us", "US size", 2.0, 16.0, 0.25), Param("wTop", "Width at top", 1.0, 16.0, 0.1), Param("wBot", "Width at base", 1.0, 16.0, 0.1), Param("tTop", "Thick at top", 0.8, 5.0, 0.05), Param("tBot", "Thick at base", 0.8, 5.0, 0.05), Param("gap", "Open gap", 0.0, 120.0, 1.0, "°"))
         "gem" -> listOf(Param("size", "Length", 0.7, 25.0, 0.05))
-        "prong" -> listOf(Param("r", "Radius", 0.2, 1.2, 0.05), Param("h", "Height", 1.0, 15.0, 0.1), Param("lean", "Lean in", 0.0, 30.0, 1.0, "°"))
+        "prong" -> listOf(Param("r", "Radius", 0.2, 1.2, 0.05), Param("h", "Height", 1.0, 15.0, 0.1), Param("lean", "Lean in", 0.0, 30.0, 1.0, "°"), Param("tip", "Tip taper", 0.4, 1.3, 0.05, "×"))
         "bezel" -> listOf(Param("size", "Stone length", 1.0, 25.0, 0.05), Param("wall", "Wall", 0.2, 2.0, 0.05), Param("h", "Height", 0.5, 10.0, 0.1))
         "gallery" -> listOf(Param("size", "Stone length", 1.0, 25.0, 0.05), Param("wire", "Wire radius", 0.2, 1.2, 0.05), Param("drop", "Drop", 0.0, 8.0, 0.1))
         "bead" -> listOf(Param("r", "Radius", 0.1, 5.0, 0.05))
@@ -432,8 +432,16 @@ object Studio {
             "gem" -> Geo3D.gem(o.s.ifEmpty { "round" }, n("size"))
             "prong" -> {
                 val r = n("r"); val h = n("h"); val lean = n("lean") * PI / 180
-                val top = v(-sin(lean) * h, cos(lean) * h, 0.0)
-                Geo3D.rod(v(0.0, 0.0, 0.0), top, r, 10)
+                val tip = n("tip")
+                if (abs(tip - 1.0) < 1e-3) Geo3D.rod(v(0.0, 0.0, 0.0), v(-sin(lean) * h, cos(lean) * h, 0.0), r, 10)
+                else {
+                    // tapered claw: radius runs from r at the base to r × tip, finished with a domed end
+                    val m = 14; val pts = ArrayList<DoubleArray>(); val rad = ArrayList<Double>()
+                    for (i in 0..m) { val u = i.toDouble() / m; pts += v(-sin(lean) * h * u, cos(lean) * h * u, 0.0); rad += r * (1 + (tip - 1) * u) }
+                    val rt = r * tip
+                    for (i in 1..4) { val a = PI / 2 * i / 4.5; pts += v(-sin(lean) * (h + rt * sin(a)), cos(lean) * (h + rt * sin(a)), 0.0); rad += rt * cos(a) }
+                    Geo3D.tube(pts, rad, 10)
+                }
             }
             "bezel" -> {
                 val cut = o.s.ifEmpty { "round" }; val d = Geo3D.gemDims(cut, n("size"))

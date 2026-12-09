@@ -177,6 +177,7 @@ class StudioState(context: Context) {
     var addMode by mutableStateOf(false)
     var dragAxis by mutableStateOf(-1)
     var snapMove by mutableStateOf(false)
+    var whiteShot by mutableStateOf(true)
     var lesson by mutableStateOf(context.getSharedPreferences("telchar_studio", Context.MODE_PRIVATE).let { p ->
         val l = p.getInt("pendingLesson", -1); if (l >= 0) p.edit().remove("pendingLesson").apply(); l })
     var step by mutableStateOf(0)
@@ -282,7 +283,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                 val s0 = st.scene; val w = st.worlds(s0)
                 val ms = s0.objs.filter { !it.hidden && it.mat != "cutter" }.mapNotNull { o -> w[o.id]?.let { t ->
                     if (o.mat == "gem") Mesh("gem", o.name, t, argb(GEMS[o.gem].color)) else Mesh("metal", o.name, t, argb(METALS[if (o.metal in METALS.indices) o.metal else s0.metal].color), vn = st.normals(o.id, t)) } }
-                Render3D.render(bmp, ms, st.cam, false, 0.0)
+                Render3D.render(bmp, ms, st.cam, false, 0.0, light = st.whiteShot)
                 context.contentResolver.openOutputStream(uri)?.use { bmp.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
             }.isSuccess
             Toast.makeText(context, if (ok) "Snapshot saved" else "Could not save snapshot", Toast.LENGTH_SHORT).show()
@@ -806,6 +807,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         ActionChip("Export all STL", Forge.Mithril) { stlAll.launch("telchar-studio-all.stl") }
                         ActionChip("Import STL", Forge.Silver) { importer.launch(arrayOf("*/*")) }
                         ActionChip("Snapshot PNG", Forge.Gold) { snapLauncher.launch("telchar-studio.png") }
+                        Chip(if (st.whiteShot) "Product shot: white" else "Product shot: dark", st.whiteShot, small = true, color = Forge.Gold) { st.whiteShot = !st.whiteShot }
                     }
                     Text("Metal STL leaves out stones and cutters and is scaled up by the shrinkage for casting. Print resin at 25–50 µm layers for jewellery.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
                     QuotePanel(stats.grams, stats.gemCount)

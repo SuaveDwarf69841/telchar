@@ -39,11 +39,12 @@ object Render3D {
     }
 
     /** Renders the scene into the bitmap. Returns the triangle count drawn. */
-    fun render(bmp: Bitmap, scene: List<Mesh>, cam: Cam, wire: Boolean, floorY: Double): Int {
+    fun render(bmp: Bitmap, scene: List<Mesh>, cam: Cam, wire: Boolean, floorY: Double, light: Boolean = false): Int {
         val w = bmp.width.toFloat(); val h = bmp.height.toFloat()
         val c = android.graphics.Canvas(bmp)
         val bg = Paint().apply {
-            shader = android.graphics.RadialGradient(w / 2, h * 0.42f, max(w, h) * 0.75f, intArrayOf(0xFF16222C.toInt(), 0xFF05080B.toInt()), null, android.graphics.Shader.TileMode.CLAMP)
+            shader = android.graphics.RadialGradient(w / 2, h * 0.42f, max(w, h) * 0.75f,
+                if (light) intArrayOf(0xFFFFFFFF.toInt(), 0xFFDCE1E6.toInt()) else intArrayOf(0xFF16222C.toInt(), 0xFF05080B.toInt()), null, android.graphics.Shader.TileMode.CLAMP)
         }
         c.drawRect(0f, 0f, w, h, bg)
 
@@ -64,6 +65,7 @@ object Render3D {
         // floor grid
         val gp = Paint().apply { isAntiAlias = true; strokeWidth = max(1f, w / 600f) }
         var i = -30
+        if (light) i = 31
         while (i <= 30) {
             gp.color = if (i % 15 == 0) 0x595FE3D6 else 0x245FE3D6
             for (k in 0..1) {
