@@ -141,7 +141,7 @@ fun openStudioLesson(context: Context, lesson: Int) {
 fun studioLessonFor(techniqueId: String): Int? = when (techniqueId) {
     "prong-setting", "cad-printing", "lost-wax-casting" -> 0
     "pave-setting", "channel-setting", "flush-setting" -> 1
-    "ring-shank", "forging-silver", "annealing" -> 2
+    "ring-shank", "forging-silver", "annealing", "first-ring", "ring-sizes" -> 2
     "filigree-basics", "twisted-wire", "granulation" -> 3
     "hand-engraving", "etching" -> 4
     "chasing", "repousse" -> 5
