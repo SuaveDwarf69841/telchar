@@ -123,6 +123,8 @@ private val MOD_NOTES = mapOf(
     "smooth" to "Relaxes the surface without shrinking it much (Taubin smoothing).",
     "hammer" to "Planishing-hammer texture. Needs a fine mesh: subdivide first.",
     "inflate" to "Pushes every point outward (or inward if negative) along the surface normal.",
+    "alongpath" to "Repeats the object along the curve set below, each copy turned to follow it: beads, links or stones on a line.",
+    "flow" to "Bends the whole object along the curve, like Rhino's Flow: local X runs along the curve and Z is the sideways offset. Use it for wavy bands and lettering on a curve.",
     "solidify" to "Hollows the solid with an inner wall, to save metal in big castings. Add a vent hole with a Boolean.",
 )
 
@@ -193,7 +195,16 @@ class StudioState(context: Context) {
     fun change(n: Scene, coalesce: Boolean = false) {
         if (n == scene) return
         val now = System.currentTimeMillis()
-        if (!coalesce || now - last > 700) { hist.add(scene); if (hist.size > 80) hist.removeAt(0) }
+        if (!coalesce || now - last > 700) {
+            hist.add(scene); if (hist.size > 80) hist.removeAt(0)
+            // sculpted and boolean meshes are big: keep the undo history under about 100 MB
+            while (hist.size > 2) {
+                val seen = java.util.IdentityHashMap<Baked, Boolean>(); var doubles = 0L
+                for (h in hist) for (o in h.objs) { val b = o.baked ?: continue; if (seen.put(b, true) == null) doubles += b.t.size }
+                if (doubles < 12_000_000L) break
+                hist.removeAt(0)
+            }
+        }
         fut.clear(); last = if (coalesce) now else 0L; scene = n
     }
     fun undo() { if (hist.isNotEmpty()) { fut.add(scene); scene = hist.removeAt(hist.lastIndex); last = 0L } }
@@ -1064,6 +1075,10 @@ private fun ModifierPanel(o: SObj, st: StudioState) {
                     Text("✕", color = Forge.Rose, modifier = Modifier.clickable { set(null) }.padding(6.dp))
                 }
                 MOD_NOTES[m.type]?.let { Text(it, color = Forge.Muted, style = MaterialTheme.typography.bodySmall) }
+                if (m.type == "alongpath" || m.type == "flow") Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Chip("Use the sketch as curve", false, small = true, color = Forge.Mithril) { st.edit(o.copy(path = st.sketch), false) }
+                    Text(if (o.path.size >= 2) "${o.path.size} points set" else "No curve yet: draw one in the sketch pad", color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+                }
                 if (m.type in setOf("array", "polar", "mirror", "twist", "taper")) Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     listOf("X", "Y", "Z").forEachIndexed { k, l -> Chip(l, m.axis == k, small = true, color = AXIS_COLORS[k]) { val ms = o.mods.toMutableList(); ms[i] = m.copy(axis = k); st.edit(o.copy(mods = ms), false) } }
                 }

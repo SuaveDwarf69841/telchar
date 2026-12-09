@@ -51,6 +51,8 @@ data class SObj(
     val layer: Int = 0,
     /** Alloy for this part, or -1 to use the scene's metal (two-tone work). */
     val metal: Int = -1,
+    /** Path (in the floor plane) for the Along curve and Flow modifiers. */
+    val path: List<Pair<Double, Double>> = emptyList(),
 ) {
     fun n(key: String): Double = p[key] ?: Studio.defaults(kind)[key] ?: 0.0
     fun with(key: String, v: Double) = copy(p = p + (key to v))
@@ -81,7 +83,7 @@ object Studio {
     val CURVE_KINDS = listOf("revolve" to "Revolve", "extrude" to "Extrude", "wire" to "Wire on path", "sweepring" to "Ring from profile", "railsweep" to "Rail sweep", "loft" to "Loft A→B")
     val MODS = listOf(
         "array" to "Linear array", "polar" to "Polar array", "mirror" to "Mirror", "twist" to "Twist", "taper" to "Taper", "bend" to "Bend to ring",
-        "subdiv" to "Subdivide", "smooth" to "Smooth", "hammer" to "Hammer texture", "inflate" to "Inflate", "solidify" to "Shell",
+        "subdiv" to "Subdivide", "smooth" to "Smooth", "hammer" to "Hammer texture", "inflate" to "Inflate", "solidify" to "Shell", "alongpath" to "Array on curve", "flow" to "Flow along curve",
     )
     val CUTS = listOf("round", "oval", "princess", "cushion", "emerald", "asscher", "radiant", "baguette", "pear", "marquise", "heart", "trillion", "cabochon")
     val PLATES = listOf("circle", "oval", "square", "cushion", "hexagon", "octagon", "pear", "marquise", "heart", "shield")
@@ -179,6 +181,8 @@ object Studio {
         "hammer" -> listOf(Triple("Depth", 0.01 to 0.6, 0.01), Triple("Facet size", 0.3 to 6.0, 0.1))
         "inflate" -> listOf(Triple("Amount", -2.0 to 2.0, 0.02))
         "solidify" -> listOf(Triple("Wall", 0.2 to 4.0, 0.05))
+        "alongpath" -> listOf(Triple("Count", 1.0 to 120.0, 1.0), Triple("Lift", -10.0 to 10.0, 0.05))
+        "flow" -> listOf(Triple("Stretch", 0.2 to 3.0, 0.01), Triple("Lift", -10.0 to 10.0, 0.05))
         else -> emptyList()
     }
 
@@ -194,6 +198,8 @@ object Studio {
         "hammer" -> Mod(type, 0.12, 1.4)
         "inflate" -> Mod(type, 0.2)
         "solidify" -> Mod(type, 0.8)
+        "alongpath" -> Mod(type, 10.0, 0.0)
+        "flow" -> Mod(type, 1.0, 0.0)
         else -> Mod(type)
     }
 
@@ -619,7 +625,21 @@ object Studio {
     }
     fun boundsOf(t: DoubleArray) = bounds(t)
 
-    fun applyMod(t0: DoubleArray, m: Mod): DoubleArray {
+    /** Arc-length table for a path: dense points and cumulative lengths. */
+    private class PathTable(raw: List<Pair<Double, Double>>) {
+        val p: List<DoubleArray> = spline(raw.map { doubleArrayOf(it.first, it.second) }, false, 12)
+        val len = DoubleArray(p.size).also { for (i in 1 until p.size) it[i] = it[i - 1] + hypot(p[i][0] - p[i - 1][0], p[i][1] - p[i - 1][1]) }
+        val total get() = len.last()
+        /** Point (x, z) and unit tangent (tx, tz) at arc length s, clamped to the ends. */
+        fun at(s0: Double): DoubleArray {
+            val s = s0.coerceIn(0.0, total); var i = 1; while (i < p.size - 1 && len[i] < s) i++
+            val a = p[i - 1]; val b = p[i]; val seg = max(1e-9, len[i] - len[i - 1]); val f = ((s - len[i - 1]) / seg).coerceIn(0.0, 1.0)
+            val tx = (b[0] - a[0]) / seg; val tz = (b[1] - a[1]) / seg
+            return doubleArrayOf(a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, tx, tz)
+        }
+    }
+
+    fun applyMod(t0: DoubleArray, m: Mod, path: List<Pair<Double, Double>> = emptyList()): DoubleArray {
         if (!m.on || t0.isEmpty()) return t0
         val ax = m.axis.coerceIn(0, 2)
         return when (m.type) {
@@ -649,6 +669,18 @@ object Studio {
             "hammer" -> Indexed.of(t0).hammer(m.a, max(0.2, m.b))
             "inflate" -> Indexed.of(t0).inflate(m.a)
             "solidify" -> Indexed.of(t0).shell(m.a)
+            "alongpath" -> if (path.size < 2) t0 else {
+                // copies spaced evenly along the path, each turned to follow it (local X runs along the curve)
+                val pt = PathTable(path); val c = m.a.toInt().coerceIn(1, 200)
+                cat(List(c) { i -> val q = pt.at(if (c == 1) pt.total / 2 else pt.total * i / (c - 1)); val tx = q[2]; val tz = q[3]
+                    mapPts(t0) { x, y, z, o -> o[0] = q[0] + x * tx - z * tz; o[1] = y + m.b; o[2] = q[1] + x * tz + z * tx } })
+            }
+            "flow" -> if (path.size < 2) t0 else {
+                // bends the object along the path: local X becomes distance along the curve, Z the sideways offset
+                val pt = PathTable(path); val bb = bounds(t0); val x0 = bb[0]
+                Geo3D.orient(mapPts(t0) { x, y, z, o -> val q = pt.at((x - x0) * m.a); val tx = q[2]; val tz = q[3]
+                    o[0] = q[0] - z * tz; o[1] = y + m.b; o[2] = q[1] + z * tx })
+            }
             else -> t0
         }
     }
@@ -687,7 +719,7 @@ object Studio {
     }
 
     /** Local mesh with modifiers applied. */
-    fun local(o: SObj): DoubleArray = o.mods.fold(base(o)) { t, m -> applyMod(t, m) }
+    fun local(o: SObj): DoubleArray = o.mods.fold(base(o)) { t, m -> applyMod(t, m, o.path) }
 
     /** World-space mesh. Mirroring scales flip the winding back so the mesh stays outward-facing. */
     fun world(o: SObj, localMesh: DoubleArray = local(o)): DoubleArray {
@@ -1040,6 +1072,7 @@ object Studio {
             j.put("rail", JSONArray().apply { o.rail.forEach { put(it.first); put(it.second) } })
             j.put("mods", JSONArray().apply { o.mods.forEach { put(JSONObject().put("type", it.type).put("a", it.a).put("b", it.b).put("c", it.c).put("axis", it.axis).put("on", it.on)) } })
             o.baked?.let { j.put("baked", enc(it.t)) }
+            if (o.path.isNotEmpty()) j.put("path", JSONArray().apply { o.path.forEach { put(it.first); put(it.second) } })
             arr.put(j)
         }
         return JSONObject().put("objs", arr).put("metal", s.metal).put("nextId", s.nextId).put("v", 1)
@@ -1059,7 +1092,7 @@ object Studio {
                 o.optDouble("sx", 1.0), o.optDouble("sy", 1.0), o.optDouble("sz", 1.0),
                 List(ma.length()) { k -> val m = ma.getJSONObject(k); Mod(m.getString("type"), m.optDouble("a"), m.optDouble("b"), m.optDouble("c"), m.optInt("axis", 1), m.optBoolean("on", true)) },
                 if (o.has("baked")) Baked(dec(o.getString("baked"))) else null,
-                o.optBoolean("hidden"), o.optBoolean("locked"), o.optInt("layer", 0), o.optInt("alloy", -1).coerceIn(-1, METALS.lastIndex),
+                o.optBoolean("hidden"), o.optBoolean("locked"), o.optInt("layer", 0), o.optInt("alloy", -1).coerceIn(-1, METALS.lastIndex), pairs("path"),
             )
         }
         return Scene(objs, null, j.optInt("metal", 4).coerceIn(0, METALS.lastIndex), max(j.optLong("nextId", 1), (objs.maxOfOrNull { it.id } ?: 0) + 1))
