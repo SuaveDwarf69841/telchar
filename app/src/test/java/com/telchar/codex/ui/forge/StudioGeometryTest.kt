@@ -120,6 +120,11 @@ class StudioGeometryTest {
         assertTrue(fit.n("tTop") > shank.n("tTop"))
     }
 
+    @Test fun specSheetListsMetalStonesAndSize() {
+        val t = Studio.specSheet(Studio.template("trilogy"))
+        assertTrue(t, t.contains("METAL") && t.contains("STONES") && t.contains("Ring size: US 7.00") && t.contains("3 stones"))
+    }
+
     @Test fun sceneSurvivesJson() {
         val s = Studio.template("trilogy")
         val r = Studio.fromJson(Studio.toJson(s))

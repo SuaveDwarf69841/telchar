@@ -735,6 +735,41 @@ object Studio {
         val grams: Double get() = byMetal.entries.sumOf { (k, v) -> v / 1000 * METALS[k].density }
     }
 
+    /** A plain-text spec sheet: what a supplier needs to quote stones and casting, and a client needs to approve. */
+    fun specSheet(s: Scene, title: String = "Telchar design"): String {
+        val sb = StringBuilder()
+        fun f2(x: Double) = "%.2f".format(java.util.Locale.ROOT, x)
+        sb.append(title).append('\n').append("=".repeat(title.length)).append("\n\n")
+        val metal = s.objs.filter { !it.hidden && it.mat == "metal" }
+        if (metal.isNotEmpty()) {
+            sb.append("METAL\n")
+            metal.groupBy { if (it.metal in METALS.indices) it.metal else s.metal }.forEach { (k, list) ->
+                val mm3 = list.sumOf { abs(Geo3D.volume(world(it))) }
+                sb.append("  ${METALS[k].name}: ${f2(mm3 / 1000 * METALS[k].density)} g (${f2(mm3)} mm³)\n")
+            }
+            val all = metal.map { world(it) }; val bb = boundsOf(DoubleArray(all.sumOf { it.size }).also { o -> var p = 0; all.forEach { m -> System.arraycopy(m, 0, o, p, m.size); p += m.size } })
+            sb.append("  Size: ${f2(bb[3] - bb[0])} × ${f2(bb[4] - bb[1])} × ${f2(bb[5] - bb[2])} mm\n")
+            metal.firstNotNullOfOrNull { ringUs(it) }?.let { us -> sb.append("  Ring size: US ${f2(us)} (inside Ø ${f2(Geo3D.ringId(us))} mm)\n") }
+            sb.append('\n')
+        }
+        val sched = schedule(s)
+        if (sched.isNotEmpty()) {
+            sb.append("STONES\n")
+            sched.forEach { l -> sb.append("  ${l.count} × ${GEMS[l.gem].name} ${l.cut} ${f2(l.size)} mm, ${f2(l.ct)} ct each, ${f2(l.ct * l.count)} ct total\n") }
+            sb.append("  Total: ${sched.sumOf { it.count }} stones, ${f2(sched.sumOf { it.ct * it.count })} ct\n\n")
+        }
+        val cuts = cutList(s)
+        if (cuts.isNotEmpty()) {
+            sb.append("BENCH CUT LIST\n")
+            cuts.forEach { c -> sb.append("  ${if (c.qty > 1) "${c.qty} × " else ""}${"%.1f".format(java.util.Locale.ROOT, c.length)} mm ${c.stock} (${c.part})\n") }
+            sb.append('\n')
+        }
+        val warn = stoneClashes(s).size; val tight = fingerClearance(s).count { it.second < 0.5 }
+        if (warn + tight > 0) sb.append("CHECKS\n").append(if (warn > 0) "  $warn stone pairs closer than 0.1 mm\n" else "").append(if (tight > 0) "  $tight stones under 0.5 mm from the finger\n" else "").append('\n')
+        sb.append("Made in Telchar Forge Studio.\n")
+        return sb.toString()
+    }
+
     /** Grams of metal in the scene, each object in its own alloy. */
     fun metalGrams(scene: Scene, override: SObj? = null): Double = scene.objs.filter { !it.hidden && it.mat == "metal" }.sumOf { o0 ->
         val o = if (override != null && o0.id == override.id) override else o0

@@ -924,6 +924,12 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         ActionChip("Export OBJ for rendering", Forge.Mithril) { objLauncher.launch("telchar-studio.obj") }
                         ActionChip("Import STL / OBJ", Forge.Silver) { importer.launch(arrayOf("*/*")) }
                         ActionChip("Snapshot PNG", Forge.Gold) { snapLauncher.launch("telchar-studio.png") }
+                        ActionChip("Share spec sheet", Forge.Mithril) {
+                            val text = Studio.specSheet(sc)
+                            val send = android.content.Intent(android.content.Intent.ACTION_SEND).apply { type = "text/plain"; putExtra(android.content.Intent.EXTRA_SUBJECT, "Telchar design spec"); putExtra(android.content.Intent.EXTRA_TEXT, text) }
+                            runCatching { context.startActivity(android.content.Intent.createChooser(send, "Share spec sheet")) }
+                                .onFailure { Toast.makeText(context, "No app to share with", Toast.LENGTH_SHORT).show() }
+                        }
                         Chip(if (st.whiteShot) "Product shot: white" else "Product shot: dark", st.whiteShot, small = true, color = Forge.Gold) { st.whiteShot = !st.whiteShot }
                     }
                     Text("Metal STL leaves out stones and cutters and is scaled up by the shrinkage for casting. Print resin at 25–50 µm layers for jewellery. OBJ keeps every part separate with its metal or stone as the material name, ready for Blender, KeyShot or a render app.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
