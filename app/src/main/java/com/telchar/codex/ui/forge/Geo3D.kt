@@ -447,12 +447,12 @@ object Geo3D {
             val d = gemDims(s.cut, s.stoneMm); val lift = lift(s, d); val baseY = -lift - 0.4
             val frame = radialFrame(PI / 2, rTopOut + lift)
             val pd = if (s.prongD > 0) s.prongD else autoProng(d)
-            val seat = seatFn(s, PI / 2, rTopOut + lift)
-            head(s.head, s.cut, s.stoneMm, baseY, s.prongD, seat).forEach { out += Mesh("metal", "Head", transform(it, frame), metalColor) }
+            val headSeat = seatFn(s, PI / 2, rTopOut + lift)
+            head(s.head, s.cut, s.stoneMm, baseY, s.prongD, headSeat).forEach { out += Mesh("metal", "Head", transform(it, frame), metalColor) }
             out += Mesh("gem", "Centre stone", transform(gem(s.cut, s.stoneMm), frame), gemColor, 1)
             clear = d.w / 2 + if (s.head == "bezel") 0.55 else pd * 0.6
             if (s.style == "halo") {
-                val h = halo(s.cut, s.stoneMm, s.meleeMm, if (s.head == "bezel") 0.9 else pd, baseY, seat)
+                val h = halo(s.cut, s.stoneMm, s.meleeMm, if (s.head == "bezel") 0.9 else pd, baseY, headSeat)
                 out += Mesh("gem", "Halo melee", transform(h.gems, frame), meleeColor, h.count, melee = true)
                 h.metal.forEach { out += Mesh("metal", "Halo", transform(it, frame), metalColor) }
                 seat += h.seat; clear = h.outerHalf; info = info.copy(haloCount = h.count)
