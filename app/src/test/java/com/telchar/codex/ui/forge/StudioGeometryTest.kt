@@ -10,6 +10,26 @@ import kotlin.math.abs
 class StudioGeometryTest {
     private fun vol(o: SObj) = Geo3D.volume(Studio.world(o))
 
+    private fun openEdges(t: DoubleArray): Int {
+        val ix = Indexed.of(t); val e = HashMap<Long, Int>()
+        for (i in ix.f.indices step 3) for (k in 0 until 3) {
+            val a = ix.f[i + k]; val b = ix.f[i + (k + 1) % 3]; if (a == b) continue
+            val key = if (a < b) (a.toLong() shl 32) or b.toLong() else (b.toLong() shl 32) or a.toLong()
+            e[key] = (e[key] ?: 0) + 1
+        }
+        return e.values.count { it % 2 != 0 }
+    }
+
+    @Test fun everyPartIsAClosedOutwardSolid() {
+        for ((k, _) in Studio.PRIMITIVES + Studio.PARTS) {
+            val s = when (k) { "plate" -> "oval"; "shank" -> "comfort"; "gem", "bezel", "gallery", "cutter" -> "round"; "text" -> "LOVE"; else -> "" }
+            val t = Studio.world(SObj(1, k, k, Studio.defaults(k), s = s))
+            assertTrue("$k has volume", Geo3D.volume(t) > 0.1)
+            openEdges(t).let { assertTrue("$k has $it open edges", it == 0) }
+            assertTrue("$k has an inside-out shell", Csg.shells(t).none { Geo3D.volume(it) < 0 })
+        }
+    }
+
     @Test fun boxVolumeIsExact() {
         assertEquals(1000.0, vol(SObj(1, "b", "box", mapOf("w" to 10.0, "h" to 10.0, "d" to 10.0))), 1.0)
     }
