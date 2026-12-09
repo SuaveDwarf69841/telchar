@@ -53,12 +53,15 @@ data class SObj(
     fun with(key: String, v: Double) = copy(p = p + (key to v))
 }
 
-data class Scene(val objs: List<SObj> = emptyList(), val sel: Long? = null, val metal: Int = 4, val nextId: Long = 1) {
+data class Scene(val objs: List<SObj> = emptyList(), val sel: Long? = null, val metal: Int = 4, val nextId: Long = 1, val extra: Set<Long> = emptySet()) {
     val selected: SObj? get() = objs.firstOrNull { it.id == sel }
+    /** The primary selection plus any objects added to it. */
+    val group: List<SObj> get() = objs.filter { it.id == sel || it.id in extra }
     fun replace(o: SObj) = copy(objs = objs.map { if (it.id == o.id) o else it })
-    fun add(o: SObj) = copy(objs = objs + o.copy(id = nextId), sel = nextId, nextId = nextId + 1)
+    fun add(o: SObj) = copy(objs = objs + o.copy(id = nextId), sel = nextId, nextId = nextId + 1, extra = emptySet())
     fun addAll(list: List<SObj>): Scene { var s = this; list.forEach { s = s.add(it) }; return s }
-    fun remove(id: Long) = copy(objs = objs.filter { it.id != id }, sel = if (sel == id) null else sel)
+    fun remove(id: Long) = copy(objs = objs.filter { it.id != id }, sel = if (sel == id) null else sel, extra = extra - id)
+    fun select(id: Long?) = copy(sel = id, extra = emptySet())
 }
 
 /** A world-space line for the viewport overlay: 6 numbers and an ARGB colour. */
@@ -66,7 +69,7 @@ class Seg(val a: DoubleArray, val color: Int)
 
 object Studio {
     /** Kinds the Add menu offers, grouped. Each is (kind, label). */
-    val PRIMITIVES = listOf("box" to "Box", "sphere" to "Sphere", "cylinder" to "Cylinder", "cone" to "Cone", "torus" to "Torus", "tube" to "Tube", "capsule" to "Capsule", "plate" to "Plate")
+    val PRIMITIVES = listOf("box" to "Box", "sphere" to "Sphere", "cylinder" to "Cylinder", "cone" to "Cone", "torus" to "Torus", "tube" to "Tube", "capsule" to "Capsule", "plate" to "Plate", "strip" to "Fine strip")
     val PARTS = listOf(
         "shank" to "Ring shank", "gem" to "Gem", "prong" to "Prong", "bezel" to "Bezel cup", "gallery" to "Gallery rail", "bead" to "Bead",
         "jumpring" to "Jump ring", "bail" to "Bail", "twist" to "Twisted wire", "scroll" to "Filigree scroll", "rope" to "Rope border",
@@ -85,6 +88,7 @@ object Studio {
     fun defaults(kind: String): Map<String, Double> = when (kind) {
         "box" -> mapOf("w" to 10.0, "h" to 4.0, "d" to 6.0, "bevel" to 0.0)
         "sphere" -> mapOf("r" to 4.0, "seg" to 24.0)
+        "strip" -> mapOf("w" to 59.7, "h" to 1.7, "d" to 4.0, "res" to 0.4)
         "cylinder" -> mapOf("r" to 3.0, "h" to 6.0, "seg" to 32.0)
         "cone" -> mapOf("r" to 4.0, "r2" to 0.0, "h" to 6.0, "seg" to 32.0)
         "torus" -> mapOf("R" to 9.0, "r" to 1.2, "seg" to 64.0, "arc" to 360.0)
@@ -121,6 +125,7 @@ object Studio {
     /** Slider ranges for a kind's numbers: key, label, min, max, step. */
     fun params(kind: String): List<Param> = when (kind) {
         "box" -> listOf(Param("w", "Width", 0.5, 60.0, 0.1), Param("h", "Height", 0.5, 60.0, 0.1), Param("d", "Depth", 0.5, 60.0, 0.1), Param("bevel", "Bevel", 0.0, 5.0, 0.05))
+        "strip" -> listOf(Param("w", "Length", 1.0, 120.0, 0.1), Param("h", "Thickness", 0.3, 10.0, 0.05), Param("d", "Width", 0.5, 40.0, 0.1), Param("res", "Mesh detail", 0.15, 3.0, 0.05))
         "sphere" -> listOf(Param("r", "Radius", 0.2, 30.0, 0.05), Param("seg", "Segments", 8.0, 64.0, 2.0))
         "cylinder" -> listOf(Param("r", "Radius", 0.1, 30.0, 0.05), Param("h", "Height", 0.1, 60.0, 0.1), Param("seg", "Segments", 3.0, 96.0, 1.0))
         "cone" -> listOf(Param("r", "Base radius", 0.1, 30.0, 0.05), Param("r2", "Top radius", 0.0, 30.0, 0.05), Param("h", "Height", 0.1, 60.0, 0.1), Param("seg", "Segments", 3.0, 96.0, 1.0))
@@ -306,6 +311,28 @@ object Studio {
         return b.done()
     }
 
+    /** A box made of a fine grid on every face, so bends and textures have points to move. */
+    fun gridBox(w: Double, h: Double, d: Double, res: Double): DoubleArray {
+        val nx = ceil(w / res).toInt().coerceIn(1, 400); val ny = ceil(h / res).toInt().coerceIn(1, 100); val nz = ceil(d / res).toInt().coerceIn(1, 200)
+        val b = Buf()
+        fun X(i: Int) = -w / 2 + w * i / nx
+        fun Y(j: Int) = h * j / ny
+        fun Z(k: Int) = -d / 2 + d * k / nz
+        for (i in 0 until nx) for (k in 0 until nz) {
+            b.quad(v(X(i), h, Z(k)), v(X(i), h, Z(k + 1)), v(X(i + 1), h, Z(k + 1)), v(X(i + 1), h, Z(k)))
+            b.quad(v(X(i), 0.0, Z(k)), v(X(i + 1), 0.0, Z(k)), v(X(i + 1), 0.0, Z(k + 1)), v(X(i), 0.0, Z(k + 1)))
+        }
+        for (i in 0 until nx) for (j in 0 until ny) {
+            b.quad(v(X(i), Y(j), d / 2), v(X(i + 1), Y(j), d / 2), v(X(i + 1), Y(j + 1), d / 2), v(X(i), Y(j + 1), d / 2))
+            b.quad(v(X(i), Y(j), -d / 2), v(X(i), Y(j + 1), -d / 2), v(X(i + 1), Y(j + 1), -d / 2), v(X(i + 1), Y(j), -d / 2))
+        }
+        for (k in 0 until nz) for (j in 0 until ny) {
+            b.quad(v(w / 2, Y(j), Z(k)), v(w / 2, Y(j + 1), Z(k)), v(w / 2, Y(j + 1), Z(k + 1)), v(w / 2, Y(j), Z(k + 1)))
+            b.quad(v(-w / 2, Y(j), Z(k)), v(-w / 2, Y(j), Z(k + 1)), v(-w / 2, Y(j + 1), Z(k + 1)), v(-w / 2, Y(j + 1), Z(k)))
+        }
+        return b.done()
+    }
+
     private fun roundedRect(w: Double, d: Double, r: Double): List<DoubleArray> {
         val a = w / 2 - r; val c = d / 2 - r; val out = ArrayList<DoubleArray>()
         for ((k, cc) in listOf(doubleArrayOf(a, c), doubleArrayOf(-a, c), doubleArrayOf(-a, -c), doubleArrayOf(a, -c)).withIndex())
@@ -384,6 +411,7 @@ object Studio {
         return when (k) {
             "mesh" -> o.baked?.t ?: DoubleArray(0)
             "box" -> box(n("w"), n("h"), n("d"), n("bevel"))
+            "strip" -> gridBox(n("w"), n("h"), n("d"), max(0.1, n("res")))
             "sphere" -> { val seg = n("seg").toInt().coerceAtLeast(6); val prof = List(seg / 2 + 1) { i -> val a = PI * i / (seg / 2); doubleArrayOf(sin(a) * n("r"), n("r") - cos(a) * n("r")) }; lathe(prof, seg) }
             "cylinder" -> lathe(listOf(doubleArrayOf(0.0, 0.0), doubleArrayOf(n("r"), 0.0), doubleArrayOf(n("r"), n("h")), doubleArrayOf(0.0, n("h"))), n("seg").toInt().coerceAtLeast(3))
             "cone" -> lathe(listOf(doubleArrayOf(0.0, 0.0), doubleArrayOf(n("r"), 0.0), doubleArrayOf(n("r2"), n("h")), doubleArrayOf(0.0, n("h"))), n("seg").toInt().coerceAtLeast(3))
@@ -977,7 +1005,7 @@ object Studio {
                 s = s.add(SObj(0, "Halo frame", "torus", mapOf("R" to 3.95, "r" to 0.75, "seg" to 72.0), y = top - 1.7, rx = 90.0))
             }
             "band" -> {
-                s = s.add(SObj(0, "Flat strip", "box", mapOf("w" to 56.5, "h" to 1.7, "d" to 5.0, "bevel" to 0.4), mods = listOf(Mod("hammer", 0.1, 1.3), Mod("bend", 8.65, 0.0))))
+                s = s.add(SObj(0, "Flat strip", "strip", mapOf("w" to 59.7, "h" to 1.7, "d" to 4.0, "res" to 0.4), mods = listOf(Mod("smooth", 2.0, 0.3), Mod("hammer", 0.09, 1.3), Mod("bend", 9.51, -0.85))))
             }
             "filigree" -> {
                 val c = 10.5

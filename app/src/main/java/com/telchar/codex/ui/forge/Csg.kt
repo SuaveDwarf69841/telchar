@@ -74,28 +74,13 @@ object Csg {
         var back: Node? = null
         val polys = ArrayList<Poly>()
 
-        fun invert() {
-            for (i in polys.indices) polys[i] = polys[i].flipped()
-            plane?.flip(); front?.invert(); back?.invert()
-            val t = front; front = back; back = t
-        }
-
-        fun clip(list: List<Poly>): List<Poly> {
-            val pl = plane ?: return ArrayList(list)
+        /** Appends the parts of list that lie outside this solid to out. */
+        fun clip(list: List<Poly>, out: MutableList<Poly>) {
+            val pl = plane ?: run { out.addAll(list); return }
             val f = ArrayList<Poly>(); val b = ArrayList<Poly>()
             for (p in list) split(pl, p, f, b, f, b)
-            val ff = front?.clip(f) ?: f
-            val bb = back?.clip(b) ?: emptyList()
-            return ff + bb
-        }
-
-        fun clipTo(o: Node) {
-            val c = o.clip(polys); polys.clear(); polys.addAll(c)
-            front?.clipTo(o); back?.clipTo(o)
-        }
-
-        fun all(out: MutableList<Poly> = ArrayList()): MutableList<Poly> {
-            out.addAll(polys); front?.all(out); back?.all(out); return out
+            val fr = front; if (fr != null) fr.clip(f, out) else out.addAll(f)
+            back?.clip(b, out)
         }
 
         fun build(list: List<Poly>) {
@@ -140,28 +125,60 @@ object Csg {
 
     private fun overlaps(a: DoubleArray, b: DoubleArray) = (0 until 3).all { a[it] <= b[it + 3] + EPS && b[it] <= a[it + 3] + EPS }
 
+    private fun Node.clipAll(list: List<Poly>): List<Poly> { val out = ArrayList<Poly>(list.size); clip(list, out); return out }
+    private fun flip(list: List<Poly>) = list.map { it.flipped() }
+
+    /** A tree over a whole closed mesh, built from a shuffled order so tubes and arrays don't make it lopsided. */
+    private fun tree(list: List<Poly>): Node {
+        val shuffled = list.shuffled(java.util.Random(7)); val n = Node(); n.build(shuffled); return n
+    }
+
+    private fun polyBox(p: Poly): DoubleArray {
+        val r = doubleArrayOf(Double.MAX_VALUE, Double.MAX_VALUE, Double.MAX_VALUE, -Double.MAX_VALUE, -Double.MAX_VALUE, -Double.MAX_VALUE)
+        for (v in p.v) { if (v.x < r[0]) r[0] = v.x; if (v.y < r[1]) r[1] = v.y; if (v.z < r[2]) r[2] = v.z; if (v.x > r[3]) r[3] = v.x; if (v.y > r[4]) r[4] = v.y; if (v.z > r[5]) r[5] = v.z }
+        return r
+    }
+
+    /** Splits polygons into those touching the box (which need clipping) and those clear of it (which cannot change). */
+    private fun partition(list: List<Poly>, box: DoubleArray): Pair<List<Poly>, List<Poly>> {
+        val inside = ArrayList<Poly>(); val outside = ArrayList<Poly>()
+        for (p in list) if (overlaps(polyBox(p), box)) inside += p else outside += p
+        return inside to outside
+    }
+
+    private fun common(a: DoubleArray, b: DoubleArray) = doubleArrayOf(
+        maxOf(a[0], b[0]) - 1e-3, maxOf(a[1], b[1]) - 1e-3, maxOf(a[2], b[2]) - 1e-3, minOf(a[3], b[3]) + 1e-3, minOf(a[4], b[4]) + 1e-3, minOf(a[5], b[5]) + 1e-3,
+    )
+
     fun union(a: DoubleArray, b: DoubleArray): DoubleArray {
-        if (!overlaps(bbox(a), bbox(b))) return a + b
-        val na = Node().apply { build(polys(a)) }; val nb = Node().apply { build(polys(b)) }
-        na.clipTo(nb); nb.clipTo(na); nb.invert(); nb.clipTo(na); nb.invert()
-        na.build(nb.all())
-        return tris(na.all())
+        val ba = bbox(a); val bb = bbox(b); if (!overlaps(ba, bb)) return a + b
+        val pa = polys(a); val pb = polys(b); val box = common(ba, bb)
+        val (aIn, aOut) = partition(pa, box); val (bIn, bOut) = partition(pb, box)
+        val ta = tree(pa); val tb = tree(pb)
+        val a1 = tb.clipAll(aIn)
+        val b1 = flip(ta.clipAll(flip(ta.clipAll(bIn))))
+        return tris(aOut + a1 + bOut + b1)
     }
 
     fun subtract(a: DoubleArray, b: DoubleArray): DoubleArray {
-        if (!overlaps(bbox(a), bbox(b))) return a.copyOf()
-        val na = Node().apply { build(polys(a)) }; val nb = Node().apply { build(polys(b)) }
-        na.invert(); na.clipTo(nb); nb.clipTo(na); nb.invert(); nb.clipTo(na); nb.invert()
-        na.build(nb.all()); na.invert()
-        return tris(na.all())
+        val ba = bbox(a); val bb = bbox(b); if (!overlaps(ba, bb)) return a.copyOf()
+        val pa = polys(a); val pb = polys(b); val box = common(ba, bb)
+        val (aIn, aOut) = partition(pa, box); val (bIn, _) = partition(pb, box)
+        val tai = tree(flip(pa)); val tb = tree(pb)
+        val a1 = flip(tb.clipAll(flip(aIn)))
+        val b3 = tai.clipAll(flip(tai.clipAll(bIn)))
+        return tris(aOut + a1 + b3)
     }
 
     fun intersect(a: DoubleArray, b: DoubleArray): DoubleArray {
-        if (!overlaps(bbox(a), bbox(b))) return DoubleArray(0)
-        val na = Node().apply { build(polys(a)) }; val nb = Node().apply { build(polys(b)) }
-        na.invert(); nb.clipTo(na); nb.invert(); na.clipTo(nb); nb.clipTo(na)
-        na.build(nb.all()); na.invert()
-        return tris(na.all())
+        val ba = bbox(a); val bb = bbox(b); if (!overlaps(ba, bb)) return DoubleArray(0)
+        val pa = polys(a); val pb = polys(b); val box = common(ba, bb)
+        val (aIn, _) = partition(pa, box); val (bIn, _) = partition(pb, box)
+        val tai = tree(flip(pa)); val tbi = tree(flip(pb))
+        val b1 = tai.clipAll(bIn)
+        val a1 = tbi.clipAll(flip(aIn))
+        val b3 = tai.clipAll(flip(b1))
+        return tris(flip(a1 + b3))
     }
 
     /** Runs heavy work on a thread with a deep stack: BSP recursion on big meshes overflows the default one. */

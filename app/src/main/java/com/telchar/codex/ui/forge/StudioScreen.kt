@@ -156,6 +156,9 @@ class StudioState(context: Context) {
     var shrink by mutableStateOf(0.0)
     var measure by mutableStateOf<List<DoubleArray>>(emptyList())
     var smooth by mutableStateOf(true)
+    var addMode by mutableStateOf(false)
+    var lesson by mutableStateOf(-1)
+    var step by mutableStateOf(0)
     var sectionOn by mutableStateOf(false)
     var sectionAxis by mutableStateOf(0)
     var sectionAt by mutableStateOf(0.0)
@@ -349,7 +352,12 @@ fun StudioScreen(onMode: (String) -> Unit) {
                             val o = st.scene.selected
                             if (o == null || o.locked || st.mode == "orbit" || st.mode == "gem") false
                             else {
-                                st.edit(dragEdit(o, st.mode, st.axis, dx, dy, b)); true
+                                val n = dragEdit(o, st.mode, st.axis, dx, dy, b); val s0 = st.scene
+                                if (st.mode == "move" && s0.extra.isNotEmpty()) {
+                                    val ddx = n.x - o.x; val ddy = n.y - o.y; val ddz = n.z - o.z
+                                    st.change(s0.copy(objs = s0.objs.map { if (it.id == o.id) n else if (it.id in s0.extra && !it.locked) it.copy(x = it.x + ddx, y = it.y + ddy, z = it.z + ddz) else it }), true)
+                                } else st.edit(n)
+                                true
                             }
                         },
                         onDragEnd = { },
@@ -364,7 +372,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                 else st.change(placeGem(s, hit, st))
                             } else {
                                 val hit = Studio.pick(r[0], r[1], r[2], r[3], r[4], r[5], s, w)
-                                st.change(s.copy(sel = hit?.id))
+                                st.change(if (hit != null && s.sel != null && st.addMode && hit.id != s.sel) s.copy(extra = if (hit.id in s.extra) s.extra - hit.id else s.extra + hit.id) else s.select(hit?.id))
                             }
                         },
                         modifier = Modifier.fillMaxWidth().aspectRatio(0.95f),
@@ -436,6 +444,36 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     }
                     Text("Weights add every metal object. Where parts overlap, Union them for an exact figure.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
                     Choices(METALS.map { it.name }, metal.name) { n -> st.change(sc.copy(metal = METALS.indexOfFirst { it.name == n })) }
+                }
+            }
+
+            // ---------- lessons ----------
+            item { Sec("Learn CAD") }
+            item {
+                Controls {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        StudioLessons.ALL.forEachIndexed { i, l -> Chip(l.title, st.lesson == i, color = Forge.Mithril) { if (st.lesson == i) st.lesson = -1 else { st.lesson = i; st.step = 0 } } }
+                    }
+                    StudioLessons.ALL.getOrNull(st.lesson)?.let { l ->
+                        val stp = l.steps[st.step.coerceIn(0, l.steps.lastIndex)]
+                        Plate(accent = Forge.Mithril) {
+                            Eyebrow("${l.codex} · step ${st.step + 1} of ${l.steps.size}", color = Forge.Mithril)
+                            Spacer(Modifier.height(4.dp))
+                            if (st.step == 0) Text(l.intro, color = Forge.Muted, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(bottom = 6.dp))
+                            Text(stp.text, color = Forge.Text, style = MaterialTheme.typography.bodyMedium)
+                            Spacer(Modifier.height(8.dp))
+                            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                                Chip("‹ Back", false, enabled = st.step > 0, small = true) { st.step-- }
+                                val act = stp.act
+                                if (act != null) Chip("▶ ${stp.doLabel ?: "Do it"}", false, color = Forge.Ember) {
+                                    val s0 = st.scene
+                                    run(stp.doLabel ?: "Working") { act(s0) }
+                                    if (st.step < l.steps.lastIndex) st.step++
+                                }
+                                Chip(if (st.step < l.steps.lastIndex) "Next ›" else "Finish ✓", false, small = true) { if (st.step < l.steps.lastIndex) st.step++ else st.lesson = -1 }
+                            }
+                        }
+                    }
                 }
             }
 
@@ -534,6 +572,33 @@ fun StudioScreen(onMode: (String) -> Unit) {
             }
 
             // ---------- selected object ----------
+            if (sel != null && sc.extra.isNotEmpty()) {
+                item { Sec("Group · ${sc.extra.size + 1} selected") }
+                item {
+                    Controls {
+                        Text("Moving in the viewport carries the whole group. These act on every selected object.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
+                        FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            val grp = sc.group
+                            Chip("Duplicate group", false) { var s1 = sc; val ids = ArrayList<Long>(); grp.forEach { s1 = s1.add(it.copy(name = it.name + " copy", x = it.x + 3)); ids += s1.sel!! }; st.change(s1.copy(sel = ids.first(), extra = ids.drop(1).toSet())) }
+                            Chip("Mirror group X", false) { var s1 = sc; grp.forEach { s1 = s1.add(it.copy(name = it.name + " mirror", x = -it.x, sx = -it.sx, ry = -it.ry, rz = -it.rz)) }; st.change(s1) }
+                            Chip("Hide group", false) { st.change(sc.copy(objs = sc.objs.map { if (it.id == sel.id || it.id in sc.extra) it.copy(hidden = true) else it }).select(null)) }
+                            Chip("Drop group to floor", false) { val minY = grp.minOf { Studio.boundsOf(worlds[it.id] ?: DoubleArray(0))[1] }; st.change(sc.copy(objs = sc.objs.map { if (it.id == sel.id || it.id in sc.extra) it.copy(y = it.y - minY) else it })) }
+                            Chip("∪ Union group", false, color = Forge.Ember) {
+                                val parts = grp.filter { it.mat == "metal" }.mapNotNull { o -> worlds[o.id]?.let { o to it } }; if (parts.size < 2) return@Chip
+                                val s0 = st.scene
+                                run("Fusing ${parts.size} parts") {
+                                    var t = parts[0].second; for (k in 1 until parts.size) t = Csg.union(t, parts[k].second)
+                                    var s1 = s0.replace(SObj(parts[0].first.id, parts[0].first.name, "mesh", baked = Baked(t), mat = "metal", layer = parts[0].first.layer))
+                                    parts.drop(1).forEach { s1 = s1.remove(it.first.id) }
+                                    s1.select(parts[0].first.id)
+                                }
+                            }
+                            Chip("Delete group", false, color = Forge.Rose) { var s1 = sc; grp.forEach { s1 = s1.remove(it.id) }; st.change(s1.select(null)) }
+                            Chip("Clear group", false, color = Forge.Muted) { st.change(sc.copy(extra = emptySet())) }
+                        }
+                    }
+                }
+            }
             if (sel != null) {
                 item { Sec("Object · ${Studio.label(sel.kind)}") }
                 item { ObjectPanel(sel, st) }
@@ -613,12 +678,12 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     item {
                         Controls {
                             FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                listOf(3, 4, 6, 8).forEach { k -> Chip("+ $k prongs", false) { st.change(sc.addAll(Studio.gemKit(sel, "prongs", k)).copy(sel = sel.id)) } }
-                                Chip("+ Bezel", false) { st.change(sc.addAll(Studio.gemKit(sel, "bezel")).copy(sel = sel.id)) }
-                                Chip("+ Halo", false, color = Forge.Mithril) { st.change(sc.addAll(Studio.gemKit(sel, "halo")).copy(sel = sel.id)) }
-                                Chip("+ Basket", false) { st.change(sc.addAll(Studio.gemKit(sel, "basket", 4)).copy(sel = sel.id)) }
-                                Chip("+ Gallery", false) { st.change(sc.addAll(Studio.gemKit(sel, "gallery")).copy(sel = sel.id)) }
-                                Chip("+ Seat cutter", false, color = Forge.Rose) { st.change(sc.addAll(Studio.gemKit(sel, "cutter")).copy(sel = sel.id)) }
+                                listOf(3, 4, 6, 8).forEach { k -> Chip("+ $k prongs", false) { st.change(withKit(sc, sel, Studio.gemKit(sel, "prongs", k))) } }
+                                Chip("+ Bezel", false) { st.change(withKit(sc, sel, Studio.gemKit(sel, "bezel"))) }
+                                Chip("+ Halo", false, color = Forge.Mithril) { st.change(withKit(sc, sel, Studio.gemKit(sel, "halo"))) }
+                                Chip("+ Basket", false) { st.change(withKit(sc, sel, Studio.gemKit(sel, "basket", 4))) }
+                                Chip("+ Gallery", false) { st.change(withKit(sc, sel, Studio.gemKit(sel, "gallery"))) }
+                                Chip("+ Seat cutter", false, color = Forge.Rose) { st.change(withKit(sc, sel, Studio.gemKit(sel, "cutter"))) }
                             }
                             val d = Geo3D.gemDims(sel.s.ifEmpty { "round" }, sel.n("size"))
                             Text("Girdle ${f2(d.l)} × ${f2(d.w)} mm · crown ${f2(d.crown)} · pavilion ${f2(d.pav)} mm. Prongs default to ${f2(Geo3D.autoProng(d))} mm.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall, fontFamily = Mono)
@@ -630,12 +695,12 @@ fun StudioScreen(onMode: (String) -> Unit) {
             // ---------- outliner ----------
             item { Sec("Objects") }
             items(sc.objs, key = { it.id }) { o ->
-                val on = o.id == sc.sel
+                val on = o.id == sc.sel || o.id in sc.extra
                 Row(
                     Modifier.padding(horizontal = 16.dp, vertical = 3.dp).fillMaxWidth()
                         .border(1.dp, if (on) Forge.Ember else Forge.Line, SmallPlate)
                         .background(if (on) Forge.Ember.copy(alpha = 0.08f) else Forge.Panel, SmallPlate)
-                        .clickable { st.change(sc.copy(sel = if (on) null else o.id)) }
+                        .clickable { st.change(sc.select(if (on) null else o.id)) }
                         .padding(horizontal = 10.dp, vertical = 8.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
@@ -645,6 +710,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         val wt = worlds[o.id]?.let { kotlin.math.abs(Geo3D.volume(it)) } ?: 0.0
                         Text((when (o.mat) { "metal" -> "${f2(wt / 1000 * metal.density)} g · "; "gem" -> "${f2(wt / 1000 * GEMS[o.gem].sg / 0.2)} ct · "; else -> "" }) + Studio.label(o.kind) + (if (o.mods.isNotEmpty()) " · " + o.mods.joinToString(" › ") { m -> Studio.MODS.firstOrNull { it.first == m.type }?.second ?: m.type } else ""), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
                     }
+                    if (sc.sel != null && o.id != sc.sel) Text(if (o.id in sc.extra) "⊖" else "⊕", color = Forge.Ember, modifier = Modifier.clickable { st.change(sc.copy(extra = if (o.id in sc.extra) sc.extra - o.id else sc.extra + o.id)) }.padding(8.dp))
                     Text(if (o.hidden) "◌" else "◉", color = Forge.Muted, modifier = Modifier.clickable { st.change(sc.replace(o.copy(hidden = !o.hidden))) }.padding(8.dp))
                     Text(if (o.locked) "🔒" else "🔓", color = Forge.Muted, modifier = Modifier.clickable { st.change(sc.replace(o.copy(locked = !o.locked))) }.padding(8.dp))
                 }
@@ -654,6 +720,13 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     Chip("Show all", false, small = true) { st.change(sc.copy(objs = sc.objs.map { it.copy(hidden = false) })) }
                     Chip("Hide cutters", false, small = true) { st.change(sc.copy(objs = sc.objs.map { if (it.mat == "cutter") it.copy(hidden = true) else it })) }
                     Chip("Settle on floor", false, small = true) { st.change(Studio.settle(sc)) }
+                }
+            }
+            item {
+                Row(Modifier.padding(horizontal = 16.dp, vertical = 2.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Chip("Select all stones", false, small = true) { val ids = sc.objs.filter { it.mat == "gem" }.map { it.id }; if (ids.isNotEmpty()) st.change(sc.copy(sel = ids.first(), extra = ids.drop(1).toSet())) }
+                    sel?.let { cur -> Chip("All ${Studio.label(cur.kind)}s", false, small = true) { st.change(sc.copy(extra = sc.objs.filter { it.kind == cur.kind && it.id != cur.id }.map { it.id }.toSet())) } }
+                    Chip(if (st.addMode) "Tap adds ✓" else "Tap adds", st.addMode, small = true) { st.addMode = !st.addMode }
                 }
             }
 
@@ -760,6 +833,12 @@ private fun addNew(sc: Scene, kind: String, pts: List<Pair<Double, Double>> = em
     return sc.add(o)
 }
 
+/** Adds a stone's kit and selects the stone with its kit as a group, so they move together. */
+private fun withKit(sc: Scene, gem: SObj, kit: List<SObj>): Scene {
+    val s1 = sc.addAll(kit); val ids = s1.objs.takeLast(kit.size).map { it.id }
+    return s1.copy(sel = gem.id, extra = sc.extra + ids)
+}
+
 private fun placeGem(sc: Scene, hit: Studio.Hit, st: StudioState): Scene {
     val d = Geo3D.gemDims(st.brushCut, st.brushSize)
     val (rx, ry, rz) = Studio.alignY(hit.n)
@@ -807,6 +886,11 @@ private fun ObjectPanel(o: SObj, st: StudioState) {
 @Composable
 private fun TransformPanel(o: SObj, st: StudioState) {
     Controls {
+        Label("Nudge")
+        Nudge("X", o.x, 0.1, AXIS_COLORS[0]) { st.edit(o.copy(x = it), false) }
+        Nudge("Y", o.y, 0.1, AXIS_COLORS[1]) { st.edit(o.copy(y = it), false) }
+        Nudge("Z", o.z, 0.1, AXIS_COLORS[2]) { st.edit(o.copy(z = it), false) }
+        Nudge("Spin Y", o.ry, 5.0, Forge.Ember, unit = "°") { st.edit(o.copy(ry = wrap(it)), false) }
         SliderRow("Position X", o.x, -60.0, 60.0, 0.05) { st.edit(o.copy(x = it)) }
         SliderRow("Position Y", o.y, -60.0, 60.0, 0.05) { st.edit(o.copy(y = it)) }
         SliderRow("Position Z", o.z, -60.0, 60.0, 0.05) { st.edit(o.copy(z = it)) }
@@ -862,6 +946,18 @@ private fun ModifierPanel(o: SObj, st: StudioState) {
             val t = Studio.local(o)
             st.edit(o.copy(kind = "mesh", baked = Baked(t), mods = emptyList(), p = emptyMap()), false)
         }
+    }
+}
+
+@Composable
+private fun Nudge(label: String, value: Double, step: Double, color: Color, unit: String = "mm", onChange: (Double) -> Unit) {
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+        Text(label, color = color, style = MaterialTheme.typography.labelMedium, modifier = Modifier.width(52.dp))
+        Text("${f2(value)} $unit", color = Forge.Text, style = MaterialTheme.typography.labelMedium, fontFamily = Mono, modifier = Modifier.width(92.dp))
+        Chip("−${fmt(step * 10)}", false, small = true) { onChange(value - step * 10) }
+        Chip("−${fmt(step)}", false, small = true) { onChange(value - step) }
+        Chip("+${fmt(step)}", false, small = true) { onChange(value + step) }
+        Chip("+${fmt(step * 10)}", false, small = true) { onChange(value + step * 10) }
     }
 }
 
