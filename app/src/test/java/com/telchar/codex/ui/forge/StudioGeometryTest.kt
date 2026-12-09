@@ -5,6 +5,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import kotlin.math.PI
 import kotlin.math.abs
+import kotlin.math.hypot
 
 /** Checks the Studio's solid modelling against figures a bench jeweller can verify by hand. */
 class StudioGeometryTest {
@@ -198,6 +199,19 @@ class StudioGeometryTest {
             val top = Studio.boundsOf(Studio.world(p))[4]
             assertTrue("${p.name} tip $top should clear the girdle", top > g.y + d.girdle + 0.2)
             assertTrue("${p.name} tip $top should sit below the table $table", top < table - 0.3)
+        }
+    }
+
+    @Test fun clawsAreMirroredOnEveryCut() {
+        val twoWay = setOf("round", "oval", "cabochon", "princess", "cushion", "emerald", "asscher", "radiant", "baguette", "marquise")
+        for (cut in Studio.CUTS) for (k in listOf(3, 4, 5, 6, 8)) for (size in listOf(4.0, 8.0)) {
+            val g = SObj(1, "g", "gem", mapOf("size" to size), s = cut, mat = "gem", y = 5.0)
+            val ps = Studio.gemKit(g, "prongs", k).map { doubleArrayOf(it.x, it.z) }
+            fun err(mx: Double, mz: Double) = ps.maxOf { p -> ps.minOf { q -> hypot(p[0] * mx - q[0], p[1] * mz - q[1]) } }
+            assertTrue("$cut $k claws not mirrored side to side", err(-1.0, 1.0) < 0.01)
+            if (cut in twoWay && k % 2 == 0) assertTrue("$cut $k claws not mirrored end to end", err(1.0, -1.0) < 0.01)
+            val gap = ps.indices.minOf { i -> ps.indices.filter { it != i }.minOf { j -> hypot(ps[i][0] - ps[j][0], ps[i][1] - ps[j][1]) } }
+            assertTrue("$cut $k claws at $size mm crowd together ($gap mm)", gap > 0.5)
         }
     }
 

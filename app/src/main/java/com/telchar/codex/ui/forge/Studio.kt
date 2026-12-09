@@ -1031,6 +1031,52 @@ object Studio {
         }
     }
 
+    private val FACETED = setOf("princess", "cushion", "emerald", "asscher", "radiant", "baguette")
+    private val TWO_MIRRORS = FACETED + setOf("round", "oval", "cabochon", "marquise")
+
+    /** Where the claws sit round a stone's girdle, mirrored about the stone's axes the way a setter lays them out:
+     *  corners first on square and step cuts, a claw on every point of pears, hearts, marquises and trillions,
+     *  and even spacing round the outline otherwise. */
+    fun clawSpots(cut: String, len: Double, wid: Double, k: Int): List<DoubleArray> {
+        val n = 1440
+        val pts = Geo3D.resample(Geo3D.ccw(Geo3D.outline(if (cut == "cabochon") "oval" else cut, len, wid, 192)), n)
+        val per = (0 until n).sumOf { i -> val b = pts[(i + 1) % n]; hypot(b[0] - pts[i][0], b[1] - pts[i][1]) }
+        fun at(i: Int) = pts[((i % n) + n) % n]
+        fun nearest(x: Double, y: Double) = pts.indices.minByOrNull { hypot(pts[it][0] - x, pts[it][1] - y) }!!
+        fun extreme(dx: Double, dy: Double): Int { // middle of the flat or point that sticks out furthest that way
+            val best = pts.maxOf { it[0] * dx + it[1] * dy }
+            val c = pts.filter { it[0] * dx + it[1] * dy > best - 1e-3 * per }
+            return nearest(c.sumOf { it[0] } / c.size, c.sumOf { it[1] } / c.size)
+        }
+        fun even(start: Int, offsetHalf: Boolean) = List(k) { j -> at(start + ((j + if (offsetHalf) 0.5 else 0.0) * n / k).roundToInt()) }
+        // where the outline crosses each axis
+        fun axis(dx: Double, dy: Double) = pts.indices.filter { pts[it][0] * dx + pts[it][1] * dy > 0 }.minByOrNull { abs(pts[it][0] * dy - pts[it][1] * dx) }!!
+        val top = axis(0.0, 1.0); val bottom = axis(0.0, -1.0)
+        val raw: List<DoubleArray> = when {
+            cut in FACETED && k == 4 -> listOf(extreme(1.0, 1.0), extreme(-1.0, 1.0), extreme(-1.0, -1.0), extreme(1.0, -1.0)).map { at(it) }
+            cut in FACETED && k == 8 && min(len, wid) < 5.0 -> // too narrow for paired claws: corners plus the middle of every side
+                listOf(extreme(1.0, 1.0), extreme(-1.0, 1.0), extreme(-1.0, -1.0), extreme(1.0, -1.0), axis(1.0, 0.0), axis(-1.0, 0.0), top, bottom).map { at(it) }
+            cut in FACETED && k == 8 -> { val off = (0.09 * min(len, wid) / per * n).roundToInt()
+                listOf(extreme(1.0, 1.0), extreme(-1.0, 1.0), extreme(-1.0, -1.0), extreme(1.0, -1.0)).flatMap { listOf(at(it - off), at(it + off)) } }
+            cut in FACETED && k == 6 -> listOf(extreme(1.0, 1.0), extreme(-1.0, 1.0), extreme(-1.0, -1.0), extreme(1.0, -1.0), axis(1.0, 0.0), axis(-1.0, 0.0)).map { at(it) }
+            cut in FACETED && k == 3 -> listOf(at(top), at(extreme(-1.0, -1.0)), at(extreme(1.0, -1.0)))
+            cut == "trillion" && k == 3 -> List(3) { j -> val a = PI / 2 + j * TAU / 3; at(extreme(cos(a), sin(a))) }
+            cut == "trillion" && k == 6 -> List(6) { j -> val a = PI / 2 + j * TAU / 6; at(extreme(cos(a), sin(a))) }
+            cut == "pear" -> even(bottom, false)             // the point always gets a claw
+            cut == "heart" || cut == "trillion" || cut == "marquise" -> even(top, false)
+            else -> even(top, k % 2 == 0)                      // rounds and ovals: none on the axis when the count is even
+        }
+        // pair each claw with its mirror image and meet in the middle, so both sides match exactly
+        fun mirror(l: List<DoubleArray>, mx: Double, my: Double) = l.map { q ->
+            val m = l.minByOrNull { hypot(it[0] - q[0] * mx, it[1] - q[1] * my) }!!
+            doubleArrayOf((q[0] + m[0] * mx) / 2, (q[1] + m[1] * my) / 2)
+        }
+        var out = mirror(raw, -1.0, 1.0)
+        if (cut in TWO_MIRRORS && k % 2 == 0) out = mirror(out, 1.0, -1.0)
+        return out
+    }
+
+
     fun gemKit(g: SObj, what: String, prongs: Int = 4, prongR: Double = 0.0): List<SObj> {
         val cut = g.s.ifEmpty { "round" }; val size = g.n("size"); val d = Geo3D.gemDims(cut, size)
         val m = matrix(g.copy(sx = 1.0, sy = 1.0, sz = 1.0))
@@ -1044,13 +1090,8 @@ object Studio {
         val pr = if (prongR > 0) prongR else Geo3D.autoProng(d) / 2
         return when (what) {
             "prongs" -> {
-                val outline = Geo3D.resample(Geo3D.ccw(Geo3D.outline(if (cut == "cabochon") "oval" else cut, d.l, d.w, 96)), 96)
                 val k = prongs.coerceIn(2, 8)
-                val start = when (cut) { "princess", "emerald", "cushion" -> PI / 4; "pear", "marquise", "heart" -> PI / 2; else -> if (k % 2 == 0) PI / k else PI / 2 }
-                List(k) { i ->
-                    val a = start + TAU * i / k
-                    // nearest outline point in that direction
-                    val q = outline.maxByOrNull { it[0] * cos(a) + it[1] * sin(a) }!!
+                clawSpots(cut, d.l, d.w, k).mapIndexed { i, q ->
                     val rr = hypot(q[0], q[1]); val ox = q[0] / rr * (rr + pr * 0.35); val oz = q[1] / rr * (rr + pr * 0.35)
                     // a real claw stops just over the bezel facets: about a third of the crown above the girdle, dome included
                     val tipR = pr * 0.85; val top = d.girdle + max(0.3, d.crown * 0.35)
