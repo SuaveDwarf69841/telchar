@@ -114,6 +114,10 @@ object StudioLessons {
                 LessonStep("Add the planishing texture: 0.09 mm deep facets about 1.3 mm across, like a polished planishing hammer.", "Hammer") { s -> s.selected?.let { o -> s.replace(o.copy(mods = o.mods + Mod("hammer", 0.09, 1.3))) } ?: s },
                 LessonStep("Bend it round. The bend radius is the mid-wall radius, (ID + thickness) / 2 ≈ 9.51 mm, with the strip lowered by half its thickness so the inside lands exactly on size: the same reasoning as cutting a blank.", "Bend to ring") { s -> s.selected?.let { o -> s.replace(o.copy(mods = o.mods + Mod("bend", 9.51, -0.85))) } ?: s },
                 LessonStep("Check the weight readout in silver and gold: hammered bands are a popular first commission because the metal cost is predictable."),
+                LessonStep("Add a message inside. On a hand-made band you'd stamp or engrave it flat before bending; in CAD the lettering is wrapped to the inside and cut 0.3 mm deep.", "Engrave inside") { s ->
+                    s.objs.firstOrNull { it.mat == "metal" && Studio.ringUs(it) != null }?.let { b -> Studio.inscription(b, "ALWAYS")?.let { s.add(it).select(b.id) } } ?: s
+                },
+                LessonStep("Cut the lettering into the band.", "Cut lettering", ::cutAll),
             ),
         ),
         Lesson(
