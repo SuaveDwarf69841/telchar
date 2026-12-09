@@ -1,0 +1,686 @@
+{
+ "techniques": [
+  {
+   "id": "cold-connections",
+   "discipline": "silver",
+   "title": "Cold connections: rivets and tabs",
+   "level": 2,
+   "time": "30–90 min",
+   "summary": "Joining metal without heat, using rivets, tabs and screws. Cold connections let you combine materials that can't take a torch, such as wood, shell, plastic, enamel and heat-sensitive stones, and they make a feature of the join itself.",
+   "tools": [
+    "Bench pin and jeweller's saw",
+    "Drill bits matched to the rivet wire",
+    "Riveting or small ball-peen hammer",
+    "Steel bench block",
+    "Flush cutters",
+    "Needle files",
+    "Centre punch"
+   ],
+   "materials": [
+    "Sterling or copper wire for rivets, 1.0–1.6 mm",
+    "Tube for tube rivets",
+    "Sheet for tabs"
+   ],
+   "steps": [
+    {
+     "t": "Plan the layers",
+     "d": "Stack the parts in order and mark where every rivet goes, at least 2 rivet diameters in from any edge."
+    },
+    {
+     "t": "Drill the first hole",
+     "d": "Centre punch, then drill through all layers with a bit that matches the wire, so it is a snug push fit."
+    },
+    {
+     "t": "Fit the first rivet",
+     "d": "Push the wire through and cut it to leave about half the wire's diameter proud on each side."
+    },
+    {
+     "t": "Spread the heads",
+     "d": "Support the work on a steel block. Tap one end lightly with the hammer, flip, tap the other, and alternate until both ends mushroom into tight heads."
+    },
+    {
+     "t": "Drill and rivet the rest",
+     "d": "Drill each further hole through the now-fixed stack, so all holes line up, and rivet each in turn."
+    },
+    {
+     "t": "Tabs",
+     "d": "For tabs, leave fingers on one part, file them smooth and fold them over the other part with flat pliers, padding soft materials with leather."
+    }
+   ],
+   "specs": [
+    [
+     "Rivet wire",
+     "1.0–1.6 mm"
+    ],
+    [
+     "Proud each side",
+     "≈ ½ wire Ø"
+    ],
+    [
+     "Edge distance",
+     "≥ 2 × rivet Ø"
+    ],
+    [
+     "Drill",
+     "Same Ø as the wire"
+    ]
+   ],
+   "pitfalls": [
+    "Too much wire left proud bends over instead of spreading into a head.",
+    "Drilling every hole first means they won't line up; drill and rivet one at a time.",
+    "Hard tempered wire splits: anneal rivet wire first."
+   ],
+   "tips": [
+    "Tube rivets spread with a centre punch or doming punch, and leave a decorative hole you can thread through.",
+    "Use a rivet with a pre-made head on one side: ball up the wire end with a torch before fitting it."
+   ],
+   "safety": [
+    "Wear eye protection when cutting wire; clipped ends fly.",
+    "Brittle materials (shell, stone) crack under heavy blows: tap lightly and often."
+   ],
+   "eras": [
+    "celtic",
+    "viking",
+    "arts-crafts"
+   ],
+   "related": [
+    "piercing-saw",
+    "annealing",
+    "tube-making"
+   ]
+  },
+  {
+   "id": "ring-sizing",
+   "discipline": "silver",
+   "title": "Sizing a ring up or down",
+   "level": 2,
+   "time": "30–60 min",
+   "summary": "Changing a finished ring's size by cutting the shank and adding or removing metal, or stretching a plain band on a mandrel. Done well, the join disappears and the ring keeps its shape and stones.",
+   "tools": [
+    "Ring mandrel and sizing gauges",
+    "Jeweller's saw",
+    "Ring clamp and files",
+    "Soldering station",
+    "Rawhide mallet",
+    "Ring stretcher (optional)"
+   ],
+   "materials": [
+    "Matching metal and profile for adding",
+    "Hard solder matched to the alloy",
+    "Heat-shield gel for stones"
+   ],
+   "steps": [
+    {
+     "t": "Measure",
+     "d": "Check the current size on a mandrel and confirm the target size with sizing rings on the wearer."
+    },
+    {
+     "t": "Work out the length",
+     "d": "Each US size is about 2.55 mm of shank (0.8128 mm of diameter times π). Use the ring blank calculator for the exact figure."
+    },
+    {
+     "t": "Cut at the base",
+     "d": "Saw through the shank at the bottom, away from stones and the head."
+    },
+    {
+     "t": "Remove or add metal",
+     "d": "To go down, saw out the length and close the gap. To go up, open the gap and fit a piece of matching stock exactly."
+    },
+    {
+     "t": "Close the joints tight",
+     "d": "Close every seam with no light showing, so the solder only has to bond, not fill."
+    },
+    {
+     "t": "Solder and round",
+     "d": "Protect stones, solder with hard solder, pickle, then round the ring on the mandrel with a rawhide mallet."
+    },
+    {
+     "t": "Finish",
+     "d": "File and sand the seams flush inside and out, then polish so the join can't be found."
+    }
+   ],
+   "specs": [
+    [
+     "One US size",
+     "≈ 2.55 mm of shank"
+    ],
+    [
+     "Stretch limit",
+     "≈ 1 size, plain bands"
+    ],
+    [
+     "Solder",
+     "Hard, alloy-matched"
+    ]
+   ],
+   "pitfalls": [
+    "Stretching a stone-set or patterned band distorts it: cut and add instead.",
+    "An open seam fills with solder and shows as a line.",
+    "Heating soft or treated stones (emerald, opal, pearl, tanzanite) ruins them: unset them first."
+   ],
+   "tips": [
+    "Size at room temperature: fingers swell in heat and late in the day.",
+    "Wide bands fit tighter: size up a quarter to a half for 6 mm and wider."
+   ],
+   "safety": [
+    "Pickle and ventilation precautions as for any soldering.",
+    "Never quench a ring with stones in it."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "ring-shank",
+    "silver-soldering",
+    "gold-soldering"
+   ]
+  },
+  {
+   "id": "tube-making",
+   "discipline": "silver",
+   "title": "Making tube from sheet",
+   "level": 3,
+   "time": "1–2 h",
+   "summary": "Rolling a strip of sheet into a seamed tube and drawing it down to size. Tube is the starting point for hinges, bezels for round stones, bails, beads and tube rivets.",
+   "tools": [
+    "Draw plate with round holes",
+    "Drawbench or vise with draw tongs",
+    "Swage block or grooved stake",
+    "Steel rod or wire core",
+    "Jeweller's saw and files",
+    "Soldering station"
+   ],
+   "materials": [
+    "Sheet 0.4–0.6 mm",
+    "Hard solder",
+    "Beeswax or drawing lubricant"
+   ],
+   "steps": [
+    {
+     "t": "Cut the strip",
+     "d": "Cut a strip three times the finished tube's outside diameter plus a little, with one end tapered to a point for gripping."
+    },
+    {
+     "t": "Form a U",
+     "d": "Anneal, then form the strip into a U in a swage block, and close it round a steel rod with pliers."
+    },
+    {
+     "t": "Start the draw",
+     "d": "Feed the tapered point through a draw plate hole a little smaller than the tube, grip it with draw tongs and pull through, waxed."
+    },
+    {
+     "t": "Close the seam",
+     "d": "Draw through successively smaller holes until the edges meet tightly along the seam, annealing every three or four holes."
+    },
+    {
+     "t": "Solder the seam",
+     "d": "Solder the seam with hard solder along its full length, keeping the joint flat to the flame."
+    },
+    {
+     "t": "Draw to size",
+     "d": "Draw through more holes, over a greased steel mandrel to control the inside diameter if needed, until it reaches size."
+    }
+   ],
+   "specs": [
+    [
+     "Strip width",
+     "≈ 3 × tube OD"
+    ],
+    [
+     "Wall",
+     "0.4–0.6 mm sheet"
+    ],
+    [
+     "Anneal",
+     "Every 3–4 holes"
+    ],
+    [
+     "Solder",
+     "Hard"
+    ]
+   ],
+   "pitfalls": [
+    "A strip that isn't parallel gives a seam that twists round the tube.",
+    "Skipping anneals splits the seam or the wall.",
+    "Drawing a soldered tube too hard opens the seam: take small steps."
+   ],
+   "tips": [
+    "Mark the seam with a marker before drawing so you can see if it starts to twist.",
+    "Buy seamless tube for hinges that must be perfectly round; make your own for one-offs and odd sizes."
+   ],
+   "safety": [
+    "Clamp the draw plate firmly; a slipping plate can trap fingers.",
+    "Tapered points are sharp."
+   ],
+   "eras": [
+    "roman",
+    "medieval"
+   ],
+   "related": [
+    "wire-drawing",
+    "annealing",
+    "hinge-making",
+    "tube-setting"
+   ]
+  },
+  {
+   "id": "hinge-making",
+   "discipline": "silver",
+   "title": "Knuckle hinges",
+   "level": 4,
+   "time": "2–4 h",
+   "summary": "A hinge made from lengths of tube, called knuckles, soldered alternately to two parts and joined by a pin. Used for lockets, boxes, bangles and earrings, a well-made hinge is the mark of an experienced bench jeweller.",
+   "tools": [
+    "Joint tool (tube cutting jig)",
+    "Jeweller's saw",
+    "Round file or joint file",
+    "Soldering station and third hands",
+    "Drill and pin wire",
+    "Riveting hammer"
+   ],
+   "materials": [
+    "Seamless tube, wall ≥ 0.4 mm",
+    "Pin wire that fits the tube's bore snugly",
+    "Hard and medium solder",
+    "Yellow ochre or anti-flux"
+   ],
+   "steps": [
+    {
+     "t": "Plan the knuckles",
+     "d": "Use an odd number of knuckles, 3 or 5, with the outer two on the same part. Each knuckle is about 1.5–2 × the tube diameter long."
+    },
+    {
+     "t": "Cut the knuckles",
+     "d": "Cut the tube square in a joint tool and dress the ends flat so they meet with no gaps."
+    },
+    {
+     "t": "File the seat",
+     "d": "File a groove along the edge of each part, with a round file, for the tube to lie in."
+    },
+    {
+     "t": "Assemble on the pin",
+     "d": "Thread all knuckles on a steel pin (it won't solder) and lay it in the seats. Paint anti-flux on the ends of each knuckle."
+    },
+    {
+     "t": "Solder alternately",
+     "d": "Solder knuckles 1, 3 and 5 to one part and 2 and 4 to the other, using small pallions so solder can't run between knuckles."
+    },
+    {
+     "t": "Pin it",
+     "d": "Remove the steel pin, fit a silver or gold pin, and rivet both ends lightly so it turns smoothly."
+    }
+   ],
+   "specs": [
+    [
+     "Knuckles",
+     "Odd: 3 or 5"
+    ],
+    [
+     "Knuckle length",
+     "≈ 1.5–2 × tube Ø"
+    ],
+    [
+     "Tube wall",
+     "≥ 0.4 mm"
+    ],
+    [
+     "Pin",
+     "Push fit in the bore"
+    ]
+   ],
+   "pitfalls": [
+    "Solder flowing between knuckles locks the hinge: anti-flux the ends and use very little solder.",
+    "Knuckles cut out of square leave gaps and wobble.",
+    "A tube that's too thin dents when the pin is riveted."
+   ],
+   "tips": [
+    "Build in a stop: file the seats so the parts meet at the angle you want the hinge to stop opening.",
+    "Make the hinge before setting stones or enamelling, then protect it during later work."
+   ],
+   "safety": [
+    "Third hands and pins get very hot; let the work cool before handling."
+   ],
+   "eras": [
+    "roman",
+    "georgian",
+    "victorian"
+   ],
+   "related": [
+    "tube-making",
+    "silver-soldering",
+    "cold-connections"
+   ]
+  },
+  {
+   "id": "clasps-findings",
+   "discipline": "finishing",
+   "title": "Clasps and findings",
+   "level": 2,
+   "time": "20–60 min each",
+   "summary": "Making your own fittings: S-hooks, hook-and-eye and toggle clasps, ear wires and jump-ring catches. Handmade findings match the piece's metal and style, and are often stronger than bought ones.",
+   "tools": [
+    "Round-nose, chain-nose and flat pliers",
+    "Wire cutters",
+    "Bench block and planishing hammer",
+    "Needle files and cup bur",
+    "Mandrels or dowels"
+   ],
+   "materials": [
+    "Round wire 0.8–1.5 mm",
+    "Sheet for toggle bars",
+    "Hard solder"
+   ],
+   "steps": [
+    {
+     "t": "Choose the wire",
+     "d": "Use 1.0–1.5 mm for clasps that take load and 0.8 mm (20 ga) for ear wires. Half-hard wire keeps its shape better than dead soft."
+    },
+    {
+     "t": "Form the shape",
+     "d": "Bend hooks and loops round pliers jaws or dowels, keeping curves smooth and symmetrical."
+    },
+    {
+     "t": "Work-harden",
+     "d": "Planish the curves lightly on a bench block. This stiffens the wire so it holds its shape without heat."
+    },
+    {
+     "t": "Close and solder loops",
+     "d": "Solder closed any loop that carries load, such as the eye of a clasp and the jump ring it attaches to."
+    },
+    {
+     "t": "Finish the ends",
+     "d": "Round every wire end with a cup bur or file so nothing scratches skin or snags fabric."
+    },
+    {
+     "t": "Toggle bars",
+     "d": "Make the bar at least 4–5 mm longer than the ring's inside diameter so it can't slip back through."
+    }
+   ],
+   "specs": [
+    [
+     "Clasp wire",
+     "1.0–1.5 mm"
+    ],
+    [
+     "Ear wire",
+     "0.8 mm (20 ga)"
+    ],
+    [
+     "Toggle bar",
+     "Ring ID + 4–5 mm"
+    ]
+   ],
+   "pitfalls": [
+    "Annealing a finished clasp leaves it soft enough to open under load.",
+    "Sharp, unfinished wire ends scratch the wearer.",
+    "An unsoldered jump ring is the weakest link in any chain."
+   ],
+   "tips": [
+    "Make ear wires in batches on a jig of pins so every pair matches.",
+    "Use a spot of tumbling to work-harden small findings evenly."
+   ],
+   "safety": [
+    "Ear wires for pierced ears should be fine or sterling silver, gold, platinum or titanium; never nickel-bearing alloys."
+   ],
+   "eras": [
+    "roman",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "wire-drawing",
+    "silver-soldering",
+    "loop-in-loop"
+   ]
+  },
+  {
+   "id": "stamping-texturing",
+   "discipline": "surface",
+   "title": "Stamping and roll-printing textures",
+   "level": 1,
+   "time": "15–45 min",
+   "summary": "Marking metal with letter and design stamps, and printing textures into sheet with a rolling mill. Quick ways to add names, makers' marks and surface pattern before forming.",
+   "tools": [
+    "Steel letter and design stamps",
+    "Brass or steel stamping hammer",
+    "Steel bench block",
+    "Rolling mill",
+    "Masking tape"
+   ],
+   "materials": [
+    "Annealed sheet",
+    "Texture sources: paper, fabric, leaves, brass texture plates"
+   ],
+   "steps": [
+    {
+     "t": "Anneal and clean",
+     "d": "Anneal the sheet and pickle it clean. Soft metal takes a deeper, crisper impression."
+    },
+    {
+     "t": "Mark a guide",
+     "d": "Lay masking tape as a baseline for lettering, so stamps line up."
+    },
+    {
+     "t": "Strike once",
+     "d": "Hold the stamp upright on the block-supported metal and strike once, firmly. Second blows usually double the image."
+    },
+    {
+     "t": "Roll-print",
+     "d": "Sandwich the sheet with a texture (paper, fabric, a leaf) and pass it once through the rolling mill, tightened so it just grips."
+    },
+    {
+     "t": "Form afterwards",
+     "d": "Saw, dome or bend after texturing; anneal first if rolling has hardened the sheet."
+    }
+   ],
+   "specs": [
+    [
+     "Sheet",
+     "Annealed, ≥ 0.8 mm for deep stamps"
+    ],
+    [
+     "Blows",
+     "One firm strike"
+    ],
+    [
+     "Mill pass",
+     "One, just gripping"
+    ]
+   ],
+   "pitfalls": [
+    "Stamping thin sheet distorts it: use ≥ 0.8 mm or back it with a steel block.",
+    "Reducing too much in one mill pass stretches the sheet and smears the texture.",
+    "Hard materials (steel texture plates) can damage mill rollers: use brass plates or protect the rollers."
+   ],
+   "tips": [
+    "Practise lettering on copper before stamping the finished piece.",
+    "Darken stamped letters with patina, then polish the surface so only the letters stay dark."
+   ],
+   "safety": [
+    "Never put fingers near the mill rollers while turning.",
+    "Wear eye protection when stamping; stamps can chip."
+   ],
+   "eras": [
+    "roman",
+    "modern"
+   ],
+   "related": [
+    "annealing",
+    "patina",
+    "forging-silver"
+   ]
+  },
+  {
+   "id": "wax-carving",
+   "discipline": "casting",
+   "title": "Carving a ring in wax",
+   "level": 2,
+   "time": "2–5 h",
+   "summary": "Carving a model in hard jeweller's wax to cast in metal. Wax lets you make shapes that are hard to fabricate, such as sculpted shanks, signets and organic forms, and mistakes cost only a little wax.",
+   "tools": [
+    "Ring wax tube and wax saw",
+    "Ring sizer for wax (stepped reamer)",
+    "Wax files and carving tools",
+    "Spirit lamp and wax pen",
+    "Calipers and scale"
+   ],
+   "materials": [
+    "Hard carving wax (green), or softer blue/purple for detail"
+   ],
+   "steps": [
+    {
+     "t": "Cut a slice",
+     "d": "Saw a slice from a ring tube a little wider than the finished ring."
+    },
+    {
+     "t": "Ream to size",
+     "d": "Ream the hole with the wax sizer to about half a size under the target, to allow for cleanup and casting shrinkage."
+    },
+    {
+     "t": "Rough the outside",
+     "d": "Mark the shape with a scribe and file away the bulk, checking thickness with calipers as you go."
+    },
+    {
+     "t": "Carve the detail",
+     "d": "Refine with carving tools and small files. Add wax with a wax pen where you need more."
+    },
+    {
+     "t": "Smooth",
+     "d": "Smooth with fine files, then nylon stocking or a little solvent on a cloth for a clean surface."
+    },
+    {
+     "t": "Weigh it",
+     "d": "Weigh the finished wax: multiply by the metal's density to know how much metal to melt, plus sprues."
+    }
+   ],
+   "specs": [
+    [
+     "Wall",
+     "≥ 1.2 mm after casting"
+    ],
+    [
+     "Shrinkage",
+     "≈ 1.5–2.5% for silver and gold"
+    ],
+    [
+     "Metal from wax",
+     "wax g × metal density"
+    ]
+   ],
+   "pitfalls": [
+    "Walls under about 1 mm may not fill in casting.",
+    "Heat from fingers softens fine detail: rest the work and hold it by the edges.",
+    "Forgetting shrinkage makes the cast ring too small."
+   ],
+   "tips": [
+    "Use the metal weight converter's wax-to-metal mode to order exactly enough metal.",
+    "Carve signets slightly thicker at the face so the casting can be stoned flat."
+   ],
+   "safety": [
+    "Wax pens and spirit lamps are open flames; keep wax shavings away from them."
+   ],
+   "eras": [
+    "renaissance",
+    "modern"
+   ],
+   "related": [
+    "lost-wax-casting",
+    "cad-printing",
+    "ring-shank"
+   ]
+  },
+  {
+   "id": "pearl-knotting",
+   "discipline": "finishing",
+   "title": "Stringing and knotting pearls",
+   "level": 2,
+   "time": "1–2 h",
+   "summary": "Stringing pearls or beads on silk with a knot between each one. The knots stop the pearls rubbing each other and mean only one pearl is lost if the strand breaks.",
+   "tools": [
+    "Knotting tweezers or an awl",
+    "Bead board",
+    "Twisted wire needle (or silk with a needle attached)",
+    "Scissors",
+    "Bead tips or French wire (gimp)"
+   ],
+   "materials": [
+    "Silk or nylon thread sized to the pearl hole",
+    "Clasp",
+    "Hypo-cement or clear nail varnish"
+   ],
+   "steps": [
+    {
+     "t": "Lay out the strand",
+     "d": "Arrange the pearls on a bead board, grading them so the largest sit at the centre."
+    },
+    {
+     "t": "Choose the thread",
+     "d": "Pick the thickest thread that passes twice through a pearl's hole. Pre-stretch silk so the strand won't sag later."
+    },
+    {
+     "t": "Attach the clasp",
+     "d": "Thread on French wire and one side of the clasp, then pass back through the first pearls to secure it."
+    },
+    {
+     "t": "Knot between each pearl",
+     "d": "Tie an overhand knot, put the awl in the loop and slide the knot tight against the pearl before pulling the awl out."
+    },
+    {
+     "t": "Finish",
+     "d": "Attach the other clasp end with French wire, knot back through the last pearls, cement the final knots and trim."
+    }
+   ],
+   "specs": [
+    [
+     "Thread",
+     "Silk, fills the hole when doubled"
+    ],
+    [
+     "Knot",
+     "Overhand, tight to each pearl"
+    ],
+    [
+     "Restring",
+     "Every 1–3 years if worn often"
+    ]
+   ],
+   "pitfalls": [
+    "Loose knots let pearls slide and rub.",
+    "Silk that isn't pre-stretched sags and shows gaps.",
+    "Glue on the pearls themselves damages the nacre."
+   ],
+   "tips": [
+    "Wet the silk slightly before knotting for tighter knots.",
+    "For long strands, knot to a set length on the bead board to keep spacing even."
+   ],
+   "safety": [
+    "Pearls are soft (Mohs 2.5–4.5): keep them away from perfume, acids and ultrasonic cleaners."
+   ],
+   "eras": [
+    "renaissance",
+    "edwardian",
+    "art-deco"
+   ],
+   "related": [
+    "clasps-findings"
+   ]
+  }
+ ],
+ "paths": [
+  {
+   "id": "fittings",
+   "name": "Fittings and findings",
+   "glyph": "F",
+   "accent": "#C9D6E3",
+   "blurb": "The joins and fittings every working jeweller makes: rivets, tube, hinges, clasps, sizing and stringing.",
+   "steps": [
+    "cold-connections",
+    "tube-making",
+    "hinge-making",
+    "clasps-findings",
+    "ring-sizing",
+    "pearl-knotting"
+   ]
+  }
+ ]
+}

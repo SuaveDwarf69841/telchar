@@ -33,10 +33,11 @@ class SmokeTest {
         androidx.test.services.storage.TestStorage().openOutputFile("$name.png").use { rule.onRoot().captureToImage().asAndroidBitmap().compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 
+    // section labels are drawn in capitals, so text is matched ignoring case
     /** Waits for some text, and if it never comes, fails with what is on screen instead. */
     private fun sees(text: String, substring: Boolean = false) {
         try {
-            rule.waitUntil(30_000) { rule.onAllNodesWithText(text, substring = substring).fetchSemanticsNodes().isNotEmpty() }
+            rule.waitUntil(30_000) { rule.onAllNodesWithText(text, substring = substring, ignoreCase = true).fetchSemanticsNodes().isNotEmpty() }
         } catch (e: Throwable) {
             val screen = runCatching { rule.onAllNodes(isRoot()).printToString(maxDepth = 40) }.getOrElse { "(couldn't read the screen: $it)" }
             throw AssertionError("Never saw \"$text\". On screen:\n$screen", e)
@@ -45,7 +46,7 @@ class SmokeTest {
 
     private fun tap(text: String) {
         sees(text)
-        rule.onAllNodesWithText(text).onFirst().performClick()
+        rule.onAllNodesWithText(text, ignoreCase = true).onFirst().performClick()
     }
 
     private fun back() { rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() } }
