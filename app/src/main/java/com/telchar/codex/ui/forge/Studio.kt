@@ -1206,6 +1206,18 @@ object Studio {
         return settle(s)
     }
 
+    /** For a ring: how close each stone comes to the finger, in mm (inside surface of the band). Negative means it pokes through. */
+    fun fingerClearance(s: Scene): List<Pair<SObj, Double>> {
+        val us = ringSize(s) ?: return emptyList()
+        val band = s.objs.firstOrNull { (it.kind == "shank" || it.kind == "sweepring" || it.mods.any { m -> m.type == "bend" && m.on }) && !it.hidden } ?: return emptyList()
+        val bb = boundsOf(world(band)); val cx = (bb[0] + bb[3]) / 2; val cy = (bb[1] + bb[4]) / 2; val rIn = Geo3D.ringId(us) / 2
+        return s.objs.filter { it.mat == "gem" && !it.hidden }.map { g ->
+            val t = world(g); var best = Double.MAX_VALUE; var i = 0
+            while (i < t.size) { val d = hypot(t[i] - cx, t[i + 1] - cy); if (d < best) best = d; i += 3 }
+            g to best - rIn
+        }.sortedBy { it.second }
+    }
+
     /** The ring size of the scene's band, if it has one: from a shank, a profile ring or a strip bent to a ring. */
     fun ringSize(s: Scene): Double? {
         s.objs.firstOrNull { it.kind == "shank" || it.kind == "sweepring" }?.let { return it.n("us") }
