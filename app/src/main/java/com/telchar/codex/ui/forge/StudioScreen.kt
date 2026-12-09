@@ -419,7 +419,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                         st.sculptAt = doubleArrayOf(hit.p[0], hit.p[1], hit.p[2], hit.n[0], hit.n[1], hit.n[2])
                                         if (o.kind != "mesh" || o.x != 0.0 || o.y != 0.0 || o.z != 0.0 || o.rx != 0.0 || o.ry != 0.0 || o.rz != 0.0 || o.sx != 1.0 || o.sy != 1.0 || o.sz != 1.0) {
                                             val w = worlds[o.id] ?: Studio.world(o)
-                                            st.edit(SObj(o.id, o.name, "mesh", baked = Baked(w), mat = o.mat, gem = o.gem, layer = o.layer, metal = o.metal), false)
+                                            st.edit(SObj(o.id, o.name, "mesh", Studio.ringTag(o), baked = Baked(w), mat = o.mat, gem = o.gem, layer = o.layer, metal = o.metal), false)
                                         }
                                     }
                                 }
@@ -550,7 +550,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
                         Chip("Add detail ×4", false, enabled = sel != null && tris in 1..60000) {
                             val o = st.scene.selected ?: return@Chip; val w = worlds[o.id] ?: return@Chip
-                            st.edit(SObj(o.id, o.name, "mesh", baked = Baked(Studio.refine(w)), mat = o.mat, gem = o.gem, layer = o.layer, metal = o.metal), false)
+                            st.edit(SObj(o.id, o.name, "mesh", Studio.ringTag(o), baked = Baked(Studio.refine(w)), mat = o.mat, gem = o.gem, layer = o.layer, metal = o.metal), false)
                         }
                         Text("${"%,d".format(tris)} triangles", color = Forge.Muted, style = MaterialTheme.typography.labelSmall, fontFamily = Mono)
                     }
@@ -741,7 +741,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                 val s0 = st.scene
                                 run("Fusing ${parts.size} parts") {
                                     var t = parts[0].second; for (k in 1 until parts.size) t = Csg.union(t, parts[k].second)
-                                    var s1 = s0.replace(SObj(parts[0].first.id, parts[0].first.name, "mesh", baked = Baked(t), mat = "metal", layer = parts[0].first.layer))
+                                    var s1 = s0.replace(SObj(parts[0].first.id, parts[0].first.name, "mesh", Studio.ringTag(parts[0].first), baked = Baked(t), mat = "metal", layer = parts[0].first.layer))
                                     parts.drop(1).forEach { s1 = s1.remove(it.first.id) }
                                     s1.select(parts[0].first.id)
                                 }
@@ -772,7 +772,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                     val s0 = st.scene; val wa = worlds[sel.id] ?: return@Chip; val wb = worlds[o.id] ?: return@Chip; val op = st.boolOp; val keep = st.keepCutter
                                     run("Boolean ${op}") {
                                         val t = when (op) { "union" -> Csg.union(wa, wb); "intersect" -> Csg.intersect(wa, wb); else -> Csg.subtract(wa, wb) }
-                                        val baked = SObj(sel.id, sel.name, "mesh", baked = Baked(t), mat = sel.mat, gem = sel.gem, layer = sel.layer)
+                                        val baked = SObj(sel.id, sel.name, "mesh", Studio.ringTag(sel).ifEmpty { Studio.ringTag(o) }, baked = Baked(t), mat = sel.mat, gem = sel.gem, layer = sel.layer, metal = sel.metal)
                                         val s1 = s0.replace(baked)
                                         if (keep) s1.replace(o.copy(hidden = true)) else s1.remove(o.id).copy(sel = sel.id)
                                     }
@@ -786,7 +786,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                 val s0 = st.scene; var t = worlds[sel.id] ?: return@Chip; val cs = cutters.mapNotNull { c -> worlds[c.id]?.let { c.id to it } }
                                 run("Cutting seats") {
                                     for ((_, c) in cs) t = Csg.subtract(t, c)
-                                    var s1 = s0.replace(SObj(sel.id, sel.name, "mesh", baked = Baked(t), mat = "metal", layer = sel.layer))
+                                    var s1 = s0.replace(SObj(sel.id, sel.name, "mesh", Studio.ringTag(sel), baked = Baked(t), mat = "metal", layer = sel.layer, metal = sel.metal))
                                     cs.forEach { (id, _) -> s1 = s1.replace(s1.objs.first { it.id == id }.copy(hidden = true)) }
                                     s1
                                 }
@@ -805,7 +805,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                 val pick = others.filter { it.mat == sel.mat && !it.hidden }
                                 if (pick.isEmpty()) return@Chip
                                 val t = (listOf(sel) + pick).mapNotNull { worlds[it.id] }.reduce { a, b -> a + b }
-                                var s1 = sc.replace(SObj(sel.id, sel.name, "mesh", baked = Baked(t), mat = sel.mat, gem = sel.gem, layer = sel.layer))
+                                var s1 = sc.replace(SObj(sel.id, sel.name, "mesh", Studio.ringTag(sel), baked = Baked(t), mat = sel.mat, gem = sel.gem, layer = sel.layer, metal = sel.metal))
                                 pick.forEach { s1 = s1.remove(it.id) }
                                 st.change(s1.copy(sel = sel.id))
                             }
@@ -815,7 +815,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                 st.change(sc.add(sp))
                             }
                             Chip("⇩ Drop onto part below", false) { st.edit(Studio.dropOnto(sel, sc, worlds), false) }
-                            Chip("Bake to mesh", false) { worlds[sel.id]?.let { st.change(sc.replace(SObj(sel.id, sel.name, "mesh", baked = Baked(it), mat = sel.mat, gem = sel.gem, layer = sel.layer))) } }
+                            Chip("Bake to mesh", false) { worlds[sel.id]?.let { st.change(sc.replace(SObj(sel.id, sel.name, "mesh", Studio.ringTag(sel), baked = Baked(it), mat = sel.mat, gem = sel.gem, layer = sel.layer, metal = sel.metal))) } }
                         }
                         if (others.isNotEmpty()) {
                             Label("Centre over")
@@ -1123,7 +1123,7 @@ private fun ModifierPanel(o: SObj, st: StudioState) {
         }
         if (o.mods.isNotEmpty()) Chip("Apply all modifiers", false, color = Forge.Ember) {
             val t = Studio.local(o)
-            st.edit(o.copy(kind = "mesh", baked = Baked(t), mods = emptyList(), p = emptyMap()), false)
+            st.edit(o.copy(kind = "mesh", baked = Baked(t), mods = emptyList(), p = Studio.ringTag(o.copy(x = 0.0, y = 0.0, z = 0.0))), false)
         }
     }
 }

@@ -13,7 +13,7 @@ object StudioLessons {
         val metal = s.objs.filter { it.mat == "metal" && !it.hidden }
         if (metal.size < 2) return s
         var t = Studio.world(metal[0]); for (k in 1 until metal.size) t = Csg.union(t, Studio.world(metal[k]))
-        var out = s.replace(SObj(metal[0].id, "Casting", "mesh", baked = Baked(t), mat = "metal"))
+        var out = s.replace(SObj(metal[0].id, "Casting", "mesh", Studio.ringTag(metal.firstOrNull { Studio.ringUs(it) != null } ?: metal[0]), baked = Baked(t), mat = "metal"))
         metal.drop(1).forEach { out = out.remove(it.id) }
         return out.select(metal[0].id)
     }
@@ -23,7 +23,7 @@ object StudioLessons {
         var t = Studio.world(target)
         val cutters = s.objs.filter { it.mat == "cutter" && !it.hidden }
         cutters.forEach { t = Csg.subtract(t, Studio.world(it)) }
-        var out = s.replace(SObj(target.id, target.name, "mesh", baked = Baked(t), mat = "metal"))
+        var out = s.replace(SObj(target.id, target.name, "mesh", Studio.ringTag(target), baked = Baked(t), mat = "metal"))
         cutters.forEach { c -> out = out.replace(c.copy(hidden = true)) }
         return out.select(target.id)
     }

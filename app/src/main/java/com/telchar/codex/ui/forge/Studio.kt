@@ -1208,14 +1208,32 @@ object Studio {
 
     /** For a ring: how close each stone comes to the finger, in mm (inside surface of the band). Negative means it pokes through. */
     fun fingerClearance(s: Scene): List<Pair<SObj, Double>> {
-        val us = ringSize(s) ?: return emptyList()
-        val band = s.objs.firstOrNull { (it.kind == "shank" || it.kind == "sweepring" || it.mods.any { m -> m.type == "bend" && m.on }) && !it.hidden } ?: return emptyList()
-        val bb = boundsOf(world(band)); val cx = (bb[0] + bb[3]) / 2; val cy = (bb[1] + bb[4]) / 2; val rIn = Geo3D.ringId(us) / 2
+        val band = s.objs.firstOrNull { !it.hidden && it.mat == "metal" && ringUs(it) != null } ?: return emptyList()
+        val us = ringUs(band) ?: return emptyList()
+        val bb = if (band.p.containsKey("ringCx")) null else boundsOf(world(band))
+        // a tagged mesh stores its ring centre in its own coordinates (it was baked at the origin), so add its move
+        val cx = band.p["ringCx"]?.let { it + band.x } ?: ((bb!![0] + bb[3]) / 2); val cy = band.p["ringCy"]?.let { it + band.y } ?: ((bb!![1] + bb[4]) / 2); val rIn = Geo3D.ringId(us) / 2
         return s.objs.filter { it.mat == "gem" && !it.hidden }.map { g ->
             val t = world(g); var best = Double.MAX_VALUE; var i = 0
             while (i < t.size) { val d = hypot(t[i] - cx, t[i + 1] - cy); if (d < best) best = d; i += 3 }
             g to best - rIn
         }.sortedBy { it.second }
+    }
+
+    /** The ring size an object was built at: shanks, profile rings, strips bent round, and meshes baked from any of those. */
+    fun ringUs(o: SObj): Double? = when {
+        o.kind == "shank" || o.kind == "sweepring" -> o.n("us")
+        o.mods.any { it.type == "bend" && it.on } -> o.mods.first { it.type == "bend" && it.on }.let { (it.a + it.b) * 2 - 11.63 } / 0.8128
+        else -> o.p["ringUs"]
+    }
+
+    /** Params to carry onto a mesh baked from [o], so ring checks still know its size. */
+    fun ringTag(o: SObj): Map<String, Double> {
+        if (o.p.containsKey("ringUs")) return o.p.filterKeys { it.startsWith("ring") }.toMutableMap().also { m ->
+            // the new mesh is baked in world space at the origin: fold this object's move into the stored centre
+            m["ringCx"] = (m["ringCx"] ?: 0.0) + o.x; m["ringCy"] = (m["ringCy"] ?: 0.0) + o.y }
+        val us = ringUs(o) ?: return emptyMap(); val bb = boundsOf(world(o))
+        return mapOf("ringUs" to us, "ringCx" to (bb[0] + bb[3]) / 2, "ringCy" to (bb[1] + bb[4]) / 2)
     }
 
     /** The ring size of the scene's band, if it has one: from a shank, a profile ring or a strip bent to a ring. */
