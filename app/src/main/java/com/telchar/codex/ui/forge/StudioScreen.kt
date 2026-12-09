@@ -122,6 +122,7 @@ private val MOD_NOTES = mapOf(
     "subdiv" to "Smooths a blocky shape by splitting every face into four and relaxing it. Use before Hammer for a fine texture.",
     "smooth" to "Relaxes the surface without shrinking it much (Taubin smoothing).",
     "hammer" to "Planishing-hammer texture. Needs a fine mesh: subdivide first.",
+    "texture" to "Engine-turned surface: Pattern 0 is flutes, 1 knurl, 2 Florentine cross-hatch, 3 bark. Subdivide first so the pattern has vertices to move.",
     "inflate" to "Pushes every point outward (or inward if negative) along the surface normal.",
     "alongpath" to "Repeats the object along the curve set below, each copy turned to follow it: beads, links or stones on a line.",
     "flow" to "Bends the whole object along the curve, like Rhino's Flow: local X runs along the curve and Z is the sideways offset. Use it for wavy bands and lettering on a curve.",

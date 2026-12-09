@@ -83,7 +83,7 @@ object Studio {
     val CURVE_KINDS = listOf("revolve" to "Revolve", "extrude" to "Extrude", "wire" to "Wire on path", "sweepring" to "Ring from profile", "railsweep" to "Rail sweep", "loft" to "Loft A→B")
     val MODS = listOf(
         "array" to "Linear array", "polar" to "Polar array", "mirror" to "Mirror", "twist" to "Twist", "taper" to "Taper", "bend" to "Bend to ring",
-        "subdiv" to "Subdivide", "smooth" to "Smooth", "hammer" to "Hammer texture", "inflate" to "Inflate", "solidify" to "Shell", "alongpath" to "Array on curve", "flow" to "Flow along curve",
+        "subdiv" to "Subdivide", "smooth" to "Smooth", "hammer" to "Hammer texture", "texture" to "Surface pattern", "inflate" to "Inflate", "solidify" to "Shell", "alongpath" to "Array on curve", "flow" to "Flow along curve",
     )
     val CUTS = listOf("round", "oval", "princess", "cushion", "emerald", "asscher", "radiant", "baguette", "pear", "marquise", "heart", "trillion", "cabochon")
     val PLATES = listOf("circle", "oval", "square", "cushion", "hexagon", "octagon", "pear", "marquise", "heart", "shield")
@@ -179,6 +179,7 @@ object Studio {
         "subdiv" -> listOf(Triple("Levels", 1.0 to 3.0, 1.0))
         "smooth" -> listOf(Triple("Passes", 1.0 to 20.0, 1.0), Triple("Strength", 0.05 to 1.0, 0.05))
         "hammer" -> listOf(Triple("Depth", 0.01 to 0.6, 0.01), Triple("Facet size", 0.3 to 6.0, 0.1))
+        "texture" -> listOf(Triple("Depth", 0.01 to 0.5, 0.01), Triple("Pitch", 0.2 to 4.0, 0.05), Triple("Pattern", 0.0 to 3.0, 1.0))
         "inflate" -> listOf(Triple("Amount", -2.0 to 2.0, 0.02))
         "solidify" -> listOf(Triple("Wall", 0.2 to 4.0, 0.05))
         "alongpath" -> listOf(Triple("Count", 1.0 to 120.0, 1.0), Triple("Lift", -10.0 to 10.0, 0.05))
@@ -196,6 +197,7 @@ object Studio {
         "subdiv" -> Mod(type, 1.0)
         "smooth" -> Mod(type, 4.0, 0.5)
         "hammer" -> Mod(type, 0.12, 1.4)
+        "texture" -> Mod(type, 0.08, 0.8, 0.0)
         "inflate" -> Mod(type, 0.2)
         "solidify" -> Mod(type, 0.8)
         "alongpath" -> Mod(type, 10.0, 0.0)
@@ -667,6 +669,7 @@ object Studio {
             "subdiv" -> { var t = t0; repeat(m.a.toInt().coerceIn(1, 3)) { if (t.size / 9 < 40000) t = Indexed.of(t).loop() }; t }
             "smooth" -> Indexed.of(t0).smooth(m.a.toInt().coerceIn(1, 30), m.b.coerceIn(0.0, 1.0))
             "hammer" -> Indexed.of(t0).hammer(m.a, max(0.2, m.b))
+            "texture" -> Indexed.of(t0).pattern(m.a, max(0.1, m.b), m.c.toInt())
             "inflate" -> Indexed.of(t0).inflate(m.a)
             "solidify" -> Indexed.of(t0).shell(m.a)
             "alongpath" -> if (path.size < 2) t0 else {
@@ -1347,6 +1350,24 @@ class Indexed(val p: DoubleArray, val f: IntArray) {
             val d = cellDist(x, y, z) // 0 at a dimple centre, ~1 at the ridges
             val dent = depth * (1 - (d * d).coerceAtMost(1.0))
             for (k in 0 until 3) out[i * 3 + k] -= n[i * 3 + k] * dent
+        }
+        return soup(out)
+    }
+
+    /** Engine-turned style patterns pushed into the surface: 0 flutes, 1 knurl, 2 Florentine, 3 bark. */
+    fun pattern(depth: Double, pitch: Double, kind: Int): DoubleArray {
+        val n = normals(); val out = p.copyOf(); val k = 2 * PI / pitch
+        for (i in 0 until nv) {
+            val x = p[i * 3]; val y = p[i * 3 + 1]; val z = p[i * 3 + 2]
+            val u = x + z * 0.15 // a whisker of shear so flutes on a bent band stay crisp
+            val v = when (kind.coerceIn(0, 3)) {
+                0 -> 0.5 + 0.5 * cos(u * k)
+                1 -> { val a = abs(sin((u + y) * k / 2)); val b = abs(sin((u - y) * k / 2)); min(a, b) }
+                2 -> 0.5 * (0.5 + 0.5 * cos(u * k * 2.2)) + 0.5 * (0.5 + 0.5 * cos((y + z) * k * 0.7)) * 0.6
+                else -> { val d = cellDist(x / pitch, y / pitch * 4, z / pitch); 0.3 * (0.5 + 0.5 * sin(y * k * 3 + d * 3)) + 0.7 * min(1.0, d) }
+            }
+            val dent = depth * (1 - v.coerceIn(0.0, 1.0))
+            for (c in 0 until 3) out[i * 3 + c] -= n[i * 3 + c] * dent
         }
         return soup(out)
     }
