@@ -818,6 +818,12 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                     s1.copy(sel = sel.id)
                                 }
                             }
+                            val small = sc.objs.filter { it.mat == "gem" && it.kind == "gem" && !it.hidden && it.mods.isEmpty() && it.n("size") <= 3.5 }
+                            if (sel.mat == "metal" && small.size >= 2) Chip("• Raise beads between ${small.size} stones", false, color = Forge.Mithril) {
+                                val beads = Studio.paveBeads(small, st.brushLift)
+                                if (beads.isEmpty()) Toast.makeText(context, "No stones are close enough to share a bead (gap under 0.6 mm)", Toast.LENGTH_SHORT).show()
+                                else { st.change(sc.addAll(beads).copy(sel = sel.id)); Toast.makeText(context, "${beads.size} beads raised. Union them with the metal before casting.", Toast.LENGTH_SHORT).show() }
+                            }
                             Chip("Join (no boolean)", false) {
                                 val pick = others.filter { it.mat == sel.mat && !it.hidden }
                                 if (pick.isEmpty()) return@Chip
@@ -972,6 +978,7 @@ private val COMMAND_MAP = listOf(
     "Ring / Shank builder" to "Add: Ring shank, with profile, US size and top and bottom widths",
     "Head / Prong builder" to "Select a stone: + Prongs, + Bezel, + Gallery, + Halo, + Basket",
     "Pavé / Gems on surface" to "Operations: Pavé field from this view, or Place gems mode",
+    "Prongs / beads on gems" to "Operations: Raise beads between stones",
     "Gems on curve" to "Gem with Array on curve, or the stone brush",
     "Cutter / Seat" to "Select a stone: + Seat cutter, then Cut all",
     "Volume / Weight" to "Readouts: weight in every alloy, two-tone split, stone schedule",

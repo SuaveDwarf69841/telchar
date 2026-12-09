@@ -105,6 +105,13 @@ class StudioGeometryTest {
         assertTrue(Studio.stoneClashes(g.fold(Scene()) { s, o -> s.add(o) }, 0.15).isEmpty())
     }
 
+    @Test fun beadsSitBetweenNeighbouringStones() {
+        val row = Studio.gemsAlongRail(listOf(-6.0 to 0.0, 6.0 to 0.0), "round", 1.5, 0.15, 0)
+        val beads = Studio.paveBeads(row)
+        assertEquals(row.size - 1, beads.size)
+        beads.forEach { b -> assertTrue(row.any { abs(it.x - b.x) < 1.0 }) }
+    }
+
     @Test fun sceneSurvivesJson() {
         val s = Studio.template("trilogy")
         val r = Studio.fromJson(Studio.toJson(s))

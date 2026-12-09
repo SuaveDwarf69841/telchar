@@ -972,6 +972,34 @@ object Studio {
     }
 
     /**
+     * Beads raised between neighbouring stones, the way a setter cuts them up from the metal with a graver and
+     * rounds them with a beading tool. One bead for each pair of stones closer than 0.6 mm at the girdle, sitting
+     * in the gap and lapping over both girdles.
+     */
+    fun paveBeads(gems: List<SObj>, lift: Double = 0.1): List<SObj> {
+        val g = gems.filter { it.mat == "gem" && it.kind == "gem" && it.mods.isEmpty() }
+        val out = ArrayList<SObj>(); val placed = ArrayList<DoubleArray>()
+        for (i in g.indices) for (j in i + 1 until g.size) {
+            val a = g[i]; val b = g[j]
+            val ra = a.n("size") * abs(a.sx) / 2; val rb = b.n("size") * abs(b.sx) / 2
+            val dx = b.x - a.x; val dy = b.y - a.y; val dz = b.z - a.z; val d = sqrt(dx * dx + dy * dy + dz * dz)
+            if (d < 1e-6 || d - ra - rb > 0.6) continue
+            // the gap's middle, weighted toward the smaller stone so the bead sits in the actual gap
+            val f = (ra + (d - ra - rb) / 2) / d
+            val ma = matrix(a); val mb = matrix(b)
+            var ux = ma[3] + mb[3]; var uy = ma[4] + mb[4]; var uz = ma[5] + mb[5]; val ul = sqrt(ux * ux + uy * uy + uz * uz).takeIf { it > 1e-9 } ?: 1.0
+            ux /= ul; uy /= ul; uz /= ul
+            val r = (0.2 * (ra + rb)).coerceIn(0.2, 0.6); val sink = lift + 0.15
+            val p = v(a.x + dx * f - ux * sink, a.y + dy * f - uy * sink, a.z + dz * f - uz * sink)
+            if (placed.any { q -> (q[0] - p[0]).let { it * it } + (q[1] - p[1]).let { it * it } + (q[2] - p[2]).let { it * it } < 0.35 * 0.35 }) continue
+            placed += p
+            val (rx, ry, rz) = alignY(v(ux, uy, uz))
+            out += SObj(0, "Bead ${out.size + 1}", "bead", mapOf("r" to (r * 100).roundToInt() / 100.0), x = p[0], y = p[1], z = p[2], rx = rx, ry = ry, rz = rz, layer = 1)
+        }
+        return out
+    }
+
+    /**
      * Pavé field: shoots rays along dir over a hexagonal grid covering the target's silhouette and sets a stone
      * square to the surface at every hit. Stones closer than the gap to an earlier one are skipped.
      */

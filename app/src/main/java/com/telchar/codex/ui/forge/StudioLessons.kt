@@ -92,6 +92,10 @@ object StudioLessons {
                 LessonStep("Set the stone brush to round, 1.3 mm, with seat cutters on. Select the band, choose Top view, and press 'Pavé field from this view'. Each stone is placed square to the surface with a 0.15 mm gap, the minimum for beads to be raised between stones."),
                 LessonStep("Remove any stones that hang over the edges (select, Delete). Leave at least 0.3 mm of metal from the stone to the band edge."),
                 LessonStep("Cut every seat at once.", "Cut seats", ::cutAll),
+                LessonStep("Raise the beads. A setter cuts a sliver of metal up from each gap with a graver and rounds it over the girdles with a beading tool; in CAD each pair of neighbouring stones gets one shared bead.", "Raise beads") { s ->
+                    s.addAll(Studio.paveBeads(s.objs.filter { it.mat == "gem" && !it.hidden }))
+                },
+                LessonStep("Fuse the beads into the band so the casting is one piece.", "Union metal", ::unionMetal),
                 LessonStep("Use section view on X to look at a seat in cross-section: you should see the girdle ledge and the cone for the pavilion with a through-hole for light and cleaning."),
             ),
         ),
