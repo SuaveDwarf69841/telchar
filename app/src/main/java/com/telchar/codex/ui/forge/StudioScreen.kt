@@ -1100,7 +1100,21 @@ private fun ObjectPanel(o: SObj, st: StudioState) {
         when (o.kind) {
             "gem", "bezel", "gallery", "cutter" -> { Label("Cut"); Choices(Studio.CUTS, o.s.ifEmpty { "round" }) { st.edit(o.copy(s = it), false) } }
             "plate" -> { Label("Shape"); Choices(Studio.PLATES, o.s.ifEmpty { "oval" }) { st.edit(o.copy(s = it), false) } }
-            "shank" -> { Label("Profile"); Choices(Geo3D.PROFILES3.keys.toList(), o.s.ifEmpty { "D-shape" }) { st.edit(o.copy(s = it), false) } }
+            "shank" -> {
+                Label("Profile"); Choices(Geo3D.PROFILES3.keys.toList(), o.s.ifEmpty { "D-shape" }) { st.edit(o.copy(s = it), false) }
+                val context = LocalContext.current
+                // weight target: computed on request so the panel stays light on big scenes
+                var target by remember(o.id) { mutableStateOf(-1.0) }
+                if (target < 0) Chip("⚖ Fit the band to a target weight…", false, color = Forge.Gold) { target = (Studio.metalGrams(st.scene) * 10).roundToInt() / 10.0 }
+                else {
+                    SliderRow("Target weight of the piece", target, 0.5, max(30.0, target * 2), 0.1, "g") { target = it }
+                    Chip("⚖ Fit band thickness to ${f1(target)} g", false, color = Forge.Gold) {
+                        val fit = Studio.fitShankToWeight(st.scene, o, target)
+                        if (fit == null) Toast.makeText(context, "Can't reach that weight with the band between 1 and 4 mm thick", Toast.LENGTH_LONG).show()
+                        else { st.edit(fit, false); Toast.makeText(context, "Band now ${f2(fit.n("tTop"))} mm at the top, ${f2(fit.n("tBot"))} mm at the base", Toast.LENGTH_SHORT).show() }
+                    }
+                }
+            }
             "text" -> TextRowKeyed(o.id + 7_000_000, "Text", o.s) { st.edit(o.copy(s = it)) }
         }
         Studio.params(o.kind).forEach { p ->

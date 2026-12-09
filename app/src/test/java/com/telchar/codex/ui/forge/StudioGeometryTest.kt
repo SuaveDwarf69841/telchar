@@ -112,6 +112,14 @@ class StudioGeometryTest {
         beads.forEach { b -> assertTrue(row.any { abs(it.x - b.x) < 1.0 }) }
     }
 
+    @Test fun shankFitsATargetWeight() {
+        val s = Studio.template("solitaire"); val shank = s.objs.first { it.kind == "shank" }
+        val now = Studio.metalGrams(s)
+        val fit = Studio.fitShankToWeight(s, shank, now + 1.0)!!
+        assertEquals(now + 1.0, Studio.metalGrams(s.replace(fit)), 0.05)
+        assertTrue(fit.n("tTop") > shank.n("tTop"))
+    }
+
     @Test fun sceneSurvivesJson() {
         val s = Studio.template("trilogy")
         val r = Studio.fromJson(Studio.toJson(s))

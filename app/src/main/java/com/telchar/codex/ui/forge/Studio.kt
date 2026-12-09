@@ -735,6 +735,30 @@ object Studio {
         val grams: Double get() = byMetal.entries.sumOf { (k, v) -> v / 1000 * METALS[k].density }
     }
 
+    /** Grams of metal in the scene, each object in its own alloy. */
+    fun metalGrams(scene: Scene, override: SObj? = null): Double = scene.objs.filter { !it.hidden && it.mat == "metal" }.sumOf { o0 ->
+        val o = if (override != null && o0.id == override.id) override else o0
+        abs(Geo3D.volume(world(o))) / 1000 * METALS[if (o.metal in METALS.indices) o.metal else scene.metal].density
+    }
+
+    /**
+     * Scales a shank's thickness (top and bottom together) so the whole piece weighs [grams], the way a maker
+     * thins a band to meet a price. Width is kept so stones still fit. Returns null when it can't be reached
+     * without going under 1.0 mm or over 4 mm.
+     */
+    fun fitShankToWeight(scene: Scene, shank: SObj, grams: Double): SObj? {
+        fun at(k: Double) = shank.with("tTop", shank.n("tTop") * k).with("tBot", shank.n("tBot") * k)
+        val rest = metalGrams(scene.copy(objs = scene.objs.filter { it.id != shank.id }))
+        val dens = METALS[if (shank.metal in METALS.indices) shank.metal else scene.metal].density
+        fun total(k: Double) = rest + abs(Geo3D.volume(world(at(k)))) / 1000 * dens
+        val minK = 1.0 / min(shank.n("tTop"), shank.n("tBot")); val maxK = 4.0 / max(shank.n("tTop"), shank.n("tBot"))
+        var lo = minK; var hi = maxK
+        if (total(lo) > grams || total(hi) < grams) return null
+        repeat(24) { val mid = (lo + hi) / 2; if (total(mid) < grams) lo = mid else hi = mid }
+        val k = (lo + hi) / 2
+        return at(k).let { it.with("tTop", (it.n("tTop") * 100).roundToInt() / 100.0).with("tBot", (it.n("tBot") * 100).roundToInt() / 100.0) }
+    }
+
     fun stats(scene: Scene, worlds: Map<Long, DoubleArray>): Stats {
         var vol = 0.0; var ct = 0.0; var count = 0; var tris = 0; val by = HashMap<Int, Double>()
         val all = ArrayList<DoubleArray>()
