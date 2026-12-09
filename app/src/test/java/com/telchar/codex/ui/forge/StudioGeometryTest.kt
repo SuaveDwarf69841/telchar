@@ -1,0 +1,95 @@
+package com.telchar.codex.ui.forge
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import kotlin.math.PI
+import kotlin.math.abs
+
+/** Checks the Studio's solid modelling against figures a bench jeweller can verify by hand. */
+class StudioGeometryTest {
+    private fun vol(o: SObj) = Geo3D.volume(Studio.world(o))
+
+    @Test fun boxVolumeIsExact() {
+        assertEquals(1000.0, vol(SObj(1, "b", "box", mapOf("w" to 10.0, "h" to 10.0, "d" to 10.0))), 1.0)
+    }
+
+    @Test fun ringSizeSevenHasTheTradeInsideDiameter() {
+        assertEquals(17.32, Geo3D.ringId(7.0), 0.05)
+    }
+
+    @Test fun oneCaratRoundIsAboutSixAndAHalfMillimetres() {
+        assertEquals(1.0, Studio.carats("round", 6.5, 0), 0.08)
+    }
+
+    @Test fun subtractRemovesTheOverlap() {
+        val a = Studio.world(SObj(1, "a", "box", mapOf("w" to 10.0, "h" to 10.0, "d" to 10.0)))
+        val b = Studio.world(SObj(2, "b", "box", mapOf("w" to 10.0, "h" to 10.0, "d" to 10.0), x = 5.0))
+        assertEquals(500.0, Geo3D.volume(Csg.subtract(a, b)), 2.0)
+        assertEquals(1500.0, Geo3D.volume(Csg.union(a, b)), 2.0)
+        assertEquals(500.0, Geo3D.volume(Csg.intersect(a, b)), 2.0)
+    }
+
+    @Test fun arrayedCuttersCutEverySeat() {
+        // 26 overlapping cutters in one object used to corrupt the result
+        var s = Scene(); StudioLessons.ALL.first { it.title.startsWith("Full eternity") }.steps.forEach { st -> st.act?.let { s = it(s) } }
+        val band = s.objs.first { it.mat == "metal" && !it.hidden }
+        val v = vol(band)
+        assertTrue("band lost metal to its seats: $v", v in 120.0..340.0)
+        assertEquals(26, Studio.schedule(s).sumOf { it.count })
+        assertTrue(Studio.stoneClashes(s).isEmpty())
+    }
+
+    @Test fun everyLessonRunsAndLeavesMetal() {
+        StudioLessons.ALL.forEach { l ->
+            var s = Scene(); l.steps.forEach { st -> st.act?.let { s = it(s) } }
+            val metal = s.objs.filter { it.mat == "metal" && !it.hidden }.sumOf { vol(it) }
+            assertTrue("${l.title} has $metal mm3 of metal", metal > 50)
+        }
+    }
+
+    @Test fun templatesHaveNoStoneClashesOrFingerProblems() {
+        Studio.TEMPLATES.forEach { (k, _) ->
+            val s = Studio.template(k)
+            assertTrue("$k clashes", Studio.stoneClashes(s).isEmpty())
+            Studio.fingerClearance(s).forEach { (g, d) -> assertTrue("$k ${g.name} $d mm from the finger", d >= 0.5) }
+        }
+    }
+
+    @Test fun bentStripClosesOnSize() {
+        val s = Studio.template("band"); val o = s.objs.first()
+        assertEquals(7.0, Studio.ringUs(o)!!, 0.1)
+        val blank = (Geo3D.ringId(7.0) + 1.7) * PI
+        assertTrue(abs(blank - o.n("w")) < 0.5)
+    }
+
+    @Test fun flowAndArrayOnCurveFollowThePath() {
+        val path = listOf(-10.0 to 0.0, -5.0 to 4.0, 0.0 to 0.0, 5.0 to -4.0, 10.0 to 0.0)
+        val strip = SObj(1, "s", "strip", mapOf("w" to 20.0, "h" to 1.0, "d" to 3.0, "res" to 0.5), mods = listOf(Mod("flow", 1.0, 0.0)), path = path)
+        val bb = Studio.boundsOf(Studio.world(strip))
+        assertTrue("flowed strip should swing sideways", bb[5] - bb[2] > 6)
+        assertEquals(60.0, vol(strip), 4.0)
+        val beads = SObj(2, "b", "bead", mods = listOf(Mod("alongpath", 12.0, 0.0)), path = path)
+        assertEquals(12 * vol(SObj(3, "b", "bead")), vol(beads), 0.5)
+    }
+
+    @Test fun ringSizeSurvivesBaking() {
+        var s = Scene(); StudioLessons.ALL[0].steps.forEach { st -> st.act?.let { s = it(s) } }
+        val c = Studio.fingerClearance(s)
+        assertTrue(c.isNotEmpty()); assertTrue(c.all { it.second > 0.5 })
+    }
+
+    @Test fun objRoundTripKeepsTheSolid() {
+        val s = Studio.template("solitaire")
+        val w = s.objs.associate { it.id to Studio.world(it) }
+        val back = Studio.parseObj(Studio.toObj(s, w))
+        assertEquals(w.values.sumOf { Geo3D.volume(it) }, Geo3D.volume(back), 0.5)
+    }
+
+    @Test fun sceneSurvivesJson() {
+        val s = Studio.template("trilogy")
+        val r = Studio.fromJson(Studio.toJson(s))
+        assertEquals(s.objs.size, r.objs.size)
+        assertEquals(s.objs.sumOf { vol(it) }, r.objs.sumOf { vol(it) }, 0.01)
+    }
+}
