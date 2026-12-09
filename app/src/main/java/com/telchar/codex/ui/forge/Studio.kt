@@ -936,19 +936,38 @@ object Studio {
     private fun rotateLocalY(o: SObj, g: SObj, deg: Double) = o.copy(ry = o.ry + deg)
 
     /** Gems laid along a sketched rail on the floor plane (pavé line), spaced by size plus gap. */
-    fun gemsAlongRail(rail: List<Pair<Double, Double>>, cut: String, size: Double, gap: Double, gem: Int): List<SObj> {
+    fun gemsAlongRail(rail: List<Pair<Double, Double>>, cut: String, size: Double, gap: Double, gem: Int, endSize: Double = size): List<SObj> {
         if (rail.size < 2) return emptyList()
         val c = spline(rail.map { doubleArrayOf(it.first, it.second) }, false, 12)
         val lens = DoubleArray(c.size); for (i in 1 until c.size) lens[i] = lens[i - 1] + hypot(c[i][0] - c[i - 1][0], c[i][1] - c[i - 1][1])
-        val total = lens.last(); val pitch = size + gap; val count = max(1, floor(total / pitch).toInt())
-        val start = (total - (count - 1) * pitch) / 2
-        val d = Geo3D.gemDims(cut, size)
-        return List(count) { k ->
-            val s = start + k * pitch; var i = 1; while (i < c.size - 1 && lens[i] < s) i++
+        val total = lens.last()
+        // stations: (arc position, stone size). Even rows are spaced by pitch; graduated rows grow out from the centre stone.
+        val stations = ArrayList<Pair<Double, Double>>()
+        if (abs(endSize - size) < 0.01) {
+            val pitch = size + gap; val count = max(1, floor(total / pitch).toInt()); val start = (total - (count - 1) * pitch) / 2
+            for (k in 0 until count) stations += (start + k * pitch) to size
+        } else {
+            val mid = total / 2
+            fun sizeAt(p: Double) = size + (endSize - size) * (abs(p - mid) / mid).coerceIn(0.0, 1.0)
+            stations += mid to size
+            for (dir in listOf(1, -1)) {
+                var cur = mid; var cs = size
+                while (true) {
+                    var ns = sizeAt(cur + dir * (cs / 2 + gap + cs / 2)); ns = sizeAt(cur + dir * (cs / 2 + gap + ns / 2))
+                    val next = cur + dir * (cs / 2 + gap + ns / 2)
+                    if (next - ns / 2 < -1e-6 || next + ns / 2 > total + 1e-6) break
+                    stations += next to ns; cur = next; cs = ns
+                }
+            }
+            stations.sortBy { it.first }
+        }
+        return stations.mapIndexed { k, (s, sz) ->
+            val d = Geo3D.gemDims(cut, sz)
+            var i = 1; while (i < c.size - 1 && lens[i] < s) i++
             val f = ((s - lens[i - 1]) / max(1e-9, lens[i] - lens[i - 1])).coerceIn(0.0, 1.0)
             val x = c[i - 1][0] + (c[i][0] - c[i - 1][0]) * f; val z = c[i - 1][1] + (c[i][1] - c[i - 1][1]) * f
             val ang = atan2(c[i][0] - c[i - 1][0], c[i][1] - c[i - 1][1]) * 180 / PI
-            SObj(0, "Pavé ${k + 1}", "gem", mapOf("size" to size), s = cut, mat = "gem", gem = gem, x = x, y = d.pav + 0.3, z = z, ry = ang)
+            SObj(0, "Pavé ${k + 1}", "gem", mapOf("size" to (sz * 100).roundToInt() / 100.0), s = cut, mat = "gem", gem = gem, x = x, y = d.pav + 0.3, z = z, ry = ang)
         }
     }
 

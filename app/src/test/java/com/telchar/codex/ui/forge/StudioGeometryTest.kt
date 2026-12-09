@@ -95,6 +95,16 @@ class StudioGeometryTest {
         assertTrue(halo.any { it.part == "Scrolls" && it.qty == 6 })
     }
 
+    @Test fun graduatedRowShrinksTowardTheEnds() {
+        val rail = listOf(-15.0 to 0.0, 0.0 to 6.0, 15.0 to 0.0)
+        val g = Studio.gemsAlongRail(rail, "round", 4.0, 0.2, 0, endSize = 2.0)
+        assertTrue(g.size >= 7)
+        val sizes = g.map { it.n("size") }; val mid = sizes.indexOf(sizes.max())
+        assertEquals(4.0, sizes[mid], 0.01)
+        assertTrue(sizes.first() < 3.0 && sizes.last() < 3.0)
+        assertTrue(Studio.stoneClashes(g.fold(Scene()) { s, o -> s.add(o) }, 0.15).isEmpty())
+    }
+
     @Test fun sceneSurvivesJson() {
         val s = Studio.template("trilogy")
         val r = Studio.fromJson(Studio.toJson(s))

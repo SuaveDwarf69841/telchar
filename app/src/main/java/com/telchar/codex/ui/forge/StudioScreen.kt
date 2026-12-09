@@ -167,6 +167,7 @@ class StudioState(context: Context) {
     var brushSize by mutableStateOf(1.5)
     var brushGem by mutableStateOf(0)
     var brushLift by mutableStateOf(0.1)
+    var brushEnd by mutableStateOf(0.0) // graduated rows: end stone size, 0 = even
     var brushCutter by mutableStateOf(true)
     var sketch by mutableStateOf<List<Pair<Double, Double>>>(listOf(0.0 to 0.0, 4.0 to 0.0, 4.5 to 2.0, 3.0 to 4.0, 0.0 to 4.5))
     var sketchKind by mutableStateOf("revolve")
@@ -709,7 +710,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                 st.change(addNew(sc, st.sketchKind, pts = st.sketch).let { s2 -> if (st.sketchKind == "loft") s2.replace(s2.selected!!.copy(rail = st.sketchB)) else s2 })
                             }
                             Chip("◆ Pavé along curve", false, color = Forge.Mithril) {
-                                val gems = Studio.gemsAlongRail(st.sketch, st.brushCut, st.brushSize, 0.15, st.brushGem)
+                                val gems = Studio.gemsAlongRail(st.sketch, st.brushCut, st.brushSize, 0.15, st.brushGem, if (st.brushEnd > 0) st.brushEnd else st.brushSize)
                                 if (gems.isEmpty()) Toast.makeText(context, "Draw a rail with two or more points first", Toast.LENGTH_SHORT).show()
                                 else {
                                     var s = sc.addAll(gems.map { it.copy(layer = 1) })
@@ -732,6 +733,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         Choices(Studio.CUTS, st.brushCut) { st.brushCut = it }
                         SliderRow("Stone size", st.brushSize, 0.7, 12.0, 0.05) { st.brushSize = it }
                         SliderRow("Girdle above surface", st.brushLift, -1.5, 2.0, 0.05) { st.brushLift = it }
+                        SliderRow("Graduate to (ends of a curve row, 0 = even)", st.brushEnd, 0.0, 12.0, 0.05) { st.brushEnd = if (it < 0.5) 0.0 else it }
                         Label("Gem")
                         Choices(GEMS.map { it.name }, GEMS[st.brushGem].name) { n -> st.brushGem = GEMS.indexOfFirst { it.name == n } }
                         Choices(listOf("yes", "no"), if (st.brushCutter) "yes" else "no", labels = listOf("Add seat cutters", "Stones only")) { st.brushCutter = it == "yes" }
