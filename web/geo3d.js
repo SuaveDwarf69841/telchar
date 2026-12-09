@@ -71,6 +71,24 @@ G.rod = function (a, b, r, n = 8, capTop = true) {
   else fan(t, B, b);
   return G.orient(t);
 };
+// swept tube along a polyline with a radius per point; frames are parallel-transported so the tube never twists
+G.tube = function (pts, radii, n = 10) {
+  const t = [], m = pts.length, norm = a => { const l = Math.hypot(...a) || 1; return a.map(x => x / l); };
+  const cr = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+  const tan = pts.map((p, i) => norm(pts[Math.min(m - 1, i + 1)].map((x, k) => x - pts[Math.max(0, i - 1)][k])));
+  let u = norm(cr(tan[0], Math.abs(tan[0][1]) < 0.9 ? [0, 1, 0] : [1, 0, 0]));
+  const rings = [];
+  for (let i = 0; i < m; i++) {
+    const w = tan[i], dp = u[0] * w[0] + u[1] * w[1] + u[2] * w[2];
+    u = norm(u.map((x, k) => x - dp * w[k])); const v = cr(w, u), r = radii[i];
+    rings.push(Array.from({ length: n }, (_, j) => { const th = j / n * TAU, c = Math.cos(th) * r, s = Math.sin(th) * r; return [0, 1, 2].map(k => pts[i][k] + u[k] * c + v[k] * s); }));
+  }
+  for (let i = 0; i < m - 1; i++) band(t, rings[i], rings[i + 1]);
+  fan(t, rings[0], pts[0], true);
+  const e = pts[m - 1], w = tan[m - 1], r = radii[m - 1], tip = [0, 1, 2].map(k => e[k] + w[k] * r * 0.7);
+  fan(t, rings[m - 1], tip);
+  return G.orient(t);
+};
 G.sphere = function (c, r, n = 8) {
   const t = [], rings = [];
   for (let i = 1; i < n; i++) { const ph = i / n * Math.PI, y = Math.cos(ph) * r, rr = Math.sin(ph) * r; rings.push(Array.from({ length: n * 2 }, (_, k) => { const th = k / (n * 2) * TAU; return [c[0] + Math.cos(th) * rr, c[1] + y, c[2] + Math.sin(th) * rr]; })); }
@@ -289,6 +307,53 @@ G.seatFn = function (D, ang, Rf, sink = 0.35) {
   return fn;
 };
 
+// ---------- cathedral shoulders and under-bridge ----------
+// Both are grown from the head that is actually built: every arch starts sunk into the shank shoulder and ends on a prong
+// (or the bezel cup) at the lower gallery height, so a taller or larger head simply makes longer arches.
+G.cathedral = function (D, d, frame, lift, pd, seat, opt = {}) {
+  const P = (f, p) => [f[9] + p[0] * f[0] + p[1] * f[3] + p[2] * f[6], f[10] + p[0] * f[1] + p[1] * f[4] + p[2] * f[7], f[11] + p[0] * f[2] + p[1] * f[5] + p[2] * f[8]];
+  const rin = G.ringId(D.us) / 2, rTopOut = rin + D.tTop, out = { arches: [], bridge: [], ends: {}, startHalf: 0 };
+  const base = G.ccw(G.outline(D.cut === 'cabochon' ? 'oval' : D.cut, D.stoneMm, d.W, 32));
+  const ey = -d.pav * 0.75, bezel = D.head === 'bezel';
+  // where each arch lands on the head, per (side along the band, side across the finger)
+  const endFor = (sx, sz) => {
+    if (bezel) {
+      // land on the outside of the cup wall, a little inside its surface so the two fuse
+      const outer = G.offset(base, (D.bezelWall || 0.5) + 0.05), q = outer.reduce((b, p) => (p[0] * sx + 0.6 * p[1] * sz > b[0] * sx + 0.6 * b[1] * sz ? p : b), outer[0]);
+      const l = Math.hypot(q[0], q[1]) || 1, k = Math.max(0.4, pd * 0.45) * 0.6;
+      return [q[0] - q[0] / l * k, ey, q[1] - q[1] / l * k];
+    }
+    const cs = cornerPoints(base, D.head === 'prong4' || D.head === 'basket4' ? 4 : 6, D.cut).filter(c => c[0] * sx > 1e-6 && c[1] * sz >= -1e-6);
+    const [x, z, nx, nz] = cs.reduce((b, c) => (c[0] * sx * 0.5 + c[1] * sz > b[0] * sx * 0.5 + b[1] * sz ? c : b), cs[0] || [sx * d.W / 2, 0, sx, 0]);
+    const foot = seat ? seat(x * 0.45, z * 0.45, pd) : [x * 0.45, -lift - 0.4, z * 0.45];
+    const mid = [x * 0.9 + nx * pd * 0.55, -d.pav * 0.35, z * 0.9 + nz * pd * 0.55];
+    const t = Math.max(0, Math.min(1, (ey - foot[1]) / ((mid[1] - foot[1]) || 1)));
+    return foot.map((v, k) => v + (mid[k] - v) * t);
+  };
+  const W = D.wTop, r0 = Math.min(0.85, Math.max(0.5, W * 0.18)), r1 = Math.max(0.4, pd * 0.45);
+  const headHalf = Math.max(...base.map(p => Math.abs(p[0]))) + pd;
+  const aS = (headHalf + 2.2 + lift * 0.5) / rTopOut;
+  out.startHalf = aS * rTopOut + r0;
+  for (const sx of [-1, 1]) for (const sz of [-1, 1]) {
+    const eL = endFor(sx, sz); out.ends[`${sx},${sz}`] = eL;
+    if (!opt.cathedral) continue;
+    const E = P(frame, eL), ang = Math.PI / 2 - sx * aS, zS = sz * Math.max(0, W / 2 - r0 * 0.9);
+    const rs = rin + G.surf(D.profile, zS / W) * D.tTop - 0.3, S = [Math.cos(ang) * rs, Math.sin(ang) * rs, zS];
+    // control point: a little above the shoulder, part way in, so the arch springs up steeply under the head
+    const aC = Math.PI / 2 - sx * aS * 0.5, rc = rTopOut + Math.min(lift * 0.35, 1.5), C = [Math.cos(aC) * rc, Math.sin(aC) * rc, (zS + E[2]) / 2];
+    const N = 12, pts = [];
+    for (let i = 0; i <= N; i++) { const t = i / N, a = (1 - t) * (1 - t), b = 2 * t * (1 - t), c = t * t; pts.push([0, 1, 2].map(k => a * S[k] + b * C[k] + c * E[k])); }
+    out.arches.push(G.tube(pts, pts.map((_, i) => r0 + (r1 - r0) * i / N), 10)); (out.endsW = out.endsW || []).push(E);
+  }
+  if (opt.bridge) for (const sz of [-1, 1]) {
+    const a = P(frame, out.ends[`-1,${sz}`]), b = P(frame, out.ends[`1,${sz}`]), rb = Math.max(0.35, pd * 0.4);
+    out.bridge.push(cat([G.rod(a, b, rb, 8, false), G.sphere(a, rb, 4), G.sphere(b, rb, 4)]));
+  }
+  // clearance from the culet down to the bridge rails (they run either side of it, so measure in the head's frame)
+  out.bridgeY = ey;
+  return out;
+};
+
 // ---------- clearance analysis ----------
 // Measures the gaps that decide whether a design can be cast and set: stone to stone, seat floors, culets and the halo gallery.
 // Returns metrics plus a list of problems, each with a position for the 3D marker.
@@ -355,6 +420,13 @@ G.buildRing = function (D) {
     const seat = G.seatFn(D, Math.PI / 2, rTopOut + lift);
     for (const m of G.head(D.head, D.cut, D.stoneMm, baseY, { prongD: D.prongD || undefined, wall: D.bezelWall, seat, seatDepth: seat.depth })) meshes.push({ kind: 'metal', part: 'Head', t: G.transform(m, frame) });
     clear = d.W / 2 + (D.head === 'bezel' ? 0.55 : pd * 0.6);
+    if ((D.cathedral || D.bridge) && style !== 'three') {
+      const c = G.cathedral(D, d, frame, lift, pd, seat, { cathedral: D.cathedral, bridge: D.bridge });
+      for (const m of c.arches) meshes.push({ kind: 'metal', part: 'Cathedral', t: m });
+      for (const m of c.bridge) meshes.push({ kind: 'metal', part: 'Under-bridge', t: m });
+      if (D.cathedral) clear = Math.max(clear, c.startHalf);
+      info.cathedral = { arches: c.arches.length, bridge: c.bridge.length, startHalf: c.startHalf, endsW: c.endsW || [] };
+    }
     if (style === 'halo') {
       const h = G.halo(D.cut, D.stoneMm, D.meleeMm, D.head === 'bezel' ? 0.9 : pd, baseY, seat);
       gems.push({ kind: 'gem', part: 'Halo melee', t: G.transform(h.gems, frame), count: h.count, melee: true });

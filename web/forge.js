@@ -24,7 +24,7 @@ const PIECES = [['ring', 'Ring'], ['signet', 'Signet'], ['bangle', 'Bangle'], ['
 // typical casting shrinkage from resin or wax model to finished metal, per cent
 const SHRINK = [1.5, 1.5, 1.3, 1.3, 1.3, 1.3, 1.4, 1.3, 2.0, 1.8, 1.5, 1.5, 1.0];
 const STYLES = [['solitaire', 'Solitaire'], ['halo', 'Halo'], ['three', 'Three-stone'], ['eternity', 'Eternity']];
-const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, style: 'solitaire', pave: false, paveDeg: 50, meleeMm: 1.3, meleeGem: 0, sideRatio: 0.6, etern: 'half', eternMm: 2.5, piece: 'ring', sigShape: 'oval', sigL: 12, sigW: 10, sigT: 2.5, sigStone: false, bId: 62, bW: 6, bT: 2.2, cuffGap: 0, pShape3: 'oval', pL: 22, pWd: 16, plT: 1.5, eType: 'stud', hoopD: 14, hoopT: 1.6, shrink: 0, auto: true, bezelWall: 0.5, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
+const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, style: 'solitaire', pave: false, paveDeg: 50, meleeMm: 1.3, meleeGem: 0, sideRatio: 0.6, etern: 'half', eternMm: 2.5, piece: 'ring', sigShape: 'oval', sigL: 12, sigW: 10, sigT: 2.5, sigStone: false, bId: 62, bW: 6, bT: 2.2, cuffGap: 0, pShape3: 'oval', pL: 22, pWd: 16, plT: 1.5, eType: 'stud', hoopD: 14, hoopT: 1.6, shrink: 0, auto: true, bezelWall: 0.5, cathedral: false, bridge: false, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
   pShape: 'teardrop', pW: 18, pH: 26, pT: 1.2, bail: 'tube', border: 'twisted', price: 0, stonePrice: 0, labour: 0 };
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('telchar.' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('telchar.' + k, JSON.stringify(v)); } catch {} } };
 let S = Object.assign({}, DEF, store.get('forge', {}));
@@ -274,6 +274,7 @@ function autoFit(S) {
     if (E.tTop < need) A.tTop = E.tTop = need;
     if (S.paveDeg > 60 && E.tBot < need) A.tBot = E.tBot = need;
   }
+  if (piece === 'ring' && S.cathedral && S.style !== 'three' && S.style !== 'eternity' && E.wTop < 2.2) A.wTop = E.wTop = 2.2;
   if (piece === 'ring' && S.style === 'eternity') {
     A.eternMm = E.eternMm = floor05(clamp(Math.min(S.wTop, S.wBot) - 0.6, 1, 5));
     const md = G3().gemDims('round', E.eternMm), need = Math.ceil((2 * md.girdle + 0.05 + md.pav + 0.45) * 10) / 10;
@@ -291,7 +292,7 @@ let hist = [], fut = [], lastJs = null, lastT = 0;
 function build3() { return build3With(autoFit(S)); }
 function build3With(S) {
   const D = { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0,
-    bezelWall: S.bezelWall, style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm };
+    bezelWall: S.bezelWall, style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm, cathedral: S.cathedral, bridge: S.bridge };
   const piece = S.piece || 'ring';
   Object.assign(D, { piece, sigShape: S.sigShape, sigL: S.sigL, sigW: S.sigW, sigT: S.sigT, sigStone: S.sigStone, bId: S.bId, bW: S.bW, bT: S.bT, cuffGap: S.cuffGap,
     pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, plT: S.plT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT });
@@ -366,6 +367,7 @@ function build3With(S) {
   }
   const beads = r.meshes.filter(x => /Beads|Halo|Pavé/.test(x.part)).length;
   if (stones > 1) bom.push(`Setting: ${stones} stones in total${r.info.pave?.count ? `, pavé in ${r.info.pave.rows} row${r.info.pave.rows > 1 ? 's' : ''}` : ''}${r.info.halo ? `, halo of ${r.info.halo.count}` : ''}; beads raised and bright-cut`);
+  if (r.info.cathedral) bom.push(`${r.info.cathedral.arches ? `Cathedral: ${r.info.cathedral.arches} arches rising from the shoulders to the head` : ''}${r.info.cathedral.arches && r.info.cathedral.bridge ? '; ' : ''}${r.info.cathedral.bridge ? `under-bridge: ${r.info.cathedral.bridge} rails joining the prongs` : ''}`);
   bom.push(`Wax / resin model ≈ ${f2(metalVol / 1000)} g · cast ≈ ${f2(metalVol / 1000 * m[1] * 1.4)} g metal with sprue`);
   // fit and clearance: measured from the real stone positions
   const C = isRing ? G3().clearance(D, r.info) : null;
@@ -416,7 +418,7 @@ function sizeRange(R) {
 function last3D() {
   const S = autoFit(window.__forgeS());
   return { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0,
-    bezelWall: S.bezelWall, style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm,
+    bezelWall: S.bezelWall, style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm, cathedral: S.cathedral, bridge: S.bridge,
     piece: S.piece, sigShape: S.sigShape, sigL: S.sigL, sigW: S.sigW, sigT: S.sigT, sigStone: S.sigStone, bId: S.bId, bW: S.bW, bT: S.bT, cuffGap: S.cuffGap,
     pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, plT: S.plT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT };
 }
@@ -436,6 +438,10 @@ function controls3() {
   ${S.style === 'eternity' ? `${sec('Eternity stones')}
   <div class="ctl"><label><span>Coverage</span>${seg('etern', ['half', 'full'], ['Half eternity', 'Full eternity'])}</label>${select('meleeGem', 'Gem', STONES)}${slider('eternMm', 'Stone size', 1.0, 5.0, 0.05)}</div>` : `
   ${sec('Centre stone & head')}${stoneCtl(true)}
+  ${S.style !== 'three' && S.cut3 !== 'none' && S.head !== 'none' ? `${sec('Shoulders & gallery')}<div class="ctl">
+    <label><span>Cathedral shoulders</span>${seg('cathedral', [false, true], ['Off', 'On'])}</label>
+    <label><span>Under-bridge</span>${seg('bridge', [false, true], ['Off', 'On'])}</label>
+    <p class="lab" style="margin:0;text-transform:none">Arches and bridge rails are grown from the head you set: they start inside the shank and end on the prongs or bezel, whatever the stone or height.</p></div>` : ''}
   ${sec('Accent melee')}
   <div class="ctl"><label><span>Pavé shoulders</span>${seg('pave', [false, true], ['Off', 'On'])}</label>
     ${S.pave ? slider('paveDeg', 'Pavé length', 15, 150, 5, '°') : ''}

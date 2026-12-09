@@ -90,7 +90,7 @@ private fun f2(x: Double) = "%.2f".format(x)
 fun Design.ringSpec() = RingSpec(
     us, profile, wTop, wBot, tTop, tBot, cut3, stoneMm, head, setH, prongD,
     style, style != "eternity" && pave, paveDeg, meleeMm, sideRatio, etern, eternMm,
-    piece, sigShape, sigL, sigW, sigT, sigStone, bId, bW, bT, cuffGap, pShape3, pL, pWd, plT, eType, hoopD, hoopT, bezelWall,
+    piece, sigShape, sigL, sigW, sigT, sigStone, bId, bW, bT, cuffGap, pShape3, pL, pWd, plT, eType, hoopD, hoopT, bezelWall, cathedral, bridge,
 )
 
 // ---------- auto-fit engine ----------
@@ -134,6 +134,8 @@ fun Design.autoFit(): Pair<Design, Map<String, Double>> {
         if (e.tTop < need) { a["tTop"] = need; e = e.copy(tTop = need) }
         if (paveDeg > 60 && e.tBot < need) { a["tBot"] = need; e = e.copy(tBot = need) }
     }
+    // cathedral arches need a band at least 2.2 mm wide to root in
+    if (piece == "ring" && cathedral && style != "three" && style != "eternity" && e.wTop < 2.2) { a["wTop"] = 2.2; e = e.copy(wTop = 2.2) }
     if (piece == "ring" && style == "eternity") {
         val m = floor05((min(wTop, wBot) - 0.6).coerceIn(1.0, 5.0)); a["eternMm"] = m; e = e.copy(eternMm = m)
         val need = seatNeed(m)
@@ -224,6 +226,9 @@ fun Design.computeRaw3(): Forge3Result {
     if (stones > 1) bom += "Setting: $stones stones in total" +
         (if (info.paveCount > 0) ", pavé in ${info.paveRows} row${if (info.paveRows > 1) "s" else ""}" else "") +
         (if (info.haloCount > 0) ", halo of ${info.haloCount}" else "") + "; beads raised and bright-cut"
+    if (info.cathArches > 0 || info.bridgeRails > 0) bom += listOfNotNull(
+        if (info.cathArches > 0) "Cathedral: ${info.cathArches} arches rising from the shoulders to the head" else null,
+        if (info.bridgeRails > 0) "under-bridge: ${info.bridgeRails} rails joining the prongs" else null).joinToString("; ")
     bom += "Wax / resin model ≈ ${f2(metalVol / 1000)} g · cast ≈ ${f2(metalVol / 1000 * m.density * 1.4)} g metal with sprue"
     // fit and clearance, measured from the real stone positions
     val clear = if (isRing) Geo3D.clearance(spec, info) else null
@@ -436,6 +441,18 @@ fun LazyListScope.forge3dItems(
                             AutoSlider("Prong Ø (0 = auto)", d, "prongD", d.prongD, 0.0, 1.8, 0.05) { onChange(d.copy(prongD = it)) }
                         }
                         if (d.style == "three") SliderRow("Side stones (× centre)", d.sideRatio, 0.3, 0.9, 0.05, "") { onChange(d.copy(sideRatio = it)) }
+                    }
+                }
+            }
+            if (d.style != "three" && d.cut3 != "none" && d.head != "none") {
+                item { Sec("Shoulders & gallery") }
+                item {
+                    Controls {
+                        Label("Cathedral shoulders")
+                        Choices(listOf("off", "on"), if (d.cathedral) "on" else "off", labels = listOf("Off", "On")) { onChange(d.copy(cathedral = it == "on")) }
+                        Label("Under-bridge")
+                        Choices(listOf("off", "on"), if (d.bridge) "on" else "off", labels = listOf("Off", "On")) { onChange(d.copy(bridge = it == "on")) }
+                        Text("Arches and bridge rails are grown from the head you set: they start inside the shank and end on the prongs or bezel, whatever the stone or height.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
                     }
                 }
             }

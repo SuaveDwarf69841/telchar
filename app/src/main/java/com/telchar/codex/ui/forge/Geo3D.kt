@@ -35,6 +35,8 @@ data class LayoutInfo(
     val pair: Boolean = false,
     val places: List<Place> = emptyList(),
     val gallery: Double? = null,
+    val cathArches: Int = 0,
+    val bridgeRails: Int = 0,
 )
 
 /** One set stone, for clearance checks: centre, tangent axis u, half-axes a (along u) and b (along the finger), prong pad. */
@@ -57,6 +59,7 @@ data class RingSpec(
     val sigStone: Boolean = false, val bId: Double = 62.0, val bW: Double = 6.0, val bT: Double = 2.2, val cuffGap: Double = 0.0,
     val pShape3: String = "oval", val pL: Double = 22.0, val pWd: Double = 16.0, val pT: Double = 1.5,
     val eType: String = "stud", val hoopD: Double = 14.0, val hoopT: Double = 1.6, val bezelWall: Double = 0.5,
+    val cathedral: Boolean = false, val bridge: Boolean = false,
 )
 
 typealias P2 = DoubleArray
@@ -362,6 +365,23 @@ object Geo3D {
 
     private fun translate(t: DoubleArray, x: Double, y: Double, z: Double) = transform(t, doubleArrayOf(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, x, y, z))
 
+    /** Swept tube along a polyline with a radius per point; frames are parallel-transported so it never twists. */
+    fun tube(pts: List<V3>, radii: List<Double>, n: Int = 10): DoubleArray {
+        val t = TriBuf(); val m = pts.size
+        val tan = List(m) { i -> val a = pts[min(m - 1, i + 1)]; val b = pts[max(0, i - 1)]; unit(v(a[0] - b[0], a[1] - b[1], a[2] - b[2])) }
+        var u = unit(cross(tan[0], if (abs(tan[0][1]) < 0.9) v(0.0, 1.0, 0.0) else v(1.0, 0.0, 0.0)))
+        val rings = List(m) { i ->
+            val w = tan[i]; val dp = u[0] * w[0] + u[1] * w[1] + u[2] * w[2]
+            u = unit(v(u[0] - dp * w[0], u[1] - dp * w[1], u[2] - dp * w[2])); val vv = cross(w, u); val r = radii[i]; val c0 = pts[i]
+            List(n) { j -> val th = j.toDouble() / n * TAU; val c = cos(th) * r; val s = sin(th) * r; v(c0[0] + u[0] * c + vv[0] * s, c0[1] + u[1] * c + vv[1] * s, c0[2] + u[2] * c + vv[2] * s) }
+        }
+        for (i in 0 until m - 1) t.band(rings[i], rings[i + 1])
+        t.fan(rings[0], pts[0], true)
+        val e = pts[m - 1]; val w = tan[m - 1]; val r = radii[m - 1]
+        t.fan(rings[m - 1], v(e[0] + w[0] * r * 0.7, e[1] + w[1] * r * 0.7, e[2] + w[2] * r * 0.7))
+        return t.done()
+    }
+
     fun sphere(c: V3, r: Double, n: Int = 4): DoubleArray {
         val t = TriBuf()
         val rings = (1 until n).map { i ->
@@ -478,6 +498,13 @@ object Geo3D {
             out += Mesh("gem", "Centre stone", transform(gem(s.cut, s.stoneMm), frame), gemColor, 1)
             places += Place(pt(frame, v(0.0, 0.0, 0.0)), v(1.0, 0.0, 0.0), d.w / 2, d.l / 2, if (s.head == "bezel") s.bezelWall + 0.05 else pd * 0.5, "Centre stone", culet = pt(frame, v(0.0, -d.girdle - d.pav, 0.0)))
             clear = d.w / 2 + if (s.head == "bezel") 0.55 else pd * 0.6
+            if ((s.cathedral || s.bridge) && s.style != "three") {
+                val c = cathedral(s, d, frame, lift, pd, headSeat)
+                c.arches.forEach { out += Mesh("metal", "Cathedral", it, metalColor) }
+                c.bridge.forEach { out += Mesh("metal", "Under-bridge", it, metalColor) }
+                if (s.cathedral) clear = max(clear, c.startHalf)
+                info = info.copy(cathArches = c.arches.size, bridgeRails = c.bridge.size)
+            }
             if (s.style == "halo") {
                 val h = halo(s.cut, s.stoneMm, s.meleeMm, if (s.head == "bezel") 0.9 else pd, baseY, headSeat)
                 out += Mesh("gem", "Halo melee", transform(h.gems, frame), meleeColor, h.count, melee = true)
@@ -518,6 +545,54 @@ object Geo3D {
             info = info.copy(paveCount = count, paveRows = runs[0].rows, paveFit = runs[0].fit)
         }
         return RingBuild(out, info.copy(seat = seat, places = places))
+    }
+
+    // ---------- cathedral shoulders and under-bridge ----------
+    // Grown from the head that is actually built: each arch starts sunk into the shank shoulder and ends on a prong
+    // (or the bezel cup) at the lower gallery height, so a taller or larger head simply makes longer arches. Mirrors G.cathedral.
+    class Cathedral(val arches: List<DoubleArray>, val bridge: List<DoubleArray>, val startHalf: Double)
+
+    private fun cathedral(s: RingSpec, d: GemDims, frame: DoubleArray, lift: Double, pd: Double, seat: Seat?): Cathedral {
+        fun pt(f: DoubleArray, q: V3) = v(f[9] + q[0] * f[0] + q[1] * f[3] + q[2] * f[6], f[10] + q[0] * f[1] + q[1] * f[4] + q[2] * f[7], f[11] + q[0] * f[2] + q[1] * f[5] + q[2] * f[8])
+        val rin = ringId(s.us) / 2; val rTopOut = rin + s.tTop
+        val base = ccw(outline(if (s.cut == "cabochon") "oval" else s.cut, s.stoneMm, d.w, 32))
+        val ey = -d.pav * 0.75; val r1 = max(0.4, pd * 0.45)
+        fun endFor(sx: Int, sz: Int): V3 {
+            if (s.head == "bezel") {
+                val outer = offset(base, s.bezelWall + 0.05)
+                val q = outer.maxByOrNull { it[0] * sx + 0.6 * it[1] * sz }!!
+                val l = hypot(q[0], q[1]).takeIf { it > 0 } ?: 1.0; val k = r1 * 0.6
+                return v(q[0] - q[0] / l * k, ey, q[1] - q[1] / l * k)
+            }
+            val cs = cornerPoints(base, if (s.head == "prong4" || s.head == "basket4") 4 else 6, s.cut).filter { it[0] * sx > 1e-6 && it[1] * sz >= -1e-6 }
+            val c = cs.maxByOrNull { it[0] * sx * 0.5 + it[1] * sz } ?: doubleArrayOf(sx * d.w / 2, 0.0, sx.toDouble(), 0.0)
+            val x = c[0]; val z = c[1]
+            val foot = seat?.at?.invoke(x * 0.45, z * 0.45, pd) ?: v(x * 0.45, -lift - 0.4, z * 0.45)
+            val mid = v(x * 0.9 + c[2] * pd * 0.55, -d.pav * 0.35, z * 0.9 + c[3] * pd * 0.55)
+            val dy = (mid[1] - foot[1]).takeIf { it != 0.0 } ?: 1.0
+            val t = ((ey - foot[1]) / dy).coerceIn(0.0, 1.0)
+            return v(foot[0] + (mid[0] - foot[0]) * t, foot[1] + (mid[1] - foot[1]) * t, foot[2] + (mid[2] - foot[2]) * t)
+        }
+        val w = s.wTop; val r0 = (w * 0.18).coerceIn(0.5, 0.85)
+        val headHalf = base.maxOf { abs(it[0]) } + pd
+        val aS = (headHalf + 2.2 + lift * 0.5) / rTopOut
+        val arches = mutableListOf<DoubleArray>(); val bridge = mutableListOf<DoubleArray>()
+        val ends = HashMap<Pair<Int, Int>, V3>()
+        for (sx in listOf(-1, 1)) for (sz in listOf(-1, 1)) {
+            val eL = endFor(sx, sz); ends[sx to sz] = eL
+            if (!s.cathedral) continue
+            val e = pt(frame, eL); val ang = PI / 2 - sx * aS; val zS = sz * max(0.0, w / 2 - r0 * 0.9)
+            val rs = rin + surf(s.profile, zS / w) * s.tTop - 0.3; val st = v(cos(ang) * rs, sin(ang) * rs, zS)
+            val aC = PI / 2 - sx * aS * 0.5; val rc = rTopOut + min(lift * 0.35, 1.5); val c = v(cos(aC) * rc, sin(aC) * rc, (zS + e[2]) / 2)
+            val n = 12
+            val pts = List(n + 1) { i -> val t = i.toDouble() / n; val a = (1 - t) * (1 - t); val b = 2 * t * (1 - t); val cc = t * t; v(a * st[0] + b * c[0] + cc * e[0], a * st[1] + b * c[1] + cc * e[1], a * st[2] + b * c[2] + cc * e[2]) }
+            arches += tube(pts, List(n + 1) { i -> r0 + (r1 - r0) * i / n }, 10)
+        }
+        if (s.bridge) for (sz in listOf(-1, 1)) {
+            val a = pt(frame, ends[-1 to sz]!!); val b = pt(frame, ends[1 to sz]!!); val rb = max(0.35, pd * 0.4)
+            bridge += cat(listOf(rod(a, b, rb, 8, false), sphere(a, rb, 4), sphere(b, rb, 4)))
+        }
+        return Cathedral(arches, bridge, aS * rTopOut + r0)
     }
 
     // ---------- clearance analysis ----------
