@@ -1176,6 +1176,28 @@ object Studio {
                 s = s.add(SObj(0, "Granule", "bead", mapOf("r" to 1.0), y = c - 1.0))
                 s = s.add(SObj(0, "Jump ring", "jumpring", mapOf("id" to 3.0, "wire" to 0.8), y = c + 12.6, ry = 90.0))
             }
+            "trilogy" -> {
+                // three-stone ring: the side stones sit on the curve of the band, turned to face out
+                s = s.add(SObj(0, "Shank", "shank", mapOf("wTop" to 2.8, "wBot" to 2.0, "tTop" to 1.9, "tBot" to 1.5), s = "comfort"))
+                val r = Geo3D.ringId(7.0) / 2 + 1.9
+                s = s.add(SObj(0, "Centre stone", "gem", mapOf("size" to 5.5), s = "round", mat = "gem", y = r + 2.9)); val g = s.selected!!
+                s = s.addAll(gemKit(g, "prongs", 4))
+                for (side in listOf(-1, 1)) {
+                    val deg = 25.0 * side; val a = deg * PI / 180; val rr = r + 2.2
+                    s = s.add(SObj(0, if (side < 0) "Left stone" else "Right stone", "gem", mapOf("size" to 4.0), s = "round", mat = "gem", x = rr * sin(a), y = rr * cos(a), rz = -deg))
+                    s = s.addAll(gemKit(s.selected!!, "prongs", 4))
+                }
+                s = s.copy(sel = g.id)
+            }
+            "eternity" -> {
+                // full eternity: one stone and one seat cutter, both copied round the band by a polar array
+                val us = 6.5; val t = 2.0; val size = 2.2
+                s = s.add(SObj(0, "Band", "shank", mapOf("us" to us, "wTop" to 3.0, "wBot" to 3.0, "tTop" to t, "tBot" to t), s = "flat"))
+                val rOut = Geo3D.ringId(us) / 2 + t; val count = floor(2 * PI * rOut / (size + 0.25)).toDouble()
+                s = s.add(SObj(0, "Eternity stones", "gem", mapOf("size" to size), s = "round", mat = "gem", mods = listOf(Mod("polar", count, rOut - 0.35, 360.0, 2)))); val g = s.selected!!
+                s = s.addAll(gemKit(g.copy(mods = emptyList()), "cutter").map { it.copy(mods = g.mods) })
+                s = s.copy(sel = g.id)
+            }
             "pendant" -> {
                 s = s.add(SObj(0, "Heart", "heart", mapOf("size" to 18.0, "t" to 1.6, "dome" to 1.5), rx = -90.0, y = 9.0))
                 s = s.add(SObj(0, "Bail", "jumpring", mapOf("id" to 3.2, "wire" to 0.9), y = 19.0, ry = 90.0))
@@ -1231,7 +1253,7 @@ object Studio {
     /** Moves one object so it sits on the floor, centred at its current X and Z. */
     fun drop(o: SObj): SObj { val b = boundsOf(world(o)); return o.copy(y = o.y - b[1]) }
 
-    val TEMPLATES = listOf("solitaire" to "Solitaire", "halo" to "Halo ring", "band" to "Hammered band", "filigree" to "Filigree medallion", "pendant" to "Heart pendant")
+    val TEMPLATES = listOf("solitaire" to "Solitaire", "halo" to "Halo ring", "band" to "Hammered band", "trilogy" to "Three-stone ring", "eternity" to "Eternity band", "filigree" to "Filigree medallion", "pendant" to "Heart pendant")
 }
 
 /** An indexed mesh (welded vertices) for subdivision, smoothing and texturing. */
