@@ -19,7 +19,6 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import java.io.File
 
 /** Taps through the app on a real Android build and saves a screenshot of each screen. */
 @OptIn(ExperimentalTestApi::class)
@@ -29,8 +28,7 @@ class SmokeTest {
 
     private fun shot(name: String) {
         rule.waitForIdle()
-        val dir = File(rule.activity.getExternalFilesDir(null), "shots").apply { mkdirs() }
-        File(dir, "$name.png").outputStream().use { rule.onRoot().captureToImage().asAndroidBitmap().compress(Bitmap.CompressFormat.PNG, 100, it) }
+        androidx.test.services.storage.TestStorage().openOutputFile("$name.png").use { rule.onRoot().captureToImage().asAndroidBitmap().compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 
     private fun tap(text: String) {
