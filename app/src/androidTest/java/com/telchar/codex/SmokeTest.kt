@@ -1,0 +1,78 @@
+package com.telchar.codex
+
+import android.graphics.Bitmap
+import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.captureToImage
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.hasScrollAction
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import java.io.File
+
+/** Taps through the app on a real Android build and saves a screenshot of each screen. */
+@OptIn(ExperimentalTestApi::class)
+@RunWith(AndroidJUnit4::class)
+class SmokeTest {
+    @get:Rule val rule = createAndroidComposeRule<MainActivity>()
+
+    private fun shot(name: String) {
+        rule.waitForIdle()
+        val dir = File(rule.activity.getExternalFilesDir(null), "shots").apply { mkdirs() }
+        File(dir, "$name.png").outputStream().use { rule.onRoot().captureToImage().asAndroidBitmap().compress(Bitmap.CompressFormat.PNG, 100, it) }
+    }
+
+    private fun tap(text: String) {
+        rule.waitUntil(10_000) { rule.onAllNodesWithText(text).fetchSemanticsNodes().isNotEmpty() }
+        rule.onAllNodesWithText(text).onFirst().performClick()
+    }
+
+    private fun sees(text: String, substring: Boolean = false) =
+        rule.waitUntil(10_000) { rule.onAllNodesWithText(text, substring = substring).fetchSemanticsNodes().isNotEmpty() }
+
+    private fun back() { rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() } }
+
+    @Test fun hallAndWorkshop() {
+        sees("TELCHAR"); shot("01-hall")
+        tap("Bench Trials"); sees("1 / 10"); shot("02-quiz")
+        rule.onAllNodesWithTag("quizOption").onFirst().performClick()
+        rule.waitUntil(5_000) { rule.onAllNodesWithText("Next ›").fetchSemanticsNodes().isNotEmpty() }
+        shot("03-quiz-answered")
+        back()
+        tap("Bench Journal"); sees("Log a piece"); tap("Log a piece")
+        rule.onNodeWithText("What is it?").performTextInput("Test signet")
+        tap("Save"); sees("Test signet"); shot("04-journal")
+        back()
+        tap("Bench Timers"); tap("Pickle after soldering"); sees("Running"); shot("05-timers")
+        back()
+    }
+
+    @Test fun calculators() {
+        tap("Tables"); sees("Bench calculators")
+        tap("Ring size converter"); sees("N½"); shot("06-sizes")
+        back()
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Job quote"))
+        tap("Job quote"); sees("Customer pays"); shot("07-quote")
+    }
+
+    @Test fun techniqueNotes() {
+        tap("Codex"); rule.waitForIdle(); shot("08-codex")
+        tap("Silversmithing")
+        val first = rule.onAllNodesWithText("Annealing", substring = true)
+        rule.waitUntil(10_000) { first.fetchSemanticsNodes().isNotEmpty() }
+        first.onFirst().performClick()
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Log a piece made with this ›"))
+        sees("Your bench notes"); shot("09-technique-notes")
+    }
+}

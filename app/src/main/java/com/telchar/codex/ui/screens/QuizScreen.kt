@@ -28,6 +28,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import com.telchar.codex.data.Question
 import com.telchar.codex.data.Quiz
@@ -118,7 +119,7 @@ fun QuizScreen(nav: Nav) {
                     Text(
                         o, style = MaterialTheme.typography.bodyLarge,
                         color = when (state) { 1 -> Forge.Mithril; 2 -> Forge.Rose; 3 -> Forge.Muted; else -> Forge.Text },
-                        modifier = Modifier.fillMaxWidth().border(1.dp, c, PlateShape)
+                        modifier = Modifier.fillMaxWidth().testTag("quizOption").border(1.dp, c, PlateShape)
                             .background(if (state == 1) Forge.Mithril.copy(alpha = 0.08f) else if (state == 2) Forge.Rose.copy(alpha = 0.08f) else Forge.Panel, PlateShape)
                             .clickable(enabled = picked < 0) { picked = i; if (i == q.answer) score++ }
                             .padding(horizontal = 16.dp, vertical = 14.dp),
