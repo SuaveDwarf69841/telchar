@@ -175,6 +175,7 @@ class StudioState(context: Context) {
     fun edit(o: SObj, coalesce: Boolean = true) = change(scene.replace(o), coalesce)
 
     /** World meshes for every object, recomputing only those that changed. */
+    @Synchronized
     fun worlds(s: Scene): Map<Long, DoubleArray> {
         val out = HashMap<Long, DoubleArray>()
         for (o in s.objs) {
@@ -189,6 +190,7 @@ class StudioState(context: Context) {
     private val ncache = HashMap<Long, Pair<DoubleArray, DoubleArray>>()
 
     /** Smooth-shading normals for a world mesh, cached against the mesh array itself. */
+    @Synchronized
     fun normals(id: Long, w: DoubleArray): DoubleArray? {
         if (w.size / 9 > 60000) return null
         val c = ncache[id]; if (c != null && c.first === w) return c.second
@@ -203,7 +205,14 @@ fun StudioScreen(onMode: (String) -> Unit) {
     val st = remember { StudioState(context.applicationContext) }
     val scope = rememberCoroutineScope()
     val sc = st.scene
-    val worlds = remember(sc.objs) { st.worlds(sc) }
+    // meshes rebuild off the main thread; the last result stays on screen meanwhile
+    val built = remember { mutableStateOf(st.worlds(sc)) }
+    LaunchedEffect(sc.objs) {
+        val objs = sc
+        val r = withContext(Dispatchers.Default) { st.worlds(objs) }
+        built.value = r
+    }
+    val worlds = built.value
     val stats = remember(sc, worlds) { Studio.stats(sc, worlds) }
     val metal = METALS[sc.metal]
     val sel = sc.selected
