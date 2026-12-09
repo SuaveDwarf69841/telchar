@@ -9,6 +9,11 @@ on:
 permissions:
   contents: write
 
+# a newer push to the same branch supersedes an older build, so two runs never race to publish the preview
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
