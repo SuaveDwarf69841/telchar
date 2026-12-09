@@ -48,7 +48,7 @@ data class RingSpec(
     val piece: String = "ring", val sigShape: String = "oval", val sigL: Double = 12.0, val sigW: Double = 10.0, val sigT: Double = 2.5,
     val sigStone: Boolean = false, val bId: Double = 62.0, val bW: Double = 6.0, val bT: Double = 2.2, val cuffGap: Double = 0.0,
     val pShape3: String = "oval", val pL: Double = 22.0, val pWd: Double = 16.0, val pT: Double = 1.5,
-    val eType: String = "stud", val hoopD: Double = 14.0, val hoopT: Double = 1.6,
+    val eType: String = "stud", val hoopD: Double = 14.0, val hoopT: Double = 1.6, val bezelWall: Double = 0.5,
 )
 
 typealias P2 = DoubleArray
@@ -287,11 +287,11 @@ object Geo3D {
         }
     }
 
-    fun head(kind: String, cut: String, len: Double, baseY: Double, prongD: Double, seat: Seat? = null): List<DoubleArray> {
+    fun head(kind: String, cut: String, len: Double, baseY: Double, prongD: Double, seat: Seat? = null, wall: Double = 0.5): List<DoubleArray> {
         val d = gemDims(cut, len); val out = mutableListOf<DoubleArray>()
         val base = ccw(outline(if (cut == "cabochon") "oval" else cut, len, d.w, 32))
         if (kind == "bezel") {
-            val inner = offset(base, 0.05); val outer = offset(base, 0.55)
+            val inner = offset(base, 0.05); val outer = offset(base, 0.05 + wall)
             // seat the cup: drop its base until the edges across the band reach the metal (never through the finger hole)
             var by = baseY
             if (seat != null) { val c = seat.at(0.0, 0.0, 0.0)[1]; val e = seat.at(outer.maxOf { abs(it[0]) }, 0.0, 0.0)[1]; by = min(c, max(e, c - seat.depth)) }
@@ -448,7 +448,7 @@ object Geo3D {
             val frame = radialFrame(PI / 2, rTopOut + lift)
             val pd = if (s.prongD > 0) s.prongD else autoProng(d)
             val headSeat = seatFn(s, PI / 2, rTopOut + lift)
-            head(s.head, s.cut, s.stoneMm, baseY, s.prongD, headSeat).forEach { out += Mesh("metal", "Head", transform(it, frame), metalColor) }
+            head(s.head, s.cut, s.stoneMm, baseY, s.prongD, headSeat, s.bezelWall).forEach { out += Mesh("metal", "Head", transform(it, frame), metalColor) }
             out += Mesh("gem", "Centre stone", transform(gem(s.cut, s.stoneMm), frame), gemColor, 1)
             clear = d.w / 2 + if (s.head == "bezel") 0.55 else pd * 0.6
             if (s.style == "halo") {
@@ -539,7 +539,7 @@ object Geo3D {
             if (s.cut == "none" || s.head == "none") return null
             val d = gemDims(s.cut, s.stoneMm); val lift = stoneLift(s, d)
             val f = mul(frame, doubleArrayOf(1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 0.0, lift, 0.0))
-            head(s.head, s.cut, s.stoneMm, -lift - 0.4, s.prongD).forEach { out += Mesh("metal", "Head", transform(it, f), metalColor) }
+            head(s.head, s.cut, s.stoneMm, -lift - 0.4, s.prongD, null, s.bezelWall).forEach { out += Mesh("metal", "Head", transform(it, f), metalColor) }
             out += Mesh("gem", "Centre stone", transform(gem(s.cut, s.stoneMm), f), gemColor, 1)
             return d
         }

@@ -24,7 +24,7 @@ const PIECES = [['ring', 'Ring'], ['signet', 'Signet'], ['bangle', 'Bangle'], ['
 // typical casting shrinkage from resin or wax model to finished metal, per cent
 const SHRINK = [1.5, 1.5, 1.3, 1.3, 1.3, 1.3, 1.4, 1.3, 2.0, 1.8, 1.5, 1.5, 1.0];
 const STYLES = [['solitaire', 'Solitaire'], ['halo', 'Halo'], ['three', 'Three-stone'], ['eternity', 'Eternity']];
-const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, style: 'solitaire', pave: false, paveDeg: 50, meleeMm: 1.3, meleeGem: 0, sideRatio: 0.6, etern: 'half', eternMm: 2.5, piece: 'ring', sigShape: 'oval', sigL: 12, sigW: 10, sigT: 2.5, sigStone: false, bId: 62, bW: 6, bT: 2.2, cuffGap: 0, pShape3: 'oval', pL: 22, pWd: 16, plT: 1.5, eType: 'stud', hoopD: 14, hoopT: 1.6, shrink: 0, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
+const DEF = { mode: 'ring3d', wTop: 2.4, wBot: 2.0, tTop: 1.7, tBot: 1.5, head: 'prong6', setH: 4.2, prongD: 0, cut3: 'round', wire: false, style: 'solitaire', pave: false, paveDeg: 50, meleeMm: 1.3, meleeGem: 0, sideRatio: 0.6, etern: 'half', eternMm: 2.5, piece: 'ring', sigShape: 'oval', sigL: 12, sigW: 10, sigT: 2.5, sigStone: false, bId: 62, bW: 6, bT: 2.2, cuffGap: 0, pShape3: 'oval', pL: 22, pWd: 16, plT: 1.5, eType: 'stud', hoopD: 14, hoopT: 1.6, shrink: 0, auto: true, bezelWall: 0.5, us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
   pShape: 'teardrop', pW: 18, pH: 26, pT: 1.2, bail: 'tube', border: 'twisted', price: 0, stonePrice: 0, labour: 0 };
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('telchar.' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('telchar.' + k, JSON.stringify(v)); } catch {} } };
 let S = Object.assign({}, DEF, store.get('forge', {}));
@@ -215,7 +215,14 @@ function draw(R) {
 
 // ---------- UI ----------
 const seg = (key, opts, labels) => `<div class="seg">${opts.map((o, i) => `<button data-k="${key}" data-v="${esc(o)}" class="${String(S[key]) === String(o) ? 'on' : ''}">${esc(labels ? labels[i] : o)}</button>`).join('')}</div>`;
-const slider = (key, label, min, max, step, unit = 'mm') => `<label>${''}<span>${label}<b id="v-${key}">${S[key]}${unit ? ' ' + unit : ''}</b></span><input type="range" data-k="${key}" min="${min}" max="${max}" step="${step}" value="${S[key]}"></label>`;
+// AUTO holds the values the auto-fit engine is driving right now; MIN_KEYS are only raised to a minimum, so they stay editable
+let AUTO = {};
+const MIN_KEYS = ['wTop', 'tTop'];
+const slider = (key, label, min, max, step, unit = 'mm') => {
+  const a = AUTO[key], locked = a !== undefined && !MIN_KEYS.includes(key), v = a !== undefined ? a : S[key];
+  const tag = a !== undefined ? `<i style="font-style:normal;color:var(--mith);font-size:10px;letter-spacing:.08em;margin-left:6px">${locked ? 'AUTO' : 'AUTO MIN'}</i>` : '';
+  return `<label><span>${label}${tag}<b id="v-${key}">${v}${unit ? ' ' + unit : ''}</b></span><input type="range" data-k="${key}" min="${min}" max="${max}" step="${step}" value="${v}" ${locked ? 'disabled aria-disabled="true"' : ''}></label>`;
+};
 const select = (key, label, arr) => `<label><span>${label}</span><select data-k="${key}">${arr.map((a, i) => `<option value="${i}" ${+S[key] === i ? 'selected' : ''}>${esc(a[0])}</option>`).join('')}</select></label>`;
 const num = (key, label) => `<label><span>${label}</span><input class="field" style="width:100%;margin:0" type="number" min="0" step="any" inputmode="decimal" data-k="${key}" value="${S[key] || ''}" placeholder="0"></label>`;
 
@@ -232,13 +239,50 @@ function specText(R) {
     ...(R.cost ? [`Quote estimate: ${R.cost.toFixed(2)}`] : [])].join('\n');
 }
 
+
+// ---------- auto-fit engine ----------
+// Derives the sizes a bench jeweller would choose from the stone, the band and the metal.
+// Returns an effective copy of the design; E.__auto lists every value it set.
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x)), r1 = x => Math.round(x * 10) / 10, r2 = x => Math.round(x * 100) / 100, floor05 = x => Math.floor(x * 20 + 1e-9) / 20;
+function autoFit(S) {
+  const E = { ...S }, A = {};
+  E.__auto = A;
+  if (!S.auto || S.mode !== 'ring3d') return E;
+  const piece = S.piece || 'ring', soft = [0, 1, 10, 11].includes(+S.metal);
+  const hasStone = (piece === 'ring' && S.style !== 'eternity') || piece === 'pendant' || (piece === 'earring' && S.eType === 'stud') || (piece === 'signet' && S.sigStone);
+  if (hasStone && S.cut3 !== 'none' && S.head !== 'none') {
+    const gd = G3().gemDims(S.cut3, S.stoneMm);
+    // girdle just high enough for the culet to clear the band (a halo needs room for its gallery)
+    A.setH = E.setH = r1(gd.pav + (piece === 'ring' ? (S.style === 'halo' ? 1.2 : 0.8) : 0.5));
+    // prongs ≈ 13% of the stone's width, thicker in soft metals
+    A.prongD = E.prongD = r2(clamp(gd.W * 0.13 + (soft ? 0.1 : 0), 0.8, 1.6));
+    A.bezelWall = E.bezelWall = r2((gd.W < 5 ? 0.4 : gd.W < 9 ? 0.5 : 0.6) + (soft ? 0.1 : 0));
+    if (piece === 'ring') {
+      const wMin = S.style === 'solitaire' ? 1.8 : 2.2, tMin = S.stoneMm >= 8 || S.style !== 'solitaire' ? 1.8 : 1.6;
+      if (S.wTop < wMin) A.wTop = E.wTop = wMin;
+      if (S.tTop < tMin) A.tTop = E.tTop = tMin;
+      if (S.style === 'halo') A.meleeMm = E.meleeMm = floor05(clamp(gd.W * 0.18, 0.9, 1.8));
+    }
+  }
+  if (piece === 'ring' && S.style !== 'eternity' && S.pave) {
+    // the largest melee that still fits one row with 0.35 mm of metal each side
+    const fit = floor05(clamp(Math.min(E.wTop, E.wBot) - 0.7, 0.9, 1.8));
+    A.meleeMm = E.meleeMm = A.meleeMm !== undefined ? Math.min(A.meleeMm, fit) : fit;
+    if (E.tTop < 1.6) A.tTop = E.tTop = 1.6;
+  }
+  if (piece === 'ring' && S.style === 'eternity') A.eternMm = E.eternMm = floor05(clamp(Math.min(S.wTop, S.wBot) - 0.6, 1, 5));
+  return E;
+}
+
 // ---------- 3D ring (Forge 2.0) ----------
 const G3 = () => window.TelcharGeo, R3 = () => window.TelcharRender;
 let cam3 = null, scene3 = null, last3 = null;
+window.__forgeS = () => S;
 let hist = [], fut = [], lastJs = null, lastT = 0;
-function build3() {
+function build3() { return build3With(autoFit(S)); }
+function build3With(S) {
   const D = { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0,
-    style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm };
+    bezelWall: S.bezelWall, style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm };
   const piece = S.piece || 'ring';
   Object.assign(D, { piece, sigShape: S.sigShape, sigL: S.sigL, sigW: S.sigW, sigT: S.sigT, sigStone: S.sigStone, bId: S.bId, bW: S.bW, bT: S.bT, cuffGap: S.cuffGap,
     pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, plT: S.plT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT });
@@ -325,6 +369,7 @@ function draw3() {
   if (cv.width !== w * dpr) { cv.width = w * dpr; cv.height = h * dpr; }
   const ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   const id = G3().ringId(S.us), fy = last3?.info?.floorY ?? -id / 2 - S.tBot - 0.5;
+  R3().fit(cam3, scene3);
   R3().render(ctx, w, h, scene3, cam3, { wire: S.wire, floorY: fy });
 }
 function fitCam(R) {
@@ -340,8 +385,9 @@ function sizeRange(R) {
   return [];
 }
 function last3D() {
+  const S = autoFit(window.__forgeS());
   return { us: S.us, profile: S.profile, wTop: S.wTop, wBot: S.wBot, tTop: S.tTop, tBot: S.tBot, cut: S.cut3, stoneMm: S.stoneMm, head: S.head, setH: S.setH, prongD: S.prongD || 0,
-    style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm,
+    bezelWall: S.bezelWall, style: S.style, pave: S.style !== 'eternity' && S.pave, paveDeg: S.paveDeg, meleeMm: S.meleeMm, sideRatio: S.sideRatio, etern: S.etern, eternMm: S.eternMm,
     piece: S.piece, sigShape: S.sigShape, sigL: S.sigL, sigW: S.sigW, sigT: S.sigT, sigStone: S.sigStone, bId: S.bId, bW: S.bW, bT: S.bT, cuffGap: S.cuffGap,
     pShape3: S.pShape3, pL: S.pL, pWd: S.pWd, plT: S.plT, eType: S.eType, hoopD: S.hoopD, hoopT: S.hoopT };
 }
@@ -349,6 +395,7 @@ const stoneCtl = (withStyle) => `<div class="ctl"><label><span>Cut</span>${seg('
     ${S.cut3 !== 'none' ? `${select('stone', 'Gem', STONES)}${slider('stoneMm', 'Stone length', 2, 14, 0.1)}
     <label><span>Head</span>${seg('head', HEADS.map(h => h[0]), HEADS.map(h => h[1]))}</label>
     ${S.head !== 'bezel' && S.head !== 'none' ? slider('setH', 'Setting height', 2, 8, 0.1) + slider('prongD', 'Prong Ø (0 = auto)', 0, 1.8, 0.05) : ''}
+    ${S.head === 'bezel' ? slider('bezelWall', 'Bezel wall', 0.3, 1.2, 0.05) : ''}
     ${withStyle && S.style === 'three' ? slider('sideRatio', 'Side stones (× centre)', 0.3, 0.9, 0.05, '') : ''}` : ''}</div>`;
 const sec = t => `<div class="sec" style="--accent:var(--ember)"><div class="eb">${t}</div></div>`;
 function controls3() {
@@ -379,6 +426,7 @@ function controls3() {
 }
 function view3() {
   const R = build3();
+  AUTO = autoFit(S).__auto;
   if (!cam3) fitCam(R);
   const allW = METALS.map(m => [m[0], R.metalVol / 1000 * m[1]]);
   const range = sizeRange(R), sc = 1 + S.shrink / 100, typ = SHRINK[S.metal];
@@ -392,6 +440,7 @@ function view3() {
   return `<div class="hdr" style="--accent:var(--ember)"><span style="width:12px"></span><div class="t"><div class="eb">Jewellery CAD · 3D</div><h2>The Forge</h2></div></div>
   <div class="pad" style="margin-bottom:8px">${seg('mode', ['ring3d', 'ring', 'pendant'], ['◉ 3D CAD', '◯ Ring plan', '◇ Pendant plan'])}</div>
   <div class="pad" style="margin-bottom:8px">${seg('piece', PIECES.map(x => x[0]), PIECES.map(x => x[1]))}</div>
+  <div class="pad" style="margin-bottom:8px">${seg('auto', [true, false], ['⚙ Auto-fit on', 'Manual sizes'])}${S.auto && Object.keys(AUTO).length ? `<p class="lab" style="margin:6px 0 0;text-transform:none">Auto-fit is setting ${Object.keys(AUTO).map(k => ({ setH: 'head height', prongD: 'prongs', bezelWall: 'bezel wall', wTop: 'band width', tTop: 'band thickness', meleeMm: 'melee', eternMm: 'stone size' }[k])).join(', ')}. Switch to manual to set them yourself.</p>` : ''}</div>
   <div class="cad" style="aspect-ratio:1/1;max-height:420px"><canvas id="cv3" style="width:100%;height:100%;display:block;cursor:grab" aria-label="3D model: drag to rotate, pinch or scroll to zoom"></canvas>
     <div style="position:absolute;left:8px;top:8px" class="lab">${R.tris.toLocaleString()} tris · drag to orbit</div>
     <div style="position:absolute;right:8px;top:4px;display:flex;gap:6px" class="seg"><button data-act="undo" aria-label="Undo" ${hist.length ? '' : 'disabled'}>↶</button><button data-act="redo" aria-label="Redo" ${fut.length ? '' : 'disabled'}>↷</button></div>
@@ -430,6 +479,7 @@ function savedList() {
 }
 
 function view() {
+  AUTO = {};
   if (S.mode === 'ring3d') return view3();
   const R = compute();
   const ringCtl = `${slider('us', 'US size', 3, 13, 0.25, '')}${slider('width', 'Band width', 1.5, 12, 0.1)}${slider('thick', 'Thickness', 0.8, 3, 0.1)}

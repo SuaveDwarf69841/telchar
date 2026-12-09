@@ -89,10 +89,52 @@ private fun f2(x: Double) = "%.2f".format(x)
 fun Design.ringSpec() = RingSpec(
     us, profile, wTop, wBot, tTop, tBot, cut3, stoneMm, head, setH, prongD,
     style, style != "eternity" && pave, paveDeg, meleeMm, sideRatio, etern, eternMm,
-    piece, sigShape, sigL, sigW, sigT, sigStone, bId, bW, bT, cuffGap, pShape3, pL, pWd, plT, eType, hoopD, hoopT,
+    piece, sigShape, sigL, sigW, sigT, sigStone, bId, bW, bT, cuffGap, pShape3, pL, pWd, plT, eType, hoopD, hoopT, bezelWall,
 )
 
-fun Design.compute3(): Forge3Result {
+// ---------- auto-fit engine ----------
+// Derives the sizes a bench jeweller would choose from the stone, the band and the metal.
+// Returns the effective design and the values it set.
+private fun floor05(x: Double) = kotlin.math.floor(x * 20 + 1e-9) / 20
+private fun r1(x: Double) = (x * 10).roundToInt() / 10.0
+private fun r2(x: Double) = (x * 100).roundToInt() / 100.0
+
+fun Design.autoFit(): Pair<Design, Map<String, Double>> {
+    if (!auto || mode != "ring3d") return this to emptyMap()
+    val a = linkedMapOf<String, Double>(); var e = this
+    val soft = metal in listOf(0, 1, 10, 11)
+    val hasStone = (piece == "ring" && style != "eternity") || piece == "pendant" || (piece == "earring" && eType == "stud") || (piece == "signet" && sigStone)
+    if (hasStone && cut3 != "none" && head != "none") {
+        val gd = Geo3D.gemDims(cut3, stoneMm)
+        // girdle just high enough for the culet to clear the band (a halo needs room for its gallery)
+        val h = r1(gd.pav + if (piece == "ring") (if (style == "halo") 1.2 else 0.8) else 0.5)
+        // prongs about 13% of the stone's width, thicker in soft metals
+        val pd = r2((gd.w * 0.13 + if (soft) 0.1 else 0.0).coerceIn(0.8, 1.6))
+        val bw = r2((if (gd.w < 5) 0.4 else if (gd.w < 9) 0.5 else 0.6) + if (soft) 0.1 else 0.0)
+        a["setH"] = h; a["prongD"] = pd; a["bezelWall"] = bw
+        e = e.copy(setH = h, prongD = pd, bezelWall = bw)
+        if (piece == "ring") {
+            val wMin = if (style == "solitaire") 1.8 else 2.2; val tMin = if (stoneMm >= 8 || style != "solitaire") 1.8 else 1.6
+            if (wTop < wMin) { a["wTop"] = wMin; e = e.copy(wTop = wMin) }
+            if (tTop < tMin) { a["tTop"] = tMin; e = e.copy(tTop = tMin) }
+            if (style == "halo") { val m = floor05((gd.w * 0.18).coerceIn(0.9, 1.8)); a["meleeMm"] = m; e = e.copy(meleeMm = m) }
+        }
+    }
+    if (piece == "ring" && style != "eternity" && pave) {
+        // the largest melee that still fits one row with 0.35 mm of metal each side
+        val fit = floor05((min(e.wTop, e.wBot) - 0.7).coerceIn(0.9, 1.8))
+        val m = a["meleeMm"]?.let { min(it, fit) } ?: fit
+        a["meleeMm"] = m; e = e.copy(meleeMm = m)
+        if (e.tTop < 1.6) { a["tTop"] = 1.6; e = e.copy(tTop = 1.6) }
+    }
+    if (piece == "ring" && style == "eternity") { val m = floor05((min(wTop, wBot) - 0.6).coerceIn(1.0, 5.0)); a["eternMm"] = m; e = e.copy(eternMm = m) }
+    return e to a
+}
+
+/** Builds the design with auto-fit applied. */
+fun Design.compute3(): Forge3Result = autoFit().first.computeRaw3()
+
+fun Design.computeRaw3(): Forge3Result {
     val m = METALS[metal]; val st = GEMS[stone]; val ml = GEMS[meleeGem]; val spec = ringSpec()
     val build = Geo3D.buildPiece(spec, hexColor(m.color), hexColor(st.color), hexColor(ml.color))
     val scene = build.meshes; val info = build.info
@@ -181,7 +223,7 @@ fun Design.compute3(): Forge3Result {
 /** Weight of this design across a range of sizes, in the chosen metal. */
 fun Design.sizeRange(r: Forge3Result): List<Pair<String, Double>> {
     fun vol(spec: RingSpec): Double { val b = Geo3D.buildPiece(spec, 0, 0, 0); return b.meshes.filter { it.kind == "metal" }.sumOf { abs(Geo3D.volume(it.t)) } - b.info.seat }
-    val spec = ringSpec(); val cur = vol(spec); val base = r.metalVol / r.pair; val dens = r.metal.density
+    val spec = autoFit().first.ringSpec(); val cur = vol(spec); val base = r.metalVol / r.pair; val dens = r.metal.density
     return when (piece) {
         "ring", "signet" -> (4..12).map { u -> "US $u · ${f1(Geo3D.ringId(u.toDouble()))} mm" to (base + vol(spec.copy(us = u.toDouble())) - cur) / 1000 * dens }
         "bangle" -> listOf(54, 57, 60, 63, 66, 69, 72).map { dd -> "$dd mm ID" to (base + vol(spec.copy(bId = dd.toDouble())) - cur) / 1000 * dens }
@@ -209,6 +251,16 @@ fun LazyListScope.forge3dItems(
     item {
         Box(Modifier.padding(horizontal = 16.dp)) {
             Choices(Geo3D.PIECES.map { it.first }, d.piece, labels = Geo3D.PIECES.map { it.second }) { onChange(d.copy(piece = it)) }
+        }
+    }
+    item {
+        val auto = d.autoFit().second
+        Column(Modifier.padding(horizontal = 16.dp, vertical = 4.dp)) {
+            Choices(listOf("on", "off"), if (d.auto) "on" else "off", labels = listOf("⚙ Auto-fit on", "Manual sizes")) { onChange(d.copy(auto = it == "on")) }
+            if (d.auto && auto.isNotEmpty()) Text(
+                "Auto-fit is setting " + auto.keys.joinToString(", ") { AUTO_NAMES[it] ?: it } + ". Switch to manual to set them yourself.",
+                color = Forge.Muted, style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp),
+            )
         }
     }
     item {
@@ -288,9 +340,9 @@ fun LazyListScope.forge3dItems(
                 SliderRow("US size", d.us, 3.0, 13.0, 0.25, "") { onChange(d.copy(us = it)) }
                 Label("Profile")
                 Choices(Geo3D.PROFILES3.keys.toList(), d.profile) { onChange(d.copy(profile = it)) }
-                SliderRow("Width at top", d.wTop, 1.4, 8.0, 0.1) { onChange(d.copy(wTop = it)) }
+                AutoSlider("Width at top", d, "wTop", d.wTop, 1.4, 8.0, 0.1) { onChange(d.copy(wTop = it)) }
                 SliderRow("Width at base", d.wBot, 1.4, 8.0, 0.1) { onChange(d.copy(wBot = it)) }
-                SliderRow("Thickness at top", d.tTop, 1.0, 3.5, 0.1) { onChange(d.copy(tTop = it)) }
+                AutoSlider("Thickness at top", d, "tTop", d.tTop, 1.0, 3.5, 0.1) { onChange(d.copy(tTop = it)) }
                 SliderRow("Thickness at base", d.tBot, 1.0, 3.5, 0.1) { onChange(d.copy(tBot = it)) }
             }
         }
@@ -309,7 +361,7 @@ fun LazyListScope.forge3dItems(
                     Choices(listOf("half", "full"), d.etern, labels = listOf("Half eternity", "Full eternity")) { onChange(d.copy(etern = it)) }
                     Label("Gem")
                     Choices(GEMS.map { it.name }, GEMS[d.meleeGem].name) { n -> onChange(d.copy(meleeGem = GEMS.indexOfFirst { it.name == n })) }
-                    SliderRow("Stone size", d.eternMm, 1.0, 5.0, 0.05) { onChange(d.copy(eternMm = it)) }
+                    AutoSlider("Stone size", d, "eternMm", d.eternMm, 1.0, 5.0, 0.05) { onChange(d.copy(eternMm = it)) }
                 }
             }
         } else {
@@ -324,9 +376,10 @@ fun LazyListScope.forge3dItems(
                         SliderRow("Stone length", d.stoneMm, 2.0, 14.0, 0.1) { onChange(d.copy(stoneMm = it)) }
                         Label("Head")
                         Choices(Geo3D.HEADS.map { it.first }, d.head, labels = Geo3D.HEADS.map { it.second }) { onChange(d.copy(head = it)) }
+                        if (d.head == "bezel") AutoSlider("Bezel wall", d, "bezelWall", d.bezelWall, 0.3, 1.2, 0.05) { onChange(d.copy(bezelWall = it)) }
                         if (d.head != "bezel" && d.head != "none") {
-                            SliderRow("Setting height", d.setH, 2.0, 8.0, 0.1) { onChange(d.copy(setH = it)) }
-                            SliderRow("Prong Ø (0 = auto)", d.prongD, 0.0, 1.8, 0.05) { onChange(d.copy(prongD = it)) }
+                            AutoSlider("Setting height", d, "setH", d.setH, 2.0, 8.0, 0.1) { onChange(d.copy(setH = it)) }
+                            AutoSlider("Prong Ø (0 = auto)", d, "prongD", d.prongD, 0.0, 1.8, 0.05) { onChange(d.copy(prongD = it)) }
                         }
                         if (d.style == "three") SliderRow("Side stones (× centre)", d.sideRatio, 0.3, 0.9, 0.05, "") { onChange(d.copy(sideRatio = it)) }
                     }
@@ -341,7 +394,7 @@ fun LazyListScope.forge3dItems(
                     if (d.pave || d.style == "halo") {
                         Label("Melee gem")
                         Choices(GEMS.map { it.name }, GEMS[d.meleeGem].name) { n -> onChange(d.copy(meleeGem = GEMS.indexOfFirst { it.name == n })) }
-                        SliderRow("Melee size", d.meleeMm, 0.8, 2.5, 0.05) { onChange(d.copy(meleeMm = it)) }
+                        AutoSlider("Melee size", d, "meleeMm", d.meleeMm, 0.8, 2.5, 0.05) { onChange(d.copy(meleeMm = it)) }
                     }
                 }
             }
@@ -356,7 +409,7 @@ fun LazyListScope.forge3dItems(
                     Label("Profile")
                     Choices(Geo3D.PROFILES3.keys.toList(), d.profile) { onChange(d.copy(profile = it)) }
                     SliderRow("Width at base", d.wBot, 1.4, 8.0, 0.1) { onChange(d.copy(wBot = it)) }
-                    SliderRow("Thickness at top", d.tTop, 1.0, 3.5, 0.1) { onChange(d.copy(tTop = it)) }
+                    AutoSlider("Thickness at top", d, "tTop", d.tTop, 1.0, 3.5, 0.1) { onChange(d.copy(tTop = it)) }
                     SliderRow("Thickness at base", d.tBot, 1.0, 3.5, 0.1) { onChange(d.copy(tBot = it)) }
                 }
             }
@@ -480,6 +533,17 @@ fun LazyListScope.forge3dItems(
     }
 }
 
+private val AUTO_NAMES = mapOf("setH" to "head height", "prongD" to "prongs", "bezelWall" to "bezel wall", "wTop" to "band width", "tTop" to "band thickness", "meleeMm" to "melee", "eternMm" to "stone size")
+private val MIN_KEYS = setOf("wTop", "tTop")
+
+/** A slider the auto-fit engine may drive: locked to the auto value, or (for minimum-only keys) raised to it. */
+@Composable
+private fun AutoSlider(label: String, d: Design, key: String, value: Double, min: Double, max: Double, step: Double, unit: String = "mm", onChange: (Double) -> Unit) {
+    val a = d.autoFit().second[key]
+    val locked = a != null && key !in MIN_KEYS
+    SliderRow(if (a == null) label else "$label · ${if (locked) "auto" else "auto min"}", a ?: value, min, max, step, unit, enabled = !locked, onChange = onChange)
+}
+
 @Composable
 private fun MetalChoice(d: Design, onChange: (Design) -> Unit) {
     Label("Metal")
@@ -498,9 +562,10 @@ private fun LazyListScope.stoneItems(d: Design, onChange: (Design) -> Unit) {
                 SliderRow("Stone length", d.stoneMm, 2.0, 14.0, 0.1) { onChange(d.copy(stoneMm = it)) }
                 Label("Head")
                 Choices(Geo3D.HEADS.map { it.first }, d.head, labels = Geo3D.HEADS.map { it.second }) { onChange(d.copy(head = it)) }
+                if (d.head == "bezel") AutoSlider("Bezel wall", d, "bezelWall", d.bezelWall, 0.3, 1.2, 0.05) { onChange(d.copy(bezelWall = it)) }
                 if (d.head != "bezel" && d.head != "none") {
-                    SliderRow("Setting height", d.setH, 2.0, 8.0, 0.1) { onChange(d.copy(setH = it)) }
-                    SliderRow("Prong Ø (0 = auto)", d.prongD, 0.0, 1.8, 0.05) { onChange(d.copy(prongD = it)) }
+                    AutoSlider("Setting height", d, "setH", d.setH, 2.0, 8.0, 0.1) { onChange(d.copy(setH = it)) }
+                    AutoSlider("Prong Ø (0 = auto)", d, "prongD", d.prongD, 0.0, 1.8, 0.05) { onChange(d.copy(prongD = it)) }
                 }
             }
         }

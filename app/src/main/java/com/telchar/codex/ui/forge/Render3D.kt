@@ -21,7 +21,7 @@ import kotlin.math.sqrt
 
 /* Forge 3D renderer: painter's-algorithm software renderer with studio metal shading. Mirrors web/render3d.js. */
 
-data class Cam(val yaw: Double = -0.6, val pitch: Double = 0.35, val dist: Double = 60.0, val tx: Double = 0.0, val ty: Double = 2.0, val tz: Double = 0.0)
+data class Cam(val yaw: Double = -0.6, val pitch: Double = 0.35, val dist: Double = 60.0, val tx: Double = 0.0, val ty: Double = 2.0, val tz: Double = 0.0, val user: Boolean = false)
 
 object Render3D {
     val PRESETS = linkedMapOf("iso" to (-0.6 to 0.35), "front" to (0.0 to 0.0), "side" to (-PI / 2 to 0.0), "top" to (0.0 to PI / 2 - 0.001))
@@ -29,7 +29,14 @@ object Render3D {
     private val L2 = norm(-0.6, 0.2, -0.5)
     private fun norm(x: Double, y: Double, z: Double): DoubleArray { val l = sqrt(x * x + y * y + z * z); return doubleArrayOf(x / l, y / l, z / l) }
 
-    private class Tri(val depth: Float, val idx: Int)
+    /** Centre the camera on the scene's bounding box and back off far enough to see all of it (until the user zooms). */
+    fun fit(cam: Cam, scene: List<Mesh>): Cam {
+        if (cam.user || scene.isEmpty()) return cam
+        val lo = DoubleArray(3) { Double.MAX_VALUE }; val hi = DoubleArray(3) { -Double.MAX_VALUE }
+        for (m in scene) { var i = 0; while (i < m.t.size) { for (k in 0 until 3) { val v = m.t[i + k]; if (v < lo[k]) lo[k] = v; if (v > hi[k]) hi[k] = v }; i += 3 } }
+        val diag = sqrt((hi[0] - lo[0]).pow(2) + (hi[1] - lo[1]).pow(2) + (hi[2] - lo[2]).pow(2))
+        return cam.copy(tx = (lo[0] + hi[0]) / 2, ty = (lo[1] + hi[1]) / 2, tz = (lo[2] + hi[2]) / 2, dist = max(30.0, diag * 1.9))
+    }
 
     /** Renders the scene into the bitmap. Returns the triangle count drawn. */
     fun render(bmp: Bitmap, scene: List<Mesh>, cam: Cam, wire: Boolean, floorY: Double): Int {
@@ -145,7 +152,7 @@ object Render3D {
     }
 }
 
-private class BitmapHolder { var bmp: Bitmap? = null }
+private class BitmapHolder { var bmp: Bitmap? = null; var shown: Cam? = null }
 
 /** Interactive 3D viewport: one finger orbits, two fingers pinch to zoom. */
 @Composable
@@ -155,8 +162,9 @@ fun Viewport3D(scene: List<Mesh>, cam: MutableState<Cam>, wire: Boolean, floorY:
     Canvas(
         modifier.pointerInput(Unit) {
             detectTransformGestures { _, pan, zoom, _ ->
-                val c = cam.value
+                val c = holder.shown ?: cam.value
                 cam.value = c.copy(
+                    user = c.user || zoom != 1f,
                     yaw = c.yaw - pan.x / density * 0.012,
                     pitch = (c.pitch + pan.y / density * 0.012).coerceIn(-1.5, 1.55),
                     dist = (c.dist / zoom).coerceIn(18.0, 320.0),
@@ -168,7 +176,8 @@ fun Viewport3D(scene: List<Mesh>, cam: MutableState<Cam>, wire: Boolean, floorY:
         val scale = min(1f, 900f / max(1f, size.minDimension))
         val bw = max(1, (size.width * scale).toInt()); val bh = max(1, (size.height * scale).toInt())
         val b = holder.bmp?.takeIf { it.width == bw && it.height == bh } ?: Bitmap.createBitmap(bw, bh, Bitmap.Config.ARGB_8888).also { holder.bmp = it }
-        Render3D.render(b, scene, cam.value, wire, floorY)
+        val shown = Render3D.fit(cam.value, scene); holder.shown = shown
+        Render3D.render(b, scene, shown, wire, floorY)
         drawImage(
             b.asImageBitmap(),
             dstSize = androidx.compose.ui.unit.IntSize(size.width.toInt(), size.height.toInt()),

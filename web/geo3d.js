@@ -292,7 +292,7 @@ G.buildRing = function (D) {
     const pd = D.prongD || Math.min(1.4, Math.max(0.7, d.W * 0.13));
     gems.push({ kind: 'gem', part: 'Centre stone', t: G.transform(g.t, frame), count: 1 });
     const seat = G.seatFn(D, Math.PI / 2, rTopOut + lift);
-    for (const m of G.head(D.head, D.cut, D.stoneMm, baseY, { prongD: D.prongD || undefined, seat, seatDepth: seat.depth })) meshes.push({ kind: 'metal', part: 'Head', t: G.transform(m, frame) });
+    for (const m of G.head(D.head, D.cut, D.stoneMm, baseY, { prongD: D.prongD || undefined, wall: D.bezelWall, seat, seatDepth: seat.depth })) meshes.push({ kind: 'metal', part: 'Head', t: G.transform(m, frame) });
     clear = d.W / 2 + (D.head === 'bezel' ? 0.55 : pd * 0.6);
     if (style === 'halo') {
       const h = G.halo(D.cut, D.stoneMm, D.meleeMm, D.head === 'bezel' ? 0.9 : pd, baseY, seat);
@@ -352,7 +352,7 @@ const shape2 = (s, L, W) => s === 'octagon' ? Array.from({ length: 8 }, (_, i) =
 function setStone(D, frame) {
   const g = G.gem(D.cut, D.stoneMm), d = g.dims, lift = D.head === 'bezel' ? d.pav + 0.3 : Math.max(d.pav + 0.4, D.setH);
   const f = G.mul(frame, [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, lift, 0]);
-  const metal = G.head(D.head, D.cut, D.stoneMm, -lift - 0.4, { prongD: D.prongD || undefined }).map(m => G.transform(m, f));
+  const metal = G.head(D.head, D.cut, D.stoneMm, -lift - 0.4, { prongD: D.prongD || undefined, wall: D.bezelWall }).map(m => G.transform(m, f));
   return { metal, gem: G.transform(g.t, f), d, lift };
 }
 // compose two 3x4 transforms: apply b then a

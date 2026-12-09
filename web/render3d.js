@@ -105,12 +105,19 @@ R.attach = function (canvas, cam, redraw) {
     if (!pts.has(e.pointerId)) return;
     const prev = pts.get(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
     if (pts.size === 1) { cam.yaw -= (e.clientX - prev[0]) * 0.01; cam.pitch = Math.max(-1.5, Math.min(1.55, cam.pitch + (e.clientY - prev[1]) * 0.01)); redraw(); }
-    else if (pts.size === 2) { const [p, q] = [...pts.values()], d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (lastDist) { cam.dist = Math.max(18, Math.min(160, cam.dist * lastDist / d)); redraw(); } lastDist = d; }
+    else if (pts.size === 2) { const [p, q] = [...pts.values()], d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (lastDist) { cam.user = true; cam.dist = Math.max(18, Math.min(160, cam.dist * lastDist / d)); redraw(); } lastDist = d; }
   });
   const up = e => { pts.delete(e.pointerId); if (pts.size < 2) lastDist = 0; };
   canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
-  canvas.addEventListener('wheel', e => { e.preventDefault(); cam.dist = Math.max(18, Math.min(160, cam.dist * (e.deltaY > 0 ? 1.1 : 0.9))); redraw(); }, { passive: false });
+  canvas.addEventListener('wheel', e => { e.preventDefault(); cam.user = true; cam.dist = Math.max(18, Math.min(160, cam.dist * (e.deltaY > 0 ? 1.1 : 0.9))); redraw(); }, { passive: false });
 };
 
+// frame a scene: centre on its bounding box and back off far enough to see all of it
+R.bounds = function (scene) {
+  const lo = [Infinity, Infinity, Infinity], hi = [-Infinity, -Infinity, -Infinity];
+  for (const m of scene) for (let i = 0; i < m.t.length; i += 3) for (let k = 0; k < 3; k++) { const v = m.t[i + k]; if (v < lo[k]) lo[k] = v; if (v > hi[k]) hi[k] = v; }
+  return { center: lo.map((v, k) => (v + hi[k]) / 2), diag: Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) };
+};
+R.fit = function (cam, scene) { if (cam.user || !scene.length) return; const b = R.bounds(scene); cam.target = b.center; cam.dist = Math.max(30, b.diag * 1.9); };
 window.TelcharRender = R;
 })();

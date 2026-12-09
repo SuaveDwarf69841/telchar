@@ -93,7 +93,7 @@ fun ForgeScreen() {
     val r3 = remember(d) { if (d.mode == "ring3d") d.compute3() else null }
     val cam = remember { mutableStateOf(Cam()) }
     // frame each piece when it changes
-    LaunchedEffect(d.piece, d.mode) { r3?.info?.target?.let { t -> cam.value = Cam(dist = max(30.0, r3.info.size * 2.5), tx = t[0], ty = t[1], tz = t[2]) } ?: run { cam.value = Cam() } }
+    LaunchedEffect(d.piece, d.mode) { cam.value = Cam() }
     // undo / redo: quick successive changes (a slider drag) coalesce into one step
     val hist = remember { mutableStateListOf<Design>() }
     val fut = remember { mutableStateListOf<Design>() }
@@ -304,16 +304,17 @@ internal fun Choices(options: List<String>, selected: String, labels: List<Strin
 }
 
 @Composable
-internal fun SliderRow(label: String, value: Double, min: Double, max: Double, step: Double, unit: String = "mm", onChange: (Double) -> Unit) {
+internal fun SliderRow(label: String, value: Double, min: Double, max: Double, step: Double, unit: String = "mm", enabled: Boolean = true, onChange: (Double) -> Unit) {
     Column {
         Row(Modifier.fillMaxWidth().padding(top = 6.dp)) {
             Text(label.uppercase(), style = MaterialTheme.typography.labelMedium, color = Forge.Muted, modifier = Modifier.weight(1f))
-            Text("${fmt(value)} $unit".trim(), style = MaterialTheme.typography.labelMedium, color = Forge.Ember)
+            Text("${fmt(value)} $unit".trim(), style = MaterialTheme.typography.labelMedium, color = if (enabled) Forge.Ember else Forge.Mithril)
         }
         Slider(
             value = value.toFloat(),
             onValueChange = { v -> onChange((Math.round(v / step) * step).coerceIn(min, max)) },
             valueRange = min.toFloat()..max.toFloat(),
+            enabled = enabled,
             colors = SliderDefaults.colors(thumbColor = Forge.Ember, activeTrackColor = Forge.Ember, inactiveTrackColor = Forge.Line),
         )
     }
