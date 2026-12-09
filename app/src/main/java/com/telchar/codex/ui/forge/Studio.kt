@@ -72,7 +72,7 @@ object Studio {
         "jumpring" to "Jump ring", "bail" to "Bail", "twist" to "Twisted wire", "scroll" to "Filigree scroll", "rope" to "Rope border",
         "beadwire" to "Beaded wire", "chain" to "Chain", "heart" to "Heart", "star" to "Star", "leaf" to "Leaf", "text" to "Lettering", "cutter" to "Seat cutter",
     )
-    val CURVE_KINDS = listOf("revolve" to "Revolve", "extrude" to "Extrude", "wire" to "Wire on path", "sweepring" to "Ring from profile", "railsweep" to "Rail sweep")
+    val CURVE_KINDS = listOf("revolve" to "Revolve", "extrude" to "Extrude", "wire" to "Wire on path", "sweepring" to "Ring from profile", "railsweep" to "Rail sweep", "loft" to "Loft A→B")
     val MODS = listOf(
         "array" to "Linear array", "polar" to "Polar array", "mirror" to "Mirror", "twist" to "Twist", "taper" to "Taper", "bend" to "Bend to ring",
         "subdiv" to "Subdivide", "smooth" to "Smooth", "hammer" to "Hammer texture", "inflate" to "Inflate", "solidify" to "Shell",
@@ -114,6 +114,7 @@ object Studio {
         "wire" -> mapOf("wire" to 0.6, "closed" to 0.0)
         "sweepring" -> mapOf("us" to 7.0, "seg" to 96.0)
         "railsweep" -> mapOf("r" to 0.8, "flat" to 1.0, "end" to 1.0)
+        "loft" -> mapOf("h" to 6.0, "twist" to 0.0, "bulge" to 0.0)
         else -> emptyMap()
     }
 
@@ -149,6 +150,7 @@ object Studio {
         "extrude" -> listOf(Param("depth", "Depth", 0.1, 40.0, 0.05), Param("bevel", "Bevel", 0.0, 2.0, 0.05))
         "wire" -> listOf(Param("wire", "Wire radius", 0.1, 4.0, 0.05), Param("closed", "Closed loop", 0.0, 1.0, 1.0, ""))
         "sweepring" -> listOf(Param("us", "US size", 2.0, 16.0, 0.25), Param("seg", "Segments", 24.0, 192.0, 8.0, ""))
+        "loft" -> listOf(Param("h", "Height", 0.2, 40.0, 0.1), Param("twist", "Twist", -180.0, 180.0, 1.0, "°"), Param("bulge", "Belly", -0.5, 1.0, 0.01, ""))
         "railsweep" -> listOf(Param("r", "Section half-width", 0.1, 6.0, 0.05), Param("flat", "Section height ratio", 0.2, 2.0, 0.05, ""), Param("end", "End taper", 0.1, 1.0, 0.05, ""))
         else -> emptyList()
     }
@@ -508,6 +510,21 @@ object Studio {
                 val b = Buf(); for (i in 0 until seg) b.band(rings[i], rings[(i + 1) % seg])
                 b.done()
             }
+            "loft" -> if (sketch.size < 3 || o.rail.size < 3) DoubleArray(0) else {
+                // blends closed profile A (floor) into profile B (top), with optional twist and a belly
+                val m = 64; val steps = 16
+                val A = Geo3D.resample(Geo3D.ccw(spline(sketch, true, 6)), m); val B0 = Geo3D.resample(Geo3D.ccw(spline(o.rail.map { doubleArrayOf(it.first, it.second) }, true, 6)), m)
+                // start B at the point nearest A's start so the blend doesn't corkscrew
+                val sh = (0 until m).minByOrNull { k -> val q = B0[k]; (q[0] - A[0][0]) * (q[0] - A[0][0]) + (q[1] - A[0][1]) * (q[1] - A[0][1]) } ?: 0
+                val B = List(m) { B0[(it + sh) % m] }
+                val h = n("h"); val tw = n("twist") * PI / 180; val bel = n("bulge")
+                val rings = List(steps + 1) { i -> val u = i.toDouble() / steps; val a = tw * u; val c = cos(a); val sn = sin(a); val k = 1 + bel * sin(PI * u)
+                    List(m) { j -> val x = (A[j][0] * (1 - u) + B[j][0] * u) * k; val z = (A[j][1] * (1 - u) + B[j][1] * u) * k; v(x * c - z * sn, h * u, x * sn + z * c) } }
+                val b = Buf(); for (i in 0 until steps) b.band(rings[i], rings[i + 1])
+                val ta = earcut(A); for (q in ta.indices step 3) b.tri(rings[0][ta[q]], rings[0][ta[q + 2]], rings[0][ta[q + 1]])
+                val top = rings[steps]; val tb = earcut(List(m) { doubleArrayOf(top[it][0], top[it][2]) }); for (q in tb.indices step 3) b.tri(top[tb[q]], top[tb[q + 1]], top[tb[q + 2]])
+                b.done()
+            }
             "railsweep" -> if (sketch.size < 2) DoubleArray(0) else {
                 // an elliptical section swept along the drawn rail (in XZ), tapering to the ends
                 val rail = spline(sketch, false, 10); val m = rail.size; val r = n("r"); val fl = n("flat"); val endK = n("end")
@@ -771,6 +788,21 @@ object Studio {
             }
             "bezel" -> listOf(child("bezel", "Bezel", 0.0, -d.pav * 0.6, 0.0, mapOf("size" to size * 1.01, "wall" to 0.5, "h" to d.pav * 0.6 + d.girdle + d.crown * 0.45)))
             "gallery" -> listOf(child("gallery", "Gallery", 0.0, -d.girdle - d.pav * 0.25, 0.0, mapOf("size" to size, "wire" to pr * 0.8, "drop" to d.pav * 0.5)))
+            "halo" -> {
+                // melee round the girdle, a frame under them, and cutters for each
+                val m = max(0.8, min(1.6, d.w * 0.2)); val outline = Geo3D.ccw(Geo3D.outline(if (cut == "cabochon") "oval" else cut, d.l, d.w, 96))
+                val path = Geo3D.offset(Geo3D.resample(outline, 96), m / 2 + 0.25)
+                val per = Geo3D.perimeter(path); val k = max(6, kotlin.math.floor(per / (m + 0.18)).toInt())
+                val pts = Geo3D.resample(path, k)
+                val gems = pts.mapIndexed { i, q -> child("gem", "Halo ${i + 1}", q[0], -d.girdle - 0.15, q[1], mapOf("size" to m), mat = "gem").copy(s = "round", gem = g.gem) }
+                val wr = m * 0.42
+                val frame = child("wire", "Halo frame", 0.0, -d.girdle - 0.15 - m * 0.5 - wr, 0.0, mapOf("wire" to wr, "closed" to 1.0)).copy(s = "", pts = Geo3D.resample(path, 24).map { it[0] to it[1] })
+                gems + frame
+            }
+            "basket" -> gemKit(g, "prongs", prongs, prongR) + listOf(
+                child("gallery", "Upper rail", 0.0, -d.girdle - d.pav * 0.2, 0.0, mapOf("size" to size, "wire" to pr * 0.75, "drop" to 0.0)),
+                child("gallery", "Lower rail", 0.0, -d.girdle - d.pav * 0.75, 0.0, mapOf("size" to size * 0.6, "wire" to pr * 0.75, "drop" to 0.0)),
+            )
             "cutter" -> listOf(child("cutter", "Seat cutter", 0.0, 0.0, 0.0, mapOf("size" to size, "hole" to 0.5, "depth" to d.pav + 4.0), mat = "cutter"))
             else -> emptyList()
         }

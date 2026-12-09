@@ -105,6 +105,7 @@ private val NOTES = mapOf(
     "extrude" to "Extrude lifts a closed outline into a plate, like sawing a shape from sheet. Add a bevel for a softened top edge.",
     "wire" to "Wire on path bends round wire along your curve, the same way you would shape wire with pliers to a drawing.",
     "sweepring" to "Ring from profile sweeps the cross-section you draw all round the finger: x is across the finger, y is outward. The flat bottom edge sits on the finger.",
+    "loft" to "Loft blends one closed outline into another up its height: square base to round top, cushion to oval, with twist and a belly. Great for settings, collets and charms.",
     "railsweep" to "Rail sweep runs a tapering oval section along your rail: tendrils, vines and freeform wire work.",
     "plate" to "Plates are the starting point for pendants, signet faces and back plates. 0.8 mm is the usual minimum for a pierced plate.",
     "heart" to "A domed heart is die-struck or dapped at the bench. Here the dome is part of the solid, so its weight is exact.",
@@ -146,6 +147,8 @@ class StudioState(context: Context) {
     var brushCutter by mutableStateOf(true)
     var sketch by mutableStateOf<List<Pair<Double, Double>>>(listOf(0.0 to 0.0, 4.0 to 0.0, 4.5 to 2.0, 3.0 to 4.0, 0.0 to 4.5))
     var sketchKind by mutableStateOf("revolve")
+    var sketchB by mutableStateOf<List<Pair<Double, Double>>>(List(12) { i -> val a = i * PI / 6; 2.5 * kotlin.math.cos(a) to 2.5 * kotlin.math.sin(a) })
+    var editB by mutableStateOf(false)
     var sketchRange by mutableStateOf(10.0)
     var snap by mutableStateOf(0.25)
     var boolOp by mutableStateOf("subtract")
@@ -460,19 +463,25 @@ fun StudioScreen(onMode: (String) -> Unit) {
             item { Sec("Sketch · curves") }
             item {
                 val curveSel = sel?.takeIf { it.kind in CURVE_SET }
-                val pts = curveSel?.pts ?: st.sketch
                 val kind = curveSel?.kind ?: st.sketchKind
+                val onB = kind == "loft" && st.editB
+                val pts = if (onB) (curveSel?.rail ?: st.sketchB) else (curveSel?.pts ?: st.sketch)
+                fun put(n: List<Pair<Double, Double>>, co: Boolean = true) {
+                    if (curveSel != null) st.edit(if (onB) curveSel.copy(rail = n) else curveSel.copy(pts = n), co)
+                    else if (onB) st.sketchB = n else st.sketch = n
+                }
                 Controls {
                     Text(
                         if (curveSel != null) "Editing the curve of “${curveSel.name}”. Changes show live." else "Tap to add points, drag to move them, tap near the line to insert. Then make a solid from it.",
                         color = Forge.Muted, style = MaterialTheme.typography.bodySmall,
                     )
                     if (curveSel == null) Choices(Studio.CURVE_KINDS.map { it.first }, st.sketchKind, labels = Studio.CURVE_KINDS.map { it.second }) { st.sketchKind = it }
+                    if (kind == "loft") Choices(listOf("a", "b"), if (st.editB) "b" else "a", labels = listOf("Profile A · base", "Profile B · top")) { st.editB = it == "b" }
                     Box(Modifier.fillMaxWidth().aspectRatio(1f).border(1.dp, Forge.Line).background(Forge.Deep)) {
                         SketchPad(
-                            pts, st.sketchRange, st.snap, closed = kind in listOf("extrude", "sweepring") || (kind == "wire" && (curveSel?.n("closed") ?: 0.0) > 0.5),
+                            pts, st.sketchRange, st.snap, closed = kind in listOf("extrude", "sweepring", "loft") || (kind == "wire" && (curveSel?.n("closed") ?: 0.0) > 0.5),
                             axis = kind == "revolve",
-                            onChange = { n -> if (curveSel != null) st.edit(curveSel.copy(pts = n)) else st.sketch = n },
+                            onChange = { n -> put(n) },
                             modifier = Modifier.fillMaxWidth().aspectRatio(1f),
                         )
                         Text("±${fmt(st.sketchRange)} mm · snap ${if (st.snap > 0) fmt(st.snap) + " mm" else "off"}", style = MaterialTheme.typography.labelSmall, fontFamily = Mono, color = Forge.Muted, modifier = Modifier.padding(8.dp))
@@ -482,16 +491,16 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         listOf(0.0, 0.1, 0.25, 0.5, 1.0).forEach { s -> Chip(if (s == 0.0) "free" else "${fmt(s)}", st.snap == s, small = true) { st.snap = s } }
                     }
                     FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                        fun set(n: List<Pair<Double, Double>>) { if (curveSel != null) st.edit(curveSel.copy(pts = n), false) else st.sketch = n }
+                        fun set(n: List<Pair<Double, Double>>) = put(n, false)
                         Chip("Undo point", false) { if (pts.isNotEmpty()) set(pts.dropLast(1)) }
                         Chip("Clear", false) { set(emptyList()) }
                         Chip("Mirror ⇆", false) { set(pts + pts.reversed().map { -it.first to it.second }.filter { abs(it.first) > 1e-6 }) }
                         Chip("Flip ⇅", false) { set(pts.map { it.first to -it.second }) }
                         Chip("Smooth", false) { set(Studio.spline(pts.map { doubleArrayOf(it.first, it.second) }, false, 2).map { it[0] to it[1] }) }
-                        Chip("Presets", false, color = Forge.Mithril) { set(SKETCH_PRESETS[kind] ?: pts) }
+                        Chip("Presets", false, color = Forge.Mithril) { set((if (onB) SKETCH_PRESETS["loftB"] else SKETCH_PRESETS[kind]) ?: pts) }
                         if (curveSel == null) {
                             Chip("✦ Make ${Studio.label(st.sketchKind)}", false, color = Forge.Ember) {
-                                st.change(addNew(sc, st.sketchKind, pts = st.sketch))
+                                st.change(addNew(sc, st.sketchKind, pts = st.sketch).let { s2 -> if (st.sketchKind == "loft") s2.replace(s2.selected!!.copy(rail = st.sketchB)) else s2 })
                             }
                             Chip("◆ Pavé along curve", false, color = Forge.Mithril) {
                                 val gems = Studio.gemsAlongRail(st.sketch, st.brushCut, st.brushSize, 0.15, st.brushGem)
@@ -502,7 +511,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                     st.change(s)
                                 }
                             }
-                        } else Chip("Copy to new sketch", false) { st.sketch = curveSel.pts; st.sketchKind = curveSel.kind }
+                        } else Chip("Copy to new sketch", false) { st.sketch = curveSel.pts; if (curveSel.kind == "loft") st.sketchB = curveSel.rail; st.sketchKind = curveSel.kind }
                     }
                 }
             }
@@ -606,6 +615,8 @@ fun StudioScreen(onMode: (String) -> Unit) {
                             FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                                 listOf(3, 4, 6, 8).forEach { k -> Chip("+ $k prongs", false) { st.change(sc.addAll(Studio.gemKit(sel, "prongs", k)).copy(sel = sel.id)) } }
                                 Chip("+ Bezel", false) { st.change(sc.addAll(Studio.gemKit(sel, "bezel")).copy(sel = sel.id)) }
+                                Chip("+ Halo", false, color = Forge.Mithril) { st.change(sc.addAll(Studio.gemKit(sel, "halo")).copy(sel = sel.id)) }
+                                Chip("+ Basket", false) { st.change(sc.addAll(Studio.gemKit(sel, "basket", 4)).copy(sel = sel.id)) }
                                 Chip("+ Gallery", false) { st.change(sc.addAll(Studio.gemKit(sel, "gallery")).copy(sel = sel.id)) }
                                 Chip("+ Seat cutter", false, color = Forge.Rose) { st.change(sc.addAll(Studio.gemKit(sel, "cutter")).copy(sel = sel.id)) }
                             }
@@ -681,13 +692,15 @@ fun StudioScreen(onMode: (String) -> Unit) {
 }
 
 private val AXIS_COLORS = listOf(Color(0xFFFF5A5A), Color(0xFF6BE36B), Color(0xFF5AA0FF))
-private val CURVE_SET = setOf("revolve", "extrude", "wire", "sweepring", "railsweep")
+private val CURVE_SET = setOf("revolve", "extrude", "wire", "sweepring", "railsweep", "loft")
 
 private val SKETCH_PRESETS = mapOf(
     "revolve" to listOf(0.0 to 0.0, 3.5 to 0.0, 4.0 to 0.6, 3.6 to 2.4, 2.6 to 3.4, 0.0 to 3.8),
     "extrude" to listOf(0.0 to 6.0, 3.0 to 3.0, 6.0 to 0.0, 3.0 to -3.0, 0.0 to -6.0, -3.0 to -3.0, -6.0 to 0.0, -3.0 to 3.0),
     "wire" to listOf(-8.0 to 0.0, -4.0 to 4.0, 0.0 to 0.0, 4.0 to -4.0, 8.0 to 0.0),
     "sweepring" to listOf(-2.0 to 0.0, 2.0 to 0.0, 2.2 to 0.8, 1.2 to 1.9, 0.0 to 2.2, -1.2 to 1.9, -2.2 to 0.8),
+    "loft" to listOf(-3.0 to -3.0, 3.0 to -3.0, 3.0 to 3.0, -3.0 to 3.0),
+    "loftB" to List(12) { i -> val a = i * PI / 6; 2.5 * kotlin.math.cos(a) to 2.5 * kotlin.math.sin(a) },
     "railsweep" to listOf(-8.0 to -2.0, -4.0 to 3.0, 1.0 to 1.0, 4.0 to 5.0, 7.0 to 2.0),
 )
 
