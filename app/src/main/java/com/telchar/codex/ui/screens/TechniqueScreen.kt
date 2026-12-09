@@ -20,6 +20,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Verified
 import androidx.compose.material.icons.outlined.BookmarkBorder
+import androidx.compose.material.icons.outlined.Share
 import androidx.compose.material.icons.outlined.Verified
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -71,6 +72,16 @@ fun TechniqueScreen(nav: Nav, id: String) {
         LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
             item {
                 Header(t.title, d?.name ?: "Technique", accent = color, onBack = { nav.back() }) {
+                    val shareCtx = androidx.compose.ui.platform.LocalContext.current
+                    IconButton(onClick = {
+                        val text = buildString {
+                            appendLine(t.title); appendLine(t.summary); appendLine()
+                            if (t.specs.isNotEmpty()) { t.specs.forEach { appendLine("${it.key}: ${it.value}") }; appendLine() }
+                            t.steps.forEachIndexed { i, st -> appendLine("${i + 1}. ${st.title}: ${st.detail}") }
+                            appendLine(); append("From Telchar, the Smith's Codex")
+                        }
+                        shareCtx.startActivity(android.content.Intent.createChooser(android.content.Intent(android.content.Intent.ACTION_SEND).setType("text/plain").putExtra(android.content.Intent.EXTRA_SUBJECT, t.title).putExtra(android.content.Intent.EXTRA_TEXT, text), "Share ${t.title}"))
+                    }) { Icon(androidx.compose.material.icons.Icons.Outlined.Share, "Share", tint = Forge.Muted) }
                     IconButton(onClick = { progress.toggleMarked(t.id) }) {
                         Icon(
                             if (t.id in marked) Icons.Filled.Bookmark else Icons.Outlined.BookmarkBorder,
