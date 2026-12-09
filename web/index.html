@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telchar · The Smith's Codex</title>
+<meta name="claude:search" content="Telchar is a browser preview of an Android app for learning jewellery making: silversmithing, goldsmithing, stone setting, filigree, enamelling, engraving, casting and finishing. Browse step-by-step bench procedures with temperatures and tools, a history timeline of jewellery styles, reference tables, and a parametric ring and pendant designer. Dark futuristic forge styling inside a phone frame.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stage">
+  <aside class="brand">
+    <svg class="mark" viewBox="0 0 108 108" aria-hidden="true">
+      <path d="M54,22 L81.7,38 L81.7,70 L54,86 L26.3,70 L26.3,38 Z" fill="none" stroke="#5FE3D6" stroke-width="2.2"/>
+      <path d="M33,46 L70,46 C74,46 77,48 80,51 L72,51 C69,51 67,53 66,55 L62,58 L62,63 L67,63 L69,68 L39,68 L41,63 L46,63 L46,58 C40,57 36,53 33,46 Z" fill="#D9E2EA"/>
+      <path d="M54,30 L59,36 L54,42 L49,36 Z" fill="#FF9A3D"/>
+    </svg>
+    <h1>Telchar</h1>
+    <p class="lede">The Smith's Codex. A learning tool for every technique of metal and stone, from Bronze Age gold to modern CAD.</p>
+    <p class="note">This is a browser preview of the Android app, built from the same content files. Your progress here is saved in this browser only.</p>
+    <div id="buildinfo" class="buildinfo"></div>
+  </aside>
+  <main class="phone" id="phone">
+    <div class="screen" id="screen"><p class="loading">Lighting the forge…</p></div>
+    <nav class="tabs" id="tabs">
+      <a href="#hall" data-tab="hall"><svg viewBox="0 0 24 24"><path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z"/></svg><span>Hall</span></a>
+      <a href="#codex" data-tab="codex"><svg viewBox="0 0 24 24"><path d="M4 5.5c2.7-1 5.4-1 8 .8 2.6-1.8 5.3-1.8 8-.8v13c-2.7-1-5.4-1-8 .8-2.6-1.8-5.3-1.8-8-.8zM12 6.3v13"/></svg><span>Codex</span></a>
+      <a href="#ages" data-tab="ages"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 7h10M5 12h14M7 17h10"/><circle cx="12" cy="7" r="1.6"/><circle cx="12" cy="17" r="1.6"/></svg><span>Ages</span></a>
+      <a href="#forge" data-tab="forge"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg><span>Forge</span></a>
+      <a href="#tables" data-tab="tables"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="1"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4.5v15"/></svg><span>Tables</span></a>
+    </nav>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
