@@ -13,7 +13,19 @@ android {
         minSdk = 26
         targetSdk = 35
         versionCode = (System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1)
-        versionName = "1.0.0"
+        versionName = "1.0." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
+    }
+
+    // One fixed key signs every release, so each new build installs over the last one as an update.
+    // CI decodes it from the TELCHAR_KEYSTORE secret; without it (local builds) the debug key is used.
+    val ks = System.getenv("TELCHAR_KEYSTORE_FILE")?.let { file(it) }?.takeIf { it.exists() }
+    signingConfigs {
+        if (ks != null) create("release") {
+            storeFile = ks
+            storePassword = System.getenv("TELCHAR_KEY_PASS")
+            keyAlias = "telchar"
+            keyPassword = System.getenv("TELCHAR_KEY_PASS")
+        }
     }
 
     buildTypes {
@@ -21,8 +33,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            // Signed with the debug key so the CI-built APK installs directly.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = if (ks != null) signingConfigs.getByName("release") else signingConfigs.getByName("debug")
         }
     }
     compileOptions {

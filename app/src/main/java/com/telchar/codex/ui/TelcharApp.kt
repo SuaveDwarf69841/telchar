@@ -122,6 +122,7 @@ fun TelcharApp() {
                 composable("calc/{id}") { CalcScreen(nav, it.arguments?.getString("id").orEmpty()) }
             }
         }
+        com.telchar.codex.ui.components.UpdatePrompt()
     }
 }
 

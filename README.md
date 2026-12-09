@@ -17,10 +17,9 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 
 ## Install
 
-Every push to `main` builds a signed APK with GitHub Actions.
+**[Download Telchar.apk](https://github.com/SuaveDwarf69841/telchar/releases/latest/download/Telchar.apk)** on your Android phone and open it. Allow "install unknown apps" for your browser when asked.
 
-1. Open the [latest release](../../releases/tag/latest) on your Android phone.
-2. Download `Telchar.apk` and open it. Allow "install unknown apps" for your browser when asked.
+After that, Telchar keeps itself current: whenever a newer build is published it offers **Update now**, downloads it and hands it to Android's installer. Every push to `main` builds, tests and publishes a numbered release (`v1.0.<build>`), signed with the same key so each one installs over the last.
 
 ## Build locally
 

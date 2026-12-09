@@ -28,7 +28,14 @@ jobs:
         run: python3 tools/validate_codex.py --strict
       - name: Geometry unit tests
         run: ./gradlew --no-daemon testReleaseUnitTest
+      - name: Release signing key
+        env:
+          KS: ${{ secrets.TELCHAR_KEYSTORE }}
+        run: |
+          if [ -n "$KS" ]; then echo "$KS" | base64 -d > "$RUNNER_TEMP/telchar.jks"; echo "TELCHAR_KEYSTORE_FILE=$RUNNER_TEMP/telchar.jks" >> "$GITHUB_ENV"; else echo "::warning::No TELCHAR_KEYSTORE secret: signing with a throwaway debug key, so this build can't update an installed copy"; fi
       - name: Build release APK
+        env:
+          TELCHAR_KEY_PASS: ${{ secrets.TELCHAR_KEY_PASS }}
         run: ./gradlew --no-daemon assembleRelease
       - name: Rename APK
         run: cp app/build/outputs/apk/release/app-release.apk Telchar.apk
@@ -36,23 +43,25 @@ jobs:
         with:
           name: Telchar-apk
           path: Telchar.apk
-      - name: Remove previous rolling release
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh release delete latest --cleanup-tag -y || true
-      - name: Publish rolling release
+      - name: Publish release
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: latest
-          name: Telchar (latest build)
-          prerelease: true
+          tag_name: v1.0.${{ github.run_number }}
+          name: Telchar 1.0.${{ github.run_number }}
+          prerelease: false
           make_latest: true
           body: |
-            Latest automatic build of Telchar from `main` (run ${{ github.run_number }}).
-            Download **Telchar.apk** on your Android phone and open it to install (allow "install unknown apps" when asked).
+            Download **Telchar.apk** on your Android phone and open it to install. The app checks for newer builds itself and offers to update.
+            Changes: ${{ github.event.head_commit.message }}
           files: Telchar.apk
+      - name: Tidy old releases
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete latest --cleanup-tag -y --repo ${{ github.repository }} || true
+          gh release list --repo ${{ github.repository }} --limit 100 --json tagName --jq '.[].tagName' | grep '^v1\.0\.' | sort -t. -k3 -n -r | tail -n +6 | xargs -r -I{} gh release delete {} --cleanup-tag -y --repo ${{ github.repository }}
       - name: Remove previous Studio preview
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
         env:
