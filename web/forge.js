@@ -1,0 +1,296 @@
+/* The Forge: parametric ring and pendant designer. Mirrors ForgeModel.kt / ForgeDrawing.kt in the Android app. */
+{
+const METALS = [
+  ['Sterling silver', 10.36, '#C9D6E3'], ['Fine silver', 10.49, '#E3EAF0'], ['9k yellow', 11.2, '#D9B56A'],
+  ['14k yellow', 13.1, '#E2BE62'], ['18k yellow', 15.5, '#E8C46A'], ['18k rose', 15.1, '#E9A58A'],
+  ['18k white', 15.9, '#DCE3E8'], ['22k yellow', 17.8, '#F0C850'], ['Platinum 950', 21.0, '#C8D0D8'],
+  ['Palladium 950', 12.0, '#C2C9CF'], ['Copper', 8.96, '#D9824F'], ['Brass', 8.5, '#D6B85A'], ['Titanium', 4.51, '#9AA4AE']];
+const STONES = [
+  ['Diamond', 3.52, 10, '#E8F4FF'], ['Moissanite', 3.21, 9.25, '#E8FFF8'], ['Sapphire', 4.0, 9, '#4A6CF0'], ['Ruby', 4.0, 9, '#E0315A'],
+  ['Emerald', 2.72, 7.5, '#22B573'], ['Aquamarine', 2.69, 7.5, '#7FD8F0'], ['Garnet', 4.05, 7, '#9C1C2E'], ['Amethyst', 2.65, 7, '#9B5DE5'],
+  ['Topaz', 3.53, 8, '#7EC8F2'], ['Peridot', 3.34, 6.5, '#A8D84A'], ['Tourmaline', 3.06, 7, '#E86FA0'], ['Tanzanite', 3.35, 6, '#6A5ACD'],
+  ['Opal', 2.15, 5.5, '#BFE8E0'], ['Moonstone', 2.57, 6, '#D8E6F0'], ['Cubic zirconia', 5.8, 8, '#F2F2F2']];
+// shape: [width ratio, depth ratio (of width), carat factor]
+const SHAPES = { none: [1, 0, 0], round: [1, 0.61, 0.0018], oval: [0.75, 0.6, 0.002], princess: [1, 0.72, 0.0023], emerald: [0.72, 0.65, 0.0025],
+  pear: [0.65, 0.6, 0.00175], marquise: [0.5, 0.6, 0.0016], cabochon: [0.75, 0.5, 0.0026] };
+const PROFILES = { flat: 1.0, 'D-shape': 0.785, comfort: 0.82, knife: 0.62 };
+const SETTINGS = ['bezel', '4-prong', '6-prong', 'flush', 'channel'];
+const P_SHAPES = ['circle', 'oval', 'teardrop', 'shield', 'hexagon', 'marquise', 'cushion'];
+const UK = ['A','A½','B','B½','C','C½','D','D½','E','E½','F','F½','G','G½','H','H½','I','I½','J','J½','K','K½','L','L½','M','M½','N','N½','O','O½','P','P½','Q','Q½','R','R½','S','S½','T','T½','U','U½','V','V½','W','W½','X','X½','Y','Y½','Z','Z½'];
+
+const DEF = { mode: 'ring', us: 7, width: 4, thick: 1.6, profile: 'D-shape', metal: 4, shape: 'round', stoneMm: 6.5, stone: 0, setting: '6-prong', count: 1,
+  pShape: 'teardrop', pW: 18, pH: 26, pT: 1.2, bail: 'tube', border: 'twisted', price: 0, stonePrice: 0, labour: 0 };
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem('telchar.' + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem('telchar.' + k, JSON.stringify(v)); } catch {} } };
+let S = Object.assign({}, DEF, store.get('forge', {}));
+let saved = store.get('forgeSaved', []);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f1 = x => (Math.round(x * 10) / 10).toFixed(1), f2 = x => (Math.round(x * 100) / 100).toFixed(2);
+
+// ---------- geometry ----------
+function outline(shape, L, W, n = 72) {
+  const pts = [], a = W / 2, b = L / 2;
+  if (shape === 'round' || shape === 'circle' || shape === 'oval' || shape === 'cabochon') for (let i = 0; i < n; i++) { const t = i / n * 2 * Math.PI; pts.push([a * Math.cos(t), b * Math.sin(t)]); }
+  else if (shape === 'princess') pts.push([-a, -b], [a, -b], [a, b], [-a, b]);
+  else if (shape === 'emerald') { const c = 0.18 * W; pts.push([-a + c, -b], [a - c, -b], [a, -b + c], [a, b - c], [a - c, b], [-a + c, b], [-a, b - c], [-a, -b + c]); }
+  else if (shape === 'cushion') { const r = 0.28 * W; for (const [cx, cy, s] of [[a - r, b - r, 0], [-a + r, b - r, 1], [-a + r, -b + r, 2], [a - r, -b + r, 3]]) for (let i = 0; i <= 8; i++) { const t = (s + i / 8) * Math.PI / 2; pts.push([cx + r * Math.cos(t), cy + r * Math.sin(t)]); } }
+  else if (shape === 'pear' || shape === 'teardrop') {
+    const r = a, cy = b - r;
+    for (let i = 0; i <= 36; i++) { const t = i / 36 * Math.PI; pts.push([r * Math.cos(t), cy + r * Math.sin(t)]); }
+    for (let i = 1; i < 24; i++) { const t = i / 24; const x = -r * (1 - t) * (1 - t) - r * 1.05 * 2 * t * (1 - t) * 0.9, y = cy * (1 - t) * (1 - t) + (cy - (b + cy) * 0.55) * 2 * t * (1 - t) + (-b) * t * t; pts.push([x, y]); }
+    pts.push([0, -b]);
+    for (let i = 23; i >= 1; i--) { const t = i / 24; const x = r * (1 - t) * (1 - t) + r * 1.05 * 2 * t * (1 - t) * 0.9, y = cy * (1 - t) * (1 - t) + (cy - (b + cy) * 0.55) * 2 * t * (1 - t) + (-b) * t * t; pts.push([x, y]); }
+  }
+  else if (shape === 'marquise') { for (let i = 0; i <= 30; i++) { const t = -1 + i / 15; pts.push([a * (1 - t * t), t * b]); } for (let i = 29; i > 0; i--) { const t = -1 + i / 15; pts.push([-a * (1 - t * t), t * b]); } }
+  else if (shape === 'hexagon') for (let i = 0; i < 6; i++) { const t = (i * 60 - 90) * Math.PI / 180; pts.push([a * Math.cos(t), b * Math.sin(t)]); }
+  else if (shape === 'shield') pts.push([-a, -b], [a, -b], [a, -b * 0.1], [a * 0.55, b * 0.55], [0, b], [-a * 0.55, b * 0.55], [-a, -b * 0.1]);
+  return pts;
+}
+function resample(pts, n) {
+  const segs = pts.map((p, i) => { const q = pts[(i + 1) % pts.length]; return [p, q, Math.hypot(q[0] - p[0], q[1] - p[1])]; });
+  const total = segs.reduce((s, x) => s + x[2], 0), out = [];
+  let si = 0, acc = 0;
+  for (let i = 0; i < n; i++) {
+    const d = i * total / n;
+    while (si < segs.length - 1 && acc + segs[si][2] < d) { acc += segs[si][2]; si++; }
+    const [p, q, l] = segs[si], t = l ? (d - acc) / l : 0;
+    out.push([p[0] + (q[0] - p[0]) * t, p[1] + (q[1] - p[1]) * t]);
+  }
+  return out;
+}
+const area = pts => Math.abs(pts.reduce((s, p, i) => { const q = pts[(i + 1) % pts.length]; return s + p[0] * q[1] - q[0] * p[1]; }, 0)) / 2;
+const perim = pts => pts.reduce((s, p, i) => { const q = pts[(i + 1) % pts.length]; return s + Math.hypot(q[0] - p[0], q[1] - p[1]); }, 0);
+const pathOf = (pts, ox, oy, k) => 'M' + pts.map(([x, y]) => `${(ox + x * k).toFixed(1)},${(oy + y * k).toFixed(1)}`).join(' L') + ' Z';
+
+// ---------- model ----------
+function stoneInfo() {
+  if (S.shape === 'none') return null;
+  const [wr, dr, fac] = SHAPES[S.shape], st = STONES[S.stone];
+  const L = S.stoneMm, W = S.stoneMm * wr, D = W * dr;
+  const ct = fac * L * W * D * st[1];
+  return { L, W, D, ct, name: st[0], sg: st[1], mohs: st[2], color: st[3] };
+}
+function compute() {
+  const m = METALS[S.metal], st = stoneInfo(), notes = [], bom = [];
+  let vol = 0, head = 0, dims = [];
+  const n = S.setting === 'channel' ? S.count : 1;
+  if (S.mode === 'ring') {
+    const id = 11.63 + 0.8128 * S.us, od = id + 2 * S.thick, blank = Math.PI * (id + S.thick);
+    const A = S.width * S.thick * PROFILES[S.profile];
+    vol = A * blank;
+    dims = [['Inner Ø', f2(id) + ' mm'], ['Outer Ø', f2(od) + ' mm'], ['Blank length', f1(blank) + ' mm'], ['UK / EU', `${UK[Math.round((id * Math.PI - 37.8) / 0.625)] ?? '?'} / ${Math.round(id * Math.PI)}`]];
+    bom.push(`${m[0]} ${S.profile} stock ${f1(S.width)} × ${f1(S.thick)} mm, cut ${f1(blank + 0.5)} mm`);
+    if (S.thick < 1.2) notes.push('Bands under 1.2 mm thick bend out of round in daily wear; 1.5 mm or more is safer for rings.');
+    if (S.width > 6) notes.push('Wide band: size up about half a size for comfort, or use a comfort profile.');
+    if (st && S.setting !== 'channel' && st.W > S.width + 2 && S.setting !== 'flush') notes.push('Stone is much wider than the band: build a head or gallery so it sits securely.');
+    if (st && S.setting === 'flush') {
+      if (st.mohs < 8) notes.push(`${st.name} (Mohs ${st.mohs}) is too soft for flush setting; burnishing pressure will chip it. Use a bezel.`);
+      if (S.thick < st.D * 0.9) notes.push(`Flush setting needs metal about as deep as the stone: thicken the band to ${f1(st.D * 0.9 + 0.3)} mm or more.`);
+      if (st.W > S.width - 1) notes.push('Flush-set stones need at least 0.5 mm of metal each side; widen the band.');
+    }
+    if (st && S.setting === 'channel') {
+      if (st.W > S.width - 1.2) notes.push(`Channel walls need ≈ 0.6 mm each side: widen the band to ${f1(st.W + 1.2)} mm.`);
+      const arc = n * st.L; if (arc > Math.PI * od * 0.5) notes.push('That many stones covers more than half the ring: consider a half-eternity layout.');
+    }
+  } else {
+    const pts = outline(S.pShape, S.pH, S.pW);
+    const a = area(pts), p = perim(pts);
+    vol = a * S.pT;
+    if (S.border === 'twisted') { vol += p * 2 * Math.PI * 0.25 * 0.25; bom.push(`Twisted border: 2 × 0.5 mm wire, ${f1(p * 1.15 + 5)} mm each`); }
+    if (S.border === 'beaded') { vol += p * Math.PI * 0.45 * 0.45; bom.push(`Beaded wire 0.9 mm, ${f1(p + 3)} mm`); }
+    if (S.bail === 'tube') { vol += Math.PI * (1.6 * 1.6 - 1.1 * 1.1) * 6; bom.push('Tube bail: 3.2 mm OD tubing × 6 mm'); }
+    if (S.bail === 'loop') { vol += Math.PI * 0.5 * 0.5 * Math.PI * 5; bom.push('Jump ring bail: 1.0 mm wire, 4 mm ID'); }
+    dims = [['Outline', `${f1(S.pW)} × ${f1(S.pH)} mm`], ['Face area', f1(a) + ' mm²'], ['Perimeter', f1(p) + ' mm'], ['Sheet', f1(S.pT) + ' mm']];
+    bom.unshift(`${m[0]} sheet ${f1(S.pT)} mm, at least ${Math.ceil(S.pW + 4)} × ${Math.ceil(S.pH + 4)} mm`);
+    if (st && st.W > S.pW - 3) notes.push('Stone nearly fills the pendant: leave 1.5 mm of metal around the setting.');
+    if (S.pT < 0.8) notes.push('Sheet under 0.8 mm flexes and dents; use 1.0 mm or back it with a frame.');
+  }
+  if (st) {
+    const per = Math.PI * (st.W + st.L) / 2;
+    if (S.setting === 'bezel') { const h = Math.max(1.5, st.D * 0.45); head = per * h * 0.4 + st.W * st.L * 0.6; bom.push(`Fine silver bezel 0.4 × ${f1(h)} mm, ${f1(per + 0.4 * Math.PI)} mm long`); }
+    if (S.setting.endsWith('prong')) { const k = +S.setting[0], pd = Math.min(1.5, Math.max(0.7, st.W * 0.14)); head = k * Math.PI * (pd / 2) ** 2 * (st.D + 2.5) + per * 0.8 * 0.8; bom.push(`${k} prongs of ${f1(pd)} mm wire, ${f1(st.D + 3)} mm each, or a ${k}-claw ${f1(st.W)} mm head`); }
+    if (S.setting === 'flush') bom.push(`Seat: ${f2(st.W - 0.15)} mm hart bur; pilot drill ${f1(st.W * 0.5)} mm`);
+    if (S.setting === 'channel') bom.push(`Groove bur ≈ ${f1(st.W * 0.95)} mm bearing cutter`);
+    bom.push(`${n} × ${st.name} ${S.shape} ${f1(st.L)}${st.L !== st.W ? ' × ' + f1(st.W) : ''} mm (≈ ${f2(st.ct)} ct each)`);
+    if (st.mohs < 7 && S.mode === 'ring') notes.push(`${st.name} is soft (Mohs ${st.mohs}) for a ring worn daily: a protective bezel is recommended.`);
+    if (['Opal', 'Emerald', 'Tanzanite'].includes(st.name)) notes.push(`${st.name}: never heat, pickle or ultrasonic-clean once set.`);
+  }
+  vol += head * (S.mode === 'ring' ? 1 : 1);
+  const grams = vol / 1000 * m[1];
+  bom.push(`Solder: ${S.mode === 'ring' ? 'hard (shank seam), medium (head)' : 'medium (bezel), easy (bail)'}`);
+  const waxG = vol / 1000 * 1.0;
+  const cost = S.price > 0 || S.stonePrice > 0 || S.labour > 0 ? grams * 1.08 * S.price + S.stonePrice * (st ? n : 0) + S.labour : 0;
+  return { m, st, n, vol, grams, waxG, dims, notes, bom, cost };
+}
+
+// ---------- drawing (figure DSL, rendered by app.js) ----------
+function draw(R) {
+  const it = [], T = (t, x, y, c = 'muted', a = 's', z = 10) => it.push({ t, x, y, c, a, z });
+  const mc = R.m[2], st = R.st, sc = st ? st.color : '#fff';
+  const dim = (x1, y1, x2, y2, label, side = -1) => {
+    it.push({ l: [x1, y1, x2, y2], s: 'mith', w: 0.8 });
+    const a = Math.atan2(y2 - y1, x2 - x1), h = 4;
+    for (const [x, y, d] of [[x1, y1, 1], [x2, y2, -1]]) it.push({ p: `M${x + d * h * Math.cos(a - 0.4)},${y + d * h * Math.sin(a - 0.4)} L${x},${y} L${x + d * h * Math.cos(a + 0.4)},${y + d * h * Math.sin(a + 0.4)}`, s: 'mith', w: 0.8 });
+    T(label, (x1 + x2) / 2, (y1 + y2) / 2 + (side < 0 ? -4 : 11), 'mith', 'm', 9);
+  };
+  if (S.mode === 'ring') {
+    const id = 11.63 + 0.8128 * S.us, od = id + 2 * S.thick;
+    const k = Math.min(185 / (od + (st && S.setting !== 'flush' && S.setting !== 'channel' ? st.D + 4 : 2)), 165 / od), cx = 92;
+    const ro = od / 2 * k, ri = id / 2 * k, cy = 209 - ro;
+    it.push({ p: `M${cx - ro},${cy} a${ro},${ro} 0 1,0 ${2 * ro},0 a${ro},${ro} 0 1,0 ${-2 * ro},0 Z M${cx - ri},${cy} a${ri},${ri} 0 1,1 ${2 * ri},0 a${ri},${ri} 0 1,1 ${-2 * ri},0 Z`, f: mc, o: 0.85 });
+    it.push({ c: [cx, cy, (ro + ri) / 2], s: 'ember', w: 0.7, d: true, o: 0.7 });
+    dim(cx - ri, cy, cx + ri, cy, `ID ${f2(id)}`);
+    dim(cx - ro, cy + ro + 12, cx + ro, cy + ro + 12, `OD ${f2(od)}`, 1);
+    if (st) {
+      const top = cy - ro, w = st.W * k, crown = st.D * 0.28 * k, pav = st.D * 0.72 * k, gy = top - pav - 2;
+      if (S.setting === 'flush') {
+        const g = top + 2; it.push({ p: `M${cx - w / 2},${g} L${cx + w / 2},${g} L${cx},${g + Math.min(pav, (ro - ri) * 0.9)} Z`, f: sc, o: 0.55 }, { p: `M${cx - w / 2},${g} L${cx + w / 2},${g}`, s: 'ink', w: 0.8 });
+      } else if (S.setting === 'channel') {
+        it.push({ p: `M${cx - w / 2},${top + 1} L${cx - w * 0.35},${top - crown} L${cx + w * 0.35},${top - crown} L${cx + w / 2},${top + 1} Z`, f: sc, o: 0.6 });
+      } else {
+        const shp = S.shape === 'cabochon' ? `M${cx - w / 2},${gy} Q${cx - w / 2},${gy - crown * 2.6} ${cx},${gy - crown * 2.6} Q${cx + w / 2},${gy - crown * 2.6} ${cx + w / 2},${gy} Z`
+          : `M${cx - w / 2},${gy} L${cx - w * 0.28},${gy - crown} L${cx + w * 0.28},${gy - crown} L${cx + w / 2},${gy} L${cx},${gy + pav} Z`;
+        it.push({ p: shp, f: sc, o: 0.6 }, { p: shp, s: 'ink', w: 0.8 });
+        if (S.setting === 'bezel') {
+          it.push({ p: `M${cx - w / 2 - 2},${top + 1} L${cx - w / 2 - 2},${gy - crown * 0.6} M${cx + w / 2 + 2},${top + 1} L${cx + w / 2 + 2},${gy - crown * 0.6}`, s: mc, w: 3 });
+          it.push({ p: `M${cx - w / 2 - 3},${gy + pav * 0.2} L${cx + w / 2 + 3},${gy + pav * 0.2} L${cx + w / 2 + 3},${top + 2} L${cx - w / 2 - 3},${top + 2} Z`, f: mc, o: 0.55 });
+        } else {
+          const kk = +S.setting[0], xs = kk === 4 ? [-0.5, 0.5] : [-0.5, 0, 0.5];
+          for (const xx of xs) { const x = cx + xx * (w + 3); it.push({ p: `M${x},${top + 1} L${x},${gy - crown * 0.8}`, s: mc, w: 2.4 }); }
+          it.push({ p: `M${cx - w * 0.35},${top + 1} L${cx - w * 0.2},${gy + pav * 0.6} L${cx + w * 0.2},${gy + pav * 0.6} L${cx + w * 0.35},${top + 1}`, s: mc, w: 1.6 });
+        }
+      }
+      T(`${st.name} ${f1(st.L)}${st.L !== st.W ? '×' + f1(st.W) : ''} mm`, 255, 30, 'ink', 'm', 9);
+    }
+    T('FRONT', 8, 14, 'faint', 's', 9);
+    // top view
+    const k2 = Math.min(110 / Math.max(od, 1), 150 / Math.max(S.width + 8, (st ? st.L + 4 : 0), 1)), tx = 255, ty = 110, half = od / 2 * k2, wy = S.width / 2 * k2;
+    it.push({ r: [tx - half, ty - wy, half * 2, wy * 2], f: mc, o: 0.8 });
+    for (let i = 1; i < 6; i++) it.push({ l: [tx - half + i * half / 3, ty - wy, tx - half + i * half / 3, ty + wy], s: 'void', w: 0.6, o: 0.25 });
+    dim(tx + half + 10, ty - wy, tx + half + 10, ty + wy, '', 1); T(`${f1(S.width)}`, tx + half + 14, ty + 3, 'mith', 's', 9);
+    if (st) {
+      const nn = R.n, step = st.L * k2 * (S.setting === 'channel' ? 1 : 0), start = -(nn - 1) / 2 * step;
+      for (let i = 0; i < nn; i++) {
+        const ox = tx + (S.setting === 'channel' ? start + i * step : 0);
+        const pts = outline(S.shape, S.setting === 'channel' ? st.W : st.L, S.setting === 'channel' ? st.L : st.W);
+        const pd = pathOf(pts, ox, ty, k2);
+        if (S.setting === 'bezel') it.push({ p: pathOf(outline(S.shape, st.L + 1.4, st.W + 1.4), ox, ty, k2), f: mc, s: 'ink', w: 0.6 });
+        it.push({ p: pd, f: sc, o: 0.7 }, { p: pd, s: 'ink', w: 0.7 });
+        if (S.setting.endsWith('prong')) { const kk = +S.setting[0]; for (let j = 0; j < kk; j++) { const a = (j / kk) * 2 * Math.PI + (kk === 4 ? Math.PI / 4 : 0); it.push({ c: [ox + Math.cos(a) * st.W / 2 * k2, ty + Math.sin(a) * st.L / 2 * k2, Math.max(2, st.W * 0.07 * k2)], f: mc, s: 'ink', w: 0.5 }); } }
+      }
+      if (S.setting === 'channel') it.push({ l: [tx - half, ty - st.L / 2 * k2 - 1, tx + half, ty - st.L / 2 * k2 - 1], s: mc, w: 2 }, { l: [tx - half, ty + st.L / 2 * k2 + 1, tx + half, ty + st.L / 2 * k2 + 1], s: mc, w: 2 });
+    }
+    T('TOP', 186, 14, 'faint', 's', 9);
+    // profile inset
+    const pk = 7, px = 255, py = 198, pw = S.width * pk / 2, ph = S.thick * pk;
+    const prof = { flat: `M${px - pw},${py} L${px + pw},${py} L${px + pw},${py - ph} L${px - pw},${py - ph} Z`, 'D-shape': `M${px - pw},${py} L${px + pw},${py} Q${px + pw},${py - ph * 1.3} ${px},${py - ph * 1.3} Q${px - pw},${py - ph * 1.3} ${px - pw},${py} Z`,
+      comfort: `M${px - pw},${py - ph * 0.15} Q${px},${py + ph * 0.25} ${px + pw},${py - ph * 0.15} Q${px + pw},${py - ph * 1.25} ${px},${py - ph * 1.25} Q${px - pw},${py - ph * 1.25} ${px - pw},${py - ph * 0.15} Z`, knife: `M${px - pw},${py} L${px + pw},${py} L${px},${py - ph * 1.4} Z` }[S.profile];
+    it.push({ p: prof, f: mc, o: 0.85 });
+    T(`${S.profile} ${f1(S.width)}×${f1(S.thick)}`, px, py + 14, 'muted', 'm', 9);
+  } else {
+    const pts = outline(S.pShape, S.pH, S.pW), k = Math.min(190 / (S.pH + 10), 220 / (S.pW + 10)), cx = 150, cy = 128;
+    it.push({ p: pathOf(pts, cx, cy, k), f: R.m[2], o: 0.85 });
+    if (S.border === 'twisted') it.push({ p: pathOf(outline(S.pShape, S.pH - 1.2, S.pW - 1.2), cx, cy, k), s: 'void', w: 2.2, d: true, o: 0.5 });
+    if (S.border === 'beaded') { const raw = outline(S.pShape, S.pH - 1.2, S.pW - 1.2); const bp = resample(raw, Math.round(perim(raw) / 1.2)); bp.forEach(([x, y]) => it.push({ c: [cx + x * k, cy + y * k, Math.max(1.2, 0.45 * k)], f: 'void', o: 0.45 })); }
+    const topY = Math.min(...pts.map(p => p[1])) * k + cy;
+    if (S.bail === 'tube') it.push({ r: [cx - 3.2 * k / 2, topY - 3.2 * k, 3.2 * k, 3.2 * k], f: R.m[2], s: 'ink', w: 0.6 }, { c: [cx, topY - 1.6 * k, 1.1 * k], f: 'void' });
+    if (S.bail === 'loop') it.push({ c: [cx, topY - 2.6 * k, 2.5 * k], s: R.m[2], w: Math.max(1.5, k) });
+    if (st) {
+      if (S.setting === 'bezel' || S.setting === 'flush' || S.setting === 'channel') it.push({ p: pathOf(outline(S.shape, st.L + 1.4, st.W + 1.4), cx, cy, k), f: R.m[2], s: 'ink', w: 0.6 });
+      const sp = pathOf(outline(S.shape, st.L, st.W), cx, cy, k);
+      it.push({ p: sp, f: sc, o: 0.75 }, { p: sp, s: 'ink', w: 0.7 });
+      if (S.setting.endsWith('prong')) { const kk = +S.setting[0]; for (let j = 0; j < kk; j++) { const a = (j / kk) * 2 * Math.PI + (kk === 4 ? Math.PI / 4 : 0); it.push({ c: [cx + Math.cos(a) * st.W / 2 * k, cy + Math.sin(a) * st.L / 2 * k, Math.max(2, st.W * 0.07 * k)], f: R.m[2], s: 'ink', w: 0.5 }); } }
+    }
+    const minX = Math.min(...pts.map(p => p[0])) * k + cx, maxX = Math.max(...pts.map(p => p[0])) * k + cx, maxY = Math.max(...pts.map(p => p[1])) * k + cy;
+    dim(minX, maxY + 12, maxX, maxY + 12, `${f1(S.pW)} mm`, 1);
+    dim(maxX + 14, topY, maxX + 14, maxY, '', 1); T(`${f1(S.pH)}`, maxX + 18, cy + 3, 'mith', 's', 9);
+  }
+  return { cap: '', w: 340, h: 240, items: it };
+}
+
+// ---------- UI ----------
+const seg = (key, opts, labels) => `<div class="seg">${opts.map((o, i) => `<button data-k="${key}" data-v="${esc(o)}" class="${String(S[key]) === String(o) ? 'on' : ''}">${esc(labels ? labels[i] : o)}</button>`).join('')}</div>`;
+const slider = (key, label, min, max, step, unit = 'mm') => `<label>${''}<span>${label}<b id="v-${key}">${S[key]}${unit ? ' ' + unit : ''}</b></span><input type="range" data-k="${key}" min="${min}" max="${max}" step="${step}" value="${S[key]}"></label>`;
+const select = (key, label, arr) => `<label><span>${label}</span><select data-k="${key}">${arr.map((a, i) => `<option value="${i}" ${+S[key] === i ? 'selected' : ''}>${esc(a[0])}</option>`).join('')}</select></label>`;
+const num = (key, label) => `<label><span>${label}</span><input class="field" style="width:100%;margin:0" type="number" min="0" step="any" inputmode="decimal" data-k="${key}" value="${S[key] || ''}" placeholder="0"></label>`;
+
+function specText(R) {
+  return [`TELCHAR FORGE · ${S.mode === 'ring' ? 'Ring' : 'Pendant'} spec`, `Metal: ${R.m[0]}`, ...R.dims.map(([k, v]) => `${k}: ${v}`),
+    `Est. metal weight: ${f2(R.grams)} g (volume ${f1(R.vol)} mm³)`, `Wax model ≈ ${f2(R.waxG)} g`,
+    R.st ? `Stone: ${R.n} × ${R.st.name} ${S.shape} ${f1(R.st.L)} mm, ≈ ${f2(R.st.ct * R.n)} ct total, ${S.setting}` : 'No stone',
+    'Bill of materials:', ...R.bom.map(b => ' - ' + b), ...(R.notes.length ? ['Notes:', ...R.notes.map(n => ' - ' + n)] : []),
+    ...(R.cost ? [`Quote estimate: ${R.cost.toFixed(2)}`] : [])].join('\n');
+}
+
+function view() {
+  const R = compute();
+  const ringCtl = `${slider('us', 'US size', 3, 13, 0.25, '')}${slider('width', 'Band width', 1.5, 12, 0.1)}${slider('thick', 'Thickness', 0.8, 3, 0.1)}
+    <label><span>Profile</span>${seg('profile', Object.keys(PROFILES))}</label>`;
+  const pendCtl = `<label><span>Shape</span>${seg('pShape', P_SHAPES)}</label>${slider('pW', 'Width', 8, 40, 0.5)}${slider('pH', 'Height', 8, 50, 0.5)}${slider('pT', 'Sheet', 0.5, 2.5, 0.1)}
+    <label><span>Bail</span>${seg('bail', ['tube', 'loop', 'none'])}</label><label><span>Border</span>${seg('border', ['none', 'twisted', 'beaded'])}</label>`;
+  return `<div class="hdr" style="--accent:var(--ember)"><span style="width:12px"></span><div class="t"><div class="eb">Jewellery CAD</div><h2>The Forge</h2></div></div>
+  <div class="pad" style="margin-bottom:8px">${seg('mode', ['ring', 'pendant'], ['◯ Ring', '◇ Pendant'])}</div>
+  <div class="cad" id="cad">${window.TelcharFig(draw(R))}</div>
+  <div class="readout" style="margin-top:8px">
+    <div class="spec"><div class="lab">Metal weight</div><b style="font-size:20px">${f2(R.grams)} g</b></div>
+    <div class="spec"><div class="lab">${R.st ? 'Stone weight' : 'Wax model'}</div><b style="font-size:20px">${R.st ? f2(R.st.ct * R.n) + ' ct' : f2(R.waxG) + ' g'}</b></div>
+    ${R.dims.map(([k, v]) => `<div class="spec"><div class="lab">${esc(k)}</div><b>${esc(v)}</b></div>`).join('')}
+    ${R.cost ? `<div class="spec" style="grid-column:1/-1"><div class="lab">Quote estimate (metal +8% loss, stones, labour)</div><b style="font-size:20px">${R.cost.toFixed(2)}</b></div>` : ''}
+  </div>
+  ${R.notes.length ? `<div style="margin-top:12px"><div class="plate" style="--accent:var(--ember)"><div class="eb" style="--accent:var(--ember)">Smith's notes</div><ul class="pts" style="--c:var(--ember)">${R.notes.map(n => `<li data-m="!">${esc(n)}</li>`).join('')}</ul></div></div>` : ''}
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">${S.mode === 'ring' ? 'Band' : 'Form'}</div></div>
+  <div class="ctl">${select('metal', 'Metal', METALS)}${S.mode === 'ring' ? ringCtl : pendCtl}</div>
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Stone</div></div>
+  <div class="ctl"><label><span>Cut</span>${seg('shape', Object.keys(SHAPES))}</label>
+    ${S.shape !== 'none' ? `${select('stone', 'Gem', STONES)}${slider('stoneMm', 'Stone length', 1, S.mode === 'ring' ? 14 : 30, 0.1)}
+    <label><span>Setting</span>${seg('setting', S.mode === 'ring' ? SETTINGS : SETTINGS.filter(x => x !== 'channel'))}</label>
+    ${S.setting === 'channel' && S.mode === 'ring' ? slider('count', 'Stones in row', 1, 15, 1, '') : ''}` : ''}</div>
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Bill of materials</div></div>
+  <div class="plate" style="--accent:var(--silver)"><ul class="pts" style="--c:var(--silver);margin:0">${R.bom.map(b => `<li data-m="▸">${esc(b)}</li>`).join('')}</ul></div>
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Quote</div></div>
+  <div class="ctl" style="grid-template-columns:repeat(3,minmax(0,1fr))">${num('price', 'Metal /g')}${num('stonePrice', 'Per stone')}${num('labour', 'Labour')}</div>
+  <div class="sec" style="--accent:var(--ember)"><div class="eb">Designs</div></div>
+  <div class="pad row" style="gap:8px;flex-wrap:wrap"><button class="tag" style="--c:var(--ember)" data-act="save">Save design</button><button class="tag" style="--c:var(--mith)" data-act="copy">Copy spec sheet</button><button class="tag" style="--c:var(--muted)" data-act="reset">Reset</button><span id="fmsg" class="lab" role="status"></span></div>
+  ${saved.length ? saved.map((d, i) => `<div class="plate" style="--accent:var(--ember)"><div class="row"><button class="grow" data-load="${i}" style="background:none;border:0;text-align:left;cursor:pointer;padding:0;min-height:44px"><h3>${esc(d.name)}</h3><div class="lab">${esc(d.when)}</div></button><button class="icon" data-del="${i}" aria-label="Delete design" style="color:var(--muted)">✕</button></div></div>`).join('') : '<p class="empty" style="padding-top:8px">Saved designs appear here.</p>'}`;
+}
+
+let root = null;
+function rerender(keepFocus) {
+  if (!root) return;
+  const top = root.scrollTop; const active = document.activeElement?.dataset?.k;
+  root.innerHTML = view(); root.scrollTop = top;
+  if (keepFocus && active) root.querySelector(`input[data-k="${active}"]`)?.focus();
+}
+const commit = () => store.set('forge', S);
+function designName() {
+  const m = METALS[S.metal][0];
+  if (S.mode === 'ring') return `US ${S.us} ${S.profile} ring · ${m}${S.shape !== 'none' ? ' · ' + STONES[S.stone][0] : ''}`;
+  return `${S.pShape} pendant ${S.pW}×${S.pH} · ${m}${S.shape !== 'none' ? ' · ' + STONES[S.stone][0] : ''}`;
+}
+window.TelcharForge = () => view();
+window.TelcharForgeMount = el => {
+  root = el;
+  if (el.dataset.forgeBound) return; el.dataset.forgeBound = '1';
+  el.addEventListener('input', e => {
+    if (location.hash !== '#forge') return;
+    const k = e.target.dataset.k; if (!k) return;
+    if (e.target.type === 'range') {
+      S[k] = +e.target.value; commit();
+      const lab = document.getElementById('v-' + k); if (lab) lab.textContent = S[k] + (['us', 'count'].includes(k) ? '' : ' mm');
+      const R = compute(); document.getElementById('cad').innerHTML = window.TelcharFig(draw(R));
+      clearTimeout(window.__ft); window.__ft = setTimeout(() => rerender(true), 250);
+    } else if (e.target.type === 'number') { S[k] = Math.max(0, +e.target.value || 0); commit(); clearTimeout(window.__ft); window.__ft = setTimeout(() => rerender(true), 400); }
+  });
+  el.addEventListener('change', e => { if (location.hash !== '#forge') return; const k = e.target.dataset.k; if (k && e.target.tagName === 'SELECT') { S[k] = +e.target.value; commit(); rerender(); } });
+  el.addEventListener('click', e => {
+    if (location.hash !== '#forge') return;
+    const b = e.target.closest('button'); if (!b) return;
+    const msg = t => { const m = document.getElementById('fmsg'); if (m) m.textContent = t; };
+    if (b.dataset.k) { const v = b.dataset.v; S[b.dataset.k] = isNaN(+v) ? v : +v; if (b.dataset.k === 'mode' && S.mode === 'pendant' && S.setting === 'channel') S.setting = 'bezel'; commit(); rerender(); return; }
+    if (b.dataset.act === 'save') { saved.unshift({ name: designName(), when: new Date().toLocaleString(), s: { ...S } }); saved = saved.slice(0, 30); store.set('forgeSaved', saved); rerender(); msg('Saved'); }
+    if (b.dataset.act === 'reset') { S = { ...DEF }; commit(); rerender(); }
+    if (b.dataset.act === 'copy') { const t = specText(compute()); navigator.clipboard?.writeText(t).then(() => msg('Copied'), () => msg('Copy blocked')); }
+    if (b.dataset.load) { S = { ...DEF, ...saved[+b.dataset.load].s }; commit(); rerender(); }
+    if (b.dataset.del) { saved.splice(+b.dataset.del, 1); store.set('forgeSaved', saved); rerender(); }
+  });
+};
+}

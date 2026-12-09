@@ -48,6 +48,7 @@ function heatSvg(marks) {
     <defs><linearGradient id="hg"><stop offset="0" stop-color="#1A2230"/><stop offset=".42" stop-color="#3A1410"/><stop offset=".55" stop-color="#8E1F12"/><stop offset=".7" stop-color="#D9481C"/><stop offset=".85" stop-color="#FF9A3D"/><stop offset="1" stop-color="#FFE8B0"/></linearGradient></defs>
     <rect x="8" y="${bar}" width="${W - 16}" height="6" fill="url(#hg)"/>${ticks}${pts}</svg></figure>`;
 }
+window.TelcharFig = figSvg;
 const pips = n => `<span class="pips">${[1,2,3,4,5].map(i => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</span>`;
 const acc = d => d ? d.accent : '#5FE3D6';
 const disc = id => C.disciplines.find(d => d.id === id);
