@@ -717,7 +717,10 @@ private fun TransformPanel(o: SObj, st: StudioState) {
         Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
             Chip("Reset rotation", false, small = true) { st.edit(o.copy(rx = 0.0, ry = 0.0, rz = 0.0), false) }
             Chip("Reset scale", false, small = true) { st.edit(o.copy(sx = 1.0, sy = 1.0, sz = 1.0), false) }
-            Chip("Snap 90°", false, small = true) { fun s(a: Double) = (a / 90).roundToInt() * 90.0; st.edit(o.copy(rx = s(o.rx), ry = s(o.ry), rz = s(o.rz)), false) }
+            Chip("Snap 90°", false, small = true) {
+                val snap = { a: Double -> (a / 90).roundToInt() * 90.0 }
+                st.edit(o.copy(rx = snap(o.rx), ry = snap(o.ry), rz = snap(o.rz)), false)
+            }
         }
     }
 }

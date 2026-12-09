@@ -70,7 +70,7 @@ object Studio {
     val PARTS = listOf(
         "shank" to "Ring shank", "gem" to "Gem", "prong" to "Prong", "bezel" to "Bezel cup", "gallery" to "Gallery rail", "bead" to "Bead",
         "jumpring" to "Jump ring", "bail" to "Bail", "twist" to "Twisted wire", "scroll" to "Filigree scroll", "rope" to "Rope border",
-        "beadwire" to "Beaded wire", "heart" to "Heart", "star" to "Star", "leaf" to "Leaf", "text" to "Lettering", "cutter" to "Seat cutter",
+        "beadwire" to "Beaded wire", "chain" to "Chain", "heart" to "Heart", "star" to "Star", "leaf" to "Leaf", "text" to "Lettering", "cutter" to "Seat cutter",
     )
     val CURVE_KINDS = listOf("revolve" to "Revolve", "extrude" to "Extrude", "wire" to "Wire on path", "sweepring" to "Ring from profile", "railsweep" to "Rail sweep")
     val MODS = listOf(
@@ -103,6 +103,7 @@ object Studio {
         "scroll" -> mapOf("size" to 8.0, "turns" to 2.5, "wire" to 0.35)
         "rope" -> mapOf("R" to 9.0, "wire" to 0.4, "strands" to 2.0, "pitch" to 2.0)
         "beadwire" -> mapOf("R" to 9.0, "bead" to 0.5)
+        "chain" -> mapOf("links" to 12.0, "l" to 5.0, "w" to 3.2, "wire" to 0.8, "curve" to 0.0)
         "heart" -> mapOf("size" to 12.0, "t" to 1.5, "dome" to 0.0)
         "star" -> mapOf("size" to 12.0, "t" to 1.5, "points" to 5.0, "inner" to 0.45)
         "leaf" -> mapOf("l" to 16.0, "w" to 7.0, "t" to 0.8, "veins" to 1.0)
@@ -137,6 +138,7 @@ object Studio {
         "twist" -> listOf(Param("len", "Length", 2.0, 80.0, 0.5), Param("wire", "Strand radius", 0.1, 1.5, 0.05), Param("strands", "Strands", 2.0, 4.0, 1.0, ""), Param("pitch", "Twist pitch", 0.5, 10.0, 0.1))
         "scroll" -> listOf(Param("size", "Size", 2.0, 40.0, 0.5), Param("turns", "Turns", 0.5, 5.0, 0.25, ""), Param("wire", "Wire radius", 0.1, 1.5, 0.05))
         "rope" -> listOf(Param("R", "Radius", 2.0, 40.0, 0.1), Param("wire", "Strand radius", 0.1, 1.5, 0.05), Param("strands", "Strands", 2.0, 4.0, 1.0, ""), Param("pitch", "Twist pitch", 0.5, 10.0, 0.1))
+        "chain" -> listOf(Param("links", "Links", 2.0, 80.0, 1.0, ""), Param("l", "Link length", 1.5, 20.0, 0.1), Param("w", "Link width", 1.0, 14.0, 0.1), Param("wire", "Wire Ø", 0.3, 3.0, 0.05), Param("curve", "Drape radius", 0.0, 60.0, 0.5))
         "beadwire" -> listOf(Param("R", "Radius", 2.0, 40.0, 0.1), Param("bead", "Bead radius", 0.15, 2.0, 0.05))
         "heart" -> listOf(Param("size", "Size", 3.0, 60.0, 0.5), Param("t", "Thickness", 0.3, 8.0, 0.05), Param("dome", "Dome", 0.0, 6.0, 0.1))
         "star" -> listOf(Param("size", "Size", 3.0, 60.0, 0.5), Param("t", "Thickness", 0.3, 8.0, 0.05), Param("points", "Points", 3.0, 12.0, 1.0, ""), Param("inner", "Inner ratio", 0.15, 0.9, 0.01, ""))
@@ -430,6 +432,24 @@ object Studio {
                 strands({ u -> v(cos(u * TAU) * R, sin(u * TAU) * R, 0.0) }, { u -> v(cos(u * TAU), sin(u * TAU), 0.0) to v(0.0, 0.0, 1.0) }, len, n("strands").toInt(), n("wire"), n("pitch")) }
             "beadwire" -> { val R = n("R"); val b = n("bead"); val count = max(6, floor(TAU * R / (b * 2.05)).toInt())
                 cat(List(count) { i -> val a = TAU * i / count; moved(base(SObj(0, "", "bead", mapOf("r" to b))), cos(a) * R, sin(a) * R - b, 0.0) }) }
+            "chain" -> {
+                // cable chain: oval links alternating flat and upright, laid along X or draped round a circle
+                val k = n("links").toInt().coerceIn(1, 120); val l = n("l"); val w = n("w"); val r = n("wire") / 2; val R = n("curve")
+                val pitch = l - 2 * r * 1.6
+                val link = run {
+                    val a = max(0.0, (l - w) / 2); val rr = max(r * 1.2, w / 2 - r); val pts = ArrayList<DoubleArray>()
+                    for (i in 0 until 16) { val t = -PI / 2 + PI * i / 16; pts += v(a + cos(t) * rr, 0.0, sin(t) * rr) }
+                    for (i in 0 until 16) { val t = PI / 2 + PI * i / 16; pts += v(-a + cos(t) * rr, 0.0, sin(t) * rr) }
+                    closedTube(pts, r, 8)
+                }
+                val upright = Geo3D.orient(mapPts(link) { x, y, z, q -> q[0] = x; q[1] = z; q[2] = y })
+                cat(List(k) { i ->
+                    val base0 = if (i % 2 == 0) link else upright
+                    val xLin = (i - (k - 1) / 2.0) * pitch
+                    Geo3D.orient(if (R <= 0.5) moved(base0, xLin, 0.0, 0.0)
+                    else { val ang = xLin / R; mapPts(base0) { x, y, z, q -> val a = ang + x / R; q[0] = sin(a) * (R + y); q[1] = -cos(a) * (R + y) + R; q[2] = z } })
+                })
+            }
             "scroll" -> {
                 val turns = n("turns"); val size = n("size"); val m = max(24, (turns * 48).toInt())
                 val pts = List(m + 1) { i -> val u = i.toDouble() / m; val a = u * turns * TAU; val r = size / 2 * (0.12 + 0.88 * u); v(cos(a) * r, n("wire"), sin(a) * r) }
@@ -773,6 +793,58 @@ object Studio {
             val ang = atan2(c[i][0] - c[i - 1][0], c[i][1] - c[i - 1][1]) * 180 / PI
             SObj(0, "Pavé ${k + 1}", "gem", mapOf("size" to size), s = cut, mat = "gem", gem = gem, x = x, y = d.pav + 0.3, z = z, ry = ang)
         }
+    }
+
+    /**
+     * Pavé field: shoots rays along dir over a hexagonal grid covering the target's silhouette and sets a stone
+     * square to the surface at every hit. Stones closer than the gap to an earlier one are skipped.
+     */
+    fun paveField(target: DoubleArray, dir: DoubleArray, cut: String, size: Double, gap: Double, gem: Int, lift: Double, maxStones: Int = 400): List<SObj> {
+        if (target.isEmpty()) return emptyList()
+        val dl = sqrt(dir[0] * dir[0] + dir[1] * dir[1] + dir[2] * dir[2]); val d = v(dir[0] / dl, dir[1] / dl, dir[2] / dl)
+        // grid plane basis
+        val ref = if (abs(d[1]) < 0.9) v(0.0, 1.0, 0.0) else v(1.0, 0.0, 0.0)
+        var u = v(ref[1] * d[2] - ref[2] * d[1], ref[2] * d[0] - ref[0] * d[2], ref[0] * d[1] - ref[1] * d[0]); val ul = sqrt(u[0] * u[0] + u[1] * u[1] + u[2] * u[2]); u = v(u[0] / ul, u[1] / ul, u[2] / ul)
+        val w = v(d[1] * u[2] - d[2] * u[1], d[2] * u[0] - d[0] * u[2], d[0] * u[1] - d[1] * u[0])
+        val b = bounds(target); val c = v((b[0] + b[3]) / 2, (b[1] + b[4]) / 2, (b[2] + b[5]) / 2)
+        val half = sqrt((b[3] - b[0]) * (b[3] - b[0]) + (b[4] - b[1]) * (b[4] - b[1]) + (b[5] - b[2]) * (b[5] - b[2])) / 2 + size
+        val pitch = size + gap; val rowH = pitch * sqrt(3.0) / 2
+        val dims = Geo3D.gemDims(cut, size)
+        val out = ArrayList<SObj>(); val centres = ArrayList<DoubleArray>()
+        var row = 0; var yy = -half
+        while (yy <= half && out.size < maxStones) {
+            var xx = -half + (if (row % 2 == 1) pitch / 2 else 0.0)
+            while (xx <= half && out.size < maxStones) {
+                val o = v(c[0] + u[0] * xx + w[0] * yy - d[0] * half * 2, c[1] + u[1] * xx + w[1] * yy - d[1] * half * 2, c[2] + u[2] * xx + w[2] * yy - d[2] * half * 2)
+                var best = -1.0; var bi = -1; var j = 0
+                while (j < target.size) { val h = rayTri(o[0], o[1], o[2], d[0], d[1], d[2], target, j); if (h > 0 && (best < 0 || h < best)) { best = h; bi = j }; j += 9 }
+                if (bi >= 0) {
+                    val t = target; val e1 = v(t[bi + 3] - t[bi], t[bi + 4] - t[bi + 1], t[bi + 5] - t[bi + 2]); val e2 = v(t[bi + 6] - t[bi], t[bi + 7] - t[bi + 1], t[bi + 8] - t[bi + 2])
+                    var nn = v(e1[1] * e2[2] - e1[2] * e2[1], e1[2] * e2[0] - e1[0] * e2[2], e1[0] * e2[1] - e1[1] * e2[0]); val nl = sqrt(nn[0] * nn[0] + nn[1] * nn[1] + nn[2] * nn[2]).takeIf { it > 0 } ?: 1.0
+                    nn = v(nn[0] / nl, nn[1] / nl, nn[2] / nl); if (nn[0] * d[0] + nn[1] * d[1] + nn[2] * d[2] > 0) nn = v(-nn[0], -nn[1], -nn[2])
+                    // keep only stones facing the viewer reasonably square, and away from edges
+                    if (-(nn[0] * d[0] + nn[1] * d[1] + nn[2] * d[2]) > 0.5) {
+                        val off = dims.girdle + lift
+                        val p = v(o[0] + d[0] * best + nn[0] * off, o[1] + d[1] * best + nn[1] * off, o[2] + d[2] * best + nn[2] * off)
+                        if (centres.none { q -> (q[0] - p[0]) * (q[0] - p[0]) + (q[1] - p[1]) * (q[1] - p[1]) + (q[2] - p[2]) * (q[2] - p[2]) < (pitch * 0.92) * (pitch * 0.92) }) {
+                            centres += p
+                            val (rx, ry, rz) = alignY(nn)
+                            out += SObj(0, "Pavé ${out.size + 1}", "gem", mapOf("size" to size), s = cut, mat = "gem", gem = gem, x = p[0], y = p[1], z = p[2], rx = rx, ry = ry, rz = rz, layer = 1)
+                        }
+                    }
+                }
+                xx += pitch
+            }
+            yy += rowH; row++
+        }
+        return out
+    }
+
+    /** Keeps only the triangles on the near side of a section plane (axis, offset), for looking inside. */
+    fun section(t: DoubleArray, axis: Int, at: Double): DoubleArray {
+        val out = ArrayList<Double>(t.size); var i = 0
+        while (i < t.size) { val cc = (t[i + axis] + t[i + 3 + axis] + t[i + 6 + axis]) / 3; if (cc <= at) for (k in 0 until 9) out += t[i + k]; i += 9 }
+        return out.toDoubleArray()
     }
 
     // ---------------- persistence ----------------
