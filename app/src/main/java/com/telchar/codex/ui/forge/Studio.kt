@@ -443,8 +443,19 @@ object Studio {
             "gem" -> Geo3D.gem(o.s.ifEmpty { "round" }, n("size"))
             "prong" -> {
                 val r = n("r"); val h = n("h"); val lean = n("lean") * PI / 180
-                val tip = n("tip")
-                if (abs(tip - 1.0) < 1e-3) Geo3D.rod(v(0.0, 0.0, 0.0), v(-sin(lean) * h, cos(lean) * h, 0.0), r, 10)
+                val tip = n("tip"); val foot = o.p["foot"] ?: 0.0
+                if (foot > 0.01) {
+                    // a claw that sweeps down and in to a foot on the metal below, the way a cast head meets its shank
+                    val fx = o.p["fx"] ?: 0.0; val fz = o.p["fz"] ?: 0.0
+                    val pts = ArrayList<DoubleArray>(); val rad = ArrayList<Double>()
+                    for (i in 0 until 10) { val u = i / 10.0; val a = (1 - u) * (1 - u); val b = 2 * u * (1 - u)
+                        pts += v(a * fx + b * fx * 0.1, a * -foot + b * -foot * 0.35, a * fz + b * fz * 0.1); rad += r * (1.15 - 0.15 * u) }
+                    val m = 12; val rt = r * tip
+                    for (i in 0..m) { val u = i.toDouble() / m; pts += v(-sin(lean) * h * u, cos(lean) * h * u, 0.0); rad += r * (1 + (tip - 1) * u) }
+                    for (i in 1..4) { val a = PI / 2 * i / 4.5; pts += v(-sin(lean) * (h + rt * sin(a)), cos(lean) * (h + rt * sin(a)), 0.0); rad += rt * cos(a) }
+                    Geo3D.tube(pts, rad, 10)
+                }
+                else if (abs(tip - 1.0) < 1e-3) Geo3D.rod(v(0.0, 0.0, 0.0), v(-sin(lean) * h, cos(lean) * h, 0.0), r, 10)
                 else {
                     // tapered claw: radius runs from r at the base to r × tip, finished with a domed end
                     val m = 14; val pts = ArrayList<DoubleArray>(); val rad = ArrayList<Double>()
@@ -665,7 +676,7 @@ object Studio {
                 cat(List(c) { i -> val d = DoubleArray(3); d[ax] = m.b * i; d[(ax + 1) % 3] += m.c * i; moved(t0, d[0], d[1], d[2]) }) }
             "polar" -> { val c = m.a.toInt().coerceIn(1, 120); val spread = m.c.coerceIn(1.0, 360.0) * PI / 180
                 val step = if (spread >= TAU - 1e-6) spread / c else spread / max(1, c - 1)
-                cat(List(c) { i -> val a = i * step - (if (spread >= TAU - 1e-6) 0.0 else spread / 2); rotAxis(moved(t0, if (ax == 0) 0.0 else m.b, if (ax == 0) m.b else 0.0, 0.0), ax, a) }) }
+                cat(List(c) { i -> val a = i * step - (if (spread >= TAU - 1e-6) 0.0 else spread / 2); rotAxis(moved(t0, if (ax == 1) m.b else 0.0, if (ax == 1) 0.0 else m.b, 0.0), ax, a) }) }
             "mirror" -> { val off = m.a
                 val mir = flipWinding(mapPts(t0) { x, y, z, q -> q[0] = x; q[1] = y; q[2] = z; q[ax] = 2 * off - q[ax] }); cat(listOf(t0, mir)) }
             "twist" -> { val bb = bounds(t0); val lo = bb[ax]; val span = max(1e-6, bb[ax + 3] - lo); val deg = m.a * PI / 180
@@ -984,6 +995,31 @@ object Studio {
 
     // ---------------- gem tools ----------------
     /** Builds prongs, a bezel, a gallery or a seat cutter that fit a gem object, in the gem's frame. */
+    /**
+     * The kit for a stone, with every claw given a foot that reaches down to the metal under the stone (the shank
+     * or a plate), so the head is one piece with the ring instead of floating above it.
+     */
+    fun kitOn(scene: Scene, g: SObj, what: String, prongs: Int = 4): List<SObj> {
+        val kit = gemKit(g, what, prongs)
+        val metal = scene.objs.filter { !it.hidden && it.mat == "metal" && it.kind != "prong" && it.kind != "gallery" }
+        if (metal.isEmpty()) return kit
+        val worlds = metal.associate { it.id to world(it) }
+        val m = matrix(g.copy(sx = 1.0, sy = 1.0, sz = 1.0)); val ux = m[3]; val uy = m[4]; val uz = m[5]
+        val xx = m[0]; val xy = m[1]; val xz = m[2]; val zx = m[6]; val zy = m[7]; val zz = m[8]
+        val down = scene.copy(objs = metal)
+        val hit = pick(g.x, g.y, g.z, -ux, -uy, -uz, down, worlds, metalOnly = true) ?: return kit
+        return kit.map { k ->
+            if (k.kind != "prong") return@map k
+            val dx = k.x - g.x; val dy = k.y - g.y; val dz = k.z - g.z
+            val lx = dx * xx + dy * xy + dz * xz; val lz = dx * zx + dy * zy + dz * zz; val ly = dx * ux + dy * uy + dz * uz
+            val drop = ly + hit.dist + 0.6 // from the claw's base down to just inside the metal
+            if (drop <= 0.05) return@map k
+            val rr = hypot(lx, lz).takeIf { it > 1e-6 } ?: return@map k
+            val land = min(rr, 0.9) // feet gather into a tight cluster over the shank
+            k.copy(p = k.p + mapOf("foot" to drop, "fx" to -lx / rr * (rr - land), "fz" to -lz / rr * (rr - land)))
+        }
+    }
+
     fun gemKit(g: SObj, what: String, prongs: Int = 4, prongR: Double = 0.0): List<SObj> {
         val cut = g.s.ifEmpty { "round" }; val size = g.n("size"); val d = Geo3D.gemDims(cut, size)
         val m = matrix(g.copy(sx = 1.0, sy = 1.0, sz = 1.0))
@@ -1339,14 +1375,14 @@ object Studio {
                 s = s.add(SObj(0, "Shank", "shank", s = "comfort"))
                 val gem = SObj(0, "Centre stone", "gem", mapOf("size" to 6.5), s = "round", mat = "gem", y = Geo3D.ringId(7.0) / 2 + 1.8 + 3.4)
                 s = s.add(gem); val g = s.selected!!
-                s = s.addAll(gemKit(g, "prongs", 6)); s = s.addAll(gemKit(g, "gallery"))
+                s = s.addAll(kitOn(s, g, "prongs", 6)); s = s.addAll(gemKit(g, "gallery"))
                 s = s.copy(sel = g.id)
             }
             "halo" -> {
                 s = s.add(SObj(0, "Shank", "shank", mapOf("wTop" to 2.4, "wBot" to 2.0), s = "D-shape"))
                 val top = Geo3D.ringId(7.0) / 2 + 1.8 + 3.0
                 s = s.add(SObj(0, "Centre stone", "gem", mapOf("size" to 6.0), s = "round", mat = "gem", y = top)); val g = s.selected!!
-                s = s.addAll(gemKit(g, "prongs", 4))
+                s = s.addAll(kitOn(s, g, "prongs", 4))
                 s = s.add(SObj(0, "Halo stones", "gem", mapOf("size" to 1.3), s = "round", mat = "gem", y = top - 0.5, mods = listOf(Mod("polar", 18.0, 3.95, 360.0, 1))))
                 s = s.add(SObj(0, "Halo frame", "torus", mapOf("R" to 3.95, "r" to 0.75, "seg" to 72.0), y = top - 1.7, rx = 90.0))
             }
@@ -1365,11 +1401,11 @@ object Studio {
                 s = s.add(SObj(0, "Shank", "shank", mapOf("wTop" to 2.8, "wBot" to 2.0, "tTop" to 1.9, "tBot" to 1.5), s = "comfort"))
                 val r = Geo3D.ringId(7.0) / 2 + 1.9
                 s = s.add(SObj(0, "Centre stone", "gem", mapOf("size" to 5.5), s = "round", mat = "gem", y = r + 2.9)); val g = s.selected!!
-                s = s.addAll(gemKit(g, "prongs", 4))
+                s = s.addAll(kitOn(s, g, "prongs", 4))
                 for (side in listOf(-1, 1)) {
                     val deg = 25.0 * side; val a = deg * PI / 180; val rr = r + 2.2
                     s = s.add(SObj(0, if (side < 0) "Left stone" else "Right stone", "gem", mapOf("size" to 4.0), s = "round", mat = "gem", x = rr * sin(a), y = rr * cos(a), rz = -deg))
-                    s = s.addAll(gemKit(s.selected!!, "prongs", 4))
+                    s = s.addAll(kitOn(s, s.selected!!, "prongs", 4))
                 }
                 s = s.copy(sel = g.id)
             }
@@ -1378,7 +1414,7 @@ object Studio {
                 val us = 6.5; val t = 2.0; val size = 2.2
                 s = s.add(SObj(0, "Band", "shank", mapOf("us" to us, "wTop" to 3.0, "wBot" to 3.0, "tTop" to t, "tBot" to t), s = "flat"))
                 val rOut = Geo3D.ringId(us) / 2 + t; val count = floor(2 * PI * rOut / (size + 0.25)).toDouble()
-                s = s.add(SObj(0, "Eternity stones", "gem", mapOf("size" to size), s = "round", mat = "gem", mods = listOf(Mod("polar", count, rOut - 0.35, 360.0, 2)))); val g = s.selected!!
+                s = s.add(SObj(0, "Eternity stones", "gem", mapOf("size" to size), s = "round", mat = "gem", mods = listOf(Mod("polar", count, rOut - 0.2, 360.0, 2)))); val g = s.selected!!
                 s = s.addAll(gemKit(g.copy(mods = emptyList()), "cutter").map { it.copy(mods = g.mods) })
                 s = s.copy(sel = g.id)
             }

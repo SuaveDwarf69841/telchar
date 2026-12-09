@@ -862,10 +862,10 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     item {
                         Controls {
                             FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                listOf(3, 4, 6, 8).forEach { k -> Chip("+ $k prongs", false) { st.change(withKit(sc, sel, Studio.gemKit(sel, "prongs", k))) } }
+                                listOf(3, 4, 6, 8).forEach { k -> Chip("+ $k prongs", false) { st.change(withKit(sc, sel, Studio.kitOn(sc, sel, "prongs", k))) } }
                                 Chip("+ Bezel", false) { st.change(withKit(sc, sel, Studio.gemKit(sel, "bezel"))) }
                                 Chip("+ Halo", false, color = Forge.Mithril) { st.change(withKit(sc, sel, Studio.gemKit(sel, "halo"))) }
-                                Chip("+ Basket", false) { st.change(withKit(sc, sel, Studio.gemKit(sel, "basket", 4))) }
+                                Chip("+ Basket", false) { st.change(withKit(sc, sel, Studio.kitOn(sc, sel, "basket", 4))) }
                                 Chip("+ Gallery", false) { st.change(withKit(sc, sel, Studio.gemKit(sel, "gallery"))) }
                                 Chip("+ Seat cutter", false, color = Forge.Rose) { st.change(withKit(sc, sel, Studio.gemKit(sel, "cutter"))) }
                             }

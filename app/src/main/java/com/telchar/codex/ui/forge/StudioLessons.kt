@@ -74,7 +74,7 @@ object StudioLessons {
                     it.add(SObj(0, "Centre stone", "gem", mapOf("size" to 6.5), s = "round", mat = "gem", y = top + 3.4))
                 },
                 LessonStep("Add six prongs. CAD prongs are made 0.5 mm taller than the crown so the setter has metal to push over.", "Add 6 prongs") { s ->
-                    s.objs.lastOrNull { it.kind == "gem" }?.let { g -> s.addAll(Studio.gemKit(g, "prongs", 6)).select(g.id) } ?: s
+                    s.objs.lastOrNull { it.kind == "gem" }?.let { g -> s.addAll(Studio.kitOn(s, g, "prongs", 6)).select(g.id) } ?: s
                 },
                 LessonStep("Tie the prongs together with a gallery rail under the girdle. It stops prongs splaying and lets light in.", "Add gallery") { s ->
                     s.objs.lastOrNull { it.kind == "gem" }?.let { g -> s.addAll(Studio.gemKit(g, "gallery")).select(g.id) } ?: s
@@ -185,9 +185,9 @@ object StudioLessons {
                 },
                 LessonStep("Work out the count. The outside circumference is (ID + 2 × thickness) × π ≈ 66.9 mm. Each 2.2 mm stone needs 0.25 mm for the claw between it and the next, so 66.9 ÷ 2.45 = 27.3: round down to 26 so the gaps stay even.", "Add 26 stones") { s ->
                     val rOut = Geo3D.ringId(6.5) / 2 + 2.0
-                    s.add(SObj(0, "Eternity stones", "gem", mapOf("size" to 2.2), s = "round", mat = "gem", mods = listOf(Mod("polar", 26.0, rOut - 0.35, 360.0, 2))))
+                    s.add(SObj(0, "Eternity stones", "gem", mapOf("size" to 2.2), s = "round", mat = "gem", mods = listOf(Mod("polar", 26.0, rOut - 0.2, 360.0, 2))))
                 },
-                LessonStep("The girdle sits 0.35 mm under the surface so there's metal to raise beads or push claws over. Add one seat cutter and give it the same polar array: every seat lines up with its stone.", "Add cutters") { s ->
+                LessonStep("The girdle sits 0.2 mm under the surface so there's metal to raise beads or push claws over. Add one seat cutter and give it the same polar array: every seat lines up with its stone.", "Add cutters") { s ->
                     s.objs.lastOrNull { it.kind == "gem" }?.let { g -> s.addAll(Studio.gemKit(g.copy(mods = emptyList()), "cutter").map { it.copy(mods = g.mods) }).select(g.id) } ?: s
                 },
                 LessonStep("Cut all 26 seats in one subtraction.", "Cut seats", ::cutAll),

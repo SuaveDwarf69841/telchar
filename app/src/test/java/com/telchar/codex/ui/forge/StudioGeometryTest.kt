@@ -154,6 +154,23 @@ class StudioGeometryTest {
         }
     }
 
+    @Test fun clawsReachDownIntoTheShank() {
+        for (k in listOf("solitaire", "halo", "trilogy")) {
+            val s = Studio.template(k); val shank = Studio.world(s.objs.first { it.kind == "shank" })
+            s.objs.filter { it.kind == "prong" }.forEach { p ->
+                assertTrue("$k ${p.name} doesn't touch the shank", Geo3D.volume(Csg.intersect(Studio.world(p), shank)) > 0.05)
+            }
+        }
+    }
+
+    @Test fun eternityStonesFaceOutward() {
+        val s = Studio.template("eternity"); val g = s.objs.first { it.kind == "gem" }
+        // a lone stone at the top of the array, table up: its copy sits at the top centre of the ring
+        val one = Studio.world(g.copy(mods = listOf(g.mods[0].copy(a = 1.0))))
+        val b = Studio.boundsOf(one)
+        assertTrue("stone should sit square on top", abs((b[0] + b[3]) / 2) < 0.05 && b[4] - b[1] < b[3] - b[0])
+    }
+
     @Test fun sceneSurvivesJson() {
         val s = Studio.template("trilogy")
         val r = Studio.fromJson(Studio.toJson(s))
