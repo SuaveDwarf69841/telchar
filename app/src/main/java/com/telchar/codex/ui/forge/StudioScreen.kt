@@ -547,6 +547,12 @@ fun StudioScreen(onMode: (String) -> Unit) {
                         Readout("Size W×H×D", "${f1(b[3] - b[0])}×${f1(b[4] - b[1])}×${f1(b[5] - b[2])} mm", modifier = Modifier.weight(1f))
                         Readout("Volume · wax", "${f1(stats.metalMm3)} mm³ · ${f2(stats.metalMm3 / 1000 * 1.0)} g", modifier = Modifier.weight(1f))
                     }
+                    val sched = remember(sc.objs) { Studio.schedule(sc) }
+                    if (sched.isNotEmpty()) Plate(accent = Forge.Mithril, padding = 12.dp) {
+                        Eyebrow("Stone schedule", color = Forge.Mithril)
+                        Spacer(Modifier.height(4.dp))
+                        sched.forEach { l -> Text("${l.count} × ${GEMS[l.gem].name} ${l.cut} ${f2(l.size)} mm · ${f2(l.ct)} ct each · ${f2(l.ct * l.count)} ct", color = Forge.Text, style = MaterialTheme.typography.bodySmall, fontFamily = Mono) }
+                    }
                     if (stats.byMetal.size > 1) Text(stats.byMetal.entries.joinToString(" · ") { (k, v) -> "${METALS[k].name} ${f2(v / 1000 * METALS[k].density)} g" }, color = Forge.Muted, style = MaterialTheme.typography.bodySmall, fontFamily = Mono)
                     Text("Weights add every metal object. Where parts overlap, Union them for an exact figure.", color = Forge.Faint, style = MaterialTheme.typography.bodySmall)
                     Choices(METALS.map { it.name }, metal.name) { n -> st.change(sc.copy(metal = METALS.indexOfFirst { it.name == n })) }
@@ -766,6 +772,11 @@ fun StudioScreen(onMode: (String) -> Unit) {
                                 pick.forEach { s1 = s1.remove(it.id) }
                                 st.change(s1.copy(sel = sel.id))
                             }
+                            if (sel.mat == "metal") Chip("+ Sprue under this", false) {
+                                val b = worlds[sel.id]?.let { Studio.boundsOf(it) } ?: return@Chip
+                                val sp = SObj(0, "Sprue", "sprue", mapOf("d" to 2.5, "h" to 6.0, "flare" to 1.6), x = (b[0] + b[3]) / 2, y = b[1] - 6.0 + 0.4, z = (b[2] + b[5]) / 2)
+                                st.change(sc.add(sp))
+                            }
                             Chip("⇩ Drop onto part below", false) { st.edit(Studio.dropOnto(sel, sc, worlds), false) }
                             Chip("Bake to mesh", false) { worlds[sel.id]?.let { st.change(sc.replace(SObj(sel.id, sel.name, "mesh", baked = Baked(it), mat = sel.mat, gem = sel.gem, layer = sel.layer))) } }
                         }
@@ -818,7 +829,7 @@ fun StudioScreen(onMode: (String) -> Unit) {
                     Column(Modifier.weight(1f)) {
                         Text(o.name, color = if (o.hidden) Forge.Faint else Forge.Text, style = MaterialTheme.typography.bodyMedium)
                         val wt = worlds[o.id]?.let { kotlin.math.abs(Geo3D.volume(it)) } ?: 0.0
-                        Text((when (o.mat) { "metal" -> "${f2(wt / 1000 * METALS[if (o.metal in METALS.indices) o.metal else sc.metal].density)} g · "; "gem" -> "${f2(wt / 1000 * GEMS[o.gem].sg / 0.2)} ct · "; else -> "" }) + Studio.label(o.kind) + (if (o.mods.isNotEmpty()) " · " + o.mods.joinToString(" › ") { m -> Studio.MODS.firstOrNull { it.first == m.type }?.second ?: m.type } else ""), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+                        Text((when (o.mat) { "metal" -> "${f2(wt / 1000 * METALS[if (o.metal in METALS.indices) o.metal else sc.metal].density)} g · "; "gem" -> "${f2(if (o.kind == "gem") Studio.carats(o.s.ifEmpty { "round" }, o.n("size") * abs(o.sx), o.gem) * Studio.gemPieces(o) else wt / 1000 * GEMS[o.gem].sg / 0.2)} ct · "; else -> "" }) + Studio.label(o.kind) + (if (o.mods.isNotEmpty()) " · " + o.mods.joinToString(" › ") { m -> Studio.MODS.firstOrNull { it.first == m.type }?.second ?: m.type } else ""), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
                     }
                     if (sc.sel != null && o.id != sc.sel) Text(if (o.id in sc.extra) "⊖" else "⊕", color = Forge.Ember, modifier = Modifier.clickable { st.change(sc.copy(extra = if (o.id in sc.extra) sc.extra - o.id else sc.extra + o.id)) }.padding(8.dp))
                     Text(if (o.hidden) "◌" else "◉", color = Forge.Muted, modifier = Modifier.clickable { st.change(sc.replace(o.copy(hidden = !o.hidden))) }.padding(8.dp))
@@ -990,6 +1001,11 @@ private fun ObjectPanel(o: SObj, st: StudioState) {
         Studio.params(o.kind).forEach { p ->
             SliderRow(p.label, o.n(p.key), p.min, p.max, p.step, p.unit) { st.edit(o.with(p.key, it)) }
         }
+        if (o.kind == "gem") {
+            val cut = o.s.ifEmpty { "round" }; val ct = Studio.carats(cut, o.n("size"), o.gem)
+            SliderRow("Carat weight", (ct * 100).roundToInt() / 100.0, 0.005, 10.0, 0.01, "ct") { c -> st.edit(o.with("size", Studio.sizeForCarats(cut, max(0.005, c), o.gem))) }
+        }
+        if (o.kind == "sprue") Text("Sprues feed molten metal into the mould. Put the flared end on the thickest part of the piece so it fills last-to-first without porosity; it counts toward weight until you cut it off.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
         if (o.kind == "shank") Text("US ${fmt(o.n("us"))} · inside Ø ${f2(Geo3D.ringId(o.n("us")))} mm", color = Forge.Muted, style = MaterialTheme.typography.bodySmall, fontFamily = Mono)
         if (o.kind == "mesh") Text("A baked mesh of ${"%,d".format((o.baked?.t?.size ?: 0) / 9)} triangles. Move, rotate, scale and add modifiers as usual.", color = Forge.Muted, style = MaterialTheme.typography.bodySmall)
         NOTES[o.kind]?.let { Plate(accent = Forge.Mithril) { Eyebrow("At the bench", color = Forge.Mithril); Spacer(Modifier.height(4.dp)); Text(it, color = Forge.Text, style = MaterialTheme.typography.bodySmall) } }

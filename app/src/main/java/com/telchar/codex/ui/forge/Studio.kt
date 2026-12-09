@@ -14,6 +14,7 @@ import kotlin.math.floor
 import kotlin.math.hypot
 import kotlin.math.max
 import kotlin.math.min
+import kotlin.math.roundToInt
 import kotlin.math.sin
 import kotlin.math.sqrt
 
@@ -75,7 +76,7 @@ object Studio {
     val PARTS = listOf(
         "shank" to "Ring shank", "gem" to "Gem", "prong" to "Prong", "bezel" to "Bezel cup", "gallery" to "Gallery rail", "bead" to "Bead",
         "jumpring" to "Jump ring", "bail" to "Bail", "twist" to "Twisted wire", "scroll" to "Filigree scroll", "rope" to "Rope border",
-        "beadwire" to "Beaded wire", "chain" to "Chain", "heart" to "Heart", "star" to "Star", "leaf" to "Leaf", "text" to "Lettering", "cutter" to "Seat cutter",
+        "beadwire" to "Beaded wire", "chain" to "Chain", "heart" to "Heart", "star" to "Star", "leaf" to "Leaf", "text" to "Lettering", "cutter" to "Seat cutter", "sprue" to "Casting sprue",
     )
     val CURVE_KINDS = listOf("revolve" to "Revolve", "extrude" to "Extrude", "wire" to "Wire on path", "sweepring" to "Ring from profile", "railsweep" to "Rail sweep", "loft" to "Loft A→B")
     val MODS = listOf(
@@ -115,6 +116,7 @@ object Studio {
         "leaf" -> mapOf("l" to 16.0, "w" to 7.0, "t" to 0.8, "veins" to 1.0)
         "text" -> mapOf("h" to 3.0, "wire" to 0.25)
         "cutter" -> mapOf("size" to 6.5, "hole" to 0.6, "depth" to 6.0)
+        "sprue" -> mapOf("d" to 2.5, "h" to 6.0, "flare" to 1.6)
         "revolve" -> mapOf("seg" to 48.0, "angle" to 360.0)
         "extrude" -> mapOf("depth" to 1.5, "bevel" to 0.0)
         "wire" -> mapOf("wire" to 0.6, "closed" to 0.0)
@@ -152,6 +154,7 @@ object Studio {
         "star" -> listOf(Param("size", "Size", 3.0, 60.0, 0.5), Param("t", "Thickness", 0.3, 8.0, 0.05), Param("points", "Points", 3.0, 12.0, 1.0, ""), Param("inner", "Inner ratio", 0.15, 0.9, 0.01, ""))
         "leaf" -> listOf(Param("l", "Length", 3.0, 60.0, 0.5), Param("w", "Width", 1.0, 30.0, 0.5), Param("t", "Thickness", 0.3, 4.0, 0.05), Param("veins", "Veins", 0.0, 1.0, 1.0, ""))
         "text" -> listOf(Param("h", "Letter height", 0.8, 20.0, 0.1), Param("wire", "Stroke radius", 0.08, 1.5, 0.02))
+        "sprue" -> listOf(Param("d", "Diameter", 0.8, 6.0, 0.1), Param("h", "Length", 2.0, 20.0, 0.5), Param("flare", "Flare at the part", 1.0, 2.5, 0.05, "×"))
         "cutter" -> listOf(Param("size", "Stone length", 0.7, 25.0, 0.05), Param("hole", "Hole ratio", 0.0, 0.9, 0.05, ""), Param("depth", "Through depth", 1.0, 30.0, 0.5))
         "revolve" -> listOf(Param("seg", "Segments", 6.0, 128.0, 2.0, ""), Param("angle", "Angle", 10.0, 360.0, 5.0, "°"))
         "extrude" -> listOf(Param("depth", "Depth", 0.1, 40.0, 0.05), Param("bevel", "Bevel", 0.0, 2.0, 0.05))
@@ -518,6 +521,11 @@ object Studio {
                     Geo3D.tube(P, List(P.size) { r }, 6)
                 })
             }
+            "sprue" -> {
+                // a feed sprue: plain rod from the tree (y = 0) flaring where it meets the piece (y = h)
+                val r = n("d") / 2; val h = n("h"); val fl = n("flare")
+                lathe(listOf(doubleArrayOf(0.0, 0.0), doubleArrayOf(r, 0.0), doubleArrayOf(r, h * 0.7), doubleArrayOf(r * (1 + (fl - 1) * 0.4), h * 0.88), doubleArrayOf(r * fl, h), doubleArrayOf(0.0, h)), 24)
+            }
             "cutter" -> {
                 // gem-shaped seat cutter: girdle cylinder, crown clearance, pavilion cone and a through-hole
                 val cut = o.s.ifEmpty { "round" }; val d = Geo3D.gemDims(cut, n("size"))
@@ -701,7 +709,10 @@ object Studio {
             tris += w.size / 9; all += w
             when (o.mat) {
                 "metal" -> { val vv = abs(Geo3D.volume(w)); vol += vv; val k = if (o.metal in METALS.indices) o.metal else scene.metal; by[k] = (by[k] ?: 0.0) + vv }
-                "gem" -> { val g = GEMS[o.gem.coerceIn(0, GEMS.lastIndex)]; val vv = abs(Geo3D.volume(w)); val pieces = gemPieces(o); ct += vv / 1000 * g.sg / 0.2; count += pieces }
+                "gem" -> { val g = GEMS[o.gem.coerceIn(0, GEMS.lastIndex)]; val pieces = gemPieces(o)
+                    ct += if (o.kind == "gem" && o.mods.none { it.on && it.type !in setOf("array", "polar", "mirror") } && abs(o.sx - o.sy) + abs(o.sy - o.sz) < 1e-6)
+                        carats(o.s.ifEmpty { "round" }, o.n("size") * abs(o.sx), o.gem) * pieces else abs(Geo3D.volume(w)) / 1000 * g.sg / 0.2
+                    count += pieces }
             }
         }
         return Stats(vol, ct, count, bounds(cat(all)), tris, by)
@@ -980,6 +991,33 @@ object Studio {
         }
         return o.copy(y = o.y + (top - b[1]))
     }
+
+    /**
+     * Carats of one stone: the trade's estimating formulas (length × width × depth × a factor per cut, as used by
+     * dealers and setters), scaled from diamond to the gem's specific gravity. Cabochons use the solid's volume.
+     */
+    fun carats(cut: String, size: Double, gem: Int): Double {
+        val g = GEMS[gem.coerceIn(0, GEMS.lastIndex)]; val d = Geo3D.gemDims(cut, size); val depth = d.crown + d.pav + 2 * d.girdle
+        val k = when (cut) {
+            "round" -> return d.l * d.l * depth * 0.0061 * g.sg / 3.52
+            "oval" -> return ((d.l + d.w) / 2).let { it * it } * depth * 0.0062 * g.sg / 3.52
+            "princess", "baguette" -> 0.0083; "cushion" -> 0.0081; "emerald", "asscher", "radiant" -> 0.0080
+            "pear", "heart" -> 0.0059; "marquise" -> 0.00565; "trillion" -> 0.0057
+            else -> return abs(Geo3D.volume(Geo3D.gem(cut, size))) / 1000 * g.sg / 0.2
+        }
+        return d.l * d.w * depth * k * g.sg / 3.52
+    }
+
+    /** Stone length that gives the carat weight (volume grows with the cube of size). */
+    fun sizeForCarats(cut: String, ct: Double, gem: Int): Double = Math.cbrt(ct / carats(cut, 1.0, gem))
+
+    class StoneLine(val gem: Int, val cut: String, val size: Double, val count: Int, val ct: Double)
+
+    /** Stones grouped by gem, cut and size for ordering: what you would send a stone dealer. */
+    fun schedule(s: Scene): List<StoneLine> = s.objs.filter { it.mat == "gem" && it.kind == "gem" && !it.hidden }
+        .groupBy { Triple(it.gem, it.s.ifEmpty { "round" }, (it.n("size") * abs(it.sx) * 20).roundToInt() / 20.0) }
+        .map { (k, list) -> val count = list.sumOf { gemPieces(it) }; StoneLine(k.first, k.second, k.third, count, carats(k.second, k.third, k.first)) }
+        .sortedWith(compareBy({ -it.size }, { it.cut }))
 
     // ---------------- persistence ----------------
     private fun enc(t: DoubleArray): String {
