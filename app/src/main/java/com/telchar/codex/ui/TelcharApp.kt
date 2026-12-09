@@ -36,6 +36,8 @@ import com.telchar.codex.ui.screens.CodexScreen
 import com.telchar.codex.ui.screens.DisciplineScreen
 import com.telchar.codex.ui.screens.EraScreen
 import com.telchar.codex.ui.screens.HallScreen
+import com.telchar.codex.ui.screens.CalcScreen
+import com.telchar.codex.ui.screens.PathScreen
 import com.telchar.codex.ui.screens.SearchScreen
 import com.telchar.codex.ui.screens.TableScreen
 import com.telchar.codex.ui.screens.TablesScreen
@@ -63,6 +65,8 @@ class Nav(private val c: NavHostController) {
     fun era(id: String) = c.navigate("era/$id")
     fun table(id: String) = c.navigate("table/$id")
     fun search() = c.navigate("search")
+    fun path(id: String) = c.navigate("path/$id")
+    fun calc(id: String) = c.navigate("calc/$id")
     fun tab(route: String) = c.navigate(route) {
         popUpTo(c.graph.findStartDestination().id) { saveState = true }
         launchSingleTop = true
@@ -114,6 +118,8 @@ fun TelcharApp() {
                 composable("technique/{id}") { TechniqueScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("era/{id}") { EraScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("table/{id}") { TableScreen(nav, it.arguments?.getString("id").orEmpty()) }
+                composable("path/{id}") { PathScreen(nav, it.arguments?.getString("id").orEmpty()) }
+                composable("calc/{id}") { CalcScreen(nav, it.arguments?.getString("id").orEmpty()) }
             }
         }
     }

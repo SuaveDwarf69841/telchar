@@ -73,8 +73,18 @@ data class RefTable(
     val rows: List<List<String>>,
 )
 
+data class LearningPath(
+    val id: String,
+    val name: String,
+    val glyph: String,
+    val accent: Long,
+    val blurb: String,
+    val steps: List<String>,
+)
+
 data class Codex(
     val disciplines: List<Discipline>,
+    val paths: List<LearningPath>,
     val techniques: List<Technique>,
     val eras: List<Era>,
     val tables: List<RefTable>,
@@ -87,6 +97,7 @@ data class Codex(
     fun era(id: String) = eraById[id]
     fun discipline(id: String) = discById[id]
     fun table(id: String) = tables.firstOrNull { it.id == id }
+    fun path(id: String) = paths.firstOrNull { it.id == id }
     fun techniquesFor(disciplineId: String) =
         techniques.filter { it.discipline == disciplineId }.sortedBy { it.level }
 }

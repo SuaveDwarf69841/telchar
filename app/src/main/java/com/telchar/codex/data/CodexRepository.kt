@@ -19,6 +19,7 @@ object CodexRepository {
         synchronized(this) {
             cached?.let { return it }
             val disciplines = mutableListOf<Discipline>()
+            val paths = mutableListOf<LearningPath>()
             val techniques = mutableListOf<Technique>()
             val eras = mutableListOf<Era>()
             val tables = mutableListOf<RefTable>()
@@ -28,12 +29,20 @@ object CodexRepository {
                 val text = assets.open("codex/$file").bufferedReader().use { it.readText() }
                 val root = JSONObject(text)
                 root.optJSONArray("disciplines")?.forEachObject { disciplines += it.toDiscipline() }
+                root.optJSONArray("paths")?.forEachObject {
+                    paths += LearningPath(
+                        it.getString("id"), it.getString("name"), it.optString("glyph", "I"),
+                        java.lang.Long.parseLong(it.optString("accent", "5FE3D6").removePrefix("#"), 16) or 0xFF000000,
+                        it.optString("blurb"), it.optJSONArray("steps").strings(),
+                    )
+                }
                 root.optJSONArray("techniques")?.forEachObject { techniques += it.toTechnique() }
                 root.optJSONArray("eras")?.forEachObject { eras += it.toEra() }
                 root.optJSONArray("tables")?.forEachObject { tables += it.toTable() }
             }
             return Codex(
                 disciplines = disciplines,
+                paths = paths,
                 techniques = techniques,
                 eras = eras.sortedBy { it.startYear },
                 tables = tables,

@@ -4,7 +4,7 @@ Exits non-zero on errors; prints warnings for dangling links."""
 import json, pathlib, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/codex"
-data = {"disciplines": [], "techniques": [], "eras": [], "tables": []}
+data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": []}
 errors, warnings = [], []
 for f in sorted(root.glob("*.json")):
     try:
@@ -23,7 +23,11 @@ def ids(kind):
         seen[x["id"]] = x["_file"]
     return set(seen)
 
-disc, tech, eras, tables = ids("disciplines"), ids("techniques"), ids("eras"), ids("tables")
+disc, tech, eras, tables, paths = ids("disciplines"), ids("techniques"), ids("eras"), ids("tables"), ids("paths")
+for p in data["paths"]:
+    for r in p.get("steps", []):
+        if r not in tech:
+            errors.append(f"path {p['id']}: technique '{r}' not found")
 for t in data["techniques"]:
     where = f"{t['_file']}:{t['id']}"
     if t["discipline"] not in disc:
@@ -33,6 +37,8 @@ for t in data["techniques"]:
     for s in t.get("steps", []):
         if not s.get("t") or not s.get("d"):
             errors.append(f"{where}: step missing t/d")
+        if "f" in s and not 0 <= s["f"] < len(t.get("figs", [])):
+            errors.append(f"{where}: step figure index {s['f']} out of range")
     for s in t.get("specs", []):
         if len(s) != 2:
             errors.append(f"{where}: spec must be a [key, value] pair")
@@ -57,6 +63,6 @@ for w in warnings:
     print("warning:", w)
 for e in errors:
     print("ERROR:", e)
-print(f"{len(disc)} disciplines, {len(tech)} techniques, {len(eras)} eras, {len(tables)} tables; "
+print(f"{len(paths)} paths, {len(disc)} disciplines, {len(tech)} techniques, {len(eras)} eras, {len(tables)} tables; "
       f"{len(errors)} errors, {len(warnings)} warnings")
 sys.exit(1 if errors or (strict and warnings) else 0)

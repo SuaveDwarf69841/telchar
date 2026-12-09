@@ -4,7 +4,7 @@ import json, pathlib, shutil, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 src, out = root / "web", root / "web/dist"
 out.mkdir(parents=True, exist_ok=True)
-merged = {"disciplines": [], "techniques": [], "eras": [], "tables": []}
+merged = {"disciplines": [], "paths": [], "techniques": [], "eras": [], "tables": []}
 for f in sorted((root / "app/src/main/assets/codex").glob("*.json")):
     obj = json.loads(f.read_text(encoding="utf-8"))
     for k in merged:

@@ -88,7 +88,12 @@ const views = {
       <p class="muted small" style="margin:0">Every technique of metal and stone, from the first hammered gold to modern CAD. Learn it, log it, design it.</p></div>
       <div class="plate" style="--accent:var(--ember)"><div class="row">${ring(m / n)}<div><div class="eb" style="--accent:var(--ember)">Mastery</div>
       <h3 style="font-size:19px">${m} / ${C.techniques.length} techniques</h3><div class="lab">${P.marked.size} marked · ${C.eras.length} ages · ${C.tables.length} tables</div></div></div></div>
-      <div class="sec"><div class="eb">Choose a path</div><h2>Disciplines</h2></div>
+      ${(C.paths || []).length ? `<div class="sec"><div class="eb">Guided curriculum</div><h2>Learning paths</h2></div>` + C.paths.map(p => {
+        const done = p.steps.filter(id => P.mastered.has(id)).length, next = tech(p.steps.find(id => !P.mastered.has(id)));
+        return `<a class="plate" style="--accent:${p.accent}" href="#p-${p.id}"><div class="row"><div class="hex" style="--accent:${p.accent};width:44px;height:44px;font-size:13px">${esc(p.glyph)}</div>
+          <div class="grow"><h3>${esc(p.name)}</h3><div class="lab" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${next ? 'Next: ' + esc(next.title) : 'Path complete'}</div></div>
+          <span class="lab" style="color:${p.accent};font-size:13px">${done}/${p.steps.length}</span></div><div class="bar"><i style="width:${done / p.steps.length * 100}%"></i></div></a>`; }).join('') : ''}
+      <div class="sec"><div class="eb">Choose a craft</div><h2>Disciplines</h2></div>
       <div class="hscroll">${C.disciplines.map(d => { const l = techsFor(d.id);
         return `<a class="plate" style="--accent:${d.accent}" href="#d-${d.id}"><div class="hex" style="--accent:${d.accent}">${esc(d.glyph)}</div>
         <h3 style="margin-top:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(d.name)}</h3><div class="lab">${l.filter(t => P.mastered.has(t.id)).length} / ${l.length} learned</div></a>`; }).join('')}</div>
@@ -134,6 +139,20 @@ const views = {
       (eras.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Seen in the ages</div></div><div class="tags">${eras.map(e => `<a class="tag" style="--c:var(--gold)" href="#e-${e.id}">${esc(e.name)}</a>`).join('')}</div>` : '') +
       (rel.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Related techniques</div></div>${rel.map(techRow).join('')}` : '');
   },
+  p(id) {
+    const p = (C.paths || []).find(x => x.id === id); if (!p) return views.hall();
+    const steps = p.steps.map(tech).filter(Boolean), ni = steps.findIndex(t => !P.mastered.has(t.id));
+    return header(p.name, `Learning path · ${steps.filter(t => P.mastered.has(t.id)).length}/${steps.length} mastered`, p.accent, true) +
+      `<p class="pad" style="color:rgba(232,238,244,.85)">${esc(p.blurb)}</p>` +
+      steps.map((t, i) => { const done = P.mastered.has(t.id), nx = i === ni;
+        return `<div class="row" style="align-items:flex-start;gap:0;padding-left:16px"><span class="step" style="all:unset;margin-top:22px;width:28px;height:28px;flex:none;display:grid;place-items:center;font:600 12px var(--mono);
+          border:1px solid ${done || nx ? p.accent : 'var(--line)'};background:${done ? p.accent : 'transparent'};color:${done ? 'var(--void)' : nx ? p.accent : 'var(--muted)'}">${done ? '✓' : i + 1}</span>
+          <div class="grow">${techRow(t).replace('class="plate"', 'class="plate" style="margin-left:8px"')}${nx ? `<div class="lab" style="color:${p.accent};margin:0 0 6px 24px">▲ Start here</div>` : ''}</div></div>`; }).join('');
+  },
+  c(id) {
+    const c = CALC.find(x => x.id === id); if (!c) return views.tables();
+    return header(c.title, 'Bench calculator', '#FF9A3D', true) + `<p class="pad muted small">${esc(c.blurb)}</p><div class="ctl" id="calc" data-calc="${c.id}">${c.form()}</div><div id="calcout" class="readout" style="margin-top:6px"></div><div id="calcnote"></div>`;
+  },
   ages() {
     return header('Ages of the Craft', `${C.eras.length} eras · timeline`, '#E8C46A', false) +
       (C.eras.length ? C.eras.map(e => `<div class="tl"><div class="rail"></div><a class="plate" style="--accent:var(--gold)" href="#e-${e.id}">${e.fig ? `<div style="margin-bottom:10px">${figSvg({...e.fig, cap: ''})}</div>` : ''}
@@ -154,6 +173,8 @@ const views = {
   tables() {
     const groups = {}; C.tables.forEach(t => (groups[t.group] ??= []).push(t));
     return header('Bench Tables', 'Reference data', '#D9E2EA', false) +
+      `<div class="sec" style="--accent:var(--ember);padding-top:8px"><div class="eb">Bench calculators</div></div>` +
+      CALC.map(c => `<a class="plate" style="--accent:var(--ember)" href="#c-${c.id}"><h3>${esc(c.title)}</h3><div class="lab">${esc(c.blurb)}</div></a>`).join('') +
       (C.tables.length ? Object.entries(groups).map(([g, ts]) => `<div class="sec" style="--accent:var(--silver);padding-top:16px"><div class="eb">${esc(g)}</div></div>` +
         ts.map(t => `<a class="plate" style="--accent:var(--silver)" href="#b-${t.id}"><h3>${esc(t.title)}</h3><div class="lab" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${t.rows.length} rows · ${esc(t.columns.join(' · '))}</div></a>`).join('')).join('')
         : '<p class="empty">Tables are being inscribed in a later development cycle.</p>');
@@ -171,6 +192,38 @@ const views = {
     return (window.TelcharForge ? window.TelcharForge(C) : header('The Forge', 'Jewellery CAD', '#FF9A3D', false) + '<p class="empty">The parametric ring and pendant designer arrives in a later development cycle.</p>');
   }
 };
+
+const METALS_W = [['Sterling silver', 10.36], ['Fine silver', 10.49], ['9k yellow', 11.2], ['14k yellow', 13.1], ['18k yellow', 15.5], ['18k rose', 15.1], ['18k white', 15.9], ['22k yellow', 17.8], ['Platinum 950', 21.0], ['Palladium 950', 12.0], ['Copper', 8.96], ['Brass', 8.5], ['Titanium', 4.51]];
+const fld = (id, label, v) => `<label><span>${label}</span><input class="field" style="width:100%;margin:0" id="${id}" type="number" step="any" inputmode="decimal" value="${v}"></label>`;
+const msel = (id, label, v) => `<label><span>${label}</span><select id="${id}">${METALS_W.map((m, i) => `<option value="${i}" ${i === v ? 'selected' : ''}>${m[0]}</option>`).join('')}</select></label>`;
+const out = (l, v) => `<div class="spec" style="grid-column:1/-1"><div class="lab">${esc(l)}</div><b style="font-size:20px;color:var(--ember)">${esc(v)}</b></div>`;
+const val = id => { const x = parseFloat(document.getElementById(id)?.value); return isNaN(x) ? null : x; };
+const CALC = [
+  { id: 'resize', title: 'Ring resizing', blurb: 'How much metal to add or remove to change a ring size.',
+    form: () => fld('ca', 'Current US size', 7) + fld('cb', 'Target US size', 8.5) + fld('ct', 'Band thickness mm', 1.6),
+    run() { const a = val('ca'), b = val('cb'), t = val('ct') || 0; if (a == null || b == null) return ['', ''];
+      const ia = 11.63 + 0.8128 * a, ib = 11.63 + 0.8128 * b, dl = Math.PI * (ib - ia);
+      return [out(dl >= 0 ? 'Add to the shank' : 'Remove from the shank', Math.abs(dl).toFixed(2) + ' mm') + out('New blank length (neutral axis)', (Math.PI * (ib + t)).toFixed(1) + ' mm'),
+        'Plain bands stretch on a mandrel by up to about one size; beyond that, cut and add or remove metal and solder with hard (or karat-matched) solder. Remove heat-sensitive stones first.']; } },
+  { id: 'convert', title: 'Metal weight converter', blurb: 'Same piece, different metal: convert weights, or wax to metal for casting.',
+    form: () => fld('cw', 'Weight in grams (or wax grams)', 5) + msel('cm1', 'From', 0) + msel('cm2', 'To', 4),
+    run() { const w = val('cw'); if (w == null) return ['', '']; const a = METALS_W[+document.getElementById('cm1').value], b = METALS_W[+document.getElementById('cm2').value];
+      return [out(b[0], (w * b[1] / a[1]).toFixed(2) + ' g') + out(`From a wax model of ${w} g`, (w * b[1]).toFixed(2) + ' g + 30–50% for sprues'), 'Wax has a density of about 1.0, so metal weight ≈ wax weight × metal density.']; } },
+  { id: 'alloy', title: 'Karat alloy mixer', blurb: 'How much fine gold and alloy to make a target karat.',
+    form: () => fld('ck', 'Target karat', 18) + fld('cw2', 'Total weight wanted (g)', 10) + fld('cf', '…or fine gold you have (g)', ''),
+    run() { const k = Math.min(24, Math.max(1, val('ck') || 0)), t = val('cw2'), f = val('cf'); if (!val('ck')) return ['', ''];
+      const r = f > 0 ? out('Alloy to add', (f * (24 / k - 1)).toFixed(2) + ' g') + out(`Total ${k}k metal`, (f * 24 / k).toFixed(2) + ' g')
+        : t != null ? out('Fine gold', (t * k / 24).toFixed(2) + ' g') + out('Alloy (master alloy / Ag + Cu)', (t - t * k / 24).toFixed(2) + ' g') : '';
+      return [r, 'Add a few hundredths of a gram extra fine gold so small melting losses never take you below the legal fineness.']; } }
+];
+function runCalc() {
+  const el = document.getElementById('calc'); if (!el) return;
+  const [o, n] = CALC.find(c => c.id === el.dataset.calc).run();
+  document.getElementById('calcout').innerHTML = o;
+  document.getElementById('calcnote').innerHTML = n ? `<div style="margin-top:12px"><div class="plate" style="--accent:var(--ember)"><div class="eb" style="--accent:var(--ember)">Smith's notes</div><p class="small" style="margin:8px 0 0">${esc(n)}</p></div></div>` : '';
+}
+S.addEventListener('input', e => { if (e.target.closest('#calc')) runCalc(); });
+S.addEventListener('change', e => { if (e.target.closest('#calc')) runCalc(); });
 
 let lastQ = '';
 function runSearch(q) {
@@ -192,8 +245,8 @@ function runSearch(q) {
 const hist = [];
 function route(keepScroll) {
   const h = location.hash.slice(1) || 'hall';
-  const m = h.match(/^([dteb])-(.+)$/);
-  const tab = m ? { d: 'codex', t: 'codex', e: 'ages', b: 'tables' }[m[1]] : h;
+  const m = h.match(/^([dtebpc])-(.+)$/);
+  const tab = m ? { d: 'codex', t: 'codex', e: 'ages', b: 'tables', p: 'hall', c: 'tables' }[m[1]] : h;
   const html = m ? views[m[1]](m[2]) : (views[h] || views.hall)();
   const top = S.scrollTop;
   S.innerHTML = html;
@@ -201,6 +254,7 @@ function route(keepScroll) {
   document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
   if (h === 'search') { const q = document.getElementById('q'); q.focus(); q.addEventListener('input', () => runSearch(q.value)); runSearch(q.value); }
   if (h === 'forge' && window.TelcharForgeMount) window.TelcharForgeMount(S);
+  if (m && m[1] === 'c') runCalc();
 }
 window.addEventListener('hashchange', () => { hist.push(location.hash); route(false); });
 S.addEventListener('click', ev => {

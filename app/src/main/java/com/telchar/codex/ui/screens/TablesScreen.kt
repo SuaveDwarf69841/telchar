@@ -36,6 +36,16 @@ fun TablesScreen(nav: Nav) {
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header("Bench Tables", "Reference data", accent = Forge.Silver) }
+            item { Eyebrow("Bench calculators", Forge.Ember, Modifier.padding(start = 20.dp, top = 8.dp, bottom = 8.dp)) }
+            CALCULATORS.forEach { c ->
+                item(key = "calc-${c.id}") {
+                    Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = Forge.Ember, onClick = { nav.calc(c.id) }) {
+                        Text(c.title, style = MaterialTheme.typography.titleMedium, color = Forge.Text)
+                        Spacer(Modifier.height(2.dp))
+                        Text(c.blurb, style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                    }
+                }
+            }
             if (codex.tables.isEmpty()) {
                 item { Text("Tables are being inscribed.", color = Forge.Muted, modifier = Modifier.padding(20.dp)) }
             }

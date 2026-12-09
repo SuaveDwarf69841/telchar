@@ -1,0 +1,19 @@
+{
+  "paths": [
+    {"id": "first-ring", "name": "Your first silver ring", "glyph": "I", "accent": "#C9D6E3",
+     "blurb": "From raw strip to a polished band: the core bench skills every other path builds on.",
+     "steps": ["annealing", "pickling", "piercing-saw", "silver-soldering", "ring-shank", "filing-finishing", "patina"]},
+    {"id": "stone-setter", "name": "The stone setter", "glyph": "II", "accent": "#5FE3D6",
+     "blurb": "From the forgiving bezel to pavé under the microscope, in order of difficulty.",
+     "steps": ["bezel-setting", "tube-setting", "prong-setting", "flush-setting", "channel-setting", "pave-setting"]},
+    {"id": "forge-of-gold", "name": "Gold and heritage metals", "glyph": "III", "accent": "#E8C46A",
+     "blurb": "Alloy your own karat gold, solder it invisibly, and use the techniques of ancient goldsmiths.",
+     "steps": ["karat-alloying", "gold-soldering", "coloured-gold", "keum-boo", "depletion-gilding", "granulation", "platinum"]},
+    {"id": "ornament", "name": "Ornament and colour", "glyph": "IV", "accent": "#F08BA0",
+     "blurb": "Wire, relief and glass: the decorative arts that make a piece unmistakably hand-made.",
+     "steps": ["twisted-wire", "filigree-basics", "repousse", "chasing", "hand-engraving", "enamel-basics", "cloisonne", "champleve", "plique-a-jour"]},
+    {"id": "workshop", "name": "Production workshop", "glyph": "V", "accent": "#FF9A3D",
+     "blurb": "For the business: design in CAD, cast repeatably, and finish to a professional standard.",
+     "steps": ["cad-printing", "lost-wax-casting", "cuttlebone-casting", "raising", "reticulation", "etching", "loop-in-loop"]}
+  ]
+}

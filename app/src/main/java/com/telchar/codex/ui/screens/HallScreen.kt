@@ -115,9 +115,41 @@ fun HallScreen(nav: Nav) {
                     }
                 }
             }
+            if (codex.paths.isNotEmpty()) {
+                item {
+                    Column(Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) {
+                        SectionTitle("Learning paths", "Guided curriculum", accent = Forge.Mithril)
+                    }
+                }
+                items(codex.paths) { p ->
+                    val color = Color(p.accent)
+                    val done = p.steps.count { it in mastered }
+                    val next = p.steps.firstOrNull { it !in mastered }?.let { codex.technique(it) }
+                    Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = color, onClick = { nav.path(p.id) }) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            HexBadge(p.glyph, color, 44.dp)
+                            Spacer(Modifier.width(12.dp))
+                            Column(Modifier.weight(1f)) {
+                                Text(p.name, style = MaterialTheme.typography.titleMedium, color = Forge.Text)
+                                Text(
+                                    if (next != null) "Next: ${next.title}" else "Path complete",
+                                    style = MaterialTheme.typography.labelSmall, color = Forge.Muted, maxLines = 1,
+                                )
+                            }
+                            Text("$done/${p.steps.size}", style = MaterialTheme.typography.labelLarge, color = color)
+                        }
+                        Spacer(Modifier.height(10.dp))
+                        androidx.compose.material3.LinearProgressIndicator(
+                            progress = { done / p.steps.size.coerceAtLeast(1).toFloat() },
+                            modifier = Modifier.fillMaxWidth().height(3.dp),
+                            color = color, trackColor = Forge.Line, drawStopIndicator = {},
+                        )
+                    }
+                }
+            }
             item {
                 Column(Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) {
-                    SectionTitle("Disciplines", "Choose a path")
+                    SectionTitle("Disciplines", "Choose a craft")
                 }
                 LazyRow(
                     contentPadding = PaddingValues(horizontal = 16.dp),

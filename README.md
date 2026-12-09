@@ -4,6 +4,16 @@ An Android learning codex for jewellery and trinket craft, named for the legenda
 
 Telchar covers silversmithing, goldsmithing, stone setting, filigree and granulation, enamelling, chasing and engraving, casting, finishing and chain making, with step-by-step bench procedures, temperatures, alloys, solder grades, tool lists, common failures and safety notes. It also traces the history of jewellery styles through the ages and includes **The Forge**, a small jewellery CAD designer.
 
+## What's inside
+
+- **Codex:** 38 techniques across 8 disciplines, each with specs, tools, materials, tickable bench steps, labelled diagrams, heat maps, common failures, master's notes and safety.
+- **Learning paths:** 5 guided curricula (first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop) that track what you have mastered.
+- **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and the CAD era, with hallmarks, materials, iconic pieces and linked techniques.
+- **Bench tables:** ring sizes and blank lengths, metals, solders, karat fineness, gemstones for setters, stone weight formulas, wire gauges, saw blades, enamel firing, patinas and burs.
+- **Bench calculators:** ring resizing, metal weight conversion (including wax to metal) and karat alloy mixing.
+- **The Forge:** parametric ring and pendant designer with stone cuts, gems and settings, a dimensioned drawing, metal and carat weight, blank length, bill of materials, smith's notes, quote estimate, saved designs and a shareable spec sheet.
+- **Progress:** mark techniques to study, tick off steps at the bench, and track mastery.
+
 ## Install
 
 Every push to `main` builds a signed APK with GitHub Actions.
@@ -28,8 +38,13 @@ Requires JDK 17 and the Android SDK (API 35).
 | `app/src/main/java/com/telchar/codex/ui` | Jetpack Compose screens, theme and components |
 | `app/src/main/java/com/telchar/codex/ui/forge` | The Forge jewellery designer |
 | `web/` | Browser preview of the app, built from the same content |
-| `tools/validate_codex.py` | Content validator (runs in CI) |
+| `tools/validate_codex.py` | Content validator (runs in CI, strict) |
+| `tools/build_web.py` | Builds the browser preview into `web/dist` |
 
 ## Content notes
 
 Temperatures, solder flow points and alloy figures are typical values from common suppliers and references; always check the data sheet for the specific product you buy. Safety notes are a starting point, not a substitute for proper training and ventilation.
+
+## Adding content
+
+Content lives in JSON so it can grow without touching code. Each technique can carry `figs`: vector diagrams written in a tiny drawing format (paths `p`, circles `c`, rects `r`, lines `l`, text `t`, with named colours such as `mith`, `ember`, `gold`, `metal`). A step can show a figure inline with `"f": index`, and `heat` adds marks to the technique's heat map. Run `python3 tools/validate_codex.py --strict` after editing.
