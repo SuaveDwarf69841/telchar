@@ -19,24 +19,28 @@
    ],
    "steps": [
     {
+     "t": "Know what's involved",
+     "d": "Invisible setting holds square stones on hidden metal rails, so no metal shows from above. It's very precise work, usually done under a microscope by specialist setters."
+    },
+    {
      "t": "Get grooved stones",
-     "d": "Each stone needs a groove cut into its pavilion just below the girdle. This is lapidary work, usually done by a specialist cutter."
+     "d": "Each stone needs a fine groove cut into its pavilion just below the girdle. This is lapidary work, usually ordered from a specialist cutter with the stones matched in size."
     },
     {
      "t": "Make the grid",
-     "d": "Build or cast a fine metal lattice of rails under the stone area, spaced exactly to the stones' size."
+     "d": "Build or cast a fine metal lattice of rails under the stone area, spaced exactly to the stones' size. The grid must be square and flat."
     },
     {
      "t": "Fit stone by stone",
-     "d": "Slide each stone so its grooves run onto the rails, with the girdles touching their neighbours."
+     "d": "Slide each stone so its grooves run onto the rails, with its girdle touching its neighbours. Work row by row."
     },
     {
      "t": "Close the last row",
-     "d": "Close the rails at the ends to lock the rows in place."
+     "d": "Close the rails at the ends, or push over the frame's edge, to lock the rows in place."
     },
     {
      "t": "Inspect",
-     "d": "Check from above that no metal is visible and no stone can move."
+     "d": "Check from above that no metal is visible and no stone can move. Check from below that every stone sits on its rails."
     }
    ],
    "specs": [
@@ -199,23 +203,27 @@
    "steps": [
     {
      "t": "Make the die",
-     "d": "Cut the shape out of acrylic or MDF to make a silhouette die, sized slightly larger than the finished form."
+     "d": "Cut the shape out of acrylic or MDF about 10–12 mm thick to make a silhouette die. Make it slightly larger than the finished form, and smooth the inside edges, as sharp edges can cut through the metal."
     },
     {
-     "t": "Anneal",
-     "d": "Anneal and pickle the sheet; soft metal presses deeper and more evenly."
+     "t": "Prepare the metal",
+     "d": "Cut sheet (about 0.5–0.8 mm) larger than the die opening by at least 10 mm all round. Anneal and pickle it; soft metal presses deeper and more evenly."
     },
     {
      "t": "Stack the press",
-     "d": "Tape the sheet over the die, then stack urethane on top and the steel plate above, centred in the press."
+     "d": "Tape the sheet over the die. Put the die on a steel plate, stack urethane pads on top of the metal, and a second steel plate above, all centred in the press."
     },
     {
-     "t": "Press",
-     "d": "Pump the press slowly until the urethane pushes the metal into the die. Release, check and anneal before pressing deeper."
+     "t": "Press in stages",
+     "d": "Pump the press slowly until the urethane pushes the metal into the die. Release, take it out and check. Anneal before pressing deeper, as the metal tears if pushed too far in one go."
+    },
+    {
+     "t": "Check the shape",
+     "d": "Look for a smooth, even form with no wrinkles or tears. Wrinkles at the edges mean the sheet is too small or not taped flat."
     },
     {
      "t": "Trim and finish",
-     "d": "Saw off the flange round the shape, or keep it to solder to a back plate."
+     "d": "Saw off the flange round the shape, or keep it to solder to a back plate to make a hollow form."
     }
    ],
    "specs": [
