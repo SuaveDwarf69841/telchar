@@ -33,7 +33,8 @@ class SmokeTest {
 
     private fun shot(name: String) {
         rule.waitForIdle()
-        androidx.test.services.storage.TestStorage().openOutputFile("$name.png").use { rule.onRoot().captureToImage().asAndroidBitmap().compress(Bitmap.CompressFormat.PNG, 100, it) }
+        // a screenshot is a record, not a check: a slow window capture must not fail the run
+        runCatching { androidx.test.services.storage.TestStorage().openOutputFile("$name.png").use { rule.onRoot().captureToImage().asAndroidBitmap().compress(Bitmap.CompressFormat.PNG, 100, it) } }
     }
 
     // section labels are drawn in capitals, so text is matched ignoring case
