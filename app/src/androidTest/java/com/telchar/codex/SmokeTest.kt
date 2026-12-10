@@ -61,7 +61,9 @@ class SmokeTest {
 
     @Test fun techniqueAndBenchMode() {
         tap("Codex"); rule.waitForIdle(); shot("02-codex")
-        tap("Silversmithing")
+        tap("Silversmithing"); rule.waitForIdle()
+        // new foundation skills come first, so scroll the list until Annealing is composed
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Annealing", substring = true))
         val first = rule.onAllNodesWithText("Annealing", substring = true)
         rule.waitUntil(10_000) { first.fetchSemanticsNodes().isNotEmpty() }
         first.onFirst().performClick()
