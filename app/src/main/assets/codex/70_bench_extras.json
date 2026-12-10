@@ -24,27 +24,35 @@
    "steps": [
     {
      "t": "Plan the layers",
-     "d": "Stack the parts in order and mark where every rivet goes, at least 2 rivet diameters in from any edge."
+     "d": "Stack the parts in order and mark where every rivet goes. Keep each rivet at least two rivet diameters in from any edge, or the metal can split when you hammer the head."
+    },
+    {
+     "t": "Choose the wire",
+     "d": "Use 1–1.3 mm annealed round wire for most rivets; soft wire spreads into a head easily. Use a drill bit that matches the wire so it is a snug push fit. Loose rivets bend instead of spreading into a head."
     },
     {
      "t": "Drill the first hole",
-     "d": "Centre punch, then drill through all layers with a bit that matches the wire, so it is a snug push fit."
+     "d": "Centre punch the mark, then drill through all the layers at once, held together with tape or a clamp, so the holes line up. Remove the burrs from both sides."
     },
     {
-     "t": "Fit the first rivet",
-     "d": "Push the wire through and cut it to leave about half the wire's diameter proud on each side."
+     "t": "Cut the rivet to length",
+     "d": "Push the wire through and cut it so about half the wire's diameter sticks out on each side, roughly 0.5 mm for 1 mm wire. File the ends flat. Too long and the rivet bends; too short and there's not enough metal for a head."
     },
     {
      "t": "Spread the heads",
-     "d": "Support the work on a steel block. Tap one end lightly with the hammer, flip, tap the other, and alternate until both ends mushroom into tight heads."
+     "d": "Support the work on a steel block. Tap one end lightly with the flat face of a small hammer, flip the piece, tap the other end, and keep alternating. The ends spread into small mushroom heads that grip the layers."
+    },
+    {
+     "t": "Round the heads",
+     "d": "Finish the heads with the ball face of the hammer or a cupped rivet setter, tapping round the edge, until they're smooth and domed."
     },
     {
      "t": "Drill and rivet the rest",
-     "d": "Drill each further hole through the now-fixed stack, so all holes line up, and rivet each in turn."
+     "d": "Drill each remaining hole through the stack, which is now held in place by the first rivet, so every hole lines up. Rivet each in turn."
     },
     {
-     "t": "Tabs",
-     "d": "For tabs, leave fingers on one part, file them smooth and fold them over the other part with flat pliers, padding soft materials with leather."
+     "t": "Tabs instead of rivets",
+     "d": "For tabs, leave small fingers of metal on one part, file them smooth, and fold them over the other part with flat pliers. Pad soft materials like wood or shell with leather while folding."
     }
    ],
    "specs": [
@@ -520,23 +528,35 @@
    "steps": [
     {
      "t": "Anneal and clean",
-     "d": "Anneal the sheet and pickle it clean. Soft metal takes a deeper, crisper impression."
+     "d": "Anneal the sheet and pickle it clean. Soft metal takes a deeper, crisper impression with one blow, and clean metal shows the mark clearly."
+    },
+    {
+     "t": "Support it on steel",
+     "d": "Lay the sheet on a steel bench block on a solid surface, such as the bench over a leg, or a log. A springy table absorbs the blow and gives a faint, blurred mark."
     },
     {
      "t": "Mark a guide",
-     "d": "Lay masking tape as a baseline for lettering, so stamps line up."
+     "d": "For lettering, stick a strip of masking tape along the sheet as a baseline, and sit the bottom of each letter stamp against it so the letters line up."
     },
     {
-     "t": "Strike once",
-     "d": "Hold the stamp upright on the block-supported metal and strike once, firmly. Second blows usually double the image."
+     "t": "Hold the stamp upright",
+     "d": "Hold the stamp lightly between thumb and fingers, resting your hand on the block. Check from the side that it stands perfectly upright. A tilted stamp gives a mark that is deep on one side and faint on the other."
     },
     {
-     "t": "Roll-print",
-     "d": "Sandwich the sheet with a texture (paper, fabric, a leaf) and pass it once through the rolling mill, tightened so it just grips."
+     "t": "Strike once, firmly",
+     "d": "Hit the stamp once with a firm, square blow from a brass or steel hammer. A second blow almost never lands in the same place, so it doubles the image. If a mark is faint, it is usually better to practise your blow than to re-strike."
+    },
+    {
+     "t": "Space the letters",
+     "d": "Leave a small, even space between letters. Narrow letters like I need less, wide ones like M and W need more. Practise words on scrap first."
+    },
+    {
+     "t": "Texture with a hammer or rolling mill",
+     "d": "For an all-over texture, overlap blows from a textured hammer, or sandwich the sheet with paper, fabric or a leaf and pass it once through the rolling mill, tightened so it just grips."
     },
     {
      "t": "Form afterwards",
-     "d": "Saw, dome or bend after texturing; anneal first if rolling has hardened the sheet."
+     "d": "Stamping and rolling harden and slightly stretch the metal. Anneal before sawing, doming or bending it into shape, and expect thin sheet to curl slightly after heavy stamping; flatten it with a rawhide mallet on the block."
     }
    ],
    "specs": [

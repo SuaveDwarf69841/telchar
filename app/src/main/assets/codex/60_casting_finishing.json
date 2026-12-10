@@ -661,25 +661,37 @@
    ],
    "steps": [
     {
-     "t": "File to form",
-     "d": "File in one direction on the push stroke. Use the right profile (flat, half-round, barrette) for each surface."
+     "t": "Hold the file correctly",
+     "d": "Hold the handle in your working hand and steady the tip with the fingers of the other hand. Rest the work against the bench pin. Files cut only on the push stroke, so press on the way forward and lift slightly on the way back. Dragging a file backwards blunts it."
     },
     {
-     "t": "Sand in sequence",
-     "d": "240 → 400 → 600 → 1200 grit, changing direction 90° at each grit so you can see when the previous scratches are gone.",
+     "t": "File to form",
+     "d": "Start with a coarse file (cut 0 or 2) to shape and remove saw marks, then a finer file to refine. Use a flat file on flat and convex surfaces, a half-round file inside curves, and needle files for small details. Keep the file flat on the surface so you don't round over edges you want crisp.",
      "f": 0
     },
     {
-     "t": "Pre-polish",
-     "d": "Tripoli on a stiff mop removes fine sanding marks. Work below the centre line of the wheel, with the piece's edges trailing."
+     "t": "Check with light",
+     "d": "Hold the piece up to a light or against a try square. Gaps of light show where an edge is not yet straight. File until the light disappears, and check often, because it is easy to file too far."
     },
     {
-     "t": "Clean between compounds",
-     "d": "Wash or ultrasonic clean thoroughly. Carrying tripoli onto the rouge mop ruins the final finish."
+     "t": "Sand in sequence",
+     "d": "Sand with sanding sticks or emery paper wrapped round a flat stick, working through 240, 400, 600 and then 1200 grit. Change direction by 90° at each grit, so the new scratches cross the old ones. When you can no longer see any scratches from the previous grit under a loupe, move on. Skipping a grit leaves deep scratches that the polish will show."
     },
     {
-     "t": "High polish",
-     "d": "Rouge on a soft mop for mirror shine, or stop at a satin finish with a fine scratch pad or glass brush."
+     "t": "Clean between grits",
+     "d": "Wipe or wash the piece between grits. A single loose particle of coarse grit carried onto fine paper will make a new deep scratch."
+    },
+    {
+     "t": "Pre-polish with tripoli",
+     "d": "On the polishing motor, load a stiff mop with tripoli compound and hold the piece below the centre of the wheel, so the mop turns away from you. Keep edges trailing, never leading, or the mop can snatch the piece. Move the piece constantly. Tripoli removes the fine sanding lines and leaves a soft shine."
+    },
+    {
+     "t": "Wash thoroughly",
+     "d": "Wash in warm soapy water or an ultrasonic cleaner, using a soft brush in crevices. Any tripoli carried onto the rouge mop will ruin the final polish."
+    },
+    {
+     "t": "Final polish",
+     "d": "Use a soft mop with rouge for a mirror finish, with light pressure and the same grip as before. Wash again. For a satin look instead, stop after the sanding stage and finish with a fine scratch pad or a glass brush in one direction."
     }
    ],
    "specs": [
@@ -914,25 +926,33 @@
    ],
    "steps": [
     {
+     "t": "Finish the piece first",
+     "d": "Do all filing, sanding and soldering first. Patina sits on the surface and won't take over firescale or flux, so pickle and clean the piece well."
+    },
+    {
      "t": "Degrease",
-     "d": "Clean the piece with soapy water. Fingerprints block patina."
+     "d": "Scrub the piece with warm water, washing-up liquid and a soft brush, or with a paste of pumice and water. Rinse and hold it only by the edges from now on, because fingerprints block the patina and leave pale marks."
     },
     {
      "t": "Mix a warm bath",
-     "d": "Dissolve a pea-sized lump in a cup of warm (not boiling) water. Warmer is faster and darker."
-    },
-    {
-     "t": "Dip and watch",
-     "d": "Dip, lift, rinse and check. Stop when you reach the colour you want.",
+     "d": "For liver of sulphur, dissolve a pea-sized lump in a cup of warm (not boiling) water in a glass bowl. Warm water darkens faster. Boiling water makes the colour flaky and smells strongly. Work by an open window.",
      "f": 0
     },
     {
-     "t": "Neutralise",
-     "d": "Rinse in baking soda water to stop the reaction."
+     "t": "Dip and watch",
+     "d": "Dip the piece for a few seconds, lift it out, rinse in clean water and look. The colour moves through gold, rose, blue and purple to grey and then black. Dip again for darker. Stopping early gives the rainbow colours; going on gives a deep black."
     },
     {
-     "t": "Highlight and seal",
-     "d": "Rub high points back with a cloth or steel wool, then seal with micro-crystalline wax."
+     "t": "Neutralise",
+     "d": "When you have the colour you want, rinse well and dip in a cup of water with a spoonful of baking soda to stop the reaction, then rinse again."
+    },
+    {
+     "t": "Highlight the high points",
+     "d": "Rub the raised areas back to bright metal with a polishing cloth, 0000 steel wool or a brass brush with soapy water. The patina stays in the recesses, which gives depth to texture and lettering."
+    },
+    {
+     "t": "Seal",
+     "d": "Dry the piece thoroughly and rub on a thin layer of microcrystalline wax with a soft cloth. Buff when dry. The wax slows wear and further tarnishing."
     }
    ],
    "specs": [
