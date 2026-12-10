@@ -149,7 +149,7 @@ private fun verdict(score: Int, of: Int) = when {
 }
 
 @Composable
-private fun ScopeChip(text: String, on: Boolean, color: Color = Forge.Mithril, onClick: () -> Unit) {
+internal fun ScopeChip(text: String, on: Boolean, color: Color = Forge.Mithril, onClick: () -> Unit) {
     Text(
         text, style = MaterialTheme.typography.labelMedium, color = if (on) color else Forge.Muted,
         modifier = Modifier.border(1.dp, if (on) color else Forge.Line, SmallPlate)

@@ -83,4 +83,12 @@ class SmokeTest {
         rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Log a piece made with this ›"))
         sees("Your bench notes"); shot("09-technique-notes")
     }
+
+    @Test fun flashcards() {
+        tap("Tables")
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Glossary of the bench"))
+        tap("Glossary of the bench"); tap("Study these as flashcards ›")
+        sees("1 / 15"); rule.onAllNodesWithTag("flashcard").onFirst().performClick()
+        tap("Knew it"); sees("2 / 15"); shot("10-flashcards")
+    }
 }

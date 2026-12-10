@@ -42,6 +42,16 @@ class JournalStore(context: Context) {
     private val _best = mutableStateOf(prefs.getInt("quizBest", 0))
     val quizBest: State<Int> = _best
 
+    private val _cards = mutableStateOf(Leitner.decode(prefs.getString("cards", "")!!))
+    /** Glossary flashcards: which box each term sits in. */
+    val cards: State<Map<String, Card>> = _cards
+
+    fun gradeCard(term: String, knew: Boolean, today: Long = LocalDate.now().toEpochDay()) {
+        _cards.value = _cards.value + (term to Leitner.grade(_cards.value[term], knew, today))
+        prefs.edit().putString("cards", Leitner.encode(_cards.value)).apply()
+        practised()
+    }
+
     fun note(techniqueId: String) = _notes.value[techniqueId].orEmpty()
 
     fun setNote(techniqueId: String, text: String) {
@@ -95,6 +105,7 @@ class JournalStore(context: Context) {
         .put("pieces", Backup.piecesTo(_pieces.value))
         .put("days", JSONArray(_days.value.sorted()))
         .put("quizBest", _best.value)
+        .put("cards", Leitner.encode(_cards.value))
         .toString(2)
 
     /** Merges a backup into what is here: nothing already on the phone is lost. Returns what came in. */
@@ -111,6 +122,11 @@ class JournalStore(context: Context) {
         ps.filter { it.id !in have }.forEach { savePiece(it) }
         _days.value = _days.value + strings("days"); prefs.edit().putStringSet("days", _days.value).apply()
         if (o.optInt("quizBest") > _best.value) { _best.value = o.optInt("quizBest"); prefs.edit().putInt("quizBest", _best.value).apply() }
+        val inCards = Leitner.decode(o.optString("cards"))
+        if (inCards.isNotEmpty()) {
+            _cards.value = inCards.filterKeys { it !in _cards.value } + _cards.value
+            prefs.edit().putString("cards", Leitner.encode(_cards.value)).apply()
+        }
         return "${m.size} mastered, ${ps.size} pieces, ${n?.length() ?: 0} notes"
     }
 }

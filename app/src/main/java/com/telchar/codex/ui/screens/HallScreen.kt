@@ -148,6 +148,16 @@ fun HallScreen(nav: Nav) {
                             Text(com.telchar.codex.ui.screens.RunningTimers.list.size.let { if (it > 0) "$it running" else "Pickle, kiln, patina" }, style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                         }
                     }
+                    item {
+                        val cards by journal.cards
+                        val due = codex.glossary.count { com.telchar.codex.data.Leitner.due(cards[it.term], LocalDate.now().toEpochDay()) }
+                        Plate(Modifier.width(168.dp), accent = Forge.Rose, onClick = { nav.flashcards() }) {
+                            HexBadge("F", Forge.Rose)
+                            Spacer(Modifier.height(10.dp))
+                            Text("Flashcards", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
+                            Text(if (due > 0) "$due words due" else "All caught up", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        }
+                    }
                 }
             }
             val recentList = recent.mapNotNull { codex.technique(it) }.take(3)

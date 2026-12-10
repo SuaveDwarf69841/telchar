@@ -38,6 +38,11 @@ fun GlossaryScreen(nav: Nav) {
         LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
             item { Header("Glossary", "${codex.glossary.size} words of the bench", accent = Forge.Ember, onBack = { nav.back() }) }
             item {
+                Plate(Modifier.padding(horizontal = 16.dp, vertical = 4.dp), accent = Forge.Rose, onClick = { nav.flashcards() }) {
+                    Text("Study these as flashcards ›", style = MaterialTheme.typography.titleSmall, color = Forge.Rose)
+                }
+            }
+            item {
                 OutlinedTextField(
                     q, { q = it }, placeholder = { Text("Find a word") }, singleLine = true,
                     modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
