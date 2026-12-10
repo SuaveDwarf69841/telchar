@@ -52,6 +52,15 @@ class JournalStore(context: Context) {
         practised()
     }
 
+    private val _stock = mutableStateOf(runCatching { Backup.stockFrom(JSONArray(prefs.getString("stock", "[]")!!)) }.getOrDefault(emptyList()))
+    /** Bench stock: tools and consumables, with reorder levels. */
+    val stock: State<List<StockItem>> = _stock
+
+    fun saveStock(i: StockItem) { _stock.value = _stock.value.filterNot { it.id == i.id } + i; writeStock() }
+    fun deleteStock(id: Long) { _stock.value = _stock.value.filterNot { it.id == id }; writeStock() }
+    fun addStarters() { _stock.value = _stock.value + Stock.missingStarters(_stock.value, System.currentTimeMillis()); writeStock() }
+    private fun writeStock() { prefs.edit().putString("stock", Backup.stockTo(_stock.value).toString()).apply() }
+
     fun note(techniqueId: String) = _notes.value[techniqueId].orEmpty()
 
     fun setNote(techniqueId: String, text: String) {
@@ -106,6 +115,7 @@ class JournalStore(context: Context) {
         .put("days", JSONArray(_days.value.sorted()))
         .put("quizBest", _best.value)
         .put("cards", Leitner.encode(_cards.value))
+        .put("stock", Backup.stockTo(_stock.value))
         .toString(2)
 
     /** Merges a backup into what is here: nothing already on the phone is lost. Returns what came in. */
@@ -127,11 +137,23 @@ class JournalStore(context: Context) {
             _cards.value = inCards.filterKeys { it !in _cards.value } + _cards.value
             prefs.edit().putString("cards", Leitner.encode(_cards.value)).apply()
         }
+        val inStock = o.optJSONArray("stock")?.let { Backup.stockFrom(it) } ?: emptyList()
+        val haveStock = _stock.value.map { it.id }.toSet()
+        if (inStock.any { it.id !in haveStock }) { _stock.value = _stock.value + inStock.filter { it.id !in haveStock }; writeStock() }
         return "${m.size} mastered, ${ps.size} pieces, ${n?.length() ?: 0} notes"
     }
 }
 
 object Backup {
+    fun stockTo(list: List<StockItem>) = JSONArray(list.map { i ->
+        JSONObject().put("id", i.id).put("name", i.name).put("category", i.category).put("qty", i.qty).put("unit", i.unit).put("low", i.low)
+    })
+
+    fun stockFrom(a: JSONArray): List<StockItem> = (0 until a.length()).map { k ->
+        val o = a.getJSONObject(k)
+        StockItem(o.getLong("id"), o.optString("name"), o.optString("category"), o.optDouble("qty", 0.0), o.optString("unit"), o.optDouble("low", 0.0))
+    }
+
     fun piecesTo(list: List<Piece>) = JSONArray(list.map { p ->
         JSONObject().put("id", p.id).put("title", p.title).put("date", p.date).put("metal", p.metal).put("grams", p.grams)
             .put("hours", p.hours).put("techniques", JSONArray(p.techniques)).put("notes", p.notes)

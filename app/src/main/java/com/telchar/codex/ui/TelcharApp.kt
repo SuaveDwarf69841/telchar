@@ -73,6 +73,7 @@ class Nav(private val c: NavHostController) {
     fun glossary() = c.navigate("glossary")
     fun timers() = c.navigate("timers")
     fun flashcards() = c.navigate("flashcards")
+    fun stock() = c.navigate("stock")
     fun tab(route: String) = c.navigate(route) {
         popUpTo(c.graph.findStartDestination().id) { saveState = true }
         launchSingleTop = true
@@ -130,6 +131,7 @@ fun TelcharApp() {
                 composable("quiz") { QuizScreen(nav) }
                 composable("glossary") { com.telchar.codex.ui.screens.GlossaryScreen(nav) }
                 composable("timers") { TimersScreen(nav) }
+                composable("stock") { com.telchar.codex.ui.screens.StockScreen(nav) }
                 composable("flashcards") { com.telchar.codex.ui.screens.FlashcardsScreen(nav) }
             }
         }

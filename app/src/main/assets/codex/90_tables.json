@@ -4,7 +4,7 @@
    "id": "ring-sizes",
    "title": "Ring sizes and blank lengths",
    "group": "Sizing",
-   "note": "Inner diameter (ID) from the US standard: ID = 11.63 + 0.8128 × US size. EU size is the inner circumference in mm. Blank length is for 1.5 mm thick stock: (ID + T) × π. Add about 0.5 mm for sawing and filing. Wide bands (over 6 mm) need about half a size larger.",
+   "note": "Inner diameter (ID) from the US standard: ID = 11.63 + 0.8128 \u00d7 US size. EU size is the inner circumference in mm. Blank length is for 1.5 mm thick stock: (ID + T) \u00d7 \u03c0. Add about 0.5 mm for sawing and filing. Wide bands (over 6 mm) need about half a size larger.",
    "columns": [
     "US / CA",
     "UK / AU",
@@ -48,7 +48,7 @@
     ],
     [
      "5",
-     "J½",
+     "J\u00bd",
      "49",
      "15.69",
      "49.3",
@@ -56,7 +56,7 @@
     ],
     [
      "5.5",
-     "K½",
+     "K\u00bd",
      "51",
      "16.10",
      "50.6",
@@ -64,7 +64,7 @@
     ],
     [
      "6",
-     "L½",
+     "L\u00bd",
      "52",
      "16.51",
      "51.9",
@@ -72,7 +72,7 @@
     ],
     [
      "6.5",
-     "M½",
+     "M\u00bd",
      "53",
      "16.91",
      "53.1",
@@ -80,7 +80,7 @@
     ],
     [
      "7",
-     "N½",
+     "N\u00bd",
      "54",
      "17.32",
      "54.4",
@@ -88,7 +88,7 @@
     ],
     [
      "7.5",
-     "O½",
+     "O\u00bd",
      "56",
      "17.73",
      "55.7",
@@ -96,7 +96,7 @@
     ],
     [
      "8",
-     "P½",
+     "P\u00bd",
      "57",
      "18.13",
      "57.0",
@@ -104,7 +104,7 @@
     ],
     [
      "8.5",
-     "Q½",
+     "Q\u00bd",
      "58",
      "18.54",
      "58.2",
@@ -112,7 +112,7 @@
     ],
     [
      "9",
-     "R½",
+     "R\u00bd",
      "60",
      "18.95",
      "59.5",
@@ -120,7 +120,7 @@
     ],
     [
      "9.5",
-     "S½",
+     "S\u00bd",
      "61",
      "19.35",
      "60.8",
@@ -128,7 +128,7 @@
     ],
     [
      "10",
-     "T½",
+     "T\u00bd",
      "62",
      "19.76",
      "62.1",
@@ -136,7 +136,7 @@
     ],
     [
      "10.5",
-     "U½",
+     "U\u00bd",
      "63",
      "20.16",
      "63.3",
@@ -144,7 +144,7 @@
     ],
     [
      "11",
-     "V½",
+     "V\u00bd",
      "65",
      "20.57",
      "64.6",
@@ -152,7 +152,7 @@
     ],
     [
      "11.5",
-     "W½",
+     "W\u00bd",
      "66",
      "20.98",
      "65.9",
@@ -188,13 +188,13 @@
    "id": "metals",
    "title": "Metals and alloys",
    "group": "Metals",
-   "note": "Typical values. Melting figures are solidus–liquidus ranges where an alloy melts over a range. Densities let you convert a wax or CAD volume to metal weight (grams = cm³ × density).",
+   "note": "Typical values. Melting figures are solidus\u2013liquidus ranges where an alloy melts over a range. Densities let you convert a wax or CAD volume to metal weight (grams = cm\u00b3 \u00d7 density).",
    "columns": [
     "Metal",
     "Composition",
-    "Density g/cm³",
-    "Melts °C",
-    "Anneal °C"
+    "Density g/cm\u00b3",
+    "Melts \u00b0C",
+    "Anneal \u00b0C"
    ],
    "rows": [
     [
@@ -202,98 +202,98 @@
      "99.9% Ag",
      "10.49",
      "961.8",
-     "≈ 600"
+     "\u2248 600"
     ],
     [
      "Sterling silver",
      "92.5% Ag, 7.5% Cu",
      "10.36",
-     "802–893",
-     "600–650"
+     "802\u2013893",
+     "600\u2013650"
     ],
     [
      "Fine gold 24k",
      "99.9% Au",
      "19.32",
      "1064",
-     "≈ 400–600"
+     "\u2248 400\u2013600"
     ],
     [
      "22k yellow",
      "91.6% Au + Ag/Cu",
-     "≈ 17.8",
-     "≈ 965–985",
-     "≈ 650"
+     "\u2248 17.8",
+     "\u2248 965\u2013985",
+     "\u2248 650"
     ],
     [
      "18k yellow",
-     "75% Au, ≈12.5 Ag, ≈12.5 Cu",
-     "≈ 15.5",
-     "≈ 880–925",
-     "650–700"
+     "75% Au, \u224812.5 Ag, \u224812.5 Cu",
+     "\u2248 15.5",
+     "\u2248 880\u2013925",
+     "650\u2013700"
     ],
     [
      "18k rose",
-     "75% Au, ≈20 Cu, ≈5 Ag",
-     "≈ 15.1",
-     "≈ 880–905",
+     "75% Au, \u224820 Cu, \u22485 Ag",
+     "\u2248 15.1",
+     "\u2248 880\u2013905",
      "650 (quench)"
     ],
     [
      "18k white (Pd)",
      "75% Au + Pd, Ag",
-     "≈ 15.8–16.2",
-     "≈ 1050–1150",
-     "700–800"
+     "\u2248 15.8\u201316.2",
+     "\u2248 1050\u20131150",
+     "700\u2013800"
     ],
     [
      "14k yellow",
      "58.5% Au + Ag, Cu, Zn",
-     "≈ 13.1",
-     "≈ 800–880",
-     "≈ 650"
+     "\u2248 13.1",
+     "\u2248 800\u2013880",
+     "\u2248 650"
     ],
     [
      "9k yellow",
      "37.5% Au + Ag, Cu, Zn",
-     "≈ 11.2",
-     "≈ 880–900",
-     "≈ 650"
+     "\u2248 11.2",
+     "\u2248 880\u2013900",
+     "\u2248 650"
     ],
     [
      "Platinum Pt950",
      "95% Pt + Ir / Ru / Co",
-     "≈ 20.7–21.4",
-     "≈ 1750–1780",
-     "≈ 1000"
+     "\u2248 20.7\u201321.4",
+     "\u2248 1750\u20131780",
+     "\u2248 1000"
     ],
     [
      "Palladium Pd950",
      "95% Pd + Ru / Ga",
-     "≈ 12.0",
-     "≈ 1500–1550",
-     "≈ 900"
+     "\u2248 12.0",
+     "\u2248 1500\u20131550",
+     "\u2248 900"
     ],
     [
      "Copper",
      "99.9% Cu",
      "8.96",
      "1085",
-     "500–700"
+     "500\u2013700"
     ],
     [
      "Yellow brass",
      "70% Cu, 30% Zn",
-     "≈ 8.5",
-     "≈ 900–940",
-     "≈ 550"
+     "\u2248 8.5",
+     "\u2248 900\u2013940",
+     "\u2248 550"
     ],
     [
      "Bronze",
-     "≈ 90% Cu, 10% Sn",
-     "≈ 8.8",
-     "≈ 950–1000",
-     "≈ 600"
+     "\u2248 90% Cu, 10% Sn",
+     "\u2248 8.8",
+     "\u2248 950\u20131000",
+     "\u2248 600"
     ],
     [
      "Titanium Gr2",
@@ -311,45 +311,45 @@
    "note": "Typical cadmium-free silver solders. Exact figures vary by manufacturer; check the data sheet. Use hard first, then medium, then easy.",
    "columns": [
     "Grade",
-    "≈ Silver %",
-    "Melts °C",
-    "Flows °C",
+    "\u2248 Silver %",
+    "Melts \u00b0C",
+    "Flows \u00b0C",
     "Use for"
    ],
    "rows": [
     [
      "Enamelling / IT",
-     "≈ 80",
-     "≈ 730",
-     "≈ 800",
+     "\u2248 80",
+     "\u2248 730",
+     "\u2248 800",
      "Pieces to be enamelled"
     ],
     [
      "Hard",
-     "≈ 75",
-     "≈ 710",
-     "≈ 745–780",
+     "\u2248 75",
+     "\u2248 710",
+     "\u2248 745\u2013780",
      "First joins, ring shanks"
     ],
     [
      "Medium",
-     "≈ 70",
-     "≈ 690",
-     "≈ 720–750",
+     "\u2248 70",
+     "\u2248 690",
+     "\u2248 720\u2013750",
      "Second joins, bezels to plates"
     ],
     [
      "Easy",
-     "≈ 65",
-     "≈ 670",
-     "≈ 700–725",
+     "\u2248 65",
+     "\u2248 670",
+     "\u2248 700\u2013725",
      "Late joins, findings"
     ],
     [
      "Extra easy",
-     "≈ 56",
-     "≈ 620",
-     "≈ 650–700",
+     "\u2248 56",
+     "\u2248 620",
+     "\u2248 650\u2013700",
      "Repairs, final jump rings"
     ]
    ]
@@ -361,7 +361,7 @@
    "note": "Karat = parts per 24. Fineness = parts per 1000. Hallmarks in many countries use the fineness number.",
    "columns": [
     "Karat",
-    "Fineness ‰",
+    "Fineness \u2030",
     "Gold %",
     "Typical use"
    ],
@@ -453,7 +453,7 @@
     ],
     [
      "Cubic zirconia",
-     "8–8.5",
+     "8\u20138.5",
      "5.8",
      "Tolerant",
      "Good for practice"
@@ -474,28 +474,28 @@
     ],
     [
      "Emerald",
-     "7.5–8",
+     "7.5\u20138",
      "2.72",
      "Never; oil-filled",
      "Bezel or protective prongs; no ultrasonic"
     ],
     [
      "Aquamarine",
-     "7.5–8",
+     "7.5\u20138",
      "2.69",
      "Avoid",
      "Prong, bezel"
     ],
     [
      "Garnet (almandine)",
-     "7–7.5",
-     "≈ 4.05",
+     "7\u20137.5",
+     "\u2248 4.05",
      "Avoid",
      "All settings"
     ],
     [
      "Tourmaline",
-     "7–7.5",
+     "7\u20137.5",
      "3.06",
      "Avoid",
      "Prong, bezel"
@@ -509,77 +509,77 @@
     ],
     [
      "Peridot",
-     "6.5–7",
+     "6.5\u20137",
      "3.34",
      "Avoid",
      "Bezel for rings"
     ],
     [
      "Jadeite",
-     "6.5–7",
+     "6.5\u20137",
      "3.33",
      "Avoid",
      "Very tough; bezel"
     ],
     [
      "Tanzanite",
-     "6–6.5",
+     "6\u20136.5",
      "3.35",
      "Never",
      "Protective settings"
     ],
     [
      "Moonstone",
-     "6–6.5",
+     "6\u20136.5",
      "2.57",
      "Avoid",
      "Bezel"
     ],
     [
      "Opal",
-     "5.5–6.5",
-     "≈ 2.15",
+     "5.5\u20136.5",
+     "\u2248 2.15",
      "Never; cracks",
      "Bezel; avoid pickle and water"
     ],
     [
      "Turquoise",
-     "5–6",
-     "≈ 2.7",
+     "5\u20136",
+     "\u2248 2.7",
      "Never; porous",
      "Bezel; avoid pickle and oils"
     ],
     [
      "Lapis lazuli",
-     "5–5.5",
-     "≈ 2.8",
+     "5\u20135.5",
+     "\u2248 2.8",
      "Never",
      "Bezel"
     ],
     [
      "Malachite",
-     "3.5–4",
-     "≈ 3.9",
+     "3.5\u20134",
+     "\u2248 3.9",
      "Never",
      "Bezel; soft"
     ],
     [
      "Coral",
-     "3–4",
-     "≈ 2.65",
+     "3\u20134",
+     "\u2248 2.65",
      "Never",
      "Bezel or pin; acid sensitive"
     ],
     [
      "Pearl",
-     "2.5–4.5",
-     "≈ 2.7",
+     "2.5\u20134.5",
+     "\u2248 2.7",
      "Never",
      "Glued peg or cup; no pickle"
     ],
     [
      "Amber",
-     "2–2.5",
+     "2\u20132.5",
      "1.08",
      "Never; melts",
      "Bezel; very soft"
@@ -599,38 +599,38 @@
    "rows": [
     [
      "Round",
-     "Ø² × depth × 0.0018 × SG",
-     "6.5 mm diamond, 3.96 deep ≈ 1.06 ct"
+     "\u00d8\u00b2 \u00d7 depth \u00d7 0.0018 \u00d7 SG",
+     "6.5 mm diamond, 3.96 deep \u2248 1.06 ct"
     ],
     [
      "Oval",
-     "L × W × depth × 0.0020 × SG",
-     "8×6×4 sapphire ≈ 1.54 ct"
+     "L \u00d7 W \u00d7 depth \u00d7 0.0020 \u00d7 SG",
+     "8\u00d76\u00d74 sapphire \u2248 1.54 ct"
     ],
     [
      "Emerald cut",
-     "L × W × depth × 0.0025 × SG",
-     "8×6×4 emerald ≈ 1.31 ct"
+     "L \u00d7 W \u00d7 depth \u00d7 0.0025 \u00d7 SG",
+     "8\u00d76\u00d74 emerald \u2248 1.31 ct"
     ],
     [
      "Princess / square",
-     "L × W × depth × 0.0023 × SG",
-     "5×5×3.6 diamond ≈ 0.73 ct"
+     "L \u00d7 W \u00d7 depth \u00d7 0.0023 \u00d7 SG",
+     "5\u00d75\u00d73.6 diamond \u2248 0.73 ct"
     ],
     [
      "Pear",
-     "L × W × depth × 0.00175 × SG",
-     "9×6×3.6 topaz ≈ 1.20 ct"
+     "L \u00d7 W \u00d7 depth \u00d7 0.00175 \u00d7 SG",
+     "9\u00d76\u00d73.6 topaz \u2248 1.20 ct"
     ],
     [
      "Marquise",
-     "L × W × depth × 0.0016 × SG",
-     "10×5×3 diamond ≈ 0.84 ct"
+     "L \u00d7 W \u00d7 depth \u00d7 0.0016 \u00d7 SG",
+     "10\u00d75\u00d73 diamond \u2248 0.84 ct"
     ],
     [
      "Cabochon (oval)",
-     "L × W × depth × 0.0026 × SG",
-     "14×10×5 moonstone ≈ 4.68 ct"
+     "L \u00d7 W \u00d7 depth \u00d7 0.0026 \u00d7 SG",
+     "14\u00d710\u00d75 moonstone \u2248 4.68 ct"
     ]
    ]
   },
@@ -724,76 +724,76 @@
    "id": "saw-blades",
    "title": "Saw blade selection",
    "group": "Tools",
-   "note": "Choose a blade with 2–3 teeth in the metal's thickness. Drill sizes for piercing should be slightly larger than the blade.",
+   "note": "Choose a blade with 2\u20133 teeth in the metal's thickness. Drill sizes for piercing should be slightly larger than the blade.",
    "columns": [
     "Blade",
     "Thickness mm",
     "Depth mm",
     "Sheet mm",
-    "Drill ≥ mm"
+    "Drill \u2265 mm"
    ],
    "rows": [
     [
      "8/0",
      "0.16",
      "0.32",
-     "≤ 0.3",
+     "\u2264 0.3",
      "0.4"
     ],
     [
      "6/0",
      "0.18",
      "0.35",
-     "0.3–0.4",
+     "0.3\u20130.4",
      "0.45"
     ],
     [
      "4/0",
      "0.20",
      "0.40",
-     "0.4–0.6",
+     "0.4\u20130.6",
      "0.5"
     ],
     [
      "3/0",
      "0.22",
      "0.44",
-     "0.5–0.7",
+     "0.5\u20130.7",
      "0.55"
     ],
     [
      "2/0",
      "0.25",
      "0.48",
-     "0.6–0.9",
+     "0.6\u20130.9",
      "0.6"
     ],
     [
      "1/0",
      "0.28",
      "0.53",
-     "0.8–1.1",
+     "0.8\u20131.1",
      "0.7"
     ],
     [
      "1",
      "0.30",
      "0.58",
-     "1.0–1.3",
+     "1.0\u20131.3",
      "0.8"
     ],
     [
      "2",
      "0.34",
      "0.62",
-     "1.3–1.6",
+     "1.3\u20131.6",
      "0.9"
     ],
     [
      "3",
      "0.36",
      "0.66",
-     "1.5–2.0",
+     "1.5\u20132.0",
      "1.0"
     ]
    ]
@@ -805,45 +805,45 @@
    "note": "Typical lead-free vitreous enamels. Kilns vary; make test tiles for every new enamel and metal.",
    "columns": [
     "Enamel",
-    "Firing °C",
+    "Firing \u00b0C",
     "Time",
     "Notes"
    ],
    "rows": [
     [
      "Hard",
-     "800–850",
-     "1½–3 min",
+     "800\u2013850",
+     "1\u00bd\u20133 min",
      "Base coats, counter-enamel"
     ],
     [
      "Medium",
-     "760–820",
-     "1–2 min",
+     "760\u2013820",
+     "1\u20132 min",
      "Most colours"
     ],
     [
      "Soft",
-     "700–770",
+     "700\u2013770",
      "1 min",
      "Top coats, reds"
     ],
     [
      "Flux (clear)",
-     "780–820",
-     "1–2 min",
+     "780\u2013820",
+     "1\u20132 min",
      "Under transparents on copper"
     ],
     [
      "Liquid enamel",
-     "760–800",
-     "1–2 min",
+     "760\u2013800",
+     "1\u20132 min",
      "Sgraffito, painted work"
     ],
     [
      "Over-fire",
      "> 870",
-     "—",
+     "\u2014",
      "Colours burn out, metal oxidises"
     ]
    ]
@@ -863,7 +863,7 @@
     [
      "Liver of sulphur",
      "Silver, copper",
-     "Gold → blue → grey → black",
+     "Gold \u2192 blue \u2192 grey \u2192 black",
      "Warm water solution, dip, rinse"
     ],
     [
@@ -875,7 +875,7 @@
     [
      "Heat colouring",
      "Copper",
-     "Red → purple → blue",
+     "Red \u2192 purple \u2192 blue",
      "Torch or kiln, quench"
     ],
     [
@@ -915,7 +915,7 @@
      "Cutting seats in prongs and bezels"
     ],
     [
-     "Setting (90°)",
+     "Setting (90\u00b0)",
      "Cone with undercut",
      "Seats matching crown and pavilion"
     ],
@@ -943,6 +943,259 @@
      "Cylinder",
      "Straight",
      "Clearing walls, enlarging holes"
+    ]
+   ]
+  },
+  {
+   "id": "hallmarks",
+   "title": "Fineness stamps and hallmarks",
+   "group": "Metals",
+   "note": "Fineness is parts per thousand of pure metal. A quality stamp alone is the maker's claim; a hallmark adds an independent assay office's mark. In the UK, items over the weight threshold (silver 7.78 g, gold 1 g, platinum 0.5 g, palladium 1 g) must be hallmarked before sale as precious metal.",
+   "columns": [
+    "Stamp",
+    "Metal",
+    "Parts per 1000",
+    "Also called"
+   ],
+   "rows": [
+    [
+     "999",
+     "Fine silver",
+     "999",
+     "Pure silver"
+    ],
+    [
+     "958",
+     "Britannia silver",
+     "958.4",
+     "Britannia"
+    ],
+    [
+     "925",
+     "Sterling silver",
+     "925",
+     "Sterling, Ster"
+    ],
+    [
+     "800",
+     "Continental silver",
+     "800",
+     "Older European standard"
+    ],
+    [
+     "375",
+     "9 karat gold",
+     "375",
+     "9ct"
+    ],
+    [
+     "585",
+     "14 karat gold",
+     "585",
+     "14ct, 14k"
+    ],
+    [
+     "750",
+     "18 karat gold",
+     "750",
+     "18ct, 18k"
+    ],
+    [
+     "916",
+     "22 karat gold",
+     "916.6",
+     "22ct, 22k"
+    ],
+    [
+     "990 / 999",
+     "Fine gold",
+     "990 to 999",
+     "24ct"
+    ],
+    [
+     "850 / 900 / 950",
+     "Platinum",
+     "850, 900, 950",
+     "Pt950 is the usual jewellery grade"
+    ],
+    [
+     "500 / 950",
+     "Palladium",
+     "500, 950",
+     "Pd950"
+    ]
+   ]
+  },
+  {
+   "id": "assay-offices",
+   "title": "UK assay office marks",
+   "group": "Metals",
+   "note": "A full UK hallmark has the sponsor's (maker's) mark, the fineness mark and the assay office mark. The date letter is optional since 1999. Look for these office marks on old pieces to tell where they were tested.",
+   "columns": [
+    "Office",
+    "Mark",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "London",
+     "Leopard's head",
+     "The oldest; the Goldsmiths' Company"
+    ],
+    [
+     "Birmingham",
+     "Anchor",
+     "Founded 1773"
+    ],
+    [
+     "Sheffield",
+     "York rose (crown before 1975)",
+     "Founded 1773"
+    ],
+    [
+     "Edinburgh",
+     "Castle",
+     "Scotland's office"
+    ],
+    [
+     "Chester",
+     "Three wheatsheaves and a sword",
+     "Closed 1962"
+    ],
+    [
+     "Glasgow",
+     "Tree, fish, bird and bell",
+     "Closed 1964"
+    ]
+   ]
+  },
+  {
+   "id": "polishing",
+   "title": "Finishing and polishing sequence",
+   "group": "Finishing",
+   "note": "Work coarse to fine and never skip more than one step: each grade only has to remove the scratches of the one before. Keep a separate mop for each compound and wash the piece between compounds so coarse grit is not carried onto the fine mop.",
+   "columns": [
+    "Step",
+    "Abrasive",
+    "Removes",
+    "Tip"
+   ],
+   "rows": [
+    [
+     "1",
+     "File (cut 2 then cut 4)",
+     "Saw marks, excess solder",
+     "Draw the file one way only"
+    ],
+    [
+     "2",
+     "Wet and dry 240 to 400",
+     "File marks",
+     "Change direction 90\u00b0 each grade"
+    ],
+    [
+     "3",
+     "Wet and dry 600 to 1200",
+     "Fine scratches",
+     "Back the paper with a flat stick"
+    ],
+    [
+     "4",
+     "Rubber wheels or radial bristle discs",
+     "Last scratches in awkward areas",
+     "Light pressure; let the wheel cut"
+    ],
+    [
+     "5",
+     "Tripoli (brown)",
+     "Pre-polish, fine scratches",
+     "Stiff cotton or felt mop"
+    ],
+    [
+     "6",
+     "White diamond / Hyfin",
+     "Haze from tripoli",
+     "Medium cotton mop"
+    ],
+    [
+     "7",
+     "Rouge (red)",
+     "Final lustre",
+     "Soft swansdown mop; wash with warm soapy water"
+    ]
+   ]
+  },
+  {
+   "id": "drill-sizes",
+   "title": "Number drill sizes",
+   "group": "Tools",
+   "note": "Small twist drills are sold by number: the bigger the number, the smaller the drill. Drill a pilot hole with a centre punch mark first, use a drop of lubricant, and lift the drill often to clear the swarf.",
+   "columns": [
+    "Number",
+    "mm",
+    "inch",
+    "Typical use"
+   ],
+   "rows": [
+    [
+     "44",
+     "2.18",
+     "0.086",
+     "Tube rivet holes, 2 mm tube"
+    ],
+    [
+     "50",
+     "1.78",
+     "0.070",
+     "Holes for big saw blades"
+    ],
+    [
+     "52",
+     "1.61",
+     "0.064",
+     "1.5 mm rivets and pins"
+    ],
+    [
+     "53",
+     "1.51",
+     "0.060",
+     "Earring posts 1.2 mm with clearance"
+    ],
+    [
+     "56",
+     "1.18",
+     "0.047",
+     "1 mm wire rivets"
+    ],
+    [
+     "60",
+     "1.02",
+     "0.040",
+     "Piercing holes for 2/0 blades"
+    ],
+    [
+     "65",
+     "0.89",
+     "0.035",
+     "Earring wires 0.8 mm"
+    ],
+    [
+     "70",
+     "0.71",
+     "0.028",
+     "Piercing holes for 4/0 blades"
+    ],
+    [
+     "75",
+     "0.53",
+     "0.021",
+     "Seed pearl and bead holes"
+    ],
+    [
+     "80",
+     "0.34",
+     "0.0135",
+     "Finest work; break easily"
     ]
    ]
   }

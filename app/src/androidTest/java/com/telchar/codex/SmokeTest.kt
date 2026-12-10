@@ -13,6 +13,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.hasAnyDescendant
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.isRoot
@@ -90,5 +91,13 @@ class SmokeTest {
         tap("Glossary of the bench"); tap("Study these as flashcards ›")
         sees("1 / 15"); rule.onAllNodesWithTag("flashcard").onFirst().performClick()
         tap("Knew it"); sees("2 / 15"); shot("10-flashcards")
+    }
+
+    @Test fun benchStock() {
+        sees("TELCHAR")
+        // the workshop row scrolls sideways
+        rule.onAllNodes(hasScrollAction() and hasAnyDescendant(hasText("Bench Trials")) and !hasAnyDescendant(hasText("TELCHAR"))).onFirst().performScrollToNode(hasText("Bench Stock"))
+        tap("Bench Stock"); tap("Start with the usual")
+        sees("Saw blades 2/0"); sees("Send this list ›"); shot("11-stock")
     }
 }

@@ -149,6 +149,16 @@ fun HallScreen(nav: Nav) {
                         }
                     }
                     item {
+                        val stock by journal.stock
+                        val low = com.telchar.codex.data.Stock.shopping(stock).size
+                        Plate(Modifier.width(168.dp), accent = Forge.Silver, onClick = { nav.stock() }) {
+                            HexBadge("S", Forge.Silver)
+                            Spacer(Modifier.height(10.dp))
+                            Text("Bench Stock", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
+                            Text(if (stock.isEmpty()) "Tools and supplies" else if (low > 0) "$low to buy" else "${stock.size} items, all stocked", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        }
+                    }
+                    item {
                         val cards by journal.cards
                         val due = codex.glossary.count { com.telchar.codex.data.Leitner.due(cards[it.term], LocalDate.now().toEpochDay()) }
                         Plate(Modifier.width(168.dp), accent = Forge.Rose, onClick = { nav.flashcards() }) {
