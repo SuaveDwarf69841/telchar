@@ -49,10 +49,16 @@ fun SearchScreen(nav: Nav) {
     val eras = codex.eras.filter { hit(it.name, it.summary, it.region, it.hallmarks.joinToString(), it.iconic.joinToString()) }
     val tables = codex.tables.filter { hit(it.title, it.note, it.rows.flatten().joinToString()) }
     val words = codex.glossary.filter { hit(it.term, it.definition) }.sortedByDescending { if (hit(it.term)) 1 else 0 }
+    val journal = com.telchar.codex.ui.LocalJournal.current
+    val mine = buildList {
+        journal.orders.value.filter { hit(it.client, it.piece, it.notes, it.contact) }.forEach { add(Triple("Commission", "${it.piece} · ${it.client}", { nav.orders() })) }
+        journal.pieces.value.filter { hit(it.title, it.notes, it.metal) }.forEach { add(Triple("Piece", "${it.title} · ${it.date}", { nav.journal() })) }
+        journal.stock.value.filter { hit(it.name, it.category) }.forEach { add(Triple("Stock", "${it.name} · ${com.telchar.codex.data.Stock.qty(it.qty)} ${it.unit}".trim(), { nav.stock() })) }
+    }
 
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
-            item { Header("Search the Codex", "Techniques · words · ages · tables", onBack = { nav.back() }) }
+            item { Header("Search the Codex", "Techniques · words · tables · your work", onBack = { nav.back() }) }
             item {
                 OutlinedTextField(
                     value = q,
@@ -67,8 +73,15 @@ fun SearchScreen(nav: Nav) {
                     ),
                 )
             }
-            if (terms.isNotEmpty() && techs.isEmpty() && eras.isEmpty() && tables.isEmpty() && words.isEmpty()) {
+            if (terms.isNotEmpty() && techs.isEmpty() && eras.isEmpty() && tables.isEmpty() && words.isEmpty() && mine.isEmpty()) {
                 item { Text("Nothing in the codex matches \"$q\".", color = Forge.Muted, modifier = Modifier.padding(20.dp)) }
+            }
+            if (mine.isNotEmpty()) item { Eyebrow("Your workshop · ${mine.size}", Forge.Gold, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
+            items(mine.take(8)) { (kind, label, go) ->
+                Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = Forge.Gold, onClick = go) {
+                    Text(kind, style = MaterialTheme.typography.labelSmall, color = Forge.Gold)
+                    Text(label, style = MaterialTheme.typography.titleMedium, color = Forge.Text)
+                }
             }
             if (words.isNotEmpty()) item { Eyebrow("Glossary · ${words.size}", Forge.Ember, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
             items(words.take(6), key = { "g" + it.term }) { w -> TermPlate(w, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }

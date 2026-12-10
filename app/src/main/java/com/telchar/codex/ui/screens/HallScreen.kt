@@ -121,6 +121,20 @@ fun HallScreen(nav: Nav) {
                 }
             }
             item {
+                val orders by journal.orders
+                val today = LocalDate.now()
+                val late = orders.filter { o -> o.status < com.telchar.codex.data.Orders.DONE && (com.telchar.codex.data.Orders.daysLeft(o, today) ?: 1) < 0 }
+                val soon = com.telchar.codex.data.Orders.dueWithin(orders, 3, today) - late.toSet()
+                if (late.isNotEmpty() || soon.isNotEmpty()) {
+                    Plate(Modifier.padding(start = 16.dp, end = 16.dp, top = 14.dp), accent = Forge.Rose, onClick = { nav.orders() }) {
+                        com.telchar.codex.ui.components.Eyebrow("Needs attention", Forge.Rose)
+                        Spacer(Modifier.height(6.dp))
+                        late.take(3).forEach { Text("${it.piece.ifBlank { "Commission" }} for ${it.client.ifBlank { "a client" }}: ${com.telchar.codex.data.Orders.dueLabel(it, today)}", style = MaterialTheme.typography.bodyMedium, color = Forge.Rose) }
+                        soon.take(3).forEach { Text("${it.piece.ifBlank { "Commission" }} for ${it.client.ifBlank { "a client" }}: ${com.telchar.codex.data.Orders.dueLabel(it, today)}", style = MaterialTheme.typography.bodyMedium, color = Forge.Text) }
+                    }
+                }
+            }
+            item {
                 Column(Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) {
                     SectionTitle("The workshop", if (days.isNotEmpty()) "${journal.streak()} day streak · ${days.size} days at the bench" else "Practise, time and log your work", accent = Forge.Gold)
                 }
