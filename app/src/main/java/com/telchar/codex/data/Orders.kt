@@ -1,0 +1,47 @@
+package com.telchar.codex.data
+
+import java.time.LocalDate
+
+/** A commission: who it is for, what it is, when it is due and what has been paid. */
+data class Order(
+    val id: Long,
+    val client: String,
+    val piece: String,
+    val due: String = "",          // ISO date, or blank if there is no date
+    val quote: Double = 0.0,
+    val paid: Double = 0.0,
+    val status: Int = 0,           // index into Orders.STATUS
+    val contact: String = "",
+    val notes: String = "",
+)
+
+object Orders {
+    val STATUS = listOf("Enquiry", "Quoted", "Deposit paid", "At the bench", "Ready", "Collected")
+    const val DONE = 5
+
+    fun open(list: List<Order>) = list.filter { it.status < DONE }
+
+    fun dueDate(o: Order): LocalDate? = runCatching { LocalDate.parse(o.due) }.getOrNull()
+
+    /** Days until it is due: negative when late, null with no date. */
+    fun daysLeft(o: Order, today: LocalDate): Long? = dueDate(o)?.let { it.toEpochDay() - today.toEpochDay() }
+
+    fun owed(o: Order) = (o.quote - o.paid).coerceAtLeast(0.0)
+
+    /** Open orders in the order to work on them: late first, then by due date, then undated. */
+    fun queue(list: List<Order>, today: LocalDate) =
+        open(list).sortedWith(compareBy<Order>({ daysLeft(it, today) ?: Long.MAX_VALUE }, { it.client.lowercase() }))
+
+    fun dueWithin(list: List<Order>, days: Long, today: LocalDate) = open(list).filter { o -> daysLeft(o, today)?.let { it <= days } == true }
+
+    fun outstanding(list: List<Order>) = list.filter { it.status < DONE }.sumOf { owed(it) }
+
+    fun dueLabel(o: Order, today: LocalDate): String = when (val d = daysLeft(o, today)) {
+        null -> "No date"
+        in Long.MIN_VALUE..-2 -> "${-d} days late"
+        -1L -> "1 day late"
+        0L -> "Due today"
+        1L -> "Due tomorrow"
+        else -> "Due in $d days"
+    }
+}

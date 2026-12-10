@@ -35,6 +35,7 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.telchar.codex.ui.LocalCodex
@@ -123,7 +124,7 @@ fun HallScreen(nav: Nav) {
                 Column(Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) {
                     SectionTitle("The workshop", if (days.isNotEmpty()) "${journal.streak()} day streak · ${days.size} days at the bench" else "Practise, time and log your work", accent = Forge.Gold)
                 }
-                LazyRow(contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                LazyRow(Modifier.testTag("workshop"), contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     item {
                         Plate(Modifier.width(168.dp), accent = Forge.Mithril, onClick = { nav.quiz() }) {
                             HexBadge("Q", Forge.Mithril)
@@ -146,6 +147,17 @@ fun HallScreen(nav: Nav) {
                             Spacer(Modifier.height(10.dp))
                             Text("Bench Timers", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
                             Text(com.telchar.codex.ui.screens.RunningTimers.list.size.let { if (it > 0) "$it running" else "Pickle, kiln, patina" }, style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        }
+                    }
+                    item {
+                        val orders by journal.orders
+                        val week = com.telchar.codex.data.Orders.dueWithin(orders, 7, LocalDate.now()).size
+                        val open = com.telchar.codex.data.Orders.open(orders).size
+                        Plate(Modifier.width(168.dp), accent = Forge.Gold, onClick = { nav.orders() }) {
+                            HexBadge("C", Forge.Gold)
+                            Spacer(Modifier.height(10.dp))
+                            Text("Commissions", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
+                            Text(if (open == 0) "Work for clients" else if (week > 0) "$week due this week" else "$open open", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                         }
                     }
                     item {

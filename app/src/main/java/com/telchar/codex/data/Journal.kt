@@ -61,6 +61,14 @@ class JournalStore(context: Context) {
     fun addStarters() { _stock.value = _stock.value + Stock.missingStarters(_stock.value, System.currentTimeMillis()); writeStock() }
     private fun writeStock() { prefs.edit().putString("stock", Backup.stockTo(_stock.value).toString()).apply() }
 
+    private val _orders = mutableStateOf(runCatching { Backup.ordersFrom(JSONArray(prefs.getString("orders", "[]")!!)) }.getOrDefault(emptyList()))
+    /** Commissions: who they are for, when they are due, what is paid. */
+    val orders: State<List<Order>> = _orders
+
+    fun saveOrder(o: Order) { _orders.value = _orders.value.filterNot { it.id == o.id } + o; writeOrders() }
+    fun deleteOrder(id: Long) { _orders.value = _orders.value.filterNot { it.id == id }; writeOrders() }
+    private fun writeOrders() { prefs.edit().putString("orders", Backup.ordersTo(_orders.value).toString()).apply() }
+
     fun note(techniqueId: String) = _notes.value[techniqueId].orEmpty()
 
     fun setNote(techniqueId: String, text: String) {
@@ -116,6 +124,7 @@ class JournalStore(context: Context) {
         .put("quizBest", _best.value)
         .put("cards", Leitner.encode(_cards.value))
         .put("stock", Backup.stockTo(_stock.value))
+        .put("orders", Backup.ordersTo(_orders.value))
         .toString(2)
 
     /** Merges a backup into what is here: nothing already on the phone is lost. Returns what came in. */
@@ -140,11 +149,25 @@ class JournalStore(context: Context) {
         val inStock = o.optJSONArray("stock")?.let { Backup.stockFrom(it) } ?: emptyList()
         val haveStock = _stock.value.map { it.id }.toSet()
         if (inStock.any { it.id !in haveStock }) { _stock.value = _stock.value + inStock.filter { it.id !in haveStock }; writeStock() }
+        val inOrders = o.optJSONArray("orders")?.let { Backup.ordersFrom(it) } ?: emptyList()
+        val haveOrders = _orders.value.map { it.id }.toSet()
+        if (inOrders.any { it.id !in haveOrders }) { _orders.value = _orders.value + inOrders.filter { it.id !in haveOrders }; writeOrders() }
         return "${m.size} mastered, ${ps.size} pieces, ${n?.length() ?: 0} notes"
     }
 }
 
 object Backup {
+    fun ordersTo(list: List<Order>) = JSONArray(list.map { o ->
+        JSONObject().put("id", o.id).put("client", o.client).put("piece", o.piece).put("due", o.due).put("quote", o.quote)
+            .put("paid", o.paid).put("status", o.status).put("contact", o.contact).put("notes", o.notes)
+    })
+
+    fun ordersFrom(a: JSONArray): List<Order> = (0 until a.length()).map { k ->
+        val o = a.getJSONObject(k)
+        Order(o.getLong("id"), o.optString("client"), o.optString("piece"), o.optString("due"), o.optDouble("quote", 0.0),
+            o.optDouble("paid", 0.0), o.optInt("status"), o.optString("contact"), o.optString("notes"))
+    }
+
     fun stockTo(list: List<StockItem>) = JSONArray(list.map { i ->
         JSONObject().put("id", i.id).put("name", i.name).put("category", i.category).put("qty", i.qty).put("unit", i.unit).put("low", i.low)
     })

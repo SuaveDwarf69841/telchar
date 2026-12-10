@@ -13,7 +13,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
-import androidx.compose.ui.test.hasAnyDescendant
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.isRoot
@@ -48,6 +48,13 @@ class SmokeTest {
     private fun tap(text: String) {
         sees(text)
         rule.onAllNodesWithText(text, ignoreCase = true).onFirst().performClick()
+    }
+
+    /** Scrolls the sideways workshop row on the hall until [card] shows. */
+    private fun workshop(card: String) {
+        rule.waitUntil(30_000) { rule.onAllNodesWithTag("workshop").fetchSemanticsNodes().isNotEmpty() }
+        rule.waitForIdle()
+        rule.onNodeWithTag("workshop").performScrollToNode(hasText(card))
     }
 
     private fun back() { rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() } }
@@ -95,9 +102,17 @@ class SmokeTest {
 
     @Test fun benchStock() {
         sees("TELCHAR")
-        // the workshop row scrolls sideways
-        rule.onAllNodes(hasScrollAction() and hasAnyDescendant(hasText("Bench Trials")) and !hasAnyDescendant(hasText("TELCHAR"))).onFirst().performScrollToNode(hasText("Bench Stock"))
+        workshop("Bench Stock")
         tap("Bench Stock"); tap("Start with the usual")
         sees("Saw blades 2/0"); sees("Send this list ›"); shot("11-stock")
+    }
+
+    @Test fun commissions() {
+        sees("TELCHAR")
+        workshop("Commissions")
+        tap("Commissions"); tap("New commission")
+        rule.onNodeWithText("Piece").performTextInput("Test signet")
+        rule.onNodeWithText("Due (YYYY-MM-DD)").performTextInput(java.time.LocalDate.now().plusDays(3).toString())
+        tap("Save"); sees("Due in 3 days"); shot("12-commissions")
     }
 }
