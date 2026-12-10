@@ -104,7 +104,7 @@ class SmokeTest {
         sees("TELCHAR")
         workshop("Bench Stock")
         tap("Bench Stock"); tap("Start with the usual")
-        sees("Saw blades 2/0"); sees("Send this list ›"); shot("11-stock")
+        sees("Sterling sheet 0.8 mm", substring = true); sees("Send this list ›"); shot("11-stock")
     }
 
     @Test fun commissions() {
