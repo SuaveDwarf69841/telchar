@@ -962,21 +962,29 @@
    ],
    "steps": [
     {
+     "t": "Finish the shape first",
+     "d": "Do all forming, soldering and sanding before you start. The gold-rich surface layer is very thin, so any filing afterwards removes it."
+    },
+    {
      "t": "Heat to oxidise",
-     "d": "Heat the finished piece to a dull red, until the surface darkens with copper oxide.",
+     "d": "Heat the piece evenly with a soft flame to a dull red, in dim light, until the surface darkens with copper oxide. Don't go hotter; the aim is to oxidise the copper in the surface, not to melt anything.",
      "f": 0
     },
     {
-     "t": "Pickle",
-     "d": "Quench and pickle until the oxide is gone. The surface becomes slightly paler and matte."
+     "t": "Quench and pickle",
+     "d": "Let it lose its glow, quench in water, then pickle until the dark oxide has dissolved. The surface turns slightly paler and matt, because the copper has been removed from the outer layer."
     },
     {
      "t": "Repeat 6–15 times",
-     "d": "Each cycle removes more copper and leaves a thicker gold-rich layer. The surface will look progressively more golden."
+     "d": "Repeat heating and pickling. Each cycle removes more copper and leaves a slightly thicker layer rich in gold. With each cycle the surface looks more golden and less red."
     },
     {
-     "t": "Brass brush and burnish",
-     "d": "Brass brush with soapy water, then burnish. The enriched surface is porous; burnishing compacts it to a rich, warm gold."
+     "t": "Brush and burnish",
+     "d": "Brush with a brass brush and soapy water, then burnish with a polished steel or agate burnisher. The enriched surface is spongy and fragile; burnishing compacts it to a rich, warm gold."
+    },
+    {
+     "t": "Finish gently",
+     "d": "Don't use abrasive polishes or sandpaper afterwards. A soft cloth or a light tumble keeps the colour."
     }
    ],
    "specs": [
