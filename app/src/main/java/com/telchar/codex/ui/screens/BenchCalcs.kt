@@ -225,9 +225,9 @@ internal fun ChainCalc() {
 internal fun MeltValue() {
     var g by rememberSaveable { mutableStateOf("10") }
     var metal by rememberSaveable { mutableIntStateOf(4) }
-    var unit by rememberSaveable { mutableStateOf("g") }
-    var price by rememberSaveable { mutableStateOf("") }
-    var pay by rememberSaveable { mutableStateOf("100") }
+    var unit by rememberPref("melt.unit", "g")
+    var price by rememberPref("melt.price.$metal", "")
+    var pay by rememberPref("melt.pay", "100")
     Field("Weight in grams", g) { g = it }
     MetalPick("Metal", metal) { metal = it }
     Pick("Price is per", listOf("g", "oz"), unit, listOf("Gram of pure metal", "Troy ounce of pure metal")) { unit = it }
@@ -247,14 +247,14 @@ internal fun MeltValue() {
 @Composable
 internal fun JobQuote() {
     var g by rememberSaveable { mutableStateOf("5") }
-    var perG by rememberSaveable { mutableStateOf("") }
-    var waste by rememberSaveable { mutableStateOf("10") }
+    var perG by rememberPref("quote.perG", "")
+    var waste by rememberPref("quote.waste", "10")
     var stones by rememberSaveable { mutableStateOf("0") }
     var hours by rememberSaveable { mutableStateOf("3") }
-    var rate by rememberSaveable { mutableStateOf("") }
+    var rate by rememberPref("quote.rate", "")
     var extras by rememberSaveable { mutableStateOf("0") }
-    var markup by rememberSaveable { mutableStateOf("100") }
-    var tax by rememberSaveable { mutableStateOf("10") }
+    var markup by rememberPref("quote.markup", "100")
+    var tax by rememberPref("quote.tax", "10")
     Eyebrow("Materials", Forge.Ember)
     Field("Metal weight g", g) { g = it }
     Field("Metal price per gram", perG) { perG = it }
@@ -271,5 +271,23 @@ internal fun JobQuote() {
     Result("Cost to make", f2(q.cost))
     Result("Price before tax", f2(q.price))
     Result("Customer pays", f2(q.total))
-    Notes("Price the metal at replacement cost, not what you paid: you'll restock at today's price.", "Quote design and CAD time separately from bench time; customers understand both.")
+    if (q.total > 0) {
+        val journal = com.telchar.codex.ui.LocalJournal.current
+        val ctx = androidx.compose.ui.platform.LocalContext.current
+        Plate(accent = Forge.Gold, onClick = {
+            journal.saveOrder(com.telchar.codex.data.Order(System.currentTimeMillis(), "", "New piece (${f2(num(g) ?: 0.0)} g)", quote = Math.round(q.total * 100) / 100.0, status = 1))
+            android.widget.Toast.makeText(ctx, "Added to Commissions as a quote", android.widget.Toast.LENGTH_SHORT).show()
+        }) { Text("Start a commission with this quote ›", style = MaterialTheme.typography.titleSmall, color = Forge.Gold) }
+    }
+    Notes("Your rate, markup, tax and metal price are remembered for next time.", "Price the metal at replacement cost, not what you paid: you'll restock at today's price.", "Quote design and CAD time separately from bench time; customers understand both.")
+}
+
+/** A text field value kept between visits, for figures like your hourly rate that rarely change. */
+@Composable
+internal fun rememberPref(key: String, default: String): androidx.compose.runtime.MutableState<String> {
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val prefs = androidx.compose.runtime.remember { ctx.getSharedPreferences("telchar_calc", android.content.Context.MODE_PRIVATE) }
+    val state = androidx.compose.runtime.remember(key) { mutableStateOf(prefs.getString(key, default) ?: default) }
+    androidx.compose.runtime.LaunchedEffect(key, state.value) { prefs.edit().putString(key, state.value).apply() }
+    return state
 }
