@@ -6,7 +6,7 @@
    "title": "Lost-wax (investment) casting",
    "level": 3,
    "time": "1–2 days",
-   "summary": "A wax or printed model is sprued, invested in plaster-based investment, burnt out to leave a cavity, and filled with molten metal by gravity, vacuum or centrifugal force. It reproduces fine detail and is the backbone of modern production.",
+   "summary": "A wax model is sprued, invested in plaster-based investment, burnt out to leave a cavity, and filled with molten metal by gravity, vacuum or centrifugal force. It reproduces fine detail and is the backbone of modern production.",
    "tools": [
     "Rubber sprue base and steel flask",
     "Vacuum investing machine",
@@ -16,7 +16,7 @@
     "Flask tongs, quench bucket"
    ],
    "materials": [
-    "Carving or injection wax / castable resin",
+    "Carving or injection wax",
     "Gypsum-bonded investment",
     "Casting grain (fresh + ≤ 50% clean scrap)",
     "Borax"
@@ -37,7 +37,7 @@
     },
     {
      "t": "Burn out",
-     "d": "Run the burnout: dewax at ≈ 150 °C, hold at ≈ 370 °C, burn out at ≈ 730 °C (longer for resin), then cool to flask temperature.",
+     "d": "Run the burnout: dewax at ≈ 150 °C, hold at ≈ 370 °C, burn out at ≈ 730 °C, then cool to flask temperature.",
      "f": 1
     },
     {
@@ -108,7 +108,6 @@
     "Fins: investment cracked by a fast burnout."
    ],
    "tips": [
-    "Use the Forge designer's wax weight to estimate metal and cost before carving.",
     "Never reuse more than about half old metal."
    ],
    "safety": [
@@ -120,7 +119,6 @@
     "modern"
    ],
    "related": [
-    "cad-printing",
     "cuttlebone-casting",
     "karat-alloying"
    ],
@@ -610,210 +608,6 @@
        "c": "muted",
        "a": "m",
        "z": 9
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cad-printing",
-   "discipline": "casting",
-   "title": "CAD design and 3D printing for casting",
-   "level": 3,
-   "time": "Hours",
-   "summary": "Modern jewellers model pieces in CAD, print them in castable resin or wax, and cast them by lost-wax. CAD gives exact stone seats, repeatable sizes and photoreal previews for clients.",
-   "tools": [
-    "CAD software (e.g. Rhino with MatrixGold, or other jewellery CAD)",
-    "Resin printer with castable resin, or wax printer",
-    "UV cure station",
-    "Burnout kiln with resin schedule"
-   ],
-   "materials": [
-    "Castable resin or printable wax",
-    "Resin-compatible investment"
-   ],
-   "steps": [
-    {
-     "t": "Model to real tolerances",
-     "d": "Keep walls ≥ 0.6–0.8 mm for silver and gold, prongs ≥ 0.8 mm, and model stone seats from real stone dimensions.",
-     "f": 0
-    },
-    {
-     "t": "Shrinkage and finishing allowance",
-     "d": "Allow roughly 1–2% shrink for metal and about 0.1–0.2 mm extra for cleanup on visible surfaces."
-    },
-    {
-     "t": "Orient and support",
-     "d": "Orient so supports touch non-visible surfaces, and print at fine layer heights (25–50 µm)."
-    },
-    {
-     "t": "Wash and cure",
-     "d": "Wash and fully cure resin. Under-cured resin causes casting defects."
-    },
-    {
-     "t": "Burn out on a resin schedule",
-     "d": "Use a longer, slower resin burnout with higher holds; resin expands and must burn cleanly."
-    }
-   ],
-   "specs": [
-    [
-     "Min wall",
-     "0.6–0.8 mm"
-    ],
-    [
-     "Min prong",
-     "≈ 0.8 mm"
-    ],
-    [
-     "Layer",
-     "25–50 µm"
-    ],
-    [
-     "Shrink",
-     "≈ 1–2%"
-    ]
-   ],
-   "pitfalls": [
-    "Paper-thin walls that look fine on screen fail to cast.",
-    "Resin ash and cracked investment from a fast burnout."
-   ],
-   "tips": [
-    "Use the Forge tab to rough out proportions and weights before modelling in full CAD."
-   ],
-   "safety": [
-    "Wear nitrile gloves; uncured resin sensitises skin."
-   ],
-   "eras": [
-    "modern"
-   ],
-   "related": [
-    "lost-wax-casting",
-    "pave-setting"
-   ],
-   "figs": [
-    {
-     "cap": "CAD to metal: model, print in castable resin or wax, then lost-wax cast.",
-     "w": 320,
-     "h": 180,
-     "items": [
-      {
-       "r": [
-        30,
-        40,
-        80,
-        90
-       ],
-       "s": "mith",
-       "w": 1.4
-      },
-      {
-       "p": "M50,110 L70,60 L90,110 Z",
-       "s": "mith",
-       "w": 1.2
-      },
-      {
-       "t": "CAD model",
-       "x": 70,
-       "y": 146,
-       "c": "mith",
-       "a": "m",
-       "z": 9
-      },
-      {
-       "r": [
-        130,
-        40,
-        70,
-        90
-       ],
-       "s": "blue",
-       "w": 1.4
-      },
-      {
-       "l": [
-        130,
-        110,
-        200,
-        110
-       ],
-       "s": "blue",
-       "w": 1
-      },
-      {
-       "r": [
-        150,
-        70,
-        30,
-        40
-       ],
-       "f": "blue",
-       "o": 0.35
-      },
-      {
-       "t": "resin / wax print",
-       "x": 165,
-       "y": 146,
-       "c": "blue",
-       "a": "m",
-       "z": 9
-      },
-      {
-       "r": [
-        220,
-        40,
-        70,
-        90
-       ],
-       "s": "ember",
-       "w": 1.4
-      },
-      {
-       "r": [
-        240,
-        70,
-        30,
-        40
-       ],
-       "f": "gold",
-       "o": 0.8
-      },
-      {
-       "t": "cast metal",
-       "x": 255,
-       "y": 146,
-       "c": "ember",
-       "a": "m",
-       "z": 9
-      },
-      {
-       "l": [
-        112,
-        85,
-        128,
-        85
-       ],
-       "s": "ember",
-       "w": 1.6
-      },
-      {
-       "p": "M122.6,87.6 L128,85 L122.6,82.4",
-       "s": "ember",
-       "w": 1.6
-      },
-      {
-       "l": [
-        202,
-        85,
-        218,
-        85
-       ],
-       "s": "ember",
-       "w": 1.6
-      },
-      {
-       "p": "M212.6,87.6 L218,85 L212.6,82.4",
-       "s": "ember",
-       "w": 1.6
       }
      ]
     }

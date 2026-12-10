@@ -85,7 +85,7 @@ const views = {
     const marked = [...P.marked].map(tech).filter(Boolean);
     return `<div class="hero"><div class="row"><div class="grow"><div class="eb" style="--accent:var(--ember)">The Smith's Codex</div><h1>TELCHAR</h1></div>
       <a class="icon" href="#search" aria-label="Search">${ICON.search}</a></div>
-      <p class="muted small" style="margin:0">Every technique of metal and stone, from the first hammered gold to modern CAD. Learn it, make it, log it.</p></div>
+      <p class="muted small" style="margin:0">Every technique of metal and stone, from the first hammered gold to today. Learn it at the bench.</p></div>
       <div class="plate" style="--accent:var(--ember)"><div class="row">${ring(m / n)}<div><div class="eb" style="--accent:var(--ember)">Mastery</div>
       <h3 style="font-size:19px">${m} / ${C.techniques.length} techniques</h3><div class="lab">${P.marked.size} marked · ${C.eras.length} ages</div></div></div></div>
       ${(C.paths || []).length ? `<div class="sec"><div class="eb">Guided curriculum</div><h2>Learning paths</h2></div>` + C.paths.map(p => {
