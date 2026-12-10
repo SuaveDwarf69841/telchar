@@ -8,6 +8,7 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
@@ -63,6 +64,7 @@ fun JournalScreen(nav: Nav, newFor: String? = null) {
     val notes by journal.notes
     val days by journal.days
     var editing by remember { mutableStateOf(newFor?.let { blankPiece(listOf(it)) }) }
+    var viewing by remember { mutableStateOf<String?>(null) }
 
     val exporter = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
         if (uri != null) {
@@ -115,6 +117,13 @@ fun JournalScreen(nav: Nav, newFor: String? = null) {
                             Text(p.techniques.mapNotNull { codex.technique(it)?.title }.joinToString(" · "), style = MaterialTheme.typography.labelSmall, color = Forge.Mithril)
                         }
                         if (p.notes.isNotBlank()) { Spacer(Modifier.height(4.dp)); Text(p.notes, style = MaterialTheme.typography.bodySmall, color = Forge.Text, maxLines = 3) }
+                        if (p.photos.isNotEmpty()) {
+                            Spacer(Modifier.height(8.dp))
+                            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                                p.photos.take(4).forEach { com.telchar.codex.ui.components.PhotoThumb(it, 64.dp, Modifier.clickable { viewing = it }) }
+                                if (p.photos.size > 4) Text("+${p.photos.size - 4}", style = MaterialTheme.typography.labelLarge, color = Forge.Muted, modifier = Modifier.align(Alignment.CenterVertically))
+                            }
+                        }
                     }
                 }
             }
@@ -133,7 +142,7 @@ fun JournalScreen(nav: Nav, newFor: String? = null) {
                 Row(Modifier.padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     Plate(Modifier.weight(1f), accent = Forge.Silver, onClick = { exporter.launch("telchar-backup-${LocalDate.now()}.json") }) {
                         Text("Save a backup", style = MaterialTheme.typography.titleSmall, color = Forge.Text)
-                        Text("Progress, notes and pieces in one file", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        Text("Progress, notes, pieces, stock and commissions. Photos stay on the phone.", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                     }
                     Plate(Modifier.weight(1f), accent = Forge.Silver, onClick = { importer.launch(arrayOf("application/json", "text/*", "*/*")) }) {
                         Text("Restore", style = MaterialTheme.typography.titleSmall, color = Forge.Text)
@@ -144,6 +153,12 @@ fun JournalScreen(nav: Nav, newFor: String? = null) {
         }
     }
     editing?.let { p -> PieceEditor(p, onDone = { editing = null }) }
+    viewing?.let { name ->
+        androidx.compose.ui.window.Dialog(onDismissRequest = { viewing = null }) {
+            val w = androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp.dp - 32.dp
+            com.telchar.codex.ui.components.PhotoThumb(name, w, Modifier.clickable { viewing = null })
+        }
+    }
 }
 
 private fun blankPiece(techniques: List<String>) = Piece(System.currentTimeMillis(), "", LocalDate.now().toString(), techniques = techniques)
@@ -170,12 +185,19 @@ private fun PieceEditor(p0: Piece, onDone: () -> Unit) {
     var hours by remember { mutableStateOf(if (p0.hours > 0) "%.1f".format(p0.hours) else "") }
     var techs by remember { mutableStateOf(p0.techniques) }
     var notes by remember { mutableStateOf(p0.notes) }
+    var photos by remember { mutableStateOf(p0.photos) }
+    val ctx = LocalContext.current
+    val picker = rememberLauncherForActivityResult(ActivityResultContracts.PickMultipleVisualMedia(6)) { uris ->
+        photos = photos + uris.mapNotNull { com.telchar.codex.data.Photos.add(ctx, it, p0.id) }
+    }
+    // photos added in this sitting are thrown away again if the edit is cancelled
+    fun cancel() { (photos - p0.photos.toSet()).forEach { com.telchar.codex.data.Photos.delete(ctx, it) }; onDone() }
     // offer the techniques the smith is working on first, then the rest
     val offer = remember { (p0.techniques + progress.marked.value + progress.mastered.value + codex.techniques.map { it.id }).distinct().mapNotNull { codex.technique(it) } }
     var showAll by remember { mutableStateOf(false) }
     val colors = OutlinedTextFieldDefaults.colors(focusedBorderColor = Forge.Gold, unfocusedBorderColor = Forge.Line, cursorColor = Forge.Gold)
     AlertDialog(
-        onDismissRequest = onDone,
+        onDismissRequest = { cancel() },
         containerColor = Forge.Panel,
         title = { Text(if (exists) "Edit piece" else "Log a piece", color = Forge.Gold) },
         text = {
@@ -196,19 +218,32 @@ private fun PieceEditor(p0: Piece, onDone: () -> Unit) {
                     if (!showAll && offer.size > 10) Chip("All ${offer.size}…", false) { showAll = true }
                 }
                 OutlinedTextField(notes, { notes = it }, label = { Text("Notes: what worked, what you'd change") }, colors = colors, modifier = Modifier.fillMaxWidth().heightIn(min = 100.dp))
+                Eyebrow("Photos", Forge.Gold)
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    photos.forEach { name ->
+                        Box {
+                            com.telchar.codex.ui.components.PhotoThumb(name, 64.dp)
+                            Text("✕", color = Forge.Text, style = MaterialTheme.typography.labelLarge,
+                                modifier = Modifier.align(Alignment.TopEnd).background(Forge.Void.copy(alpha = 0.7f)).clickable { photos = photos - name }.padding(horizontal = 5.dp))
+                        }
+                    }
+                    Chip("Add photos", false) { picker.launch(androidx.activity.result.PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)) }
+                }
             }
         },
         confirmButton = {
             TextButton(onClick = {
                 val d = runCatching { LocalDate.parse(date.trim()).toString() }.getOrDefault(LocalDate.now().toString())
-                journal.savePiece(p0.copy(title = title.trim(), date = d, metal = metal, grams = num(grams) ?: 0.0, hours = num(hours) ?: 0.0, techniques = techs, notes = notes.trim()))
+                journal.savePiece(p0.copy(title = title.trim(), date = d, metal = metal, grams = num(grams) ?: 0.0, hours = num(hours) ?: 0.0, techniques = techs, notes = notes.trim(), photos = photos))
+                // photos taken off the piece are removed from storage once the edit is saved
+                (p0.photos - photos.toSet()).forEach { com.telchar.codex.data.Photos.delete(ctx, it) }
                 onDone()
             }) { Text("Save", color = Forge.Gold) }
         },
         dismissButton = {
             Row {
-                if (exists) TextButton(onClick = { journal.deletePiece(p0.id); onDone() }) { Text("Delete", color = Forge.Rose) }
-                TextButton(onClick = onDone) { Text("Cancel", color = Forge.Muted) }
+                if (exists) TextButton(onClick = { (photos - p0.photos.toSet()).forEach { com.telchar.codex.data.Photos.delete(ctx, it) }; journal.deletePiece(p0.id); onDone() }) { Text("Delete", color = Forge.Rose) }
+                TextButton(onClick = { cancel() }) { Text("Cancel", color = Forge.Muted) }
             }
         },
     )

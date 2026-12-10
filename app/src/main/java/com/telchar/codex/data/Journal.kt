@@ -17,6 +17,7 @@ data class Piece(
     val hours: Double = 0.0,
     val techniques: List<String> = emptyList(),
     val notes: String = "",
+    val photos: List<String> = emptyList(),   // file names in the app's photo folder
 )
 
 /**
@@ -24,6 +25,7 @@ data class Piece(
  * recently and the days you practised. Kept on the phone, and exportable as one JSON file.
  */
 class JournalStore(context: Context) {
+    private val app = context.applicationContext
     private val prefs = context.getSharedPreferences("telchar_journal", Context.MODE_PRIVATE)
 
     private val _notes = mutableStateOf(readNotes())
@@ -82,7 +84,10 @@ class JournalStore(context: Context) {
         writePieces(); practised()
     }
 
-    fun deletePiece(id: Long) { _pieces.value = _pieces.value.filterNot { it.id == id }; writePieces() }
+    fun deletePiece(id: Long) {
+        _pieces.value.firstOrNull { it.id == id }?.photos?.forEach { Photos.delete(app, it) }
+        _pieces.value = _pieces.value.filterNot { it.id == id }; writePieces()
+    }
 
     fun viewed(techniqueId: String) {
         val r = (listOf(techniqueId) + _recent.value.filter { it != techniqueId }).take(8)
@@ -180,6 +185,7 @@ object Backup {
     fun piecesTo(list: List<Piece>) = JSONArray(list.map { p ->
         JSONObject().put("id", p.id).put("title", p.title).put("date", p.date).put("metal", p.metal).put("grams", p.grams)
             .put("hours", p.hours).put("techniques", JSONArray(p.techniques)).put("notes", p.notes)
+            .put("photos", JSONArray(p.photos))
     })
 
     fun piecesFrom(a: JSONArray): List<Piece> = (0 until a.length()).map { i ->
@@ -187,6 +193,7 @@ object Backup {
         Piece(
             o.getLong("id"), o.optString("title"), o.optString("date"), o.optString("metal"), o.optDouble("grams", 0.0),
             o.optDouble("hours", 0.0), o.optJSONArray("techniques")?.let { t -> (0 until t.length()).map { t.getString(it) } } ?: emptyList(), o.optString("notes"),
+            o.optJSONArray("photos")?.let { t -> (0 until t.length()).map { t.getString(it) } } ?: emptyList(),
         )
     }
 }
