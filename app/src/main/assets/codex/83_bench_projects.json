@@ -7,22 +7,91 @@
    "level": 1,
    "time": "30–60 min each",
    "summary": "Thin rings made from round, square, twisted or beaded wire, worn several at a time. They are the classic first ring: one solder joint, a mandrel and a mallet, and every size and finish practises a core skill.",
-   "tools": ["Ring mandrel and rawhide mallet", "Ring sizer set", "Jeweller's saw", "Files", "Soldering kit"],
-   "materials": ["Wire 1.0–2.0 mm (round, square, twisted or beaded)", "Hard solder"],
-   "steps": [
-    {"t": "Size the finger", "d": "Use a ring sizer for the finger it will be worn on. Thin stacking rings fit about half a size smaller than a wide band."},
-    {"t": "Cut the length", "d": "Cut wire to the blank length for that size: π × (inside diameter + wire thickness)."},
-    {"t": "Bend and close", "d": "Bend the wire round until the ends meet with no gap, using flat pliers to push the ends past each other and spring them back flush."},
-    {"t": "Solder", "d": "Flux, place a small chip of hard solder on the joint and heat the whole ring until it flows."},
-    {"t": "True round", "d": "Pickle, then put the ring on the mandrel and tap it round with the mallet, turning it over halfway to keep it even."},
-    {"t": "Finish", "d": "File and sand the joint invisible, then polish, texture or tumble."}
+   "tools": [
+    "Ring mandrel and rawhide mallet",
+    "Ring sizer set",
+    "Jeweller's saw",
+    "Files",
+    "Soldering kit"
    ],
-   "specs": [["Wire", "1.0–2.0 mm"], ["Blank", "π × (ID + wire thickness)"], ["Fit", "About ½ size smaller than a wide band"]],
-   "pitfalls": ["A gap at the joint fills with solder and shows as a line.", "Hammering only from one side tapers the ring.", "Too much solder leaves a lump to file away."],
-   "tips": ["Make a set in different wires and finishes: polished, hammered, oxidised.", "Twisted wire hides the joint best."],
-   "safety": ["Hold small rings in tweezers when soldering, not fingers."],
-   "eras": ["roman", "modern"],
-   "related": ["ring-shank", "silver-soldering", "twisted-wire"]
+   "materials": [
+    "Wire 1.0–2.0 mm (round, square, twisted or beaded)",
+    "Hard solder"
+   ],
+   "steps": [
+    {
+     "t": "Size the finger",
+     "d": "Use a ring sizer for the finger it will be worn on. Thin stacking rings fit about half a size smaller than a wide band."
+    },
+    {
+     "t": "Cut the length",
+     "d": "Cut wire to the blank length for that size: π × (inside diameter + wire thickness)."
+    },
+    {
+     "t": "Bend and close",
+     "d": "Bend the wire round until the ends meet with no gap, using flat pliers to push the ends past each other and spring them back flush."
+    },
+    {
+     "t": "Solder",
+     "d": "Flux, place a small chip of hard solder on the joint and heat the whole ring until it flows."
+    },
+    {
+     "t": "True round",
+     "d": "Pickle, then put the ring on the mandrel and tap it round with the mallet, turning it over halfway to keep it even."
+    },
+    {
+     "t": "Finish",
+     "d": "File and sand the joint invisible, then polish, texture or tumble."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "1.0–2.0 mm"
+    ],
+    [
+     "Blank",
+     "π × (ID + wire thickness)"
+    ],
+    [
+     "Fit",
+     "About ½ size smaller than a wide band"
+    ]
+   ],
+   "pitfalls": [
+    "A gap at the joint fills with solder and shows as a line.",
+    "Hammering only from one side tapers the ring.",
+    "Too much solder leaves a lump to file away."
+   ],
+   "tips": [
+    "Make a set in different wires and finishes: polished, hammered, oxidised.",
+    "Twisted wire hides the joint best."
+   ],
+   "safety": [
+    "Hold small rings in tweezers when soldering, not fingers."
+   ],
+   "eras": [
+    "roman",
+    "modern"
+   ],
+   "related": [
+    "ring-shank",
+    "silver-soldering",
+    "twisted-wire"
+   ],
+   "prereqs": [
+    "ring-shank",
+    "stamping-texturing"
+   ],
+   "practice": [
+    "Make a set of three rings of the same size with different widths and textures.",
+    "Check all three on the mandrel side by side."
+   ],
+   "checks": [
+    "All the rings are the same size and stack without gaps.",
+    "Each ring is round and has a smooth inside edge.",
+    "The textures complement each other as a set."
+   ]
   },
   {
    "id": "pick-soldering",
@@ -31,21 +100,84 @@
    "level": 2,
    "time": "Practice skill",
    "summary": "Melting a chip of solder into a ball first, picking it up on a titanium pick, and placing it exactly where it's needed on the hot work. It gives clean joints in awkward places and on small parts where a chip won't stay put.",
-   "tools": ["Titanium soldering pick", "Torch with a small flame", "Soldering block", "Tweezers"],
-   "materials": ["Solder chips", "Flux"],
-   "steps": [
-    {"t": "Flux the joint", "d": "Flux the joint and the solder chip."},
-    {"t": "Ball the solder", "d": "Heat the chip on the block until it draws up into a small bright ball."},
-    {"t": "Pick it up", "d": "Touch the pick to the ball; it sticks to the pick's tip."},
-    {"t": "Heat the work", "d": "Bring the work up to soldering temperature."},
-    {"t": "Place the solder", "d": "Touch the ball to the joint. When the work is hot enough, the solder leaves the pick and flows into the joint."}
+   "tools": [
+    "Titanium soldering pick",
+    "Torch with a small flame",
+    "Soldering block",
+    "Tweezers"
    ],
-   "specs": [["Pick", "Titanium (solder doesn't stick for long)"], ["Ball size", "Just enough for the joint"], ["Order", "Work hot first, then the solder"]],
-   "pitfalls": ["If the work isn't hot enough the ball just sits on top and won't flow.", "A steel pick lets solder alloy to it.", "Too big a ball floods the joint."],
-   "tips": ["Keep the pick tip clean; file it bright if solder starts to stick.", "Pick soldering is ideal for findings like posts and bails on finished pieces."],
-   "safety": ["The pick gets hot; hold it by the handle only."],
-   "eras": ["modern"],
-   "related": ["silver-soldering", "clasps-findings", "ring-head-assembly"]
+   "materials": [
+    "Solder chips",
+    "Flux"
+   ],
+   "steps": [
+    {
+     "t": "Flux the joint",
+     "d": "Flux the joint and the solder chip."
+    },
+    {
+     "t": "Ball the solder",
+     "d": "Heat the chip on the block until it draws up into a small bright ball."
+    },
+    {
+     "t": "Pick it up",
+     "d": "Touch the pick to the ball; it sticks to the pick's tip."
+    },
+    {
+     "t": "Heat the work",
+     "d": "Bring the work up to soldering temperature."
+    },
+    {
+     "t": "Place the solder",
+     "d": "Touch the ball to the joint. When the work is hot enough, the solder leaves the pick and flows into the joint."
+    }
+   ],
+   "specs": [
+    [
+     "Pick",
+     "Titanium (solder doesn't stick for long)"
+    ],
+    [
+     "Ball size",
+     "Just enough for the joint"
+    ],
+    [
+     "Order",
+     "Work hot first, then the solder"
+    ]
+   ],
+   "pitfalls": [
+    "If the work isn't hot enough the ball just sits on top and won't flow.",
+    "A steel pick lets solder alloy to it.",
+    "Too big a ball floods the joint."
+   ],
+   "tips": [
+    "Keep the pick tip clean; file it bright if solder starts to stick.",
+    "Pick soldering is ideal for findings like posts and bails on finished pieces."
+   ],
+   "safety": [
+    "The pick gets hot; hold it by the handle only."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "silver-soldering",
+    "clasps-findings",
+    "ring-head-assembly"
+   ],
+   "prereqs": [
+    "silver-soldering"
+   ],
+   "practice": [
+    "Solder ten jump rings closed using a solder pick.",
+    "Solder a small ring onto a sheet in a hard-to-reach spot."
+   ],
+   "checks": [
+    "Solder flows to exactly where you placed it.",
+    "Small balls of solder are not left around the joint.",
+    "Each joint is complete."
+   ]
   },
   {
    "id": "locket-making",
@@ -54,22 +186,81 @@
    "level": 4,
    "time": "1–2 days",
    "summary": "Two shallow hollow halves joined by a hinge, with a catch to close it and a bail to hang it. A locket brings together hollow construction, hinge making and fine fitting, and the two halves must close perfectly.",
-   "tools": ["Jeweller's saw", "Dapping block or press (for domed halves)", "Hinge tools (joint tool, draw plate)", "Soldering kit", "Files"],
-   "materials": ["Sheet for the backs and walls", "Tube for the hinge", "Wire for the hinge pin and bail", "Hard, medium and easy solder"],
-   "steps": [
-    {"t": "Make two matching halves", "d": "Build or press two shallow halves of exactly the same outline, each with a wall and a back."},
-    {"t": "Level the rims", "d": "Sand both rims flat on a plate so the halves meet with no gap all round."},
-    {"t": "Add the bezels", "d": "If it will hold pictures, solder a thin inner bezel or ledge in each half."},
-    {"t": "Make the hinge", "d": "Solder hinge knuckles of tube alternately to each half, lined up exactly on one edge."},
-    {"t": "Fit the pin and catch", "d": "Fit the hinge pin, then make a catch on the opposite edge, such as a small tab that springs over a lip."},
-    {"t": "Bail and finish", "d": "Add the bail above the hinge, then finish and polish both halves."}
+   "tools": [
+    "Jeweller's saw",
+    "Dapping block or press (for domed halves)",
+    "Hinge tools (joint tool, draw plate)",
+    "Soldering kit",
+    "Files"
    ],
-   "specs": [["Halves", "Identical outlines"], ["Hinge", "Odd number of knuckles, usually 3 or 5"], ["Catch", "Spring tab or friction lip"]],
-   "pitfalls": ["Halves that don't match exactly can't be hidden; make them together.", "A hinge out of line makes the locket twist when it closes.", "Solder flooding the knuckles locks the hinge solid."],
-   "tips": ["Use stop-off (rouge or correction fluid) on the hinge pin area while soldering.", "Make both halves as one shape and saw them apart for a perfect match."],
-   "safety": ["Drill air holes in each half before soldering anything closed."],
-   "eras": ["georgian", "victorian", "edwardian"],
-   "related": ["hinge-making", "box-construction", "doming-dapping"]
+   "materials": [
+    "Sheet for the backs and walls",
+    "Tube for the hinge",
+    "Wire for the hinge pin and bail",
+    "Hard, medium and easy solder"
+   ],
+   "steps": [
+    {
+     "t": "Make two matching halves",
+     "d": "Build or press two shallow halves of exactly the same outline, each with a wall and a back."
+    },
+    {
+     "t": "Level the rims",
+     "d": "Sand both rims flat on a plate so the halves meet with no gap all round."
+    },
+    {
+     "t": "Add the bezels",
+     "d": "If it will hold pictures, solder a thin inner bezel or ledge in each half."
+    },
+    {
+     "t": "Make the hinge",
+     "d": "Solder hinge knuckles of tube alternately to each half, lined up exactly on one edge."
+    },
+    {
+     "t": "Fit the pin and catch",
+     "d": "Fit the hinge pin, then make a catch on the opposite edge, such as a small tab that springs over a lip."
+    },
+    {
+     "t": "Bail and finish",
+     "d": "Add the bail above the hinge, then finish and polish both halves."
+    }
+   ],
+   "specs": [
+    [
+     "Halves",
+     "Identical outlines"
+    ],
+    [
+     "Hinge",
+     "Odd number of knuckles, usually 3 or 5"
+    ],
+    [
+     "Catch",
+     "Spring tab or friction lip"
+    ]
+   ],
+   "pitfalls": [
+    "Halves that don't match exactly can't be hidden; make them together.",
+    "A hinge out of line makes the locket twist when it closes.",
+    "Solder flooding the knuckles locks the hinge solid."
+   ],
+   "tips": [
+    "Use stop-off (rouge or correction fluid) on the hinge pin area while soldering.",
+    "Make both halves as one shape and saw them apart for a perfect match."
+   ],
+   "safety": [
+    "Drill air holes in each half before soldering anything closed."
+   ],
+   "eras": [
+    "georgian",
+    "victorian",
+    "edwardian"
+   ],
+   "related": [
+    "hinge-making",
+    "box-construction",
+    "doming-dapping"
+   ]
   },
   {
    "id": "roll-printing",
@@ -78,21 +269,82 @@
    "level": 2,
    "time": "20–40 min",
    "summary": "Pressing a texture into sheet metal by passing it through the rolling mill with a textured material: paper, lace, leaves, mesh or another metal. It gives detailed patterns fast, and soft annealed metal takes the finest prints.",
-   "tools": ["Rolling mill", "Torch for annealing", "Card or brass sheet to sandwich the pack"],
-   "materials": ["Annealed sheet, 0.6–1.0 mm", "Texture material: watercolour paper, lace, leaves, wire mesh, brass texture plate"],
-   "steps": [
-    {"t": "Anneal", "d": "Anneal and pickle the sheet, then dry it thoroughly."},
-    {"t": "Make the sandwich", "d": "Lay the texture on the metal and sandwich them between card or thin brass."},
-    {"t": "Set the gap", "d": "Close the rollers until the sandwich enters with firm resistance; test on scrap to find the setting."},
-    {"t": "Roll once", "d": "Roll the sandwich through in one smooth pass. Don't roll back."},
-    {"t": "Inspect", "d": "Peel the layers apart and check the print. Re-anneal before forming the textured sheet."}
+   "tools": [
+    "Rolling mill",
+    "Torch for annealing",
+    "Card or brass sheet to sandwich the pack"
    ],
-   "specs": [["Sheet", "Annealed, 0.6–1.0 mm"], ["Passes", "One"], ["Textures", "Paper, fabric, leaves, mesh, metal plates"]],
-   "pitfalls": ["Rolling twice shifts the texture and doubles the print.", "Too tight a gap stretches the sheet and can damage the rollers with hard textures.", "Damp organic material steams and blurs the print."],
-   "tips": ["Keep a record of the mill setting for each texture.", "Use hard textures such as steel mesh only between brass plates, to protect the rollers."],
-   "safety": ["Keep fingers clear of the rollers, and never feed by hand right up to the gap."],
-   "eras": ["modern"],
-   "related": ["stamping-texturing", "annealing", "fold-forming"]
+   "materials": [
+    "Annealed sheet, 0.6–1.0 mm",
+    "Texture material: watercolour paper, lace, leaves, wire mesh, brass texture plate"
+   ],
+   "steps": [
+    {
+     "t": "Anneal",
+     "d": "Anneal and pickle the sheet, then dry it thoroughly."
+    },
+    {
+     "t": "Make the sandwich",
+     "d": "Lay the texture on the metal and sandwich them between card or thin brass."
+    },
+    {
+     "t": "Set the gap",
+     "d": "Close the rollers until the sandwich enters with firm resistance; test on scrap to find the setting."
+    },
+    {
+     "t": "Roll once",
+     "d": "Roll the sandwich through in one smooth pass. Don't roll back."
+    },
+    {
+     "t": "Inspect",
+     "d": "Peel the layers apart and check the print. Re-anneal before forming the textured sheet."
+    }
+   ],
+   "specs": [
+    [
+     "Sheet",
+     "Annealed, 0.6–1.0 mm"
+    ],
+    [
+     "Passes",
+     "One"
+    ],
+    [
+     "Textures",
+     "Paper, fabric, leaves, mesh, metal plates"
+    ]
+   ],
+   "pitfalls": [
+    "Rolling twice shifts the texture and doubles the print.",
+    "Too tight a gap stretches the sheet and can damage the rollers with hard textures.",
+    "Damp organic material steams and blurs the print."
+   ],
+   "tips": [
+    "Keep a record of the mill setting for each texture.",
+    "Use hard textures such as steel mesh only between brass plates, to protect the rollers."
+   ],
+   "safety": [
+    "Keep fingers clear of the rollers, and never feed by hand right up to the gap."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "stamping-texturing",
+    "annealing",
+    "fold-forming"
+   ],
+   "prereqs": [
+    "annealing"
+   ],
+   "practice": [
+    "Roll-print three textures (fabric, paper, leaves) on annealed copper.",
+    "Roll-print the same texture with different roller settings."
+   ],
+   "checks": [
+    "The texture is crisp and even across the whole piece.",
+    "The metal is not curled or unevenly stretched."
+   ]
   },
   {
    "id": "making-punches",
@@ -101,22 +353,77 @@
    "level": 3,
    "time": "1–2 hours per punch",
    "summary": "Shaping, hardening and tempering steel rod into chasing punches and design stamps. Your own punches give marks no shop sells, and every chaser ends up making most of their kit.",
-   "tools": ["Files and a bench grinder", "Torch", "Quench bucket (water or oil, to suit the steel)", "Abrasive papers", "Vise"],
-   "materials": ["Tool steel rod, such as O1 or W1, 4–8 mm"],
-   "steps": [
-    {"t": "Cut and shape", "d": "Cut the rod to about 10–12 cm, then file and grind the working end to the shape you want."},
-    {"t": "Smooth the face", "d": "Sand the face smooth; every mark on the punch transfers to the work."},
-    {"t": "Harden", "d": "Heat the working end to cherry red, until a magnet no longer sticks, then quench in the medium the steel needs."},
-    {"t": "Clean", "d": "Sand the end bright so you can see the temper colours."},
-    {"t": "Temper", "d": "Heat gently from further up the shank and watch the colours run towards the tip. Quench when the tip is straw to bronze."},
-    {"t": "Test", "d": "Strike some scrap copper. The face shouldn't chip or deform."}
+   "tools": [
+    "Files and a bench grinder",
+    "Torch",
+    "Quench bucket (water or oil, to suit the steel)",
+    "Abrasive papers",
+    "Vise"
    ],
-   "specs": [["Steel", "O1 (oil) or W1 (water) tool steel"], ["Harden", "Cherry red, non-magnetic"], ["Temper", "Straw to bronze at the tip"]],
-   "pitfalls": ["Skipping tempering leaves the punch glass-hard and it shatters.", "Over-tempering to blue leaves it too soft to hold its shape.", "Quenching in the wrong medium can crack the steel."],
-   "tips": ["Leave the struck end softer than the face so it won't mushroom and chip.", "Make a set of linear tracers and planishers first; they're the most used."],
-   "safety": ["Hot oil quenching can flare: quench outdoors or with a lid ready.", "Wear eye protection when grinding and striking hardened steel."],
-   "eras": ["modern"],
-   "related": ["chasing", "repousse", "stamping-texturing"]
+   "materials": [
+    "Tool steel rod, such as O1 or W1, 4–8 mm"
+   ],
+   "steps": [
+    {
+     "t": "Cut and shape",
+     "d": "Cut the rod to about 10–12 cm, then file and grind the working end to the shape you want."
+    },
+    {
+     "t": "Smooth the face",
+     "d": "Sand the face smooth; every mark on the punch transfers to the work."
+    },
+    {
+     "t": "Harden",
+     "d": "Heat the working end to cherry red, until a magnet no longer sticks, then quench in the medium the steel needs."
+    },
+    {
+     "t": "Clean",
+     "d": "Sand the end bright so you can see the temper colours."
+    },
+    {
+     "t": "Temper",
+     "d": "Heat gently from further up the shank and watch the colours run towards the tip. Quench when the tip is straw to bronze."
+    },
+    {
+     "t": "Test",
+     "d": "Strike some scrap copper. The face shouldn't chip or deform."
+    }
+   ],
+   "specs": [
+    [
+     "Steel",
+     "O1 (oil) or W1 (water) tool steel"
+    ],
+    [
+     "Harden",
+     "Cherry red, non-magnetic"
+    ],
+    [
+     "Temper",
+     "Straw to bronze at the tip"
+    ]
+   ],
+   "pitfalls": [
+    "Skipping tempering leaves the punch glass-hard and it shatters.",
+    "Over-tempering to blue leaves it too soft to hold its shape.",
+    "Quenching in the wrong medium can crack the steel."
+   ],
+   "tips": [
+    "Leave the struck end softer than the face so it won't mushroom and chip.",
+    "Make a set of linear tracers and planishers first; they're the most used."
+   ],
+   "safety": [
+    "Hot oil quenching can flare: quench outdoors or with a lid ready.",
+    "Wear eye protection when grinding and striking hardened steel."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "chasing",
+    "repousse",
+    "stamping-texturing"
+   ]
   }
  ]
 }

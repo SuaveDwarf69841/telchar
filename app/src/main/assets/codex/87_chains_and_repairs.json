@@ -7,22 +7,93 @@
    "level": 2,
    "time": "2–4 hours",
    "summary": "Making a simple linked chain from round or oval jump rings, each one soldered closed. It is the plainest chain, but making it by hand teaches ring making, soldering small joints quickly and keeping links even.",
-   "tools": ["Mandrel (round or oval) and coiling handle", "Jeweller's saw", "Two pairs of flat pliers", "Soldering kit with cross-locking tweezers", "Draw plate (optional)"],
-   "materials": ["Wire, 0.8–1.2 mm", "Easy or medium solder (or solder-filled wire)", "Flux"],
-   "steps": [
-    {"t": "Coil the wire", "d": "Wind the wire tightly round the mandrel to make a coil."},
-    {"t": "Saw the rings", "d": "Saw the coil into rings so the ends meet flush."},
-    {"t": "Solder half the rings", "d": "Close and solder half the rings on their own first."},
-    {"t": "Link in threes", "d": "Join two soldered rings with an open ring, close it and solder, then keep linking units."},
-    {"t": "Join the units", "d": "Join the units with more rings, soldering each one while holding the rest away from the heat."},
-    {"t": "Stretch and finish", "d": "Pull the chain gently through a draw plate or over a mandrel to even the links, then tumble."}
+   "tools": [
+    "Mandrel (round or oval) and coiling handle",
+    "Jeweller's saw",
+    "Two pairs of flat pliers",
+    "Soldering kit with cross-locking tweezers",
+    "Draw plate (optional)"
    ],
-   "specs": [["Wire", "0.8–1.2 mm"], ["Solder", "Easy or medium"], ["Finish", "Draw plate or tumble to harden"]],
-   "pitfalls": ["Solder running into the next link locks them together.", "Uneven ring sizes make a lumpy chain.", "Heating long sections anneals and weakens the chain."],
-   "tips": ["Solder-filled wire speeds this up: just flux and heat each joint.", "Make a little extra; some links always need replacing."],
-   "safety": ["Wear eye protection sawing rings off the coil."],
-   "eras": ["roman", "viking", "modern"],
-   "related": ["chain-repair", "byzantine-chain", "loop-in-loop"]
+   "materials": [
+    "Wire, 0.8–1.2 mm",
+    "Easy or medium solder (or solder-filled wire)",
+    "Flux"
+   ],
+   "steps": [
+    {
+     "t": "Coil the wire",
+     "d": "Wind the wire tightly round the mandrel to make a coil."
+    },
+    {
+     "t": "Saw the rings",
+     "d": "Saw the coil into rings so the ends meet flush."
+    },
+    {
+     "t": "Solder half the rings",
+     "d": "Close and solder half the rings on their own first."
+    },
+    {
+     "t": "Link in threes",
+     "d": "Join two soldered rings with an open ring, close it and solder, then keep linking units."
+    },
+    {
+     "t": "Join the units",
+     "d": "Join the units with more rings, soldering each one while holding the rest away from the heat."
+    },
+    {
+     "t": "Stretch and finish",
+     "d": "Pull the chain gently through a draw plate or over a mandrel to even the links, then tumble."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "0.8–1.2 mm"
+    ],
+    [
+     "Solder",
+     "Easy or medium"
+    ],
+    [
+     "Finish",
+     "Draw plate or tumble to harden"
+    ]
+   ],
+   "pitfalls": [
+    "Solder running into the next link locks them together.",
+    "Uneven ring sizes make a lumpy chain.",
+    "Heating long sections anneals and weakens the chain."
+   ],
+   "tips": [
+    "Solder-filled wire speeds this up: just flux and heat each joint.",
+    "Make a little extra; some links always need replacing."
+   ],
+   "safety": [
+    "Wear eye protection sawing rings off the coil."
+   ],
+   "eras": [
+    "roman",
+    "viking",
+    "modern"
+   ],
+   "related": [
+    "chain-repair",
+    "byzantine-chain",
+    "loop-in-loop"
+   ],
+   "prereqs": [
+    "jump-rings",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make 20 cm of soldered cable chain from your own jump rings.",
+    "Stretch the finished chain slightly over a mandrel to even out the links."
+   ],
+   "checks": [
+    "Every link is soldered with no gaps, and no link is soldered to its neighbour.",
+    "Links are evenly sized and shaped.",
+    "The chain hangs straight without kinks."
+   ]
   },
   {
    "id": "viking-knit",
@@ -31,22 +102,87 @@
    "level": 2,
    "time": "Several hours",
    "summary": "Looping fine wire round a dowel in a knitted pattern, then pulling it through a draw plate to make a flexible woven rope. The technique, also called trichinopoly, is found in Viking-age chains and is still a favourite because it needs few tools.",
-   "tools": ["Wooden dowel", "Wooden draw plate (holes from about 10 mm down to 4 mm)", "Flush cutters", "Pliers"],
-   "materials": ["Fine wire, 0.3–0.5 mm, annealed (fine silver or copper)", "End caps and a clasp"],
-   "steps": [
-    {"t": "Make the starter", "d": "Make a flower of wire loops and fix it over the end of the dowel."},
-    {"t": "First row", "d": "Pass the wire behind the crossing of each loop and back, forming a new loop between each petal."},
-    {"t": "Keep knitting", "d": "Carry on round and round, each new loop going behind the crossing of the loop below."},
-    {"t": "Add wire", "d": "When the wire runs short, tuck the end in and start a new piece in the same loop."},
-    {"t": "Draw it down", "d": "Slide the knit off the dowel and pull it through the draw plate, hole by hole, to lengthen and tighten it."},
-    {"t": "Finish the ends", "d": "Trim the ends, glue or solder on end caps, and add a clasp."}
+   "tools": [
+    "Wooden dowel",
+    "Wooden draw plate (holes from about 10 mm down to 4 mm)",
+    "Flush cutters",
+    "Pliers"
    ],
-   "specs": [["Wire", "0.3–0.5 mm, annealed"], ["Draw plate", "Wood, about 10 → 4 mm"], ["Knit", "Single or double loop"]],
-   "pitfalls": ["Kinked wire makes uneven loops.", "Pulling through too many holes at once snaps the wire.", "Loops pulled too tight on the dowel are hard to work."],
-   "tips": ["A double knit (going behind two rows) makes a denser rope.", "Fine silver is softer and knits more easily than sterling."],
-   "safety": ["Keep wire ends away from eyes while knitting."],
-   "eras": ["viking", "medieval", "modern"],
-   "related": ["loop-in-loop", "wire-drawing", "byzantine-chain"]
+   "materials": [
+    "Fine wire, 0.3–0.5 mm, annealed (fine silver or copper)",
+    "End caps and a clasp"
+   ],
+   "steps": [
+    {
+     "t": "Make the starter",
+     "d": "Make a flower of wire loops and fix it over the end of the dowel."
+    },
+    {
+     "t": "First row",
+     "d": "Pass the wire behind the crossing of each loop and back, forming a new loop between each petal."
+    },
+    {
+     "t": "Keep knitting",
+     "d": "Carry on round and round, each new loop going behind the crossing of the loop below."
+    },
+    {
+     "t": "Add wire",
+     "d": "When the wire runs short, tuck the end in and start a new piece in the same loop."
+    },
+    {
+     "t": "Draw it down",
+     "d": "Slide the knit off the dowel and pull it through the draw plate, hole by hole, to lengthen and tighten it."
+    },
+    {
+     "t": "Finish the ends",
+     "d": "Trim the ends, glue or solder on end caps, and add a clasp."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "0.3–0.5 mm, annealed"
+    ],
+    [
+     "Draw plate",
+     "Wood, about 10 → 4 mm"
+    ],
+    [
+     "Knit",
+     "Single or double loop"
+    ]
+   ],
+   "pitfalls": [
+    "Kinked wire makes uneven loops.",
+    "Pulling through too many holes at once snaps the wire.",
+    "Loops pulled too tight on the dowel are hard to work."
+   ],
+   "tips": [
+    "A double knit (going behind two rows) makes a denser rope.",
+    "Fine silver is softer and knits more easily than sterling."
+   ],
+   "safety": [
+    "Keep wire ends away from eyes while knitting."
+   ],
+   "eras": [
+    "viking",
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "loop-in-loop",
+    "wire-drawing",
+    "byzantine-chain"
+   ],
+   "prereqs": [],
+   "practice": [
+    "Knit 10 cm of single-knit Viking chain on a dowel.",
+    "Pull the chain through a draw plate to even it out."
+   ],
+   "checks": [
+    "The stitches are even and the chain is the same thickness along its length.",
+    "There are no gaps or loose loops."
+   ]
   },
   {
    "id": "star-setting",
@@ -55,22 +191,78 @@
    "level": 4,
    "time": "30–60 min per stone",
    "summary": "A flush-set stone framed by bright-cut lines radiating out like a star, with a small bead at the end of each point holding the stone. It's a Victorian favourite on gold and makes a small stone look larger.",
-   "tools": ["Setting burs", "Onglette and flat gravers", "Beading tools", "Engraving block", "Microscope or Optivisor"],
-   "materials": ["Small round faceted stone, usually under 3 mm", "Metal thick enough to take the stone's depth"],
-   "steps": [
-    {"t": "Drill and seat", "d": "Drill a pilot hole and cut a seat so the girdle sits just below the surface."},
-    {"t": "Set the stone", "d": "Place the stone level in the seat."},
-    {"t": "Cut the star", "d": "With a flat graver, cut 4 to 6 bright-cut lines radiating from the stone's edge, tapering to points."},
-    {"t": "Raise the beads", "d": "Raise a small bead at the inner end of each star point and push it over the girdle."},
-    {"t": "Round the beads", "d": "Round each bead with a beading tool."},
-    {"t": "Clean the cuts", "d": "Go over each star line with the graver to leave it bright and crisp."}
+   "tools": [
+    "Setting burs",
+    "Onglette and flat gravers",
+    "Beading tools",
+    "Engraving block",
+    "Microscope or Optivisor"
    ],
-   "specs": [["Points", "4–6"], ["Stones", "Small rounds, under 3 mm"], ["Era", "Victorian and Edwardian favourite"]],
-   "pitfalls": ["Uneven star points look clumsy at once.", "Cutting too deep near the seat weakens the metal holding the stone.", "A dull graver leaves a dull star."],
-   "tips": ["Mark the star points with dividers before cutting.", "Practise stars on scrap until each line is the same length."],
-   "safety": ["Guard the free hand from the graver."],
-   "eras": ["victorian", "edwardian"],
-   "related": ["flush-setting", "bead-setting", "hand-engraving"]
+   "materials": [
+    "Small round faceted stone, usually under 3 mm",
+    "Metal thick enough to take the stone's depth"
+   ],
+   "steps": [
+    {
+     "t": "Drill and seat",
+     "d": "Drill a pilot hole and cut a seat so the girdle sits just below the surface."
+    },
+    {
+     "t": "Set the stone",
+     "d": "Place the stone level in the seat."
+    },
+    {
+     "t": "Cut the star",
+     "d": "With a flat graver, cut 4 to 6 bright-cut lines radiating from the stone's edge, tapering to points."
+    },
+    {
+     "t": "Raise the beads",
+     "d": "Raise a small bead at the inner end of each star point and push it over the girdle."
+    },
+    {
+     "t": "Round the beads",
+     "d": "Round each bead with a beading tool."
+    },
+    {
+     "t": "Clean the cuts",
+     "d": "Go over each star line with the graver to leave it bright and crisp."
+    }
+   ],
+   "specs": [
+    [
+     "Points",
+     "4–6"
+    ],
+    [
+     "Stones",
+     "Small rounds, under 3 mm"
+    ],
+    [
+     "Era",
+     "Victorian and Edwardian favourite"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven star points look clumsy at once.",
+    "Cutting too deep near the seat weakens the metal holding the stone.",
+    "A dull graver leaves a dull star."
+   ],
+   "tips": [
+    "Mark the star points with dividers before cutting.",
+    "Practise stars on scrap until each line is the same length."
+   ],
+   "safety": [
+    "Guard the free hand from the graver."
+   ],
+   "eras": [
+    "victorian",
+    "edwardian"
+   ],
+   "related": [
+    "flush-setting",
+    "bead-setting",
+    "hand-engraving"
+   ]
   },
   {
    "id": "shank-repair",
@@ -79,21 +271,74 @@
    "level": 3,
    "time": "1–3 hours",
    "summary": "Cutting away the thin, worn bottom of a ring and soldering in a new piece of matching metal, called a half shank. It is one of the most common workshop repairs, and it keeps the original head and stones.",
-   "tools": ["Jeweller's saw", "Ring mandrel", "Files", "Soldering kit", "Calipers", "Heat-shield gel"],
-   "materials": ["Half-round wire matching the alloy and width", "Matching solder, hard then medium"],
-   "steps": [
-    {"t": "Check the stones", "d": "Remove heat-sensitive stones, or protect hard ones with heat-shield gel and boric acid."},
-    {"t": "Cut out the worn part", "d": "Saw out the worn bottom of the shank, cutting the ends square, on the sides where the metal is still full thickness."},
-    {"t": "Fit the new piece", "d": "Shape the new half shank to the size needed and file its ends to meet both cuts perfectly."},
-    {"t": "Solder", "d": "Solder one joint with hard solder, then the other with medium, keeping heat away from the head."},
-    {"t": "Size and finish", "d": "Round the ring on the mandrel, file the joints invisible and polish."}
+   "tools": [
+    "Jeweller's saw",
+    "Ring mandrel",
+    "Files",
+    "Soldering kit",
+    "Calipers",
+    "Heat-shield gel"
    ],
-   "specs": [["New stock", "Same alloy, width and thickness"], ["Solder", "Matching karat, hard then medium"], ["Cut", "Where the shank is still full thickness"]],
-   "pitfalls": ["Mismatched alloy shows as a colour band.", "Heat reaching the head loosens or damages stones.", "Joints with gaps crack later in wear."],
-   "tips": ["Resize at the same time as replacing the shank if needed.", "Measure the old shank's width at its thickest point to match the new piece."],
-   "safety": ["Pickle-wet rings spit when reheated: dry first."],
-   "eras": ["modern"],
-   "related": ["ring-sizing", "retipping-claws", "gold-soldering"]
+   "materials": [
+    "Half-round wire matching the alloy and width",
+    "Matching solder, hard then medium"
+   ],
+   "steps": [
+    {
+     "t": "Check the stones",
+     "d": "Remove heat-sensitive stones, or protect hard ones with heat-shield gel and boric acid."
+    },
+    {
+     "t": "Cut out the worn part",
+     "d": "Saw out the worn bottom of the shank, cutting the ends square, on the sides where the metal is still full thickness."
+    },
+    {
+     "t": "Fit the new piece",
+     "d": "Shape the new half shank to the size needed and file its ends to meet both cuts perfectly."
+    },
+    {
+     "t": "Solder",
+     "d": "Solder one joint with hard solder, then the other with medium, keeping heat away from the head."
+    },
+    {
+     "t": "Size and finish",
+     "d": "Round the ring on the mandrel, file the joints invisible and polish."
+    }
+   ],
+   "specs": [
+    [
+     "New stock",
+     "Same alloy, width and thickness"
+    ],
+    [
+     "Solder",
+     "Matching karat, hard then medium"
+    ],
+    [
+     "Cut",
+     "Where the shank is still full thickness"
+    ]
+   ],
+   "pitfalls": [
+    "Mismatched alloy shows as a colour band.",
+    "Heat reaching the head loosens or damages stones.",
+    "Joints with gaps crack later in wear."
+   ],
+   "tips": [
+    "Resize at the same time as replacing the shank if needed.",
+    "Measure the old shank's width at its thickest point to match the new piece."
+   ],
+   "safety": [
+    "Pickle-wet rings spit when reheated: dry first."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "ring-sizing",
+    "retipping-claws",
+    "gold-soldering"
+   ]
   },
   {
    "id": "cold-enamel",
@@ -102,21 +347,86 @@
    "level": 1,
    "time": "1 hour plus curing",
    "summary": "Filling recesses with coloured epoxy or UV resin instead of fired glass. It isn't true enamel, but it needs no kiln, works on pieces that can't be heated, and is used for repairs and colour on costume jewellery.",
-   "tools": ["Mixing cups and sticks", "Fine applicator or toothpick", "UV lamp (for UV resin)", "Heat gun or lighter to pop bubbles (briefly)"],
-   "materials": ["Two-part epoxy resin or UV resin", "Pigments made for resin", "A recessed piece (champlevé-style cells, bezels)"],
-   "steps": [
-    {"t": "Clean the recess", "d": "Degrease the metal so the resin bonds."},
-    {"t": "Mix the colour", "d": "Mix resin and pigment thoroughly, following the resin maker's ratio."},
-    {"t": "Fill", "d": "Fill each recess slightly domed, working the resin into corners with a fine tool."},
-    {"t": "Pop bubbles", "d": "Pass a gentle heat source over the surface for a moment to burst bubbles."},
-    {"t": "Cure", "d": "Cure under UV light or leave epoxy to set fully, level and dust-free."}
+   "tools": [
+    "Mixing cups and sticks",
+    "Fine applicator or toothpick",
+    "UV lamp (for UV resin)",
+    "Heat gun or lighter to pop bubbles (briefly)"
    ],
-   "specs": [["Material", "Epoxy or UV resin with pigment"], ["Heat", "None needed"], ["Use", "Colour and repairs where firing isn't possible"]],
-   "pitfalls": ["Wrong mixing ratios leave tacky resin that never cures.", "Dust settles in wet resin; cover it while curing.", "It scratches more easily than glass enamel."],
-   "tips": ["Use it to touch up chipped enamel on pieces that can't go back in the kiln.", "Be honest in descriptions: call it resin or cold enamel, not enamel."],
-   "safety": ["Wear gloves; uncured resin can cause skin allergy.", "Use UV lamps without looking at the light."],
-   "eras": ["modern"],
-   "related": ["champleve", "enamel-basics", "inlay"]
+   "materials": [
+    "Two-part epoxy resin or UV resin",
+    "Pigments made for resin",
+    "A recessed piece (champlevé-style cells, bezels)"
+   ],
+   "steps": [
+    {
+     "t": "Clean the recess",
+     "d": "Degrease the metal so the resin bonds."
+    },
+    {
+     "t": "Mix the colour",
+     "d": "Mix resin and pigment thoroughly, following the resin maker's ratio."
+    },
+    {
+     "t": "Fill",
+     "d": "Fill each recess slightly domed, working the resin into corners with a fine tool."
+    },
+    {
+     "t": "Pop bubbles",
+     "d": "Pass a gentle heat source over the surface for a moment to burst bubbles."
+    },
+    {
+     "t": "Cure",
+     "d": "Cure under UV light or leave epoxy to set fully, level and dust-free."
+    }
+   ],
+   "specs": [
+    [
+     "Material",
+     "Epoxy or UV resin with pigment"
+    ],
+    [
+     "Heat",
+     "None needed"
+    ],
+    [
+     "Use",
+     "Colour and repairs where firing isn't possible"
+    ]
+   ],
+   "pitfalls": [
+    "Wrong mixing ratios leave tacky resin that never cures.",
+    "Dust settles in wet resin; cover it while curing.",
+    "It scratches more easily than glass enamel."
+   ],
+   "tips": [
+    "Use it to touch up chipped enamel on pieces that can't go back in the kiln.",
+    "Be honest in descriptions: call it resin or cold enamel, not enamel."
+   ],
+   "safety": [
+    "Wear gloves; uncured resin can cause skin allergy.",
+    "Use UV lamps without looking at the light."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "champleve",
+    "enamel-basics",
+    "inlay"
+   ],
+   "prereqs": [
+    "filing-finishing"
+   ],
+   "practice": [
+    "Fill three small recesses with resin of different colours and let them cure.",
+    "Fill one cell slightly domed and one flush, and compare how each looks."
+   ],
+   "checks": [
+    "The surface is smooth and glossy with no bubbles or dust.",
+    "The colour fills right to the edges of each recess.",
+    "The resin is fully cured, with no tacky surface."
+   ]
   }
  ]
 }

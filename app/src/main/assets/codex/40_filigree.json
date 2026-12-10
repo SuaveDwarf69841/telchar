@@ -1660,6 +1660,20 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "wire-drawing"
+   ],
+   "practice": [
+    "Twist two strands of round wire tightly and two loosely, and compare.",
+    "Twist a square wire on its own to make a spiral, and flatten a twisted wire on a planishing block.",
+    "Make a ring from your best twist."
+   ],
+   "checks": [
+    "The twist is even along the whole length, with no loose or tight sections.",
+    "The wire is still sound after twisting, with no cracks.",
+    "Soldered ends are neat and the pattern carries across the joint."
    ]
   }
  ]

@@ -7,21 +7,75 @@
    "level": 3,
    "time": "2–4 hours with burnout",
    "summary": "A simple way to force molten metal into a small investment flask using a burst of steam from a wet pad pressed over the flask. It needs no centrifuge or vacuum, which makes it a cheap way to start lost-wax casting.",
-   "tools": ["Steam casting handle with a damp pad (cap with a wet liner)", "Small flask", "Kiln for burnout", "Torch and crucible or melting directly in the button", "Tongs"],
-   "materials": ["Wax model on a sprue with a large button reservoir", "Jewellery investment", "Metal (enough for the piece plus the button)"],
-   "steps": [
-    {"t": "Sprue for steam", "d": "Fix the wax on a short, thick sprue to a cone that leaves a wide pouring cup in the top of the flask."},
-    {"t": "Invest and burn out", "d": "Invest the wax and burn it out in the kiln on the investment maker's schedule."},
-    {"t": "Melt in the cup", "d": "With the flask hot, melt the metal directly in the pouring cup with the torch until it rolls freely."},
-    {"t": "Press the steam cap", "d": "Pull the flame away and at once press the wet cap firmly over the cup. The steam forces the metal down into the mould."},
-    {"t": "Hold and quench", "d": "Hold for a few seconds, let the button lose its glow, then quench to break out the casting."}
+   "tools": [
+    "Steam casting handle with a damp pad (cap with a wet liner)",
+    "Small flask",
+    "Kiln for burnout",
+    "Torch and crucible or melting directly in the button",
+    "Tongs"
    ],
-   "specs": [["Sprue", "Short and thick"], ["Pad", "Damp, not dripping"], ["Size", "Best for small pieces"]],
-   "pitfalls": ["A dripping-wet pad splashes and the metal spits.", "Too slow from flame to cap and the metal freezes in the cup.", "Thin, long pieces don't fill without more force."],
-   "tips": ["Practise the move from flame to cap until it takes under a second.", "Add a little extra metal to the button so there is enough pressure head."],
-   "safety": ["Wear a face shield, leather gloves and closed shoes; steam and metal can spray.", "Work over a sand tray."],
-   "eras": ["modern"],
-   "related": ["lost-wax-casting", "wax-carving", "sand-casting"]
+   "materials": [
+    "Wax model on a sprue with a large button reservoir",
+    "Jewellery investment",
+    "Metal (enough for the piece plus the button)"
+   ],
+   "steps": [
+    {
+     "t": "Sprue for steam",
+     "d": "Fix the wax on a short, thick sprue to a cone that leaves a wide pouring cup in the top of the flask."
+    },
+    {
+     "t": "Invest and burn out",
+     "d": "Invest the wax and burn it out in the kiln on the investment maker's schedule."
+    },
+    {
+     "t": "Melt in the cup",
+     "d": "With the flask hot, melt the metal directly in the pouring cup with the torch until it rolls freely."
+    },
+    {
+     "t": "Press the steam cap",
+     "d": "Pull the flame away and at once press the wet cap firmly over the cup. The steam forces the metal down into the mould."
+    },
+    {
+     "t": "Hold and quench",
+     "d": "Hold for a few seconds, let the button lose its glow, then quench to break out the casting."
+    }
+   ],
+   "specs": [
+    [
+     "Sprue",
+     "Short and thick"
+    ],
+    [
+     "Pad",
+     "Damp, not dripping"
+    ],
+    [
+     "Size",
+     "Best for small pieces"
+    ]
+   ],
+   "pitfalls": [
+    "A dripping-wet pad splashes and the metal spits.",
+    "Too slow from flame to cap and the metal freezes in the cup.",
+    "Thin, long pieces don't fill without more force."
+   ],
+   "tips": [
+    "Practise the move from flame to cap until it takes under a second.",
+    "Add a little extra metal to the button so there is enough pressure head."
+   ],
+   "safety": [
+    "Wear a face shield, leather gloves and closed shoes; steam and metal can spray.",
+    "Work over a sand tray."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "lost-wax-casting",
+    "wax-carving",
+    "sand-casting"
+   ]
   },
   {
    "id": "half-bezel",
@@ -30,21 +84,75 @@
    "level": 3,
    "time": "1–2 hours",
    "summary": "Holding a stone with two curved walls on opposite sides, or with sheet tabs, instead of a full bezel. It shows more of the stone's sides and works well in bar rings, east-west settings and modern designs.",
-   "tools": ["Jeweller's saw", "Files", "Setting bur", "Bezel pusher and burnisher", "Ring clamp"],
-   "materials": ["Bezel wire, tube or sheet", "Hard solder", "Stone, round, oval or emerald-cut"],
-   "steps": [
-    {"t": "Make a full bezel", "d": "Start with a full bezel or tube fitted to the stone and soldered to the piece."},
-    {"t": "Cut the sides away", "d": "Saw out two opposite sections of wall, leaving two curved walls that each wrap about a quarter of the stone."},
-    {"t": "Cut the seat", "d": "Cut a seat in the remaining walls with a setting bur so the stone sits level."},
-    {"t": "Push the walls", "d": "Push each wall down onto the stone, working from the middle of the wall out to its ends."},
-    {"t": "Finish the ends", "d": "File the wall ends smooth and round so they don't catch, then burnish."}
+   "tools": [
+    "Jeweller's saw",
+    "Files",
+    "Setting bur",
+    "Bezel pusher and burnisher",
+    "Ring clamp"
    ],
-   "specs": [["Walls", "Two, each about a quarter of the girdle"], ["Material", "Bezel wire, tube or sheet"], ["Stones", "Hard stones are safest"]],
-   "pitfalls": ["Walls that are too short let the stone slide out sideways.", "Sharp wall ends catch on clothing.", "Pushing from the ends first lifts the middle of the wall."],
-   "tips": ["Orient the walls along the finger for a ring, so the stone's open sides face out.", "For a rectangular stone, use straight tabs at the ends instead of curved walls."],
-   "safety": ["Tape soft stones' tables while pushing; the pusher can slip."],
-   "eras": ["modernist", "modern"],
-   "related": ["bezel-setting", "tube-setting", "faceted-bezel"]
+   "materials": [
+    "Bezel wire, tube or sheet",
+    "Hard solder",
+    "Stone, round, oval or emerald-cut"
+   ],
+   "steps": [
+    {
+     "t": "Make a full bezel",
+     "d": "Start with a full bezel or tube fitted to the stone and soldered to the piece."
+    },
+    {
+     "t": "Cut the sides away",
+     "d": "Saw out two opposite sections of wall, leaving two curved walls that each wrap about a quarter of the stone."
+    },
+    {
+     "t": "Cut the seat",
+     "d": "Cut a seat in the remaining walls with a setting bur so the stone sits level."
+    },
+    {
+     "t": "Push the walls",
+     "d": "Push each wall down onto the stone, working from the middle of the wall out to its ends."
+    },
+    {
+     "t": "Finish the ends",
+     "d": "File the wall ends smooth and round so they don't catch, then burnish."
+    }
+   ],
+   "specs": [
+    [
+     "Walls",
+     "Two, each about a quarter of the girdle"
+    ],
+    [
+     "Material",
+     "Bezel wire, tube or sheet"
+    ],
+    [
+     "Stones",
+     "Hard stones are safest"
+    ]
+   ],
+   "pitfalls": [
+    "Walls that are too short let the stone slide out sideways.",
+    "Sharp wall ends catch on clothing.",
+    "Pushing from the ends first lifts the middle of the wall."
+   ],
+   "tips": [
+    "Orient the walls along the finger for a ring, so the stone's open sides face out.",
+    "For a rectangular stone, use straight tabs at the ends instead of curved walls."
+   ],
+   "safety": [
+    "Tape soft stones' tables while pushing; the pusher can slip."
+   ],
+   "eras": [
+    "modernist",
+    "modern"
+   ],
+   "related": [
+    "bezel-setting",
+    "tube-setting",
+    "faceted-bezel"
+   ]
   },
   {
    "id": "fire-gilding",
@@ -53,21 +161,74 @@
    "level": 5,
    "time": "Historical method",
    "summary": "The traditional way to coat silver or bronze with gold: a gold and mercury amalgam was spread on, then heated to drive off the mercury and leave the gold behind. It gave rich, durable gilding for over two thousand years, but mercury vapour is highly toxic, and it has been replaced by electroplating. This entry explains the method so you can recognise it; it is not something to do at the bench.",
-   "tools": ["(Historical) Crucible", "Spatula or scratch brush", "Charcoal fire", "Burnishers"],
-   "materials": ["(Historical) Gold", "Mercury"],
-   "steps": [
-    {"t": "Make the amalgam", "d": "Historically, gold was dissolved in hot mercury to make a buttery paste."},
-    {"t": "Apply", "d": "The paste was spread thinly over the clean surface of silver or bronze."},
-    {"t": "Drive off the mercury", "d": "The piece was heated over charcoal so the mercury evaporated, leaving a matt layer of gold."},
-    {"t": "Burnish", "d": "The gold was burnished bright, often with some areas left matt for contrast."},
-    {"t": "Recognise it today", "d": "Fire gilding is thicker and more durable than plating, often with slightly granular texture under magnification and traces of mercury detectable by testing."}
+   "tools": [
+    "(Historical) Crucible",
+    "Spatula or scratch brush",
+    "Charcoal fire",
+    "Burnishers"
    ],
-   "specs": [["Use today", "None at the bench: replaced by electroplating"], ["Main hazard", "Mercury vapour"], ["In use", "Antiquity to the 19th century"]],
-   "pitfalls": ["Mercury vapour causes severe, lasting poisoning; gilders historically suffered badly.", "Old fire-gilded pieces can still give off mercury when heated: never torch them."],
-   "tips": ["For a gold finish today, use electroplating (vermeil) or keum-boo.", "When repairing old gilded pieces, avoid heat near the gilding and ask a conservator."],
-   "safety": ["Never attempt mercury gilding.", "Don't heat or solder antique gilded pieces without knowing whether they are fire-gilded."],
-   "eras": ["roman", "medieval", "georgian"],
-   "related": ["electroplating", "keum-boo", "depletion-gilding"]
+   "materials": [
+    "(Historical) Gold",
+    "Mercury"
+   ],
+   "steps": [
+    {
+     "t": "Make the amalgam",
+     "d": "Historically, gold was dissolved in hot mercury to make a buttery paste."
+    },
+    {
+     "t": "Apply",
+     "d": "The paste was spread thinly over the clean surface of silver or bronze."
+    },
+    {
+     "t": "Drive off the mercury",
+     "d": "The piece was heated over charcoal so the mercury evaporated, leaving a matt layer of gold."
+    },
+    {
+     "t": "Burnish",
+     "d": "The gold was burnished bright, often with some areas left matt for contrast."
+    },
+    {
+     "t": "Recognise it today",
+     "d": "Fire gilding is thicker and more durable than plating, often with slightly granular texture under magnification and traces of mercury detectable by testing."
+    }
+   ],
+   "specs": [
+    [
+     "Use today",
+     "None at the bench: replaced by electroplating"
+    ],
+    [
+     "Main hazard",
+     "Mercury vapour"
+    ],
+    [
+     "In use",
+     "Antiquity to the 19th century"
+    ]
+   ],
+   "pitfalls": [
+    "Mercury vapour causes severe, lasting poisoning; gilders historically suffered badly.",
+    "Old fire-gilded pieces can still give off mercury when heated: never torch them."
+   ],
+   "tips": [
+    "For a gold finish today, use electroplating (vermeil) or keum-boo.",
+    "When repairing old gilded pieces, avoid heat near the gilding and ask a conservator."
+   ],
+   "safety": [
+    "Never attempt mercury gilding.",
+    "Don't heat or solder antique gilded pieces without knowing whether they are fire-gilded."
+   ],
+   "eras": [
+    "roman",
+    "medieval",
+    "georgian"
+   ],
+   "related": [
+    "electroplating",
+    "keum-boo",
+    "depletion-gilding"
+   ]
   },
   {
    "id": "organic-casting",
@@ -76,21 +237,75 @@
    "level": 3,
    "time": "Half a day with burnout",
    "summary": "Burning out a twig, seed pod, shell or flower in the investment so the metal copies it exactly. Direct burnout gives unique pieces with natural texture that can't be carved by hand.",
-   "tools": ["Kiln with a long burnout programme", "Flask and investment set-up", "Casting set-up (centrifugal, vacuum or steam)", "Wax pen"],
-   "materials": ["Dry organic object", "Wax sprues and sticky wax", "Investment", "Metal"],
-   "steps": [
-    {"t": "Choose and dry", "d": "Pick a thin, fully dry object; thick or wet material leaves ash and gas behind."},
-    {"t": "Seal and sprue", "d": "Brush on a thin coat of wax or lacquer to strengthen it, then attach wax sprues, including small vents at the tips."},
-    {"t": "Invest", "d": "Invest carefully so bubbles don't cling to the fine texture."},
-    {"t": "Long burnout", "d": "Burn out with a longer, hotter hold than for wax so all the carbon and ash burns away."},
-    {"t": "Cast", "d": "Cast as usual, then devest and clean out any remaining ash with a fine brush and water."}
+   "tools": [
+    "Kiln with a long burnout programme",
+    "Flask and investment set-up",
+    "Casting set-up (centrifugal, vacuum or steam)",
+    "Wax pen"
    ],
-   "specs": [["Objects", "Thin and fully dry"], ["Burnout", "Longer hold than wax"], ["Vents", "At thin tips"]],
-   "pitfalls": ["Ash left in the mould gives holes and rough patches.", "Thick stems hold too much material to burn out cleanly.", "Very thin parts may not fill: thicken them with wax first."],
-   "tips": ["Seed heads, small twigs, pine cones and leaves cast well.", "Ask the investment maker for their organic burnout schedule."],
-   "safety": ["Organic burnout smokes heavily; vent the kiln outdoors."],
-   "eras": ["art-nouveau", "modern"],
-   "related": ["lost-wax-casting", "steam-casting", "electroforming"]
+   "materials": [
+    "Dry organic object",
+    "Wax sprues and sticky wax",
+    "Investment",
+    "Metal"
+   ],
+   "steps": [
+    {
+     "t": "Choose and dry",
+     "d": "Pick a thin, fully dry object; thick or wet material leaves ash and gas behind."
+    },
+    {
+     "t": "Seal and sprue",
+     "d": "Brush on a thin coat of wax or lacquer to strengthen it, then attach wax sprues, including small vents at the tips."
+    },
+    {
+     "t": "Invest",
+     "d": "Invest carefully so bubbles don't cling to the fine texture."
+    },
+    {
+     "t": "Long burnout",
+     "d": "Burn out with a longer, hotter hold than for wax so all the carbon and ash burns away."
+    },
+    {
+     "t": "Cast",
+     "d": "Cast as usual, then devest and clean out any remaining ash with a fine brush and water."
+    }
+   ],
+   "specs": [
+    [
+     "Objects",
+     "Thin and fully dry"
+    ],
+    [
+     "Burnout",
+     "Longer hold than wax"
+    ],
+    [
+     "Vents",
+     "At thin tips"
+    ]
+   ],
+   "pitfalls": [
+    "Ash left in the mould gives holes and rough patches.",
+    "Thick stems hold too much material to burn out cleanly.",
+    "Very thin parts may not fill: thicken them with wax first."
+   ],
+   "tips": [
+    "Seed heads, small twigs, pine cones and leaves cast well.",
+    "Ask the investment maker for their organic burnout schedule."
+   ],
+   "safety": [
+    "Organic burnout smokes heavily; vent the kiln outdoors."
+   ],
+   "eras": [
+    "art-nouveau",
+    "modern"
+   ],
+   "related": [
+    "lost-wax-casting",
+    "steam-casting",
+    "electroforming"
+   ]
   },
   {
    "id": "jewellery-cleaning",
@@ -99,22 +314,88 @@
    "level": 1,
    "time": "10–30 min",
    "summary": "Safely cleaning jewellery after it leaves the bench, or when it comes back for repair. The right method depends on the stones as much as the metal: what is safe for a diamond can ruin an opal or a pearl.",
-   "tools": ["Soft toothbrush", "Ultrasonic cleaner", "Steam cleaner", "Polishing cloths", "Bowls of warm water"],
-   "materials": ["Mild washing-up liquid", "Ammonia-based jewellery cleaner (for hard stones only)", "Lint-free cloth"],
-   "steps": [
-    {"t": "Identify the stones", "d": "Check what stones are in the piece and whether any are treated, filled or porous."},
-    {"t": "Start gently", "d": "Soak in warm, soapy water and brush behind the stones with a soft brush."},
-    {"t": "Ultrasonic for hard stones only", "d": "Diamonds, rubies and sapphires in sound settings can go in the ultrasonic. Never emeralds, opals, pearls, turquoise, amber, coral or fracture-filled stones."},
-    {"t": "Steam", "d": "Steam blasts away loosened dirt on hard stones; keep it off heat-sensitive stones and pearls."},
-    {"t": "Check the settings", "d": "While it's clean, check every claw and bezel under a loupe and tighten anything loose."},
-    {"t": "Dry and polish", "d": "Dry with a soft cloth and finish with a polishing cloth."}
+   "tools": [
+    "Soft toothbrush",
+    "Ultrasonic cleaner",
+    "Steam cleaner",
+    "Polishing cloths",
+    "Bowls of warm water"
    ],
-   "specs": [["Ultrasonic safe", "Diamond, ruby, sapphire (untreated, sound)"], ["Never ultrasonic", "Emerald, opal, pearl, turquoise, amber, coral, filled stones"], ["Default", "Warm soapy water and a soft brush"]],
-   "pitfalls": ["Ultrasonic vibration can shake loose stones out of worn settings.", "Steam and heat crack opal and emerald.", "Ammonia cleaners strip pearl nacre."],
-   "tips": ["Tell customers to take rings off for cleaning, gardening and the gym.", "Store pieces separately so harder stones don't scratch softer ones."],
-   "safety": ["Steam cleaners are hot under pressure; hold work in tweezers."],
-   "eras": ["modern"],
-   "related": ["retipping-claws", "tumble-finishing", "pearl-cup-setting"]
+   "materials": [
+    "Mild washing-up liquid",
+    "Ammonia-based jewellery cleaner (for hard stones only)",
+    "Lint-free cloth"
+   ],
+   "steps": [
+    {
+     "t": "Identify the stones",
+     "d": "Check what stones are in the piece and whether any are treated, filled or porous."
+    },
+    {
+     "t": "Start gently",
+     "d": "Soak in warm, soapy water and brush behind the stones with a soft brush."
+    },
+    {
+     "t": "Ultrasonic for hard stones only",
+     "d": "Diamonds, rubies and sapphires in sound settings can go in the ultrasonic. Never emeralds, opals, pearls, turquoise, amber, coral or fracture-filled stones."
+    },
+    {
+     "t": "Steam",
+     "d": "Steam blasts away loosened dirt on hard stones; keep it off heat-sensitive stones and pearls."
+    },
+    {
+     "t": "Check the settings",
+     "d": "While it's clean, check every claw and bezel under a loupe and tighten anything loose."
+    },
+    {
+     "t": "Dry and polish",
+     "d": "Dry with a soft cloth and finish with a polishing cloth."
+    }
+   ],
+   "specs": [
+    [
+     "Ultrasonic safe",
+     "Diamond, ruby, sapphire (untreated, sound)"
+    ],
+    [
+     "Never ultrasonic",
+     "Emerald, opal, pearl, turquoise, amber, coral, filled stones"
+    ],
+    [
+     "Default",
+     "Warm soapy water and a soft brush"
+    ]
+   ],
+   "pitfalls": [
+    "Ultrasonic vibration can shake loose stones out of worn settings.",
+    "Steam and heat crack opal and emerald.",
+    "Ammonia cleaners strip pearl nacre."
+   ],
+   "tips": [
+    "Tell customers to take rings off for cleaning, gardening and the gym.",
+    "Store pieces separately so harder stones don't scratch softer ones."
+   ],
+   "safety": [
+    "Steam cleaners are hot under pressure; hold work in tweezers."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "retipping-claws",
+    "tumble-finishing",
+    "pearl-cup-setting"
+   ],
+   "prereqs": [],
+   "practice": [
+    "Clean three different pieces: a plain silver ring, a diamond ring and a pearl strand, using the right method for each.",
+    "Check a stone-set ring for loose stones before and after cleaning."
+   ],
+   "checks": [
+    "No soap film or polish residue is left in claws or settings.",
+    "Stones are bright underneath, where dirt collects.",
+    "Soft stones and pearls show no dulling or damage."
+   ]
   }
  ]
 }

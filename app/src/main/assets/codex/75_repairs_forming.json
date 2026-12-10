@@ -7,23 +7,92 @@
    "level": 4,
    "time": "1–2 hours",
    "summary": "Building fresh metal onto claws that have worn thin, so a loose stone is held safely again. It is the most common repair on engagement rings: claws wear flat and slip over the girdle years before anyone notices.",
-   "tools": ["10× loupe", "Ring clamp", "Needle files", "Torch with a fine tip", "Third hand with heat-sink tweezers", "Cup burs", "Prong pusher and setting pliers"],
-   "materials": ["Wire of the same alloy as the claws, the claw's thickness", "Solder in a matching karat and colour", "Flux", "Boric acid in alcohol, if a stone stays in"],
-   "steps": [
-    {"t": "Inspect every claw", "d": "Under the loupe, look for claws that are flat on top, thinner than the rest, cracked at the base, or no longer reaching over the girdle. Rock the stone gently with tweezers to feel for movement."},
-    {"t": "Decide whether the stone comes out", "d": "Take out anything that can't take heat: emerald, opal, pearl, tanzanite, treated or fracture-filled stones. Diamonds and untreated ruby and sapphire can usually stay in, protected, but if in doubt take the stone out."},
-    {"t": "Clean and prepare", "d": "Clean off all grease and dirt. File each worn claw tip flat and square so there is bright metal for the solder."},
-    {"t": "Protect the stone", "d": "If the stone stays in, dip the head in boric acid in alcohol and burn the alcohol off to leave a white protective coat."},
-    {"t": "Solder on the new tips", "d": "Hold a short piece of matching wire on each claw end with heat-sink tweezers, flux it and flow a small piece of matching solder. Heat the claw, not the stone, and work quickly."},
-    {"t": "Pickle and reshape", "d": "Pickle, then file and cup-bur each tip back to a neat round bead, the same height and shape as the others."},
-    {"t": "Reset and finish", "d": "Refit the stone if it came out, push the claws down evenly, check it is tight, and polish."}
+   "tools": [
+    "10× loupe",
+    "Ring clamp",
+    "Needle files",
+    "Torch with a fine tip",
+    "Third hand with heat-sink tweezers",
+    "Cup burs",
+    "Prong pusher and setting pliers"
    ],
-   "specs": [["Tip wire", "Same alloy and thickness as the claw"], ["Solder", "Match the karat and colour"], ["Safe to heat in place", "Diamond; untreated ruby and sapphire"], ["Must come out", "Emerald, opal, pearl, tanzanite, filled stones"]],
-   "pitfalls": ["Heating a diamond without a boric coat can burn and cloud its surface.", "Fracture-filled and glass-filled stones are ruined by torch heat; check before you start.", "Low-karat solder on a high-karat claw leaves a visible yellow or grey line."],
-   "tips": ["Many workshops now re-tip with a laser or pulse arc welder, which keeps heat away from the stone.", "Re-tip every worn claw at once: one new claw beside three thin ones still leaves the stone at risk."],
-   "safety": ["Boric acid and alcohol flare when lit: keep the bottle well away from the flame.", "Wear eye protection when pushing claws; a slipping pusher sends stones flying."],
-   "eras": ["victorian", "edwardian", "modern"],
-   "related": ["prong-setting", "gold-soldering", "ring-sizing"]
+   "materials": [
+    "Wire of the same alloy as the claws, the claw's thickness",
+    "Solder in a matching karat and colour",
+    "Flux",
+    "Boric acid in alcohol, if a stone stays in"
+   ],
+   "steps": [
+    {
+     "t": "Inspect every claw",
+     "d": "Under the loupe, look for claws that are flat on top, thinner than the rest, cracked at the base, or no longer reaching over the girdle. Rock the stone gently with tweezers to feel for movement."
+    },
+    {
+     "t": "Decide whether the stone comes out",
+     "d": "Take out anything that can't take heat: emerald, opal, pearl, tanzanite, treated or fracture-filled stones. Diamonds and untreated ruby and sapphire can usually stay in, protected, but if in doubt take the stone out."
+    },
+    {
+     "t": "Clean and prepare",
+     "d": "Clean off all grease and dirt. File each worn claw tip flat and square so there is bright metal for the solder."
+    },
+    {
+     "t": "Protect the stone",
+     "d": "If the stone stays in, dip the head in boric acid in alcohol and burn the alcohol off to leave a white protective coat."
+    },
+    {
+     "t": "Solder on the new tips",
+     "d": "Hold a short piece of matching wire on each claw end with heat-sink tweezers, flux it and flow a small piece of matching solder. Heat the claw, not the stone, and work quickly."
+    },
+    {
+     "t": "Pickle and reshape",
+     "d": "Pickle, then file and cup-bur each tip back to a neat round bead, the same height and shape as the others."
+    },
+    {
+     "t": "Reset and finish",
+     "d": "Refit the stone if it came out, push the claws down evenly, check it is tight, and polish."
+    }
+   ],
+   "specs": [
+    [
+     "Tip wire",
+     "Same alloy and thickness as the claw"
+    ],
+    [
+     "Solder",
+     "Match the karat and colour"
+    ],
+    [
+     "Safe to heat in place",
+     "Diamond; untreated ruby and sapphire"
+    ],
+    [
+     "Must come out",
+     "Emerald, opal, pearl, tanzanite, filled stones"
+    ]
+   ],
+   "pitfalls": [
+    "Heating a diamond without a boric coat can burn and cloud its surface.",
+    "Fracture-filled and glass-filled stones are ruined by torch heat; check before you start.",
+    "Low-karat solder on a high-karat claw leaves a visible yellow or grey line."
+   ],
+   "tips": [
+    "Many workshops now re-tip with a laser or pulse arc welder, which keeps heat away from the stone.",
+    "Re-tip every worn claw at once: one new claw beside three thin ones still leaves the stone at risk."
+   ],
+   "safety": [
+    "Boric acid and alcohol flare when lit: keep the bottle well away from the flame.",
+    "Wear eye protection when pushing claws; a slipping pusher sends stones flying."
+   ],
+   "eras": [
+    "victorian",
+    "edwardian",
+    "modern"
+   ],
+   "related": [
+    "prong-setting",
+    "gold-soldering",
+    "ring-sizing"
+   ]
   },
   {
    "id": "chain-repair",
@@ -32,23 +101,99 @@
    "level": 2,
    "time": "20–60 min",
    "summary": "Replacing a broken or stretched link and soldering it closed without fusing the links around it. The skill is all in controlling the heat on a small, crowded target.",
-   "tools": ["Two pairs of flat or chain-nose pliers", "Fine flush cutters", "Heat-sink or cross-locking tweezers", "Soldering block", "Fine torch tip", "Loupe"],
-   "materials": ["Wire matching the chain's metal and thickness, or a matching jump ring", "Easy solder", "Flux", "Heat-shield paste or wet tissue"],
-   "steps": [
-    {"t": "Find the damage", "d": "Lay the chain out straight and look for the broken link, and for stretched or thinned links either side, which are about to fail too."},
-    {"t": "Remove the bad links", "d": "Cut out the broken link and any weak ones with flush cutters."},
-    {"t": "Make the new link", "d": "Coil wire of the same thickness round a mandrel of the right size, saw off a ring, and shape it to match the chain's links."},
-    {"t": "Join the chain", "d": "Open the ring sideways, thread both ends of the chain on, and close it so the joint meets with no gap."},
-    {"t": "Protect the rest", "d": "Hold the new link up in cross-locking tweezers, away from the block, and coat or wrap the links either side with heat-shield paste or wet tissue."},
-    {"t": "Solder", "d": "Flux the joint, place a tiny piece of easy solder, and heat just that link briefly until the solder flows."},
-    {"t": "Check and clean", "d": "Pickle, rinse, then flex the chain right through the repair to be sure no neighbouring link is stuck. Polish or tumble."}
+   "tools": [
+    "Two pairs of flat or chain-nose pliers",
+    "Fine flush cutters",
+    "Heat-sink or cross-locking tweezers",
+    "Soldering block",
+    "Fine torch tip",
+    "Loupe"
    ],
-   "specs": [["Solder", "Easy"], ["New link", "Same wire thickness as the chain"], ["Heat", "Small flame, brief, on the one link"]],
-   "pitfalls": ["Too much solder runs into the next link and stiffens the chain.", "Heating the whole chain anneals it soft and can collapse hollow chain.", "Hollow and plated chains need a laser or a jeweller's welder; a torch can blow holes in them."],
-   "tips": ["Lay the chain over the block's edge so gravity pulls the neighbours away from the joint.", "For very fine chain, use a jump ring of solder-filled wire so you need no separate solder."],
-   "safety": ["Pickle splashes on fine chain: lower it in with copper or plastic tongs, never steel."],
-   "eras": ["roman", "victorian", "modern"],
-   "related": ["silver-soldering", "loop-in-loop", "clasps-findings"]
+   "materials": [
+    "Wire matching the chain's metal and thickness, or a matching jump ring",
+    "Easy solder",
+    "Flux",
+    "Heat-shield paste or wet tissue"
+   ],
+   "steps": [
+    {
+     "t": "Find the damage",
+     "d": "Lay the chain out straight and look for the broken link, and for stretched or thinned links either side, which are about to fail too."
+    },
+    {
+     "t": "Remove the bad links",
+     "d": "Cut out the broken link and any weak ones with flush cutters."
+    },
+    {
+     "t": "Make the new link",
+     "d": "Coil wire of the same thickness round a mandrel of the right size, saw off a ring, and shape it to match the chain's links."
+    },
+    {
+     "t": "Join the chain",
+     "d": "Open the ring sideways, thread both ends of the chain on, and close it so the joint meets with no gap."
+    },
+    {
+     "t": "Protect the rest",
+     "d": "Hold the new link up in cross-locking tweezers, away from the block, and coat or wrap the links either side with heat-shield paste or wet tissue."
+    },
+    {
+     "t": "Solder",
+     "d": "Flux the joint, place a tiny piece of easy solder, and heat just that link briefly until the solder flows."
+    },
+    {
+     "t": "Check and clean",
+     "d": "Pickle, rinse, then flex the chain right through the repair to be sure no neighbouring link is stuck. Polish or tumble."
+    }
+   ],
+   "specs": [
+    [
+     "Solder",
+     "Easy"
+    ],
+    [
+     "New link",
+     "Same wire thickness as the chain"
+    ],
+    [
+     "Heat",
+     "Small flame, brief, on the one link"
+    ]
+   ],
+   "pitfalls": [
+    "Too much solder runs into the next link and stiffens the chain.",
+    "Heating the whole chain anneals it soft and can collapse hollow chain.",
+    "Hollow and plated chains need a laser or a jeweller's welder; a torch can blow holes in them."
+   ],
+   "tips": [
+    "Lay the chain over the block's edge so gravity pulls the neighbours away from the joint.",
+    "For very fine chain, use a jump ring of solder-filled wire so you need no separate solder."
+   ],
+   "safety": [
+    "Pickle splashes on fine chain: lower it in with copper or plastic tongs, never steel."
+   ],
+   "eras": [
+    "roman",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "silver-soldering",
+    "loop-in-loop",
+    "clasps-findings"
+   ],
+   "prereqs": [
+    "jump-rings",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Break and repair a link in a cheap silver chain.",
+    "Replace a worn clasp on a chain."
+   ],
+   "checks": [
+    "The repaired link matches the others in size and shape.",
+    "Neighbouring links still move freely.",
+    "The repair holds when you pull the chain firmly."
+   ]
   },
   {
    "id": "doming-dapping",
@@ -57,22 +202,93 @@
    "level": 1,
    "time": "15–45 min",
    "summary": "Pressing flat discs into domes with a dapping block and punches. Domes make beads, earring fronts, granule cups and hollow forms, and two soldered together make a hollow bead.",
-   "tools": ["Disc cutter", "Steel or brass dapping block", "Dapping punches", "Rawhide or brass mallet", "Torch for annealing"],
-   "materials": ["Annealed sheet, 0.5–0.8 mm for most work", "Pickle"],
-   "steps": [
-    {"t": "Cut the disc", "d": "Punch the disc in the disc cutter, or saw it out, and file the edge smooth."},
-    {"t": "Anneal", "d": "Anneal and pickle the disc so it moves easily."},
-    {"t": "Start large", "d": "Put the disc in a depression a little larger than the disc. Use a punch that fits loosely in that depression and strike lightly, letting the metal sink."},
-    {"t": "Step down", "d": "Move to the next smaller depression and punch, again leaving room for the metal's thickness between punch and block."},
-    {"t": "Anneal as needed", "d": "When the metal feels springy or rings, anneal it before carrying on."},
-    {"t": "Level the rim", "d": "Rub the dome rim on sandpaper on a flat surface until it sits level, ready to solder."}
+   "tools": [
+    "Disc cutter",
+    "Steel or brass dapping block",
+    "Dapping punches",
+    "Rawhide or brass mallet",
+    "Torch for annealing"
    ],
-   "specs": [["Disc for a half sphere", "≈ 1.41 × dome diameter"], ["Punch size", "One size smaller than the depression"], ["Sheet", "0.5–0.8 mm"]],
-   "pitfalls": ["A punch as big as the depression pinches the metal and creases it.", "Skipping too many sizes at once puckers the rim.", "Domes soldered into a bead with no air hole can burst when heated: drill a small hole first."],
-   "tips": ["Brass punches leave no marks on soft gold.", "A wooden dapping block forms a gentle dome without marking the metal."],
-   "safety": ["Strike squarely: a glancing blow sends the punch off the block."],
-   "eras": ["etruscan", "greek-hellenistic", "modern"],
-   "related": ["annealing", "granulation", "silver-soldering"]
+   "materials": [
+    "Annealed sheet, 0.5–0.8 mm for most work",
+    "Pickle"
+   ],
+   "steps": [
+    {
+     "t": "Cut the disc",
+     "d": "Punch the disc in the disc cutter, or saw it out, and file the edge smooth."
+    },
+    {
+     "t": "Anneal",
+     "d": "Anneal and pickle the disc so it moves easily."
+    },
+    {
+     "t": "Start large",
+     "d": "Put the disc in a depression a little larger than the disc. Use a punch that fits loosely in that depression and strike lightly, letting the metal sink."
+    },
+    {
+     "t": "Step down",
+     "d": "Move to the next smaller depression and punch, again leaving room for the metal's thickness between punch and block."
+    },
+    {
+     "t": "Anneal as needed",
+     "d": "When the metal feels springy or rings, anneal it before carrying on."
+    },
+    {
+     "t": "Level the rim",
+     "d": "Rub the dome rim on sandpaper on a flat surface until it sits level, ready to solder."
+    }
+   ],
+   "specs": [
+    [
+     "Disc for a half sphere",
+     "≈ 1.41 × dome diameter"
+    ],
+    [
+     "Punch size",
+     "One size smaller than the depression"
+    ],
+    [
+     "Sheet",
+     "0.5–0.8 mm"
+    ]
+   ],
+   "pitfalls": [
+    "A punch as big as the depression pinches the metal and creases it.",
+    "Skipping too many sizes at once puckers the rim.",
+    "Domes soldered into a bead with no air hole can burst when heated: drill a small hole first."
+   ],
+   "tips": [
+    "Brass punches leave no marks on soft gold.",
+    "A wooden dapping block forms a gentle dome without marking the metal."
+   ],
+   "safety": [
+    "Strike squarely: a glancing blow sends the punch off the block."
+   ],
+   "eras": [
+    "etruscan",
+    "greek-hellenistic",
+    "modern"
+   ],
+   "related": [
+    "annealing",
+    "granulation",
+    "silver-soldering"
+   ],
+   "prereqs": [
+    "annealing",
+    "piercing-saw"
+   ],
+   "practice": [
+    "Cut five copper discs of the same size and dome them to five different depths.",
+    "Dome two discs to the same depth and solder them into a bead.",
+    "Dome an oval and a square piece and see how the corners behave."
+   ],
+   "checks": [
+    "The dome is smooth and even, with no facets or punch marks.",
+    "The edge stays level when you set the dome rim-down on a flat surface.",
+    "Two matching domes meet all the way round with no gap."
+   ]
   },
   {
    "id": "fold-forming",
@@ -81,22 +297,77 @@
    "level": 3,
    "time": "1–2 hours",
    "summary": "Folding sheet, hammering the fold, then opening it to get curved, leaf-like and rippled forms fast. Developed by Charles Lewton-Brain in the 1980s, it turns flat sheet into organic, three-dimensional pieces in a few heats.",
-   "tools": ["Bench vise with smooth jaws", "Forging or cross-peen hammer", "Rawhide mallet", "Torch for annealing", "Blunt knife or thin steel for opening folds"],
-   "materials": ["Copper or silver sheet, 0.3–0.6 mm", "Pickle"],
-   "steps": [
-    {"t": "Anneal the sheet", "d": "Anneal and pickle the sheet. Fold-forming always starts from soft metal."},
-    {"t": "Make the fold", "d": "Bend the sheet in half by hand, then squeeze the fold flat in the vise."},
-    {"t": "Hammer the fold", "d": "Hammer along the folded edge with the cross-peen. The fold thins and stretches, and the piece curves away from the hammered edge."},
-    {"t": "Anneal again", "d": "Anneal the folded piece so it will open without cracking."},
-    {"t": "Open the fold", "d": "Slide a blunt knife into the open side and gently work the fold open, then open it fully by hand."},
-    {"t": "Shape and finish", "d": "Flatten or further form the opened piece with the mallet, then trim, file and patinate."}
+   "tools": [
+    "Bench vise with smooth jaws",
+    "Forging or cross-peen hammer",
+    "Rawhide mallet",
+    "Torch for annealing",
+    "Blunt knife or thin steel for opening folds"
    ],
-   "specs": [["Sheet", "0.3–0.6 mm"], ["Best metals", "Copper, fine and sterling silver"], ["Anneal", "Before folding and before opening"]],
-   "pitfalls": ["Opening a work-hardened fold tears it along the crease.", "Hammering too near the open edge makes the fold hard to get apart.", "Thick sheet resists folding and cracks at the crease."],
-   "tips": ["Hammer more at one end than the other to get a curve that tightens like a leaf.", "Practise in copper: it behaves like silver and costs far less."],
-   "safety": ["Sheet edges are sharp after hammering: file them before handling a lot."],
-   "eras": ["modern"],
-   "related": ["annealing", "forging-silver", "raising"]
+   "materials": [
+    "Copper or silver sheet, 0.3–0.6 mm",
+    "Pickle"
+   ],
+   "steps": [
+    {
+     "t": "Anneal the sheet",
+     "d": "Anneal and pickle the sheet. Fold-forming always starts from soft metal."
+    },
+    {
+     "t": "Make the fold",
+     "d": "Bend the sheet in half by hand, then squeeze the fold flat in the vise."
+    },
+    {
+     "t": "Hammer the fold",
+     "d": "Hammer along the folded edge with the cross-peen. The fold thins and stretches, and the piece curves away from the hammered edge."
+    },
+    {
+     "t": "Anneal again",
+     "d": "Anneal the folded piece so it will open without cracking."
+    },
+    {
+     "t": "Open the fold",
+     "d": "Slide a blunt knife into the open side and gently work the fold open, then open it fully by hand."
+    },
+    {
+     "t": "Shape and finish",
+     "d": "Flatten or further form the opened piece with the mallet, then trim, file and patinate."
+    }
+   ],
+   "specs": [
+    [
+     "Sheet",
+     "0.3–0.6 mm"
+    ],
+    [
+     "Best metals",
+     "Copper, fine and sterling silver"
+    ],
+    [
+     "Anneal",
+     "Before folding and before opening"
+    ]
+   ],
+   "pitfalls": [
+    "Opening a work-hardened fold tears it along the crease.",
+    "Hammering too near the open edge makes the fold hard to get apart.",
+    "Thick sheet resists folding and cracks at the crease."
+   ],
+   "tips": [
+    "Hammer more at one end than the other to get a curve that tightens like a leaf.",
+    "Practise in copper: it behaves like silver and costs far less."
+   ],
+   "safety": [
+    "Sheet edges are sharp after hammering: file them before handling a lot."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "annealing",
+    "forging-silver",
+    "raising"
+   ]
   },
   {
    "id": "electroplating",
@@ -105,22 +376,86 @@
    "level": 3,
    "time": "30–60 min",
    "summary": "Laying a thin coat of metal on a finished piece with current through a plating bath. Rhodium plating gives white gold its bright white finish and needs renewing as it wears. Gold plating over silver gives vermeil.",
-   "tools": ["Rectifier (plating power supply)", "Platinised titanium anode", "Ultrasonic cleaner", "Beakers and a hot plate", "Copper wire or clips for hanging work", "Distilled water"],
-   "materials": ["Electrocleaner", "Rhodium or gold plating solution", "Acid activator, if the bath maker calls for it"],
-   "steps": [
-    {"t": "Polish completely", "d": "Plating shows every scratch underneath it, so take the piece to a full polish first."},
-    {"t": "Degrease", "d": "Clean in the ultrasonic, then steam or rinse, to get all compound out of corners."},
-    {"t": "Electroclean", "d": "Hang the piece on the negative lead in warm electroclean and run current until it is water-break free: water sheets off evenly rather than beading."},
-    {"t": "Rinse and activate", "d": "Rinse in distilled water, dip in activator if your bath requires it, and rinse again."},
-    {"t": "Plate", "d": "Lower the piece into the bath on the negative lead with the anode on the positive. Use the voltage, temperature and time from the solution's data sheet, usually a few volts for well under a minute for rhodium."},
-    {"t": "Rinse and dry", "d": "Rinse in distilled water, saving the first rinse to return to the bath, and dry with warm air."}
+   "tools": [
+    "Rectifier (plating power supply)",
+    "Platinised titanium anode",
+    "Ultrasonic cleaner",
+    "Beakers and a hot plate",
+    "Copper wire or clips for hanging work",
+    "Distilled water"
    ],
-   "specs": [["Rhodium bath", "Per the data sheet; typically 3–5 V, about 40 °C"], ["Work", "On the negative lead (cathode)"], ["Anode", "Platinised titanium"], ["Vermeil", "Gold over sterling, usually at least 2.5 µm"]],
-   "pitfalls": ["Any grease left on the piece shows as patchy, peeling plate.", "Too high a voltage burns the plate dark or grey.", "Carrying cleaner into the plating bath spoils an expensive solution: rinse well between each bath."],
-   "tips": ["A pen plater lets you plate just one area, such as rhodium on the claws of a yellow gold ring.", "Mask parts you don't want plated with stop-off lacquer."],
-   "safety": ["Rhodium solutions contain sulphuric acid and electrocleaners are caustic: wear gloves and goggles.", "Never use cyanide-based baths at home or in a small workshop.", "Plate with good ventilation; baths give off fumes when warm."],
-   "eras": ["victorian", "modern"],
-   "related": ["filing-finishing", "patina", "coloured-gold"]
+   "materials": [
+    "Electrocleaner",
+    "Rhodium or gold plating solution",
+    "Acid activator, if the bath maker calls for it"
+   ],
+   "steps": [
+    {
+     "t": "Polish completely",
+     "d": "Plating shows every scratch underneath it, so take the piece to a full polish first."
+    },
+    {
+     "t": "Degrease",
+     "d": "Clean in the ultrasonic, then steam or rinse, to get all compound out of corners."
+    },
+    {
+     "t": "Electroclean",
+     "d": "Hang the piece on the negative lead in warm electroclean and run current until it is water-break free: water sheets off evenly rather than beading."
+    },
+    {
+     "t": "Rinse and activate",
+     "d": "Rinse in distilled water, dip in activator if your bath requires it, and rinse again."
+    },
+    {
+     "t": "Plate",
+     "d": "Lower the piece into the bath on the negative lead with the anode on the positive. Use the voltage, temperature and time from the solution's data sheet, usually a few volts for well under a minute for rhodium."
+    },
+    {
+     "t": "Rinse and dry",
+     "d": "Rinse in distilled water, saving the first rinse to return to the bath, and dry with warm air."
+    }
+   ],
+   "specs": [
+    [
+     "Rhodium bath",
+     "Per the data sheet; typically 3–5 V, about 40 °C"
+    ],
+    [
+     "Work",
+     "On the negative lead (cathode)"
+    ],
+    [
+     "Anode",
+     "Platinised titanium"
+    ],
+    [
+     "Vermeil",
+     "Gold over sterling, usually at least 2.5 µm"
+    ]
+   ],
+   "pitfalls": [
+    "Any grease left on the piece shows as patchy, peeling plate.",
+    "Too high a voltage burns the plate dark or grey.",
+    "Carrying cleaner into the plating bath spoils an expensive solution: rinse well between each bath."
+   ],
+   "tips": [
+    "A pen plater lets you plate just one area, such as rhodium on the claws of a yellow gold ring.",
+    "Mask parts you don't want plated with stop-off lacquer."
+   ],
+   "safety": [
+    "Rhodium solutions contain sulphuric acid and electrocleaners are caustic: wear gloves and goggles.",
+    "Never use cyanide-based baths at home or in a small workshop.",
+    "Plate with good ventilation; baths give off fumes when warm."
+   ],
+   "eras": [
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "filing-finishing",
+    "patina",
+    "coloured-gold"
+   ]
   }
  ],
  "paths": [
@@ -130,7 +465,13 @@
    "glyph": "R",
    "accent": "#E0A458",
    "blurb": "The jobs that come through the door every week: chains, sizes, worn claws and a fresh white finish.",
-   "steps": ["chain-repair", "ring-sizing", "retipping-claws", "filing-finishing", "electroplating"]
+   "steps": [
+    "chain-repair",
+    "ring-sizing",
+    "retipping-claws",
+    "filing-finishing",
+    "electroplating"
+   ]
   }
  ]
 }

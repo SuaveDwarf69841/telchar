@@ -87,6 +87,20 @@
     "piercing-saw",
     "annealing",
     "tube-making"
+   ],
+   "prereqs": [
+    "drilling",
+    "measuring-marking"
+   ],
+   "practice": [
+    "Rivet two copper squares together with a wire rivet.",
+    "Make a tube rivet, and a riveted piece that can still spin.",
+    "Join metal to a non-metal, such as wood or acrylic, with a rivet."
+   ],
+   "checks": [
+    "Rivet heads are domed evenly on both sides and the parts don't move.",
+    "The metal around the rivet isn't dented or bent.",
+    "Moving parts turn freely without wobbling."
    ]
   },
   {
@@ -173,6 +187,20 @@
     "ring-shank",
     "silver-soldering",
     "gold-soldering"
+   ],
+   "prereqs": [
+    "ring-shank",
+    "silver-soldering",
+    "measuring-marking"
+   ],
+   "practice": [
+    "Size a plain copper ring up one size and down one size.",
+    "Size a silver ring with a stone, protecting the stone from heat."
+   ],
+   "checks": [
+    "The new size is right on the mandrel, within a quarter size.",
+    "The ring is round and the joint is invisible.",
+    "The shank's thickness is even, with no thin spots."
    ]
   },
   {
@@ -431,6 +459,20 @@
     "wire-drawing",
     "silver-soldering",
     "loop-in-loop"
+   ],
+   "prereqs": [
+    "jump-rings",
+    "silver-soldering",
+    "pendant-bails"
+   ],
+   "practice": [
+    "Make an S-hook clasp, a hook and eye and a simple box clasp.",
+    "Fit each to a chain and open and close it 20 times."
+   ],
+   "checks": [
+    "The clasp opens and closes easily with one hand but doesn't come undone when worn.",
+    "Springy parts are work-hardened and keep their shape.",
+    "No sharp ends or edges remain."
    ]
   },
   {
@@ -508,6 +550,20 @@
     "annealing",
     "patina",
     "forging-silver"
+   ],
+   "prereqs": [
+    "annealing",
+    "bench-setup"
+   ],
+   "practice": [
+    "Stamp your name in a straight line on copper, using a guide line and tape.",
+    "Make a texture sampler square with ten different hammers and punches.",
+    "Roll a texture onto annealed sheet with a roller or by hammering on a textured surface."
+   ],
+   "checks": [
+    "Letters are evenly deep, evenly spaced and on a straight line.",
+    "There are no double strikes from a punch that bounced.",
+    "The texture covers the surface evenly, with no flat patches."
    ]
   },
   {
@@ -586,6 +642,19 @@
    "related": [
     "lost-wax-casting",
     "ring-shank"
+   ],
+   "prereqs": [
+    "measuring-marking"
+   ],
+   "practice": [
+    "Carve a plain band ring in wax to your size.",
+    "Carve a signet ring with a flat top.",
+    "Weigh the wax and work out what it will weigh in silver."
+   ],
+   "checks": [
+    "The wax ring is round and the right size on the mandrel.",
+    "The surface is smooth with no tool marks.",
+    "Walls are an even thickness, checked with wax callipers."
    ]
   },
   {
@@ -662,6 +731,16 @@
    ],
    "related": [
     "clasps-findings"
+   ],
+   "prereqs": [],
+   "practice": [
+    "Knot a 40 cm strand of cheap glass pearls.",
+    "Knot a strand and finish both ends with a clasp and gimp."
+   ],
+   "checks": [
+    "Knots are tight against each pearl with no gaps.",
+    "The strand hangs smoothly with no kinks.",
+    "The ends are secure and the thread is protected by gimp."
    ]
   }
  ],

@@ -2460,6 +2460,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "bench-setup"
+   ],
+   "practice": [
+    "Forge a square bar into a round taper and a flat spoon end.",
+    "Forge a bangle with a tapered and flattened profile."
+   ],
+   "checks": [
+    "The surface is smooth, without deep hammer marks or cracks.",
+    "The taper is even and straight.",
+    "Edges show no splitting."
    ]
   },
   {
@@ -2655,6 +2668,18 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing"
+   ],
+   "practice": [
+    "Draw 1.5 mm round wire down to 1 mm, annealing whenever it gets springy.",
+    "Draw round wire through a square plate to make square wire."
+   ],
+   "checks": [
+    "The wire is the size you want, measured with the calliper at both ends.",
+    "The surface is smooth and bright, without scratches or flat spots.",
+    "The wire is round in cross-section: check the calliper reading at two angles."
    ]
   },
   {

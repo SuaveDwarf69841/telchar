@@ -611,6 +611,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "pickling"
+   ],
+   "practice": [
+    "Carve a simple shape in cuttlebone and cast it in silver or brass.",
+    "Cast the same design twice and compare the texture."
+   ],
+   "checks": [
+    "The casting is complete, with no missing corners or short fills.",
+    "The cuttlebone's wavy texture shows clearly.",
+    "There are no holes or bubbles inside when you cut through a test casting."
    ]
   },
   {
@@ -1234,6 +1247,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "fusing-silver",
+    "jump-rings"
+   ],
+   "practice": [
+    "Make 10 cm of single loop-in-loop chain from fused fine silver loops.",
+    "Pull your chain through a draw plate to even it out."
+   ],
+   "checks": [
+    "Loops are of equal size and the pattern is even along the length.",
+    "The chain is supple.",
+    "After drawing, the chain is the same diameter along its length."
    ]
   }
  ]
