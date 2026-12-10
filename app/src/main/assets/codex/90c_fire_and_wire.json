@@ -1,0 +1,126 @@
+{
+ "techniques": [
+  {
+   "id": "cannetille",
+   "discipline": "filigree",
+   "title": "Cannetille",
+   "level": 4,
+   "time": "1–2 days",
+   "summary": "Fine wire wound into tight coils, spirals and rosettes and soldered onto thin gold, often with tiny beads and raised domes. It was the fashion of the late Georgian years, around the 1820s and 1830s, when gold was scarce and makers wanted rich-looking pieces from very little metal.",
+   "tools": ["Fine mandrels or needles for coiling", "Round and flat pliers", "Tweezers", "Soldering kit with a fine flame", "Dapping block"],
+   "materials": ["Fine round wire, about 0.2–0.3 mm", "Thin sheet for the backing, about 0.4–0.5 mm", "Powdered or very fine paillon solder", "Flux"],
+   "steps": [
+    {"t": "Design the motif", "d": "Draw the rosettes, scrolls and domes at full size."},
+    {"t": "Wind the coils", "d": "Wind fine wire tightly around a needle to make long close coils, then slide them off."},
+    {"t": "Form the shapes", "d": "Bend coils into rings and rosettes, and coil flat spirals with tweezers."},
+    {"t": "Dome the backing", "d": "Dap small domes and pierce or shape the backing sheet."},
+    {"t": "Arrange and solder", "d": "Lay the coils on the backing, flux, dust with fine solder and heat the whole area gently until the solder flows."},
+    {"t": "Add the beads", "d": "Solder small balls or granules at the centres of the rosettes."},
+    {"t": "Finish", "d": "Pickle and finish with a soft brass brush; the texture should stay crisp."}
+   ],
+   "specs": [["Wire", "~0.2–0.3 mm"], ["Backing", "~0.4–0.5 mm"], ["Period", "Late Georgian, ~1820–1840"]],
+   "pitfalls": ["Too much solder floods the coils and loses the texture.", "Loose coils spring apart when heated; wind them tight.", "Fine wire melts quickly if the flame is aimed at it."],
+   "tips": ["Heat the backing, not the wire; let the solder be drawn up into the coils.", "Practise with silver before using gold."],
+   "safety": ["Use a lamp and magnifier; the work is very fine and strains the eyes."],
+   "eras": ["georgian"],
+   "related": ["filigree-scrolls", "filigree-frames", "granulation"]
+  },
+  {
+   "id": "grisaille",
+   "discipline": "enamel",
+   "title": "Grisaille enamel",
+   "level": 4,
+   "time": "Several days",
+   "summary": "Painting in white enamel over a dark ground, building up light in thin layers so the picture appears in shades of grey. It was perfected in Limoges in the 16th century and is still used for portraits and miniatures.",
+   "tools": ["Kiln", "Fine sable brushes", "Needles for scratching highlights", "Palette knife and glass slab", "Firing rack"],
+   "materials": ["Copper or fine silver blank", "Dark ground enamel (black or deep blue)", "Counter enamel", "Very finely ground white painting enamel (often called Limoges white)", "Oil or water medium"],
+   "steps": [
+    {"t": "Prepare the blank", "d": "Dome the blank slightly, clean it, and counter-enamel the back."},
+    {"t": "Lay the ground", "d": "Fire a smooth, even coat of dark enamel on the front, in two coats if needed."},
+    {"t": "Paint the first layer", "d": "Mix the white with medium and paint the lightest areas very thinly, then fire."},
+    {"t": "Build the lights", "d": "Add thin layers only where it should be lighter, firing between each one; the more layers, the whiter."},
+    {"t": "Sharpen the details", "d": "Scratch through unfired white with a needle for crisp lines and edges."},
+    {"t": "Finish", "d": "A final thin coat of clear flux can add depth and protect the surface."}
+   ],
+   "specs": [["Ground", "Black or deep blue"], ["White", "Very fine, painted thin"], ["Origin", "Limoges, 16th century"]],
+   "pitfalls": ["Painting white too thickly in one layer makes it chalky and can crack.", "Overfiring lets the white sink into the ground and turn grey.", "Skipping the counter enamel lets the piece warp and crack."],
+   "tips": ["Think in light, not lines: you are adding the highlights.", "Keep a test tile to learn how each layer fires."],
+   "safety": ["Use tongs and heat gloves at the kiln.", "Don't breathe enamel dust; work it damp."],
+   "eras": ["renaissance"],
+   "related": ["painted-enamel", "sgraffito-enamel", "enamel-basics"]
+  },
+  {
+   "id": "gold-on-silver",
+   "discipline": "gold",
+   "title": "Gold details on silver",
+   "level": 3,
+   "time": "1–2 hours",
+   "summary": "Soldering gold bezels, claws or ornaments onto a silver piece. It puts gold where it counts, around a stone or as an accent, at a fraction of the cost of solid gold. The trick is that gold melts higher than silver, so the heat goes into the silver.",
+   "tools": ["Soldering kit", "Third hand or tweezers", "Files", "Bezel pusher"],
+   "materials": ["Gold bezel wire or details, often 18k or 22k", "Silver base", "Hard silver solder", "Flux"],
+   "steps": [
+    {"t": "Make the gold part", "d": "Make the gold bezel or detail and close any seams with gold solder first."},
+    {"t": "Fit it", "d": "File the base of the gold part to sit flat on the silver with no gaps."},
+    {"t": "Place the solder", "d": "Flux both and put hard silver solder pallions on the silver, touching the gold."},
+    {"t": "Heat the silver", "d": "Heat the silver base from beneath or around; the larger silver mass takes longer to come up to heat."},
+    {"t": "Watch the flow", "d": "Stop as soon as the solder runs along the joint."},
+    {"t": "Clean up", "d": "Pickle, then clean the joint, keeping files away from the gold where you can."}
+   ],
+   "specs": [["Gold", "Often 18k or 22k"], ["Joint solder", "Hard silver solder"], ["Heat", "Mainly into the silver"]],
+   "pitfalls": ["Heating the small gold part first overheats it while the silver is still cold.", "Gaps under the bezel fill with solder and show.", "Silver solder can stain the gold if overused."],
+   "tips": ["22k bezels are soft and easy to set over a stone.", "Silver and gold scraps must be kept apart for refining."],
+   "safety": ["Ventilate when soldering."],
+   "eras": ["modern"],
+   "related": ["bezel-setting", "high-karat-gold", "silver-soldering"]
+  },
+  {
+   "id": "vacuum-casting",
+   "discipline": "casting",
+   "title": "Vacuum-assisted casting",
+   "level": 3,
+   "time": "Half a day including burnout",
+   "summary": "Pouring metal into a hot flask while a vacuum pump draws air out through the porous investment, pulling the metal into fine detail. Vacuum casting is quiet, simple and common in small workshops.",
+   "tools": ["Vacuum casting table with pump", "Perforated flasks and rubber sealing collar", "Burnout kiln", "Melting furnace or torch and crucible", "Flask tongs"],
+   "materials": ["Wax tree on a sprue base", "Casting investment", "Casting grain", "Flux for the melt"],
+   "steps": [
+    {"t": "Prepare the flask", "d": "Wrap a perforated flask with tape, fit the wax tree and invest it, vacuuming the investment to remove bubbles."},
+    {"t": "Burn out", "d": "Burn out on the investment maker's schedule and hold at casting temperature."},
+    {"t": "Melt", "d": "Melt clean metal and bring it to pouring temperature."},
+    {"t": "Seat the flask", "d": "Remove the tape, place the hot flask on the vacuum table and switch on the vacuum."},
+    {"t": "Pour", "d": "Pour steadily into the button; keep the vacuum on for a short time after."},
+    {"t": "Cool and quench", "d": "Let the flask rest until the button loses its red glow, then quench to break out the investment."}
+   ],
+   "specs": [["Flask", "Perforated, sealed while investing"], ["Vacuum", "On before the pour"], ["Burnout", "Follow the investment schedule"]],
+   "pitfalls": ["Forgetting to remove the tape blocks the vacuum.", "A cold flask or cold metal gives incomplete castings.", "Metal poured too hot gives porosity and a rough surface."],
+   "tips": ["Check the vacuum gauge before the pour.", "Keep a log of flask and metal temperatures with each result."],
+   "safety": ["Wear a face shield, leather gloves and an apron; molten metal can spit.", "Clear the floor of trip hazards around the furnace."],
+   "eras": ["modern"],
+   "related": ["lost-wax-casting", "centrifugal-casting", "wax-trees"]
+  },
+  {
+   "id": "stone-in-place-casting",
+   "discipline": "casting",
+   "title": "Casting with stones in place",
+   "level": 4,
+   "time": "Half a day including burnout",
+   "summary": "Setting heat-tolerant stones into the wax before casting, so the metal flows around them and they come out already set. It saves setting time in production but only suits stones that survive the burnout and hot metal.",
+   "tools": ["Wax setting tools", "Burnout kiln with programmable schedule", "Casting machine", "Loupe"],
+   "materials": ["Wax models", "Heat-tolerant stones such as diamond, cubic zirconia, ruby or sapphire", "Investment made for stone-in-place casting"],
+   "steps": [
+    {"t": "Choose stones", "d": "Use only stones known to survive casting; most coloured stones, pearls and organics do not."},
+    {"t": "Set in wax", "d": "Set stones firmly in the wax with enough wax around the girdle to hold them."},
+    {"t": "Invest", "d": "Invest with an investment made for stone-in-place casting."},
+    {"t": "Burn out lower", "d": "Use a lower peak burnout temperature than usual, as the investment maker advises."},
+    {"t": "Cast", "d": "Cast as normal."},
+    {"t": "Cool slowly", "d": "Let the flask cool in air before breaking out; never quench, or the stones may crack."},
+    {"t": "Check every stone", "d": "Check each stone under the loupe for cracks, cloudiness or looseness, and tighten if needed."}
+   ],
+   "specs": [["Stones", "Diamond, CZ, ruby, sapphire"], ["Burnout", "Lower peak than normal"], ["Cooling", "Slow, no quench"]],
+   "pitfalls": ["Quenching cracks stones.", "Diamonds can burn or cloud if exposed to air at high heat.", "Shrinkage can leave stones loose."],
+   "tips": ["Test with a few stones before a production run.", "Lab-grown stones are often used to keep costs down."],
+   "safety": ["Normal casting protection: face shield, gloves, apron."],
+   "eras": ["modern"],
+   "related": ["lost-wax-casting", "wax-carving", "casting-defects"]
+  }
+ ]
+}
