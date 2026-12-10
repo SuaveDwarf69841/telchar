@@ -6,7 +6,7 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 
 ## What's inside
 
-- **Codex:** 104 techniques across 8 disciplines, each with specs, tools, materials, tickable bench steps, labelled diagrams, heat maps, common failures, master's notes and safety. Bench mode shows the steps one at a time in large type and keeps the screen awake.
+- **Codex:** 109 techniques across 8 disciplines, each with specs, tools, materials, tickable bench steps, labelled diagrams, heat maps, common failures, master's notes and safety. Bench mode shows the steps one at a time in large type and keeps the screen awake.
 - **Learning paths:** 12 guided curricula (first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop, fittings and findings, the repair bench, hollow and forged forms, rough stone to setting, the casting workshop, colour in the fire, your first collection) that track what you have mastered.
 - **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and the CAD era, with hallmarks, materials, iconic pieces and linked techniques.
 - **Search** across every technique and age.
