@@ -33,7 +33,8 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: true
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -no-snapshot
           script: |
             adb logcat -c || true
             ./gradlew --no-daemon connectedDebugAndroidTest || (adb logcat -d -v brief | grep -E "AndroidRuntime|FATAL|com.telchar|TestRunner|System.err" | tail -150; exit 1)
