@@ -1,0 +1,121 @@
+{
+ "techniques": [
+  {
+   "id": "centrifugal-casting",
+   "discipline": "casting",
+   "title": "Centrifugal and vacuum casting",
+   "level": 3,
+   "time": "Half a day with burnout",
+   "summary": "The two usual ways of forcing molten metal into an investment mould: spinning it in with a wound-up centrifugal arm, or pulling it in by drawing air out through the porous investment with a vacuum table. Both fill fine detail far better than gravity alone.",
+   "tools": ["Centrifugal casting machine or vacuum casting table", "Flask, rubber base and investment", "Kiln", "Crucible to suit the machine", "Torch or melting furnace", "Tongs"],
+   "materials": ["Sprued wax or wax tree", "Investment", "Metal with flux"],
+   "steps": [
+    {"t": "Burn out", "d": "Invest and burn out the flask on the investment maker's schedule."},
+    {"t": "Prepare the machine", "d": "For centrifugal, balance the arm with the flask's weight and wind it the set number of turns. For vacuum, check the table pulls a good vacuum with the flask in place."},
+    {"t": "Melt", "d": "Melt the metal until it is fully liquid and spinning freely under the flame."},
+    {"t": "Cast", "d": "Centrifugal: release the arm while keeping the flame on the crucible. Vacuum: pour in one stream into the flask while the vacuum runs."},
+    {"t": "Cool and quench", "d": "Let the button lose its red colour, then quench the flask in water to break out the investment."}
+   ],
+   "specs": [["Centrifugal", "Balanced arm, wound before melting"], ["Vacuum", "Pour while the pump runs"], ["Quench", "After the button loses its glow"]],
+   "pitfalls": ["An unbalanced centrifugal arm shakes and can throw metal.", "A cracked flask leaks vacuum and the casting doesn't fill.", "Quenching too early can crack the casting; too late makes devesting hard."],
+   "tips": ["Vacuum casting suits larger, flatter pieces; centrifugal is strong for small, fine detail.", "Note the flask temperature and metal temperature for every cast so you can repeat good results."],
+   "safety": ["Keep the centrifugal machine in an enclosure or behind a shield.", "Wear a face shield, leather apron, gloves and closed shoes."],
+   "eras": ["modern"],
+   "related": ["lost-wax-casting", "wax-trees", "steam-casting"]
+  },
+  {
+   "id": "wax-trees",
+   "discipline": "casting",
+   "title": "Spruing and building a wax tree",
+   "level": 2,
+   "time": "30–90 min",
+   "summary": "Attaching several waxes to a central wax trunk so they cast together in one flask. Good sprue placement and size decide whether every piece fills, and a well-planned tree saves metal and time.",
+   "tools": ["Wax pen or spatula with a heat source", "Rubber flask base", "Scales", "Flask"],
+   "materials": ["Waxes to cast", "Sprue wax wire of several thicknesses", "Wax for the trunk"],
+   "steps": [
+    {"t": "Plan the order", "d": "Put heavier pieces near the base of the tree and lighter ones higher up."},
+    {"t": "Sprue each piece", "d": "Attach a sprue to the thickest part of each wax, so metal flows from thick to thin."},
+    {"t": "Angle the sprues", "d": "Fix sprues to the trunk angled upward at about 45°, so metal flows down and outward."},
+    {"t": "Check clearances", "d": "Keep pieces at least 5–10 mm from each other, from the flask wall and from the top of the investment."},
+    {"t": "Weigh", "d": "Weigh the finished tree, subtract the base, and multiply by the metal's density ratio to know how much metal to melt, plus extra for the button."}
+   ],
+   "specs": [["Sprue angle", "About 45° upward"], ["Clearance", "5–10 mm all round"], ["Metal needed", "Wax weight × metal density ratio + button"]],
+   "pitfalls": ["A sprue on a thin part starves the thick part and leaves shrinkage porosity.", "Pieces too close to the flask wall break through the investment.", "Sprues too thin freeze before the piece fills."],
+   "tips": ["Rough wax-to-metal ratios: about 10–11 for sterling and 13–14 for 14k yellow, but check your wax's density.", "Smooth every joint on the tree; any notch is copied into the metal."],
+   "safety": ["Wax pens are hot; keep a stand for them and don't leave them on."],
+   "eras": ["modern"],
+   "related": ["lost-wax-casting", "centrifugal-casting", "rubber-moulding"]
+  },
+  {
+   "id": "claw-basket",
+   "discipline": "setting",
+   "title": "Making a claw basket by hand",
+   "level": 4,
+   "time": "2–4 hours",
+   "summary": "Building a claw setting from wire and a ring or two of gallery wire, instead of buying a ready-made head. A hand-made basket can be sized and shaped to any stone, and the gallery adds strength and decoration.",
+   "tools": ["Dividers", "Jeweller's saw and needle files", "Soldering kit with a third hand", "Setting burs", "Ring mandrel"],
+   "materials": ["Round wire for claws, 0.8–1.2 mm", "Wire for one or two gallery rings", "Hard and medium solder"],
+   "steps": [
+    {"t": "Make the gallery rings", "d": "Make a top gallery ring slightly smaller than the stone, and a lower ring smaller again so the basket tapers."},
+    {"t": "Mark the claws", "d": "Mark the claw positions evenly round both rings with dividers."},
+    {"t": "Solder the claws", "d": "Solder the claw wires to the outside of the rings with hard solder, keeping every claw straight and the rings level."},
+    {"t": "Shape the basket", "d": "Taper the basket evenly so it narrows towards the base and the stone sits centred."},
+    {"t": "Cut seats", "d": "Seat the stone, mark the girdle height on each claw and cut the seats with a bur."},
+    {"t": "Fit and set", "d": "Solder the basket to the shank, then set the stone and finish the claw tips."}
+   ],
+   "specs": [["Claws", "4 or 6 typically"], ["Gallery", "1 or 2 rings"], ["Claw wire", "0.8–1.2 mm"]],
+   "pitfalls": ["Uneven claw spacing tilts the stone.", "Rings not level make the stone sit crooked.", "Soldering the basket to the shank with hard solder reflows the claws; use medium."],
+   "tips": ["Bind the claws in place with iron binding wire while soldering.", "Add a decorative gallery wire between the rings for a vintage look."],
+   "safety": ["Remove iron binding wire before pickling; it contaminates the pickle and copper-plates the work."],
+   "eras": ["victorian", "edwardian", "modern"],
+   "related": ["prong-setting", "ring-head-assembly", "retipping-claws"]
+  },
+  {
+   "id": "irregular-bezel",
+   "discipline": "setting",
+   "title": "Bezels for irregular stones",
+   "level": 3,
+   "time": "1–3 hours",
+   "summary": "Setting free-form stones, slices and raw crystals by fitting a bezel exactly to an uneven outline. The bezel follows every curve and corner, so the fitting is slower than for a calibrated stone, but the result is a one-of-a-kind piece.",
+   "tools": ["Fine bezel wire (fine silver, 0.3–0.4 mm)", "Flat and fine chain-nose pliers", "Jeweller's saw", "Soldering kit", "Bezel pusher, rocker and burnisher"],
+   "materials": ["Free-form stone", "Fine silver bezel wire", "Backing sheet", "Hard solder"],
+   "steps": [
+    {"t": "Wrap the outline", "d": "Wrap bezel wire tightly round the stone, following every curve and pushing it into the corners."},
+    {"t": "Mark and cut", "d": "Mark where the ends meet, cut, and solder the joint on a straight section if there is one."},
+    {"t": "Check the fit", "d": "The stone should drop in snugly with no rocking. Stretch or reshape gently if it's tight."},
+    {"t": "Solder to the back", "d": "Solder the bezel to the backing sheet, then saw away the excess."},
+    {"t": "Trim the height", "d": "Trim the bezel height so it reaches just over the stone's edge; a tall uneven stone may need the height varied round the edge."},
+    {"t": "Push and burnish", "d": "Push the bezel at opposite points first, then work round every curve and into the corners, and burnish smooth."}
+   ],
+   "specs": [["Bezel", "Fine silver, 0.3–0.4 mm"], ["Fit", "Snug, no rocking"], ["Height", "Just over the stone's edge, following its shape"]],
+   "pitfalls": ["Gaps at inside curves become wrinkles when the bezel is pushed.", "Sharp points on the stone can chip; use a softer bezel there.", "A bezel too tall over a thin edge buckles."],
+   "tips": ["Saw small slits at sharp outside corners so the bezel folds cleanly.", "A thin bed of sawdust or tissue under brittle slices cushions them."],
+   "safety": ["Raw crystals have sharp edges; handle with care when wrapping."],
+   "eras": ["arts-crafts", "modernist", "modern"],
+   "related": ["bezel-setting", "cabochon-cutting", "faceted-bezel"]
+  },
+  {
+   "id": "protective-coatings",
+   "discipline": "finishing",
+   "title": "Waxes and lacquers for patinas",
+   "level": 1,
+   "time": "15–30 min",
+   "summary": "Sealing a coloured or oxidised surface so it lasts, using microcrystalline wax or a clear lacquer. A coating keeps patinas from rubbing off and slows tarnish on copper and brass.",
+   "tools": ["Soft cloths", "Soft brushes", "Hair dryer or warm plate", "Spray booth or ventilation for lacquer"],
+   "materials": ["Microcrystalline wax (such as Renaissance Wax)", "Clear jewellery lacquer"],
+   "steps": [
+    {"t": "Finish the patina", "d": "Get the colour you want and rinse and dry thoroughly; trapped moisture clouds the coating."},
+    {"t": "Warm the piece", "d": "Warm the piece slightly so wax flows into the texture."},
+    {"t": "Wax", "d": "Rub a thin coat of microcrystalline wax on with a cloth or brush, let it haze, then buff."},
+    {"t": "Or lacquer", "d": "For a harder seal, spray or dip in clear lacquer in light coats, letting each dry."},
+    {"t": "Cure", "d": "Let the coating cure fully before handling or packing."}
+   ],
+   "specs": [["Wax", "Microcrystalline, thin coats"], ["Lacquer", "Several light coats"], ["Use on", "Patinated silver, copper, brass"]],
+   "pitfalls": ["Heavy lacquer pools in recesses and looks plastic.", "Lacquer wears off rings and bracelets unevenly; wax is easier to renew.", "Wax over damp work traps moisture and spots."],
+   "tips": ["Wax is the better choice for pieces that will be handled; lacquer for display pieces.", "Re-wax every few months on pieces worn daily."],
+   "safety": ["Use lacquer with ventilation, away from flames."],
+   "eras": ["modern"],
+   "related": ["patina", "satin-finishes", "jewellery-cleaning"]
+  }
+ ]
+}
