@@ -85,7 +85,7 @@ const views = {
     const marked = [...P.marked].map(tech).filter(Boolean);
     return `<div class="hero"><div class="row"><div class="grow"><div class="eb" style="--accent:var(--ember)">The Smith's Codex</div><h1>TELCHAR</h1></div>
       <a class="icon" href="#search" aria-label="Search">${ICON.search}</a></div>
-      <p class="muted small" style="margin:0">Every technique of metal and stone, from the first hammered gold to modern CAD. Learn it, log it, design it.</p></div>
+      <p class="muted small" style="margin:0">Every technique of metal and stone, from the first hammered gold to modern CAD. Learn it, make it, log it.</p></div>
       <div class="plate" style="--accent:var(--ember)"><div class="row">${ring(m / n)}<div><div class="eb" style="--accent:var(--ember)">Mastery</div>
       <h3 style="font-size:19px">${m} / ${C.techniques.length} techniques</h3><div class="lab">${P.marked.size} marked · ${C.eras.length} ages · ${C.tables.length} tables</div></div></div></div>
       ${(C.paths || []).length ? `<div class="sec"><div class="eb">Guided curriculum</div><h2>Learning paths</h2></div>` + C.paths.map(p => {
@@ -187,9 +187,6 @@ const views = {
   search() {
     return header('Search the Codex', 'Techniques · ages · tables', '#5FE3D6', true) +
       `<input class="field" id="q" type="search" placeholder="e.g. bezel, granulation, 18k solder" autocomplete="off" value="${esc(lastQ)}"><div id="results"></div>`;
-  },
-  forge() {
-    return (window.TelcharForge ? window.TelcharForge(C) : header('The Forge', 'Jewellery CAD', '#FF9A3D', false) + '<p class="empty">The parametric ring and pendant designer arrives in a later development cycle.</p>');
   }
 };
 
@@ -253,7 +250,6 @@ function route(keepScroll) {
   S.scrollTop = keepScroll ? top : 0;
   document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
   if (h === 'search') { const q = document.getElementById('q'); q.focus(); q.addEventListener('input', () => runSearch(q.value)); runSearch(q.value); }
-  if (h === 'forge' && window.TelcharForgeMount) window.TelcharForgeMount(S);
   if (m && m[1] === 'c') runCalc();
 }
 window.addEventListener('hashchange', () => { hist.push(location.hash); route(false); });

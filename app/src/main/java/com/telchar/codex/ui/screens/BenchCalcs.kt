@@ -24,9 +24,9 @@ import com.telchar.codex.ui.components.Bullet
 import com.telchar.codex.ui.components.Eyebrow
 import com.telchar.codex.ui.components.Plate
 import com.telchar.codex.ui.components.SmallPlate
-import com.telchar.codex.ui.forge.GEMS
-import com.telchar.codex.ui.forge.METALS
-import com.telchar.codex.ui.forge.Studio
+import com.telchar.codex.data.GEMS
+import com.telchar.codex.data.METALS
+import com.telchar.codex.data.Stones
 import com.telchar.codex.ui.theme.Forge
 import kotlin.math.roundToInt
 
@@ -166,12 +166,12 @@ internal fun StoneCarats() {
     var gem by rememberSaveable { mutableIntStateOf(0) }
     var size by rememberSaveable { mutableStateOf("6.5") }
     var ct by rememberSaveable { mutableStateOf("") }
-    Pick("Cut", Studio.CUTS, cut) { cut = it }
+    Pick("Cut", Stones.CUTS, cut) { cut = it }
     Pick("Gem", GEMS.indices.map { it.toString() }, gem.toString(), GEMS.map { it.name }) { gem = it.toInt() }
     Field("Length mm (diameter for rounds)", size) { size = it }
-    num(size)?.takeIf { it > 0 }?.let { Result("Weighs about", "${f2(Studio.carats(cut, it, gem))} ct") }
+    num(size)?.takeIf { it > 0 }?.let { Result("Weighs about", "${f2(Stones.carats(cut, it, gem))} ct") }
     Field("…or carats wanted", ct) { ct = it }
-    num(ct)?.takeIf { it > 0 }?.let { Result("Length for ${ct.trim()} ct", "${f2(Studio.sizeForCarats(cut, it, gem))} mm") }
+    num(ct)?.takeIf { it > 0 }?.let { Result("Length for ${ct.trim()} ct", "${f2(Stones.sizeForCarats(cut, it, gem))} mm") }
     Notes(
         "Estimates assume standard proportions: deep or shallow stones of the same size weigh more or less.",
         "Coloured stones are heavier or lighter than diamond by their specific gravity: a 1 ct sapphire is smaller than a 1 ct diamond.",

@@ -91,7 +91,7 @@ fun HallScreen(nav: Nav) {
                     }
                     Spacer(Modifier.height(10.dp))
                     Text(
-                        "Every technique of metal and stone, from the first hammered gold to modern CAD. Learn it, log it, design it.",
+                        "Every technique of metal and stone, from the first hammered gold to modern CAD. Learn it, make it, log it.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = Forge.Muted,
                     )

@@ -3,7 +3,6 @@ package com.telchar.codex.ui
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.AutoStories
-import androidx.compose.material.icons.outlined.Architecture
 import androidx.compose.material.icons.outlined.Hexagon
 import androidx.compose.material.icons.outlined.HistoryEdu
 import androidx.compose.material.icons.outlined.TableChart
@@ -30,7 +29,6 @@ import androidx.navigation.compose.rememberNavController
 import com.telchar.codex.data.Codex
 import com.telchar.codex.data.CodexRepository
 import com.telchar.codex.data.ProgressStore
-import com.telchar.codex.ui.forge.ForgeScreen
 import com.telchar.codex.ui.screens.AgesScreen
 import com.telchar.codex.ui.screens.JournalScreen
 import com.telchar.codex.ui.screens.QuizScreen
@@ -57,7 +55,6 @@ private val tabs = listOf(
     Tab("hall", "Hall", Icons.Outlined.Hexagon),
     Tab("codex", "Codex", Icons.Outlined.AutoStories),
     Tab("ages", "Ages", Icons.Outlined.HistoryEdu),
-    Tab("forge", "Forge", Icons.Outlined.Architecture),
     Tab("tables", "Tables", Icons.Outlined.TableChart),
 )
 
@@ -120,7 +117,6 @@ fun TelcharApp() {
                 composable("hall") { HallScreen(nav) }
                 composable("codex") { CodexScreen(nav) }
                 composable("ages") { AgesScreen(nav) }
-                composable("forge") { ForgeScreen() }
                 composable("tables") { TablesScreen(nav) }
                 composable("search") { SearchScreen(nav) }
                 composable("discipline/{id}") { DisciplineScreen(nav, it.arguments?.getString("id").orEmpty()) }

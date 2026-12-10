@@ -111,19 +111,6 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     Text(t.summary, style = MaterialTheme.typography.bodyLarge, color = Forge.Text)
                 }
             }
-            com.telchar.codex.ui.forge.studioLessonFor(t.id)?.let { li ->
-                item {
-                    val ctx = androidx.compose.ui.platform.LocalContext.current
-                    Plate(Modifier.padding(horizontal = 16.dp, vertical = 12.dp), accent = Forge.Ember, onClick = {
-                        com.telchar.codex.ui.forge.openStudioLesson(ctx, li); nav.tab("forge")
-                    }) {
-                        Eyebrow("Practise it in CAD", color = Forge.Ember)
-                        Spacer(Modifier.height(4.dp))
-                        Text("Forge Studio lesson: ${com.telchar.codex.ui.forge.StudioLessons.ALL[li].title} ›", style = MaterialTheme.typography.titleSmall, color = Forge.Text)
-                        Text("Model it step by step, with each step explained at the bench.", style = MaterialTheme.typography.bodySmall, color = Forge.Muted)
-                    }
-                }
-            }
             val stepFigs = t.steps.map { it.figure }.toSet()
             val freeFigs = t.figures.filterIndexed { i, _ -> i !in stepFigs }
             if (freeFigs.isNotEmpty()) {

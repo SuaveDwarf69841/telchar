@@ -26,7 +26,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: Validate codex content
         run: python3 tools/validate_codex.py --strict
-      - name: Geometry unit tests
+      - name: Unit tests
         run: ./gradlew --no-daemon testReleaseUnitTest
       - name: Release signing key
         env:

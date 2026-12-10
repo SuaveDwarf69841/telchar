@@ -48,7 +48,7 @@ import com.telchar.codex.ui.components.Plate
 import com.telchar.codex.ui.components.ScreenBox
 import com.telchar.codex.ui.components.SectionTitle
 import com.telchar.codex.ui.components.SmallPlate
-import com.telchar.codex.ui.forge.METALS
+import com.telchar.codex.data.METALS
 import com.telchar.codex.ui.theme.Forge
 import com.telchar.codex.ui.theme.Mono
 import java.time.LocalDate
