@@ -1,7 +1,7 @@
 /*
 VOICE: a precise, quiet instrument panel in a dwarven workshop; expert, never cute.
 IDEA: the app behaves like a smith's engraved steel codex lit by a holographic display.
-PICTURE: the running app itself in a phone frame; hex glyphs, blueprint grid, mastery ring, CAD canvas.
+PICTURE: the running app itself in a phone frame; hex glyphs, blueprint grid, mastery ring.
 COLOUR and TYPE: forge-black ground, mithril teal lead, ember for heat and warnings, gold for history; Chakra Petch titles, Plex Sans body, Plex Mono numbers.
 LAYOUT: brand column left on wide screens, the phone centred; under 900px the app fills the screen.
 */
@@ -124,8 +124,6 @@ ul.pts li::before{content:attr(data-m);position:absolute;left:0;color:var(--c)}
 .field:focus{border-color:var(--mith);outline:none}
 
 /* forge */
-.cad{margin:6px 16px;background:#060a0e;border:1px solid var(--line);position:relative}
-.cad svg{display:block;width:100%;height:auto}
 .ctl{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:6px 16px}
 .ctl label{display:grid;gap:4px;font:12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
 .ctl label span{display:flex;justify-content:space-between}

@@ -459,6 +459,17 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "ingot-making"
+   ],
+   "practice": [
+    "Calculate and alloy 5 g of 14k gold, then check the weight before and after melting.",
+    "Roll your alloy into a strip and make a band."
+   ],
+   "checks": [
+    "Your calculation is right: fine gold weight divided by total weight matches the karat.",
+    "The metal works without cracking."
    ]
   },
   {
@@ -580,6 +591,18 @@
     "karat-alloying",
     "silver-soldering",
     "coloured-gold"
+   ],
+   "prereqs": [
+    "silver-soldering",
+    "karat-alloying"
+   ],
+   "practice": [
+    "Solder a 9k or 14k gold ring closed with matching solder.",
+    "Solder a sequence of joints with hard, medium and easy gold solder."
+   ],
+   "checks": [
+    "The joint is invisible and the colour matches.",
+    "The joint is full and doesn't show a pit."
    ]
   },
   {
@@ -787,6 +810,17 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "karat-alloying"
+   ],
+   "practice": [
+    "Alloy three 1 g samples of 18k yellow, rose and green gold and compare colours.",
+    "Make a piece combining two gold colours."
+   ],
+   "checks": [
+    "Colours are even and match your reference samples.",
+    "Each alloy works without cracking."
    ]
   },
   {
@@ -897,6 +931,15 @@
    "related": [
     "prong-setting",
     "gold-soldering"
+   ],
+   "prereqs": [
+    "gold-soldering"
+   ],
+   "practice": [
+    "Weld or solder a platinum band closed."
+   ],
+   "checks": [
+    "The joint is invisible and the band is round."
    ]
   },
   {
@@ -919,21 +962,29 @@
    ],
    "steps": [
     {
+     "t": "Finish the shape first",
+     "d": "Do all forming, soldering and sanding before you start. The gold-rich surface layer is very thin, so any filing afterwards removes it."
+    },
+    {
      "t": "Heat to oxidise",
-     "d": "Heat the finished piece to a dull red, until the surface darkens with copper oxide.",
+     "d": "Heat the piece evenly with a soft flame to a dull red, in dim light, until the surface darkens with copper oxide. Don't go hotter; the aim is to oxidise the copper in the surface, not to melt anything.",
      "f": 0
     },
     {
-     "t": "Pickle",
-     "d": "Quench and pickle until the oxide is gone. The surface becomes slightly paler and matte."
+     "t": "Quench and pickle",
+     "d": "Let it lose its glow, quench in water, then pickle until the dark oxide has dissolved. The surface turns slightly paler and matt, because the copper has been removed from the outer layer."
     },
     {
      "t": "Repeat 6–15 times",
-     "d": "Each cycle removes more copper and leaves a thicker gold-rich layer. The surface will look progressively more golden."
+     "d": "Repeat heating and pickling. Each cycle removes more copper and leaves a slightly thicker layer rich in gold. With each cycle the surface looks more golden and less red."
     },
     {
-     "t": "Brass brush and burnish",
-     "d": "Brass brush with soapy water, then burnish. The enriched surface is porous; burnishing compacts it to a rich, warm gold."
+     "t": "Brush and burnish",
+     "d": "Brush with a brass brush and soapy water, then burnish with a polished steel or agate burnisher. The enriched surface is spongy and fragile; burnishing compacts it to a rich, warm gold."
+    },
+    {
+     "t": "Finish gently",
+     "d": "Don't use abrasive polishes or sandpaper afterwards. A soft cloth or a light tumble keeps the colour."
     }
    ],
    "specs": [
@@ -1055,6 +1106,18 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "pickling"
+   ],
+   "practice": [
+    "Deplete a low-karat gold scrap through ten heat and pickle cycles and see the colour change.",
+    "Compare a depleted piece with an untreated one under the loupe."
+   ],
+   "checks": [
+    "The surface colour is an even rich gold.",
+    "Burnishing gives a bright, high-karat colour."
    ]
   },
   {
@@ -1214,6 +1277,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "pickling"
+   ],
+   "practice": [
+    "Bond small gold foil shapes onto a fine silver square.",
+    "Depletion-gild a sterling piece several times first, then bond foil onto it."
+   ],
+   "checks": [
+    "The gold foil is fully bonded with no lifting edges.",
+    "The gold surface is smooth with no bubbles.",
+    "Burnishing the edges doesn't lift the foil."
    ]
   }
  ]

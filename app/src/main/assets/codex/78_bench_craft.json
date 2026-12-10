@@ -1,0 +1,462 @@
+{
+ "techniques": [
+  {
+   "id": "byzantine-chain",
+   "discipline": "finishing",
+   "title": "Byzantine chainmaille",
+   "level": 2,
+   "time": "1–3 hours",
+   "summary": "Weaving jump rings into the dense, rope-like Byzantine chain with no solder at all. The pattern is a repeat of pairs folded back on themselves, and the ring proportions decide whether it locks up neatly or flops.",
+   "tools": [
+    "Two pairs of flat or chain-nose pliers",
+    "Mandrel and coiling tool, or bought rings",
+    "Jeweller's saw or ring cutter",
+    "Twist tie or a scrap of wire to hold the start"
+   ],
+   "materials": [
+    "Jump rings with an aspect ratio near 3.5, such as 1 mm wire on 3.5 mm inside diameter"
+   ],
+   "steps": [
+    {
+     "t": "Open and close rings",
+     "d": "Close half the rings and open the rest. Open and close by twisting the ends sideways, never by pulling them apart."
+    },
+    {
+     "t": "Start the chain",
+     "d": "Put two closed rings on a scrap wire, then add two pairs of rings through them in a simple 2-2-2 chain."
+    },
+    {
+     "t": "Fold the pair back",
+     "d": "Flip the last pair of rings back on either side so they fall against the chain, then spread the pair beneath them."
+    },
+    {
+     "t": "Lock the unit",
+     "d": "Thread a ring through the space between the spread rings, catching the folded pair, and close it. Add its partner beside it."
+    },
+    {
+     "t": "Repeat",
+     "d": "Add two pairs, fold, spread and lock again. Each repeat forms one Byzantine unit."
+    },
+    {
+     "t": "Finish",
+     "d": "Attach a clasp to the end rings, checking every ring is closed tightly with no gap."
+    }
+   ],
+   "specs": [
+    [
+     "Aspect ratio",
+     "≈ 3.3–3.6 (inside diameter ÷ wire)"
+    ],
+    [
+     "Example",
+     "1.0 mm wire, 3.5 mm ID"
+    ],
+    [
+     "Rings per 2.5 cm",
+     "About 28–30 at that size"
+    ]
+   ],
+   "pitfalls": [
+    "Rings that are too large make a floppy chain where the pattern won't hold.",
+    "Rings that are too small won't fold and lock at all.",
+    "Pulling rings open distorts them and leaves gaps."
+   ],
+   "tips": [
+    "Saw-cut rings close with almost invisible seams; pinch-cut rings leave a visible flat.",
+    "Work-harden the rings slightly so the chain keeps its shape."
+   ],
+   "safety": [
+    "Wear eye protection when sawing rings off a coil."
+   ],
+   "eras": [
+    "byzantine",
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "loop-in-loop",
+    "clasps-findings",
+    "cold-connections"
+   ],
+   "prereqs": [
+    "jump-rings"
+   ],
+   "practice": [
+    "Make 10 cm of Byzantine chain in copper with rings at the right aspect ratio.",
+    "Make a bracelet in silver with a clasp."
+   ],
+   "checks": [
+    "Each unit of the pattern looks the same, and the chain doesn't twist when you hold it up.",
+    "All rings are closed tightly with no gaps.",
+    "The chain is flexible and lies flat."
+   ]
+  },
+  {
+   "id": "satin-finishes",
+   "discipline": "finishing",
+   "title": "Satin, brushed and matte finishes",
+   "level": 1,
+   "time": "15–45 min",
+   "summary": "Giving metal a soft, even finish instead of a mirror polish: brushed lines, satin, bead-blast or frosted. Matte finishes hide small scratches, contrast beautifully with polished edges and suit modern work.",
+   "tools": [
+    "Scotch-Brite or abrasive pads",
+    "Brass or steel wire brush (rotary or hand)",
+    "Glass bristle brush",
+    "Bead blaster, optional",
+    "Polishing motor or flex shaft"
+   ],
+   "materials": [
+    "A finished, scratch-free piece",
+    "Soapy water as a lubricant for brushes"
+   ],
+   "steps": [
+    {
+     "t": "Finish the form first",
+     "d": "File and sand out all deep marks first; a satin finish hides fine scratches but not dents or file marks."
+    },
+    {
+     "t": "Choose the finish",
+     "d": "Abrasive pads give a fine satin, a brass brush with soapy water a soft glow, a steel brush or coarse pad a brushed line, bead-blasting an even matte."
+    },
+    {
+     "t": "Work in one direction",
+     "d": "For a brushed finish, pass the pad or brush the same way every time, along the length of the piece."
+    },
+    {
+     "t": "Mask polished areas",
+     "d": "If you want polished edges against satin faces, polish everything first, then tape over the parts to keep shiny."
+    },
+    {
+     "t": "Clean",
+     "d": "Wash in warm soapy water to remove abrasive and residue."
+    }
+   ],
+   "specs": [
+    [
+     "Brass brush",
+     "Use with soapy water"
+    ],
+    [
+     "Brushed lines",
+     "One direction only"
+    ],
+    [
+     "Order",
+     "Polish first, then mask and satin"
+    ]
+   ],
+   "pitfalls": [
+    "Changing direction mid-finish leaves crossed, untidy lines.",
+    "A steel brush on soft gold can leave grey marks; use brass.",
+    "Hands and wear polish high spots on satin over time."
+   ],
+   "tips": [
+    "A satin finish is easy to restore: give the customer a fine abrasive pad and tell them which way to rub.",
+    "Contrast sells: a polished bevel on a satin band catches the eye."
+   ],
+   "safety": [
+    "Wire brush bristles fly off at speed; wear eye protection.",
+    "Bead blasting needs a closed cabinet and dust extraction."
+   ],
+   "eras": [
+    "modernist",
+    "modern"
+   ],
+   "related": [
+    "filing-finishing",
+    "patina",
+    "stamping-texturing"
+   ],
+   "prereqs": [
+    "filing-finishing"
+   ],
+   "practice": [
+    "Make four sample squares with different satin finishes: sandpaper, scratch pad, glass brush and bristle brush.",
+    "Mask part of a polished piece and satin the rest, for a two-tone finish."
+   ],
+   "checks": [
+    "The lines all run in one direction and are evenly spaced.",
+    "The boundary between polished and satin areas is crisp.",
+    "There are no stray deep scratches."
+   ]
+  },
+  {
+   "id": "ring-head-assembly",
+   "discipline": "setting",
+   "title": "Soldering a setting head to a shank",
+   "level": 3,
+   "time": "1–2 hours",
+   "summary": "Joining a ready-made or hand-made claw head to a ring shank so it sits upright, centred and solid. Most solitaire rings are built this way, and the fit before soldering decides how strong the ring is.",
+   "tools": [
+    "Ring mandrel",
+    "Half-round file and burs to shape the seat",
+    "Third hand or soldering tweezers",
+    "Torch",
+    "Ring clamp"
+   ],
+   "materials": [
+    "Ring shank",
+    "Claw head or bezel",
+    "Hard and medium solder of matching karat"
+   ],
+   "steps": [
+    {
+     "t": "Shape the shank",
+     "d": "File a seat in the top of the shank that matches the curve and base of the head, so they touch all round."
+    },
+    {
+     "t": "Fit the head",
+     "d": "Hold the head in the seat and check from the front and side that it is upright and centred. Adjust the seat until it is."
+    },
+    {
+     "t": "Hold it steady",
+     "d": "Clamp the head in a third hand, or bind it in place, so it can't move when the solder flows."
+    },
+    {
+     "t": "Solder",
+     "d": "Flux, place hard solder at the joint, and heat the heavier shank first, letting heat travel into the lighter head."
+    },
+    {
+     "t": "Check and reinforce",
+     "d": "Pickle, check it is straight, and add a second, medium solder joint or a support wire if the head is tall."
+    },
+    {
+     "t": "Clean up",
+     "d": "File and finish the join so the head flows into the shank."
+    }
+   ],
+   "specs": [
+    [
+     "Joint",
+     "Full contact, no gaps"
+    ],
+    [
+     "Solder",
+     "Hard first, medium for touch-ups"
+    ],
+    [
+     "Heating",
+     "Shank first, then head"
+    ]
+   ],
+   "pitfalls": [
+    "Heating the thin claws first melts them before the joint is hot.",
+    "A head that is tilted even slightly looks crooked once a stone is in.",
+    "A gap filled with solder makes a weak joint that cracks later."
+   ],
+   "tips": [
+    "Solder the head before setting the stone, and set last.",
+    "Mark the centre of the shank with a scribe line to line the head up."
+   ],
+   "safety": [
+    "Pickle-wet rings spit when heated: dry them before soldering again."
+   ],
+   "eras": [
+    "victorian",
+    "edwardian",
+    "modern"
+   ],
+   "related": [
+    "prong-setting",
+    "ring-shank",
+    "gold-soldering"
+   ],
+   "prereqs": [
+    "prong-setting",
+    "ring-shank"
+   ],
+   "practice": [
+    "Solder a ready-made head onto a band and set a stone in it."
+   ],
+   "checks": [
+    "The head is upright and centred on the band.",
+    "The joint is strong and invisible."
+   ]
+  },
+  {
+   "id": "rubber-moulding",
+   "discipline": "casting",
+   "title": "Rubber moulds and wax injection",
+   "level": 3,
+   "time": "Half a day",
+   "summary": "Making a rubber mould of a finished master so you can inject identical waxes and cast the same piece again and again. It is how production jewellery is repeated without carving every wax by hand.",
+   "tools": [
+    "Mould frame",
+    "Vulcaniser (for vulcanised rubber), or room-temperature silicone",
+    "Scalpel with fresh blades",
+    "Wax injector",
+    "Talc or mould release"
+   ],
+   "materials": [
+    "A metal master with a sprue",
+    "Mould rubber sheets or two-part silicone",
+    "Injection wax"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the master",
+     "d": "Polish the master fully; every mark is copied into each wax. Solder a sprue on where the wax will be injected."
+    },
+    {
+     "t": "Pack the frame",
+     "d": "Pack rubber sheets into the frame around the master, with the sprue touching the frame's injection hole."
+    },
+    {
+     "t": "Vulcanise",
+     "d": "Press and heat the frame in the vulcaniser for the time the rubber maker gives for its thickness."
+    },
+    {
+     "t": "Cut the mould",
+     "d": "Cut the rubber open with a scalpel along a zig-zag line so the halves lock back together in register, and lift the master out."
+    },
+    {
+     "t": "Inject waxes",
+     "d": "Dust the mould with talc, clamp it between plates, and inject wax at the injector's temperature and pressure."
+    },
+    {
+     "t": "Remove the wax",
+     "d": "Let the wax cool, open the mould and lift the wax out carefully, ready to tree up and cast."
+    }
+   ],
+   "specs": [
+    [
+     "Master",
+     "Fully finished, with sprue"
+    ],
+    [
+     "Shrinkage",
+     "Plan on a few percent from master to casting"
+    ],
+    [
+     "Cut",
+     "Zig-zag edges to register the halves"
+    ]
+   ],
+   "pitfalls": [
+    "A master with flaws makes every copy flawed.",
+    "Cutting straight through without registration keys lets the halves shift.",
+    "Wax that is too hot flashes out of the seams; too cold and it won't fill."
+   ],
+   "tips": [
+    "Cold-curing silicone works for masters that can't take vulcanising heat, like wax or resin.",
+    "Make the master a little oversize to allow for shrinkage at each step."
+   ],
+   "safety": [
+    "Vulcanisers are hot and under pressure: let them cool before opening.",
+    "Wear heat-resistant gloves when injecting wax."
+   ],
+   "eras": [
+    "retro",
+    "modern"
+   ],
+   "related": [
+    "lost-wax-casting",
+    "wax-carving"
+   ],
+   "prereqs": [
+    "lost-wax-casting"
+   ],
+   "practice": [
+    "Mould a simple silver master and inject three waxes."
+   ],
+   "checks": [
+    "Waxes come out complete and without bubbles.",
+    "The mould parting line is clean."
+   ]
+  },
+  {
+   "id": "niello",
+   "discipline": "enamel",
+   "title": "Niello",
+   "level": 4,
+   "time": "Half a day",
+   "summary": "Filling engraved lines with a black alloy of sulphur, copper, silver and lead, fused in with gentle heat and then scraped back so the design shows as black lines in bright silver. Used since Roman times, it was a favourite of Anglo-Saxon and Russian silversmiths.",
+   "tools": [
+    "Gravers or chasing tools for the design",
+    "Crucible for making niello",
+    "Mortar and pestle",
+    "Soft torch flame or kiln",
+    "Scrapers, files and stones for levelling"
+   ],
+   "materials": [
+    "Silver or gold base",
+    "Niello alloy (made or bought)",
+    "Ammonium chloride flux"
+   ],
+   "steps": [
+    {
+     "t": "Cut the design",
+     "d": "Engrave or chase the design into the metal, with lines deep enough to hold the niello."
+    },
+    {
+     "t": "Prepare the niello",
+     "d": "Crush the niello alloy to a powder and mix it with a little flux and water to a paste."
+    },
+    {
+     "t": "Fill the lines",
+     "d": "Pack the paste into the lines, slightly overfilling."
+    },
+    {
+     "t": "Fuse gently",
+     "d": "Heat gently until the niello melts and flows into the lines. Overheating burns it and leaves it porous."
+    },
+    {
+     "t": "Level",
+     "d": "Once cool, scrape, file and stone the surface until the niello lines are flush and crisp."
+    },
+    {
+     "t": "Polish",
+     "d": "Polish carefully; niello is softer than silver and can drag."
+    }
+   ],
+   "specs": [
+    [
+     "Ingredients",
+     "Sulphides of silver, copper and lead"
+    ],
+    [
+     "Fusing",
+     "Low heat, just until it flows"
+    ],
+    [
+     "Base",
+     "Silver or gold"
+    ]
+   ],
+   "pitfalls": [
+    "Overheating burns out the sulphur and leaves holes.",
+    "Lines that are too shallow lose the niello when the surface is levelled.",
+    "Making niello yourself releases sulphur and lead fumes."
+   ],
+   "tips": [
+    "Buy ready-made niello rather than making it, to avoid handling lead and sulphur.",
+    "A darkened silver patina can imitate niello lines with none of the risk."
+   ],
+   "safety": [
+    "Niello contains lead: work with strong ventilation, wear gloves and a mask, and never eat at the bench.",
+    "Melting sulphur gives off toxic fumes; use a fume hood."
+   ],
+   "eras": [
+    "roman",
+    "byzantine",
+    "medieval"
+   ],
+   "related": [
+    "hand-engraving",
+    "champleve",
+    "patina"
+   ],
+   "prereqs": [
+    "champleve",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Engrave a recess and fill it with niello."
+   ],
+   "checks": [
+    "The niello fills the recess without pinholes.",
+    "The finished surface is smooth and black."
+   ]
+  }
+ ]
+}

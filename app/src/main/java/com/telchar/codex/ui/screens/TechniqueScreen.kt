@@ -20,6 +20,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Verified
 import androidx.compose.material.icons.outlined.BookmarkBorder
+import androidx.compose.material.icons.outlined.Share
 import androidx.compose.material.icons.outlined.Verified
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -27,6 +28,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -62,11 +65,23 @@ fun TechniqueScreen(nav: Nav, id: String) {
     val marked by progress.marked
     val checks by progress.stepChecks
     val doneSteps = t.steps.indices.count { "${t.id}#$it" in checks }
+    val journal = com.telchar.codex.ui.LocalJournal.current
+    androidx.compose.runtime.LaunchedEffect(t.id) { journal.viewed(t.id) }
 
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
             item {
                 Header(t.title, d?.name ?: "Technique", accent = color, onBack = { nav.back() }) {
+                    val shareCtx = androidx.compose.ui.platform.LocalContext.current
+                    IconButton(onClick = {
+                        val text = buildString {
+                            appendLine(t.title); appendLine(t.summary); appendLine()
+                            if (t.specs.isNotEmpty()) { t.specs.forEach { appendLine("${it.key}: ${it.value}") }; appendLine() }
+                            t.steps.forEachIndexed { i, st -> appendLine("${i + 1}. ${st.title}: ${st.detail}") }
+                            appendLine(); append("From Telchar, the Smith's Codex")
+                        }
+                        shareCtx.startActivity(android.content.Intent.createChooser(android.content.Intent(android.content.Intent.ACTION_SEND).setType("text/plain").putExtra(android.content.Intent.EXTRA_SUBJECT, t.title).putExtra(android.content.Intent.EXTRA_TEXT, text), "Share ${t.title}"))
+                    }) { Icon(androidx.compose.material.icons.Icons.Outlined.Share, "Share", tint = Forge.Muted) }
                     IconButton(onClick = { progress.toggleMarked(t.id) }) {
                         Icon(
                             if (t.id in marked) Icons.Filled.Bookmark else Icons.Outlined.BookmarkBorder,
@@ -138,6 +153,13 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                 }
             }
+            val before = t.prereqs.mapNotNull { codex.technique(it) }
+            if (before.isNotEmpty()) {
+                item { Section("Learn these first", color) }
+                before.forEach { r ->
+                    item(key = "pre-${r.id}") { TechniqueRow(r, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
+                }
+            }
             if (t.tools.isNotEmpty()) {
                 item {
                     Section("Tools", color)
@@ -157,6 +179,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Eyebrow("Bench procedure", color = color, modifier = Modifier.weight(1f))
+                        Text("Bench mode ›", style = MaterialTheme.typography.labelLarge, color = color, modifier = Modifier.clickable { nav.bench(t.id) }.padding(end = 14.dp))
                         Text(
                             "$doneSteps/${t.steps.size}" + if (doneSteps > 0) "  ↺" else "",
                             style = MaterialTheme.typography.labelMedium,
@@ -208,6 +231,8 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                 }
             }
+            if (t.practice.isNotEmpty()) item { Callout("Practice exercises", t.practice, Forge.Mithril, "▸") }
+            if (t.checks.isNotEmpty()) item { Callout("Check your work", t.checks, Forge.Silver, "✓") }
             if (t.pitfalls.isNotEmpty()) item { Callout("Common failures", t.pitfalls, Forge.Ember, "✕") }
             if (t.tips.isNotEmpty()) item { Callout("Master's notes", t.tips, Forge.Gold, "✦") }
             if (t.safety.isNotEmpty()) item { Callout("Safety", t.safety, Forge.Rose, "!") }
@@ -225,6 +250,43 @@ fun TechniqueScreen(nav: Nav, id: String) {
                 item { Section("Related techniques", color) }
                 related.forEach { r ->
                     item(key = "rel-${r.id}") { TechniqueRow(r, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
+                }
+            }
+            // techniques that point here, so you can find what builds on this one
+            val builds = codex.techniques.filter { o -> t.id in o.related && o.id !in t.related && o.id != t.id }
+            if (builds.isNotEmpty()) {
+                item { Section("Builds on this", color) }
+                builds.forEach { r ->
+                    item(key = "back-${r.id}") { TechniqueRow(r, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
+                }
+            }
+            val paths = codex.paths.filter { t.id in it.steps }
+            if (paths.isNotEmpty()) {
+                item {
+                    Section("On these learning paths", color)
+                    Box(Modifier.padding(horizontal = 16.dp)) {
+                        TagRow(paths.map { it.name }, Forge.Mithril) { name -> paths.firstOrNull { it.name == name }?.let { nav.path(it.id) } }
+                    }
+                }
+            }
+            val siblings = codex.techniquesFor(t.discipline)
+            val at = siblings.indexOfFirst { it.id == t.id }
+            if (at >= 0 && siblings.size > 1) {
+                item(key = "prevnext") {
+                    Row(Modifier.padding(start = 16.dp, end = 16.dp, top = 24.dp), horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(10.dp)) {
+                        siblings.getOrNull(at - 1)?.let { p ->
+                            Plate(Modifier.weight(1f), accent = Forge.Silver, onClick = { nav.technique(p.id) }) {
+                                Text("‹ Previous", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                                Text(p.title, style = MaterialTheme.typography.titleSmall, color = Forge.Text, maxLines = 2)
+                            }
+                        } ?: Spacer(Modifier.weight(1f))
+                        siblings.getOrNull(at + 1)?.let { n ->
+                            Plate(Modifier.weight(1f), accent = color, onClick = { nav.technique(n.id) }) {
+                                Text("Next ›", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                                Text(n.title, style = MaterialTheme.typography.titleSmall, color = Forge.Text, maxLines = 2)
+                            }
+                        } ?: Spacer(Modifier.weight(1f))
+                    }
                 }
             }
         }
@@ -246,3 +308,5 @@ private fun Callout(title: String, items: List<String>, color: Color, mark: Stri
         }
     }
 }
+
+/** The smith's own notes on a technique, saved as they type, and a shortcut to log a piece made with it. */

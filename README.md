@@ -2,24 +2,20 @@
 
 An Android learning codex for jewellery and trinket craft, named for the legendary dwarven smith of Nogrod.
 
-Telchar covers silversmithing, goldsmithing, stone setting, filigree and granulation, enamelling, chasing and engraving, casting, finishing and chain making, with step-by-step bench procedures, temperatures, alloys, solder grades, tool lists, common failures and safety notes. It also traces the history of jewellery styles through the ages and includes **The Forge**, a small jewellery CAD designer.
+Telchar covers silversmithing, goldsmithing, stone setting, filigree and granulation, enamelling, chasing and engraving, casting, finishing and chain making, with step-by-step bench procedures, temperatures, alloys, solder grades, tool lists, common failures and safety notes. It also traces the history of jewellery styles through the ages.
 
 ## What's inside
 
-- **Codex:** 38 techniques across 8 disciplines, each with specs, tools, materials, tickable bench steps, labelled diagrams, heat maps, common failures, master's notes and safety.
-- **Learning paths:** 5 guided curricula (first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop) that track what you have mastered.
-- **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and the CAD era, with hallmarks, materials, iconic pieces and linked techniques.
-- **Bench tables:** ring sizes and blank lengths, metals, solders, karat fineness, gemstones for setters, stone weight formulas, wire gauges, saw blades, enamel firing, patinas and burs.
-- **Bench calculators:** ring resizing, metal weight conversion (including wax to metal) and karat alloy mixing.
-- **The Forge (3D jewellery CAD):** a rotatable, zoomable 3D ring builder with five shank profiles, tapered width and thickness, US sizes, nine gem cuts, 4-prong, 6-prong, 4 and 6 prong basket and bezel heads, halo, three-stone, half and full eternity layouts and pavé shoulders, cathedral shoulders and an under-bridge grown to meet the head, clearance checks with red problem markers, engraving inside bands and monograms or mirror-cut seals on signet faces, and automatic stone placement and shared beads, total carat weight, signet, bangle and cuff, pendant, stud and hoop earring builders, weight across a size range, casting shrinkage compensation on export, undo and redo, exact metal weight from the mesh in every metal, carat estimate, manufacturability checks and binary STL export for printing or casting. Also a 2D ring plan and pendant designer with dimensioned drawings, bill of materials, quote estimate, saved designs and a shareable spec sheet.
-- **Progress:** mark techniques to study, tick off steps at the bench, and track mastery.
+- **Codex:** 143 techniques across 8 disciplines, each with specs, tools, materials, what to learn first, tickable bench steps, practice exercises, self-checks, labelled diagrams, heat maps, common failures, master's notes and safety. Bench mode shows the steps one at a time in large type and keeps the screen awake.
+- **Learning paths:** 13 guided curricula (start here: the apprentice year, first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop, fittings and findings, the repair bench, hollow and forged forms, rough stone to setting, the casting workshop, colour in the fire, your first collection) that track what you have mastered.
+- **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and today, with hallmarks, materials, iconic pieces and linked techniques.
+- **Search** across every technique and age.
 
 ## Install
 
-Every push to `main` builds a signed APK with GitHub Actions.
+**[Download Telchar.apk](https://github.com/SuaveDwarf69841/telchar/releases/latest/download/Telchar.apk)** on your Android phone and open it. Allow "install unknown apps" for your browser when asked.
 
-1. Open the [latest release](../../releases/tag/latest) on your Android phone.
-2. Download `Telchar.apk` and open it. Allow "install unknown apps" for your browser when asked.
+After that, Telchar keeps itself current: whenever a newer build is published it offers **Update now**, downloads it and hands it to Android's installer. Every push to `main` builds, tests and publishes a numbered release (`v1.0.<build>`), signed with the same key so each one installs over the last.
 
 ## Build locally
 
@@ -33,10 +29,9 @@ Requires JDK 17 and the Android SDK (API 35).
 
 | Path | What |
 | --- | --- |
-| `app/src/main/assets/codex/*.json` | All codex content: disciplines, techniques, eras, tables. Shared with the web preview. |
+| `app/src/main/assets/codex/*.json` | All codex content: disciplines, paths, techniques and eras. Shared with the web preview. |
 | `app/src/main/java/com/telchar/codex/data` | Content loader and progress store |
 | `app/src/main/java/com/telchar/codex/ui` | Jetpack Compose screens, theme and components |
-| `app/src/main/java/com/telchar/codex/ui/forge` | The Forge jewellery designer |
 | `web/` | Browser preview of the app, built from the same content |
 | `tools/validate_codex.py` | Content validator (runs in CI, strict) |
 | `tools/build_web.py` | Builds the browser preview into `web/dist` |
@@ -47,4 +42,4 @@ Temperatures, solder flow points and alloy figures are typical values from commo
 
 ## Adding content
 
-Content lives in JSON so it can grow without touching code. Each technique can carry `figs`: vector diagrams written in a tiny drawing format (paths `p`, circles `c`, rects `r`, lines `l`, text `t`, with named colours such as `mith`, `ember`, `gold`, `metal`). A step can show a figure inline with `"f": index`, and `heat` adds marks to the technique's heat map. Run `python3 tools/validate_codex.py --strict` after editing.
+Content lives in JSON so it can grow without touching code. Each technique can carry `figs`: vector diagrams written in a tiny drawing format (paths `p`, circles `c`, rects `r`, lines `l`, text `t`, with named colours such as `mith`, `ember`, `gold`, `metal`). A step can show a figure inline with `"f": index`, and `heat` adds marks to the technique's heat map. Teaching fields: `prereqs` (technique ids to learn first), `practice` (graded exercises) and `checks` (how to judge your own work). Run `python3 tools/validate_codex.py --strict` after editing.

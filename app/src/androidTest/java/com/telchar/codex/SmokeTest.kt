@@ -1,0 +1,82 @@
+package com.telchar.codex
+
+import android.graphics.Bitmap
+import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.captureToImage
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithTag
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.hasScrollAction
+import androidx.compose.ui.test.isRoot
+import androidx.compose.ui.test.printToString
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+
+/** Taps through the app on a real Android build and saves a screenshot of each screen. */
+@OptIn(ExperimentalTestApi::class)
+@RunWith(AndroidJUnit4::class)
+class SmokeTest {
+    @get:Rule val rule = createAndroidComposeRule<MainActivity>()
+
+    private fun shot(name: String) {
+        rule.waitForIdle()
+        // a screenshot is a record, not a check: a slow window capture must not fail the run
+        runCatching { androidx.test.services.storage.TestStorage().openOutputFile("$name.png").use { rule.onRoot().captureToImage().asAndroidBitmap().compress(Bitmap.CompressFormat.PNG, 100, it) } }
+    }
+
+    // section labels are drawn in capitals, so text is matched ignoring case
+    /** Waits for some text, and if it never comes, fails with what is on screen instead. */
+    private fun sees(text: String, substring: Boolean = false) {
+        try {
+            rule.waitUntil(30_000) { rule.onAllNodesWithText(text, substring = substring, ignoreCase = true).fetchSemanticsNodes().isNotEmpty() }
+        } catch (e: Throwable) {
+            val screen = runCatching { rule.onAllNodes(isRoot()).printToString(maxDepth = 40) }.getOrElse { "(couldn't read the screen: $it)" }
+            throw AssertionError("Never saw \"$text\". On screen:\n$screen", e)
+        }
+    }
+
+    private fun tap(text: String) {
+        sees(text)
+        rule.onAllNodesWithText(text, ignoreCase = true).onFirst().performClick()
+    }
+
+    private fun back() { rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() } }
+
+    @Test fun hall() {
+        sees("TELCHAR"); sees("Learning paths"); shot("01-hall")
+    }
+
+    @Test fun techniqueAndBenchMode() {
+        tap("Codex"); rule.waitForIdle(); shot("02-codex")
+        tap("Silversmithing"); rule.waitForIdle()
+        // new foundation skills come first, so scroll the list until Annealing is composed
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Annealing", substring = true))
+        val first = rule.onAllNodesWithText("Annealing", substring = true)
+        rule.waitUntil(10_000) { first.fetchSemanticsNodes().isNotEmpty() }
+        first.onFirst().performClick()
+        rule.waitForIdle(); shot("03-technique")
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Bench mode ›"))
+        tap("Bench mode ›"); sees("Step 1 of", substring = true)
+        tap("Done, next ›"); sees("Step 2 of", substring = true); shot("04-bench-mode")
+    }
+
+    @Test fun agesAndSearch() {
+        tap("Ages"); rule.waitForIdle(); shot("05-ages")
+        tap("Hall"); rule.onAllNodes(hasText("Search") or hasContentDescription("Search")).onFirst().performClick()
+        rule.onAllNodes(hasSetTextAction()).onFirst().performTextInput("bezel")
+        sees("Bezel", substring = true); shot("06-search")
+    }
+}
