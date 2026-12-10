@@ -212,28 +212,32 @@
    ],
    "steps": [
     {
-     "t": "Cut discs",
-     "d": "Cut two discs for each bead."
+     "t": "Cut the discs",
+     "d": "Cut two discs for each bead with a disc cutter, or saw and file them round. The bead's diameter is a little less than the disc's."
     },
     {
-     "t": "Dome",
-     "d": "Dome the discs into half spheres, stepping down through the dapping block."
+     "t": "Anneal and dome",
+     "d": "Anneal the discs and dome them into half spheres, stepping down through the dapping block with light blows until they are hemispheres."
     },
     {
      "t": "True the edges",
-     "d": "Rub each edge flat on sandpaper laid on glass so the halves meet with no gaps."
+     "d": "Rub each edge flat on fine sandpaper laid on glass, in a figure-of-eight, until each half sits flat with no light showing under it. The two halves must meet all round."
     },
     {
-     "t": "Drill a vent",
-     "d": "Drill the string holes now; trapped air expands when heated and can blow the joint apart."
+     "t": "Drill the holes",
+     "d": "Drill the stringing holes in the top of each half before soldering. They also act as vents: air trapped in a closed bead expands when heated and can blow the joint apart."
     },
     {
      "t": "Solder",
-     "d": "Flux, place small paillons on the seam and solder the halves together."
+     "d": "Flux the edges, put small pallions of matching solder on the seam, and set the halves together on the block. Heat the whole bead evenly until the solder runs round the seam."
+    },
+    {
+     "t": "Clean inside",
+     "d": "Pickle, then soak the bead in water with baking soda and rinse well, because pickle trapped inside can leak out later."
     },
     {
      "t": "Finish",
-     "d": "Pickle, clean up the seam with fine sandpaper, and polish."
+     "d": "Clean up the seam with fine sandpaper, being careful not to flatten the curve, and polish."
     }
    ],
    "specs": [
@@ -394,23 +398,27 @@
    "steps": [
     {
      "t": "Make the ring",
-     "d": "Form a ring of thick wire and solder it closed with hard solder."
+     "d": "Form a ring of 1.5–2 mm round wire round a mandrel, saw the ends flush, and solder it closed with hard solder. File the joint smooth."
     },
     {
      "t": "Make the bar",
-     "d": "Cut a bar comfortably longer than the ring's inside diameter so it can't slip through when turned sideways."
+     "d": "Cut a bar comfortably longer than the ring's inside diameter, at least a third longer, so it can't slip through when turned sideways. Round the ends."
     },
     {
      "t": "Add jump rings",
-     "d": "Solder a jump ring to the outside of the ring, and one to the middle of the bar, using medium solder."
+     "d": "Solder a jump ring to the outside of the ring, and one to the middle of the bar, using medium solder so the first joints don't open."
     },
     {
      "t": "Allow length",
-     "d": "Add a short chain or extra jump rings to the bar so it can pass through the ring easily."
+     "d": "Add two or three extra jump rings or a short chain to the bar's end, so the bar can fold and pass through the ring easily."
     },
     {
-     "t": "Finish",
-     "d": "Round all ends, pickle and polish."
+     "t": "Harden and finish",
+     "d": "Pickle, then tumble or burnish to harden the parts, and polish."
+    },
+    {
+     "t": "Test it",
+     "d": "Fit the clasp to the piece, put it on, and move about. The bar should stay put when worn but pass through easily when you mean it to."
     }
    ],
    "specs": [

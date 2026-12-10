@@ -113,23 +113,27 @@
    "steps": [
     {
      "t": "Prepare the wire",
-     "d": "Twist two fine wires tightly together, anneal and flatten them lightly so the twist looks like beading."
+     "d": "Twist two fine wires (about 0.3 mm) tightly together, anneal them, then flatten them lightly in the rolling mill or with a planishing hammer. The flattened twist looks like a row of beads."
     },
     {
      "t": "Start a coil",
-     "d": "Grip the end in fine tweezers and wind it round itself into a tight spiral."
+     "d": "Grip one end in fine tweezers and wind the wire round itself into a tight spiral, turning the tweezers rather than pulling the wire."
     },
     {
      "t": "Make scrolls",
-     "d": "Coil both ends towards each other for a C, or in opposite directions for an S."
+     "d": "Coil both ends towards each other for a C-scroll, or in opposite directions for an S-scroll. Keep the coils tight and the curves smooth."
     },
     {
-     "t": "Teardrops",
-     "d": "Wrap the wire round a fine mandrel and pinch one end to a point."
+     "t": "Make teardrops and loops",
+     "d": "Wrap the wire round a fine mandrel and pinch one end to a point for a teardrop, or leave it round for a loop."
     },
     {
      "t": "Make sets",
-     "d": "Make each motif many times over, checking they match in size, before filling a frame."
+     "d": "Make each shape many times, laying them side by side to check that they match in size and shape before you fill a frame."
+    },
+    {
+     "t": "Fit them tightly",
+     "d": "Fit scrolls into the frame so they press against each other and the frame. Tension holds them in place for soldering; loose ones fall out."
     }
    ],
    "specs": [
@@ -202,24 +206,32 @@
    ],
    "steps": [
     {
+     "t": "Sort the metal",
+     "d": "Use only clean scrap of one metal and alloy: offcuts, sprues and cleaned wire. Remove solder joints, steel and dirt. Dirty or mixed scrap gives porous, brittle ingots."
+    },
+    {
      "t": "Prepare the mould",
-     "d": "Coat the mould with oil or candle soot and warm it so the metal doesn't chill and crack."
+     "d": "Coat the ingot mould with oil or candle soot, and warm it with the torch so the metal doesn't chill and crack when it hits the mould."
     },
     {
      "t": "Melt",
-     "d": "Melt the metal under a little flux and stir with a carbon rod until it rolls as one bright pool."
+     "d": "Melt the metal in a crucible kept for that metal, with a pinch of borax flux. Heat until it forms one bright, spinning pool, and stir with a carbon rod to bring it together."
     },
     {
      "t": "Pour",
-     "d": "Pour in one smooth stream into the mould."
+     "d": "Keep the flame on the metal as you tip the crucible and pour in one smooth, steady stream into the mould. Stopping halfway leaves a cold seam in the ingot."
+    },
+    {
+     "t": "Cool and clean",
+     "d": "Let the ingot set, then quench it and pickle it clean. Check the surface: holes or cracks mean dirty metal or a cold mould."
     },
     {
      "t": "Forge the ingot",
-     "d": "Anneal and forge the ingot with a hammer to close any porosity before rolling."
+     "d": "Anneal and hammer the ingot on a steel block before rolling. Forging closes small internal holes and makes rolling less likely to split it."
     },
     {
      "t": "Roll and anneal",
-     "d": "Roll in small steps, annealing whenever the metal stiffens, until you reach the sheet or wire size you need."
+     "d": "Roll in small steps, annealing whenever the metal stiffens, until you reach the sheet or wire size you need. Cracks at the edges mean you need to anneal more often."
     }
    ],
    "specs": [
@@ -386,27 +398,27 @@
    "steps": [
     {
      "t": "Fire a base",
-     "d": "Counter-enamel, then fire a light base coat on the front."
+     "d": "Clean the metal, counter-enamel the back and fire a light-coloured base coat on the front. The lines you scratch will show this colour."
     },
     {
      "t": "Sift the top layer",
-     "d": "Spray holding agent and sift an even layer of a contrasting colour over the base."
+     "d": "Mist with holding agent and sift an even layer of a strongly contrasting colour over the base, just thick enough to hide it."
     },
     {
-     "t": "Let it dry",
-     "d": "Let the layer dry completely so it holds a crisp line."
+     "t": "Let it dry completely",
+     "d": "Leave it until the powder is completely dry and firm. Damp powder smears; dry powder holds a crisp line."
     },
     {
      "t": "Scratch the design",
-     "d": "Draw through the dry powder with a scribe or wooden point to reveal the base colour."
+     "d": "Draw through the dry powder with a scribe, toothpick or sharpened wooden point, steadying your hand on a block beside the piece. Each line reveals the base colour. Work from one side to the other so your hand doesn't smudge finished lines."
     },
     {
-     "t": "Brush away loose powder",
-     "d": "Gently brush stray grains off the lines."
+     "t": "Clear the lines",
+     "d": "Gently brush stray grains out of the lines with a soft, dry brush, or blow them away lightly."
     },
     {
      "t": "Fire",
-     "d": "Fire until smooth and glossy."
+     "d": "Fire until the surface is smooth and glossy. The lines soften slightly as the enamel flows; thicker lines survive better."
     }
    ],
    "specs": [
