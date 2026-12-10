@@ -260,6 +260,17 @@
     "prong-setting",
     "ring-shank",
     "gold-soldering"
+   ],
+   "prereqs": [
+    "prong-setting",
+    "ring-shank"
+   ],
+   "practice": [
+    "Solder a ready-made head onto a band and set a stone in it."
+   ],
+   "checks": [
+    "The head is upright and centred on the band.",
+    "The joint is strong and invisible."
    ]
   },
   {
@@ -341,6 +352,16 @@
    "related": [
     "lost-wax-casting",
     "wax-carving"
+   ],
+   "prereqs": [
+    "lost-wax-casting"
+   ],
+   "practice": [
+    "Mould a simple silver master and inject three waxes."
+   ],
+   "checks": [
+    "Waxes come out complete and without bubbles.",
+    "The mould parting line is clean."
    ]
   },
   {
@@ -424,6 +445,17 @@
     "hand-engraving",
     "champleve",
     "patina"
+   ],
+   "prereqs": [
+    "champleve",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Engrave a recess and fill it with niello."
+   ],
+   "checks": [
+    "The niello fills the recess without pinholes.",
+    "The finished surface is smooth and black."
    ]
   }
  ]

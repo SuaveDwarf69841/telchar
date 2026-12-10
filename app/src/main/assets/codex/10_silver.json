@@ -2951,6 +2951,18 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "forging-silver",
+    "planishing"
+   ],
+   "practice": [
+    "Raise a small copper bowl from a flat disc."
+   ],
+   "checks": [
+    "Walls are even in thickness with no cracks.",
+    "The bowl is symmetrical."
    ]
   }
  ]

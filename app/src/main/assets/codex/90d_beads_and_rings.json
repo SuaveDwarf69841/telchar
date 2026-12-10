@@ -79,6 +79,17 @@
     "filigree-frames",
     "filigree-soldering",
     "ring-shank"
+   ],
+   "prereqs": [
+    "filigree-frames",
+    "ring-shank"
+   ],
+   "practice": [
+    "Make a filigree ring in copper, then in silver."
+   ],
+   "checks": [
+    "The ring is round and the filling is secure.",
+    "It is the right size."
    ]
   },
   {
@@ -256,6 +267,17 @@
     "doming-dapping",
     "granulation",
     "high-karat-gold"
+   ],
+   "prereqs": [
+    "doming-dapping",
+    "gold-soldering"
+   ],
+   "practice": [
+    "Make a pair of matching hollow beads in copper, then in gold."
+   ],
+   "checks": [
+    "Beads are round with an invisible seam.",
+    "The vent hole is clean and the bead is undented."
    ]
   },
   {
@@ -333,6 +355,17 @@
     "ingot-making",
     "karat-alloying",
     "casting-defects"
+   ],
+   "prereqs": [
+    "bench-setup"
+   ],
+   "practice": [
+    "Set up labelled jars for each metal you use and empty your bench tray into them at the end of each day for a week.",
+    "Run a magnet through a jar of filings and see how much steel comes out."
+   ],
+   "checks": [
+    "No metal is mixed between jars.",
+    "Your floor and lap stay clear of filings at the end of a session."
    ]
   },
   {

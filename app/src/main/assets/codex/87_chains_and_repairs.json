@@ -262,6 +262,17 @@
     "flush-setting",
     "bead-setting",
     "hand-engraving"
+   ],
+   "prereqs": [
+    "flush-setting",
+    "graver-sharpening"
+   ],
+   "practice": [
+    "Star-set three stones in a copper plate."
+   ],
+   "checks": [
+    "Star lines are straight and even.",
+    "The stone is secure."
    ]
   },
   {
@@ -338,6 +349,17 @@
     "ring-sizing",
     "retipping-claws",
     "gold-soldering"
+   ],
+   "prereqs": [
+    "ring-sizing",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Replace a worn-thin section of a copper or silver ring shank."
+   ],
+   "checks": [
+    "The new section is the same thickness as the rest.",
+    "The joint is invisible and the ring is round."
    ]
   },
   {

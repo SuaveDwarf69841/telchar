@@ -263,6 +263,17 @@
     "electroplating",
     "patina",
     "lost-wax-casting"
+   ],
+   "prereqs": [
+    "electroplating"
+   ],
+   "practice": [
+    "Electroform a leaf in copper.",
+    "Electroform a hollow form over a wax core."
+   ],
+   "checks": [
+    "The deposit is even, without nodules or burnt spots.",
+    "The form is strong enough to handle."
    ]
   },
   {
@@ -345,6 +356,15 @@
     "hand-engraving",
     "bead-setting",
     "wax-carving"
+   ],
+   "prereqs": [
+    "hand-engraving"
+   ],
+   "practice": [
+    "Lay out and engrave a two-letter monogram on copper."
+   ],
+   "checks": [
+    "Letters are balanced and evenly cut."
    ]
   },
   {
@@ -428,6 +448,16 @@
     "mokume-gane",
     "karat-alloying",
     "patina"
+   ],
+   "prereqs": [
+    "karat-alloying",
+    "patina"
+   ],
+   "practice": [
+    "Alloy a small sample of shibuichi and colour it."
+   ],
+   "checks": [
+    "The colour is even after patination."
    ]
   }
  ]

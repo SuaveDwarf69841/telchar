@@ -75,6 +75,16 @@
     "lost-wax-casting",
     "wax-carving",
     "sand-casting"
+   ],
+   "prereqs": [
+    "lost-wax-casting"
+   ],
+   "practice": [
+    "Steam-cast a small ring in silver."
+   ],
+   "checks": [
+    "The ring filled completely.",
+    "The surface is smooth."
    ]
   },
   {
@@ -152,6 +162,17 @@
     "bezel-setting",
     "tube-setting",
     "faceted-bezel"
+   ],
+   "prereqs": [
+    "bezel-setting"
+   ],
+   "practice": [
+    "Set an oval stone in a half bezel on a ring.",
+    "Make a pair of half-bezel earrings."
+   ],
+   "checks": [
+    "The stone is held tightly by both sides.",
+    "The open sides are smooth and even."
    ]
   },
   {
@@ -228,6 +249,13 @@
     "electroplating",
     "keum-boo",
     "depletion-gilding"
+   ],
+   "prereqs": [],
+   "practice": [
+    "Study this as history only; do not practise it."
+   ],
+   "checks": [
+    "You can recognise fire-gilded pieces by their soft colour and wear pattern."
    ]
   },
   {
@@ -305,6 +333,16 @@
     "lost-wax-casting",
     "steam-casting",
     "electroforming"
+   ],
+   "prereqs": [
+    "lost-wax-casting"
+   ],
+   "practice": [
+    "Cast a twig and a seed pod."
+   ],
+   "checks": [
+    "Fine natural detail is visible in the metal.",
+    "The piece filled completely."
    ]
   },
   {

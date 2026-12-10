@@ -80,6 +80,18 @@
     "filigree-basics",
     "filigree-soldering",
     "twisted-wire"
+   ],
+   "prereqs": [
+    "filigree-scrolls",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make three frames: a circle, a drop and a square.",
+    "Fill a frame with tightly fitted scrolls."
+   ],
+   "checks": [
+    "Frames are symmetrical and joints invisible.",
+    "Scrolls fill the frame with even spacing."
    ]
   },
   {
@@ -245,6 +257,18 @@
     "karat-alloying",
     "wire-drawing",
     "annealing"
+   ],
+   "prereqs": [
+    "annealing",
+    "lemel-and-refining"
+   ],
+   "practice": [
+    "Melt clean silver scrap into a wire ingot and roll it down to wire.",
+    "Melt and pour a sheet ingot and roll it."
+   ],
+   "checks": [
+    "The ingot is solid, with no holes on the surface.",
+    "It rolls out without cracking."
    ]
   },
   {
@@ -322,6 +346,19 @@
     "karat-alloying",
     "granulation",
     "fusing-silver"
+   ],
+   "prereqs": [
+    "gold-soldering",
+    "fusing-silver"
+   ],
+   "practice": [
+    "Fuse a 22k ring closed without solder.",
+    "Make a 22k bezel and set a cabochon."
+   ],
+   "checks": [
+    "The colour is rich and even.",
+    "The joint is invisible.",
+    "Soft high-karat parts have been work-hardened where they need to hold shape."
    ]
   },
   {

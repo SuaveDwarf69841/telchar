@@ -167,6 +167,17 @@
     "filigree-frames",
     "filigree-soldering",
     "doming-dapping"
+   ],
+   "prereqs": [
+    "filigree-frames",
+    "doming-dapping"
+   ],
+   "practice": [
+    "Make a pair of matching filigree beads."
+   ],
+   "checks": [
+    "The two halves match and close evenly.",
+    "All joints are soldered."
    ]
   },
   {
@@ -244,6 +255,17 @@
     "inlay",
     "hand-engraving",
     "making-punches"
+   ],
+   "prereqs": [
+    "hand-engraving",
+    "inlay"
+   ],
+   "practice": [
+    "Undercut lines in a mild steel plate and hammer in fine silver wire."
+   ],
+   "checks": [
+    "Wire is fully held in the groove and doesn't lift.",
+    "Lines are crisp after finishing."
    ]
   },
   {
@@ -321,6 +343,16 @@
     "basse-taille",
     "painted-enamel",
     "enamel-basics"
+   ],
+   "prereqs": [
+    "enamel-basics"
+   ],
+   "practice": [
+    "Cut small foil shapes and fire them between enamel layers."
+   ],
+   "checks": [
+    "Foil lies flat with no bubbles.",
+    "The transparent enamel above it is clear."
    ]
   },
   {
@@ -396,6 +428,15 @@
     "platinum",
     "white-gold",
     "karat-alloying"
+   ],
+   "prereqs": [
+    "gold-soldering"
+   ],
+   "practice": [
+    "Make a palladium band."
+   ],
+   "checks": [
+    "The band is solid and the joint invisible."
    ]
   }
  ]

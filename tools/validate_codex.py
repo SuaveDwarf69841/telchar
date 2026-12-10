@@ -53,6 +53,19 @@ for t in data["techniques"]:
     for e in t.get("eras", []):
         if e not in eras:
             warnings.append(f"{where}: era '{e}' not found")
+prereq = {t["id"]: t.get("prereqs", []) for t in data["techniques"]}
+def loop(n, stack):
+    if n in stack:
+        return stack[stack.index(n):] + [n]
+    for m in prereq.get(n, []):
+        r = loop(m, stack + [n])
+        if r:
+            return r
+for n in prereq:
+    r = loop(n, [])
+    if r:
+        errors.append("prerequisites go round in a loop: " + " > ".join(r))
+        break
 for e in data["eras"]:
     for r in e.get("techniques", []):
         if r not in tech:

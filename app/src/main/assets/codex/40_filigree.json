@@ -410,6 +410,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "twisted-wire",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make a simple filigree frame filled with scrolls.",
+    "Solder a small filigree panel flat."
+   ],
+   "checks": [
+    "All scrolls are joined and nothing falls out when you shake it.",
+    "The solder has flowed without filling the spaces.",
+    "The panel is flat and even."
    ]
   },
   {
@@ -809,6 +822,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "fusing-silver",
+    "high-karat-gold"
+   ],
+   "practice": [
+    "Make 100 granules of the same size and sort them.",
+    "Fuse a line of granules onto a fine silver disc.",
+    "Make a granulated triangle pattern."
+   ],
+   "checks": [
+    "Granules are round and the same size.",
+    "Each granule is fused without melting or flattening."
    ]
   },
   {

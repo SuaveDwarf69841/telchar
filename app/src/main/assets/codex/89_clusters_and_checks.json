@@ -76,6 +76,17 @@
     "bead-setting",
     "pave-setting",
     "prong-setting"
+   ],
+   "prereqs": [
+    "pave-setting",
+    "prong-setting"
+   ],
+   "practice": [
+    "Set a centre stone with a halo of small cubic zirconias."
+   ],
+   "checks": [
+    "Halo stones are evenly spaced around the centre stone.",
+    "All stones are level."
    ]
   },
   {
@@ -154,6 +165,19 @@
     "prong-setting",
     "halo-setting",
     "doming-dapping"
+   ],
+   "prereqs": [
+    "prong-setting",
+    "drilling"
+   ],
+   "practice": [
+    "Set a seven-stone flower cluster with cubic zirconias.",
+    "Make a cluster head by drilling a domed plate."
+   ],
+   "checks": [
+    "All stones are level and at the same height.",
+    "Stones touch or sit evenly spaced with no gaps.",
+    "Every stone is tight and the claws are smooth."
    ]
   },
   {
@@ -409,6 +433,17 @@
     "lost-wax-casting",
     "wax-trees",
     "centrifugal-casting"
+   ],
+   "prereqs": [
+    "lost-wax-casting"
+   ],
+   "practice": [
+    "Cut open a failed casting and identify the type of porosity.",
+    "Keep a notebook of every casting with its temperatures and the result."
+   ],
+   "checks": [
+    "You can tell gas porosity (round bubbles) from shrinkage porosity (jagged holes).",
+    "You can name the likely cause of each defect you find and what to change next time."
    ]
   }
  ]

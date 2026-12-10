@@ -459,6 +459,17 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "ingot-making"
+   ],
+   "practice": [
+    "Calculate and alloy 5 g of 14k gold, then check the weight before and after melting.",
+    "Roll your alloy into a strip and make a band."
+   ],
+   "checks": [
+    "Your calculation is right: fine gold weight divided by total weight matches the karat.",
+    "The metal works without cracking."
    ]
   },
   {
@@ -580,6 +591,18 @@
     "karat-alloying",
     "silver-soldering",
     "coloured-gold"
+   ],
+   "prereqs": [
+    "silver-soldering",
+    "karat-alloying"
+   ],
+   "practice": [
+    "Solder a 9k or 14k gold ring closed with matching solder.",
+    "Solder a sequence of joints with hard, medium and easy gold solder."
+   ],
+   "checks": [
+    "The joint is invisible and the colour matches.",
+    "The joint is full and doesn't show a pit."
    ]
   },
   {
@@ -787,6 +810,17 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "karat-alloying"
+   ],
+   "practice": [
+    "Alloy three 1 g samples of 18k yellow, rose and green gold and compare colours.",
+    "Make a piece combining two gold colours."
+   ],
+   "checks": [
+    "Colours are even and match your reference samples.",
+    "Each alloy works without cracking."
    ]
   },
   {
@@ -897,6 +931,15 @@
    "related": [
     "prong-setting",
     "gold-soldering"
+   ],
+   "prereqs": [
+    "gold-soldering"
+   ],
+   "practice": [
+    "Weld or solder a platinum band closed."
+   ],
+   "checks": [
+    "The joint is invisible and the band is round."
    ]
   },
   {
@@ -1055,6 +1098,18 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "pickling"
+   ],
+   "practice": [
+    "Deplete a low-karat gold scrap through ten heat and pickle cycles and see the colour change.",
+    "Compare a depleted piece with an untreated one under the loupe."
+   ],
+   "checks": [
+    "The surface colour is an even rich gold.",
+    "Burnishing gives a bright, high-karat colour."
    ]
   },
   {

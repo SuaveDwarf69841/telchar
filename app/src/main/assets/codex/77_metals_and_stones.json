@@ -80,6 +80,17 @@
     "coloured-gold",
     "forging-silver",
     "patina"
+   ],
+   "prereqs": [
+    "forging-silver",
+    "annealing"
+   ],
+   "practice": [
+    "Make a small copper and silver billet and forge it out."
+   ],
+   "checks": [
+    "The layers are fully bonded with no splitting.",
+    "The pattern is even."
    ]
   },
   {
@@ -162,6 +173,20 @@
     "silver-soldering",
     "piercing-saw",
     "filing-finishing"
+   ],
+   "prereqs": [
+    "silver-soldering",
+    "measuring-marking",
+    "filing-finishing"
+   ],
+   "practice": [
+    "Build a 20 mm square copper box with a soldered base.",
+    "Build a box with a fitted lid that slides on snugly."
+   ],
+   "checks": [
+    "Corners are square: check with a try square.",
+    "Seams are invisible and fully soldered all along.",
+    "The lid fits without rocking or gaps."
    ]
   },
   {
@@ -243,6 +268,18 @@
    "related": [
     "bezel-setting",
     "filing-finishing"
+   ],
+   "prereqs": [
+    "bench-setup"
+   ],
+   "practice": [
+    "Cut three cabochons from cheap agate: round, oval and freeform.",
+    "Cut a pair of matching cabochons for earrings."
+   ],
+   "checks": [
+    "The dome is smooth and symmetrical, with no flat spots.",
+    "The girdle edge is even all round and slightly bevelled.",
+    "The polish shows a sharp reflection with no scratches."
    ]
   },
   {
@@ -419,6 +456,18 @@
     "hand-engraving",
     "chasing",
     "patina"
+   ],
+   "prereqs": [
+    "piercing-saw",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Inlay a silver shape into copper.",
+    "Make a stone inlay in a ring channel."
+   ],
+   "checks": [
+    "The inlay is flush with no gaps.",
+    "The surface is smooth."
    ]
   }
  ],

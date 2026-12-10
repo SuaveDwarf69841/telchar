@@ -74,6 +74,17 @@
     "channel-setting",
     "pave-setting",
     "cabochon-cutting"
+   ],
+   "prereqs": [
+    "channel-setting",
+    "pave-setting"
+   ],
+   "practice": [
+    "Set a small square panel of four princess-cut cubic zirconias in an invisible setting."
+   ],
+   "checks": [
+    "No metal shows between the stones from the top.",
+    "All stones are level and secure."
    ]
   },
   {
@@ -241,6 +252,18 @@
     "doming-dapping",
     "box-construction",
     "annealing"
+   ],
+   "prereqs": [
+    "annealing",
+    "piercing-saw"
+   ],
+   "practice": [
+    "Press three shapes in copper using a cut-out die.",
+    "Press a pair of matching earring shapes."
+   ],
+   "checks": [
+    "The pressed shape is smooth and even, without tears.",
+    "Pairs match."
    ]
   },
   {

@@ -440,6 +440,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "enamel-basics",
+    "filigree-basics"
+   ],
+   "practice": [
+    "Bend fine silver cloison wire into a simple flower and fire it into a base coat.",
+    "Fill the cells with three colours and stone them flat."
+   ],
+   "checks": [
+    "Wires stand upright and are fully held in the enamel.",
+    "Each cell is filled flush with the wire tops.",
+    "No enamel colour runs into the next cell."
    ]
   },
   {
@@ -567,6 +580,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "enamel-basics",
+    "etching"
+   ],
+   "practice": [
+    "Etch or engrave recesses in a copper square and fill them with three colours.",
+    "Make a silver champlevé pendant with transparent enamel."
+   ],
+   "checks": [
+    "Enamel fills each recess flush with the metal after stoning.",
+    "There are no bubbles, pits or low spots.",
+    "Metal surfaces between the cells are clean and bright."
    ]
   },
   {
@@ -811,6 +837,16 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "cloisonne",
+    "filigree-soldering"
+   ],
+   "practice": [
+    "Pierce a small frame and fill the openings with transparent enamel."
+   ],
+   "checks": [
+    "Each cell is fully filled and the enamel is clear like stained glass."
    ]
   },
   {
@@ -977,6 +1013,18 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "making-punches"
+   ],
+   "practice": [
+    "Raise a simple dome from the back of a copper square set in pitch.",
+    "Make a leaf in repoussé and chase the details from the front."
+   ],
+   "checks": [
+    "The relief is smooth and even, without cracks or thin spots.",
+    "The outline is crisp."
    ]
   },
   {
@@ -1155,6 +1203,20 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "repousse",
+    "annealing"
+   ],
+   "practice": [
+    "Chase straight and curved lines on copper set in pitch.",
+    "Chase a leaf with a midrib and veins.",
+    "Make a matting texture behind a raised shape."
+   ],
+   "checks": [
+    "Lines are smooth and continuous, with no stepping or bounce marks.",
+    "The depth is even along each line.",
+    "The background texture is even."
    ]
   },
   {
@@ -1296,6 +1358,20 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "graver-sharpening",
+    "bench-setup"
+   ],
+   "practice": [
+    "Cut straight lines on a copper plate until they are even and clean.",
+    "Cut curves, then a simple scroll.",
+    "Engrave your initials."
+   ],
+   "checks": [
+    "Cuts are clean and bright with no ragged edges.",
+    "Line depth is even along the cut.",
+    "Curves are smooth, with no stepping."
    ]
   },
   {
@@ -1623,6 +1699,17 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "depletion-gilding"
+   ],
+   "practice": [
+    "Reticulate three squares of reticulation silver with different flame patterns."
+   ],
+   "checks": [
+    "The texture is even and doesn't have holes.",
+    "The piece hasn't melted through anywhere."
    ]
   }
  ]

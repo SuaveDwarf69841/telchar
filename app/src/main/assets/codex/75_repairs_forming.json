@@ -92,6 +92,16 @@
     "prong-setting",
     "gold-soldering",
     "ring-sizing"
+   ],
+   "prereqs": [
+    "prong-setting",
+    "pick-soldering"
+   ],
+   "practice": [
+    "Re-tip a worn claw on a scrap ring, protecting the stone."
+   ],
+   "checks": [
+    "The new tip is rounded and the same size as the other claws."
    ]
   },
   {
@@ -367,6 +377,18 @@
     "annealing",
     "forging-silver",
     "raising"
+   ],
+   "prereqs": [
+    "annealing",
+    "forging-silver"
+   ],
+   "practice": [
+    "Make a line fold in a copper strip and open it out.",
+    "Make a T-fold and a cross fold."
+   ],
+   "checks": [
+    "The fold opens without cracking along the edge.",
+    "The shape is symmetrical."
    ]
   },
   {
@@ -455,6 +477,18 @@
     "filing-finishing",
     "patina",
     "coloured-gold"
+   ],
+   "prereqs": [
+    "filing-finishing"
+   ],
+   "practice": [
+    "Plate a polished copper scrap with silver or gold, following the plating kit's instructions.",
+    "Test how long the plating lasts by rubbing it gently with a cloth."
+   ],
+   "checks": [
+    "The plating is even, with no patches or streaks.",
+    "It doesn't rub off with a cloth.",
+    "The surface underneath was polished before plating, as plating shows every flaw."
    ]
   }
  ],

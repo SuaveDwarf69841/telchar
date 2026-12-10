@@ -289,6 +289,18 @@
     "annealing",
     "hinge-making",
     "tube-setting"
+   ],
+   "prereqs": [
+    "wire-drawing",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make a 3 mm tube from sheet and draw it down.",
+    "Make a tube for a tube setting."
+   ],
+   "checks": [
+    "The tube is round with an even wall.",
+    "The seam is invisible and holds when the tube is drawn."
    ]
   },
   {
@@ -377,6 +389,18 @@
     "tube-making",
     "silver-soldering",
     "cold-connections"
+   ],
+   "prereqs": [
+    "tube-making",
+    "box-construction"
+   ],
+   "practice": [
+    "Make a three-knuckle hinge on two copper plates.",
+    "Fit a hinge to a locket."
+   ],
+   "checks": [
+    "The hinge moves smoothly without wobbling.",
+    "Knuckles line up straight."
    ]
   },
   {

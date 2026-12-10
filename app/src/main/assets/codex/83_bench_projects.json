@@ -260,6 +260,17 @@
     "hinge-making",
     "box-construction",
     "doming-dapping"
+   ],
+   "prereqs": [
+    "hinge-making",
+    "box-construction"
+   ],
+   "practice": [
+    "Make an oval copper locket with a working hinge and catch."
+   ],
+   "checks": [
+    "The locket opens and closes with a firm catch.",
+    "Front and back line up exactly."
    ]
   },
   {
@@ -423,6 +434,17 @@
     "chasing",
     "repousse",
     "stamping-texturing"
+   ],
+   "prereqs": [
+    "filing-finishing"
+   ],
+   "practice": [
+    "Make a liner, a planisher and a matting punch from tool steel.",
+    "Harden and temper one punch and test it on copper."
+   ],
+   "checks": [
+    "The working face is smooth and polished.",
+    "The punch doesn't deform after 100 strikes."
    ]
   }
  ]

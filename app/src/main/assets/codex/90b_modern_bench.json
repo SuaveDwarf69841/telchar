@@ -168,6 +168,17 @@
     "stacking-rings",
     "ring-shank",
     "doming-dapping"
+   ],
+   "prereqs": [
+    "ring-shank",
+    "doming-dapping"
+   ],
+   "practice": [
+    "Make a copper spinner ring with two bands."
+   ],
+   "checks": [
+    "Spinners turn freely without wobbling.",
+    "The edges are evenly flared."
    ]
   },
   {
@@ -418,6 +429,16 @@
     "retipping-claws",
     "chain-repair",
     "platinum"
+   ],
+   "prereqs": [
+    "silver-soldering"
+   ],
+   "practice": [
+    "Weld scrap pieces of each metal at different power settings and record the results."
+   ],
+   "checks": [
+    "Welds are smooth, without holes or spatter.",
+    "Welds don't crack when bent."
    ]
   }
  ]
