@@ -25,7 +25,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.unit.dp
 import com.telchar.codex.ui.LocalCodex
-import com.telchar.codex.ui.LocalJournal
 import com.telchar.codex.ui.LocalProgress
 import com.telchar.codex.ui.Nav
 import com.telchar.codex.ui.components.Eyebrow
@@ -44,7 +43,6 @@ import com.telchar.codex.ui.theme.Mono
 fun BenchModeScreen(nav: Nav, id: String) {
     val codex = LocalCodex.current
     val progress = LocalProgress.current
-    val journal = LocalJournal.current
     val t = codex.technique(id) ?: return
     val d = codex.disciplines.firstOrNull { it.id == t.discipline }
     val color = d?.let { Color(it.accent) } ?: Forge.Mithril
@@ -76,7 +74,7 @@ fun BenchModeScreen(nav: Nav, id: String) {
                         }
                         Plate(Modifier.weight(2f), accent = color, onClick = {
                             if ("${t.id}#$i" !in checks) progress.toggleStep(t.id, i)
-                            journal.practised(); i++
+                            i++
                         }) { Text(if (i + 1 < t.steps.size) "Done, next ›" else "Done ✓", style = MaterialTheme.typography.titleLarge, color = color) }
                     }
                     if (t.safety.isNotEmpty() && i == 0) {
@@ -95,7 +93,6 @@ fun BenchModeScreen(nav: Nav, id: String) {
                     if (t.id !in mastered) Plate(accent = Forge.Mithril, onClick = { progress.toggleMastered(t.id) }) {
                         Text("Mark it mastered", style = MaterialTheme.typography.titleLarge, color = Forge.Mithril)
                     }
-                    Plate(accent = Forge.Gold, onClick = { nav.journal(t.id) }) { Text("Log the piece you made ›", style = MaterialTheme.typography.titleLarge, color = Forge.Gold) }
                     Plate(accent = Forge.Silver, onClick = { i = 0 }) { Text("Start again", style = MaterialTheme.typography.titleMedium, color = Forge.Silver) }
                 }
             }

@@ -57,8 +57,6 @@ fun HallScreen(nav: Nav) {
     val progress = LocalProgress.current
     val journal = com.telchar.codex.ui.LocalJournal.current
     val recent by journal.recent
-    val days by journal.days
-    val pieces by journal.pieces
     val mastered by progress.mastered
     val marked by progress.marked
     val total = codex.techniques.size.coerceAtLeast(1)
@@ -92,7 +90,7 @@ fun HallScreen(nav: Nav) {
                     }
                     Spacer(Modifier.height(10.dp))
                     Text(
-                        "Every technique of metal and stone, from the first hammered gold to modern CAD. Learn it, make it, log it.",
+                        "Every technique of metal and stone, from the first hammered gold to modern CAD. Learn it at the bench.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = Forge.Muted,
                     )
@@ -112,86 +110,10 @@ fun HallScreen(nav: Nav) {
                                 color = Forge.Text,
                             )
                             Text(
-                                "${marked.size} marked to study · ${codex.eras.size} ages · ${codex.tables.size} tables",
+                                "${marked.size} marked to study · ${codex.eras.size} ages",
                                 style = MaterialTheme.typography.labelMedium,
                                 color = Forge.Muted,
                             )
-                        }
-                    }
-                }
-            }
-            item {
-                val orders by journal.orders
-                val today = LocalDate.now()
-                val late = orders.filter { o -> o.status < com.telchar.codex.data.Orders.DONE && (com.telchar.codex.data.Orders.daysLeft(o, today) ?: 1) < 0 }
-                val soon = com.telchar.codex.data.Orders.dueWithin(orders, 3, today) - late.toSet()
-                if (late.isNotEmpty() || soon.isNotEmpty()) {
-                    Plate(Modifier.padding(start = 16.dp, end = 16.dp, top = 14.dp), accent = Forge.Rose, onClick = { nav.orders() }) {
-                        com.telchar.codex.ui.components.Eyebrow("Needs attention", Forge.Rose)
-                        Spacer(Modifier.height(6.dp))
-                        late.take(3).forEach { Text("${it.piece.ifBlank { "Commission" }} for ${it.client.ifBlank { "a client" }}: ${com.telchar.codex.data.Orders.dueLabel(it, today)}", style = MaterialTheme.typography.bodyMedium, color = Forge.Rose) }
-                        soon.take(3).forEach { Text("${it.piece.ifBlank { "Commission" }} for ${it.client.ifBlank { "a client" }}: ${com.telchar.codex.data.Orders.dueLabel(it, today)}", style = MaterialTheme.typography.bodyMedium, color = Forge.Text) }
-                    }
-                }
-            }
-            item {
-                Column(Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) {
-                    SectionTitle("The workshop", if (days.isNotEmpty()) "${journal.streak()} day streak · ${days.size} days at the bench" else "Practise, time and log your work", accent = Forge.Gold)
-                }
-                LazyRow(Modifier.testTag("workshop"), contentPadding = PaddingValues(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                    item {
-                        Plate(Modifier.width(168.dp), accent = Forge.Mithril, onClick = { nav.quiz() }) {
-                            HexBadge("Q", Forge.Mithril)
-                            Spacer(Modifier.height(10.dp))
-                            Text("Bench Trials", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
-                            Text("Quiz on the figures", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
-                        }
-                    }
-                    item {
-                        Plate(Modifier.width(168.dp), accent = Forge.Gold, onClick = { nav.journal() }) {
-                            HexBadge("J", Forge.Gold)
-                            Spacer(Modifier.height(10.dp))
-                            Text("Bench Journal", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
-                            Text(if (pieces.isEmpty()) "Log what you make" else "${pieces.size} pieces logged", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
-                        }
-                    }
-                    item {
-                        Plate(Modifier.width(168.dp), accent = Forge.Ember, onClick = { nav.timers() }) {
-                            HexBadge("T", Forge.Ember)
-                            Spacer(Modifier.height(10.dp))
-                            Text("Bench Timers", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
-                            Text(com.telchar.codex.ui.screens.RunningTimers.list.size.let { if (it > 0) "$it running" else "Pickle, kiln, patina" }, style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
-                        }
-                    }
-                    item {
-                        val orders by journal.orders
-                        val week = com.telchar.codex.data.Orders.dueWithin(orders, 7, LocalDate.now()).size
-                        val open = com.telchar.codex.data.Orders.open(orders).size
-                        Plate(Modifier.width(168.dp), accent = Forge.Gold, onClick = { nav.orders() }) {
-                            HexBadge("C", Forge.Gold)
-                            Spacer(Modifier.height(10.dp))
-                            Text("Commissions", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
-                            Text(if (open == 0) "Work for clients" else if (week > 0) "$week due this week" else "$open open", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
-                        }
-                    }
-                    item {
-                        val stock by journal.stock
-                        val low = com.telchar.codex.data.Stock.shopping(stock).size
-                        Plate(Modifier.width(168.dp), accent = Forge.Silver, onClick = { nav.stock() }) {
-                            HexBadge("S", Forge.Silver)
-                            Spacer(Modifier.height(10.dp))
-                            Text("Bench Stock", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
-                            Text(if (stock.isEmpty()) "Tools and supplies" else if (low > 0) "$low to buy" else "${stock.size} items, all stocked", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
-                        }
-                    }
-                    item {
-                        val cards by journal.cards
-                        val due = codex.glossary.count { com.telchar.codex.data.Leitner.due(cards[it.term], LocalDate.now().toEpochDay()) }
-                        Plate(Modifier.width(168.dp), accent = Forge.Rose, onClick = { nav.flashcards() }) {
-                            HexBadge("F", Forge.Rose)
-                            Spacer(Modifier.height(10.dp))
-                            Text("Flashcards", style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
-                            Text(if (due > 0) "$due words due" else "All caught up", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                         }
                     }
                 }

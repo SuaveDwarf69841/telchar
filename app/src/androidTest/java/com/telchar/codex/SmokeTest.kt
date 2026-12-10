@@ -5,6 +5,8 @@ import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onAllNodesWithText
@@ -50,79 +52,28 @@ class SmokeTest {
         rule.onAllNodesWithText(text, ignoreCase = true).onFirst().performClick()
     }
 
-    /** Scrolls the sideways workshop row on the hall until [card] shows. */
-    private fun workshop(card: String) {
-        rule.waitUntil(30_000) { rule.onAllNodesWithTag("workshop").fetchSemanticsNodes().isNotEmpty() }
-        rule.waitForIdle()
-        rule.onNodeWithTag("workshop").performScrollToNode(hasText(card))
-    }
-
     private fun back() { rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() } }
 
-    @Test fun hallAndWorkshop() {
-        sees("TELCHAR"); shot("01-hall")
-        tap("Bench Trials"); sees("1 / 10"); shot("02-quiz")
-        rule.onAllNodesWithTag("quizOption").onFirst().performClick()
-        rule.waitUntil(5_000) { rule.onAllNodesWithText("Next ›").fetchSemanticsNodes().isNotEmpty() }
-        shot("03-quiz-answered")
-        back()
-        tap("Bench Journal"); sees("Log a piece"); tap("Log a piece")
-        rule.onNodeWithText("What is it?").performTextInput("Test signet")
-        tap("Save"); sees("Test signet"); shot("04-journal")
-        back()
-        tap("Bench Timers"); tap("Pickle after soldering"); sees("Running"); shot("05-timers")
-        back()
+    @Test fun hall() {
+        sees("TELCHAR"); sees("Learning paths"); shot("01-hall")
     }
 
-    @Test fun calculators() {
-        tap("Tables"); sees("Bench calculators")
-        tap("Ring size converter"); sees("N½"); shot("06-sizes")
-        back()
-        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Job quote"))
-        tap("Job quote"); sees("Customer pays"); shot("07-quote")
-    }
-
-    @Test fun techniqueNotes() {
-        tap("Codex"); rule.waitForIdle(); shot("08-codex")
+    @Test fun techniqueAndBenchMode() {
+        tap("Codex"); rule.waitForIdle(); shot("02-codex")
         tap("Silversmithing")
         val first = rule.onAllNodesWithText("Annealing", substring = true)
         rule.waitUntil(10_000) { first.fetchSemanticsNodes().isNotEmpty() }
         first.onFirst().performClick()
-        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Log a piece made with this ›"))
-        sees("Your bench notes"); shot("09-technique-notes")
-    }
-
-    @Test fun flashcards() {
-        tap("Tables")
-        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Glossary of the bench"))
-        tap("Glossary of the bench"); tap("Study these as flashcards ›")
-        sees("1 / 15"); rule.onAllNodesWithTag("flashcard").onFirst().performClick()
-        tap("Knew it"); sees("2 / 15"); shot("10-flashcards")
-    }
-
-    @Test fun benchStock() {
-        sees("TELCHAR")
-        workshop("Bench Stock")
-        tap("Bench Stock"); tap("Start with the usual")
-        sees("Sterling sheet 0.8 mm", substring = true); sees("Send this list ›"); shot("11-stock")
-    }
-
-    @Test fun commissions() {
-        sees("TELCHAR")
-        workshop("Commissions")
-        tap("Commissions"); tap("New commission")
-        rule.onNodeWithText("Piece").performTextInput("Test signet")
-        rule.onNodeWithText("Due (YYYY-MM-DD)").performTextInput(java.time.LocalDate.now().plusDays(3).toString())
-        tap("Save"); sees("Due in 3 days"); shot("12-commissions")
-    }
-
-    @Test fun benchMode() {
-        tap("Codex"); tap("Silversmithing")
-        val first = rule.onAllNodesWithText("Annealing", substring = true)
-        rule.waitUntil(10_000) { first.fetchSemanticsNodes().isNotEmpty() }
-        first.onFirst().performClick()
+        sees("Bench procedure"); shot("03-technique")
         rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Bench mode ›"))
         tap("Bench mode ›"); sees("Step 1 of", substring = true)
-        tap("Done, next ›"); sees("Step 2 of", substring = true); shot("13-bench-mode")
+        tap("Done, next ›"); sees("Step 2 of", substring = true); shot("04-bench-mode")
+    }
+
+    @Test fun agesAndSearch() {
+        tap("Ages"); rule.waitForIdle(); shot("05-ages")
+        tap("Hall"); rule.onAllNodes(hasText("Search") or hasContentDescription("Search")).onFirst().performClick()
+        rule.onAllNodes(hasSetTextAction()).onFirst().performTextInput("bezel")
+        sees("Bezel", substring = true); shot("06-search")
     }
 }

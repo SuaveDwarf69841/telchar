@@ -87,7 +87,7 @@ const views = {
       <a class="icon" href="#search" aria-label="Search">${ICON.search}</a></div>
       <p class="muted small" style="margin:0">Every technique of metal and stone, from the first hammered gold to modern CAD. Learn it, make it, log it.</p></div>
       <div class="plate" style="--accent:var(--ember)"><div class="row">${ring(m / n)}<div><div class="eb" style="--accent:var(--ember)">Mastery</div>
-      <h3 style="font-size:19px">${m} / ${C.techniques.length} techniques</h3><div class="lab">${P.marked.size} marked · ${C.eras.length} ages · ${C.tables.length} tables</div></div></div></div>
+      <h3 style="font-size:19px">${m} / ${C.techniques.length} techniques</h3><div class="lab">${P.marked.size} marked · ${C.eras.length} ages</div></div></div></div>
       ${(C.paths || []).length ? `<div class="sec"><div class="eb">Guided curriculum</div><h2>Learning paths</h2></div>` + C.paths.map(p => {
         const done = p.steps.filter(id => P.mastered.has(id)).length, next = tech(p.steps.find(id => !P.mastered.has(id)));
         return `<a class="plate" style="--accent:${p.accent}" href="#p-${p.id}"><div class="row"><div class="hex" style="--accent:${p.accent};width:44px;height:44px;font-size:13px">${esc(p.glyph)}</div>
@@ -185,7 +185,7 @@ const views = {
       `<div class="tbl"><table><thead><tr>${t.columns.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   },
   search() {
-    return header('Search the Codex', 'Techniques · ages · tables', '#5FE3D6', true) +
+    return header('Search the Codex', 'Techniques and ages', '#5FE3D6', true) +
       `<input class="field" id="q" type="search" placeholder="e.g. bezel, granulation, 18k solder" autocomplete="off" value="${esc(lastQ)}"><div id="results"></div>`;
   }
 };
@@ -243,7 +243,7 @@ const hist = [];
 function route(keepScroll) {
   const h = location.hash.slice(1) || 'hall';
   const m = h.match(/^([dtebpc])-(.+)$/);
-  const tab = m ? { d: 'codex', t: 'codex', e: 'ages', b: 'tables', p: 'hall', c: 'tables' }[m[1]] : h;
+  const tab = m ? { d: 'codex', t: 'codex', e: 'ages', b: 'hall', p: 'hall', c: 'hall' }[m[1]] : h;
   const html = m ? views[m[1]](m[2]) : (views[h] || views.hall)();
   const top = S.scrollTop;
   S.innerHTML = html;
@@ -268,7 +268,7 @@ fetch('codex.json').then(r => r.json()).then(data => {
   C = data;
   C.eras.sort((a, b) => a.start - b.start);
   const bi = document.getElementById('buildinfo');
-  if (bi && C.build) bi.innerHTML = `<b>${esc(C.build.cycle)}</b><br>${esc(C.build.note)}<br>${C.techniques.length} techniques · ${C.eras.length} ages · ${C.tables.length} tables`;
+  if (bi && C.build) bi.innerHTML = `<b>${esc(C.build.cycle)}</b><br>${esc(C.build.note)}<br>${C.techniques.length} techniques · ${C.eras.length} ages`;
   route(false);
 }).catch(() => { S.innerHTML = '<p class="empty">The codex could not be loaded. Reload the page to try again.</p>'; });
 }
