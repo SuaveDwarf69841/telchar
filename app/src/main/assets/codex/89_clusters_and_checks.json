@@ -1,0 +1,121 @@
+{
+ "techniques": [
+  {
+   "id": "halo-setting",
+   "discipline": "setting",
+   "title": "Halo settings",
+   "level": 4,
+   "time": "Several hours",
+   "summary": "A ring of small stones round a larger centre stone, so the centre looks bigger and brighter. The halo is usually a separate frame, bead or micro-pavé set, that the centre stone's claws rise through.",
+   "tools": ["Microscope", "Setting burs", "Gravers and beading tools", "Prong pusher", "Ring clamp"],
+   "materials": ["Halo frame (hand-made or cast)", "Small matched stones (melee)", "Centre stone and its claw head"],
+   "steps": [
+    {"t": "Size the halo", "d": "Make or choose a halo frame whose inner edge sits just outside the centre stone's girdle."},
+    {"t": "Lay out the melee", "d": "Space the small stones evenly round the frame, adjusting gaps so they meet without a big space at the end."},
+    {"t": "Set the halo stones", "d": "Drill, seat and bead-set or claw-set each small stone, keeping them level."},
+    {"t": "Join the head", "d": "Solder or assemble the halo with the centre head, before setting the centre stone."},
+    {"t": "Set the centre", "d": "Set the centre stone last, then check every stone under the microscope."}
+   ],
+   "specs": [["Halo gap", "Just outside the centre girdle"], ["Melee", "Matched size and colour"], ["Order", "Halo first, centre last"]],
+   "pitfalls": ["Uneven spacing leaves an obvious gap at one point.", "Heating after setting melee can damage them or loosen the beads.", "A halo too large makes the centre look small instead of bigger."],
+   "tips": ["Lay the melee out on wax round the frame before drilling.", "A thin knife edge on the outside of the halo keeps it light."],
+   "safety": ["Work over a tray: melee is tiny and easy to lose."],
+   "eras": ["art-deco", "edwardian", "modern"],
+   "related": ["bead-setting", "pave-setting", "prong-setting"]
+  },
+  {
+   "id": "cluster-setting",
+   "discipline": "setting",
+   "title": "Cluster settings",
+   "level": 3,
+   "time": "2–4 hours",
+   "summary": "Several stones gathered into a flower or dome shape, each held in its own claws or collet on a shared gallery. Georgian and Victorian clusters are classic, and the same method suits mixed stones and colours.",
+   "tools": ["Dapping block (for a domed gallery)", "Drill and setting burs", "Soldering kit", "Prong pusher", "Ring clamp"],
+   "materials": ["Sheet for the gallery or plate", "Wire for claws, or tube for collets", "Stones of matching or graded sizes"],
+   "steps": [
+    {"t": "Design the cluster", "d": "Arrange the stones on paper or wax to decide the pattern: usually one centre with six or eight round it."},
+    {"t": "Make the gallery", "d": "Cut a plate to the outline, dome it slightly if wanted, and drill a hole under each stone."},
+    {"t": "Add claws or collets", "d": "Solder claws or tube collets over each hole, sharing claws between neighbours where they meet."},
+    {"t": "Mount", "d": "Solder the cluster to the shank or finding."},
+    {"t": "Set", "d": "Seat and set each stone, working from the centre outward."}
+   ],
+   "specs": [["Classic layout", "1 centre + 6 or 8"], ["Claws", "Shared between neighbours"], ["Order", "Centre outward"]],
+   "pitfalls": ["Too many claws crowd the stones and hide them.", "Holes not centred under stones leave them sitting crooked.", "A flat gallery on a curved finger catches."],
+   "tips": ["Shared claws are stronger and cleaner than separate claws for each stone.", "Open the gallery underneath so light reaches every stone."],
+   "safety": ["Pickle and rinse well; acid trapped under a gallery corrodes later."],
+   "eras": ["georgian", "victorian", "edwardian"],
+   "related": ["prong-setting", "halo-setting", "doming-dapping"]
+  },
+  {
+   "id": "cufflinks",
+   "discipline": "silver",
+   "title": "Making cufflinks",
+   "level": 2,
+   "time": "2–3 hours a pair",
+   "summary": "A matching pair of decorative fronts joined to a back by a chain, solid bar or swivel finding, made to pass through shirt cuff holes. Like earrings, they are always made as a pair.",
+   "tools": ["Jeweller's saw", "Files", "Soldering kit", "Pliers"],
+   "materials": ["Sheet for fronts and backs", "Chain, solid bar, or swivel cufflink findings", "Hard and easy solder"],
+   "steps": [
+    {"t": "Make two fronts", "d": "Cut and finish both fronts at the same time, typically 15–20 mm across."},
+    {"t": "Choose the fixing", "d": "Chain and solid-bar links are made by hand; swivel backs are bought as findings and soldered on."},
+    {"t": "Make the joining bar or chain", "d": "For a solid link, solder a short post about 15 mm long between front and back; for a chain link, attach a short length of strong chain."},
+    {"t": "Solder", "d": "Solder the fixing to each front with easy solder, keeping it centred."},
+    {"t": "Match and finish", "d": "Compare the two, adjust until they match, and polish."}
+   ],
+   "specs": [["Fronts", "About 15–20 mm"], ["Bar length", "About 15 mm"], ["Fixing", "Chain, bar or swivel"]],
+   "pitfalls": ["A bar too short won't pass through a double cuff.", "Off-centre fixings make the link tilt on the cuff.", "Soft unhardened bars bend in use."],
+   "tips": ["Double (French) cuffs need a slightly longer bar than single cuffs.", "Tumble the finished pair to harden the bars and chains."],
+   "safety": ["Hold small parts in tweezers when soldering."],
+   "eras": ["edwardian", "art-deco", "modern"],
+   "related": ["earring-making", "pick-soldering", "clasps-findings"]
+  },
+  {
+   "id": "hallmarking-prep",
+   "discipline": "finishing",
+   "title": "Preparing work for hallmarking",
+   "level": 1,
+   "time": "Varies",
+   "summary": "Getting finished work ready for an assay office: checking the metal is to standard, leaving space for the mark, and sending it in at the right stage. In countries with compulsory hallmarking, such as the UK, pieces over the weight threshold must be marked before they are sold as precious metal.",
+   "tools": ["Scales", "Notebook or online account with the assay office", "Packing materials"],
+   "materials": ["Finished or nearly finished pieces", "Registered sponsor's mark (in the UK)"],
+   "steps": [
+    {"t": "Check the rules", "d": "Find out whether your country requires hallmarking and the weight thresholds; in the UK they are 7.78 g for silver, 1 g for gold, 0.5 g for platinum and 1 g for palladium."},
+    {"t": "Register a sponsor's mark", "d": "In the UK, register a sponsor's (maker's) mark with an assay office before sending work."},
+    {"t": "Use standard materials", "d": "Make the whole piece in the declared fineness, with solders that keep it above standard."},
+    {"t": "Leave a space", "d": "Leave a flat, accessible area for the mark, often inside a ring shank or on a clasp."},
+    {"t": "Send before final polish", "d": "Send pieces before the final polish, because marking can distort the surface around it."},
+    {"t": "Finish", "d": "Re-polish and set stones after the pieces return, if needed."}
+   ],
+   "specs": [["UK thresholds", "Silver 7.78 g, gold 1 g, platinum 0.5 g, palladium 1 g"], ["Send", "Before final polish"], ["Mark space", "Flat and accessible"]],
+   "pitfalls": ["Low-grade solder can make a piece fail assay.", "No room for the mark means it lands somewhere unsightly or can't be applied.", "Sending stone-set work risks damage when marked; laser marking avoids some of this."],
+   "tips": ["Ask the assay office about laser marking for delicate or finished pieces.", "Keep a log of what you sent and when, for your records."],
+   "safety": ["Pack work securely and insure it in transit."],
+   "eras": ["medieval", "modern"],
+   "related": ["filing-finishing", "silver-soldering", "karat-alloying"]
+  },
+  {
+   "id": "casting-defects",
+   "discipline": "casting",
+   "title": "Reading casting defects",
+   "level": 3,
+   "time": "Reference",
+   "summary": "How to tell what went wrong from the casting itself, and what to change next time. Most defects come from a handful of causes: metal or flask temperature, spruing, investment mixing and dirty metal.",
+   "tools": ["Loupe or microscope", "Notebook of casting settings"],
+   "materials": ["Failed castings to examine"],
+   "steps": [
+    {"t": "Incomplete fill", "d": "Rounded, unfilled edges mean the metal or flask was too cold, the sprue too thin, or not enough force or metal."},
+    {"t": "Shrinkage porosity", "d": "Ragged holes near the sprue or in thick parts mean the sprue was too thin or on the wrong part, so the piece fed itself as it cooled."},
+    {"t": "Gas porosity", "d": "Small round holes spread through the metal mean overheated metal, dirty scrap or too little flux."},
+    {"t": "Fins and flashing", "d": "Thin fins of metal show the investment cracked, usually from heating the flask too fast or handling it too soon."},
+    {"t": "Bubbles (nodules)", "d": "Little balls of metal on the surface are air bubbles that clung to the wax in the investment; debubble and paint the wax with investment or a wetting agent."},
+    {"t": "Rough surface", "d": "A rough skin means the flask was too hot, the burnout was incomplete, or the investment was mixed wrongly."}
+   ],
+   "specs": [["Holes near sprue", "Shrinkage: thicken or move the sprue"], ["Round holes throughout", "Gas: cleaner metal, less heat"], ["Fins", "Cracked investment: slower burnout"]],
+   "pitfalls": ["Changing several settings at once hides which one fixed the problem.", "Recycling too much old metal builds up gas porosity."],
+   "tips": ["Record flask temperature, metal temperature and weights for every cast.", "Use a wetting agent on waxes to stop bubbles sticking."],
+   "safety": ["Cut open bad castings with care; porous metal can hold investment and pickle."],
+   "eras": ["modern"],
+   "related": ["lost-wax-casting", "wax-trees", "centrifugal-casting"]
+  }
+ ]
+}
