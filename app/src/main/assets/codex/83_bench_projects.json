@@ -112,24 +112,32 @@
    ],
    "steps": [
     {
-     "t": "Flux the joint",
-     "d": "Flux the joint and the solder chip."
+     "t": "Prepare the pick",
+     "d": "Use a titanium pick, because solder doesn't stick to titanium when it's cold and it survives the flame. File the tip to a fine point and keep it clean."
+    },
+    {
+     "t": "Flux the joint and solder",
+     "d": "Fit the joint closely and flux it. Put a few small pallions of solder on the soldering block and flux them too."
     },
     {
      "t": "Ball the solder",
-     "d": "Heat the chip on the block until it draws up into a small bright ball."
+     "d": "Heat one pallion on the block with a small flame until it melts and pulls up into a small bright ball. A ball is easier to pick up and place than a flat chip."
     },
     {
      "t": "Pick it up",
-     "d": "Touch the pick to the ball; it sticks to the pick's tip."
+     "d": "While the ball is still hot, touch the pick's tip to it. It sticks to the tip. If it won't stick, warm the pick tip briefly in the flame."
     },
     {
      "t": "Heat the work",
-     "d": "Bring the work up to soldering temperature."
+     "d": "Hold the pick out of the flame and heat the work until the flux turns glassy and clear, which means the metal is close to soldering temperature."
     },
     {
      "t": "Place the solder",
-     "d": "Touch the ball to the joint. When the work is hot enough, the solder leaves the pick and flows into the joint."
+     "d": "Touch the ball to the joint, keeping the flame on the work. When the metal is hot enough, the solder leaves the pick and flows into the joint in a flash. If the ball stays stuck to the pick, the work isn't hot enough yet."
+    },
+    {
+     "t": "Stop heating",
+     "d": "Take the flame away as soon as the solder has flowed through the joint. Quench and pickle as usual."
     }
    ],
    "specs": [
@@ -291,24 +299,32 @@
    ],
    "steps": [
     {
-     "t": "Anneal",
-     "d": "Anneal and pickle the sheet, then dry it thoroughly."
+     "t": "Choose the texture",
+     "d": "Use something flat and firm with a pattern: watercolour paper, lace, fabric, skeleton leaves, feathers or a cut paper stencil. Avoid anything hard, like steel mesh, unless your mill is meant for it, because it can damage the rollers."
+    },
+    {
+     "t": "Anneal and dry",
+     "d": "Anneal and pickle the sheet so it's as soft as possible, then dry it completely. Wet metal rusts the steel rollers."
     },
     {
      "t": "Make the sandwich",
-     "d": "Lay the texture on the metal and sandwich them between card or thin brass."
+     "d": "Lay the texture on the metal and sandwich both between two sheets of card or thin brass. This protects the rollers and spreads the pressure."
     },
     {
      "t": "Set the gap",
-     "d": "Close the rollers until the sandwich enters with firm resistance; test on scrap to find the setting."
+     "d": "Close the rollers until the sandwich starts to enter with firm resistance when you turn the handle. Test on a piece of scrap the same thickness first and note the setting."
     },
     {
      "t": "Roll once",
-     "d": "Roll the sandwich through in one smooth pass. Don't roll back."
+     "d": "Feed the sandwich in square and turn the handle in one smooth, steady pass. Don't stop or roll back; that doubles or smears the print."
     },
     {
      "t": "Inspect",
-     "d": "Peel the layers apart and check the print. Re-anneal before forming the textured sheet."
+     "d": "Peel the layers apart and look at the print in raking light. If it's faint, tighten the rollers a little and try a new piece; rolling the same piece again rarely lines up."
+    },
+    {
+     "t": "Re-anneal before forming",
+     "d": "Rolling stretches and hardens the sheet, and it often curves. Anneal it before sawing, doming or bending, and flatten it with a rawhide mallet."
     }
    ],
    "specs": [
