@@ -4,6 +4,8 @@
     <!-- checks GitHub for a newer release and installs it when you tap Update -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- a morning reminder for commissions that are due, only if you turn it on -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <application
         android:allowBackup="true"

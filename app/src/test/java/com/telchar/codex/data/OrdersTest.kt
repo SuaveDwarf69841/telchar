@@ -28,4 +28,9 @@ class OrdersTest {
     }
 
     @Test fun overpaidOwesNothing() = assertEquals(0.0, Orders.owed(Order(9, "x", "y", quote = 10.0, paid = 20.0)), 0.0)
+
+    @Test fun reminderListsLateAndTomorrow() =
+        assertEquals("Studs for Ben: 2 days late\nBangle for Eve: due tomorrow", Orders.reminder(list, today))
+
+    @Test fun noReminderWhenNothingIsClose() = assertEquals(null, Orders.reminder(list.take(1), today))
 }

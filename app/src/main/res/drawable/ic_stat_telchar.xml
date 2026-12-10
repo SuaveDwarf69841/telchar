@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- notification icon: a hexagon with an anvil-shaped notch, drawn in one colour -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M12,2L20.66,7V17L12,22L3.34,17V7Z M8,10H16V12H13.5V15H15.5V16.5H8.5V15H10.5V12H8Z" />
+</vector>

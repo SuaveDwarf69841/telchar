@@ -44,4 +44,11 @@ object Orders {
         1L -> "Due tomorrow"
         else -> "Due in $d days"
     }
+
+    /** The reminder to show today: late work and anything due today or tomorrow, or null if nothing is. */
+    fun reminder(list: List<Order>, today: LocalDate): String? {
+        val hits = queue(list, today).filter { o -> daysLeft(o, today)?.let { it <= 1 } == true }
+        if (hits.isEmpty()) return null
+        return hits.joinToString("\n") { "${it.piece.ifBlank { "Commission" }} for ${it.client.ifBlank { "a client" }}: ${dueLabel(it, today).lowercase()}" }
+    }
 }

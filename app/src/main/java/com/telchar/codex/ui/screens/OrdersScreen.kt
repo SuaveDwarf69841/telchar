@@ -59,6 +59,11 @@ fun OrdersScreen(nav: Nav) {
     var editing by remember { mutableStateOf<Order?>(null) }
     val queue = Orders.queue(orders, today)
     val done = orders.filter { it.status >= Orders.DONE }.sortedByDescending { it.due }
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    var remind by remember { mutableStateOf(com.telchar.codex.data.Reminders.enabled(ctx) && com.telchar.codex.data.Reminders.canNotify(ctx)) }
+    val ask = androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.RequestPermission()) { ok ->
+        remind = ok; com.telchar.codex.data.Reminders.set(ctx, ok)
+    }
 
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
@@ -73,6 +78,18 @@ fun OrdersScreen(nav: Nav) {
             item {
                 Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = Forge.Gold, onClick = { editing = Order(System.currentTimeMillis(), "", "") }) {
                     Text("New commission", style = MaterialTheme.typography.titleSmall, color = Forge.Gold)
+                }
+            }
+            item {
+                Row(Modifier.padding(horizontal = 20.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text("Morning reminders", style = MaterialTheme.typography.titleSmall, color = Forge.Text)
+                        Text("A notification at 8 am when work is due today, tomorrow or late", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                    }
+                    androidx.compose.material3.Switch(remind, { on ->
+                        if (on && android.os.Build.VERSION.SDK_INT >= 33 && !com.telchar.codex.data.Reminders.canNotify(ctx)) ask.launch(android.Manifest.permission.POST_NOTIFICATIONS)
+                        else { remind = on; com.telchar.codex.data.Reminders.set(ctx, on) }
+                    }, colors = androidx.compose.material3.SwitchDefaults.colors(checkedThumbColor = Forge.Void, checkedTrackColor = Forge.Gold))
                 }
             }
             if (orders.isEmpty()) item {
