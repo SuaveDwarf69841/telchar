@@ -243,6 +243,43 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     item(key = "rel-${r.id}") { TechniqueRow(r, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
                 }
             }
+            // techniques that point here, so you can find what builds on this one
+            val builds = codex.techniques.filter { o -> t.id in o.related && o.id !in t.related && o.id != t.id }
+            if (builds.isNotEmpty()) {
+                item { Section("Builds on this", color) }
+                builds.forEach { r ->
+                    item(key = "back-${r.id}") { TechniqueRow(r, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
+                }
+            }
+            val paths = codex.paths.filter { t.id in it.steps }
+            if (paths.isNotEmpty()) {
+                item {
+                    Section("On these learning paths", color)
+                    Box(Modifier.padding(horizontal = 16.dp)) {
+                        TagRow(paths.map { it.name }, Forge.Mithril) { name -> paths.firstOrNull { it.name == name }?.let { nav.path(it.id) } }
+                    }
+                }
+            }
+            val siblings = codex.techniquesFor(t.discipline)
+            val at = siblings.indexOfFirst { it.id == t.id }
+            if (at >= 0 && siblings.size > 1) {
+                item(key = "prevnext") {
+                    Row(Modifier.padding(start = 16.dp, end = 16.dp, top = 24.dp), horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(10.dp)) {
+                        siblings.getOrNull(at - 1)?.let { p ->
+                            Plate(Modifier.weight(1f), accent = Forge.Silver, onClick = { nav.technique(p.id) }) {
+                                Text("‹ Previous", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                                Text(p.title, style = MaterialTheme.typography.titleSmall, color = Forge.Text, maxLines = 2)
+                            }
+                        } ?: Spacer(Modifier.weight(1f))
+                        siblings.getOrNull(at + 1)?.let { n ->
+                            Plate(Modifier.weight(1f), accent = color, onClick = { nav.technique(n.id) }) {
+                                Text("Next ›", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                                Text(n.title, style = MaterialTheme.typography.titleSmall, color = Forge.Text, maxLines = 2)
+                            }
+                        } ?: Spacer(Modifier.weight(1f))
+                    }
+                }
+            }
         }
     }
 }
