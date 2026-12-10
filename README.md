@@ -6,8 +6,8 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 
 ## What's inside
 
-- **Codex:** 143 techniques across 8 disciplines, each with specs, tools, materials, tickable bench steps, labelled diagrams, heat maps, common failures, master's notes and safety. Bench mode shows the steps one at a time in large type and keeps the screen awake.
-- **Learning paths:** 12 guided curricula (first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop, fittings and findings, the repair bench, hollow and forged forms, rough stone to setting, the casting workshop, colour in the fire, your first collection) that track what you have mastered.
+- **Codex:** 143 techniques across 8 disciplines, each with specs, tools, materials, what to learn first, tickable bench steps, practice exercises, self-checks, labelled diagrams, heat maps, common failures, master's notes and safety. Bench mode shows the steps one at a time in large type and keeps the screen awake.
+- **Learning paths:** 13 guided curricula (start here: the apprentice year, first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop, fittings and findings, the repair bench, hollow and forged forms, rough stone to setting, the casting workshop, colour in the fire, your first collection) that track what you have mastered.
 - **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and today, with hallmarks, materials, iconic pieces and linked techniques.
 - **Search** across every technique and age.
 
@@ -42,4 +42,4 @@ Temperatures, solder flow points and alloy figures are typical values from commo
 
 ## Adding content
 
-Content lives in JSON so it can grow without touching code. Each technique can carry `figs`: vector diagrams written in a tiny drawing format (paths `p`, circles `c`, rects `r`, lines `l`, text `t`, with named colours such as `mith`, `ember`, `gold`, `metal`). A step can show a figure inline with `"f": index`, and `heat` adds marks to the technique's heat map. Run `python3 tools/validate_codex.py --strict` after editing.
+Content lives in JSON so it can grow without touching code. Each technique can carry `figs`: vector diagrams written in a tiny drawing format (paths `p`, circles `c`, rects `r`, lines `l`, text `t`, with named colours such as `mith`, `ember`, `gold`, `metal`). A step can show a figure inline with `"f": index`, and `heat` adds marks to the technique's heat map. Teaching fields: `prereqs` (technique ids to learn first), `practice` (graded exercises) and `checks` (how to judge your own work). Run `python3 tools/validate_codex.py --strict` after editing.
