@@ -59,6 +59,7 @@ class Nav(private val c: NavHostController) {
     fun search() = c.navigate("search")
     fun path(id: String) = c.navigate("path/$id")
     fun bench(id: String) = c.navigate("bench/$id")
+    fun level(n: Int) = c.navigate("level/$n")
     fun tab(route: String) = c.navigate(route) {
         popUpTo(c.graph.findStartDestination().id) { saveState = true }
         launchSingleTop = true
@@ -109,6 +110,7 @@ fun TelcharApp() {
                 composable("technique/{id}") { TechniqueScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("era/{id}") { EraScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("path/{id}") { PathScreen(nav, it.arguments?.getString("id").orEmpty()) }
+                composable("level/{n}") { com.telchar.codex.ui.screens.LevelScreen(nav, it.arguments?.getString("n")?.toIntOrNull() ?: 1) }
                 composable("bench/{id}") { com.telchar.codex.ui.screens.BenchModeScreen(nav, it.arguments?.getString("id").orEmpty()) }
             }
         }

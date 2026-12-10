@@ -1,5 +1,6 @@
 package com.telchar.codex.ui.screens
 
+import com.telchar.codex.ui.components.Eyebrow
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -49,6 +50,15 @@ fun CodexScreen(nav: Nav) {
                 Header("The Codex", "${codex.techniques.size} techniques · ${codex.disciplines.size} disciplines") {
                     IconButton(onClick = nav::search) { Icon(Icons.Outlined.Search, "Search", tint = Forge.Mithril) }
                 }
+            }
+            item {
+                Eyebrow("Browse by level", Forge.Mithril, Modifier.padding(start = 20.dp, top = 4.dp, bottom = 6.dp))
+                LazyRow(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    (1..5).filter { lv -> codex.techniques.any { it.level == lv } }.forEach { lv ->
+                        item { Tag("${levelName(lv)} · ${codex.techniques.count { it.level == lv }}", Forge.Mithril) { nav.level(lv) } }
+                    }
+                }
+                Eyebrow("Disciplines", Forge.Mithril, Modifier.padding(start = 20.dp, top = 14.dp, bottom = 2.dp))
             }
             items(codex.disciplines) { d ->
                 val color = Color(d.accent)
@@ -128,6 +138,25 @@ fun DisciplineScreen(nav: Nav, id: String) {
                         color = Forge.Muted,
                         modifier = Modifier.padding(20.dp),
                     )
+                }
+            }
+        }
+    }
+}
+
+/** Every technique at one level, across all disciplines, so you can find work that suits your skill. */
+@Composable
+fun LevelScreen(nav: Nav, level: Int) {
+    val codex = LocalCodex.current
+    val list = codex.techniques.filter { it.level == level }
+    ScreenBox {
+        LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
+            item { Header(levelName(level), "${list.size} techniques", onBack = { nav.back() }) }
+            codex.disciplines.forEach { d ->
+                val mine = list.filter { it.discipline == d.id }
+                if (mine.isNotEmpty()) {
+                    item(key = "d-" + d.id) { Eyebrow(d.name, Color(d.accent), Modifier.padding(start = 20.dp, top = 14.dp, bottom = 6.dp)) }
+                    items(mine, key = { it.id }) { t -> TechniqueRow(t, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
                 }
             }
         }
