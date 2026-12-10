@@ -26,6 +26,10 @@ class CodexTest {
         t.related.forEach { assertTrue("${t.id} links to $it", codex.technique(it) != null) }
     }
 
+    @Test fun prereqsResolve() = codex.techniques.forEach { t ->
+        t.prereqs.forEach { assertTrue("${t.id} needs $it", codex.technique(it) != null && it != t.id) }
+    }
+
     @Test fun pathsResolve() = codex.paths.forEach { p ->
         p.steps.forEach { assertTrue("${p.id} has $it", codex.technique(it) != null) }
     }

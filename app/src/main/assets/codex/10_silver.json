@@ -931,6 +931,20 @@
      962,
      "rose"
     ]
+   ],
+   "prereqs": [
+    "bench-setup"
+   ],
+   "practice": [
+    "Cut three 30 mm squares of 1 mm copper. Bend one cold until it resists, then anneal it and feel how easily it bends again.",
+    "In a dimmed room, heat a scrap of sterling and call out when you first see dull red. Note how long it took. Repeat until you can hit it within a few seconds every time.",
+    "Anneal a 20 cm length of wire coiled into a tight bundle, so it heats as one mass and doesn't melt at the ends."
+   ],
+   "checks": [
+    "Annealed metal bends smoothly with hand pressure and doesn't spring back much.",
+    "The surface is an even grey-white after pickling, with no shiny melted patches or blistering.",
+    "If the edges look glassy or rounded, the metal got too hot. Lower the flame and keep it moving.",
+    "A bend that cracks on the outside means it was not annealed fully, or it was quenched while still red."
    ]
   },
   {
@@ -1154,6 +1168,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "bench-setup"
+   ],
+   "practice": [
+    "Mix a small pot of pickle and label it with the date and what it is.",
+    "Solder a scrap joint, quench and pickle it, and time how long the flux and oxides take to clear warm versus cold."
+   ],
+   "checks": [
+    "After pickling, the piece is an even matt white or pale copper colour, with no glassy flux left.",
+    "A pink film means steel touched the pickle or the pickle is old and full of copper. Remove the steel or mix fresh pickle.",
+    "Pickle that has turned strongly blue is loaded with copper and should be changed.",
+    "Hollow pieces don't drip or fizz after rinsing in baking soda water."
    ]
   },
   {
@@ -1520,6 +1547,22 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "bench-setup",
+    "measuring-marking"
+   ],
+   "practice": [
+    "Saw ten straight lines 5 mm apart on 1 mm copper, staying just outside each scribed line.",
+    "Saw a row of curves and circles, then a square with sharp inside corners.",
+    "Drill and pierce a five-pointed star window without breaking a blade.",
+    "Saw your initials out of 0.8 mm copper as a final test."
+   ],
+   "checks": [
+    "Your cut stays within half a millimetre of the line all the way along.",
+    "The cut edge is vertical, not bevelled. A bevel means the frame was tilted.",
+    "You break fewer than one blade per practice piece. Frequent breaks mean too much forward pressure or a twisted frame.",
+    "Inside corners are sharp, not rounded."
    ]
   },
   {
@@ -1854,6 +1897,25 @@
      802,
      "red"
     ]
+   ],
+   "prereqs": [
+    "annealing",
+    "pickling",
+    "piercing-saw",
+    "filing-finishing"
+   ],
+   "practice": [
+    "Solder ten butt joints in 1 mm copper or silver wire rings. File each joint and check it has no gap or pit.",
+    "Solder a small square of wire onto a sheet with hard solder, then a second piece beside it with medium solder, without the first one moving.",
+    "Solder a jump ring closed on a chain without soldering the neighbouring links.",
+    "Solder a bezel strip into a ring, then onto a base plate."
+   ],
+   "checks": [
+    "The joint is invisible after filing: no line, gap or pinholes.",
+    "Solder flowed right through: it shows as a thin line on both sides of the joint.",
+    "Solder that sits in balls means the metal was not hot enough, or the joint was dirty.",
+    "Bend a practice joint until it breaks. A good joint breaks in the metal beside it, not along the seam.",
+    "Little or no excess solder means less cleaning: aim for small pallions."
    ]
   },
   {
@@ -2108,6 +2170,23 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "piercing-saw",
+    "silver-soldering",
+    "measuring-marking"
+   ],
+   "practice": [
+    "Make three plain copper bands in your own size before using silver.",
+    "Make one band in 2 mm round wire and one in 4 × 1.5 mm flat strip, and compare how differently they form.",
+    "Make a band exactly one size larger than your finger and check it on a ring gauge."
+   ],
+   "checks": [
+    "The ring slides onto the mandrel at the size you meant, within a quarter size.",
+    "Looking down from the top, it is perfectly round and the edges are parallel.",
+    "The seam is invisible from inside and outside.",
+    "The edges are square and smooth, and the inside is gently rounded for comfort."
    ]
   },
   {

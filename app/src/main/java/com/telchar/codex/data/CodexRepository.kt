@@ -94,6 +94,9 @@ object CodexRepository {
             related = optJSONArray("related").strings(),
             figures = parseFigures(optJSONArray("figs")),
             heat = parseHeat(optJSONArray("heat")),
+            prereqs = optJSONArray("prereqs").strings(),
+            practice = optJSONArray("practice").strings(),
+            checks = optJSONArray("checks").strings(),
         )
     }
 

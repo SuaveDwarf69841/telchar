@@ -153,6 +153,13 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                 }
             }
+            val before = t.prereqs.mapNotNull { codex.technique(it) }
+            if (before.isNotEmpty()) {
+                item { Section("Learn these first", color) }
+                before.forEach { r ->
+                    item(key = "pre-${r.id}") { TechniqueRow(r, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
+                }
+            }
             if (t.tools.isNotEmpty()) {
                 item {
                     Section("Tools", color)
@@ -224,6 +231,8 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                 }
             }
+            if (t.practice.isNotEmpty()) item { Callout("Practice exercises", t.practice, Forge.Mithril, "▸") }
+            if (t.checks.isNotEmpty()) item { Callout("Check your work", t.checks, Forge.Silver, "✓") }
             if (t.pitfalls.isNotEmpty()) item { Callout("Common failures", t.pitfalls, Forge.Ember, "✕") }
             if (t.tips.isNotEmpty()) item { Callout("Master's notes", t.tips, Forge.Gold, "✦") }
             if (t.safety.isNotEmpty()) item { Callout("Safety", t.safety, Forge.Rose, "!") }

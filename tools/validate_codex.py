@@ -42,6 +42,11 @@ for t in data["techniques"]:
     for s in t.get("specs", []):
         if len(s) != 2:
             errors.append(f"{where}: spec must be a [key, value] pair")
+    for r in t.get("prereqs", []):
+        if r not in tech:
+            errors.append(f"{where}: prerequisite '{r}' not found")
+        if r == t["id"]:
+            errors.append(f"{where}: lists itself as a prerequisite")
     for r in t.get("related", []):
         if r not in tech:
             warnings.append(f"{where}: related technique '{r}' not found")

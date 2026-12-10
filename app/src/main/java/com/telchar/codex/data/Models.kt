@@ -48,6 +48,12 @@ data class Technique(
     val related: List<String>,
     val figures: List<Figure> = emptyList(),
     val heat: List<HeatMark> = emptyList(),
+    /** Techniques to learn before this one. */
+    val prereqs: List<String> = emptyList(),
+    /** Graded practice exercises, as a teacher would set them. */
+    val practice: List<String> = emptyList(),
+    /** How to judge your own work without a teacher. */
+    val checks: List<String> = emptyList(),
 )
 
 data class Era(
