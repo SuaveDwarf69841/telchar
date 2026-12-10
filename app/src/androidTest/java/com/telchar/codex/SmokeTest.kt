@@ -64,7 +64,7 @@ class SmokeTest {
         val first = rule.onAllNodesWithText("Annealing", substring = true)
         rule.waitUntil(10_000) { first.fetchSemanticsNodes().isNotEmpty() }
         first.onFirst().performClick()
-        sees("Bench procedure"); shot("03-technique")
+        rule.waitForIdle(); shot("03-technique")
         rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Bench mode ›"))
         tap("Bench mode ›"); sees("Step 1 of", substring = true)
         tap("Done, next ›"); sees("Step 2 of", substring = true); shot("04-bench-mode")

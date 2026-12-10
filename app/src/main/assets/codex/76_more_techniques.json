@@ -1,0 +1,146 @@
+{
+ "techniques": [
+  {
+   "id": "bead-setting",
+   "discipline": "setting",
+   "title": "Bead and bright-cut setting",
+   "level": 4,
+   "time": "30–60 min per stone",
+   "summary": "Holding small stones with beads of metal raised from the surface around them with a graver, then cutting bright facets around the seat so the stone sits in a frame of light. It is the classic way to set small diamonds in a flat surface.",
+   "tools": ["Graver handle with onglette and flat gravers", "Bright-cut (flat) graver", "Beading tools in several sizes", "Ball and setting burs", "Setter's shellac stick or engraving block", "Optivisor or microscope"],
+   "materials": ["Round faceted stones, usually under 3 mm", "Metal at least as thick as the stone's depth"],
+   "steps": [
+    {"t": "Mark and drill", "d": "Mark the stone centres, then drill a pilot hole a little smaller than the stone for light to come through."},
+    {"t": "Cut the seat", "d": "Open the hole with a setting bur the stone's size until the girdle sits just below the surface and the table is level."},
+    {"t": "Raise the beads", "d": "With an onglette graver, push into the metal beside the seat and lift a chip of metal towards the stone. Raise four beads for a single stone, or share beads between neighbours in a row."},
+    {"t": "Push the beads over", "d": "Push each raised chip over the girdle so it holds the stone, checking the stone stays level."},
+    {"t": "Round the beads", "d": "Seat a beading tool over each chip and rock it to form a round bead that grips the stone."},
+    {"t": "Bright-cut", "d": "With a flat graver, cut clean bright facets around the beads to frame the stone and remove the rough metal left by the raising."}
+   ],
+   "specs": [["Stones", "Usually 1–3 mm rounds"], ["Beads per stone", "4 for a single stone; shared in a line"], ["Seat depth", "Girdle just below the surface"]],
+   "pitfalls": ["Raising the bead from too close to the seat leaves too little metal and it breaks off.", "Uneven pressure tilts the stone; check the table after every bead.", "A dull graver tears the metal instead of cutting a bright facet."],
+   "tips": ["Practise raising and rounding beads on scrap without stones until every bead is the same size.", "Sharpen and polish the graver face; the bright-cut is only as bright as the graver."],
+   "safety": ["Keep the free hand behind the graver's path: a slipping graver cuts deep.", "Wear eye protection; small stones spring out when a bead slips."],
+   "eras": ["victorian", "edwardian", "art-deco"],
+   "related": ["pave-setting", "hand-engraving", "flush-setting"]
+  },
+  {
+   "id": "tension-setting",
+   "discipline": "setting",
+   "title": "Tension setting",
+   "level": 5,
+   "time": "Several hours",
+   "summary": "Holding a stone only by the spring of the band pressing on it from two sides, so it seems to float. It needs hard, springy metal, precise seats and a stone tough enough to take constant pressure.",
+   "tools": ["Ring mandrel and ring clamp", "Setting burs", "Hart bur or graver for the grooves", "Ring stretcher or a vise to spread the band", "Micrometer"],
+   "materials": ["Work-hardened, springy alloy such as hardened platinum, 18k or stainless steel", "Diamond, sapphire or ruby only"],
+   "steps": [
+    {"t": "Choose the metal and stone", "d": "Use only very hard stones such as diamond, sapphire and ruby, and a band made from a spring-tempered alloy thick enough to keep its grip."},
+    {"t": "Form the band", "d": "Make the band with an open gap a little narrower than the stone, and work-harden it fully by hammering or rolling."},
+    {"t": "Cut the seats", "d": "Cut a matching groove into each end of the gap at exactly the same height and angle, so the girdle bears evenly on both sides."},
+    {"t": "Spread and fit", "d": "Spread the gap slightly with the stretcher or vise, slide the stone into both grooves and let the band close on it."},
+    {"t": "Check the grip", "d": "Inspect from every angle that the girdle sits fully in both grooves, then press on the stone to make sure it can't move."}
+   ],
+   "specs": [["Stones", "Diamond, sapphire, ruby only"], ["Metal", "Spring-hard alloy, not annealed"], ["Groove depth", "Enough to cover the girdle fully"]],
+   "pitfalls": ["Soldering or annealing the band afterwards softens it and the stone falls out.", "Grooves at different heights put the stone under twisting stress and can chip it.", "Softer stones crack under the constant pressure."],
+   "tips": ["Most commercial tension rings are made with machined, heat-treated alloys; a hand-made version is best done as a 'tension-style' setting with hidden support.", "Resizing a true tension ring is rarely possible: get the size right first."],
+   "safety": ["A spring-loaded band can launch the stone when spread: work over a tray and wear eye protection."],
+   "eras": ["modernist", "modern"],
+   "related": ["bezel-setting", "platinum", "ring-shank"]
+  },
+  {
+   "id": "white-gold",
+   "discipline": "gold",
+   "title": "Working white gold",
+   "level": 3,
+   "time": "Varies",
+   "summary": "How white gold behaves differently at the bench from yellow: nickel whites are hard and can crack, palladium whites are softer and grey, and most white gold is rhodium plated to look truly white.",
+   "tools": ["Torch", "Rolling mill", "Files and abrasives", "Rhodium plating set"],
+   "materials": ["Nickel or palladium white gold", "Matching white gold solder", "Firescale-preventing flux"],
+   "steps": [
+    {"t": "Know your alloy", "d": "Nickel white golds are bright and hard but can cause skin reactions. Palladium white golds are softer, greyer and easier to work."},
+    {"t": "Anneal carefully", "d": "Anneal nickel white gold to a dull red and quench straight away; letting it cool slowly leaves it hard and prone to cracking."},
+    {"t": "Work in small steps", "d": "Roll and bend in small reductions and anneal often. Nickel white gold cracks if pushed too far between anneals."},
+    {"t": "Solder with white solder", "d": "Use white gold solder of the same karat so joins don't show yellow, and flux well against firescale."},
+    {"t": "Finish and plate", "d": "Polish fully, then rhodium plate for a bright white finish. Tell the customer the plating will wear and need renewing."}
+   ],
+   "specs": [["Anneal", "Dull red, then quench at once"], ["Solder", "White, same karat"], ["Finish", "Usually rhodium plated"]],
+   "pitfalls": ["Slow cooling after annealing leaves nickel white gold brittle.", "Yellow solder lines show clearly once the rhodium wears.", "Nickel white gold in contact with skin can cause allergic reactions."],
+   "tips": ["Palladium white gold is the better choice for anyone with a nickel allergy.", "When sizing a plated ring, re-plate the whole ring so the colour matches."],
+   "safety": ["Use ventilation when melting nickel alloys; the fumes are harmful."],
+   "eras": ["art-deco", "modern"],
+   "related": ["karat-alloying", "electroplating", "gold-soldering"]
+  },
+  {
+   "id": "filigree-soldering",
+   "discipline": "filigree",
+   "title": "Soldering filigree with powder solder",
+   "level": 4,
+   "time": "1–3 hours",
+   "summary": "Joining hundreds of fine wire contacts in one firing with filed solder powder and flux, the traditional way filigree is held together. It is a different skill from soldering with chips, all about even heat and just enough solder.",
+   "tools": ["Fine file or rasp to make solder filings", "Small sieve or salt shaker", "Soldering board or mesh", "Soft, bushy torch flame", "Fine brush"],
+   "materials": ["Filigree assembled from fine and twisted wire", "Solder filings, usually mixed with powdered borax", "Liquid flux"],
+   "steps": [
+    {"t": "Make the solder powder", "d": "File a strip of solder into fine filings and mix them with a little powdered borax."},
+    {"t": "Flux the work", "d": "Brush liquid flux over the whole filigree panel so it wets every contact."},
+    {"t": "Sprinkle the solder", "d": "Sieve a light, even dusting of solder powder over the work. Too much fills the spaces between wires."},
+    {"t": "Dry out", "d": "Warm the piece gently so the flux dries without bubbling and lifting the wires."},
+    {"t": "Heat evenly", "d": "Bring the whole panel up to temperature together with a soft flame. The solder flashes along the joints in one go."},
+    {"t": "Pickle and check", "d": "Pickle and look for joints that didn't take. Re-flux and add a little powder only where needed."}
+   ],
+   "specs": [["Solder", "Filings mixed with borax"], ["Flame", "Large and soft"], ["Coverage", "Light, even dusting"]],
+   "pitfalls": ["Too much powder floods the fine spaces and the lace look is lost.", "Uneven heat melts thin wires before the solder flows on thick ones.", "Bubbling flux lifts the wires out of place: dry it slowly."],
+   "tips": ["Fill the frame tightly so wires touch everywhere; solder bridges contacts but can't fill gaps.", "Fine silver wire is more forgiving to heat than sterling."],
+   "safety": ["Wear a dust mask when filing solder; cadmium-free solder only."],
+   "eras": ["etruscan", "byzantine", "mughal"],
+   "related": ["filigree-basics", "twisted-wire", "silver-soldering"]
+  },
+  {
+   "id": "basse-taille",
+   "discipline": "enamel",
+   "title": "Basse-taille enamel",
+   "level": 4,
+   "time": "1–3 days",
+   "summary": "Engraving or chasing a low-relief pattern into the metal, then flooding it with transparent enamel so the design shows through in deeper and lighter tones of colour. Fabergé's guilloché eggs are its best-known use.",
+   "tools": ["Gravers or chasing tools", "Engine-turning lathe (for guilloché), optional", "Enamel sifters and wet-packing tools", "Kiln", "Diamond files and alundum stones"],
+   "materials": ["Fine silver or high-karat gold", "Transparent enamels", "Counter-enamel"],
+   "steps": [
+    {"t": "Cut the relief", "d": "Engrave, chase or engine-turn a pattern into the surface. Deeper cuts will show as darker colour under the enamel."},
+    {"t": "Clean the metal", "d": "Degrease and pickle so the cut surface is bright; brightness is what shines through transparent enamel."},
+    {"t": "Counter-enamel", "d": "Fire a coat of enamel on the back so the piece doesn't warp."},
+    {"t": "Wet-pack transparent enamel", "d": "Pack a thin, even layer of washed transparent enamel over the relief and fire."},
+    {"t": "Build the layers", "d": "Add and fire more thin layers until the surface is just above the metal edges."},
+    {"t": "Stone and polish", "d": "Stone the enamel level with alundum stones and water, then fire once more or polish to a gloss."}
+   ],
+   "specs": [["Metal", "Fine silver or high-karat gold"], ["Enamel", "Transparent, well washed"], ["Firing", "Typically 760–850 °C"]],
+   "pitfalls": ["Sterling's copper clouds transparent enamel; use fine silver or depletion-gild sterling first.", "Thick coats bubble and hide the relief.", "Unwashed enamel fines make the colour cloudy."],
+   "tips": ["Test each transparent colour on a sample of the same metal; some turn muddy on silver.", "A clear flux layer first can brighten colours on silver."],
+   "safety": ["Wet-pack rather than dry-sift where possible; enamel dust should not be breathed.", "Use kiln gloves and eye protection when opening the kiln."],
+   "eras": ["medieval", "renaissance", "edwardian"],
+   "related": ["enamel-basics", "champleve", "hand-engraving"]
+  },
+  {
+   "id": "sand-casting",
+   "discipline": "casting",
+   "title": "Sand casting with casting clay",
+   "level": 3,
+   "time": "1–2 hours",
+   "summary": "Pressing a model into fine, oil-bound casting sand held in a two-part flask, removing it, and pouring molten metal into the impression. It needs no kiln or wax and gives a casting in an afternoon, ideal for chunky rings, ingots and simple forms.",
+   "tools": ["Two-part casting flask (Delft-style)", "Casting sand or clay", "Crucible and tongs", "Torch able to melt the metal", "Talc or parting powder", "Thin rod or knife for cutting sprues"],
+   "materials": ["A hard model (metal, hard wax or plastic)", "Clean scrap or casting grain", "Flux for melting"],
+   "steps": [
+    {"t": "Pack the first half", "d": "Fill the first flask half with sand and press it down firmly and evenly."},
+    {"t": "Press the model", "d": "Press the model halfway into the sand, dust with parting powder, fit the second half and pack it too."},
+    {"t": "Open and remove", "d": "Separate the halves carefully and lift the model out, leaving a clean impression in both."},
+    {"t": "Cut sprue and vents", "d": "Cut a funnel-shaped sprue from the top of the flask to the impression, and thin vents so air can escape."},
+    {"t": "Melt and pour", "d": "Close the flask, melt the metal with a little flux, and pour in one steady, quick stream."},
+    {"t": "Break out", "d": "Let it cool, open the flask, cut off the sprue and finish the casting."}
+   ],
+   "specs": [["Model", "Hard, no undercuts"], ["Sprue", "Wide funnel at the top"], ["Pour", "One steady stream"]],
+   "pitfalls": ["Undercuts tear the sand when the model comes out.", "Loose packing gives rough, rounded castings.", "Too few vents trap air and the casting comes out incomplete."],
+   "tips": ["Make the model a touch larger to allow for finishing.", "Reuse the sand, but scrape off the burnt layer that touched the metal."],
+   "safety": ["Pour over a tray of sand, never over concrete, which can spall when hot metal hits it.", "Wear leather boots, a face shield and cotton or wool clothing when pouring."],
+   "eras": ["bronze-age", "viking", "modern"],
+   "related": ["cuttlebone-casting", "lost-wax-casting", "filing-finishing"]
+  }
+ ]
+}
