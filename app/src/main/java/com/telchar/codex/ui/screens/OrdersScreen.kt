@@ -61,6 +61,12 @@ fun OrdersScreen(nav: Nav) {
     val done = orders.filter { it.status >= Orders.DONE }.sortedByDescending { it.due }
     val ctx = androidx.compose.ui.platform.LocalContext.current
     var remind by remember { mutableStateOf(com.telchar.codex.data.Reminders.enabled(ctx) && com.telchar.codex.data.Reminders.canNotify(ctx)) }
+    val saver = androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.CreateDocument("text/csv")) { uri ->
+        if (uri != null) {
+            val ok = runCatching { ctx.contentResolver.openOutputStream(uri)?.use { it.write(Orders.csv(orders).toByteArray()) } }.isSuccess
+            android.widget.Toast.makeText(ctx, if (ok) "Commissions saved" else "Couldn't save the file", android.widget.Toast.LENGTH_SHORT).show()
+        }
+    }
     val ask = androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.RequestPermission()) { ok ->
         remind = ok; com.telchar.codex.data.Reminders.set(ctx, ok)
     }
@@ -97,6 +103,10 @@ fun OrdersScreen(nav: Nav) {
                     style = MaterialTheme.typography.bodyMedium, color = Forge.Muted, modifier = Modifier.padding(horizontal = 20.dp, vertical = 10.dp))
             }
             items(queue, key = { it.id }) { o -> OrderPlate(o, today) { editing = o } }
+            if (orders.isNotEmpty()) item {
+                Text("Save as a spreadsheet (CSV) ›", style = MaterialTheme.typography.labelLarge, color = Forge.Gold,
+                    modifier = Modifier.padding(horizontal = 20.dp, vertical = 10.dp).clickable { saver.launch("telchar-commissions-${LocalDate.now()}.csv") })
+            }
             if (done.isNotEmpty()) {
                 item {
                     Text(if (showDone) "Hide collected (${done.size})" else "Show collected (${done.size})", style = MaterialTheme.typography.labelLarge, color = Forge.Muted,

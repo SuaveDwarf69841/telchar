@@ -51,4 +51,15 @@ object Orders {
         if (hits.isEmpty()) return null
         return hits.joinToString("\n") { "${it.piece.ifBlank { "Commission" }} for ${it.client.ifBlank { "a client" }}: ${dueLabel(it, today).lowercase()}" }
     }
+
+    private fun money(d: Double) = String.format(java.util.Locale.ROOT, "%.2f", d)
+
+    private fun cell(v: String) = if (v.any { it == ',' || it == '"' || it == '\n' }) "\"" + v.replace("\"", "\"\"") + "\"" else v
+
+    /** A spreadsheet-ready list of every commission, for the books. */
+    fun csv(list: List<Order>): String =
+        (listOf("Client,Piece,Due,Stage,Quote,Paid,Owed,Contact,Notes") + list.sortedBy { it.due }.map { o ->
+            listOf(o.client, o.piece, o.due, STATUS[o.status.coerceIn(0, DONE)], money(o.quote), money(o.paid), money(owed(o)), o.contact, o.notes)
+                .joinToString(",") { cell(it) }
+        }).joinToString("\n")
 }

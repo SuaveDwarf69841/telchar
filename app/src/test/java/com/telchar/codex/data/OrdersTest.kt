@@ -33,4 +33,9 @@ class OrdersTest {
         assertEquals("Studs for Ben: 2 days late\nBangle for Eve: due tomorrow", Orders.reminder(list, today))
 
     @Test fun noReminderWhenNothingIsClose() = assertEquals(null, Orders.reminder(list.take(1), today))
+
+    @Test fun csvQuotesAwkwardCells() {
+        val csv = Orders.csv(listOf(Order(1, "Smith, Ana", "Ring \"Rose\"", "2026-12-20", 400.0, 100.0, 3, notes = "size N\nyellow")))
+        assertEquals("Client,Piece,Due,Stage,Quote,Paid,Owed,Contact,Notes\n\"Smith, Ana\",\"Ring \"\"Rose\"\"\",2026-12-20,At the bench,400.00,100.00,300.00,,\"size N\nyellow\"", csv)
+    }
 }
