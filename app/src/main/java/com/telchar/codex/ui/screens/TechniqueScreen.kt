@@ -172,6 +172,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Eyebrow("Bench procedure", color = color, modifier = Modifier.weight(1f))
+                        Text("Bench mode ›", style = MaterialTheme.typography.labelLarge, color = color, modifier = Modifier.clickable { nav.bench(t.id) }.padding(end = 14.dp))
                         Text(
                             "$doneSteps/${t.steps.size}" + if (doneSteps > 0) "  ↺" else "",
                             style = MaterialTheme.typography.labelMedium,

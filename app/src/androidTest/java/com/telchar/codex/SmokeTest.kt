@@ -115,4 +115,14 @@ class SmokeTest {
         rule.onNodeWithText("Due (YYYY-MM-DD)").performTextInput(java.time.LocalDate.now().plusDays(3).toString())
         tap("Save"); sees("Due in 3 days"); shot("12-commissions")
     }
+
+    @Test fun benchMode() {
+        tap("Codex"); tap("Silversmithing")
+        val first = rule.onAllNodesWithText("Annealing", substring = true)
+        rule.waitUntil(10_000) { first.fetchSemanticsNodes().isNotEmpty() }
+        first.onFirst().performClick()
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Bench mode ›"))
+        tap("Bench mode ›"); sees("Step 1 of", substring = true)
+        tap("Done, next ›"); sees("Step 2 of", substring = true); shot("13-bench-mode")
+    }
 }
