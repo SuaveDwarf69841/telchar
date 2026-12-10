@@ -1,0 +1,1123 @@
+{
+ "techniques": [
+  {
+   "id": "workshop-safety",
+   "discipline": "silver",
+   "title": "Workshop safety",
+   "level": 1,
+   "time": "1 hour to learn, then always",
+   "summary": "Every apprenticeship starts with safety: torches and gas, acids and chemicals, spinning machines, dust and fumes. Apprenticeship standards in the UK, Australia and the US all put it first, because a careless habit learned early can cost a finger, an eye or your lungs.",
+   "tools": [
+    "Safety glasses",
+    "Fire extinguisher (dry powder or CO₂) and fire blanket",
+    "First aid kit with burn gel",
+    "Ventilation or extraction fan",
+    "Dust mask or respirator",
+    "Leather apron"
+   ],
+   "materials": [
+    "Safety data sheets for every chemical you use",
+    "Soapy water for leak testing"
+   ],
+   "steps": [
+    {
+     "t": "Know your torch and gas",
+     "d": "Store gas bottles upright, outside or in a ventilated place, and turn them off at the bottle when you finish. Check hoses and joints for leaks with soapy water: bubbles mean a leak. Fit flashback arrestors on oxygen-gas torches."
+    },
+    {
+     "t": "Keep a clear soldering area",
+     "d": "Solder on a fireproof surface away from paper, cloth and solvents. Keep a fire extinguisher and fire blanket within reach and know how to use them."
+    },
+    {
+     "t": "Handle chemicals properly",
+     "d": "Read the safety data sheet for every chemical: pickle, patina solutions, etchants, plating solutions. Label every container. Always add acid or powder to water, never the other way round. Wear glasses and gloves when mixing."
+    },
+    {
+     "t": "Ventilate",
+     "d": "Soldering fumes, flux, patinas, polishing dust and burning wax should be drawn away from your face. Work with a window open or an extractor fan, and wear a dust mask when polishing or sanding."
+    },
+    {
+     "t": "Respect spinning tools",
+     "d": "Tie back long hair, roll up loose sleeves, and take off rings and bracelets before using the flex shaft or polishing motor. Never polish chains loose on a motor; wrap them around a board, because a mop can snatch a chain and whip it round your fingers. Don't wear gloves on the polishing motor, where they can be caught."
+    },
+    {
+     "t": "Protect your eyes",
+     "d": "Wear safety glasses when drilling, grinding, sawing hard materials, using burs, pickling and casting. Use proper eye protection with laser welders and when looking at glowing platinum."
+    },
+    {
+     "t": "Treat burns straight away",
+     "d": "Cool a burn under cool running water for 20 minutes, then cover it loosely. Get medical help for large, deep or blistered burns, or burns from chemicals."
+    },
+    {
+     "t": "Keep it tidy",
+     "d": "Put tools back, sweep up filings, close chemical containers and switch off machines when you finish. Most workshop accidents happen in a cluttered space."
+    }
+   ],
+   "specs": [
+    [
+     "Gas leak test",
+     "Soapy water: bubbles mean a leak"
+    ],
+    [
+     "Mixing",
+     "Always acid or powder into water"
+    ],
+    [
+     "Burns",
+     "Cool running water, 20 minutes"
+    ]
+   ],
+   "pitfalls": [
+    "Leaving gas on at the bottle overnight.",
+    "Polishing chains loose on the motor.",
+    "Working in a closed room with flux, patina or wax fumes."
+   ],
+   "tips": [
+    "Make a one-page safety sheet for your bench and pin it up.",
+    "Know where your local hazardous waste drop-off is for spent chemicals."
+   ],
+   "safety": [
+    "If you smell gas, turn it off at the bottle, ventilate and don't light anything."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "bench-setup",
+    "pickling",
+    "flex-shaft"
+   ],
+   "practice": [
+    "Walk your workspace and write down every hazard you find, with how you'll deal with it.",
+    "Leak-test your torch hoses with soapy water.",
+    "Gather the safety data sheets for every chemical on your bench and file them together."
+   ],
+   "checks": [
+    "Every container is labelled and closed.",
+    "You can turn off the gas and find the fire extinguisher without looking.",
+    "No loose hair, sleeves or jewellery when you use spinning tools."
+   ],
+   "prereqs": []
+  },
+  {
+   "id": "metals-and-alloys",
+   "discipline": "gold",
+   "title": "Knowing your metals",
+   "level": 1,
+   "time": "Reference",
+   "summary": "What the common jewellery metals are, how pure they are, how they behave and how hot they melt. Apprentices are expected to know their materials: which metal suits which job, which solder to use and how much things weigh.",
+   "tools": [
+    "Calliper",
+    "Scales",
+    "Test kit for precious metals (optional)"
+   ],
+   "materials": [
+    "Small samples of copper, brass, sterling silver and gold"
+   ],
+   "steps": [
+    {
+     "t": "Understand fineness",
+     "d": "Fineness is parts of pure metal per thousand. Fine silver is 999, sterling 925 (92.5% silver, usually with copper), Britannia silver 958. Gold is described in karats out of 24 or in thousandths: 9k = 375, 14k = 585, 18k = 750, 22k = 916, 24k = 999. Platinum jewellery is usually 950."
+    },
+    {
+     "t": "Know the melting points",
+     "d": "Approximate melting points: fine silver 961 °C, sterling about 890 °C (it starts to soften lower), copper 1085 °C, fine gold 1064 °C, karat golds lower than fine gold, palladium about 1555 °C, platinum about 1768 °C. Solders melt below the metal they join: always check the solder maker's figures."
+    },
+    {
+     "t": "Know the weights",
+     "d": "Specific gravity tells you how heavy a metal is for its size. Roughly: copper 8.96, sterling 10.36, fine silver 10.49, 9k gold about 11.2, 14k about 13.1, 18k yellow about 15.5, fine gold 19.32, platinum 950 about 21. The same ring in 18k weighs about one and a half times the silver one."
+    },
+    {
+     "t": "Know how they behave",
+     "d": "Copper and fine silver are soft and forgiving. Sterling work-hardens and gets firescale. Karat golds vary: yellow is easy, white (nickel) gold is hard and springy, rose gold can crack if quenched hot. Platinum is dense and tough but needs very high heat."
+    },
+    {
+     "t": "Know colour and alloys",
+     "d": "Gold's colour comes from what it's mixed with: more silver makes it greener, more copper makes it redder, palladium or nickel make it white. White gold is often rhodium-plated to make it whiter."
+    },
+    {
+     "t": "Keep metals apart",
+     "d": "Keep separate files, sandpaper and pickle where you can, and separate scrap jars for each metal. Particles of one metal can contaminate another, and mixed scrap loses value."
+    }
+   ],
+   "specs": [
+    [
+     "Sterling",
+     "925"
+    ],
+    [
+     "18k gold",
+     "750"
+    ],
+    [
+     "Fine silver melts",
+     "961 °C"
+    ],
+    [
+     "Fine gold melts",
+     "1064 °C"
+    ]
+   ],
+   "pitfalls": [
+    "Using silver solder on gold, which shows as a grey line.",
+    "Quenching some rose golds while red hot, which can crack them.",
+    "Mixing scrap of different metals."
+   ],
+   "tips": [
+    "Make a sample board of each metal you use, labelled with fineness and weight.",
+    "Weigh pieces before and after to understand how much metal you remove in finishing."
+   ],
+   "safety": [
+    "Some white golds contain nickel, which many people are allergic to. Check what your alloy contains."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "karat-alloying",
+    "work-hardening",
+    "jewellery-math"
+   ],
+   "practice": [
+    "Make a labelled sample board of the metals you use.",
+    "Measure and weigh a copper square and a silver square of the same size, and compare their weights with the specific gravity figures."
+   ],
+   "checks": [
+    "You can name the fineness of sterling and 9k, 14k and 18k gold without looking.",
+    "You can predict which of two same-sized pieces will be heavier."
+   ],
+   "prereqs": [
+    "work-hardening"
+   ]
+  },
+  {
+   "id": "jewellery-math",
+   "discipline": "silver",
+   "title": "Bench maths",
+   "level": 1,
+   "time": "1 hour to learn",
+   "summary": "The calculations a jeweller does every day: blank length for a ring, metal weight for a piece, how much metal to cast from a wax, and how to mix a karat. Apprenticeship courses teach trade maths so you can plan work, buy metal and price it.",
+   "tools": [
+    "Calculator",
+    "Calliper",
+    "Ring gauge and size chart",
+    "Scales"
+   ],
+   "materials": [
+    "Notebook"
+   ],
+   "steps": [
+    {
+     "t": "Ring blank length",
+     "d": "For a ring, the strip length is π × (inside diameter + metal thickness). For example, a 17 mm inside diameter ring in 1.5 mm metal needs 3.1416 × 18.5 ≈ 58.1 mm. Add a little for wide bands and for the saw cut."
+    },
+    {
+     "t": "Ring size to diameter",
+     "d": "Look up the inside diameter on a size chart for your country's system. For US sizes, the inside diameter in mm is roughly 11.63 + 0.8128 × the size, so a US 7 is about 17.3 mm."
+    },
+    {
+     "t": "Volume and weight",
+     "d": "Work out the volume in cubic millimetres (length × width × thickness for strip), multiply by the metal's specific gravity and divide by 1000 to get grams. A 58 × 4 × 1.5 mm sterling strip is 348 mm³ × 10.36 ÷ 1000 ≈ 3.6 g."
+    },
+    {
+     "t": "Wax to metal",
+     "d": "Carving wax weighs roughly the same as water (specific gravity about 1.0), so metal weight ≈ wax weight × the metal's specific gravity. Add about 30–50% for the sprue and button."
+    },
+    {
+     "t": "Mixing a karat",
+     "d": "Fine gold needed = total weight × karat ÷ 24. To make 10 g of 18k, you need 7.5 g of fine gold and 2.5 g of alloy."
+    },
+    {
+     "t": "Converting units",
+     "d": "1 inch = 25.4 mm. 1 troy ounce = 31.1 g, and precious metal is priced in troy ounces or grams. Wire gauges (AWG/B&S) convert to mm with a chart; keep one by the bench."
+    },
+    {
+     "t": "Check the answer",
+     "d": "Always ask if the answer makes sense. A plain ring weighing 50 g, or a blank 5 mm long, means a slip in the sums."
+    }
+   ],
+   "specs": [
+    [
+     "Blank length",
+     "π × (ID + thickness)"
+    ],
+    [
+     "Weight (g)",
+     "Volume mm³ × SG ÷ 1000"
+    ],
+    [
+     "Karat gold",
+     "Total × karat ÷ 24"
+    ]
+   ],
+   "pitfalls": [
+    "Using outside diameter instead of inside diameter.",
+    "Forgetting the sprue when ordering casting metal.",
+    "Mixing inches and millimetres."
+   ],
+   "tips": [
+    "Write each calculation in your notebook next to the sketch of the piece.",
+    "Weigh finished pieces and compare with your estimate to learn how accurate you are."
+   ],
+   "safety": [],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "ring-shank",
+    "measuring-marking",
+    "karat-alloying"
+   ],
+   "practice": [
+    "Calculate the blank length for rings in sizes 5, 7 and 9 in 1.5 mm metal, then make one and check its size.",
+    "Calculate the weight of a 30 × 30 × 1 mm square in copper, silver and 18k gold, then weigh a real copper one."
+   ],
+   "checks": [
+    "Your ring comes out within a quarter size of your target.",
+    "Your weight estimates are within about 5% of the real weight."
+   ],
+   "prereqs": [
+    "measuring-marking"
+   ]
+  },
+  {
+   "id": "jewellery-drawing",
+   "discipline": "silver",
+   "title": "Drawing and reading designs",
+   "level": 2,
+   "time": "Ongoing",
+   "summary": "Sketching ideas, drawing a piece accurately in three views, and reading someone else's working drawing. Apprenticeship standards ask jewellers to interpret drawings and specifications and turn them into finished pieces, and a good drawing saves metal and mistakes.",
+   "tools": [
+    "Pencils (HB and 2H)",
+    "Fine black pen",
+    "Ruler, set square and compass",
+    "Circle and ellipse templates",
+    "Graph or isometric paper",
+    "Calliper"
+   ],
+   "materials": [
+    "Drawing paper",
+    "Coloured pencils or gouache for rendering"
+   ],
+   "steps": [
+    {
+     "t": "Sketch freely first",
+     "d": "Make lots of quick, small sketches to explore ideas. Don't worry about neatness; you're finding the shape."
+    },
+    {
+     "t": "Draw at actual size",
+     "d": "Redraw the chosen design at 1:1 scale, or 2:1 for small pieces, so you can see the true proportions and check that stones and parts fit."
+    },
+    {
+     "t": "Draw three views",
+     "d": "Draw the piece from the top, the front and the side, lined up with each other on the page. Together they show every dimension. A ring also needs a view of the profile of the shank."
+    },
+    {
+     "t": "Add the measurements",
+     "d": "Label widths, thicknesses, stone sizes, ring size and the metal. Mark finishes (polished, satin, textured) and any hallmark position."
+    },
+    {
+     "t": "Render the metal",
+     "d": "For a presentation drawing, show metal with strong contrast: bright highlights next to dark reflections. Polished metal reflects its surroundings, so it's never one flat grey. Stones show a bright table and darker facets."
+    },
+    {
+     "t": "Read other drawings",
+     "d": "When given a drawing, check the scale, read all the dimensions and notes before starting, and ask about anything unclear. Work out the order of making before you cut metal."
+    },
+    {
+     "t": "Keep your drawings",
+     "d": "Keep a sketchbook. Old drawings become a record of what you've made and ideas to come back to."
+    }
+   ],
+   "specs": [
+    [
+     "Scale",
+     "1:1, or 2:1 for small parts"
+    ],
+    [
+     "Views",
+     "Top, front and side"
+    ],
+    [
+     "Labels",
+     "Sizes, metal, stones, finishes"
+    ]
+   ],
+   "pitfalls": [
+    "Drawing only from the front, which hides the depth and fit.",
+    "Designing stones and settings that won't physically fit in the space."
+   ],
+   "tips": [
+    "Photocopy or trace the 1:1 drawing and glue it on the metal as a sawing template.",
+    "Draw the stone first, then the setting around it."
+   ],
+   "safety": [],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "measuring-marking",
+    "jewellery-math",
+    "wax-carving"
+   ],
+   "practice": [
+    "Draw a ring you own in top, front and side views at 2:1, with all measurements.",
+    "Design a pendant, draw it at 1:1, then make it in copper and compare."
+   ],
+   "checks": [
+    "Someone else could make the piece from your drawing without asking you questions.",
+    "The finished piece matches the drawing's measurements."
+   ],
+   "prereqs": [
+    "measuring-marking"
+   ]
+  },
+  {
+   "id": "gem-durability",
+   "discipline": "setting",
+   "title": "Stone hardness and care at the bench",
+   "level": 2,
+   "time": "Reference",
+   "summary": "Which stones can take heat, pickle, ultrasonic cleaners, steam and setting pressure, and which can't. Apprentice standards ask setters to choose methods that suit each stone's hardness. Knowing this stops you cracking an emerald or ruining an opal.",
+   "tools": [
+    "Loupe",
+    "Gem reference chart",
+    "Heat-shield gel"
+   ],
+   "materials": [
+    "Notebook for stone records"
+   ],
+   "steps": [
+    {
+     "t": "Know the hardness scale",
+     "d": "The Mohs scale ranks scratch resistance from 1 to 10. Diamond is 10; ruby and sapphire (corundum) are 9; topaz is 8; emerald and aquamarine (beryl) are 7.5–8; quartz, such as amethyst and citrine, is 7; peridot and tanzanite are around 6.5; opal 5.5–6.5; turquoise 5–6; pearl, coral and amber are much softer."
+    },
+    {
+     "t": "Know that hardness isn't toughness",
+     "d": "A hard stone can still be brittle or split along a cleavage plane. Diamond and topaz can cleave with a sharp knock; emerald is often included and fragile. Set them with even, gentle pressure."
+    },
+    {
+     "t": "Know what heat does",
+     "d": "Diamond, ruby and sapphire usually survive soldering heat if protected and cooled slowly, though treated stones may not. Emerald, opal, pearl, tanzanite, peridot, turquoise, amber, coral and most treated or filled stones must come out before any heating."
+    },
+    {
+     "t": "Know what pickle and chemicals do",
+     "d": "Pearls, coral, turquoise, malachite, lapis and other porous or carbonate stones are damaged by pickle, acids and some cleaners. Remove them or keep them out of the pot."
+    },
+    {
+     "t": "Know what cleaners do",
+     "d": "Ultrasonic cleaners and steam are safe for most diamond, ruby and sapphire, but can crack or damage emerald, opal, tanzanite, pearl, turquoise, fracture-filled stones and stones with inclusions. When unsure, clean by hand with warm soapy water."
+    },
+    {
+     "t": "Choose the setting",
+     "d": "Soft or brittle stones are safer in bezels, which protect the edges. Hard, tough stones suit claws, channels and pavé. Pointed corners on princess, marquise and pear shapes need V-prongs or bezels."
+    },
+    {
+     "t": "Record and check",
+     "d": "Before working on a customer's piece, identify each stone as far as you can, note any chips or treatments, and tell the customer about the risks."
+    }
+   ],
+   "specs": [
+    [
+     "Diamond",
+     "Mohs 10"
+    ],
+    [
+     "Ruby/sapphire",
+     "Mohs 9"
+    ],
+    [
+     "Emerald",
+     "Mohs 7.5–8, fragile, often oiled"
+    ],
+    [
+     "Opal",
+     "Mohs 5.5–6.5, heat-sensitive"
+    ]
+   ],
+   "pitfalls": [
+    "Heating a piece with an emerald or opal still set.",
+    "Putting a pearl in pickle.",
+    "Assuming a stone is natural and untreated."
+   ],
+   "tips": [
+    "If you're not sure what a stone is, treat it as fragile.",
+    "Keep a chart by the bench of stones that must come out before heat or cleaning."
+   ],
+   "safety": [],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "unsetting-stones",
+    "jewellery-cleaning",
+    "bezel-setting"
+   ],
+   "practice": [
+    "Make a chart of 15 common stones with their hardness and whether they can take heat, pickle, ultrasonic and steam.",
+    "Look at five stones under a loupe and note any chips, inclusions or signs of treatment."
+   ],
+   "checks": [
+    "You can say, without looking, which stones must come out before soldering.",
+    "You can name a suitable setting for a soft stone and for a pointed stone."
+   ],
+   "prereqs": [
+    "bezel-setting"
+   ]
+  },
+  {
+   "id": "tool-maintenance",
+   "discipline": "finishing",
+   "title": "Looking after your tools",
+   "level": 1,
+   "time": "A little every day",
+   "summary": "Keeping files clean, hammer faces and stakes polished, pliers smooth and burs sharp. Apprenticeship standards include maintaining your own tools, because every mark on a tool ends up on the work.",
+   "tools": [
+    "File card (wire brush for files)",
+    "Fine sandpaper and polishing paper",
+    "Polishing motor or flex shaft with fine compound",
+    "Light machine oil",
+    "Brass brush"
+   ],
+   "materials": [
+    "Cloths",
+    "Tool racks or rolls"
+   ],
+   "steps": [
+    {
+     "t": "Clean your files",
+     "d": "Brush files along the line of the teeth with a file card when they clog. Rub chalk into the teeth of fine files to stop metal sticking. Keep files for precious metal separate from those used on steel or base metal."
+    },
+    {
+     "t": "Store tools so they don't touch",
+     "d": "Store files, gravers and burs in racks or rolls so their edges don't rub against each other and dull."
+    },
+    {
+     "t": "Polish hammer faces and stakes",
+     "d": "Any scratch or dent on a hammer face, stake, mandrel or dapping punch transfers to the work. Sand them out with fine paper, then polish to a mirror finish."
+    },
+    {
+     "t": "Smooth your pliers",
+     "d": "Sand and polish the inside of plier jaws so they don't mark the metal. Round sharp edges. Keep some pliers with plastic or taped jaws for soft metal."
+    },
+    {
+     "t": "Look after burs and drills",
+     "d": "Keep burs in a labelled stand by type and size, lubricate them when cutting and replace them when they stop cutting cleanly. Blunt burs skid and overheat the work."
+    },
+    {
+     "t": "Keep steel from rusting",
+     "d": "Wipe steel tools with a lightly oiled cloth, especially near the pickle pot, whose fumes cause rust. Store them away from the pickle."
+    },
+    {
+     "t": "Service machines",
+     "d": "Follow the maker's instructions to lubricate the flex shaft and its handpiece, replace worn motor brushes and check cables and cords."
+    }
+   ],
+   "specs": [
+    [
+     "Hammer faces",
+     "Mirror polished"
+    ],
+    [
+     "Files",
+     "Clean with a file card"
+    ],
+    [
+     "Steel",
+     "Lightly oiled, away from pickle"
+    ]
+   ],
+   "pitfalls": [
+    "Throwing files into a drawer together.",
+    "Storing tools next to the pickle pot.",
+    "Using a marked hammer for planishing."
+   ],
+   "tips": [
+    "Spend five minutes at the end of each day cleaning and putting tools away.",
+    "Keep a set of polished tools only for finishing work."
+   ],
+   "safety": [
+    "Polish tools with the same care as jewellery: hold them below the centre of the mop and keep long hair tied back."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "bench-setup",
+    "graver-sharpening",
+    "flex-shaft"
+   ],
+   "practice": [
+    "Polish the face of your planishing hammer and a dapping punch to a mirror finish.",
+    "Clean and sort your files and burs into racks."
+   ],
+   "checks": [
+    "Your hammer face reflects your eye clearly with no scratches.",
+    "Planished metal shows no marks from the tools.",
+    "No rust on any steel tool."
+   ],
+   "prereqs": [
+    "bench-setup"
+   ]
+  },
+  {
+   "id": "quality-control",
+   "discipline": "finishing",
+   "title": "Checking work before it leaves the bench",
+   "level": 2,
+   "time": "10–15 min per piece",
+   "summary": "Inspecting a finished piece against the standard a workshop expects. Apprentices are taught to check their own work all the way through, and to spot defects such as porosity, firescale, weak joints and loose stones before a customer does.",
+   "tools": [
+    "10× loupe",
+    "Bright light",
+    "Calliper",
+    "Ring gauge and mandrel",
+    "Scales"
+   ],
+   "materials": [
+    "Checklist",
+    "Cotton cloth or nylon stocking for snag testing"
+   ],
+   "steps": [
+    {
+     "t": "Check the size and dimensions",
+     "d": "Measure the piece against the order or drawing: ring size on the mandrel, lengths, widths and stone sizes with the calliper. Weigh it if that's specified."
+    },
+    {
+     "t": "Check the metal surface",
+     "d": "Under the loupe and a bright light, look for file marks, scratches, pits, porosity, firescale clouds, solder lines and polishing compound left in corners. Turn the piece so light catches every surface."
+    },
+    {
+     "t": "Check every joint",
+     "d": "Look for gaps, pits or lines at every solder or weld joint. A visible line usually means an incomplete joint that can break."
+    },
+    {
+     "t": "Check the stones",
+     "d": "Each stone should be level, secure and undamaged. Push each one gently with a fingernail and shake the piece next to your ear; nothing should move or rattle. Look for chips around claws and bezels."
+    },
+    {
+     "t": "Snag test",
+     "d": "Run a cotton cloth or nylon stocking over claws, beads and edges. Anything that catches will catch on clothes and hair, so it needs smoothing."
+    },
+    {
+     "t": "Check moving parts",
+     "d": "Open and close every clasp, hinge and catch several times. Check that chains hang straight and that earrings sit as they should."
+    },
+    {
+     "t": "Check stamps and finish",
+     "d": "Make sure required stamps or hallmarks are clear, and that the finish matches what was ordered. Clean off fingerprints and polish dust."
+    },
+    {
+     "t": "Fix, then re-check",
+     "d": "If anything fails, fix it and go through the checklist again. It's always cheaper than a return."
+    }
+   ],
+   "specs": [
+    [
+     "Magnification",
+     "10× loupe"
+    ],
+    [
+     "Stones",
+     "Level, secure, no chips"
+    ],
+    [
+     "Snag test",
+     "Cloth or stocking"
+    ]
+   ],
+   "pitfalls": [
+    "Only checking the front of a piece.",
+    "Skipping the check because you're short of time.",
+    "Missing compound left in claws and galleries."
+   ],
+   "tips": [
+    "Write your own checklist and keep it by the bench.",
+    "Look at the piece the next morning with fresh eyes."
+   ],
+   "safety": [],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "casting-defects",
+    "firescale",
+    "hallmarking-prep"
+   ],
+   "practice": [
+    "Inspect three pieces you've made with the checklist and write down every fault you find.",
+    "Ask a friend to try your clasps and comment on anything awkward."
+   ],
+   "checks": [
+    "Your checklist finds the faults before anyone else does.",
+    "Pieces pass the snag test and the rattle test."
+   ],
+   "prereqs": [
+    "filing-finishing",
+    "silver-soldering"
+   ]
+  },
+  {
+   "id": "repair-intake",
+   "discipline": "finishing",
+   "title": "Taking in repairs",
+   "level": 2,
+   "time": "10–20 min per job",
+   "summary": "Receiving a customer's piece, inspecting it with them, recording it and agreeing a price and the risks before work starts. Apprenticeship standards include talking to customers, pricing work and security, because a repair business depends on trust and clear records.",
+   "tools": [
+    "10× loupe",
+    "Scales",
+    "Calliper and ring gauge",
+    "Camera or phone",
+    "Job envelopes or bags with numbered tickets"
+   ],
+   "materials": [
+    "Repair forms",
+    "Pen"
+   ],
+   "steps": [
+    {
+     "t": "Look at it together",
+     "d": "Inspect the piece with the customer in front of you, under a loupe. Check every claw and stone, the shank, clasps and joints, and point out existing damage."
+    },
+    {
+     "t": "Describe it in writing",
+     "d": "Write down the metal, the stones (as 'white stone' or 'red stone' if you're not sure what they are), the weight, the size, the condition and any marks. Don't name a stone or metal you haven't tested."
+    },
+    {
+     "t": "Photograph it",
+     "d": "Take photos from several angles, including close-ups of damage. They protect both you and the customer."
+    },
+    {
+     "t": "Agree the work",
+     "d": "Write down exactly what will be done, the price or an estimate, and the date it will be ready. Mention anything you might find once you start, such as worn claws."
+    },
+    {
+     "t": "Explain the risks",
+     "d": "Tell the customer about any risks: old claws may break, fragile or treated stones may be damaged by heat, and the piece may look different after polishing. Get their agreement in writing."
+    },
+    {
+     "t": "Bag and secure it",
+     "d": "Put the piece in a numbered envelope or bag with the form, give the customer the matching ticket, and lock it away when not being worked on."
+    },
+    {
+     "t": "Check before handing back",
+     "d": "When the work is done, check it against the form, clean it, and show the customer what was done when they collect it."
+    }
+   ],
+   "specs": [
+    [
+     "Record",
+     "Metal, stones, weight, size, condition, photos"
+    ],
+    [
+     "Agree",
+     "Work, price, date, risks"
+    ],
+    [
+     "Secure",
+     "Numbered bag, locked away"
+    ]
+   ],
+   "pitfalls": [
+    "Calling a stone a diamond without testing it.",
+    "Not pointing out existing damage, then being blamed for it.",
+    "Losing track of small pieces without numbered bags."
+   ],
+   "tips": [
+    "Use the same form for every job so nothing is forgotten.",
+    "Weigh pieces on intake and return, which shows the metal is all there."
+   ],
+   "safety": [
+    "Keep customers' pieces locked away overnight."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "gem-durability",
+    "jewellery-cleaning",
+    "quality-control"
+   ],
+   "practice": [
+    "Make your own repair form and take in three pieces from friends or family, filling it in fully.",
+    "Practise explaining the risks of re-tipping a claw in plain words."
+   ],
+   "checks": [
+    "Someone else could do the job from your form alone.",
+    "Every piece in your workshop has a matching ticket and photo."
+   ],
+   "prereqs": [
+    "gem-durability",
+    "quality-control"
+   ]
+  },
+  {
+   "id": "v-prong-setting",
+   "discipline": "setting",
+   "title": "V-prongs for pointed stones",
+   "level": 3,
+   "time": "1–2 hours",
+   "summary": "A V-shaped prong that wraps over the fragile point of a princess, marquise, pear or heart-shaped stone. Points are where these stones chip, so setters learn to fit V-prongs early; they appear in the GIA bench course and bench certification tests.",
+   "tools": [
+    "Setting burs",
+    "Flat and onglette gravers",
+    "Needle files",
+    "Prong pusher and pliers",
+    "Ring clamp",
+    "Loupe or microscope"
+   ],
+   "materials": [
+    "V-prong wire or ready-made V-prong heads",
+    "Solder",
+    "Practice stones (cubic zirconia)"
+   ],
+   "steps": [
+    {
+     "t": "Fit the prongs",
+     "d": "Solder V-prongs to the head or shank so the inside of each V lines up with a point of the stone. The angle of the V should match the angle of the stone's point."
+    },
+    {
+     "t": "Mark the girdle height",
+     "d": "Hold the stone in place and mark the height of the girdle inside each prong. All seats must be at the same level so the stone sits flat."
+    },
+    {
+     "t": "Cut the seats",
+     "d": "Cut a seat inside each V with a bur or graver, following the angles of the stone's crown and pavilion. The point must sit right into the bottom of the V, with metal on both sides."
+    },
+    {
+     "t": "Test the fit",
+     "d": "Drop the stone in. It should sit level, touching all the seats, without rocking. Adjust the seats rather than forcing the stone."
+    },
+    {
+     "t": "Close the prongs",
+     "d": "Push the two sides of each V down over the crown with a pusher or pliers, working on opposite corners in turn. Press evenly; pointed stones break if forced."
+    },
+    {
+     "t": "Shape and finish",
+     "d": "File the tops of the prongs to a neat V or rounded shape that follows the stone's outline, then smooth and polish them so they don't snag."
+    }
+   ],
+   "specs": [
+    [
+     "Used for",
+     "Princess, marquise, pear, heart, trillion points"
+    ],
+    [
+     "Seat",
+     "Point fully inside the V"
+    ],
+    [
+     "Pressure",
+     "Even, opposite corners in turn"
+    ]
+   ],
+   "pitfalls": [
+    "A point that sits short of the bottom of the V, left exposed.",
+    "Uneven seats, so the stone rocks.",
+    "Pushing one prong hard and chipping the point."
+   ],
+   "tips": [
+    "Practise on cubic zirconia princess cuts before setting real stones.",
+    "Look from the side to check the stone is level before closing."
+   ],
+   "safety": [
+    "Hold the piece in a ring clamp; pushers can slip."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "prong-setting",
+    "claw-basket",
+    "gem-durability"
+   ],
+   "practice": [
+    "Set a cubic zirconia princess cut in four V-prongs.",
+    "Set a marquise with V-prongs at both points and claws at the sides."
+   ],
+   "checks": [
+    "Each point is fully covered by its V-prong.",
+    "The stone is level and doesn't move.",
+    "The prongs are smooth and even."
+   ],
+   "prereqs": [
+    "prong-setting",
+    "gem-durability"
+   ]
+  },
+  {
+   "id": "bar-setting",
+   "discipline": "setting",
+   "title": "Bar setting",
+   "level": 4,
+   "time": "2–4 hours",
+   "summary": "Holding a row of stones between short metal bars, with each bar shared by two stones and the sides of the stones left open. It's used for bands of round stones and tapered baguettes, and appears in bench courses alongside channel setting.",
+   "tools": [
+    "Setting burs (hart, bearing cutters)",
+    "Flat graver",
+    "Bezel pusher or setting punch and hammer handpiece",
+    "Ring clamp or engraver's block",
+    "Microscope or loupe",
+    "Calliper"
+   ],
+   "materials": [
+    "A mount with bars, or rails to cut into bars",
+    "Practice stones (cubic zirconia)"
+   ],
+   "steps": [
+    {
+     "t": "Plan the spacing",
+     "d": "Measure the stones. Each bar sits between two stones and holds both. Bars are usually just wide enough to hold the girdles, about 0.6–1 mm."
+    },
+    {
+     "t": "Make or cut the bars",
+     "d": "Cut bars across the band between two side rails, or fit bars into a ready-made mount, spaced to the stones' diameters."
+    },
+    {
+     "t": "Cut the seats",
+     "d": "Cut a seat in the side of each bar facing the stone, with a hart bur, at the same height on both bars, so each stone sits level and at the same depth as its neighbours."
+    },
+    {
+     "t": "Fit the stones",
+     "d": "Drop each stone between its two bars. It should click into the seats and sit level, with its table parallel to the band."
+    },
+    {
+     "t": "Close the bars",
+     "d": "Push or tap the top of each bar so its edges fold over the girdles of the stones on both sides. Work along the row evenly."
+    },
+    {
+     "t": "Finish the bars",
+     "d": "File and graver the bar tops so they're even, smooth and the same width, then polish."
+    }
+   ],
+   "specs": [
+    [
+     "Bar width",
+     "About 0.6–1 mm"
+    ],
+    [
+     "Each bar holds",
+     "Two stones"
+    ],
+    [
+     "Seats",
+     "Same height on every bar"
+    ]
+   ],
+   "pitfalls": [
+    "Bars spaced unevenly, so some stones are loose.",
+    "Seats cut at different heights, so stones sit unevenly.",
+    "Pushing too hard and cracking stones."
+   ],
+   "tips": [
+    "Fit all the stones before closing any bar.",
+    "Tapered baguettes need bars at matching angles; measure each one."
+   ],
+   "safety": [
+    "Use magnification and a steady block; setting tools slip."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "channel-setting",
+    "flush-setting",
+    "gem-durability"
+   ],
+   "practice": [
+    "Bar-set a row of five 2.5 mm cubic zirconias in a copper or silver band."
+   ],
+   "checks": [
+    "All the stones are level and in a straight line.",
+    "Each stone is held by both bars and doesn't move.",
+    "The bars are even in width."
+   ],
+   "prereqs": [
+    "channel-setting"
+   ]
+  },
+  {
+   "id": "box-clasp",
+   "discipline": "silver",
+   "title": "Box clasps and safety catches",
+   "level": 3,
+   "time": "2–3 hours",
+   "summary": "A hollow box with a folded spring tongue that clicks into it, often with a figure-8 safety catch. Box clasps are common on bracelets and necklaces, and repairing a weak tongue or fitting a new safety catch is a standard bench test task.",
+   "tools": [
+    "Saw and files",
+    "Flat and round pliers",
+    "Thin knife or blade",
+    "Soldering kit",
+    "Calliper"
+   ],
+   "materials": [
+    "Sheet about 0.5–0.8 mm",
+    "Harder sheet or wire for the tongue",
+    "Round wire for a figure-8 safety",
+    "Hard, medium and easy solder"
+   ],
+   "steps": [
+    {
+     "t": "Build the box",
+     "d": "Make a small, rectangular box with an open slot at one end, from sheet soldered together. The slot must be just tall enough for the folded tongue."
+    },
+    {
+     "t": "Make the tongue",
+     "d": "Make a strip that fits the slot, fold it back on itself to make a V-shaped spring, and add a thumb piece at the end. Work-harden it so it springs."
+    },
+    {
+     "t": "Fit the catch",
+     "d": "File a small step on the tongue so it catches on the inside edge of the box when pushed in, and releases when you press the thumb piece."
+    },
+    {
+     "t": "Repair a weak tongue",
+     "d": "If an old clasp doesn't hold, slide a thin blade into the fold of the tongue and open it slightly, then test. If the tongue is cracked at the fold, replace it."
+    },
+    {
+     "t": "Add a safety",
+     "d": "Make a figure-8 from round wire. Solder one loop to a small post or pin on one side of the box; the other loop snaps over a post on the other side, so the clasp can't open by accident."
+    },
+    {
+     "t": "Test",
+     "d": "Open and close the clasp 20 times. It should click firmly, stay closed when pulled and open easily with the thumb piece."
+    }
+   ],
+   "specs": [
+    [
+     "Tongue",
+     "Work-hardened V spring"
+    ],
+    [
+     "Safety",
+     "Figure-8 or side catch"
+    ],
+    [
+     "Test",
+     "20 open-close cycles"
+    ]
+   ],
+   "pitfalls": [
+    "A soft, annealed tongue that won't spring.",
+    "Opening the tongue too far, so it won't go in.",
+    "Soldering near the tongue and annealing it."
+   ],
+   "tips": [
+    "Make the tongue last and don't heat it again.",
+    "Keep a few ready-made box clasps to study how they're built."
+   ],
+   "safety": [
+    "Ventilate when soldering."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "clasps-findings",
+    "box-construction",
+    "work-hardening"
+   ],
+   "practice": [
+    "Repair the tongue of a cheap box clasp so it holds firmly.",
+    "Make a box clasp with a figure-8 safety in copper."
+   ],
+   "checks": [
+    "The clasp clicks closed and stays closed when pulled.",
+    "The figure-8 snaps over its post firmly."
+   ],
+   "prereqs": [
+    "box-construction",
+    "work-hardening"
+   ]
+  },
+  {
+   "id": "sister-hook",
+   "discipline": "silver",
+   "title": "Sister hook clasps",
+   "level": 2,
+   "time": "1–2 hours",
+   "summary": "Two flat hooks riveted together at the base that close against each other to make a ring. Sister hooks are a classic hand-made clasp, and the GIA bench course uses one as an early project because it combines sawing, filing, riveting and finishing.",
+   "tools": [
+    "Saw and files",
+    "Drill",
+    "Small hammer and steel block",
+    "Calliper"
+   ],
+   "materials": [
+    "Sterling sheet, about 1–1.2 mm",
+    "Round wire for the rivet",
+    "Jump rings"
+   ],
+   "steps": [
+    {
+     "t": "Draw the hook",
+     "d": "Draw a hook shape: a flat half-circle with a hooked end and a tab at the base for the rivet. Make two copies, one the mirror of the other."
+    },
+    {
+     "t": "Saw both halves",
+     "d": "Glue the drawings on the sheet and saw both halves out together if possible, so they match."
+    },
+    {
+     "t": "File to match",
+     "d": "File both halves together, held side by side, so their outlines are identical. The hooked ends must overlap neatly when closed."
+    },
+    {
+     "t": "Drill and rivet",
+     "d": "Drill through both tabs at once and rivet them together with a wire rivet, firmly but not so tight that the hooks can't turn."
+    },
+    {
+     "t": "Check the action",
+     "d": "The two halves should swing open and closed around the rivet and form a neat ring when closed, with the hooks catching each other."
+    },
+    {
+     "t": "Attach and finish",
+     "d": "Add a jump ring to the base for the chain, harden the hooks by burnishing or tumbling, and polish."
+    }
+   ],
+   "specs": [
+    [
+     "Sheet",
+     "About 1–1.2 mm"
+    ],
+    [
+     "Joint",
+     "Riveted, able to turn"
+    ],
+    [
+     "Halves",
+     "Mirror images"
+    ]
+   ],
+   "pitfalls": [
+    "Halves that don't match, so the hooks don't meet.",
+    "A rivet so tight the hooks can't open.",
+    "Soft hooks that bend open."
+   ],
+   "tips": [
+    "Work-harden the hooks so they keep their shape.",
+    "Practise in copper before silver."
+   ],
+   "safety": [],
+   "eras": [
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "cold-connections",
+    "clasps-findings",
+    "piercing-saw"
+   ],
+   "practice": [
+    "Make a sister hook clasp in copper and fit it to a chain."
+   ],
+   "checks": [
+    "The two halves form a neat ring when closed.",
+    "The hooks turn smoothly on the rivet and stay closed when worn."
+   ],
+   "prereqs": [
+    "cold-connections",
+    "piercing-saw"
+   ]
+  }
+ ]
+}
