@@ -68,7 +68,9 @@ object CodexRepository {
         optJSONArray("nodes")?.forEachObject {
             nodes += TreeNode(it.getString("id"), it.getInt("q"), it.getInt("r"), it.optJSONArray("req").strings(), it.optString("up").ifEmpty { null })
         }
-        return SkillTree(optJSONArray("core").strings(), optJSONArray("capstones").strings(), ranks, modules, nodes)
+        val projects = mutableListOf<Project>()
+        optJSONArray("projects")?.forEachObject { projects += Project(it.getString("name"), it.optJSONArray("goal").strings()) }
+        return SkillTree(optJSONArray("core").strings(), optJSONArray("capstones").strings(), ranks, modules, nodes, projects)
     }
 
     private fun JSONObject.toDiscipline() = Discipline(

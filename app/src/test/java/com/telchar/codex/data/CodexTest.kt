@@ -50,4 +50,13 @@ class CodexTest {
         assertTrue(tree.standing(tree.nodes.map { it.id }.toSet(), disc, ids).index == tree.ranks.lastIndex)
         assertTrue(tree.state("workshop-safety", emptySet()) == SkillTree.State.Ready)
     }
+
+    @Test fun goalRoutesPutPrerequisitesFirst() {
+        val tree = codex.tree!!
+        tree.projects.forEach { p ->
+            val r = tree.route(p.goal)
+            assertTrue("${p.name} ends with its goal", p.goal.all { it in r })
+            r.forEachIndexed { i, id -> tree.node(id)!!.req.forEach { assertTrue("$id after $it", r.indexOf(it) in 0 until i) } }
+        }
+    }
 }

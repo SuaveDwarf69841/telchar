@@ -191,7 +191,17 @@ function runSearch(q) {
 }
 
 // ---- Skill tree: a hexagon grid from the core skills out to each discipline's masterwork ----
-const TREE = { vb: null, sel: null, view: store.get('treeView', 'map') };
+const TREE = { vb: null, sel: null, view: store.get('treeView', 'map'), goal: store.get('goal', null), project: store.get('goalProject', null) };
+if (typeof TREE.goal === 'string') TREE.goal = [TREE.goal];
+/** Every skill the goal builds on, prerequisites first, ending with the goal itself. */
+function goalRoute(goal) {
+  const out = [], seen = new Set();
+  const visit = id => { if (seen.has(id)) return; seen.add(id); const n = nodeOf(id); (n ? n.req : []).forEach(visit); out.push(id); };
+  (goal || []).filter(nodeOf).forEach(visit);
+  return out;
+}
+const setGoal = (ids, project = null) => { TREE.goal = ids && ids.length ? ids : null; TREE.project = TREE.goal ? project : null; store.set('goal', TREE.goal); store.set('goalProject', TREE.project); };
+const isGoal = id => !!TREE.goal && TREE.goal.includes(id);
 const SQ3 = Math.sqrt(3);
 const SHORT = { silver: 'SILVER', gold: 'GOLD', setting: 'SETTING', filigree: 'FILIGREE', enamel: 'ENAMEL', surface: 'SURFACE', casting: 'CASTING', finishing: 'FINISHING' };
 const hxy = n => [SQ3 * (n.q + n.r / 2), 1.5 * n.r];
@@ -253,7 +263,12 @@ function treeSvg() {
       : `<path d="${curve(r, id)}" fill="none" stroke="${col(id)}" stroke-opacity="0.16" stroke-width="0.045"/>`; };
   const selN = TREE.sel && nodeOf(TREE.sel);
   const near = (a, b, lim) => Math.hypot(pos[a][0] - pos[b][0], pos[a][1] - pos[b][1]) < lim;
-  const edges = T.nodes.filter(n => n.up && (T.core.includes(n.up) ? near(n.up, n.id, 2.2) : near(n.up, n.id, 4.5))).map(n => link(n.up, n.id, false)).join('') + (selN ? selN.req.map(r => link(r, selN.id, true)).join('') : '');
+  const routeIds = goalRoute(TREE.goal), onRoute = new Set(routeIds);
+  const todo = routeIds.filter(id => !P.mastered.has(id)), stepNo = Object.fromEntries(todo.map((id, i) => [id, i + 1]));
+  const goldLink = (r, id) => `<path d="${curve(r, id)}" fill="none" stroke="#E8C46A" stroke-opacity="${P.mastered.has(r) ? 0.95 : 0.75}" stroke-width="0.07" stroke-linecap="round" filter="url(#glow)"${P.mastered.has(r) ? '' : ' stroke-dasharray="0.16 0.1"'}/>`;
+  const routeEdges = routeIds.flatMap(id => nodeOf(id).req.filter(r => onRoute.has(r)).map(r => goldLink(r, id))).join('');
+  const edges = `<g${TREE.goal ? ' opacity="0.35"' : ''}>` + T.nodes.filter(n => n.up && (T.core.includes(n.up) ? near(n.up, n.id, 2.2) : near(n.up, n.id, 4.5))).map(n => link(n.up, n.id, false)).join('') + '</g>'
+    + routeEdges + (selN && !TREE.goal ? selN.req.map(r => link(r, selN.id, true)).join('') : '');
   const labels = T.modules.map(m => { const d = disc(m.discipline);
     return `<g class="mlab"><polygon points="${hex(m.x, m.y - 0.75, 0.42)}" fill="${d.accent}22" stroke="${d.accent}" stroke-width="0.04"/>
       <text x="${m.x}" y="${f3(m.y - 0.66)}" text-anchor="middle" fill="${d.accent}" font-family="Chakra Petch" font-weight="600" font-size="0.3">${esc(d.glyph)}</text>
@@ -271,7 +286,12 @@ function treeSvg() {
     const ring = sel ? `<polygon points="${hex(x, y, S1 + 0.12)}" fill="none" stroke="#FFFFFF" stroke-width="0.07"/>` : '';
     const dot = `<circle class="dot" cx="${x}" cy="${y}" r="0.14" fill="${st === 'done' ? '#07090D' : c}" opacity="${st === 'locked' ? 0.35 : 0.9}"/>`;
     const text = `<g class="tt">${lines.map((l, i) => `<text x="${x}" y="${f3(y + (i - (lines.length - 1) / 2) * fs * 1.22 + fs * 0.35)}" text-anchor="middle" font-size="${fs}" font-weight="${st === 'locked' ? 400 : 500}" fill="${txt}" font-family="IBM Plex Sans">${esc(l)}</text>`).join('')}</g>`;
-    return `<g data-node="${n.id}" class="tn ${st}">${grad}${capMark}${body}${ring}${dot}${text}</g>`; }).join('');
+    const off = TREE.goal && !onRoute.has(n.id);
+    const goalHere = isGoal(n.id), no = stepNo[n.id];
+    const routeMark = onRoute.has(n.id) && !goalHere && no ? `<polygon points="${hex(x, y, S1 + 0.1)}" fill="none" stroke="#E8C46A" stroke-width="0.06" stroke-dasharray="0.18 0.1"/>` : '';
+    const goalMark = goalHere ? `<polygon points="${hex(x, y, S1 + 0.2)}" fill="none" stroke="#E8C46A" stroke-width="0.09" filter="url(#glow)"/>` : '';
+    const badge = no ? `<g class="nb"><circle cx="${f3(x + 0.62)}" cy="${f3(y - 0.56)}" r="0.22" fill="#E8C46A"/><text x="${f3(x + 0.62)}" y="${f3(y - 0.49)}" text-anchor="middle" font-size="0.2" font-weight="700" fill="#07090D" font-family="IBM Plex Mono">${goalHere ? '★' : no}</text></g>` : '';
+    return `<g data-node="${n.id}" class="tn ${st}"${off ? ' opacity="0.3"' : ''}>${grad}${capMark}${goalMark}${body}${routeMark}${ring}${dot}${text}${badge}</g>`; }).join('');
   const ext = Math.max(...T.nodes.map(n => Math.hypot(...hxy(n)))) + 4;
   TREE.full = { x: -ext, y: -ext, w: 2 * ext, h: 2 * ext };
   if (!TREE.vb) TREE.vb = { x: -6.5, y: -6.5, w: 13, h: 13 };
@@ -297,7 +317,21 @@ function treeCard(id) {
     <h3>${esc(t.title)}</h3><div class="muted small">${esc(t.summary)}</div>
     ${missing.length ? `<div class="lab" style="margin-top:10px">Master first:</div>${missing.map(m => `<a class="chip" href="#" data-treesel="${m.id}">${esc(m.title)}</a>`).join(' ')}` : ''}
     <div class="row" style="margin-top:12px;gap:8px"><a class="btn" href="#t-${t.id}">Open the guide</a>
-    <button class="btn ghost" data-master="${t.id}">${st === 'done' ? 'Unmark mastered' : 'Mark mastered'}</button></div></div>`;
+    <button class="btn ghost" data-master="${t.id}">${st === 'done' ? 'Unmark mastered' : 'Mark mastered'}</button>
+    <button class="btn ghost" style="--accent:var(--gold)" data-goal="${isGoal(t.id) && TREE.goal.length === 1 ? '' : t.id}">${isGoal(t.id) && TREE.goal.length === 1 ? 'Clear goal' : 'Set as goal'}</button></div></div>`;
+}
+function goalBanner() {
+  const projects = C.tree.projects || [];
+  if (!TREE.goal) return `<div class="plate" style="--accent:var(--gold)"><div class="eb" style="--accent:var(--gold)">Plan a project</div>
+    <div class="muted small" style="margin-top:4px">Pick something to make and the grid lights up the route of skills that builds up to it. You can also tap any skill and set it as your goal.</div>
+    <div class="projrow">${projects.map((p, i) => `<a class="chip" href="#" data-project="${i}">${esc(p.name)}</a>`).join('')}</div></div>`;
+  const names = TREE.project || TREE.goal.map(tech).filter(Boolean).map(t => t.title).join(' + ');
+  const r = goalRoute(TREE.goal), todo = r.filter(id => !P.mastered.has(id)), next = todo.map(tech).find(t => skillState(t.id) === 'ready');
+  const done = r.length - todo.length;
+  return `<div class="plate goal" style="--accent:var(--gold)"><div class="row"><div class="grow"><div class="eb" style="--accent:var(--gold)">Your goal · ${todo.length ? `${todo.length} skill${todo.length > 1 ? 's' : ''} to go` : 'reached'}</div>
+    <h3>${esc(names)}</h3></div><button class="btn ghost" style="--accent:var(--gold)" data-goal="">Clear</button></div>
+    <div class="bar"><i style="width:${done / r.length * 100}%;background:var(--gold)"></i></div>
+    ${next ? `<div class="lab" style="margin-top:10px">Next on your route:</div><a class="chip" href="#" data-treesel="${next.id}">${esc(next.title)}</a>` : todo.length ? '' : '<div class="muted small" style="margin-top:8px">You have mastered every skill on this route, and the goal itself.</div>'}</div>`;
 }
 views.tree = function () {
   const R = rankInfo(), T = C.tree;
@@ -312,12 +346,15 @@ views.tree = function () {
       <div class="lab" style="margin:6px 16px 0;color:var(--faint)">Drag to move, pinch or scroll to zoom, tap a hexagon to see it.</div>${treeCard(TREE.sel)}`;
   } else {
     const groups = [{ name: 'Core skills', accent: '#5FE3D6', ids: T.core }, ...C.disciplines.map(d => ({ name: d.name, accent: d.accent, ids: T.nodes.map(n => n.id).filter(id => !T.core.includes(id) && tech(id)?.discipline === d.id) }))];
-    body = groups.map(g => { const done = g.ids.filter(id => P.mastered.has(id)).length, ready = g.ids.filter(id => skillState(id) === 'ready').map(tech).sort((a, b) => a.level - b.level);
+    const todo = goalRoute(TREE.goal).filter(id => !P.mastered.has(id)).map(tech);
+    body = (todo.length ? `<div class="sec" style="--accent:var(--gold)"><div class="eb">In order, prerequisites first</div><h2>Your route</h2></div>`
+      + todo.map((t, i) => `<div class="routestep"><span class="no">${i + 1}</span>${techRow(t)}</div>`).join('') : '')
+      + groups.map(g => { const done = g.ids.filter(id => P.mastered.has(id)).length, ready = g.ids.filter(id => skillState(id) === 'ready').map(tech).sort((a, b) => a.level - b.level);
       return `<div class="sec" style="--accent:${g.accent}"><div class="eb">${done} / ${g.ids.length} mastered · ${ready.length} ready</div><h2>${esc(g.name)}</h2></div>
         <div class="bar" style="margin:0 16px 8px"><i style="width:${done / g.ids.length * 100}%;background:${g.accent}"></i></div>
         ${ready.slice(0, 4).map(techRow).join('') || `<p class="muted small" style="margin:0 16px 8px">${done === g.ids.length ? 'Every skill here is mastered.' : 'Master the core skills first to open this.'}</p>`}`; }).join('');
   }
-  return header('Skill tree', 'From novice to master artisan', '#FF9A3D', false) + rankBox + toggleBar + body;
+  return header('Skill tree', 'From novice to master artisan', '#FF9A3D', false) + rankBox + toggleBar + goalBanner() + body;
 };
 function treeWire() {
   const box = document.getElementById('treemap'); if (!box) return;
@@ -362,9 +399,11 @@ function route(keepScroll) {
 }
 window.addEventListener('hashchange', () => { hist.push(location.hash); route(false); });
 S.addEventListener('click', ev => {
-  const b = ev.target.closest('[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel]');
+  const b = ev.target.closest('[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel],[data-goal],[data-project]');
   if (!b) return;
   if (b.dataset.treeview) { TREE.view = b.dataset.treeview; store.set('treeView', TREE.view); route(true); return; }
+  if (b.dataset.goal !== undefined) { setGoal(b.dataset.goal ? [b.dataset.goal] : null); if (b.dataset.goal) { TREE.sel = b.dataset.goal; Object.assign(TREE.vb || {}, TREE.full || {}); } route(true); return; }
+  if (b.dataset.project !== undefined) { ev.preventDefault(); const pj = C.tree.projects[+b.dataset.project]; setGoal(pj.goal, pj.name); TREE.sel = pj.goal.at(-1); Object.assign(TREE.vb || {}, TREE.full || {}); route(true); return; }
   if (b.dataset.treesel) { ev.preventDefault(); TREE.sel = b.dataset.treesel; const n = nodeOf(TREE.sel); if (n && TREE.vb) { const [x, y] = hxy(n); TREE.vb.x = x - TREE.vb.w / 2; TREE.vb.y = y - TREE.vb.h / 2; } route(true); return; }
   if (b.dataset.back !== undefined) { history.length > 1 ? history.back() : (location.hash = 'hall'); return; }
   if (b.dataset.mark) toggle(P.marked, b.dataset.mark);

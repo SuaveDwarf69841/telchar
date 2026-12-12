@@ -11,6 +11,9 @@ data class TreeNode(val id: String, val q: Int, val r: Int, val req: List<String
 }
 
 data class Rank(val name: String, val rule: String, val blurb: String)
+/** A ready-made goal: something to make and the skills it needs. */
+data class Project(val name: String, val goal: List<String>)
+
 data class TreeModule(val discipline: String, val x: Float, val y: Float, val a0: Float = 0f, val span: Float = 0f, val reach: Float = 0f)
 
 /** The skill tree: core skills at the centre, each discipline's wedge around them, masterworks at the edge. */
@@ -20,9 +23,22 @@ data class SkillTree(
     val ranks: List<Rank>,
     val modules: List<TreeModule>,
     val nodes: List<TreeNode>,
+    val projects: List<Project> = emptyList(),
 ) {
     private val byId = nodes.associateBy { it.id }
     fun node(id: String) = byId[id]
+
+    /** Every skill the goal builds on, prerequisites first, ending with the goal skills themselves. */
+    fun route(goal: List<String>): List<String> {
+        val out = mutableListOf<String>(); val seen = mutableSetOf<String>()
+        fun visit(id: String) {
+            if (!seen.add(id)) return
+            node(id)?.req?.forEach(::visit)
+            out += id
+        }
+        goal.filter { node(it) != null }.forEach(::visit)
+        return out
+    }
 
     enum class State { Mastered, Ready, Locked }
 

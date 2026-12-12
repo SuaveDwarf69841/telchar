@@ -15,6 +15,21 @@ out = codex / "06_tree.json"
 CORE = ["workshop-safety", "bench-setup", "measuring-marking", "metals-and-alloys", "jewellery-math",
         "piercing-saw", "filing-finishing", "annealing", "pickling", "drilling", "silver-soldering", "jewellery-drawing"]
 ORDER = ["silver", "finishing", "casting", "setting", "gold", "filigree", "enamel", "surface"]
+# Ready-made goals: a project and the skills it needs. The tree routes through everything they build on.
+PROJECTS = [
+    {"name": "Bezel-set pendant", "goal": ["bezel-setting", "pendant-bails"]},
+    {"name": "Wedding band", "goal": ["comfort-fit-band"]},
+    {"name": "Engraved signet ring", "goal": ["signet-ring", "monogram-engraving"]},
+    {"name": "Claw-set engagement ring", "goal": ["claw-basket", "ring-head-assembly", "prong-setting"]},
+    {"name": "Hinged bangle", "goal": ["hinged-bangle"]},
+    {"name": "Filigree earrings", "goal": ["filigree-frames", "earring-making"]},
+    {"name": "Enamelled pendant", "goal": ["champleve", "pendant-bails"]},
+    {"name": "Cast ring from a wax", "goal": ["wax-carving", "lost-wax-casting", "casting-cleanup"]},
+    {"name": "Hand-made chain and clasp", "goal": ["curb-chain", "box-clasp"]},
+    {"name": "Locket", "goal": ["locket-making"]},
+    {"name": "Granulated gold pendant", "goal": ["granulation", "high-karat-gold", "pendant-bails"]},
+    {"name": "Raised silver cup", "goal": ["raising", "planishing"]},
+]
 RANKS = [
     {"name": "Novice", "rule": "start", "blurb": "Every master started here. Learn the core skills in the centre of the grid."},
     {"name": "Apprentice", "rule": "core", "blurb": "Master every core skill at the centre."},
@@ -111,9 +126,13 @@ tree = {
     "core": CORE,
     "capstones": caps,
     "ranks": RANKS,
+    "projects": [p for p in PROJECTS if all(g in T for g in p["goal"])],
     "modules": modules,
     "nodes": [{"id": i, "q": pos[i][0], "r": pos[i][1], "req": reqs(i), **({"up": parent(i)} if reqs(i) else {})}
               for i in sorted(T, key=lambda i: (depth(i), i))],
 }
 out.write_text(json.dumps({"tree": tree}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+missing = [g for p in PROJECTS for g in p["goal"] if g not in T]
+if missing:
+    raise SystemExit(f"projects name unknown skills: {missing}")
 print(f"tree: {len(tree['nodes'])} nodes, max depth {max(depth(i) for i in T)}, capstones {caps}")

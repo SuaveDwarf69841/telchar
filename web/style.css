@@ -161,3 +161,8 @@ select{font:16px var(--body);color:var(--ink);background:var(--panel);border:1px
 .btn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--accent,var(--mith));background:var(--accent,var(--mith));color:#07090D;font:600 13px var(--mono);text-decoration:none;cursor:pointer}
 .btn.ghost{background:transparent;color:var(--accent,var(--mith))}
 .chip{display:inline-block;margin:6px 6px 0 0;padding:4px 8px;border:1px solid var(--line);color:var(--ink);font:12px var(--mono);text-decoration:none}
+.routestep{position:relative}
+.routestep .no{position:absolute;left:4px;top:50%;transform:translateY(-50%);z-index:2;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#07090D;font:700 11px/22px var(--mono);text-align:center}
+.plate.goal{border-color:color-mix(in srgb,var(--gold) 55%,transparent)}
+.projrow{display:flex;gap:6px;overflow-x:auto;margin-top:8px;padding-bottom:4px;scrollbar-width:none}
+.projrow .chip{flex:none;margin:0;border-color:color-mix(in srgb,var(--gold) 45%,var(--line));color:var(--gold)}

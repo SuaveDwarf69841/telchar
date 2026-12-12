@@ -94,6 +94,12 @@ fun SkillTreeScreen(nav: Nav) {
         mutableStateOf(tree.nodes.firstOrNull { tree.state(it.id, mastered) == State.Ready }?.id ?: tree.core.first())
     }
     val camera = remember { Camera() }
+    val goal by progress.goal
+    val goalName by progress.goalName
+    val route = remember(goal, tree) { tree.route(goal) }
+    val todo = route.filter { it !in mastered }
+    fun focus(id: String) { selected = id; tree.node(id)?.let { camera.centreOn(it.x, it.y) } }
+    fun showWhole() { camera.cx = 0f; camera.cy = 0f; camera.ppu = -1f }
     fun colorOf(id: String): Color =
         if (id in tree.core) Forge.Mithril else codex.discipline(codex.technique(id)?.discipline ?: "")?.let { Color(it.accent) } ?: Forge.Mithril
 
@@ -129,9 +135,50 @@ fun SkillTreeScreen(nav: Nav) {
                     Seg("Next skills", view == "list") { view = "list" }
                 }
             }
+            item {
+                if (goal.isEmpty()) {
+                    Plate(Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Gold) {
+                        Eyebrow("Plan a project", color = Forge.Gold)
+                        Spacer(Modifier.height(4.dp))
+                        Text(
+                            "Pick something to make and the grid lights up the route of skills that builds up to it. You can also tap any skill and set it as your goal.",
+                            style = MaterialTheme.typography.bodyMedium, color = Forge.Muted,
+                        )
+                        Spacer(Modifier.height(8.dp))
+                        androidx.compose.foundation.lazy.LazyRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                            items(tree.projects, key = { it.name }) { p ->
+                                Tag(p.name, Forge.Gold) { progress.setGoal(p.goal, p.name); selected = p.goal.last(); showWhole() }
+                            }
+                        }
+                    }
+                } else {
+                    val names = goalName ?: goal.mapNotNull { codex.technique(it)?.title }.joinToString(" + ")
+                    val next = todo.firstOrNull { tree.state(it, mastered) == State.Ready }?.let { codex.technique(it) }
+                    Plate(Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Gold) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Column(Modifier.weight(1f)) {
+                                Eyebrow(if (todo.isEmpty()) "Your goal · reached" else "Your goal · ${todo.size} skill${if (todo.size > 1) "s" else ""} to go", color = Forge.Gold)
+                                Text(names, style = MaterialTheme.typography.titleLarge, color = Forge.Text)
+                            }
+                            ActionButton("Clear", Forge.Gold, filled = false) { progress.setGoal(emptyList()) }
+                        }
+                        Spacer(Modifier.height(10.dp))
+                        Bar(if (route.isEmpty()) 0f else (route.size - todo.size).toFloat() / route.size, Forge.Gold)
+                        if (next != null) {
+                            Spacer(Modifier.height(10.dp))
+                            Text("NEXT ON YOUR ROUTE:", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                            Spacer(Modifier.height(4.dp))
+                            Tag(next.title, Forge.Gold) { view = "map"; focus(next.id) }
+                        } else if (todo.isEmpty()) {
+                            Spacer(Modifier.height(8.dp))
+                            Text("You have mastered every skill on this route, and the goal itself.", style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
+                        }
+                    }
+                }
+            }
             if (view == "map") {
                 item {
-                    TreeMap(tree, mastered, selected, camera, ::colorOf) { selected = it }
+                    TreeMap(tree, mastered, selected, camera, goal, route, todo, ::colorOf) { selected = it }
                     Text(
                         "DRAG TO MOVE, PINCH TO ZOOM, TAP A HEXAGON TO SEE IT.",
                         style = MaterialTheme.typography.labelSmall, color = Forge.Faint,
@@ -161,13 +208,17 @@ fun SkillTreeScreen(nav: Nav) {
                                 Text("MASTER FIRST:", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                                 Spacer(Modifier.height(4.dp))
                                 FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                    missing.forEach { m -> Tag(m.title, colorOf(m.id)) { selected = m.id; tree.node(m.id)?.let { camera.centreOn(it.x, it.y) } } }
+                                    missing.forEach { m -> Tag(m.title, colorOf(m.id)) { focus(m.id) } }
                                 }
                             }
                             Spacer(Modifier.height(12.dp))
-                            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                                 ActionButton("Open the guide", col, filled = true) { nav.technique(t.id) }
                                 ActionButton(if (st == State.Mastered) "Unmark mastered" else "Mark mastered", col, filled = false) { progress.toggleMastered(t.id) }
+                                val only = goal == listOf(t.id)
+                                ActionButton(if (only) "Clear goal" else "Set as goal", Forge.Gold, filled = false) {
+                                    if (only) progress.setGoal(emptyList()) else { progress.setGoal(listOf(t.id)); showWhole() }
+                                }
                             }
                         }
                     }
@@ -175,6 +226,25 @@ fun SkillTreeScreen(nav: Nav) {
             } else {
                 val groups = listOf(Triple("Core skills", Forge.Mithril, tree.core)) + codex.disciplines.map { d ->
                     Triple(d.name, Color(d.accent), tree.nodes.map { it.id }.filter { it !in tree.core && codex.technique(it)?.discipline == d.id })
+                }
+                if (todo.isNotEmpty()) {
+                    item(key = "route-head") {
+                        Column(Modifier.padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 6.dp)) {
+                            Eyebrow("In order, prerequisites first", color = Forge.Gold)
+                            Text("Your route", style = MaterialTheme.typography.headlineSmall, color = Forge.Text)
+                        }
+                    }
+                    todo.forEachIndexed { i, id ->
+                        val t = codex.technique(id) ?: return@forEachIndexed
+                        item(key = "route-$id") {
+                            Row(Modifier.padding(start = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+                                Box(Modifier.size(24.dp).background(Forge.Gold, androidx.compose.foundation.shape.CircleShape), contentAlignment = Alignment.Center) {
+                                    Text("${i + 1}", style = MaterialTheme.typography.labelMedium, color = Forge.Void, fontWeight = FontWeight.Bold)
+                                }
+                                Box(Modifier.weight(1f)) { TechniqueRow(t, nav, Modifier.padding(start = 6.dp, end = 16.dp, top = 5.dp, bottom = 5.dp)) }
+                            }
+                        }
+                    }
                 }
                 groups.forEach { (name, col, ids) ->
                     val done = ids.count { it in mastered }
@@ -211,7 +281,14 @@ private class Camera {
 }
 
 @Composable
-private fun TreeMap(tree: SkillTree, mastered: Set<String>, selected: String, camera: Camera, colorOf: (String) -> Color, onSelect: (String) -> Unit) {
+private fun TreeMap(
+    tree: SkillTree, mastered: Set<String>, selected: String, camera: Camera,
+    goal: List<String>, route: List<String>, todo: List<String>,
+    colorOf: (String) -> Color, onSelect: (String) -> Unit,
+) {
+    val onRoute = route.toSet()
+    val stepNo = todo.withIndex().associate { (i, id) -> id to i + 1 }
+    val hasGoal = goal.isNotEmpty()
     val measurer = rememberTextMeasurer()
     val codex = LocalCodex.current
     val extent = remember(tree) { tree.nodes.maxOf { hypot(it.x, it.y) } + 4f }
@@ -255,6 +332,7 @@ private fun TreeMap(tree: SkillTree, mastered: Set<String>, selected: String, ca
         ) {
             width = size.width
             if (camera.ppu == 0f) camera.ppu = size.width / (2 * coreView)
+            if (camera.ppu < 0f) camera.ppu = size.width / (2 * extent * 1.1f)
             val u = camera.ppu
             fun sx(x: Float) = size.width / 2 + (x - camera.cx) * u
             fun sy(y: Float) = size.height / 2 + (y - camera.cy) * u
@@ -292,17 +370,28 @@ private fun TreeMap(tree: SkillTree, mastered: Set<String>, selected: String, ca
                 val mx = (a.x + b.x) / 2 - (b.y - a.y) * 0.18f; val my = (a.y + b.y) / 2 + (b.x - a.x) * 0.18f
                 moveTo(sx(a.x), sy(a.y)); quadraticTo(sx(mx), sy(my), sx(b.x), sy(b.y))
             }
+            val baseFade = if (hasGoal) 0.35f else 1f
             tree.nodes.forEach { n ->
                 val up = n.up?.let { tree.node(it) } ?: return@forEach
                 if (hypot(up.x - n.x, up.y - n.y) >= (if (up.id in tree.core) 2.2f else 4.5f)) return@forEach
                 val c = colorOf(n.id)
                 val p = curve(up, n)
                 if (up.id in mastered) {
-                    drawPath(p, c.copy(alpha = 0.25f), style = Stroke(0.2f * u, cap = StrokeCap.Round))
-                    drawPath(p, c.copy(alpha = 0.9f), style = Stroke(0.06f * u, cap = StrokeCap.Round))
-                } else drawPath(p, c.copy(alpha = 0.16f), style = Stroke(0.045f * u))
+                    drawPath(p, c.copy(alpha = 0.25f), alpha = baseFade, style = Stroke(0.2f * u, cap = StrokeCap.Round))
+                    drawPath(p, c.copy(alpha = 0.9f), alpha = baseFade, style = Stroke(0.06f * u, cap = StrokeCap.Round))
+                } else drawPath(p, c.copy(alpha = 0.16f), alpha = baseFade, style = Stroke(0.045f * u))
             }
-            tree.node(selected)?.let { s ->
+            route.forEach { id ->
+                val n = tree.node(id) ?: return@forEach
+                n.req.filter { it in onRoute }.mapNotNull { tree.node(it) }.forEach { r ->
+                    val p = curve(r, n)
+                    val done = r.id in mastered
+                    drawPath(p, Forge.Gold.copy(alpha = 0.25f), style = Stroke(0.2f * u, cap = StrokeCap.Round))
+                    drawPath(p, Forge.Gold.copy(alpha = if (done) 0.95f else 0.75f), style = Stroke(0.07f * u, cap = StrokeCap.Round,
+                        pathEffect = if (done) null else PathEffect.dashPathEffect(floatArrayOf(0.16f * u, 0.1f * u))))
+                }
+            }
+            if (!hasGoal) tree.node(selected)?.let { s ->
                 s.req.mapNotNull { tree.node(it) }.forEach { r ->
                     drawPath(curve(r, s), Color.White.copy(alpha = 0.85f), style = Stroke(0.07f * u, cap = StrokeCap.Round,
                         pathEffect = if (r.id in mastered) null else PathEffect.dashPathEffect(floatArrayOf(0.14f * u, 0.1f * u))))
@@ -315,8 +404,14 @@ private fun TreeMap(tree: SkillTree, mastered: Set<String>, selected: String, ca
                 val st = tree.state(n.id, mastered)
                 val c = colorOf(n.id)
                 val cap = n.id in tree.capstones
+                val fade = if (hasGoal && n.id !in onRoute) 0.3f else 1f
+                val isGoal = n.id in goal
+                if (isGoal) {
+                    drawPath(hex(n.x, n.y, 1.12f), Forge.Gold.copy(alpha = 0.3f), style = Stroke(0.3f * u))
+                    drawPath(hex(n.x, n.y, 1.12f), Forge.Gold, style = Stroke(0.08f * u))
+                }
                 if (cap) {
-                    drawPath(hex(n.x, n.y, 1.06f), Forge.Gold.copy(alpha = if (st == State.Locked) 0.5f else 1f), style = Stroke(0.05f * u))
+                    drawPath(hex(n.x, n.y, 1.06f), Forge.Gold.copy(alpha = if (st == State.Locked) 0.5f else 1f), style = Stroke(0.05f * u), alpha = fade)
                     val star = Path().apply {
                         for (k in 0 until 10) {
                             val a = Math.toRadians(-90.0 + 36 * k).toFloat(); val r = if (k % 2 == 0) 0.2f else 0.09f
@@ -325,29 +420,33 @@ private fun TreeMap(tree: SkillTree, mastered: Set<String>, selected: String, ca
                         }
                         close()
                     }
-                    drawPath(star, Forge.Gold)
+                    drawPath(star, Forge.Gold, alpha = fade)
                 }
                 val body = hex(n.x, n.y, 0.9f)
                 val top = Offset(x, y - 0.9f * u); val bottom = Offset(x, y + 0.9f * u)
                 when (st) {
                     State.Mastered -> {
-                        drawPath(hex(n.x, n.y, 1.0f), c.copy(alpha = 0.25f))
-                        drawPath(body, Brush.linearGradient(0f to Color.White, 0.18f to c, 1f to c.copy(alpha = 0.75f), start = top, end = bottom))
-                        drawPath(hex(n.x, n.y, 0.81f), Color.White.copy(alpha = 0.45f), style = Stroke(0.025f * u))
+                        drawPath(hex(n.x, n.y, 1.0f), c.copy(alpha = 0.25f), alpha = fade)
+                        drawPath(body, Brush.linearGradient(0f to Color.White, 0.18f to c, 1f to c.copy(alpha = 0.75f), start = top, end = bottom), alpha = fade)
+                        drawPath(hex(n.x, n.y, 0.81f), Color.White.copy(alpha = 0.45f), style = Stroke(0.025f * u), alpha = fade)
                     }
                     State.Ready -> {
-                        drawPath(hex(n.x, n.y, 0.95f), c.copy(alpha = pulse * 0.7f), style = Stroke(0.16f * u))
-                        drawPath(body, Brush.linearGradient(listOf(Color(0xFF2A3A4A), Color(0xFF121B24)), start = top, end = bottom))
-                        drawPath(body, c, style = Stroke(0.05f * u))
+                        drawPath(hex(n.x, n.y, 0.95f), c.copy(alpha = pulse * 0.7f), style = Stroke(0.16f * u), alpha = fade)
+                        drawPath(body, Brush.linearGradient(listOf(Color(0xFF2A3A4A), Color(0xFF121B24)), start = top, end = bottom), alpha = fade)
+                        drawPath(body, c, style = Stroke(0.05f * u), alpha = fade)
                     }
                     State.Locked -> {
-                        drawPath(body, Brush.linearGradient(listOf(Color(0xFF141D27), Color(0xFF0A0F15)), start = top, end = bottom))
-                        drawPath(body, c.copy(alpha = 0.28f), style = Stroke(0.035f * u))
+                        drawPath(body, Brush.linearGradient(listOf(Color(0xFF141D27), Color(0xFF0A0F15)), start = top, end = bottom), alpha = fade)
+                        drawPath(body, c.copy(alpha = 0.28f), style = Stroke(0.035f * u), alpha = fade)
                     }
                 }
-                if (n.id == selected) drawPath(hex(n.x, n.y, 1.02f), Color.White, style = Stroke(0.07f * u))
+                if (n.id == selected) drawPath(hex(n.x, n.y, 1.02f), Color.White, style = Stroke(0.07f * u), alpha = fade)
+                val no = stepNo[n.id]
+                if (no != null && !isGoal) {
+                    drawPath(hex(n.x, n.y, 1.0f), Forge.Gold, style = Stroke(0.06f * u, pathEffect = PathEffect.dashPathEffect(floatArrayOf(0.18f * u, 0.1f * u))))
+                }
                 if (far) {
-                    drawCircle(if (st == State.Mastered) Forge.Void else c.copy(alpha = if (st == State.Locked) 0.35f else 0.9f), radius = 0.14f * u, center = Offset(x, y))
+                    drawCircle(if (st == State.Mastered) Forge.Void else c.copy(alpha = if (st == State.Locked) 0.35f else 0.9f), radius = 0.14f * u, center = Offset(x, y), alpha = fade)
                 } else {
                     val t = codex.technique(n.id) ?: return@forEach
                     val txt = when (st) { State.Mastered -> Forge.Void; State.Ready -> Color.White; State.Locked -> Color(0xFF6F7B8A) }
@@ -358,7 +457,13 @@ private fun TreeMap(tree: SkillTree, mastered: Set<String>, selected: String, ca
                         overflow = TextOverflow.Ellipsis, maxLines = 3,
                         constraints = Constraints(maxWidth = (1.35f * u).toInt()),
                     )
-                    drawText(lay, topLeft = Offset(x - lay.size.width / 2f, y - lay.size.height / 2f))
+                    drawText(lay, topLeft = Offset(x - lay.size.width / 2f, y - lay.size.height / 2f), alpha = fade)
+                }
+                if (no != null && !far) {
+                    val bc = Offset(x + 0.62f * u, y - 0.56f * u)
+                    drawCircle(Forge.Gold, radius = 0.22f * u, center = bc)
+                    val b = measurer.measure(if (isGoal) "★" else "$no", TextStyle(color = Forge.Void, fontSize = (0.2f * u / density).sp, fontWeight = FontWeight.Bold))
+                    drawText(b, topLeft = Offset(bc.x - b.size.width / 2f, bc.y - b.size.height / 2f))
                 }
             }
             tree.modules.forEach { m ->

@@ -17,6 +17,19 @@ class ProgressStore(context: Context) {
     private val _stepChecks = mutableStateOf(prefs.getStringSet("steps", emptySet())!!.toSet())
     val stepChecks: State<Set<String>> = _stepChecks
 
+    private val _goal = mutableStateOf(prefs.getString("goal", null)?.split(',')?.filter { it.isNotBlank() }.orEmpty())
+    /** The skills the smith is working towards; the skill tree lights up the route to them. */
+    val goal: State<List<String>> = _goal
+    private val _goalName = mutableStateOf(prefs.getString("goalName", null))
+    /** The project the goal came from, if it was picked from the list of projects. */
+    val goalName: State<String?> = _goalName
+
+    fun setGoal(ids: List<String>, name: String? = null) {
+        _goal.value = ids
+        _goalName.value = if (ids.isEmpty()) null else name
+        prefs.edit().putString("goal", ids.joinToString(",")).putString("goalName", _goalName.value).apply()
+    }
+
     fun toggleMastered(id: String) {
         _mastered.value = _mastered.value.toggle(id)
         prefs.edit().putStringSet("mastered", _mastered.value).apply()
