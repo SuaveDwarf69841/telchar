@@ -96,7 +96,8 @@ def gem_material(index):
     _inp(b, "IOR", ior)
     _inp(b, "Transmission Weight", 1.0 if name not in ("Opal", "Moonstone") else 0.6)
     if abbe > 0:
-        _inp(b, "Dispersion", 20.0 / abbe if abbe else 0.0)  # Cycles uses 1/Abbe scaled; >0 enables fire
+        # Cycles takes 1 / Abbe number; doubled a touch so fire reads in a still image
+        _inp(b, "Dispersion", 2.0 / abbe)
     if name in ("Opal", "Moonstone"):
         _inp(b, "Subsurface Weight", 0.6)
         _inp(b, "Coat Weight", 1.0)
@@ -310,8 +311,9 @@ def build_studio(scene, rig="SOFTBOX"):
         _light(col, "Key softbox", "AREA", c + Vector((0, -1.2 * s, 2.2 * s)), 9 * e, 2.0 * s, target=c)
         _light(col, "Mithril strip", "AREA", c + Vector((-2 * s, 0.4 * s, 0.6 * s)), 5 * e, 0.25 * s,
                (0.37, 0.9, 0.84), "RECTANGLE", 2.5 * s, target=c)
-        _light(col, "Ember rim", "AREA", c + Vector((2 * s, 1.4 * s, 0.4 * s)), 6 * e, 0.25 * s,
-               (1.0, 0.6, 0.24), "RECTANGLE", 2.5 * s, target=c)
+        _light(col, "Ember rim", "AREA", c + Vector((2 * s, 1.4 * s, 0.4 * s)), 2.2 * e, 0.25 * s,
+               (1.0, 0.62, 0.3), "RECTANGLE", 2.5 * s, target=c)
+        _light(col, "Top white", "AREA", c + Vector((0.4 * s, 0.2 * s, 2.6 * s)), 6 * e, 1.4 * s, target=c)
     elif rig == "CATALOGUE":
         _light(col, "Top softbox", "AREA", c + Vector((0, 0, 3 * s)), 10 * e, 3 * s, target=c)
         _light(col, "Front fill", "AREA", c + Vector((0, -3 * s, 1 * s)), 4 * e, 2.5 * s, target=c)

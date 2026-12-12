@@ -29,7 +29,11 @@ Open the sidebar in the 3D view (`N`) and pick the **Telchar** tab, or use *Add 
 
 **Ring sizes.** Live US, UK, EU, inner diameter and circumference. *Measure ring size* reads the size off any band you modelled yourself.
 
-**Shanks.** D shape, comfort, court, flat, flat court and knife edge profiles, tapered width and thickness from top to bottom, and an open gap for bypass or adjustable rings.
+**Shanks and bands.** D shape, comfort, court, flat, flat court and knife edge profiles, tapered width and thickness from top to bottom, an open gap for bypass or adjustable rings, cathedral shoulders that rise to the head, and a signet flat top. The same band makes oval bangles (small, medium, large) and open cuffs. *Engrave inside* cuts any text into the inside of the band.
+
+**Findings.** Loop and tube bails that sit on a pendant's top edge, stud posts with the back groove and a butterfly back (made as a mirrored pair if you like), and cable chain along any curve with its weight.
+
+![Cathedral solitaire, bezel stud with butterfly back, pear pendant on a bail and chain](docs/pieces.jpg)
 
 **Stones.** 13 cuts built from real facet designs: round, oval, pear, marquise and cushion brilliants, princess, trillion, emerald, asscher, baguette, single cut, rose cut and cabochon. 17 materials with real refractive index, dispersion and specific gravity, so the carat readout is true (a 6.5 mm round brilliant diamond comes out at 1.01 ct).
 
@@ -47,6 +51,8 @@ Open the sidebar in the 3D view (`N`) and pick the **Telchar** tab, or use *Add 
 
 **Weight and stones.** Live metal weight for the whole piece after booleans, in any alloy, with a cast estimate. The spec sheet lists every part, the weight in all 13 metals, and stones grouped by type and size with carat totals.
 
+**Bench checks.** *Walls* measures metal thickness everywhere and paints thin spots red, close ones amber and safe ones mithril, against the casting minimum for each metal. *Stones* finds stones that touch or sit closer than a setter can work, measured on the real facets, and selects them.
+
 **Render studio.** True-to-alloy metal materials (yellow, rose and white golds, platinum, palladium, silver, copper, brass, titanium) in polished, satin, brushed, sandblast and hammered finishes, gem materials with dispersion and colour by depth, three lighting rigs (Softbox, Catalogue white, Forge dark) built from a procedural light tent, a seamless floor, a 100 mm macro camera framed on the piece, draft, preview and final quality, and a turntable.
 
 **Print and cast.** Watertight binary STL in millimetres, scaled up for casting shrinkage, with the same header as the app. STL import for files from the app or any other CAD.
@@ -61,9 +67,11 @@ blender/
     diagram.py          SVG cutting diagrams
     geom.py             shanks, prongs, bezels, cutters, rails
     studio.py           materials, lighting, camera, render settings
+    checks.py           wall thickness and stone spacing checks
     theme.py            the Telchar skin
   app_template/         File > New > Telchar Forge (startup.blend + splash)
   theme/                theme preset XML
+  tests/check_ui.py     draws every panel against a recording layout to catch broken props or buttons
   tools/                package.py, hero.py (showcase render), build_template.py
 ```
 
