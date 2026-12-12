@@ -61,7 +61,7 @@ object CodexRepository {
 
     private fun JSONObject.toTree(): SkillTree {
         val ranks = mutableListOf<Rank>()
-        optJSONArray("ranks")?.forEachObject { ranks += Rank(it.getString("name"), it.getString("rule"), it.optString("blurb")) }
+        optJSONArray("ranks")?.forEachObject { ranks += Rank(it.getString("name"), it.getString("rule"), it.optString("blurb"), it.optString("letter")) }
         val modules = mutableListOf<TreeModule>()
         optJSONArray("modules")?.forEachObject { modules += TreeModule(it.getString("discipline"), it.getDouble("x").toFloat(), it.getDouble("y").toFloat(), it.optDouble("a0", 0.0).toFloat(), it.optDouble("span", 0.0).toFloat(), it.optDouble("reach", 0.0).toFloat()) }
         val nodes = mutableListOf<TreeNode>()

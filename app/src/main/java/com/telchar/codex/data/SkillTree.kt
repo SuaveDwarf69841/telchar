@@ -10,7 +10,7 @@ data class TreeNode(val id: String, val q: Int, val r: Int, val req: List<String
     val y: Float get() = (1.5 * r).toFloat()
 }
 
-data class Rank(val name: String, val rule: String, val blurb: String)
+data class Rank(val name: String, val rule: String, val blurb: String, val letter: String = "")
 /** A ready-made goal: something to make and the skills it needs. */
 data class Project(val name: String, val goal: List<String>)
 
