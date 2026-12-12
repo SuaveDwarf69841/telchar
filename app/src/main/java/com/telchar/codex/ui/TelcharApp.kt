@@ -2,6 +2,7 @@ package com.telchar.codex.ui
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.AccountTree
 import androidx.compose.material.icons.outlined.AutoStories
 import androidx.compose.material.icons.outlined.Hexagon
 import androidx.compose.material.icons.outlined.HistoryEdu
@@ -46,6 +47,7 @@ private data class Tab(val route: String, val label: String, val icon: ImageVect
 
 private val tabs = listOf(
     Tab("hall", "Hall", Icons.Outlined.Hexagon),
+    Tab("tree", "Tree", Icons.Outlined.AccountTree),
     Tab("codex", "Codex", Icons.Outlined.AutoStories),
     Tab("ages", "Ages", Icons.Outlined.HistoryEdu),
 )
@@ -103,6 +105,7 @@ fun TelcharApp() {
         ) { padding ->
             NavHost(controller, startDestination = "hall", modifier = Modifier.padding(padding)) {
                 composable("hall") { HallScreen(nav) }
+                composable("tree") { com.telchar.codex.ui.screens.SkillTreeScreen(nav) }
                 composable("codex") { CodexScreen(nav) }
                 composable("ages") { AgesScreen(nav) }
                 composable("search") { SearchScreen(nav) }

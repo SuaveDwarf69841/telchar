@@ -32,6 +32,7 @@ object CodexRepository {
         val eras = mutableListOf<Era>()
         val tables = mutableListOf<RefTable>()
         val glossary = mutableListOf<Term>()
+        var tree: SkillTree? = null
         for (text in texts) {
             val root = JSONObject(text)
             root.optJSONArray("disciplines")?.forEachObject { disciplines += it.toDiscipline() }
@@ -45,9 +46,10 @@ object CodexRepository {
             root.optJSONArray("techniques")?.forEachObject { techniques += it.toTechnique() }
             root.optJSONArray("eras")?.forEachObject { eras += it.toEra() }
             root.optJSONArray("tables")?.forEachObject { tables += it.toTable() }
+            root.optJSONObject("tree")?.let { tree = it.toTree() }
             root.optJSONArray("glossary")?.forEachObject { glossary += Term(it.getString("term"), it.getString("def"), it.optJSONArray("see").strings()) }
         }
-        return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables, glossary = glossary.sortedBy { it.term.lowercase() })
+        return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables, glossary = glossary.sortedBy { it.term.lowercase() }, tree = tree)
     }
 
     private inline fun JSONArray.forEachObject(block: (JSONObject) -> Unit) {
@@ -56,6 +58,18 @@ object CodexRepository {
 
     private fun JSONArray?.strings(): List<String> =
         if (this == null) emptyList() else List(length()) { getString(it) }
+
+    private fun JSONObject.toTree(): SkillTree {
+        val ranks = mutableListOf<Rank>()
+        optJSONArray("ranks")?.forEachObject { ranks += Rank(it.getString("name"), it.getString("rule"), it.optString("blurb")) }
+        val modules = mutableListOf<TreeModule>()
+        optJSONArray("modules")?.forEachObject { modules += TreeModule(it.getString("discipline"), it.getDouble("x").toFloat(), it.getDouble("y").toFloat()) }
+        val nodes = mutableListOf<TreeNode>()
+        optJSONArray("nodes")?.forEachObject {
+            nodes += TreeNode(it.getString("id"), it.getInt("q"), it.getInt("r"), it.optJSONArray("req").strings(), it.optString("up").ifEmpty { null })
+        }
+        return SkillTree(optJSONArray("core").strings(), optJSONArray("capstones").strings(), ranks, modules, nodes)
+    }
 
     private fun JSONObject.toDiscipline() = Discipline(
         id = getString("id"),

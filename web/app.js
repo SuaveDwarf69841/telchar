@@ -190,6 +190,129 @@ function runSearch(q) {
     (es.length ? `<div class="sec" style="--accent:var(--gold)"><div class="eb">Ages · ${es.length}</div></div>${es.map(e => `<a class="plate" style="--accent:var(--gold)" href="#e-${e.id}"><div class="lab" style="color:var(--gold)">${esc(e.period)}</div><h3>${esc(e.name)}</h3></a>`).join('')}` : '');
 }
 
+// ---- Skill tree: a hexagon grid from the core skills out to each discipline's masterwork ----
+const TREE = { vb: null, sel: null, view: store.get('treeView', 'map') };
+const SQ3 = Math.sqrt(3);
+const SHORT = { silver: 'SILVER', gold: 'GOLD', setting: 'SETTING', filigree: 'FILIGREE', enamel: 'ENAMEL', surface: 'SURFACE', casting: 'CASTING', finishing: 'FINISHING' };
+const hxy = n => [SQ3 * (n.q + n.r / 2), 1.5 * n.r];
+const nodeOf = id => C.tree.nodes.find(n => n.id === id);
+function skillState(id) {
+  if (P.mastered.has(id)) return 'done';
+  const n = nodeOf(id);
+  return !n || n.req.every(r => P.mastered.has(r)) ? 'ready' : 'locked';
+}
+function rankInfo() {
+  const T = C.tree, all = T.nodes.length, got = T.nodes.filter(n => P.mastered.has(n.id)).length;
+  const core = T.core.filter(id => P.mastered.has(id)).length;
+  const perDisc = C.disciplines.map(d => T.nodes.filter(n => !T.core.includes(n.id) && tech(n.id)?.discipline === d.id && P.mastered.has(n.id)).length);
+  const caps = T.capstones.filter(id => P.mastered.has(id)).length;
+  // Each rule gives progress from 0 to 1.
+  const prog = rule => rule.split('+').map(part => {
+    const [k, v] = part.split(':');
+    if (k === 'start') return 1;
+    if (k === 'core') return core / T.core.length;
+    if (k === 'each') return perDisc.reduce((s, c) => s + Math.min(c, +v), 0) / (+v * perDisc.length);
+    if (k === 'share') return Math.min(1, got / Math.ceil(all * +v));
+    if (k === 'capstones') return caps / T.capstones.length;
+    return 0;
+  }).reduce((a, b) => Math.min(a, b), 1);
+  let i = 0;
+  while (i + 1 < T.ranks.length && prog(T.ranks[i + 1].rule) >= 1) i++;
+  const next = T.ranks[i + 1];
+  return { rank: T.ranks[i], level: i, next, nextProg: next ? prog(next.rule) : 1, got, all, core, caps };
+}
+function treeColor(id) {
+  if (C.tree.core.includes(id)) return '#5FE3D6';
+  return acc(disc(tech(id)?.discipline));
+}
+function wrap(title, max = 11) {
+  const words = title.split(':')[0].replace(/\(.*?\)/g, '').split(/\s+/).filter(Boolean), lines = [''];
+  for (const w of words) { const l = lines.at(-1); if (l && (l + ' ' + w).length > max) { if (lines.length === 3) break; lines.push(w); } else lines[lines.length - 1] = l ? l + ' ' + w : w; }
+  return lines;
+}
+function treeSvg() {
+  const T = C.tree, pos = Object.fromEntries(T.nodes.map(n => [n.id, hxy(n)]));
+  const S1 = 0.94, hex = (x, y, s) => [0, 1, 2, 3, 4, 5].map(k => { const a = Math.PI / 180 * (60 * k - 90); return `${(x + s * Math.cos(a)).toFixed(3)},${(y + s * Math.sin(a)).toFixed(3)}`; }).join(' ');
+  // One line into each skill from its main prerequisite; the selected skill shows all of its prerequisites.
+  const line = (r, id, hi) => { const [x1, y1] = pos[r], [x2, y2] = pos[id], on = P.mastered.has(r);
+    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${hi ? '#FFFFFF' : on ? treeColor(id) : treeColor(id)}" stroke-opacity="${hi ? 0.8 : on ? 0.6 : 0.18}" stroke-width="${hi ? 0.08 : on ? 0.07 : 0.05}"${hi && !on ? ' stroke-dasharray="0.15 0.1"' : ''}/>`; };
+  const selN = TREE.sel && nodeOf(TREE.sel);
+  const near = (a, b, lim) => Math.hypot(pos[a][0] - pos[b][0], pos[a][1] - pos[b][1]) < lim;
+  const edges = T.nodes.filter(n => n.up && (T.core.includes(n.up) ? near(n.up, n.id, 2.2) : near(n.up, n.id, 4.5))).map(n => line(n.up, n.id, false)).join('') + (selN ? selN.req.map(r => line(r, selN.id, true)).join('') : '');
+  const labels = T.modules.map(m => { const d = disc(m.discipline); const x = m.x * 1, y = m.y * 1;
+    return `<text x="${x}" y="${y}" text-anchor="middle" fill="${d.accent}" font-family="Chakra Petch" font-size="0.75" letter-spacing="0.06" opacity="0.9">${esc(SHORT[d.id] || d.name)}</text>`; }).join('');
+  const cells = T.nodes.map(n => { const [x, y] = pos[n.id], t = tech(n.id), st = skillState(n.id), col = treeColor(n.id), cap = T.capstones.includes(n.id), sel = TREE.sel === n.id;
+    const fill = st === 'done' ? col : st === 'ready' ? col + '38' : col + '0A', stroke = st === 'locked' ? col + '40' : col;
+    const txt = st === 'done' ? '#07090D' : st === 'ready' ? '#FFFFFF' : '#6F7B8A';
+    const lines = wrap(t.title), fs = 0.2;
+    return `<g data-node="${n.id}" class="tn ${st}${sel ? ' sel' : ''}"><polygon points="${hex(x, y, S1)}" fill="${fill}" stroke="${sel ? '#FFFFFF' : stroke}" stroke-width="${sel ? 0.09 : cap ? 0.08 : 0.045}"/>
+      ${cap ? `<polygon points="${hex(x, y, S1 - 0.14)}" fill="none" stroke="${st === 'done' ? '#07090D' : col}" stroke-width="0.035" stroke-dasharray="0.12 0.08"/>` : ''}
+      ${lines.map((l, i) => `<text x="${x}" y="${(y + (i - (lines.length - 1) / 2) * fs * 1.2 + fs * 0.35).toFixed(3)}" text-anchor="middle" font-size="${fs}" fill="${txt}" font-family="IBM Plex Sans">${esc(l)}</text>`).join('')}</g>`; }).join('');
+  const ext = Math.max(...T.nodes.map(n => Math.hypot(...hxy(n)))) + 4;
+  TREE.full = { x: -ext, y: -ext, w: 2 * ext, h: 2 * ext };
+  if (!TREE.vb) TREE.vb = { x: -6.5, y: -6.5, w: 13, h: 13 };
+  const v = TREE.vb;
+  return `<svg id="treesvg" viewBox="${v.x} ${v.y} ${v.w} ${v.h}" preserveAspectRatio="xMidYMid meet">
+    <circle cx="0" cy="0" r="4.1" fill="none" stroke="#5FE3D6" stroke-opacity="0.25" stroke-width="0.04" stroke-dasharray="0.2 0.15"/>${edges}${labels}${cells}</svg>`;
+}
+function treeCard(id) {
+  const t = tech(id); if (!t) return '';
+  const st = skillState(id), n = nodeOf(id), col = treeColor(id), d = disc(t.discipline);
+  const missing = n.req.filter(r => !P.mastered.has(r)).map(tech).filter(Boolean);
+  const word = { done: 'Mastered', ready: 'Ready to learn', locked: 'Locked' }[st];
+  return `<div class="plate" style="--accent:${col}"><div class="lab" style="color:${col}">${C.tree.core.includes(id) ? 'Core skill' : esc(d?.name)}${C.tree.capstones.includes(id) ? ' · Masterwork' : ''} · ${word}</div>
+    <h3>${esc(t.title)}</h3><div class="muted small">${esc(t.summary)}</div>
+    ${missing.length ? `<div class="lab" style="margin-top:10px">Master first:</div>${missing.map(m => `<a class="chip" href="#" data-treesel="${m.id}">${esc(m.title)}</a>`).join(' ')}` : ''}
+    <div class="row" style="margin-top:12px;gap:8px"><a class="btn" href="#t-${t.id}">Open the guide</a>
+    <button class="btn ghost" data-master="${t.id}">${st === 'done' ? 'Unmark mastered' : 'Mark mastered'}</button></div></div>`;
+}
+views.tree = function () {
+  const R = rankInfo(), T = C.tree;
+  const rankBox = `<div class="plate" style="--accent:var(--ember)"><div class="row">${ring(R.got / R.all)}<div class="grow"><div class="eb" style="--accent:var(--ember)">Rank ${R.level + 1} of ${T.ranks.length}</div>
+    <h3 style="font-size:20px">${esc(R.rank.name)}</h3><div class="lab">${R.got} / ${R.all} skills mastered</div></div></div>
+    ${R.next ? `<div class="lab" style="margin-top:12px;color:var(--ink)">Next rank: ${esc(R.next.name)}</div><div class="muted small">${esc(R.next.blurb)}</div><div class="bar"><i style="width:${R.nextProg * 100}%"></i></div>` : '<div class="muted small" style="margin-top:10px">You have mastered every skill on the grid.</div>'}</div>`;
+  const toggleBar = `<div class="seg"><button data-treeview="map" class="${TREE.view === 'map' ? 'on' : ''}">Map</button><button data-treeview="list" class="${TREE.view === 'list' ? 'on' : ''}">Next skills</button></div>`;
+  let body;
+  if (TREE.view === 'map') {
+    if (!TREE.sel) TREE.sel = T.nodes.map(n => n.id).find(id => skillState(id) === 'ready') || T.core[0];
+    body = `<div class="treemap" id="treemap">${treeSvg()}<div class="treectl"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="fit" aria-label="Show whole grid">⤢</button><button data-zoom="core" aria-label="Back to the centre">◎</button></div></div>
+      <div class="lab" style="margin:6px 16px 0;color:var(--faint)">Drag to move, pinch or scroll to zoom, tap a hexagon to see it.</div>${treeCard(TREE.sel)}`;
+  } else {
+    const groups = [{ name: 'Core skills', accent: '#5FE3D6', ids: T.core }, ...C.disciplines.map(d => ({ name: d.name, accent: d.accent, ids: T.nodes.map(n => n.id).filter(id => !T.core.includes(id) && tech(id)?.discipline === d.id) }))];
+    body = groups.map(g => { const done = g.ids.filter(id => P.mastered.has(id)).length, ready = g.ids.filter(id => skillState(id) === 'ready').map(tech).sort((a, b) => a.level - b.level);
+      return `<div class="sec" style="--accent:${g.accent}"><div class="eb">${done} / ${g.ids.length} mastered · ${ready.length} ready</div><h2>${esc(g.name)}</h2></div>
+        <div class="bar" style="margin:0 16px 8px"><i style="width:${done / g.ids.length * 100}%;background:${g.accent}"></i></div>
+        ${ready.slice(0, 4).map(techRow).join('') || `<p class="muted small" style="margin:0 16px 8px">${done === g.ids.length ? 'Every skill here is mastered.' : 'Master the core skills first to open this.'}</p>`}`; }).join('');
+  }
+  return header('Skill tree', 'From novice to master artisan', '#FF9A3D', false) + rankBox + toggleBar + body;
+};
+function treeWire() {
+  const box = document.getElementById('treemap'); if (!box) return;
+  const svg = document.getElementById('treesvg');
+  const apply = () => { const v = TREE.vb; svg.setAttribute('viewBox', `${v.x} ${v.y} ${v.w} ${v.h}`); };
+  const zoomAt = (f, cx, cy) => { const v = TREE.vb, w = Math.min(TREE.full.w * 1.2, Math.max(3, v.w * f)), k = w / v.w;
+    v.x = cx - (cx - v.x) * k; v.y = cy - (cy - v.y) * k; v.w = w; v.h = w; apply(); };
+  const toUnits = (px, py) => { const r = svg.getBoundingClientRect(), s = TREE.vb.w / Math.min(r.width, r.height);
+    return [TREE.vb.x + TREE.vb.w / 2 + (px - r.left - r.width / 2) * s, TREE.vb.y + TREE.vb.h / 2 + (py - r.top - r.height / 2) * s]; };
+  const pts = new Map(); let moved = 0, pinch = 0;
+  svg.addEventListener('pointerdown', e => { svg.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); moved = 0; });
+  svg.addEventListener('pointermove', e => {
+    if (!pts.has(e.pointerId)) return;
+    const [px, py] = pts.get(e.pointerId), r = svg.getBoundingClientRect(), s = TREE.vb.w / Math.min(r.width, r.height);
+    if (pts.size === 1) { TREE.vb.x -= (e.clientX - px) * s; TREE.vb.y -= (e.clientY - py) * s; moved += Math.abs(e.clientX - px) + Math.abs(e.clientY - py); apply(); }
+    pts.set(e.pointerId, [e.clientX, e.clientY]);
+    if (pts.size === 2) { const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+      if (pinch) { const [cx, cy] = toUnits((a[0] + b[0]) / 2, (a[1] + b[1]) / 2); zoomAt(pinch / d, cx, cy); } pinch = d; moved = 99; }
+  });
+  const up = e => { pts.delete(e.pointerId); if (pts.size < 2) pinch = 0;
+    if (e.type === 'pointerup' && moved < 6) { const g = document.elementFromPoint(e.clientX, e.clientY)?.closest('[data-node]'); if (g) { TREE.sel = g.dataset.node; route(true); } } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+  svg.addEventListener('wheel', e => { e.preventDefault(); const [cx, cy] = toUnits(e.clientX, e.clientY); zoomAt(e.deltaY > 0 ? 1.15 : 1 / 1.15, cx, cy); }, { passive: false });
+  box.addEventListener('click', e => { const b = e.target.closest('[data-zoom]'); if (!b) return; const v = TREE.vb, c = [v.x + v.w / 2, v.y + v.h / 2];
+    if (b.dataset.zoom === 'in') zoomAt(1 / 1.4, ...c); if (b.dataset.zoom === 'out') zoomAt(1.4, ...c);
+    if (b.dataset.zoom === 'fit') { Object.assign(TREE.vb, TREE.full); apply(); } if (b.dataset.zoom === 'core') { Object.assign(TREE.vb, { x: -6.5, y: -6.5, w: 13, h: 13 }); apply(); } });
+}
+
 const hist = [];
 function route(keepScroll) {
   const h = location.hash.slice(1) || 'hall';
@@ -200,12 +323,15 @@ function route(keepScroll) {
   S.innerHTML = html;
   S.scrollTop = keepScroll ? top : 0;
   document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
+  if (h === 'tree') treeWire();
   if (h === 'search') { const q = document.getElementById('q'); q.focus(); q.addEventListener('input', () => runSearch(q.value)); runSearch(q.value); }
 }
 window.addEventListener('hashchange', () => { hist.push(location.hash); route(false); });
 S.addEventListener('click', ev => {
-  const b = ev.target.closest('[data-back],[data-mark],[data-master],[data-step],[data-reset]');
+  const b = ev.target.closest('[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel]');
   if (!b) return;
+  if (b.dataset.treeview) { TREE.view = b.dataset.treeview; store.set('treeView', TREE.view); route(true); return; }
+  if (b.dataset.treesel) { ev.preventDefault(); TREE.sel = b.dataset.treesel; const n = nodeOf(TREE.sel); if (n && TREE.vb) { const [x, y] = hxy(n); TREE.vb.x = x - TREE.vb.w / 2; TREE.vb.y = y - TREE.vb.h / 2; } route(true); return; }
   if (b.dataset.back !== undefined) { history.length > 1 ? history.back() : (location.hash = 'hall'); return; }
   if (b.dataset.mark) toggle(P.marked, b.dataset.mark);
   if (b.dataset.master) toggle(P.mastered, b.dataset.master);

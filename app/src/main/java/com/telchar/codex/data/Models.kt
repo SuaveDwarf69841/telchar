@@ -98,6 +98,7 @@ data class Codex(
     val eras: List<Era>,
     val tables: List<RefTable>,
     val glossary: List<Term> = emptyList(),
+    val tree: SkillTree? = null,
 ) {
     private val techById = techniques.associateBy { it.id }
     private val eraById = eras.associateBy { it.id }

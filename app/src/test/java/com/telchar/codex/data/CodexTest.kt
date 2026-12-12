@@ -33,4 +33,21 @@ class CodexTest {
     @Test fun pathsResolve() = codex.paths.forEach { p ->
         p.steps.forEach { assertTrue("${p.id} has $it", codex.technique(it) != null) }
     }
+
+    @Test fun skillTreeCoversEverySkill() {
+        val tree = codex.tree!!
+        assertTrue(tree.nodes.map { it.id }.toSet() == codex.techniques.map { it.id }.toSet())
+        assertTrue(tree.nodes.map { it.q to it.r }.toSet().size == tree.nodes.size)
+        tree.nodes.forEach { n -> n.req.forEach { assertTrue("${n.id} needs $it", tree.node(it) != null) } }
+    }
+
+    @Test fun ranksClimbWithMastery() {
+        val tree = codex.tree!!
+        val disc = { id: String -> codex.technique(id)?.discipline }
+        val ids = codex.disciplines.map { it.id }
+        assertTrue(tree.standing(emptySet(), disc, ids).index == 0)
+        assertTrue(tree.standing(tree.core.toSet(), disc, ids).rank.name == "Apprentice")
+        assertTrue(tree.standing(tree.nodes.map { it.id }.toSet(), disc, ids).index == tree.ranks.lastIndex)
+        assertTrue(tree.state("workshop-safety", emptySet()) == SkillTree.State.Ready)
+    }
 }
