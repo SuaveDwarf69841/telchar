@@ -212,28 +212,37 @@
    ],
    "steps": [
     {
-     "t": "Make two fronts",
-     "d": "Cut and finish both fronts at the same time, usually 15–20 mm across, so they match. Sand the edges together."
+     "t": "Know the parts",
+     "d": "A cufflink has a decorative face, a post or chain, and a back that holds it in the cuff: a fixed bar, a swivel toggle, a chain link to a second face, or a whale-back. Most bench jewellers buy swivel backs and make the faces.",
+     "f": 0
     },
     {
-     "t": "Choose the fixing",
-     "d": "Chain and solid-bar links are made by hand. Swivel backs are bought as findings and soldered on."
+     "t": "Size the face",
+     "d": "Faces are usually 15 to 20 mm across. Smaller faces slip through the buttonhole; larger ones look heavy."
     },
     {
-     "t": "Make the joining bar or chain",
-     "d": "For a solid link, use a short post about 15 mm long between front and back. For a chain link, use a short length of strong chain, with soldered links."
+     "t": "Make the faces",
+     "d": "Make two matching faces: domed, textured, engraved or stone-set. Make them together so they match."
     },
     {
-     "t": "Solder the fixing",
-     "d": "Solder the fixing to the centre of each front with easy solder, checking from the side that it stands straight."
+     "t": "Fit the post",
+     "d": "The post or swivel finding must be about 15 to 18 mm long from the face to the toggle, so it passes through two layers of cuff fabric."
     },
     {
-     "t": "Match and finish",
-     "d": "Compare the pair side by side, adjust until they match, and polish."
+     "t": "Solder",
+     "d": "Solder the finding's base to the back of the face with medium solder, centred and upright. If the finding has a spring or swivel, keep heat away from the moving parts or attach after soldering."
+    },
+    {
+     "t": "Toggle-and-chain style",
+     "d": "For chain cufflinks, make two faces, each with a soldered loop, and join them with a short length of strong chain."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish the faces and check the swivel turns freely and the toggle locks flat."
     },
     {
      "t": "Test",
-     "d": "Fit them through a shirt cuff. They should pass through easily and stay closed."
+     "d": "Try them through a real shirt cuff to check the length."
     }
    ],
    "specs": [
@@ -284,6 +293,102 @@
     "The pair matches in size and shape.",
     "They pass through a shirt cuff and stay closed when worn.",
     "No sharp edges catch the fabric."
+   ],
+   "figs": [
+    {
+     "cap": "A swivel cufflink: decorative face, post about 15 to 18 mm long through the cuff, and a toggle that turns flat to lock.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        50,
+        14,
+        80
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        54,
+        86,
+        120,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        174,
+        60,
+        14,
+        60
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        181,
+        90,
+        4
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        80,
+        40,
+        50,
+        100
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "t": "shirt cuff",
+       "x": 105,
+       "y": 156,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "face",
+       "x": 47,
+       "y": 40,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "toggle",
+       "x": 220,
+       "y": 94,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        54,
+        110,
+        174,
+        110
+       ],
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "15–18 mm",
+       "x": 114,
+       "y": 124,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

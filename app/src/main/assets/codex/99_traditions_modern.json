@@ -1259,28 +1259,38 @@
    ],
    "steps": [
     {
-     "t": "Roll and texture",
-     "d": "Oil your hands and tools lightly, roll the clay between spacers to an even thickness, and press in a texture."
+     "t": "What it is",
+     "d": "Silver metal clay is fine silver powder in an organic binder with water. You shape it like clay, dry it, then fire it, and the binder burns away leaving solid fine silver, about 99.9% pure.",
+     "f": 0
     },
     {
-     "t": "Cut and shape",
-     "d": "Cut the shape with a knife or cutter and make any holes for bails now. Join parts with a little slip."
+     "t": "Keep it moist",
+     "d": "Work quickly and keep unused clay wrapped. A drop of water or a balm on your hands and tools stops sticking."
     },
     {
-     "t": "Dry completely",
-     "d": "Let it dry fully, then refine edges with files and sandpaper while it is still in the dry, fragile state."
-    },
-    {
-     "t": "Fire",
-     "d": "Fire in a kiln at the temperature and time for that clay, or torch-fire small pieces as the maker allows. The binder burns away and the silver sinters."
+     "t": "Roll and shape",
+     "d": "Roll the clay between playing cards or spacers to an even thickness, usually 1 to 1.5 mm. Texture it with stamps, leaves or texture sheets, then cut shapes."
     },
     {
      "t": "Allow for shrinkage",
-     "d": "Expect the piece to shrink, typically about 8–15% depending on the brand. Rings must be made larger."
+     "d": "Metal clay shrinks as it fires, typically 8 to 15% depending on the brand. For rings, make them bigger or use a ring mandrel made for clay."
+    },
+    {
+     "t": "Dry completely",
+     "d": "Dry the piece fully on a warming plate or in air for a day. Any moisture left can crack it during firing."
+    },
+    {
+     "t": "Refine dry",
+     "d": "Sand and file the dry clay (greenware) to smooth edges and fix flaws. It's fragile, so support it."
+    },
+    {
+     "t": "Fire",
+     "d": "Fire in a kiln at the brand's schedule, often 800 to 900 °C for a set time, or torch-fire small pieces until they glow a peach colour for a couple of minutes.",
+     "f": 0
     },
     {
      "t": "Finish",
-     "d": "Brass-brush, burnish or tumble to bring up the silver shine, and oxidise if you like."
+     "d": "Brush with a brass brush, burnish, and polish. Fired clay is fine silver and can be oxidised, soldered and set like any fine silver."
     }
    ],
    "specs": [
@@ -1328,6 +1338,82 @@
     "The fired piece is strong and doesn't bend easily.",
     "The texture is crisp.",
     "Rings come out the right size."
+   ],
+   "figs": [
+    {
+     "cap": "Metal clay: shape, dry and refine the clay, then fire it; the binder burns away and the piece shrinks into solid fine silver.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        70,
+        80,
+        50
+       ],
+       "f": "muted",
+       "o": 0.5
+      },
+      {
+       "t": "clay",
+       "x": 70,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        116,
+        95,
+        150,
+        95
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M150,95 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "fire",
+       "x": 133,
+       "y": 84,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        75,
+        70,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "fine silver",
+       "x": 205,
+       "y": 140,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "shrinks 8–15%",
+       "x": 205,
+       "y": 60,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

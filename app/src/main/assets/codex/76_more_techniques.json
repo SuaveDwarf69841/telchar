@@ -117,24 +117,38 @@
    ],
    "steps": [
     {
-     "t": "Choose the metal and stone",
-     "d": "Use only very hard stones such as diamond, sapphire and ruby, and a band made from a spring-tempered alloy thick enough to keep its grip."
+     "t": "What it is",
+     "d": "A tension setting holds the stone between the two ends of a ring shank by the spring pressure of the metal alone, so the stone appears to float. It's demanding and needs very hard metal and a hard stone.",
+     "f": 0
     },
     {
-     "t": "Form the band",
-     "d": "Make the band with an open gap a little narrower than the stone, and work-harden it fully by hammering or rolling."
+     "t": "Choose the stone",
+     "d": "Only use hard, tough stones: diamond, sapphire or ruby. Softer stones crack under the pressure."
     },
     {
-     "t": "Cut the seats",
-     "d": "Cut a matching groove into each end of the gap at exactly the same height and angle, so the girdle bears evenly on both sides."
+     "t": "Choose the metal",
+     "d": "Use a metal that is hard and springy, such as specially hardened gold, platinum alloys or titanium made for tension rings. Ordinary sterling or soft gold slowly relaxes and the stone falls out."
     },
     {
-     "t": "Spread and fit",
-     "d": "Spread the gap slightly with the stretcher or vise, slide the stone into both grooves and let the band close on it."
+     "t": "Make a strong shank",
+     "d": "Make the shank thick and heavy, so it can spring. Work-harden or heat-treat it as the alloy needs."
     },
     {
-     "t": "Check the grip",
-     "d": "Inspect from every angle that the girdle sits fully in both grooves, then press on the stone to make sure it can't move."
+     "t": "Cut the gap",
+     "d": "Saw a gap slightly narrower than the stone's girdle, at the top of the ring."
+    },
+    {
+     "t": "Cut the grooves",
+     "d": "Cut matching grooves into both faces of the gap with a hart bur or graver, at the same height, to grip the girdle. The fit must be exact.",
+     "f": 0
+    },
+    {
+     "t": "Spread and seat",
+     "d": "Spread the shank apart with a tool, drop the stone into the grooves, and let the shank spring back to grip it."
+    },
+    {
+     "t": "Check",
+     "d": "The stone must be level and unable to move under firm pressure. Many jewellers send tension settings to specialists; failures lose the stone."
     }
    ],
    "specs": [
@@ -180,6 +194,74 @@
    ],
    "checks": [
     "The stone is held by tension alone and doesn't move."
+   ],
+   "figs": [
+    {
+     "cap": "Tension setting: the stone sits in grooves cut in both ends of a strong, springy shank, held only by the metal's spring pressure.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M140,40 C60,40 50,160 160,160 C270,160 260,40 180,40",
+       "s": "silver",
+       "w": 16
+      },
+      {
+       "p": "M140,46 L160,34 L180,46 L160,72 Z",
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "l": [
+        108,
+        40,
+        132,
+        40
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M132,40 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "l": [
+        212,
+        40,
+        188,
+        40
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M188,40 l4,7 l-8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "spring pressure",
+       "x": 160,
+       "y": 100,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "grooves grip the girdle",
+       "x": 160,
+       "y": 20,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

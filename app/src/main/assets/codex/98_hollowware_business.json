@@ -482,28 +482,37 @@
    ],
    "steps": [
     {
-     "t": "Design one link",
-     "d": "Draw a link and work out how it joins the next. Make a paper or copper model to check it moves and lies flat."
+     "t": "Plan the links",
+     "d": "Draw the bracelet's links at full size, including how they join: jump rings, hinges, or interlocking shapes. Measure the wrist and add 12 to 20 mm for comfort, including the clasp.",
+     "f": 0
     },
     {
-     "t": "Calculate the number",
-     "d": "Divide the wrist length plus about 1.5–2 cm by the pitch of one link, including the joint, to find how many links you need."
+     "t": "Make one test link",
+     "d": "Make one complete link and join it to a second to test movement and fit before making the rest."
     },
     {
-     "t": "Make a template",
-     "d": "Make a steel or brass template of the link so every link is the same."
+     "t": "Make the links in batches",
+     "d": "Make all links together, step by step: cut all blanks, file all edges, form all, solder all. Batching keeps them identical."
     },
     {
-     "t": "Make all the links",
-     "d": "Cut, shape and finish every link at the same stage before moving on, so they match."
+     "t": "Use templates",
+     "d": "Use a template or jig for sawing, drilling and bending, so every link has holes and curves in the same place."
     },
     {
-     "t": "Join",
-     "d": "Join the links with soldered jump rings, riveted hinges or cold joints, checking the movement as you go."
+     "t": "Join them",
+     "d": "Join links with soldered jump rings, or rivets for hinged links. Solder each jump ring closed with easy solder, protecting nearby joints."
+    },
+    {
+     "t": "Check the drape",
+     "d": "Lay the bracelet over your wrist. It should drape smoothly with no stiff spots or twisting."
     },
     {
      "t": "Fit the clasp",
-     "d": "Attach a clasp that suits the weight, such as a box clasp with a safety catch for heavier bracelets."
+     "d": "Add a box clasp, lobster or toggle, strong enough for the bracelet's weight. Add a safety chain for heavy or valuable bracelets."
+    },
+    {
+     "t": "Finish",
+     "d": "Tumble or polish carefully. Check every joint under magnification."
     }
    ],
    "specs": [
@@ -551,6 +560,133 @@
     "Every link moves freely.",
     "The bracelet lies flat and straight.",
     "The clasp closes securely."
+   ],
+   "figs": [
+    {
+     "cap": "A link bracelet: identical links made in batches and joined with soldered jump rings so it drapes smoothly round the wrist.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        70,
+        44,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        68,
+        85,
+        7
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        80,
+        70,
+        44,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        128,
+        85,
+        7
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        140,
+        70,
+        44,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        188,
+        85,
+        7
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        200,
+        70,
+        44,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        248,
+        85,
+        7
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        260,
+        70,
+        44,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "t": "links",
+       "x": 42,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "soldered jump rings",
+       "x": 160,
+       "y": 50,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "wrist + 12–20 mm",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

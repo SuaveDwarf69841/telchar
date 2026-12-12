@@ -214,28 +214,38 @@
    ],
    "steps": [
     {
-     "t": "Set the injector",
-     "d": "Heat the wax to the temperature the wax maker gives, usually about 65–75 °C, and set the pressure low to start."
+     "t": "How it works",
+     "d": "A wax injector keeps wax molten in a heated pot and pushes it into a rubber mould under air pressure. Each injection makes a wax copy of the master for casting.",
+     "f": 0
     },
     {
-     "t": "Dust the mould",
-     "d": "Dust the mould halves lightly with talc or spray release so the wax doesn't stick and air can escape."
+     "t": "Set the temperature",
+     "d": "Set the wax pot to the wax maker's recommended temperature, often around 70 to 75 °C. Too hot gives flash and shrinkage; too cool gives incomplete waxes."
     },
     {
-     "t": "Clamp evenly",
-     "d": "Put the mould between plates and press evenly with your hands or a clamp. Too much pressure distorts thin parts; too little lets wax leak."
+     "t": "Set the pressure",
+     "d": "Use low pressure for fine or thin pieces and higher for chunky ones, usually 0.3 to 0.7 bar (5 to 10 psi). Some injectors have vacuum to help fill fine detail."
+    },
+    {
+     "t": "Prepare the mould",
+     "d": "Dust the mould with talc or spray release, then clamp it between two flat plates with even pressure so it doesn't bulge."
     },
     {
      "t": "Inject",
-     "d": "Press the mould's sprue opening to the nozzle and hold for a few seconds while it fills."
+     "d": "Press the mould's sprue opening against the nozzle, hold for a few seconds while the wax fills, then lift away.",
+     "f": 0
     },
     {
-     "t": "Cool and open",
-     "d": "Wait a little for the wax to set, then open the mould carefully and peel the wax out."
+     "t": "Cool",
+     "d": "Let the wax cool in the mould, a minute or so for small pieces, longer for heavy ones."
     },
     {
-     "t": "Check and adjust",
-     "d": "Look for short fills, bubbles and flash. Adjust temperature, pressure or clamping until waxes come out complete."
+     "t": "Remove the wax",
+     "d": "Open the mould gently and flex it to release the wax. Lift it out by the sprue."
+    },
+    {
+     "t": "Inspect",
+     "d": "Check each wax for bubbles, incomplete areas and flash. Trim flash with a warm blade and fix small flaws with a wax pen."
     }
    ],
    "specs": [
@@ -279,6 +289,113 @@
     "Waxes are complete, with no short spots or bubbles.",
     "Flash lines are thin and easy to trim.",
     "Copies are the same size as the model."
+   ],
+   "figs": [
+    {
+     "cap": "Wax injection: molten wax under low air pressure is pushed from the heated pot through the nozzle into the clamped rubber mould.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        40,
+        100,
+        110
+       ],
+       "f": "steel",
+       "o": 0.6
+      },
+      {
+       "r": [
+        40,
+        60,
+        80,
+        60
+       ],
+       "f": "ember",
+       "o": 0.5
+      },
+      {
+       "t": "wax ~70–75°C",
+       "x": 80,
+       "y": 94,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        86,
+        30,
+        10
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        160,
+        50,
+        110,
+        80
+       ],
+       "f": "rose",
+       "o": 0.4,
+       "s": "line"
+      },
+      {
+       "r": [
+        150,
+        40,
+        130,
+        8
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        150,
+        132,
+        130,
+        8
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "clamped mould",
+       "x": 215,
+       "y": 160,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        130,
+        76,
+        160,
+        76
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M160,76 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "0.3–0.7 bar",
+       "x": 80,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

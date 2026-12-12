@@ -20,28 +20,38 @@
    ],
    "steps": [
     {
-     "t": "Size the finger",
-     "d": "Use a ring sizer for the finger it will be worn on. Thin stacking rings fit about half a size smaller than a wide band."
+     "t": "What they are",
+     "d": "Stacking rings are thin bands made to be worn several at a time. They're the classic first ring project: simple, fast, and good practice in sizing and soldering.",
+     "f": 0
     },
     {
-     "t": "Cut the length",
-     "d": "Cut wire to the blank length for that size: π × (inside diameter + wire thickness)."
+     "t": "Choose the wire",
+     "d": "Use round, half-round, square or twisted wire, 1.2 to 2 mm. Mixing shapes and textures looks good in a stack."
+    },
+    {
+     "t": "Find the length",
+     "d": "Length = π × (inside diameter + wire thickness). Use a ring-size chart for the inside diameter, or wrap a strip round a ring mandrel."
+    },
+    {
+     "t": "Cut and file",
+     "d": "Cut the wire with a saw so the ends are square, and file them flat."
     },
     {
      "t": "Bend and close",
-     "d": "Bend the wire round until the ends meet with no gap, using flat pliers to push the ends past each other and spring them back flush."
+     "d": "Bend the wire into a ring with ring-bending pliers, and push the ends past each other and back so they meet tightly with spring tension and no light passing through.",
+     "f": 0
     },
     {
      "t": "Solder",
-     "d": "Flux, place a small chip of hard solder on the joint and heat the whole ring until it flows."
+     "d": "Flux and solder with hard solder, heating the whole ring evenly and drawing the solder through the joint."
     },
     {
-     "t": "True round",
-     "d": "Pickle, then put the ring on the mandrel and tap it round with the mallet, turning it over halfway to keep it even."
+     "t": "Round and size",
+     "d": "Put the ring on a steel mandrel and tap it round with a rawhide mallet. Flip it over and tap again to keep it parallel."
     },
     {
-     "t": "Finish",
-     "d": "File and sand the joint invisible, then polish, texture or tumble."
+     "t": "Texture and finish",
+     "d": "Hammer, file notches, or add granules. Polish or tumble. Make several and try combinations."
     }
    ],
    "specs": [
@@ -91,6 +101,81 @@
     "All the rings are the same size and stack without gaps.",
     "Each ring is round and has a smooth inside edge.",
     "The textures complement each other as a set."
+   ],
+   "figs": [
+    {
+     "cap": "A stacking ring: cut the wire to length, close it so the ends meet tightly, solder, then round it on a mandrel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        20,
+        40,
+        140,
+        40
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "L = π × (ID + t)",
+       "x": 80,
+       "y": 30,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M90,130 a30,30 0 1 1 6,0",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "ends meet tightly",
+       "x": 90,
+       "y": 170,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        240,
+        60,
+        30
+       ],
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "c": [
+        240,
+        86,
+        30
+       ],
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "c": [
+        240,
+        112,
+        30
+       ],
+       "s": "rose",
+       "w": 5
+      },
+      {
+       "t": "stack",
+       "x": 290,
+       "y": 120,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

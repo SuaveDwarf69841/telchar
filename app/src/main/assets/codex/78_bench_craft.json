@@ -2008,28 +2008,38 @@
    ],
    "steps": [
     {
-     "t": "Prepare the master",
-     "d": "Polish the master fully; every mark is copied into each wax. Solder a sprue on where the wax will be injected."
+     "t": "Why mould",
+     "d": "A vulcanised rubber mould lets you make many identical waxes from one metal master, for repeat production. It's how most cast jewellery is produced."
+    },
+    {
+     "t": "Make the master",
+     "d": "Make the master in metal, usually sterling or brass, with a sprue attached. It must survive heat and pressure and be perfectly finished; every flaw is copied."
     },
     {
      "t": "Pack the frame",
-     "d": "Pack rubber sheets into the frame around the master, with the sprue touching the frame's injection hole."
+     "d": "Cut sheets of mould rubber to fit an aluminium mould frame. Layer half the sheets, lay the master on top with its sprue touching the frame's sprue hole, and fill gaps with small pieces of rubber. Add the remaining sheets.",
+     "f": 0
     },
     {
      "t": "Vulcanise",
-     "d": "Press and heat the frame in the vulcaniser for the time the rubber maker gives for its thickness."
+     "d": "Clamp the frame in a vulcaniser between hot plates, typically around 150 to 160 °C for about 7 to 8 minutes per 6 mm of mould thickness."
+    },
+    {
+     "t": "Cool",
+     "d": "Let the mould cool, then remove it from the frame."
     },
     {
      "t": "Cut the mould",
-     "d": "Cut the rubber open with a scalpel along a zig-zag line so the halves lock back together in register, and lift the master out."
+     "d": "With a sharp scalpel, cut the mould open along the master, starting at the sprue. Cut zigzag keys at the corners so the halves line up, and cut carefully around details so the wax releases.",
+     "f": 0
     },
     {
-     "t": "Inject waxes",
-     "d": "Dust the mould with talc, clamp it between plates, and inject wax at the injector's temperature and pressure."
+     "t": "Remove the master",
+     "d": "Peel the halves apart and lift out the master. Dust the mould with talc or spray release."
     },
     {
-     "t": "Remove the wax",
-     "d": "Let the wax cool, open the mould and lift the wax out carefully, ready to tree up and cast."
+     "t": "Test",
+     "d": "Inject a few waxes and check for tears, air traps and flash. Add small vents by cutting thin channels where air is trapped."
     }
    ],
    "specs": [
@@ -2076,6 +2086,166 @@
    "checks": [
     "Waxes come out complete and without bubbles.",
     "The mould parting line is clean."
+   ],
+   "figs": [
+    {
+     "cap": "Rubber moulding: the master is packed between rubber sheets in a frame, vulcanised under heat and pressure, then cut open with keyed corners.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        40,
+        140,
+        100
+       ],
+       "f": "rose",
+       "o": 0.35,
+       "s": "steel",
+       "w": 4
+      },
+      {
+       "l": [
+        44,
+        50,
+        176,
+        50
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        60,
+        176,
+        60
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        70,
+        176,
+        70
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        80,
+        176,
+        80
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        90,
+        176,
+        90
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        100,
+        176,
+        100
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        110,
+        176,
+        110
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        120,
+        176,
+        120
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        130,
+        176,
+        130
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "c": [
+        110,
+        90,
+        18
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        40,
+        86,
+        52,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "master + sprue",
+       "x": 110,
+       "y": 160,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        210,
+        50,
+        90,
+        80
+       ],
+       "f": "rose",
+       "o": 0.35,
+       "s": "line"
+      },
+      {
+       "p": "M210,90 l10,-8 l10,8 l10,-8 l10,8 l10,-8 l10,8 l10,-8 l10,8 l10,-8",
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "cut, keyed",
+       "x": 255,
+       "y": 150,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

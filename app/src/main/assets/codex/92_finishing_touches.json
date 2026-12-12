@@ -7,26 +7,95 @@
    "level": 3,
    "time": "15–45 min per piece",
    "summary": "A row of tiny beads rolled onto an edge with a milgrain wheel, giving a soft, sparkling border. It's used on bezels, bands and vintage-style settings, and is often the last setting step after the stone is secure.",
-   "tools": ["Milgrain tools in several sizes", "Ring clamp or shellac stick", "Graver or onglette for preparing the edge", "Magnification", "Lubricant (oil or wax)"],
-   "materials": ["Practice strip or band in silver or copper"],
-   "steps": [
-    {"t": "Prepare the edge", "d": "File or cut the edge so it's a narrow, even ridge about as wide as the milgrain wheel. A rounded or uneven edge gives uneven beads."},
-    {"t": "Choose the wheel size", "d": "Pick a wheel whose beads suit the edge: small wheels for fine bezels and pavé borders, larger ones for bands. The wheel should sit fully on the ridge."},
-    {"t": "Hold the work firmly", "d": "Fix the piece in a ring clamp or on shellac so it can't move. Rest your hand so the tool stays steady."},
-    {"t": "Roll the first section", "d": "Put a drop of oil on the wheel, set it on the ridge and rock it firmly back and forth along a short section. The pressure forms the beads; rocking deepens them."},
-    {"t": "Continue in overlapping sections", "d": "Move along, placing the wheel's first notch in the last bead you made so the spacing stays even. Work all the way round without lifting the pattern out of step."},
-    {"t": "Meet the start", "d": "As you come back to the start, slow down and fit the last beads into the gap. A slightly smaller or larger final bead is less obvious than a gap."},
-    {"t": "Check and finish", "d": "Clean off oil and check under magnification. Don't polish heavily afterwards, as polishing flattens the beads; a light brass brush or burnisher is enough."}
+   "tools": [
+    "Milgrain tools in several sizes",
+    "Ring clamp or shellac stick",
+    "Graver or onglette for preparing the edge",
+    "Magnification",
+    "Lubricant (oil or wax)"
    ],
-   "specs": [["Edge", "Narrow, even ridge the width of the wheel"], ["Spacing", "Start each section in the last bead"], ["After", "No heavy polishing"]],
-   "pitfalls": ["An uneven edge, which gives beads of different sizes.", "The wheel slipping off the ridge and scoring the metal.", "Polishing afterwards and flattening the beads."],
-   "tips": ["Practise straight lines on flat strip before curves.", "Bright-cut along the inside of the milgrain to make it stand out."],
-   "safety": ["Secure the work so the tool can't slip into your hand."],
-   "eras": ["edwardian", "art-deco", "modern"],
-   "related": ["bezel-setting", "bright-cutting", "bead-setting"],
-   "prereqs": ["bezel-setting", "graver-sharpening"],
-   "practice": ["Roll milgrain along three straight copper strips with different wheel sizes.", "Milgrain the top edge of a bezel round a set stone."],
-   "checks": ["The beads are even in size and spacing all the way round.", "There is no gap or double bead where the end meets the start.", "There are no slip marks beside the row."]
+   "materials": [
+    "Practice strip or band in silver or copper"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the edge",
+     "d": "File or cut the edge so it's a narrow, even ridge about as wide as the milgrain wheel. A rounded or uneven edge gives uneven beads."
+    },
+    {
+     "t": "Choose the wheel size",
+     "d": "Pick a wheel whose beads suit the edge: small wheels for fine bezels and pavé borders, larger ones for bands. The wheel should sit fully on the ridge."
+    },
+    {
+     "t": "Hold the work firmly",
+     "d": "Fix the piece in a ring clamp or on shellac so it can't move. Rest your hand so the tool stays steady."
+    },
+    {
+     "t": "Roll the first section",
+     "d": "Put a drop of oil on the wheel, set it on the ridge and rock it firmly back and forth along a short section. The pressure forms the beads; rocking deepens them."
+    },
+    {
+     "t": "Continue in overlapping sections",
+     "d": "Move along, placing the wheel's first notch in the last bead you made so the spacing stays even. Work all the way round without lifting the pattern out of step."
+    },
+    {
+     "t": "Meet the start",
+     "d": "As you come back to the start, slow down and fit the last beads into the gap. A slightly smaller or larger final bead is less obvious than a gap."
+    },
+    {
+     "t": "Check and finish",
+     "d": "Clean off oil and check under magnification. Don't polish heavily afterwards, as polishing flattens the beads; a light brass brush or burnisher is enough."
+    }
+   ],
+   "specs": [
+    [
+     "Edge",
+     "Narrow, even ridge the width of the wheel"
+    ],
+    [
+     "Spacing",
+     "Start each section in the last bead"
+    ],
+    [
+     "After",
+     "No heavy polishing"
+    ]
+   ],
+   "pitfalls": [
+    "An uneven edge, which gives beads of different sizes.",
+    "The wheel slipping off the ridge and scoring the metal.",
+    "Polishing afterwards and flattening the beads."
+   ],
+   "tips": [
+    "Practise straight lines on flat strip before curves.",
+    "Bright-cut along the inside of the milgrain to make it stand out."
+   ],
+   "safety": [
+    "Secure the work so the tool can't slip into your hand."
+   ],
+   "eras": [
+    "edwardian",
+    "art-deco",
+    "modern"
+   ],
+   "related": [
+    "bezel-setting",
+    "bright-cutting",
+    "bead-setting"
+   ],
+   "prereqs": [
+    "bezel-setting",
+    "graver-sharpening"
+   ],
+   "practice": [
+    "Roll milgrain along three straight copper strips with different wheel sizes.",
+    "Milgrain the top edge of a bezel round a set stone."
+   ],
+   "checks": [
+    "The beads are even in size and spacing all the way round.",
+    "There is no gap or double bead where the end meets the start.",
+    "There are no slip marks beside the row."
+   ]
   },
   {
    "id": "comfort-fit-band",
@@ -35,26 +104,96 @@
    "level": 2,
    "time": "2–4 hours",
    "summary": "A plain band with a domed inside, so it slides over the knuckle and sits comfortably. Wedding bands are the most common ring a bench jeweller makes, and getting a heavy band perfectly round, even and smooth is a core skill.",
-   "tools": ["Saw and files", "Ring mandrel and rawhide mallet", "Calliper and ring sizer", "Half-round and ring files", "Flex shaft with sanding drums", "Soldering kit"],
-   "materials": ["Rectangular or D-section wire, about 4–6 mm × 1.8–2.5 mm", "Hard solder"],
-   "steps": [
-    {"t": "Work out the length", "d": "Use the finger size and the wire thickness to calculate the blank length: inside diameter plus the thickness, times pi. Add a little because comfort-fit inside doming tightens the fit slightly."},
-    {"t": "Cut and bend", "d": "Cut the blank square and anneal it. Bend it into a ring with ring-bending pliers or a mallet over the mandrel, until the ends meet."},
-    {"t": "Fit and solder the seam", "d": "Saw through the joint once so the ends meet perfectly with no light showing. Solder with hard solder, heating the whole band evenly."},
-    {"t": "Round and size", "d": "Pickle, then round the band on the mandrel with a rawhide mallet, turning it over halfway so it doesn't taper. Check the size."},
-    {"t": "Shape the inside", "d": "File or sand the inside edges into an even dome using a half-round file and a sanding drum, so the inside is curved from edge to edge. Keep the centre line where it is so the size doesn't change much."},
-    {"t": "Shape the outside", "d": "File the outside to the profile you want (flat, court or D) and round over the edges evenly on both sides."},
-    {"t": "Re-check size and finish", "d": "Check the size again with a sizer, then sand through the grits and polish inside and out. The seam should be invisible."}
+   "tools": [
+    "Saw and files",
+    "Ring mandrel and rawhide mallet",
+    "Calliper and ring sizer",
+    "Half-round and ring files",
+    "Flex shaft with sanding drums",
+    "Soldering kit"
    ],
-   "specs": [["Section", "About 4–6 mm wide, 1.8–2.5 mm thick"], ["Seam", "Hard solder, invisible"], ["Inside", "Evenly domed edge to edge"]],
-   "pitfalls": ["A visible seam from a poor fit or solder pits.", "Filing the inside unevenly, so it feels lopsided.", "A tapered band from rounding it on one side of the mandrel only."],
-   "tips": ["Mark the seam with a scribe line inside so you can check it later.", "Comfort fit usually feels about a quarter size tighter; tell the customer."],
-   "safety": ["Hold the band in tongs or a ring clamp when using the flex shaft inside it."],
-   "eras": ["modern"],
-   "related": ["ring-shank", "ring-sizing", "stacking-rings"],
-   "prereqs": ["ring-shank", "jewellery-math", "silver-soldering"],
-   "practice": ["Make a comfort-fit copper band in your own size.", "Make two matching silver bands of different sizes."],
-   "checks": ["The seam can't be seen inside or out.", "The inside is evenly domed and the band is the right size.", "The band is round and the same width all the way round."]
+   "materials": [
+    "Rectangular or D-section wire, about 4–6 mm × 1.8–2.5 mm",
+    "Hard solder"
+   ],
+   "steps": [
+    {
+     "t": "Work out the length",
+     "d": "Use the finger size and the wire thickness to calculate the blank length: inside diameter plus the thickness, times pi. Add a little because comfort-fit inside doming tightens the fit slightly."
+    },
+    {
+     "t": "Cut and bend",
+     "d": "Cut the blank square and anneal it. Bend it into a ring with ring-bending pliers or a mallet over the mandrel, until the ends meet."
+    },
+    {
+     "t": "Fit and solder the seam",
+     "d": "Saw through the joint once so the ends meet perfectly with no light showing. Solder with hard solder, heating the whole band evenly."
+    },
+    {
+     "t": "Round and size",
+     "d": "Pickle, then round the band on the mandrel with a rawhide mallet, turning it over halfway so it doesn't taper. Check the size."
+    },
+    {
+     "t": "Shape the inside",
+     "d": "File or sand the inside edges into an even dome using a half-round file and a sanding drum, so the inside is curved from edge to edge. Keep the centre line where it is so the size doesn't change much."
+    },
+    {
+     "t": "Shape the outside",
+     "d": "File the outside to the profile you want (flat, court or D) and round over the edges evenly on both sides."
+    },
+    {
+     "t": "Re-check size and finish",
+     "d": "Check the size again with a sizer, then sand through the grits and polish inside and out. The seam should be invisible."
+    }
+   ],
+   "specs": [
+    [
+     "Section",
+     "About 4–6 mm wide, 1.8–2.5 mm thick"
+    ],
+    [
+     "Seam",
+     "Hard solder, invisible"
+    ],
+    [
+     "Inside",
+     "Evenly domed edge to edge"
+    ]
+   ],
+   "pitfalls": [
+    "A visible seam from a poor fit or solder pits.",
+    "Filing the inside unevenly, so it feels lopsided.",
+    "A tapered band from rounding it on one side of the mandrel only."
+   ],
+   "tips": [
+    "Mark the seam with a scribe line inside so you can check it later.",
+    "Comfort fit usually feels about a quarter size tighter; tell the customer."
+   ],
+   "safety": [
+    "Hold the band in tongs or a ring clamp when using the flex shaft inside it."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "ring-shank",
+    "ring-sizing",
+    "stacking-rings"
+   ],
+   "prereqs": [
+    "ring-shank",
+    "jewellery-math",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make a comfort-fit copper band in your own size.",
+    "Make two matching silver bands of different sizes."
+   ],
+   "checks": [
+    "The seam can't be seen inside or out.",
+    "The inside is evenly domed and the band is the right size.",
+    "The band is round and the same width all the way round."
+   ]
   },
   {
    "id": "brooch-findings",
@@ -63,26 +202,99 @@
    "level": 2,
    "time": "1–2 hours",
    "summary": "Making the pin, hinge joint and catch on the back of a brooch, so it holds firmly and stays closed. Every brooch and badge needs one, and a well-made pin is springy and won't slip open.",
-   "tools": ["Saw, files and drill", "Round- and flat-nose pliers", "Soldering kit", "Draw plate (optional)"],
-   "materials": ["Tube or sheet for the joint", "Wire for the pin, about 0.9–1 mm", "Ready-made or hand-made catch", "Easy solder"],
-   "steps": [
-    {"t": "Plan the positions", "d": "Place the joint and catch above the brooch's centre line, so it hangs face forward rather than tipping. The pin usually runs from the joint on the left to the catch on the right for a right-handed wearer."},
-    {"t": "Make the joint", "d": "Cut two short lengths of tube or two small sheet tabs and drill them for a rivet. Solder them to the back with easy solder, lined up so the pin will swing straight."},
-    {"t": "Make the catch", "d": "Solder on a safety catch, or bend a hook from sheet or wire that the pin clicks behind. The opening should face down so gravity helps keep the pin in."},
-    {"t": "Make the pin", "d": "Cut wire a little longer than the gap and bend a small loop or flatten one end to fit between the joint tabs. Work-harden the wire by twisting or drawing it so it's springy."},
-    {"t": "Rivet the pin", "d": "Push a rivet through the tabs and pin and spread its ends. Bend the pin very slightly upwards near the joint so it presses into the catch."},
-    {"t": "Point the pin", "d": "File the end to a smooth, tapered point and polish it so it passes through fabric without snagging."},
-    {"t": "Test", "d": "Open and close it several times and pin it through thick cloth. It should click into place and stay closed when shaken."}
+   "tools": [
+    "Saw, files and drill",
+    "Round- and flat-nose pliers",
+    "Soldering kit",
+    "Draw plate (optional)"
    ],
-   "specs": [["Position", "Above the centre line"], ["Pin", "Work-hardened wire, about 0.9–1 mm"], ["Catch opening", "Faces down"]],
-   "pitfalls": ["Placing the pin too low, so the brooch tips forward.", "An annealed pin that bends and won't hold tension.", "A rough point that snags fabric."],
-   "tips": ["Solder the joint and catch before any stones are set.", "Use stainless or nickel-free steel pins on very large brooches if strength matters more than all-silver construction."],
-   "safety": ["Keep the pin pointed away from you while filing."],
-   "eras": ["roman", "medieval", "victorian", "modern"],
-   "related": ["clasps-findings", "cold-connections", "work-hardening"],
-   "prereqs": ["silver-soldering", "cold-connections", "work-hardening"],
-   "practice": ["Make a plain copper brooch with a riveted pin and hook catch.", "Fit a safety catch to a silver brooch."],
-   "checks": ["The brooch hangs face forward when pinned on.", "The pin springs into the catch and stays closed when shaken.", "The point slides through cloth smoothly."]
+   "materials": [
+    "Tube or sheet for the joint",
+    "Wire for the pin, about 0.9–1 mm",
+    "Ready-made or hand-made catch",
+    "Easy solder"
+   ],
+   "steps": [
+    {
+     "t": "Plan the positions",
+     "d": "Place the joint and catch above the brooch's centre line, so it hangs face forward rather than tipping. The pin usually runs from the joint on the left to the catch on the right for a right-handed wearer."
+    },
+    {
+     "t": "Make the joint",
+     "d": "Cut two short lengths of tube or two small sheet tabs and drill them for a rivet. Solder them to the back with easy solder, lined up so the pin will swing straight."
+    },
+    {
+     "t": "Make the catch",
+     "d": "Solder on a safety catch, or bend a hook from sheet or wire that the pin clicks behind. The opening should face down so gravity helps keep the pin in."
+    },
+    {
+     "t": "Make the pin",
+     "d": "Cut wire a little longer than the gap and bend a small loop or flatten one end to fit between the joint tabs. Work-harden the wire by twisting or drawing it so it's springy."
+    },
+    {
+     "t": "Rivet the pin",
+     "d": "Push a rivet through the tabs and pin and spread its ends. Bend the pin very slightly upwards near the joint so it presses into the catch."
+    },
+    {
+     "t": "Point the pin",
+     "d": "File the end to a smooth, tapered point and polish it so it passes through fabric without snagging."
+    },
+    {
+     "t": "Test",
+     "d": "Open and close it several times and pin it through thick cloth. It should click into place and stay closed when shaken."
+    }
+   ],
+   "specs": [
+    [
+     "Position",
+     "Above the centre line"
+    ],
+    [
+     "Pin",
+     "Work-hardened wire, about 0.9–1 mm"
+    ],
+    [
+     "Catch opening",
+     "Faces down"
+    ]
+   ],
+   "pitfalls": [
+    "Placing the pin too low, so the brooch tips forward.",
+    "An annealed pin that bends and won't hold tension.",
+    "A rough point that snags fabric."
+   ],
+   "tips": [
+    "Solder the joint and catch before any stones are set.",
+    "Use stainless or nickel-free steel pins on very large brooches if strength matters more than all-silver construction."
+   ],
+   "safety": [
+    "Keep the pin pointed away from you while filing."
+   ],
+   "eras": [
+    "roman",
+    "medieval",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "clasps-findings",
+    "cold-connections",
+    "work-hardening"
+   ],
+   "prereqs": [
+    "silver-soldering",
+    "cold-connections",
+    "work-hardening"
+   ],
+   "practice": [
+    "Make a plain copper brooch with a riveted pin and hook catch.",
+    "Fit a safety catch to a silver brooch."
+   ],
+   "checks": [
+    "The brooch hangs face forward when pinned on.",
+    "The pin springs into the catch and stays closed when shaken.",
+    "The point slides through cloth smoothly."
+   ]
   },
   {
    "id": "balled-wire",
@@ -91,25 +303,90 @@
    "level": 1,
    "time": "15–30 min",
    "summary": "Melting the end of a wire into a neat ball, or melting scraps into loose balls called shot. Balled headpins, ear wires, decoration and granulation all start here, and it's an early way to learn how metal behaves under the flame.",
-   "tools": ["Torch", "Cross-locking tweezers", "Charcoal block with dimples", "Quench bowl and pickle"],
-   "materials": ["Fine silver or sterling wire, 0.6–1.2 mm", "Silver scrap or cut wire pieces"],
-   "steps": [
-    {"t": "Use fine silver if you can", "d": "Fine silver balls cleanly with no firescale. Sterling works, but the ball may be pitted and needs pickling."},
-    {"t": "Hold the wire vertically", "d": "Hold the wire in cross-locking tweezers, end pointing down, and bring the tip of a hot, small flame to the very end."},
-    {"t": "Let the ball form and climb", "d": "The end melts into a ball that climbs up the wire as you heat. Move the flame slowly up with it until it's the size you want."},
-    {"t": "Stop and quench", "d": "Pull the flame away while the ball is still round, let it freeze, then quench and pickle."},
-    {"t": "Make shot", "d": "Cut scraps or wire into equal lengths, put each in a dimple in the charcoal block and melt each until it pulls into a ball. Equal lengths give equal balls."},
-    {"t": "Sort and clean", "d": "Pickle the balls and sort them by size with a sieve or by eye. Store them by size for granulation or decoration."}
+   "tools": [
+    "Torch",
+    "Cross-locking tweezers",
+    "Charcoal block with dimples",
+    "Quench bowl and pickle"
    ],
-   "specs": [["Wire", "0.6–1.2 mm"], ["Metal", "Fine silver balls cleanest"], ["Shot size", "Equal lengths give equal balls"]],
-   "pitfalls": ["Holding the wire at an angle, which gives a lopsided ball.", "Overheating until the ball drops off.", "Using flux, which isn't needed and can make the ball irregular."],
-   "tips": ["A ball about two to three times the wire's diameter is easiest to control.", "Hammer a balled wire end flat to make a paddle."],
-   "safety": ["Molten balls can drop; work over the soldering block."],
-   "eras": ["bronze-age", "etruscan", "modern"],
-   "related": ["granulation", "fusing-silver", "earring-making"],
-   "prereqs": ["workshop-safety"],
-   "practice": ["Ball 10 headpins of the same length so the balls match.", "Make 50 pieces of shot of one size."],
-   "checks": ["Each ball is round and centred on the wire.", "Balls made from equal lengths are the same size.", "No ball has a pitted or burnt surface."]
+   "materials": [
+    "Fine silver or sterling wire, 0.6–1.2 mm",
+    "Silver scrap or cut wire pieces"
+   ],
+   "steps": [
+    {
+     "t": "Use fine silver if you can",
+     "d": "Fine silver balls cleanly with no firescale. Sterling works, but the ball may be pitted and needs pickling."
+    },
+    {
+     "t": "Hold the wire vertically",
+     "d": "Hold the wire in cross-locking tweezers, end pointing down, and bring the tip of a hot, small flame to the very end."
+    },
+    {
+     "t": "Let the ball form and climb",
+     "d": "The end melts into a ball that climbs up the wire as you heat. Move the flame slowly up with it until it's the size you want."
+    },
+    {
+     "t": "Stop and quench",
+     "d": "Pull the flame away while the ball is still round, let it freeze, then quench and pickle."
+    },
+    {
+     "t": "Make shot",
+     "d": "Cut scraps or wire into equal lengths, put each in a dimple in the charcoal block and melt each until it pulls into a ball. Equal lengths give equal balls."
+    },
+    {
+     "t": "Sort and clean",
+     "d": "Pickle the balls and sort them by size with a sieve or by eye. Store them by size for granulation or decoration."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "0.6–1.2 mm"
+    ],
+    [
+     "Metal",
+     "Fine silver balls cleanest"
+    ],
+    [
+     "Shot size",
+     "Equal lengths give equal balls"
+    ]
+   ],
+   "pitfalls": [
+    "Holding the wire at an angle, which gives a lopsided ball.",
+    "Overheating until the ball drops off.",
+    "Using flux, which isn't needed and can make the ball irregular."
+   ],
+   "tips": [
+    "A ball about two to three times the wire's diameter is easiest to control.",
+    "Hammer a balled wire end flat to make a paddle."
+   ],
+   "safety": [
+    "Molten balls can drop; work over the soldering block."
+   ],
+   "eras": [
+    "bronze-age",
+    "etruscan",
+    "modern"
+   ],
+   "related": [
+    "granulation",
+    "fusing-silver",
+    "earring-making"
+   ],
+   "prereqs": [
+    "workshop-safety"
+   ],
+   "practice": [
+    "Ball 10 headpins of the same length so the balls match.",
+    "Make 50 pieces of shot of one size."
+   ],
+   "checks": [
+    "Each ball is round and centred on the wire.",
+    "Balls made from equal lengths are the same size.",
+    "No ball has a pitted or burnt surface."
+   ]
   },
   {
    "id": "cuff-bracelet",
@@ -118,25 +395,201 @@
    "level": 2,
    "time": "2–4 hours",
    "summary": "An open bracelet made from heavy sheet or forged bar and shaped to fit the wrist. It's a good project for forming, texturing and filing large surfaces, and teaches how to size jewellery for the wrist.",
-   "tools": ["Saw and files", "Bracelet mandrel (oval)", "Rawhide and planishing hammers", "Bracelet-bending pliers", "Calliper"],
-   "materials": ["Silver sheet about 1–1.5 mm, or bar for forging", "Sandpaper and polishing compounds"],
-   "steps": [
-    {"t": "Measure the wrist", "d": "Measure round the wrist bone and add about 2–2.5 cm for comfort, then take off the opening (usually about 2.5 cm). That gives the blank length."},
-    {"t": "Cut the blank", "d": "Saw the blank to length and shape, file the ends round and smooth, and round off all the corners and edges."},
-    {"t": "Texture it flat", "d": "Texture, stamp or engrave the blank while it's flat. Anneal afterwards."},
-    {"t": "Form it", "d": "Bend the blank round an oval bracelet mandrel with a rawhide mallet, working from the ends towards the middle so both sides match."},
-    {"t": "Harden it", "d": "Planish lightly or tap with the rawhide mallet to work-harden it so the cuff keeps its shape."},
-    {"t": "Finish and fit", "d": "Sand and polish, then put it on through the side of the wrist and squeeze it gently to fit."}
+   "tools": [
+    "Saw and files",
+    "Bracelet mandrel (oval)",
+    "Rawhide and planishing hammers",
+    "Bracelet-bending pliers",
+    "Calliper"
    ],
-   "specs": [["Sheet", "About 1–1.5 mm"], ["Length", "Wrist + 2–2.5 cm, minus the opening"], ["Opening", "About 2.5 cm"]],
-   "pitfalls": ["Sharp ends or edges that catch the skin.", "Forming on a round mandrel, which makes a cuff that slides round.", "Leaving it annealed, so it bends out of shape."],
-   "tips": ["Make a paper or copper mock-up first to check the fit.", "A cuff should be put on and taken off sideways over the narrow part of the wrist."],
-   "safety": ["Anneal and quench large pieces with long tongs."],
-   "eras": ["bronze-age", "modern"],
-   "related": ["bangle-making", "stamping-texturing", "planishing"],
-   "prereqs": ["annealing", "piercing-saw", "filing-finishing"],
-   "practice": ["Make a copper cuff with a hammered texture.", "Make a silver cuff with a stamped pattern."],
-   "checks": ["Both ends match and are smooth to the touch.", "The cuff keeps its shape when worn.", "It fits comfortably without sliding round."]
+   "materials": [
+    "Silver sheet about 1–1.5 mm, or bar for forging",
+    "Sandpaper and polishing compounds"
+   ],
+   "steps": [
+    {
+     "t": "Measure the wrist",
+     "d": "Measure the wrist snugly and add about 12 to 25 mm for comfort, depending on width and style. Subtract the gap, about 25 to 30 mm, to find the length of metal.",
+     "f": 0
+    },
+    {
+     "t": "Choose the metal",
+     "d": "Use sheet of 1.2 to 1.6 mm, or thick wire of 3 to 6 mm. Thin cuffs bend out of shape when taken on and off."
+    },
+    {
+     "t": "Cut and shape the ends",
+     "d": "Cut the blank, round the ends and corners, and file all edges smooth."
+    },
+    {
+     "t": "Decorate flat",
+     "d": "Texture, stamp, roll-print, pierce or solder on decoration while the cuff is flat. It's much easier than on a curve."
+    },
+    {
+     "t": "Anneal",
+     "d": "Anneal the whole cuff before forming."
+    },
+    {
+     "t": "Form",
+     "d": "Bend it over an oval bracelet mandrel with a rawhide or nylon mallet. Start at the middle and work out toward the ends, keeping it centred.",
+     "f": 0
+    },
+    {
+     "t": "Make it oval",
+     "d": "Shape it into an oval rather than a circle; wrists are oval. Check the gap is even."
+    },
+    {
+     "t": "Harden and finish",
+     "d": "Planish lightly or tumble to harden it so it keeps its shape. Polish, paying special attention to the ends that touch the wrist."
+    }
+   ],
+   "specs": [
+    [
+     "Sheet",
+     "About 1–1.5 mm"
+    ],
+    [
+     "Length",
+     "Wrist + 2–2.5 cm, minus the opening"
+    ],
+    [
+     "Opening",
+     "About 2.5 cm"
+    ]
+   ],
+   "pitfalls": [
+    "Sharp ends or edges that catch the skin.",
+    "Forming on a round mandrel, which makes a cuff that slides round.",
+    "Leaving it annealed, so it bends out of shape."
+   ],
+   "tips": [
+    "Make a paper or copper mock-up first to check the fit.",
+    "A cuff should be put on and taken off sideways over the narrow part of the wrist."
+   ],
+   "safety": [
+    "Anneal and quench large pieces with long tongs."
+   ],
+   "eras": [
+    "bronze-age",
+    "modern"
+   ],
+   "related": [
+    "bangle-making",
+    "stamping-texturing",
+    "planishing"
+   ],
+   "prereqs": [
+    "annealing",
+    "piercing-saw",
+    "filing-finishing"
+   ],
+   "practice": [
+    "Make a copper cuff with a hammered texture.",
+    "Make a silver cuff with a stamped pattern."
+   ],
+   "checks": [
+    "Both ends match and are smooth to the touch.",
+    "The cuff keeps its shape when worn.",
+    "It fits comfortably without sliding round."
+   ],
+   "figs": [
+    {
+     "cap": "A cuff: a flat blank, decorated while flat, then bent over an oval mandrel from the middle outward.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        40,
+        140,
+        30
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "c": [
+        40,
+        55,
+        4
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "c": [
+        60,
+        55,
+        4
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "c": [
+        80,
+        55,
+        4
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "c": [
+        100,
+        55,
+        4
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "c": [
+        120,
+        55,
+        4
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "c": [
+        140,
+        55,
+        4
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "decorate flat",
+       "x": 90,
+       "y": 90,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M230,60 C290,60 300,140 230,140 C170,140 170,60 230,60 Z",
+       "f": "steel",
+       "o": 0.5
+      },
+      {
+       "p": "M200,70 C214,50 260,50 270,80",
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "t": "oval mandrel",
+       "x": 235,
+       "y": 166,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   }
  ]
 }

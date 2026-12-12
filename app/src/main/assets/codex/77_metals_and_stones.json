@@ -21,28 +21,38 @@
    ],
    "steps": [
     {
-     "t": "Clean the sheets",
-     "d": "Cut sheets the same size and scour every face completely clean and flat. Any grease or oxide stops the layers bonding."
+     "t": "What it is",
+     "d": "Mokume-gane, Japanese for 'wood-grain metal', is a laminate of different coloured metals bonded into a solid billet, then carved and rolled to reveal a wood-grain pattern.",
+     "f": 0
     },
     {
-     "t": "Stack and clamp",
-     "d": "Stack the sheets in alternating colours and clamp them tightly between steel plates."
+     "t": "Choose compatible metals",
+     "d": "Use metals that bond well and have similar working properties, such as copper with silver, or copper with brass or gold alloys. Each layer is usually 0.5 to 1 mm."
     },
     {
-     "t": "Bond in the kiln",
-     "d": "Heat the clamped stack in a reducing atmosphere just below the melting point of the lowest-melting metal, until the layers fuse by diffusion."
+     "t": "Clean perfectly",
+     "d": "Sand each sheet flat and clean, degrease, and stack without touching the faces. Any dirt or oxide stops the layers bonding."
     },
     {
-     "t": "Forge the billet",
-     "d": "Forge the hot billet gently at first to confirm the bond, then roll or forge it thinner, annealing often."
+     "t": "Bond the billet",
+     "d": "Clamp the stack tightly between steel plates with bolts, then heat it in a kiln or forge until the layers diffusion-bond, just below the melting point of the lowest-melting metal."
     },
     {
-     "t": "Pattern it",
-     "d": "Cut, drill or carve into the billet to expose the layers below, then forge or roll it flat again so the cuts spread into the grain pattern."
+     "t": "Forge",
+     "d": "Forge the billet down carefully while hot, then cold. Check the edges for delamination; separated layers can't be fixed."
     },
     {
-     "t": "Finish and colour",
-     "d": "Sand smooth and patinate; copper-based layers darken while silver and gold stay light."
+     "t": "Carve or punch",
+     "d": "Drill, carve or punch into the surface to expose the layers below, or twist the billet.",
+     "f": 0
+    },
+    {
+     "t": "Roll flat",
+     "d": "Roll the billet flat so the carved areas spread into the pattern of rings and lines."
+    },
+    {
+     "t": "Finish",
+     "d": "Form it into the piece, then etch and patinate to bring out the colour contrast between the metals."
     }
    ],
    "specs": [
@@ -91,6 +101,202 @@
    "checks": [
     "The layers are fully bonded with no splitting.",
     "The pattern is even."
+   ],
+   "figs": [
+    {
+     "cap": "Mokume-gane: a bonded stack of coloured metals is carved or drilled, then rolled flat so the layers show as a wood-grain pattern.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        40,
+        100,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        20,
+        48,
+        100,
+        8
+       ],
+       "f": "rose"
+      },
+      {
+       "r": [
+        20,
+        56,
+        100,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        20,
+        64,
+        100,
+        8
+       ],
+       "f": "rose"
+      },
+      {
+       "r": [
+        20,
+        72,
+        100,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        20,
+        80,
+        100,
+        8
+       ],
+       "f": "rose"
+      },
+      {
+       "r": [
+        20,
+        88,
+        100,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        20,
+        96,
+        100,
+        8
+       ],
+       "f": "rose"
+      },
+      {
+       "r": [
+        20,
+        104,
+        100,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        20,
+        112,
+        100,
+        8
+       ],
+       "f": "rose"
+      },
+      {
+       "t": "bonded stack",
+       "x": 70,
+       "y": 136,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        50,
+        130,
+        70
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M180,60 c12,-10 24,10 36,0",
+       "s": "rose",
+       "w": 3
+      },
+      {
+       "p": "M220,60 c12,-10 24,10 36,0",
+       "s": "rose",
+       "w": 3
+      },
+      {
+       "p": "M260,60 c12,-10 24,10 36,0",
+       "s": "rose",
+       "w": 3
+      },
+      {
+       "p": "M180,82 c12,-10 24,10 36,0",
+       "s": "rose",
+       "w": 3
+      },
+      {
+       "p": "M220,82 c12,-10 24,10 36,0",
+       "s": "rose",
+       "w": 3
+      },
+      {
+       "p": "M260,82 c12,-10 24,10 36,0",
+       "s": "rose",
+       "w": 3
+      },
+      {
+       "p": "M180,104 c12,-10 24,10 36,0",
+       "s": "rose",
+       "w": 3
+      },
+      {
+       "p": "M220,104 c12,-10 24,10 36,0",
+       "s": "rose",
+       "w": 3
+      },
+      {
+       "p": "M260,104 c12,-10 24,10 36,0",
+       "s": "rose",
+       "w": 3
+      },
+      {
+       "c": [
+        195,
+        85,
+        6
+       ],
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "c": [
+        235,
+        85,
+        6
+       ],
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "c": [
+        275,
+        85,
+        6
+       ],
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "t": "rolled pattern",
+       "x": 235,
+       "y": 136,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -207,28 +207,38 @@
    ],
    "steps": [
     {
-     "t": "Start with a sound ingot",
-     "d": "Pour a clean ingot from a well-fluxed melt. Check for pits and cracks; file off any small defects before rolling."
+     "t": "Why make your own",
+     "d": "Rolling your own gold sheet and wire from scrap or alloyed grain saves money, uses up scrap, and lets you make exactly the size you need."
     },
     {
-     "t": "Forge the ingot first",
-     "d": "Tap the ingot lightly along its length to close the cast structure, then anneal."
+     "t": "Alloy or reuse",
+     "d": "Use clean scrap of a known carat, or weigh fine gold and alloy carefully. Never mix carats or include solder-heavy scrap."
     },
     {
-     "t": "Roll to size",
-     "d": "Roll gradually, annealing often. Gold work-hardens quickly, and some alloys crack if worked too hard."
+     "t": "Melt",
+     "d": "Melt the metal in a crucible with a pinch of borax, until it's fully liquid and spinning."
     },
     {
-     "t": "Anneal correctly for the alloy",
-     "d": "Anneal yellow golds to a dull red and quench. Quench rose and red golds straight after annealing too, to keep them soft; let some white golds cool as their maker advises."
+     "t": "Pour an ingot",
+     "d": "Pour it into a warmed, lightly oiled ingot mould: a flat one for sheet, a square one for wire.",
+     "f": 0
+    },
+    {
+     "t": "Forge first",
+     "d": "Quench, pickle, then forge the ingot lightly on all sides with a hammer to close any porosity before rolling."
+    },
+    {
+     "t": "Roll",
+     "d": "Pass the ingot through the rolling mill with small reductions each pass. Anneal whenever it gets springy, quenching as the alloy requires.",
+     "f": 0
     },
     {
      "t": "Draw wire",
-     "d": "For wire, roll a square rod, then draw it down through the plate to the size and shape you need."
+     "d": "For wire, roll the square ingot in the square grooves, then draw it through a draw plate, lubricated, one hole at a time, annealing as needed."
     },
     {
-     "t": "Label and store",
-     "d": "Label each piece with its karat and colour and store alloys separately."
+     "t": "Check for flaws",
+     "d": "Inspect for cracks, inclusions and pits. Cut out flawed areas and re-melt them."
     }
    ],
    "specs": [
@@ -274,6 +284,140 @@
     "The sheet has no cracks or splits.",
     "The wire is round and the right size.",
     "Each piece is labelled."
+   ],
+   "figs": [
+    {
+     "cap": "Making stock: melt and pour an ingot, forge it to close porosity, then roll it to sheet or roll and draw it to wire, annealing as you go.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        80,
+        50,
+        24
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "ingot",
+       "x": 45,
+       "y": 120,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        78,
+        92,
+        110,
+        92
+       ],
+       "s": "muted",
+       "w": 2
+      },
+      {
+       "p": "M110,92 l-7,-4 l0,8 z",
+       "f": "muted",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        140,
+        72,
+        18
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        140,
+        112,
+        18
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        160,
+        89,
+        70,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "roll",
+       "x": 140,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        250,
+        60,
+        16,
+        70
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        258,
+        70,
+        5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        84,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        98,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        112,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "l": [
+        266,
+        96,
+        310,
+        96
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "draw",
+       "x": 260,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
