@@ -23,28 +23,37 @@
    ],
    "steps": [
     {
-     "t": "Make both fronts together",
-     "d": "Cut, file and finish both fronts at the same time, checking them against each other at every step."
-    },
-    {
-     "t": "Cut posts",
-     "d": "Cut two posts about 10–11 mm long from 0.8 mm wire and file one end flat."
-    },
-    {
-     "t": "Solder posts",
-     "d": "Pick-solder or sweat each post upright onto the back with easy solder, a little above centre so the earring doesn't tip forward."
+     "t": "Know the parts",
+     "d": "Earrings hang on posts with butterfly backs, ear wires (hooks), hoops, or clips. Choose the fitting to suit the weight and style of the earring.",
+     "f": 0
     },
     {
      "t": "Make ear wires",
-     "d": "For drops, bend wire round a mandrel into matching hooks, cup-bur the ends round, and hammer the curve lightly to harden it."
+     "d": "Cut 0.8 mm wire (20 gauge) about 50 mm long, make a small loop at one end, bend the hook round a 10 to 12 mm mandrel and flick the end out slightly. Make both together so they match."
     },
     {
-     "t": "Harden the posts",
-     "d": "Twist each post a few turns with pliers or tumble the pair to work-harden posts softened by soldering."
+     "t": "Smooth the ends",
+     "d": "File the end that goes through the ear smooth and rounded, and polish it. A sharp or rough end hurts."
     },
     {
-     "t": "Final check",
-     "d": "Hold the pair side by side, compare and adjust until they match."
+     "t": "Harden",
+     "d": "Tap the curve of the hook lightly with a hammer, or tumble it, so it holds its shape."
+    },
+    {
+     "t": "Fit posts",
+     "d": "For stud earrings, solder a 0.8 mm post to the back with medium or easy solder. Posts are usually 10 to 12 mm long. Work-harden it after soldering by twisting it slightly with pliers."
+    },
+    {
+     "t": "Make pairs match",
+     "d": "Make both earrings together, step by step, and compare them constantly. For asymmetrical designs, make a mirror image."
+    },
+    {
+     "t": "Check the hang",
+     "d": "Hang them from your fingers to see that they face forward and hang straight. Adjust the loops if they twist."
+    },
+    {
+     "t": "Use safe metals",
+     "d": "Use sterling, fine silver, gold, platinum or titanium for the part that goes through the ear. Avoid nickel and plated base metals for sensitive ears."
     }
    ],
    "specs": [
@@ -97,6 +106,83 @@
     "Both earrings of a pair are the same size and shape when laid side by side.",
     "Wire ends that go through the ear are smooth and rounded, with no burr. Run them over your lip to feel for sharpness.",
     "Posts sit at right angles to the back and are work-hardened so they don't bend easily."
+   ],
+   "figs": [
+    {
+     "cap": "Common earring fittings: an ear wire bent round a mandrel, and a stud post with a butterfly back.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,130 L60,70 C60,30 120,30 120,70 L120,110 L126,118",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        60,
+        136,
+        6
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "ear wire",
+       "x": 90,
+       "y": 166,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "Ø 10–12 mm",
+       "x": 90,
+       "y": 26,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        220,
+        70,
+        24
+       ],
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "r": [
+        244,
+        68,
+        40,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M268,56 q8,14 0,28 q-6,-14 0,-28 z",
+       "f": "silver"
+      },
+      {
+       "t": "post 10–12 mm",
+       "x": 264,
+       "y": 110,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "stud + butterfly",
+       "x": 230,
+       "y": 166,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -120,7 +206,8 @@
    "steps": [
     {
      "t": "Find the balance",
-     "d": "Hang the pendant from a pin at different points near the top to find where it hangs straight and facing forward. Place the bail there; for symmetrical pieces it's usually the centre line, just behind the top."
+     "d": "Hang the pendant from a pin at different points near the top to find where it hangs straight and facing forward. Place the bail there; for symmetrical pieces it's usually the centre line, just behind the top.",
+     "f": 0
     },
     {
      "t": "Size for the chain",
@@ -190,6 +277,56 @@
     "The pendant hangs straight, facing forward.",
     "The chain moves freely through the bail without catching.",
     "The joint is strong enough to hold the pendant's weight when you pull on it firmly."
+   ],
+   "figs": [
+    {
+     "cap": "Put the bail at the balance point, so the pendant hangs straight. Hang it from a pin to find where it balances before soldering.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,60 C160,40 230,60 240,120 C200,160 120,160 90,120 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        150,
+        40,
+        8
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        150,
+        20,
+        150,
+        170
+       ],
+       "s": "mith",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "balance point",
+       "x": 220,
+       "y": 30,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "hangs straight",
+       "x": 160,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ],

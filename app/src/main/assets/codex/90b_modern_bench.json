@@ -20,28 +20,37 @@
    ],
    "steps": [
     {
-     "t": "Record the stone",
-     "d": "Note the stone, its size and its position, and photograph the piece before you start."
+     "t": "Why unset",
+     "d": "Stones come out for repairs, re-sizing, re-polishing, soldering near heat-sensitive stones, or remounting. Done carefully, neither the stone nor the setting is damaged."
     },
     {
-     "t": "Check for damage",
-     "d": "Look for chips or cracks under the loupe and point them out to the owner before touching it."
+     "t": "Inspect first",
+     "d": "Under a loupe, note the stone's condition and any existing chips, so you're not blamed for them. Photograph it if it's a customer's stone."
     },
     {
-     "t": "Open claws",
-     "d": "Lift each claw tip gently with a thin knife, a little at a time, working round the stone."
+     "t": "Claws",
+     "d": "Lift each claw tip with a thin knife, a claw lifter or a sharp graver slid under the tip, and lever it up gently. Then pull the claws open just enough to lift the stone out.",
+     "f": 0
     },
     {
-     "t": "Open a bezel",
-     "d": "Slide a thin blade between bezel and stone and lever the wall out gradually all the way round."
+     "t": "Bezels",
+     "d": "Work a thin, sharp tool, such as a bezel lifter or graver, between the bezel and the stone, and lever the bezel back a little at a time all the way round. Never pry against the stone."
     },
     {
-     "t": "Lift out",
-     "d": "Once loose, tip the piece over a tray and let the stone drop out rather than prising it."
+     "t": "Stubborn bezels",
+     "d": "For thick or very tight bezels, file or bur away the top edge of the bezel slightly to free the stone. The bezel can be rebuilt or replaced."
     },
     {
-     "t": "Store safely",
-     "d": "Put each stone in a labelled bag straight away."
+     "t": "Glued stones",
+     "d": "Soften epoxy with acetone or a gentle heat (only for heat-safe stones), then twist the stone off. Pearls are usually soaked out with a solvent, not heated."
+    },
+    {
+     "t": "Catch it",
+     "d": "Work over a tray or with a cloth in your lap; stones always jump when they come free."
+    },
+    {
+     "t": "Store and label",
+     "d": "Put each stone in a labelled stone paper or envelope with its position in the piece."
     }
    ],
    "specs": [
@@ -89,6 +98,73 @@
    "checks": [
     "Stones come out with no chips or scratches.",
     "The setting can be reused."
+   ],
+   "figs": [
+    {
+     "cap": "Lifting a claw: slide a thin, sharp tool under the tip and lever it up away from the stone, never against it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,120 L220,120 L200,96 L120,96 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M100,120 L160,160 L220,120",
+       "f": "mith",
+       "o": 0.3,
+       "s": "mith"
+      },
+      {
+       "p": "M226,150 L226,100 Q224,86 210,84",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M300,40 L215,90",
+       "s": "steel",
+       "w": 4
+      },
+      {
+       "p": "M215,90 l6,-1 l-2,6 z",
+       "f": "steel"
+      },
+      {
+       "l": [
+        250,
+        110,
+        250,
+        70
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M250,70 l4,7 l-8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "lever up",
+       "x": 256,
+       "y": 84,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "never pry on the stone",
+       "x": 120,
+       "y": 40,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -111,28 +187,38 @@
    ],
    "steps": [
     {
-     "t": "Make the base band",
-     "d": "Make a band a half size larger than usual, as wide bands fit tighter, and solder it closed."
+     "t": "How it works",
+     "d": "A spinner ring is a wide inner band with a narrower outer band that turns freely around it. The edges of the inner band are flared over to trap the outer band.",
+     "f": 0
     },
     {
-     "t": "Make the spinners",
-     "d": "Make thin rings that slide onto the band with a little play, and solder them closed."
+     "t": "Make the inner band",
+     "d": "Cut a strip about 8 to 10 mm wide and at least 1.2 mm thick, make it into a ring one size smaller than the finished size, and solder it closed. Round it on a mandrel."
     },
     {
-     "t": "Fit the spinners",
-     "d": "Slide the spinners onto the base band."
+     "t": "Make the outer band",
+     "d": "Make a narrower band, about 2 to 3 mm narrower than the inner band, that slides over the inner band with a little play. Texture or decorate it before fitting."
     },
     {
-     "t": "Flare one edge",
-     "d": "Support the band on a mandrel or stake and flare one edge outward with a large ball punch, working round evenly."
+     "t": "Fit the spinner",
+     "d": "Slide the outer band onto the inner band and centre it."
     },
     {
-     "t": "Flare the other edge",
-     "d": "Flare the other edge the same, so the spinners can't come off but still turn freely."
+     "t": "Flare the edges",
+     "d": "Put the ring on a steel ring mandrel or a doming punch held in a vice, and flare one edge of the inner band outward with a round-faced hammer or a flaring tool, working round evenly.",
+     "f": 0
+    },
+    {
+     "t": "Flare the other side",
+     "d": "Turn the ring over and flare the other edge. Stop when the outer band can't slip off but still turns freely."
+    },
+    {
+     "t": "Size up",
+     "d": "Flaring stretches the ring slightly. Check the size on the mandrel and adjust if needed by stretching gently."
     },
     {
      "t": "Finish",
-     "d": "Polish or texture the band and spinners for contrast."
+     "d": "Polish the flared edges and inside of the band, and make sure the spinner still turns. Tumbling helps polish both bands without jamming."
     }
    ],
    "specs": [
@@ -179,6 +265,60 @@
    "checks": [
     "Spinners turn freely without wobbling.",
     "The edges are evenly flared."
+   ],
+   "figs": [
+    {
+     "cap": "Spinner ring in cross-section: the inner band's edges are flared over so the narrower outer band turns but can't slide off.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,94 L80,110 L240,110 L260,94 L260,108 L244,124 L76,124 L60,108 Z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        96,
+        92,
+        128,
+        18
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "inner band, flared edges",
+       "x": 160,
+       "y": 150,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "outer spinner",
+       "x": 160,
+       "y": 80,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "flare",
+       "x": 50,
+       "y": 86,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "flare",
+       "x": 270,
+       "y": 86,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -200,28 +340,38 @@
    ],
    "steps": [
     {
-     "t": "Clean the copper",
-     "d": "Sand or scrub the copper bright, then degrease it with soapy water. Hold it by the edges; fingerprints show as marks in the colour."
+     "t": "What it is",
+     "d": "Heating clean copper with a torch makes a thin oxide layer that shows colours by light interference: gold, rose, purple, blue and green, in that order as the layer thickens.",
+     "f": 0
     },
     {
-     "t": "Set up",
-     "d": "Rest the piece on a mesh or trivet so you can heat it from underneath, in dim light so you can see the colours clearly."
+     "t": "Clean the copper",
+     "d": "Sand or brush the copper clean and degrease it. Fingerprints show as dull spots."
     },
     {
      "t": "Heat gently",
-     "d": "Play a soft, bushy flame under or over the copper, keeping it moving. The colours rise in order: gold, rose, purple, blue, then silvery green."
+     "d": "Use a soft, bushy flame and move it slowly over the copper. Watch the colours move across the surface."
     },
     {
-     "t": "Stop at your colour",
-     "d": "Pull the flame away just before the colour you want; it keeps changing for a few seconds as the heat spreads."
+     "t": "Control the colour",
+     "d": "Colours appear in order: pale gold, orange, red, purple, blue, then green-grey. Pull the flame away when you see the colour you want.",
+     "f": 0
     },
     {
-     "t": "Cool",
-     "d": "Let it air cool. Quenching fixes the colour sooner but can shift it, so test on scrap first."
+     "t": "Stop quickly",
+     "d": "Colours continue changing as the metal stays hot. Remove heat just before the colour you want, or quench in water to freeze it."
     },
     {
-     "t": "Seal",
-     "d": "Once it's fully cool, seal with microcrystalline wax or clear lacquer, as the colours fade and tarnish if left bare."
+     "t": "Patterns",
+     "d": "Move the flame in patterns, or heat from behind, for flowing colour gradients."
+    },
+    {
+     "t": "Seal it",
+     "d": "The colours wear and change in air. Seal them with a clear lacquer or microcrystalline wax."
+    },
+    {
+     "t": "Expect variation",
+     "d": "No two pieces come out the same; that is part of the charm."
     }
    ],
    "specs": [
@@ -270,6 +420,141 @@
     "Colours are clean and bright with no black firescale.",
     "There are no fingerprint marks in the colour.",
     "The sealed colour stays the same after a week."
+   ],
+   "figs": [
+    {
+     "cap": "Heat colours on copper appear in order as the oxide thickens. Remove the flame just before the colour you want.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        50,
+        44,
+        70
+       ],
+       "f": "#D8A848"
+      },
+      {
+       "t": "gold",
+       "x": 42,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        68,
+        50,
+        44,
+        70
+       ],
+       "f": "#D07838"
+      },
+      {
+       "t": "orange",
+       "x": 90,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        116,
+        50,
+        44,
+        70
+       ],
+       "f": "#B04838"
+      },
+      {
+       "t": "red",
+       "x": 138,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        164,
+        50,
+        44,
+        70
+       ],
+       "f": "#7A3F8A"
+      },
+      {
+       "t": "purple",
+       "x": 186,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        212,
+        50,
+        44,
+        70
+       ],
+       "f": "#3F5FB0"
+      },
+      {
+       "t": "blue",
+       "x": 234,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        260,
+        50,
+        44,
+        70
+       ],
+       "f": "#6A8A7A"
+      },
+      {
+       "t": "green-grey",
+       "x": 282,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        30,
+        160,
+        290,
+        160
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M290,160 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "more heat",
+       "x": 160,
+       "y": 174,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -291,28 +576,37 @@
    ],
    "steps": [
     {
-     "t": "Know the material",
-     "d": "A stamp like 14/20 means 1/20 of the weight is a 14k gold layer bonded over a brass core. It looks and wears like gold as long as the layer isn't broken."
+     "t": "What it is",
+     "d": "Gold-filled (or rolled gold) is a thick layer of gold, at least 1/20 of the total weight in the US standard, bonded to a brass or copper core. It wears far longer than plating and is much cheaper than solid gold.",
+     "f": 0
     },
     {
-     "t": "Cut and form cold",
-     "d": "Bend, coil and wrap without heat where possible. Wire wrapping, jump rings and cold connections suit it well."
+     "t": "Avoid cutting through",
+     "d": "Cutting, filing and sanding can expose the core. Make cuts where they won't show, and keep filing light."
     },
     {
-     "t": "Protect the surface",
-     "d": "Use nylon-jaw pliers or tape the jaws of steel pliers. Scratches can go through the gold layer."
+     "t": "Join cold if you can",
+     "d": "Cold connections like rivets, jump rings and wire wraps avoid the problems of heat."
     },
     {
-     "t": "Solder gently",
-     "d": "If you must solder, use a small, quick flame and low-temperature or gold-filled solder. Long or hot heating spreads the gold into the brass and dulls it."
+     "t": "Solder carefully",
+     "d": "If you solder, use a low-temperature gold solder or a silver solder, little heat, and lots of flux. Overheating lets the core diffuse into the gold layer and discolours it."
     },
     {
-     "t": "File only cut ends",
-     "d": "File only the cut ends, lightly, to remove burrs. Filing surfaces exposes the brass core."
+     "t": "Pickle gently",
+     "d": "Use a mild, cool pickle briefly. Long pickling can etch the layer."
     },
     {
-     "t": "Finish lightly",
-     "d": "Tumble or polish lightly with a cloth. Avoid heavy buffing."
+     "t": "Don't overpolish",
+     "d": "Polish lightly with fine compounds. Heavy polishing wears through the gold layer."
+    },
+    {
+     "t": "Anneal carefully",
+     "d": "If you need to anneal, use a low heat and quench quickly to limit diffusion."
+    },
+    {
+     "t": "Label correctly",
+     "d": "Sell it as gold-filled or rolled gold, with the correct quality mark, not as solid gold."
     }
    ],
    "specs": [
@@ -362,6 +656,71 @@
    "checks": [
     "No brass shows through anywhere.",
     "The gold surface is bright and undamaged after finishing."
+   ],
+   "figs": [
+    {
+     "cap": "Gold-filled: a thick gold layer bonded to a base-metal core. Cutting, heavy filing or overheating exposes or spoils the core.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        60,
+        240,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        40,
+        74,
+        240,
+        40
+       ],
+       "f": "rose",
+       "o": 0.6
+      },
+      {
+       "r": [
+        40,
+        114,
+        240,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "gold layer",
+       "x": 290,
+       "y": 70,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "brass core",
+       "x": 290,
+       "y": 98,
+       "c": "rose",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M140,60 L160,90 L180,60",
+       "f": "void"
+      },
+      {
+       "t": "filing exposes the core",
+       "x": 160,
+       "y": 40,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -400,7 +759,8 @@
     },
     {
      "t": "Tack the parts",
-     "d": "Hold the parts together with your fingers inside the chamber (the laser is shielded) and fix them with two or three small tack spots."
+     "d": "Hold the parts together with your fingers inside the chamber (the laser is shielded) and fix them with two or three small tack spots.",
+     "f": 0
     },
     {
      "t": "Weld along the joint",
@@ -455,6 +815,191 @@
    "checks": [
     "Welds are smooth, without holes or spatter.",
     "Welds don't crack when bent."
+   ],
+   "figs": [
+    {
+     "cap": "Laser welding: small tack spots hold parts first, then overlapping spots weld along the joint, under argon, with almost no heat spreading to stones or nearby joints.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        90,
+        120,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        150,
+        90,
+        140,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        60,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        78,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        96,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        114,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        132,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        150,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        168,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        186,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        204,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        222,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        240,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        258,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        90,
+        90,
+        7
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        220,
+        90,
+        7
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "tack",
+       "x": 90,
+       "y": 140,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "tack",
+       "x": 220,
+       "y": 140,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "overlapping spots along the joint",
+       "x": 160,
+       "y": 60,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "argon shield",
+       "x": 160,
+       "y": 168,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

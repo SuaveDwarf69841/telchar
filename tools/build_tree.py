@@ -34,15 +34,26 @@ PROJECTS = [
     {"name": "Tufa-cast pendant", "goal": ["tufa-casting", "pendant-bails"]},
     {"name": "Rose gold stacking rings", "goal": ["rose-gold", "stacking-rings"]},
     {"name": "Filigree bead necklace", "goal": ["filigree-doming", "filigree-beads"]},
+    {"name": "Forged silver spoon", "goal": ["spoon-forging", "planishing"]},
+    {"name": "Sunk silver dish", "goal": ["sinking"]},
+    {"name": "Link bracelet", "goal": ["link-bracelet"]},
+    {"name": "Micro pavé halo ring", "goal": ["micro-pave", "halo-setting"]},
+    {"name": "Selling your own work", "goal": ["commissions", "pricing-work", "jewellery-photography"]},
+    {"name": "Kundan pendant", "goal": ["kundan-setting", "pendant-bails"]},
+    {"name": "Celtic knot pendant", "goal": ["celtic-knotwork", "pendant-bails"]},
+    {"name": "Metal clay charm", "goal": ["metal-clay"]},
+    {"name": "Engraved inscription locket", "goal": ["locket-making", "script-engraving"]},
+    {"name": "Platinum solitaire ring", "goal": ["platinum-setting", "ring-head-assembly"]},
+    {"name": "Cast gold ring", "goal": ["gold-casting", "casting-cleanup"]},
     {"name": "Bench jeweller's repair kit", "goal": ["shank-repair", "retipping-claws", "chain-repair", "ring-sizing"]},
 ]
 RANKS = [
-    {"name": "Novice", "rule": "start", "blurb": "Every master started here. Learn the core skills in the centre of the grid."},
-    {"name": "Apprentice", "rule": "core", "blurb": "Master every core skill at the centre."},
-    {"name": "Journeyman", "rule": "each:3", "blurb": "Master at least 3 skills in every discipline."},
-    {"name": "Craftsman", "rule": "share:0.5", "blurb": "Master half of all the skills on the grid."},
-    {"name": "Master", "rule": "capstones+share:0.75", "blurb": "Master the masterwork of every discipline and three quarters of all skills."},
-    {"name": "Master Artisan", "rule": "share:1", "blurb": "Master every skill on the grid."},
+    {"name": "Novice", "letter": "E", "rule": "start", "blurb": "Every master started here. Learn the core skills in the centre of the grid."},
+    {"name": "Apprentice", "letter": "D", "rule": "core", "blurb": "Master every core skill at the centre."},
+    {"name": "Journeyman", "letter": "C", "rule": "each:3", "blurb": "Master at least 3 skills in every discipline."},
+    {"name": "Craftsman", "letter": "B", "rule": "share:0.5", "blurb": "Master half of all the skills on the grid."},
+    {"name": "Master", "letter": "A", "rule": "capstones+share:0.75", "blurb": "Master the masterwork of every discipline and three quarters of all skills."},
+    {"name": "Master Artisan", "letter": "S", "rule": "share:1", "blurb": "Master every skill on the grid."},
 ]
 
 T = {}

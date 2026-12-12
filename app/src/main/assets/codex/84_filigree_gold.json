@@ -21,28 +21,38 @@
    ],
    "steps": [
     {
+     "t": "What frames do",
+     "d": "In filigree, the frame is the strong outline that holds the fine fill wires. Dividers are heavier wires inside the frame that split it into cells. Together they carry the piece's strength."
+    },
+    {
+     "t": "Choose the wire",
+     "d": "Use a heavier, usually plain or square wire for frames, about two to three times the thickness of the fill. Twisted and flattened wire is often used for inner dividers."
+    },
+    {
      "t": "Draw the design",
-     "d": "Draw the outline and the cells it will be divided into, full size."
+     "d": "Draw the outline and cells at full size. Plan cells small enough that the fill wires can be packed tightly, usually no wider than about 10 mm.",
+     "f": 0
     },
     {
      "t": "Bend the frame",
-     "d": "Bend the frame wire to the outline and solder the joint with hard solder."
+     "d": "Bend the frame wire to the drawing with flat and round-nose pliers, starting from a corner. Check it against the drawing as you go."
     },
     {
-     "t": "Add the dividers",
-     "d": "Bend inner walls to split the frame into cells and solder them in, so each cell is small enough to fill."
+     "t": "Solder the frame",
+     "d": "Close the frame and solder the join with hard solder. File it flat on both faces on a flat file so everything sits level."
     },
     {
-     "t": "Flatten",
-     "d": "Check the frame sits flat on the block and true it if needed."
+     "t": "Fit dividers",
+     "d": "Cut and bend each divider to touch the frame snugly at both ends, then solder them in with medium solder.",
+     "f": 0
     },
     {
-     "t": "Fill the cells",
-     "d": "Pack each cell tightly with coils and scrolls so every piece touches its neighbours and the walls."
+     "t": "Check it's flat",
+     "d": "Lay the frame on a flat steel block. Tap it down with a mallet if it rocks; a twisted frame makes filling much harder."
     },
     {
-     "t": "Solder the infill",
-     "d": "Solder the filled frame with powder solder in one even firing."
+     "t": "Ready for fill",
+     "d": "Pickle and clean. The frame is now ready to be packed with fill wires and soldered with filigree powder."
     }
    ],
    "specs": [
@@ -92,6 +102,59 @@
    "checks": [
     "Frames are symmetrical and joints invisible.",
     "Scrolls fill the frame with even spacing."
+   ],
+   "figs": [
+    {
+     "cap": "Filigree frame and dividers: a heavy outline split into small cells, each soon packed tightly with fine fill wire.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,20 C240,20 280,90 160,160 C40,90 80,20 160,20 Z",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        160,
+        20,
+        160,
+        160
+       ],
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M96,70 Q160,90 224,70",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "t": "frame",
+       "x": 260,
+       "y": 40,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "dividers",
+       "x": 168,
+       "y": 100,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "cells ≲ 10 mm",
+       "x": 160,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -121,7 +184,8 @@
     },
     {
      "t": "Make scrolls",
-     "d": "Coil both ends towards each other for a C-scroll, or in opposite directions for an S-scroll. Keep the coils tight and the curves smooth."
+     "d": "Coil both ends towards each other for a C-scroll, or in opposite directions for an S-scroll. Keep the coils tight and the curves smooth.",
+     "f": 0
     },
     {
      "t": "Make teardrops and loops",
@@ -183,6 +247,67 @@
    "checks": [
     "The scrolls are evenly curved and the same size when laid side by side.",
     "The wire's twist is intact, with no kinks or flat spots."
+   ],
+   "figs": [
+    {
+     "cap": "Filigree shapes: tight coils, open scrolls, S-shapes and teardrops, all bent from flattened twisted wire with fine pliers and tweezers.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,90 a6,6 0 1 1 6,6 a10,10 0 1 1 -12,-12 a16,16 0 1 1 20,20",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "coil",
+       "x": 50,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M100,110 C100,60 150,60 150,90 C150,110 125,110 125,95",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "scroll",
+       "x": 125,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M180,60 C210,60 210,90 195,90 C180,90 180,120 210,120",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "S",
+       "x": 195,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M260,50 C290,90 280,120 260,120 C240,120 230,90 260,50 Z",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "teardrop",
+       "x": 260,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -211,7 +336,8 @@
     },
     {
      "t": "Prepare the mould",
-     "d": "Coat the ingot mould with oil or candle soot, and warm it with the torch so the metal doesn't chill and crack when it hits the mould."
+     "d": "Coat the ingot mould with oil or candle soot, and warm it with the torch so the metal doesn't chill and crack when it hits the mould.",
+     "f": 0
     },
     {
      "t": "Melt",
@@ -281,6 +407,84 @@
    "checks": [
     "The ingot is solid, with no holes on the surface.",
     "It rolls out without cracking."
+   ],
+   "figs": [
+    {
+     "cap": "Ingot moulds: an adjustable steel mould makes bars for wire or plates for sheet. Warm and lightly oil it before pouring.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        40,
+        240,
+        90
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        70,
+        60,
+        60,
+        50
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        170,
+        74,
+        90,
+        22
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        70,
+        80,
+        60,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        170,
+        84,
+        90,
+        12
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "plate (sheet)",
+       "x": 100,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "bar (wire)",
+       "x": 215,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "warm + oiled",
+       "x": 160,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -303,28 +507,37 @@
    ],
    "steps": [
     {
+     "t": "Know the metal",
+     "d": "22 ct (91.6%) and 24 ct (99.9%) gold are very soft, a rich deep yellow, and don't tarnish. They're traditional in South Asian, Middle Eastern and ancient jewellery, and fuse beautifully.",
+     "f": 0
+    },
+    {
+     "t": "Design for softness",
+     "d": "High-karat gold bends and wears easily. Use heavier gauges, avoid thin claws, and choose bezels over prongs."
+    },
+    {
+     "t": "Work-harden",
+     "d": "Hammer, twist or burnish to harden it where strength is needed. Don't anneal more than you have to."
+    },
+    {
+     "t": "Fuse rather than solder",
+     "d": "24 ct gold fuses to itself readily, as in granulation. 22 ct can be soldered with 22 ct solder or fused carefully."
+    },
+    {
+     "t": "Watch the heat",
+     "d": "High-karat gold melts at around 1000 to 1064 °C with little warning. Use a soft flame and watch for the surface to go shiny."
+    },
+    {
      "t": "Keep it clean",
-     "d": "Use clean files, sandpaper and tools kept only for gold, and collect every filing. High-karat gold is soft and valuable."
+     "d": "It picks up contamination from steel tools and other metals at high heat. Use clean blocks and tweezers."
     },
     {
-     "t": "Form gently",
-     "d": "Use brass, wooden or rawhide mallets and polished stakes and punches. High-karat gold takes every mark, so a scratched tool scratches the work."
+     "t": "Polish gently",
+     "d": "It scratches easily. Polish with fine compounds and soft mops, and burnish for shine."
     },
     {
-     "t": "Join by fusing or matching solder",
-     "d": "Fine gold (24k) can be fused to itself without solder. For 22k, use 22k solder so the join doesn't change colour. Heat gently; high-karat gold melts lower than you might expect."
-    },
-    {
-     "t": "Avoid over-polishing",
-     "d": "Soft gold polishes quickly and wears away. Burnish instead of heavy buffing where you can."
-    },
-    {
-     "t": "Harden where needed",
-     "d": "Work-harden thin parts like bezels, ear wires and pins by hammering, twisting, burnishing or tumbling so they keep their shape."
-    },
-    {
-     "t": "Finish",
-     "d": "Give a soft burnished or satin finish, which suits the rich colour and wears well."
+     "t": "Tell customers",
+     "d": "Explain that high-karat gold is soft and will show wear, and that this is part of its character."
     }
    ],
    "specs": [
@@ -375,6 +588,153 @@
     "The colour is rich and even.",
     "The joint is invisible.",
     "Soft high-karat parts have been work-hardened where they need to hold shape."
+   ],
+   "figs": [
+    {
+     "cap": "Gold content by karat: higher karat means more gold, a deeper colour, and a softer metal.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        80,
+        30,
+        75.0,
+        18
+       ],
+       "f": "gold",
+       "o": 0.6205882352941177
+      },
+      {
+       "t": "9 ct",
+       "x": 72,
+       "y": 43,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "37.5%",
+       "x": 161.0,
+       "y": 43,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        56,
+        117.0,
+        18
+       ],
+       "f": "gold",
+       "o": 0.7441176470588236
+      },
+      {
+       "t": "14 ct",
+       "x": 72,
+       "y": 69,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "58.5%",
+       "x": 203.0,
+       "y": 69,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        82,
+        150,
+        18
+       ],
+       "f": "gold",
+       "o": 0.8411764705882353
+      },
+      {
+       "t": "18 ct",
+       "x": 72,
+       "y": 95,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "75%",
+       "x": 236,
+       "y": 95,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        108,
+        183.2,
+        18
+       ],
+       "f": "gold",
+       "o": 0.9388235294117647
+      },
+      {
+       "t": "22 ct",
+       "x": 72,
+       "y": 121,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "91.6%",
+       "x": 269.2,
+       "y": 121,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        134,
+        199.8,
+        18
+       ],
+       "f": "gold",
+       "o": 0.9876470588235294
+      },
+      {
+       "t": "24 ct",
+       "x": 72,
+       "y": 147,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "99.9%",
+       "x": 285.8,
+       "y": 147,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "softer →",
+       "x": 290,
+       "y": 170,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -397,28 +757,38 @@
    ],
    "steps": [
     {
-     "t": "Fire a base",
-     "d": "Clean the metal, counter-enamel the back and fire a light-coloured base coat on the front. The lines you scratch will show this colour."
+     "t": "What it is",
+     "d": "Sgraffito means 'scratched'. A layer of unfired enamel is laid over a fired base colour, and a design is scratched through it to reveal the colour beneath before firing.",
+     "f": 0
     },
     {
-     "t": "Sift the top layer",
-     "d": "Mist with holding agent and sift an even layer of a strongly contrasting colour over the base, just thick enough to hide it."
+     "t": "Fire the base coat",
+     "d": "Counter-enamel the back and fire a smooth base coat in the colour that will show through the lines."
     },
     {
-     "t": "Let it dry completely",
-     "d": "Leave it until the powder is completely dry and firm. Damp powder smears; dry powder holds a crisp line."
+     "t": "Apply the top coat",
+     "d": "Sift or brush a contrasting enamel over the base, mixed with a little binder so it holds together when dry. Opaque colours over each other give the crispest lines."
+    },
+    {
+     "t": "Let it dry",
+     "d": "Let it dry completely; damp enamel smears instead of scratching cleanly."
     },
     {
      "t": "Scratch the design",
-     "d": "Draw through the dry powder with a scribe, toothpick or sharpened wooden point, steadying your hand on a block beside the piece. Each line reveals the base colour. Work from one side to the other so your hand doesn't smudge finished lines."
-    },
-    {
-     "t": "Clear the lines",
-     "d": "Gently brush stray grains out of the lines with a soft, dry brush, or blow them away lightly."
+     "d": "Draw through the dry top coat with a needle, a pencil-thin stick or a fine brush handle. Blow away the loose grains gently.",
+     "f": 0
     },
     {
      "t": "Fire",
-     "d": "Fire until the surface is smooth and glossy. The lines soften slightly as the enamel flows; thicker lines survive better."
+     "d": "Fire carefully. The scratched lines stay as the base colour."
+    },
+    {
+     "t": "Add layers",
+     "d": "Repeat with more colours and scratching to build complex designs."
+    },
+    {
+     "t": "Finish",
+     "d": "Clean the edges of the copper, or stone and refire for a smooth surface."
     }
    ],
    "specs": [
@@ -465,6 +835,45 @@
    "checks": [
     "Lines are clean and sharp, with no ragged edges.",
     "The fired surface is glossy and smooth."
+   ],
+   "figs": [
+    {
+     "cap": "Sgraffito: a dry, unfired top coat is scratched through to reveal the fired base colour, then fired.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        50,
+        260,
+        80
+       ],
+       "f": "#2A1E1A"
+      },
+      {
+       "p": "M60,110 C90,60 130,60 160,100 C190,140 230,140 260,70",
+       "s": "blue",
+       "w": 4
+      },
+      {
+       "t": "lines show the base colour",
+       "x": 160,
+       "y": 156,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "dry top coat",
+       "x": 160,
+       "y": 40,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

@@ -1,0 +1,2368 @@
+{
+ "techniques": [
+  {
+   "id": "sinking",
+   "discipline": "silver",
+   "title": "Sinking a dish",
+   "level": 3,
+   "time": "Half a day to a day",
+   "summary": "Hammering a flat disc down into a shallow dish or bowl by stretching the metal into a hollow in a wooden or steel block. Sinking is the first hollowware skill, simpler than raising, and makes plates, dishes and shallow bowls.",
+   "tools": [
+    "Sinking block (wood with a shallow hollow) or sandbag",
+    "Sinking or round-faced hammer",
+    "Planishing hammer and stakes",
+    "Dividers",
+    "Torch"
+   ],
+   "materials": [
+    "Silver or copper disc, 1–1.2 mm"
+   ],
+   "steps": [
+    {
+     "t": "What it is",
+     "d": "Sinking hammers a disc into a hollow from the inside, stretching and thinning the metal into a shallow dish. It's quicker than raising and suits shallow bowls, spoons and dishes up to a moderate depth.",
+     "f": 0
+    },
+    {
+     "t": "Prepare the disc",
+     "d": "Cut a disc of 1 to 1.2 mm copper or silver. Anneal it and draw a few concentric circles as guides for your blows."
+    },
+    {
+     "t": "Choose the form",
+     "d": "Use a wooden stump or block with a shallow hollow carved in it, or a sandbag."
+    },
+    {
+     "t": "Hammer the edge first",
+     "d": "Hold the disc tilted over the hollow and strike with a round-faced sinking or doming hammer, just inside the outer edge. Turn the disc a little after each blow, working round in a ring."
+    },
+    {
+     "t": "Work inward",
+     "d": "When you finish a ring, move in one guide circle and go round again, overlapping blows. The metal stretches downward and the dish deepens.",
+     "f": 0
+    },
+    {
+     "t": "Anneal often",
+     "d": "Anneal when the metal stiffens, usually after each full course from edge to centre."
+    },
+    {
+     "t": "True the rim",
+     "d": "Flatten the rim on a flat stake and file it level so the dish sits flat on the bench."
+    },
+    {
+     "t": "Planish",
+     "d": "Planish over a matching domed stake with a polished planishing hammer to smooth the surface and harden it."
+    }
+   ],
+   "specs": [
+    [
+     "Disc",
+     "1–1.2 mm"
+    ],
+    [
+     "Blows",
+     "Overlapping rings, rim to centre"
+    ],
+    [
+     "Anneal",
+     "After each course"
+    ]
+   ],
+   "pitfalls": [
+    "Thinning the metal too much in one spot.",
+    "Rippled rims from skipping the flattening.",
+    "Hammer marks too deep to planish out."
+   ],
+   "tips": [
+    "Practise in copper first.",
+    "A sandbag works for a first dish if you have no sinking block."
+   ],
+   "safety": [
+    "Wear ear protection for long hammering sessions."
+   ],
+   "eras": [
+    "medieval",
+    "georgian",
+    "arts-crafts",
+    "modern"
+   ],
+   "related": [
+    "raising",
+    "planishing",
+    "doming-dapping"
+   ],
+   "prereqs": [
+    "planishing",
+    "annealing"
+   ],
+   "practice": [
+    "Sink a 100 mm copper dish with a flat rim.",
+    "Sink a silver dish and planish it smooth."
+   ],
+   "checks": [
+    "The dish is even in depth all round.",
+    "The rim is flat and level.",
+    "The surface is smooth with even planishing marks."
+   ],
+   "figs": [
+    {
+     "cap": "Sinking: hammer from the inside in rings, starting just inside the edge and working toward the centre, so the metal stretches into a dish.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        110,
+        240,
+        60
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M90,110 Q160,170 230,110",
+       "f": "void"
+      },
+      {
+       "p": "M80,104 Q160,160 240,104",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        186,
+        30,
+        40,
+        22
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        206,
+        30,
+        270,
+        10
+       ],
+       "s": "wood",
+       "w": 4
+      },
+      {
+       "l": [
+        206,
+        56,
+        206,
+        100
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M206,100 l-4,-7 l8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "c": [
+        160,
+        50,
+        10
+       ],
+       "s": "muted",
+       "d": true,
+       "w": 0.8
+      },
+      {
+       "c": [
+        160,
+        50,
+        20
+       ],
+       "s": "muted",
+       "d": true,
+       "w": 0.8
+      },
+      {
+       "c": [
+        160,
+        50,
+        30
+       ],
+       "s": "muted",
+       "d": true,
+       "w": 0.8
+      },
+      {
+       "t": "rings, edge → centre",
+       "x": 80,
+       "y": 40,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seamed-forms",
+   "discipline": "silver",
+   "title": "Seamed cylinders and cones",
+   "level": 3,
+   "time": "2–4 hours",
+   "summary": "Making tubes, cylinders and cones from flat sheet by calculating the pattern, rolling it up and soldering a seam. Napkin rings, beakers, settings and many hollow pieces start this way, and it puts bench maths to direct use.",
+   "tools": [
+    "Saw, files and dividers",
+    "Mandrels and stakes (round and conical)",
+    "Rawhide mallet",
+    "Soldering kit",
+    "Calculator or pattern template"
+   ],
+   "materials": [
+    "Sheet, 0.8–1.2 mm",
+    "Hard solder",
+    "Binding wire"
+   ],
+   "steps": [
+    {
+     "t": "What they are",
+     "d": "Cylinders and cones made from flat sheet with one soldered seam: the basis of bezels, napkin rings, cups, beads and stone settings."
+    },
+    {
+     "t": "Cylinder layout",
+     "d": "For a cylinder, cut a rectangle whose length is π × (diameter + thickness) and whose height is the cylinder's height."
+    },
+    {
+     "t": "Cone layout",
+     "d": "For a cone, draw the flat pattern as part of a ring: work out the cone's slant height, then draw two arcs from one centre and mark the sector angle. Online cone calculators help.",
+     "f": 0
+    },
+    {
+     "t": "Cut and file",
+     "d": "Cut the shape out and file the seam edges straight and square, so they'll meet perfectly."
+    },
+    {
+     "t": "Form",
+     "d": "Anneal, then bend the sheet round a mandrel or with half-round pliers, bringing the edges together. For cones, use a cone mandrel."
+    },
+    {
+     "t": "Close the seam",
+     "d": "Push the edges past each other and back so they press together with spring tension and no gap.",
+     "f": 0
+    },
+    {
+     "t": "Solder",
+     "d": "Solder with hard solder, placing pallions inside along the seam and heating until it flows along the full length."
+    },
+    {
+     "t": "True it",
+     "d": "Round it on a mandrel, then sand top and bottom flat on sandpaper on a flat surface."
+    }
+   ],
+   "specs": [
+    [
+     "Cylinder length",
+     "Mid-wall diameter × pi"
+    ],
+    [
+     "Seam",
+     "Tight, no light through it"
+    ],
+    [
+     "Solder",
+     "Hard"
+    ]
+   ],
+   "pitfalls": [
+    "A gappy seam that leaves a solder line.",
+    "Using the outside diameter, so the size is wrong.",
+    "Forms that end up oval because they weren't trued."
+   ],
+   "tips": [
+    "Make a paper pattern first, especially for cones.",
+    "Solder a base in with medium solder afterwards."
+   ],
+   "safety": [
+    "Larger forms need lots of heat; use an enclosed soldering area."
+   ],
+   "eras": [
+    "georgian",
+    "modern"
+   ],
+   "related": [
+    "tube-making",
+    "jewellery-math",
+    "box-construction"
+   ],
+   "prereqs": [
+    "jewellery-math",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make a copper napkin ring.",
+    "Make a silver cone for a bezel or small beaker."
+   ],
+   "checks": [
+    "The seam is invisible.",
+    "The form is round and the edges are level.",
+    "The measured size matches the plan."
+   ],
+   "figs": [
+    {
+     "cap": "Flat patterns: a rectangle rolls into a cylinder; a sector of a ring rolls into a cone. Each has one soldered seam.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        50,
+        110,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "length = π × (D + t)",
+       "x": 75,
+       "y": 120,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "cylinder",
+       "x": 75,
+       "y": 40,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M230,150 L170,60 A110,110 0 0 1 290,60 Z",
+       "f": "silver",
+       "o": 0.4
+      },
+      {
+       "p": "M230,150 L195,98 A63,63 0 0 1 265,98 Z",
+       "f": "void"
+      },
+      {
+       "t": "cone: part of a ring",
+       "x": 230,
+       "y": 40,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        230,
+        150,
+        3
+       ],
+       "f": "mith"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spoon-forging",
+   "discipline": "silver",
+   "title": "Forging a spoon",
+   "level": 3,
+   "time": "1 day",
+   "summary": "Forging a spoon from a single bar: spreading the bowl, drawing out the handle, then doming the bowl. A hand-forged spoon is a classic silversmith's test piece that brings together forging, annealing, doming and finishing.",
+   "tools": [
+    "Forging and cross-peen hammers",
+    "Steel anvil or stake",
+    "Wooden doming block or spoon stake",
+    "Planishing hammer",
+    "Files"
+   ],
+   "materials": [
+    "Silver or copper bar, about 6 × 6 mm or 8 × 4 mm"
+   ],
+   "steps": [
+    {
+     "t": "Plan the spoon",
+     "d": "Draw the spoon at full size from the side and top. Choose the stock: a bar of silver or copper about 6 to 8 mm square works for a small spoon."
+    },
+    {
+     "t": "Forge the bowl blank",
+     "d": "Flatten one end of the bar with a forging hammer into a paddle that will become the bowl. Anneal whenever the metal gets springy.",
+     "f": 0
+    },
+    {
+     "t": "Draw out the handle",
+     "d": "Hammer the rest of the bar to draw it out longer and thinner, tapering toward the bowl. Use the hammer's cross-peen to move metal lengthwise."
+    },
+    {
+     "t": "Shape the outline",
+     "d": "Saw or file the bowl paddle to the bowl's outline, and refine the handle's shape."
+    },
+    {
+     "t": "Sink the bowl",
+     "d": "Anneal, then sink the bowl into a hollow in a wooden stump or a lead block with a doming hammer, working from the edges inward."
+    },
+    {
+     "t": "Bend the neck",
+     "d": "Bend the handle slightly where it meets the bowl so the spoon rests level on the table and the bowl tilts naturally.",
+     "f": 0
+    },
+    {
+     "t": "Planish",
+     "d": "Planish the bowl and handle on smooth stakes with a polished hammer to remove forging marks and harden the metal."
+    },
+    {
+     "t": "Finish",
+     "d": "File and sand the edges, then polish. Leave some planishing marks if you like the hand-forged look."
+    }
+   ],
+   "specs": [
+    [
+     "Bar",
+     "About 6 × 6 mm"
+    ],
+    [
+     "Anneal",
+     "Often while forging"
+    ]
+   ],
+   "pitfalls": [
+    "Cracks from forging work-hardened metal.",
+    "A bowl thinned too much at the tip.",
+    "A handle that twists while forging."
+   ],
+   "tips": [
+    "Forge a copper spoon first.",
+    "Check the balance on your finger as you work."
+   ],
+   "safety": [
+    "Wear eye protection and ear protection."
+   ],
+   "eras": [
+    "medieval",
+    "arts-crafts",
+    "modern"
+   ],
+   "related": [
+    "forging-silver",
+    "doming-dapping",
+    "planishing"
+   ],
+   "prereqs": [
+    "forging-silver",
+    "doming-dapping"
+   ],
+   "practice": [
+    "Forge a copper teaspoon.",
+    "Forge a silver coffee spoon to a drawing."
+   ],
+   "checks": [
+    "The bowl is smooth and evenly domed.",
+    "The handle tapers evenly with no cracks.",
+    "The spoon matches the drawing."
+   ],
+   "figs": [
+    {
+     "cap": "Forging a spoon: flatten one end into a paddle, draw out the handle, saw the outline, sink the bowl and bend the neck.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        30,
+        120,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "1 bar",
+       "x": 160,
+       "y": 38,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M20,70 l40,-10 l0,20 z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        60,
+        66,
+        80,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "2 paddle + draw out",
+       "x": 160,
+       "y": 72,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M20,120 C20,100 70,100 70,120 C70,140 20,140 20,120 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M70,120 Q100,112 150,104",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "3 bowl, bent neck",
+       "x": 160,
+       "y": 124,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "link-bracelet",
+   "discipline": "silver",
+   "title": "Link bracelets",
+   "level": 3,
+   "time": "1–2 days",
+   "summary": "Designing and making a bracelet of identical fabricated links joined with jump rings, hinges or rivets, finished with a clasp. It's a test of making many matching parts and of designing links that move freely.",
+   "tools": [
+    "Saw and files",
+    "Templates or a cutting jig",
+    "Drill",
+    "Soldering kit",
+    "Pliers"
+   ],
+   "materials": [
+    "Sheet or wire for links",
+    "Jump rings or tube and wire for hinges",
+    "Clasp"
+   ],
+   "steps": [
+    {
+     "t": "Plan the links",
+     "d": "Draw the bracelet's links at full size, including how they join: jump rings, hinges, or interlocking shapes. Measure the wrist and add 12 to 20 mm for comfort, including the clasp.",
+     "f": 0
+    },
+    {
+     "t": "Make one test link",
+     "d": "Make one complete link and join it to a second to test movement and fit before making the rest."
+    },
+    {
+     "t": "Make the links in batches",
+     "d": "Make all links together, step by step: cut all blanks, file all edges, form all, solder all. Batching keeps them identical."
+    },
+    {
+     "t": "Use templates",
+     "d": "Use a template or jig for sawing, drilling and bending, so every link has holes and curves in the same place."
+    },
+    {
+     "t": "Join them",
+     "d": "Join links with soldered jump rings, or rivets for hinged links. Solder each jump ring closed with easy solder, protecting nearby joints."
+    },
+    {
+     "t": "Check the drape",
+     "d": "Lay the bracelet over your wrist. It should drape smoothly with no stiff spots or twisting."
+    },
+    {
+     "t": "Fit the clasp",
+     "d": "Add a box clasp, lobster or toggle, strong enough for the bracelet's weight. Add a safety chain for heavy or valuable bracelets."
+    },
+    {
+     "t": "Finish",
+     "d": "Tumble or polish carefully. Check every joint under magnification."
+    }
+   ],
+   "specs": [
+    [
+     "Length",
+     "Wrist + 1.5–2 cm"
+    ],
+    [
+     "Links",
+     "Made from one template"
+    ]
+   ],
+   "pitfalls": [
+    "Links that bind or twist.",
+    "Small differences that add up to a crooked bracelet.",
+    "A clasp too weak for the weight."
+   ],
+   "tips": [
+    "Finish links before joining; polishing a bracelet afterwards is hard.",
+    "Make one or two spare links."
+   ],
+   "safety": [
+    "Never polish a bracelet on the polishing motor; it can catch and whip."
+   ],
+   "eras": [
+    "victorian",
+    "retro",
+    "modern"
+   ],
+   "related": [
+    "hinge-making",
+    "box-clasp",
+    "jump-rings"
+   ],
+   "prereqs": [
+    "jump-rings",
+    "hinge-making",
+    "box-clasp"
+   ],
+   "practice": [
+    "Make a copper bracelet of 15 simple links.",
+    "Make a silver link bracelet with riveted hinges."
+   ],
+   "checks": [
+    "Every link moves freely.",
+    "The bracelet lies flat and straight.",
+    "The clasp closes securely."
+   ],
+   "figs": [
+    {
+     "cap": "A link bracelet: identical links made in batches and joined with soldered jump rings so it drapes smoothly round the wrist.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        70,
+        44,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        68,
+        85,
+        7
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        80,
+        70,
+        44,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        128,
+        85,
+        7
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        140,
+        70,
+        44,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        188,
+        85,
+        7
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        200,
+        70,
+        44,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        248,
+        85,
+        7
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        260,
+        70,
+        44,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        0,
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "t": "links",
+       "x": 42,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "soldered jump rings",
+       "x": 160,
+       "y": 50,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "wrist + 12–20 mm",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ear-clips",
+   "discipline": "silver",
+   "title": "Clip and omega earring backs",
+   "level": 3,
+   "time": "1–2 hours",
+   "summary": "Fitting clip-on backs and omega (lever) backs to earrings, for unpierced ears or to support heavier earrings with posts. They use small hinges and springs, so they're good practice for fine mechanisms.",
+   "tools": [
+    "Small drill",
+    "Pliers",
+    "Soldering kit",
+    "Files"
+   ],
+   "materials": [
+    "Clip or omega back findings and hinge joints",
+    "Rivet wire",
+    "Easy solder"
+   ],
+   "steps": [
+    {
+     "t": "Know the types",
+     "d": "Clip backs hinge to grip the earlobe for unpierced ears. Omega backs combine a post with a hinged omega-shaped clip that presses against the back of the lobe, for heavier earrings.",
+     "f": 0
+    },
+    {
+     "t": "Buy or make the mechanism",
+     "d": "Most jewellers buy ready-made clip and omega mechanisms, matched to the metal and carat. Making them by hand needs a spring-tempered wire and a tiny hinge."
+    },
+    {
+     "t": "Position it",
+     "d": "Hold the earring against your own ear or a model to find where the clip should sit. It should be above the centre of gravity so the earring doesn't tip forward."
+    },
+    {
+     "t": "Solder the base",
+     "d": "Solder the hinge base or post onto the back of the earring with easy solder, keeping the heat away from the spring parts."
+    },
+    {
+     "t": "Protect the temper",
+     "d": "Never heat the spring or omega clip itself; it loses its spring. Fit it after soldering, by pushing it onto its hinge pin or riveting.",
+     "f": 0
+    },
+    {
+     "t": "Fit the clip",
+     "d": "Fit the clip into the hinge and close the pin. Check that it snaps open and closed firmly."
+    },
+    {
+     "t": "Adjust the tension",
+     "d": "Bend the clip slightly to adjust its grip. Too tight is painful; too loose loses the earring."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish carefully around the mechanism and check that it's comfortable and holds the earring at the right angle."
+    }
+   ],
+   "specs": [
+    [
+     "Joint",
+     "A little above centre"
+    ],
+    [
+     "Rivet",
+     "Work-hardened wire"
+    ]
+   ],
+   "pitfalls": [
+    "Overheating the spring part of a finding, which ruins its spring.",
+    "A clip that pinches.",
+    "Placing the joint too low, so the earring tips forward."
+   ],
+   "tips": [
+    "Solder joints and posts before setting stones.",
+    "Pad clips with small silicone cushions for comfort."
+   ],
+   "safety": [
+    "Keep heat away from spring parts; solder the joint first and fit the spring part after."
+   ],
+   "eras": [
+    "retro",
+    "modern"
+   ],
+   "related": [
+    "earring-making",
+    "brooch-findings",
+    "cold-connections"
+   ],
+   "prereqs": [
+    "earring-making",
+    "cold-connections"
+   ],
+   "practice": [
+    "Fit clip backs to a pair of copper earrings.",
+    "Fit omega backs to a pair of heavy silver earrings."
+   ],
+   "checks": [
+    "Both earrings hang facing forward.",
+    "The backs hold firmly and comfortably.",
+    "The pair matches."
+   ],
+   "figs": [
+    {
+     "cap": "An omega back: a post through the ear and a hinged omega-shaped clip that presses against the back of the lobe.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        40,
+        30,
+        90
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "p": "M100,40 C130,40 140,70 140,100 C140,140 120,150 100,150 C88,150 84,120 84,95 C84,60 88,40 100,40 Z",
+       "f": "rose",
+       "o": 0.35
+      },
+      {
+       "t": "ear lobe",
+       "x": 112,
+       "y": 30,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        70,
+        90,
+        170,
+        90
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "post",
+       "x": 190,
+       "y": 94,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "c": [
+        74,
+        128,
+        4
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M74,128 C100,175 175,160 170,110 C168,100 160,96 150,98",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "omega clip",
+       "x": 190,
+       "y": 130,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "hinge: don't heat",
+       "x": 74,
+       "y": 176,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fancy-shape-setting",
+   "discipline": "setting",
+   "title": "Setting fancy-shaped stones",
+   "level": 4,
+   "time": "1–3 hours",
+   "summary": "Setting pear, marquise, emerald, princess, heart and trillion cuts, whose points and corners chip easily. Each shape needs its seat and prongs placed to protect the weak spots.",
+   "tools": [
+    "Setting burs and hart burs",
+    "Flat gravers",
+    "Prong pushers and pliers",
+    "Magnification"
+   ],
+   "materials": [
+    "Settings for each shape",
+    "Test stones"
+   ],
+   "steps": [
+    {
+     "t": "The challenge",
+     "d": "Fancy shapes such as pear, marquise, princess, emerald, heart and trillion have points and corners that chip easily. Setting them is about protecting the points and fitting the seat to an irregular outline."
+    },
+    {
+     "t": "Protect the points",
+     "d": "Every sharp point needs a claw or V-prong covering it: one V at each marquise point, a V at the pear's tip, corner claws on princess cuts.",
+     "f": 0
+    },
+    {
+     "t": "Fit the head",
+     "d": "Choose or make a head made for that shape. The claws must line up with the stone's corners and sides; a round head won't do."
+    },
+    {
+     "t": "Mark the girdle",
+     "d": "Sit the stone in the head and mark each claw just above the girdle."
+    },
+    {
+     "t": "Cut the seats",
+     "d": "Cut seats that match the stone's angle at each claw. For V-prongs, cut a V-shaped seat with a graver or a small bur so the point sits fully inside it."
+    },
+    {
+     "t": "Check the stone",
+     "d": "The stone must sit level, with every corner and point resting in a seat. Check under magnification that no point is pressing on metal."
+    },
+    {
+     "t": "Close V-prongs first",
+     "d": "Fold V-prongs down over the points before pushing side claws. Push gently, because points are the most fragile part of the stone.",
+     "f": 0
+    },
+    {
+     "t": "Finish",
+     "d": "Shape and polish the claws so V-prongs follow the stone's outline. Check that nothing catches on fabric."
+    }
+   ],
+   "specs": [
+    [
+     "Points",
+     "Under V-prongs, never pinched"
+    ],
+    [
+     "Order",
+     "Side prongs first, then V-prongs"
+    ]
+   ],
+   "pitfalls": [
+    "A point pinched between two prongs.",
+    "A crooked stone in a long shape like a marquise.",
+    "Cutting the seat too deep at the ends."
+   ],
+   "tips": [
+    "Practise on cubic zirconia of each shape.",
+    "Keep the stone's long axis lined up with the finger on rings."
+   ],
+   "safety": [
+    "Work over a tray; small fancy stones fly easily."
+   ],
+   "eras": [
+    "edwardian",
+    "art-deco",
+    "modern"
+   ],
+   "related": [
+    "v-prong-setting",
+    "prong-setting",
+    "bur-seats"
+   ],
+   "prereqs": [
+    "v-prong-setting",
+    "bur-seats"
+   ],
+   "practice": [
+    "Set a pear, a marquise and a princess cut in prong settings.",
+    "Set an emerald cut with protected corners."
+   ],
+   "checks": [
+    "Points and corners are covered and undamaged.",
+    "The stone is straight and level.",
+    "Nothing rattles when tapped."
+   ],
+   "figs": [
+    {
+     "cap": "Fancy shapes need their points covered: V-prongs at each point of a pear or marquise, corner claws on a princess cut.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,90 Q90,30 150,90 Q90,150 30,90 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M22,82 L32,90 L22,98",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M158,82 L148,90 L158,98",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "marquise",
+       "x": 90,
+       "y": 160,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        200,
+        50,
+        80,
+        80
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M194,50 l6,6 l6,-6",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M274,50 l6,6 l6,-6",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M194,130 l6,-6 l6,6",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M274,130 l6,-6 l6,6",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "princess",
+       "x": 240,
+       "y": 160,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "micro-pave",
+   "discipline": "setting",
+   "title": "Micro pavé",
+   "level": 5,
+   "time": "Days",
+   "summary": "Setting very small stones, often 1 mm or less, close together under a microscope with tiny beads raised from the metal. It's one of the most demanding setting skills and is used on halos, bands and fine designs.",
+   "tools": [
+    "Stereo microscope",
+    "Engraver's block",
+    "Very small setting burs and drills",
+    "Fine onglette and flat gravers",
+    "Beading tools in small sizes",
+    "Pneumatic graver (optional)"
+   ],
+   "materials": [
+    "Piece with a planned layout",
+    "Small stones, 0.8–1.5 mm"
+   ],
+   "steps": [
+    {
+     "t": "What it is",
+     "d": "Micro pavé is pavé with very small stones, usually 0.8 to 1.5 mm, each held by tiny shared beads raised from the surrounding metal. It is done under a microscope and rewards patience and very sharp tools."
+    },
+    {
+     "t": "Set up the microscope",
+     "d": "Work under a stereo microscope at about 10 times magnification, with the piece in a setting block or ball vice. Rest both wrists on the bench; at this scale a small tremor matters."
+    },
+    {
+     "t": "Lay out the grid",
+     "d": "Mark the stone centres in rows so stones nearly touch, with just enough metal between them for beads. Offset rows like a honeycomb so each bead can hold up to four stones.",
+     "f": 0
+    },
+    {
+     "t": "Drill",
+     "d": "Drill each centre with a pilot drill about half the stone's diameter, keeping the drill upright. Through-holes let light in and let dirt wash out."
+    },
+    {
+     "t": "Cut the seats",
+     "d": "Open each hole with a setting bur the stone's size, just deep enough that the table sits slightly below the surface. Seats must be the same depth so the stones form an even surface."
+    },
+    {
+     "t": "Place the stones",
+     "d": "Pick up each stone with a wax stick and drop it into its seat. Check that every table is level and every girdle is hidden below the surface."
+    },
+    {
+     "t": "Raise the beads",
+     "d": "With a sharp onglette graver, push a sliver of metal up from between stones and over the girdles. Each bead should sit on the crown of two to four stones.",
+     "f": 0
+    },
+    {
+     "t": "Round the beads",
+     "d": "Press a beading tool the bead's size over each bead and rock it in a small circle until the bead is a neat, round dome holding the stones."
+    },
+    {
+     "t": "Bright-cut the edges",
+     "d": "Cut away the extra metal along the rows and borders with a flat graver to leave clean, bright walls that catch the light."
+    },
+    {
+     "t": "Inspect",
+     "d": "Check under the scope that no stone moves when pushed with a pin and that no bead is cracked or flat."
+    }
+   ],
+   "specs": [
+    [
+     "Stones",
+     "About 0.8–1.5 mm"
+    ],
+    [
+     "Tool",
+     "Microscope"
+    ],
+    [
+     "Beads",
+     "Even, round, one per stone corner"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven spacing that shows at once.",
+    "Beads that don't reach the girdle, so stones fall out.",
+    "Tilted stones that look dull."
+   ],
+   "tips": [
+    "Practise for months on brass plate before precious metal.",
+    "Good posture and a well-placed microscope prevent fatigue."
+   ],
+   "safety": [
+    "Take breaks to rest your eyes and hands."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "pave-setting",
+    "bead-setting",
+    "halo-setting"
+   ],
+   "prereqs": [
+    "pave-setting",
+    "bead-setting",
+    "bright-cutting"
+   ],
+   "practice": [
+    "Set a row of 20 stones of 1 mm in brass.",
+    "Set a micro pavé halo round a centre stone."
+   ],
+   "checks": [
+    "Every stone is level and secure.",
+    "Beads are round and even.",
+    "Spacing is even along the row."
+   ],
+   "figs": [
+    {
+     "cap": "Micro pavé layout: offset rows of small stones, each held by beads raised from the metal between them and shared with neighbours.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        20,
+        280,
+        140
+       ],
+       "f": "silver",
+       "o": 0.4
+      },
+      {
+       "c": [
+        60,
+        50,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        100,
+        50,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        140,
+        50,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        180,
+        50,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        220,
+        50,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        260,
+        50,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        80,
+        84,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        120,
+        84,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        160,
+        84,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        200,
+        84,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        240,
+        84,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        280,
+        84,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        60,
+        118,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        100,
+        118,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        140,
+        118,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        180,
+        118,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        220,
+        118,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        260,
+        118,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        80,
+        152,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        120,
+        152,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        160,
+        152,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        200,
+        152,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        240,
+        152,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        280,
+        152,
+        15
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "c": [
+        80,
+        67,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        120,
+        67,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        160,
+        67,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        200,
+        67,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        240,
+        67,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        280,
+        67,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        100,
+        101,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        140,
+        101,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        180,
+        101,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        220,
+        101,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        260,
+        101,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        80,
+        135,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        120,
+        135,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        160,
+        135,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        200,
+        135,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        240,
+        135,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        280,
+        135,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "stone",
+       "x": 60,
+       "y": 54,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "● shared bead",
+       "x": 300,
+       "y": 174,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "commissions",
+   "discipline": "finishing",
+   "title": "Taking a commission",
+   "level": 2,
+   "time": "1–2 hours per client",
+   "summary": "Working with a client to design a piece: taking the brief, measuring, sketching options, agreeing a price and timeline, and keeping them informed. Commissioned work is a large part of an independent jeweller's living.",
+   "tools": [
+    "Sketchbook",
+    "Ring sizers and gauges",
+    "Sample stones and metals",
+    "Order form or written agreement"
+   ],
+   "materials": [
+    "Client's stones or metal, if supplied"
+   ],
+   "steps": [
+    {
+     "t": "First conversation",
+     "d": "Listen more than you talk. Ask what the piece is for, who will wear it, how often, their style, any stones or metal they already have, the budget and the date they need it. Write it all down.",
+     "f": 0
+    },
+    {
+     "t": "Look at references",
+     "d": "Ask for photos of pieces they like and dislike. Show them examples of your own work in a similar style so you both picture the same thing."
+    },
+    {
+     "t": "Measure",
+     "d": "Take the ring size with sizers on a warm day, or chain length with a string. For heirloom stones, measure and inspect them in front of the customer and note any chips."
+    },
+    {
+     "t": "Quote",
+     "d": "Cost the metal, stones, findings, outside work such as casting or hallmarking, and your hours, then add your margin. Give a quote in writing with what's included and how long it's valid."
+    },
+    {
+     "t": "Sketch and agree",
+     "d": "Present a sketch or render showing front, side and key measurements. Agree changes before you start. Two rounds of revisions are usually included; more cost extra."
+    },
+    {
+     "t": "Take a deposit",
+     "d": "Take a deposit before buying materials, often 30 to 50%, or enough to cover metal and stones. Write down the balance, timeline and what happens if they cancel."
+    },
+    {
+     "t": "Keep them updated",
+     "d": "Send a photo at key stages, such as the wax or the unset piece. Customers love seeing the work, and it catches problems early."
+    },
+    {
+     "t": "Hand over",
+     "d": "Present the piece cleaned and boxed, with care instructions and, for valuable pieces, a description for insurance. Ask for feedback and permission to photograph it."
+    }
+   ],
+   "specs": [
+    [
+     "Agreement",
+     "Design, price, deposit, date in writing"
+    ],
+    [
+     "Deposit",
+     "Usually enough to cover materials"
+    ]
+   ],
+   "pitfalls": [
+    "Starting without a deposit.",
+    "Vague briefs that lead to disappointment.",
+    "Promising dates you can't meet."
+   ],
+   "tips": [
+    "Photograph the client's stones and metal when you receive them.",
+    "Keep a record of each client's sizes and preferences."
+   ],
+   "safety": [
+    "Record and insure customers' stones and metal while they're in your care."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "jewellery-drawing",
+    "repair-intake",
+    "pricing-work"
+   ],
+   "prereqs": [
+    "jewellery-drawing",
+    "repair-intake"
+   ],
+   "practice": [
+    "Write a commission brief for a friend's ring.",
+    "Draw three design options for one brief."
+   ],
+   "checks": [
+    "The agreement covers design, price, deposit and date.",
+    "The finished piece matches the agreement."
+   ],
+   "figs": [
+    {
+     "cap": "A commission in stages: brief, quote, design, deposit, making with updates, then hand-over. Agree each stage before moving on.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        30,
+        80,
+        18
+       ],
+       "f": "mith",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "1",
+       "x": 30,
+       "y": 85,
+       "c": "void",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "brief",
+       "x": 30,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        82,
+        80,
+        18
+       ],
+       "f": "panel",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "2",
+       "x": 82,
+       "y": 85,
+       "c": "mith",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "quote",
+       "x": 82,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        134,
+        80,
+        18
+       ],
+       "f": "panel",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "3",
+       "x": 134,
+       "y": 85,
+       "c": "mith",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "design",
+       "x": 134,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        186,
+        80,
+        18
+       ],
+       "f": "panel",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "4",
+       "x": 186,
+       "y": 85,
+       "c": "mith",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "deposit",
+       "x": 186,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        238,
+        80,
+        18
+       ],
+       "f": "panel",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "5",
+       "x": 238,
+       "y": 85,
+       "c": "mith",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "make",
+       "x": 238,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        290,
+        80,
+        18
+       ],
+       "f": "mith",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "6",
+       "x": 290,
+       "y": 85,
+       "c": "void",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "hand over",
+       "x": 290,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        48,
+        80,
+        64,
+        80
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "l": [
+        100,
+        80,
+        116,
+        80
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "l": [
+        152,
+        80,
+        168,
+        80
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "l": [
+        204,
+        80,
+        220,
+        80
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "l": [
+        256,
+        80,
+        272,
+        80
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "send photos while making",
+       "x": 300,
+       "y": 150,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "l": [
+        238,
+        98,
+        238,
+        140
+       ],
+       "s": "muted",
+       "d": true,
+       "w": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pricing-work",
+   "discipline": "finishing",
+   "title": "Costing and pricing your work",
+   "level": 2,
+   "time": "30 min per piece",
+   "summary": "Working out what a piece really costs to make, materials, time and overheads, and setting a price that pays you fairly. Many makers underprice, and a clear method helps you stay in business.",
+   "tools": [
+    "Scales",
+    "Calculator or spreadsheet",
+    "Time log"
+   ],
+   "materials": [
+    "Current metal prices and supplier invoices"
+   ],
+   "steps": [
+    {
+     "t": "Know your costs",
+     "d": "List every cost of a piece: metal at today's price including waste, stones, findings, solder and consumables, outside work like casting, plating or hallmarking, and packaging.",
+     "f": 0
+    },
+    {
+     "t": "Cost your time",
+     "d": "Decide an hourly rate that covers your pay plus overheads: rent, tools, insurance, power, marketing and the time you spend not making. Divide yearly overheads by realistic billable hours."
+    },
+    {
+     "t": "Time each job",
+     "d": "Time yourself on every piece for a while. Most people guess too low. Include design, setting up, finishing and photography."
+    },
+    {
+     "t": "Add it up",
+     "d": "Materials + time × rate gives your cost price. That's the minimum you can charge without losing money."
+    },
+    {
+     "t": "Add margin",
+     "d": "Add a profit margin for the business on top of your wage, commonly 20 to 50%. This pays for growth, bad months and new tools."
+    },
+    {
+     "t": "Wholesale and retail",
+     "d": "If you sell to shops, your wholesale price must include your margin. Shops usually double wholesale for retail, so your own retail price should match theirs, not undercut them."
+    },
+    {
+     "t": "Check the market",
+     "d": "Compare with similar work by makers of similar skill. If you're far below, raise prices; if far above, look at speed and costs before cutting price."
+    },
+    {
+     "t": "Update",
+     "d": "Metal prices move. Review prices against the metal price regularly, and quote commissions with a validity date."
+    }
+   ],
+   "specs": [
+    [
+     "Metal loss",
+     "Often 10–20% extra"
+    ],
+    [
+     "Labour",
+     "All your hours, at a full rate"
+    ]
+   ],
+   "pitfalls": [
+    "Forgetting overheads.",
+    "Pricing on old metal costs.",
+    "Not counting design and finishing time."
+   ],
+   "tips": [
+    "Keep a log of your times; you'll get faster and can price more accurately.",
+    "Price similar pieces consistently."
+   ],
+   "safety": [
+    "Keep records for tax and insurance."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "jewellery-math",
+    "commissions",
+    "quality-control"
+   ],
+   "prereqs": [
+    "jewellery-math"
+   ],
+   "practice": [
+    "Cost three pieces you've made, including your time.",
+    "Work out your own hourly rate with overheads."
+   ],
+   "checks": [
+    "Your price covers materials, time and overheads.",
+    "You can explain how you reached the price."
+   ],
+   "figs": [
+    {
+     "cap": "Building a price: materials, your time at a rate that covers overheads, then profit. Shops usually double wholesale for retail.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        120,
+        100,
+        40
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "materials",
+       "x": 70,
+       "y": 145,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        20,
+        70,
+        100,
+        50
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "t": "time × rate",
+       "x": 70,
+       "y": 99,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        20,
+        50,
+        100,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "profit",
+       "x": 70,
+       "y": 64,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "wholesale",
+       "x": 70,
+       "y": 40,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        190,
+        50,
+        100,
+        110
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "r": [
+        190,
+        10,
+        100,
+        40
+       ],
+       "f": "ember",
+       "o": 0.3,
+       "s": "ember"
+      },
+      {
+       "t": "shop's margin",
+       "x": 240,
+       "y": 34,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "retail ≈ 2× wholesale",
+       "x": 240,
+       "y": 176,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        126,
+        100,
+        184,
+        100
+       ],
+       "s": "muted",
+       "w": 2
+      },
+      {
+       "p": "M184,100 l-7,-4 l0,8 z",
+       "f": "muted",
+       "s": "muted",
+       "w": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jewellery-photography",
+   "discipline": "finishing",
+   "title": "Photographing jewellery",
+   "level": 1,
+   "time": "1–2 hours",
+   "summary": "Taking clear, true-colour photos of your work with a phone or camera, soft light and a simple setup. Good photos are how most jewellery is now sold, and they also record your work and commissions.",
+   "tools": [
+    "Phone or camera with a macro setting",
+    "Light tent or diffusers",
+    "Two soft daylight lamps",
+    "Tripod",
+    "White and grey backgrounds"
+   ],
+   "materials": [
+    "Museum putty or small stands",
+    "Cleaning cloth"
+   ],
+   "steps": [
+    {
+     "t": "Why it matters",
+     "d": "Online, the photo is the piece. A clear, true-coloured, sharp photo sells more and makes your portfolio and commissions easier."
+    },
+    {
+     "t": "Diffuse the light",
+     "d": "Jewellery is shiny, so direct light gives hot spots and black reflections. Shoot inside a light tent or behind diffusion fabric, with two soft lights from the sides and one from above, or by a bright window out of direct sun.",
+     "f": 0
+    },
+    {
+     "t": "Control reflections",
+     "d": "Metal reflects what's around it. Surround the piece with white or grey cards so polished surfaces show smooth gradients, and add a black card to give shape to flat, mirror-polished areas."
+    },
+    {
+     "t": "Set white balance",
+     "d": "Set the camera's white balance using a grey card under your lights, or shoot RAW and correct later. Wrong white balance makes silver look blue and gold look green."
+    },
+    {
+     "t": "Use a tripod and macro",
+     "d": "Use a tripod, a macro lens or your phone's macro mode, and a timer or remote so nothing shakes. Fill most of the frame with the piece."
+    },
+    {
+     "t": "Get depth of field",
+     "d": "Use a small aperture, around f/11 to f/16, for more of the piece in focus. For very small pieces, take several shots at different focus distances and stack them in software."
+    },
+    {
+     "t": "Shoot a set",
+     "d": "Take a front view on white, an angled view, a detail and a scale shot on a hand or model. Keep the same setup for a whole collection so photos match."
+    },
+    {
+     "t": "Edit lightly",
+     "d": "Clean dust spots, straighten and crop, and adjust exposure. Never change the colour of stones or metal; the customer must get what they saw."
+    }
+   ],
+   "specs": [
+    [
+     "Light",
+     "Soft, daylight-balanced, both sides"
+    ],
+    [
+     "Views",
+     "Front, side, scale, worn"
+    ]
+   ],
+   "pitfalls": [
+    "Coloured light casts that change the metal's colour.",
+    "Reflections of the photographer in polished metal.",
+    "Over-editing until the piece looks unlike itself."
+   ],
+   "tips": [
+    "Keep the same setup so all your photos match.",
+    "Photograph every piece before it leaves your hands."
+   ],
+   "safety": [
+    "Keep lamps away from wax and solvents."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "quality-control",
+    "commissions",
+    "pricing-work"
+   ],
+   "prereqs": [
+    "quality-control"
+   ],
+   "practice": [
+    "Photograph three pieces in four standard views.",
+    "Shoot one polished piece with white and black reflectors and compare."
+   ],
+   "checks": [
+    "Colours look true.",
+    "The piece is sharp and free of dust.",
+    "Reflections are controlled."
+   ],
+   "figs": [
+    {
+     "cap": "A simple jewellery setup: piece in a light tent, two diffused lights from the sides, one overhead, and a camera on a tripod.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,40 L220,40 L240,140 L80,140 Z",
+       "f": "panel",
+       "s": "silver"
+      },
+      {
+       "c": [
+        160,
+        120,
+        10
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "light tent",
+       "x": 160,
+       "y": 34,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        30,
+        70,
+        30,
+        40
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "r": [
+        260,
+        70,
+        30,
+        40
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "r": [
+        145,
+        6,
+        30,
+        16
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "t": "soft light",
+       "x": 45,
+       "y": 126,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "soft light",
+       "x": 275,
+       "y": 126,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        145,
+        156,
+        30,
+        14
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "camera",
+       "x": 160,
+       "y": 178,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

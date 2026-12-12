@@ -21,24 +21,38 @@
    ],
    "steps": [
     {
-     "t": "Sprue for steam",
-     "d": "Fix the wax on a short, thick sprue to a cone that leaves a wide pouring cup in the top of the flask."
+     "t": "How it works",
+     "d": "Steam casting is a simple, old way to cast small pieces without a caster. Molten metal is poured into the hot flask, then a damp pad is pressed over it; the steam pressure pushes the metal into the mould.",
+     "f": 0
     },
     {
-     "t": "Invest and burn out",
-     "d": "Invest the wax and burn it out in the kiln on the investment maker's schedule."
+     "t": "Make the steam pad",
+     "d": "Make a handle with a shallow metal cup on the end, like a jar lid on a stick, packed with wet, folded newspaper or cloth. It must be wet but not dripping."
     },
     {
-     "t": "Melt in the cup",
-     "d": "With the flask hot, melt the metal directly in the pouring cup with the torch until it rolls freely."
+     "t": "Prepare the flask",
+     "d": "Invest and burn out the flask as usual, with a deep, wide sprue funnel. Have the flask at casting temperature on a heatproof surface."
     },
     {
-     "t": "Press the steam cap",
-     "d": "Pull the flame away and at once press the wet cap firmly over the cup. The steam forces the metal down into the mould."
+     "t": "Melt in the funnel",
+     "d": "Put the metal directly in the funnel of the flask and melt it there with a torch, adding a pinch of flux. Heat until it spins and is bright."
     },
     {
-     "t": "Hold and quench",
-     "d": "Hold for a few seconds, let the button lose its glow, then quench to break out the casting."
+     "t": "Press quickly",
+     "d": "In one move, take the torch away and press the steam pad firmly onto the flask top for a few seconds. The steam drives the metal down into the mould.",
+     "f": 0
+    },
+    {
+     "t": "Cool and quench",
+     "d": "Wait until the button darkens, then quench in water to break out the investment."
+    },
+    {
+     "t": "Limits",
+     "d": "Steam casting suits small, chunky pieces. For fine detail or larger trees, vacuum or centrifugal casting are more reliable."
+    },
+    {
+     "t": "Check results",
+     "d": "Look for misruns and porosity. Incomplete pieces usually mean the metal was too cool or the pad wasn't pressed straight away."
     }
    ],
    "specs": [
@@ -65,8 +79,8 @@
     "Add a little extra metal to the button so there is enough pressure head."
    ],
    "safety": [
-    "Wear a face shield, leather gloves and closed shoes; steam and metal can spray.",
-    "Work over a sand tray."
+    "Face shield, leather gloves and apron.",
+    "Keep the pad damp, not dripping; loose water on molten metal spits violently."
    ],
    "eras": [
     "modern"
@@ -85,6 +99,109 @@
    "checks": [
     "The ring filled completely.",
     "The surface is smooth."
+   ],
+   "figs": [
+    {
+     "cap": "Steam casting: melt the metal in the flask's funnel, then press a wet pad over it; the steam forces the metal into the mould.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        110,
+        70,
+        100,
+        90
+       ],
+       "f": "silver",
+       "o": 0.25,
+       "s": "line"
+      },
+      {
+       "p": "M140,70 l40,0 l-12,22 l-16,0 z",
+       "f": "ember"
+      },
+      {
+       "r": [
+        152,
+        92,
+        16,
+        30
+       ],
+       "f": "ember",
+       "o": 0.5
+      },
+      {
+       "r": [
+        120,
+        50,
+        80,
+        16
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        124,
+        42,
+        72,
+        8
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "l": [
+        200,
+        56,
+        290,
+        30
+       ],
+       "s": "wood",
+       "w": 5
+      },
+      {
+       "t": "wet pad",
+       "x": 160,
+       "y": 36,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        98,
+        160,
+        120
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "p": "M160,120 l-4,-7 l8,0 z",
+       "f": "blue",
+       "s": "blue",
+       "w": 1
+      },
+      {
+       "t": "steam pushes",
+       "x": 260,
+       "y": 110,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "metal in",
+       "x": 260,
+       "y": 124,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -117,7 +234,8 @@
     },
     {
      "t": "Cut the sides away",
-     "d": "Saw out the marked sections down to the seat level and file the cut edges smooth and square."
+     "d": "Saw out the marked sections down to the seat level and file the cut edges smooth and square.",
+     "f": 0
     },
     {
      "t": "Cut the seat",
@@ -177,6 +295,55 @@
    "checks": [
     "The stone is held tightly by both sides.",
     "The open sides are smooth and even."
+   ],
+   "figs": [
+    {
+     "cap": "A half-bezel: a full bezel with two sides cut away, leaving walls on opposite sides that hold the stone while its sides show.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M70,90 Q160,40 250,90 Q160,140 70,90 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M60,70 Q50,90 60,110",
+       "s": "gold",
+       "w": 8
+      },
+      {
+       "p": "M260,70 Q270,90 260,110",
+       "s": "gold",
+       "w": 8
+      },
+      {
+       "t": "wall",
+       "x": 40,
+       "y": 90,
+       "c": "gold",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "wall",
+       "x": 280,
+       "y": 90,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "sides open",
+       "x": 160,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -199,7 +366,8 @@
    "steps": [
     {
      "t": "Know why it's historical",
-     "d": "Fire gilding was the main way to gild silver and bronze for over two thousand years, until electroplating replaced it in the 19th century. It uses mercury, which is highly toxic, so it isn't practised in normal workshops today. Learn it to recognise and understand antique pieces."
+     "d": "Fire gilding was the main way to gild silver and bronze for over two thousand years, until electroplating replaced it in the 19th century. It uses mercury, which is highly toxic, so it isn't practised in normal workshops today. Learn it to recognise and understand antique pieces.",
+     "f": 0
     },
     {
      "t": "How the amalgam was made",
@@ -264,6 +432,49 @@
    ],
    "checks": [
     "You can recognise fire-gilded pieces by their soft colour and wear pattern."
+   ],
+   "figs": [
+    {
+     "cap": "Fire gilding is historical only: the mercury vapour it gives off is highly toxic. Use electroplating or keum-boo instead today.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        40,
+        200,
+        100
+       ],
+       "s": "red",
+       "w": 3
+      },
+      {
+       "t": "☠ Hg vapour",
+       "x": 160,
+       "y": 80,
+       "c": "red",
+       "a": "m",
+       "z": 16
+      },
+      {
+       "t": "do not attempt",
+       "x": 160,
+       "y": 110,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "modern alternatives: plating, keum-boo",
+       "x": 160,
+       "y": 164,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -287,32 +498,38 @@
    ],
    "steps": [
     {
-     "t": "Choose and dry",
-     "d": "Pick a thin, fully dry object, such as a twig, seed pod, leaf or insect wing. Thick or wet material leaves ash and gas behind and causes porous castings."
+     "t": "What works",
+     "d": "Many natural objects can be cast directly: twigs, seed pods, insects, shells, flowers and leaves. The object burns out in the kiln like wax, leaving its shape in the investment.",
+     "f": 0
     },
     {
-     "t": "Seal it",
-     "d": "Brush on a thin coat of wax or lacquer to strengthen fragile parts and fill tiny holes."
+     "t": "Choose and dry",
+     "d": "Pick objects that burn out cleanly and are not too thin. Dry them thoroughly. Very fine parts like petals may need a thin coat of wax to give them enough thickness to cast."
+    },
+    {
+     "t": "Strengthen and seal",
+     "d": "Paint the object with a thin layer of wax or shellac to seal it and make the surface smoother. Don't fill fine detail."
     },
     {
      "t": "Sprue it",
-     "d": "Attach wax sprues to the thickest part, and add small wax vents at thin tips so air can escape."
+     "d": "Attach wax sprues to the thickest parts, with extra sprues and vents for branching shapes like twigs."
     },
     {
      "t": "Invest",
-     "d": "Invest carefully, vacuuming the investment and painting it into fine texture first so bubbles don't cling to the surface."
+     "d": "Invest under vacuum. Debubbliser helps investment flow into textures."
     },
     {
-     "t": "Long burnout",
-     "d": "Burn out with a longer hold at the top temperature than for wax, as the investment maker's schedule for organics advises, so all the carbon and ash burns away."
+     "t": "Burn out longer",
+     "d": "Organic material leaves ash. Use a longer burnout at the top temperature, with good air flow, so all the material burns away.",
+     "f": 0
     },
     {
-     "t": "Cast",
-     "d": "Cast as usual by centrifugal, vacuum or steam."
+     "t": "Clear the ash",
+     "d": "Some casters blow out ash with compressed air after burnout, while the flask is still hot, from the sprue end."
     },
     {
-     "t": "Clean out ash",
-     "d": "Devest, then clean out any ash left in fine details with a soft brush and water before pickling and finishing."
+     "t": "Cast and clean",
+     "d": "Cast as normal. Pickle and brush to reveal the texture; organic castings often need a lot of careful cleanup."
     }
    ],
    "specs": [
@@ -359,6 +576,64 @@
    "checks": [
     "Fine natural detail is visible in the metal.",
     "The piece filled completely."
+   ],
+   "figs": [
+    {
+     "cap": "Casting natural objects: seal and sprue the object, invest it, then burn out longer so all the organic material and ash leave the mould.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        90,
+        30,
+        140,
+        130
+       ],
+       "f": "silver",
+       "o": 0.25,
+       "s": "line"
+      },
+      {
+       "p": "M160,40 L160,90 M160,70 L130,110 M160,80 L190,120 M130,110 L120,140 M130,110 L145,145",
+       "s": "wood",
+       "w": 4
+      },
+      {
+       "r": [
+        155,
+        30,
+        10,
+        14
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "twig, sealed + sprued",
+       "x": 160,
+       "y": 176,
+       "c": "wood",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "long burnout",
+       "x": 280,
+       "y": 80,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "ash out",
+       "x": 280,
+       "y": 96,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -382,28 +657,37 @@
    ],
    "steps": [
     {
-     "t": "Identify the stones",
-     "d": "Check what stones are in the piece and whether any are treated, filled or porous."
+     "t": "Know what's in the piece",
+     "d": "Before cleaning, identify the metal and every stone. Hard stones in good settings can take an ultrasonic; soft, porous, treated or fragile stones cannot.",
+     "f": 0
     },
     {
-     "t": "Start gently",
-     "d": "Soak in warm, soapy water and brush behind the stones with a soft brush."
+     "t": "Warm soapy water",
+     "d": "For most jewellery, a soft brush, warm water and a little washing-up liquid is the safest clean. Brush under stones and around claws, rinse and dry with a lint-free cloth."
     },
     {
-     "t": "Ultrasonic for hard stones only",
-     "d": "Diamonds, rubies and sapphires in sound settings can go in the ultrasonic. Never emeralds, opals, pearls, turquoise, amber, coral or fracture-filled stones."
+     "t": "Ultrasonic",
+     "d": "Use an ultrasonic cleaner only for diamonds, sapphires, rubies and solid metal. Never for emerald, opal, pearl, turquoise, coral, amber, tanzanite or fracture-filled stones."
     },
     {
      "t": "Steam",
-     "d": "Steam blasts away loosened dirt on hard stones; keep it off heat-sensitive stones and pearls."
+     "d": "A steamer blasts out loosened dirt. Avoid it on stones that crack with heat or are oiled, like emerald."
     },
     {
-     "t": "Check the settings",
-     "d": "While it's clean, check every claw and bezel under a loupe and tighten anything loose."
+     "t": "Silver tarnish",
+     "d": "Polish silver with a silver cloth. For heavy tarnish, use a silver dip briefly and rinse well, but not on oxidised (blackened) designs you want to keep."
     },
     {
-     "t": "Dry and polish",
-     "d": "Dry with a soft cloth and finish with a polishing cloth."
+     "t": "Pearls and organics",
+     "d": "Wipe pearls with a damp soft cloth after wearing. No soaking, chemicals or ultrasonic. Restring pearls every few years."
+    },
+    {
+     "t": "Check while cleaning",
+     "d": "Look at every claw and setting under a loupe. Cleaning is the best time to spot worn claws, loose stones and thin shanks."
+    },
+    {
+     "t": "Store properly",
+     "d": "Store pieces apart so harder stones don't scratch softer ones. Silver keeps longer in anti-tarnish bags."
     }
    ],
    "specs": [
@@ -449,6 +733,231 @@
     "No soap film or polish residue is left in claws or settings.",
     "Stones are bright underneath, where dirt collects.",
     "Soft stones and pearls show no dulling or damage."
+   ],
+   "figs": [
+    {
+     "cap": "Which cleaning method is safe depends on the stone. When unsure, warm soapy water and a soft brush.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "ultrasonic",
+       "x": 150,
+       "y": 24,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "steam",
+       "x": 210,
+       "y": 24,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "soap & brush",
+       "x": 275,
+       "y": 24,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "diamond",
+       "x": 110,
+       "y": 50,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✓",
+       "x": 150,
+       "y": 50,
+       "c": "green",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 210,
+       "y": 50,
+       "c": "green",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 275,
+       "y": 50,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "sapphire / ruby",
+       "x": 110,
+       "y": 72,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✓",
+       "x": 150,
+       "y": 72,
+       "c": "green",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 210,
+       "y": 72,
+       "c": "green",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 275,
+       "y": 72,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "emerald",
+       "x": 110,
+       "y": 94,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✗",
+       "x": 150,
+       "y": 94,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✗",
+       "x": 210,
+       "y": 94,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 275,
+       "y": 94,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "opal",
+       "x": 110,
+       "y": 116,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✗",
+       "x": 150,
+       "y": 116,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✗",
+       "x": 210,
+       "y": 116,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 275,
+       "y": 116,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "pearl",
+       "x": 110,
+       "y": 138,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✗",
+       "x": 150,
+       "y": 138,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✗",
+       "x": 210,
+       "y": 138,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "damp cloth",
+       "x": 275,
+       "y": 138,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "turquoise",
+       "x": 110,
+       "y": 160,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✗",
+       "x": 150,
+       "y": 160,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✗",
+       "x": 210,
+       "y": 160,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 275,
+       "y": 160,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    }
    ]
   }
  ]

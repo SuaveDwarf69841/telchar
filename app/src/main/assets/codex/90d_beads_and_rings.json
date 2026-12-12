@@ -22,28 +22,38 @@
    ],
    "steps": [
     {
-     "t": "Make the frame flat",
-     "d": "Make the frame as a flat ladder: two long rails joined at intervals, at the ring's length."
+     "t": "Plan the panels",
+     "d": "Sketch the ring as flat panels laid out end to end: an outer frame of heavier wire filled with lighter, twisted filigree wire. Measure the finger size and add the metal thickness to find the strip length.",
+     "f": 0
     },
     {
-     "t": "Fill the cells",
-     "d": "Bend scrolls and coils to fit each cell tightly, so they hold by tension."
+     "t": "Make the wires",
+     "d": "Draw round wire for the frames, about 0.8 to 1.0 mm. For the filling, twist two fine wires of about 0.3 mm tightly together, anneal, and roll or hammer them flat so the twist shows as a bead pattern."
     },
     {
-     "t": "Solder flat",
-     "d": "Flux, dust with fine solder and solder the whole strip flat on a soldering block."
+     "t": "Build the frame",
+     "d": "Bend the frame wire into the outline of the band or panels, solder the joins with hard solder and flatten it on a steel block."
     },
     {
-     "t": "Form the band",
-     "d": "Anneal and bend the strip round a mandrel with a mallet, working gently."
+     "t": "Coil the fill",
+     "d": "Bend the flat twisted wire into scrolls, S-shapes and teardrops with fine round-nose pliers and tweezers. Each piece should fit snugly into its cell, pressing against the frame and its neighbours."
     },
     {
-     "t": "Close the band",
-     "d": "Solder the band closed with the joint on a frame bar, using easy solder."
+     "t": "Pack tightly",
+     "d": "Press the fillings into the frame so every piece touches something on both sides. Filigree only holds together where wires touch; gaps become weak points."
     },
     {
-     "t": "Finish",
-     "d": "Round on the mandrel, pickle and brighten with a brass brush."
+     "t": "Solder with powder",
+     "d": "Sprinkle filigree solder powder over the flat assembly after fluxing, and heat evenly from underneath on a mesh so the whole panel reaches flow at once.",
+     "f": 0
+    },
+    {
+     "t": "Form the ring",
+     "d": "Anneal and carefully bend the panel around a ring mandrel with a rawhide mallet, keeping it flat across the width. Solder the shank closed with a lower-temperature solder."
+    },
+    {
+     "t": "Clean and finish",
+     "d": "Pickle, then brush with soapy water and a brass brush. Tumble or burnish; a polishing mop catches and tears filigree."
     }
    ],
    "specs": [
@@ -90,6 +100,99 @@
    "checks": [
     "The ring is round and the filling is secure.",
     "It is the right size."
+   ],
+   "figs": [
+    {
+     "cap": "A filigree band starts flat: a heavy frame filled with flattened, twisted wire scrolls that touch everywhere, soldered, then bent round.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        50,
+        280,
+        70
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        90,
+        50,
+        90,
+        120
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        160,
+        50,
+        160,
+        120
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        230,
+        50,
+        230,
+        120
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M22,54 C62,54 62,84 44,84 C30,84 30,68 42,68 C50,68 50,78 43,78 M68,116 C28,116 28,86 46,86 C60,86 60,102 48,102 C40,102 40,92 47,92",
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "p": "M92,54 C132,54 132,84 114,84 C100,84 100,68 112,68 C120,68 120,78 113,78 M138,116 C98,116 98,86 116,86 C130,86 130,102 118,102 C110,102 110,92 117,92",
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "p": "M162,54 C202,54 202,84 184,84 C170,84 170,68 182,68 C190,68 190,78 183,78 M208,116 C168,116 168,86 186,86 C200,86 200,102 188,102 C180,102 180,92 187,92",
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "p": "M232,54 C272,54 272,84 254,84 C240,84 240,68 252,68 C260,68 260,78 253,78 M278,116 C238,116 238,86 256,86 C270,86 270,102 258,102 C250,102 250,92 257,92",
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "t": "frame wire",
+       "x": 160,
+       "y": 40,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "twisted, flattened fill",
+       "x": 160,
+       "y": 138,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "bend round when soldered",
+       "x": 160,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -123,7 +226,8 @@
     },
     {
      "t": "Sift the base coat",
-     "d": "Turn the piece over. Mist with holding agent, then hold the sifter about 10 cm above and tap it gently while moving across the piece, so the powder falls evenly. Aim for a coat about as thick as a postcard, just hiding the metal."
+     "d": "Turn the piece over. Mist with holding agent, then hold the sifter about 10 cm above and tap it gently while moving across the piece, so the powder falls evenly. Aim for a coat about as thick as a postcard, just hiding the metal.",
+     "f": 0
     },
     {
      "t": "Fire the base",
@@ -189,6 +293,376 @@
     "The enamel is glossy and smooth with no bare spots or pits.",
     "The edge of a stencilled shape is clean.",
     "The piece is flat, with no cracks, thanks to the counter enamel."
+   ],
+   "figs": [
+    {
+     "cap": "Sifting enamel: tap a fine sieve held 5 to 10 cm above the piece for an even coat, working from the edges in.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M120,30 L200,30 L190,60 L130,60 Z",
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "l": [
+        130,
+        60,
+        190,
+        60
+       ],
+       "s": "steel",
+       "w": 1,
+       "d": true
+      },
+      {
+       "c": [
+        130,
+        70,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        147,
+        81,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        164,
+        92,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        181,
+        103,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        138,
+        114,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        155,
+        75,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        172,
+        86,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        189,
+        97,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        146,
+        108,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        163,
+        119,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        180,
+        80,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        137,
+        91,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        154,
+        102,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        171,
+        113,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        188,
+        74,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        145,
+        85,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        162,
+        96,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        179,
+        107,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        136,
+        118,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        153,
+        79,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        170,
+        90,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        187,
+        101,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        144,
+        112,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        161,
+        73,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        178,
+        84,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        135,
+        95,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        152,
+        106,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        169,
+        117,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        186,
+        78,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        143,
+        89,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        160,
+        100,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        177,
+        111,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        134,
+        72,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        151,
+        83,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        168,
+        94,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        185,
+        105,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        142,
+        116,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        159,
+        77,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        176,
+        88,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        133,
+        99,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "p": "M90,130 Q160,116 230,130 L230,136 Q160,122 90,136 Z",
+       "f": "rose"
+      },
+      {
+       "p": "M90,128 Q160,114 230,128",
+       "s": "blue",
+       "w": 3
+      },
+      {
+       "t": "5–10 cm",
+       "x": 250,
+       "y": 90,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "even coat",
+       "x": 160,
+       "y": 160,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -229,7 +703,8 @@
     },
     {
      "t": "Solder",
-     "d": "Flux the edges, put small pallions of matching solder on the seam, and set the halves together on the block. Heat the whole bead evenly until the solder runs round the seam."
+     "d": "Flux the edges, put small pallions of matching solder on the seam, and set the halves together on the block. Heat the whole bead evenly until the solder runs round the seam.",
+     "f": 0
     },
     {
      "t": "Clean inside",
@@ -286,6 +761,79 @@
    "checks": [
     "Beads are round with an invisible seam.",
     "The vent hole is clean and the bead is undented."
+   ],
+   "figs": [
+    {
+     "cap": "A hollow bead: two domed discs, edges trued flat, holes drilled at the poles, soldered at the equator. The holes vent the air while soldering.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,90 C100,40 220,40 220,90 Z",
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "p": "M100,96 C100,146 220,146 220,96 Z",
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "l": [
+        94,
+        93,
+        226,
+        93
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "r": [
+        157,
+        54,
+        6,
+        8
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        157,
+        124,
+        6,
+        8
+       ],
+       "f": "void"
+      },
+      {
+       "t": "vent / string hole",
+       "x": 300,
+       "y": 40,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "l": [
+        164,
+        56,
+        240,
+        44
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "seam",
+       "x": 240,
+       "y": 96,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -306,28 +854,38 @@
    ],
    "steps": [
     {
-     "t": "Catch it",
-     "d": "Use a bench tray or skin under the pin to catch filings and offcuts."
+     "t": "What lemel is",
+     "d": "Lemel is the filings, sawdust, sweepings and scrap from the bench. With precious metals, it adds up to real money over a year, so good shops collect everything."
     },
     {
-     "t": "Keep metals apart",
-     "d": "Empty the tray into a jar for that metal and karat before switching to another metal."
+     "t": "Separate by metal",
+     "d": "Keep a separate catch for silver, each gold colour and carat, and platinum. Mixed metals are worth less and cost more to refine.",
+     "f": 0
     },
     {
-     "t": "Clean scrap",
-     "d": "Keep clean solid offcuts separately; they can often be melted and reused directly."
+     "t": "Use a bench skin or tray",
+     "d": "Work over a bench skin or drawer that catches filings. Empty it into the right jar at the end of every day."
+    },
+    {
+     "t": "Keep clean scrap apart",
+     "d": "Clean offcuts of sheet and wire can be re-melted at the bench. Keep them apart from lemel, which has steel, emery and solder mixed in."
     },
     {
      "t": "Remove steel",
-     "d": "Pass a magnet through filings to pull out broken saw blades and steel bits."
+     "d": "Pass a magnet through lemel, wrapped in a plastic bag, to remove steel from broken saw blades and burs."
     },
     {
-     "t": "Collect polishing dust",
-     "d": "Keep used polishing mops and dust from the polishing motor; they contain metal too."
+     "t": "Collect the rest",
+     "d": "Floor sweeps, polishing dust, used sandpaper, and the water from hand washing can all go to a refiner. Big workshops filter their sink water."
     },
     {
      "t": "Send to a refiner",
-     "d": "Send filings and sweeps to a refiner when there is enough to be worth it."
+     "d": "When you have enough, send each type to a refiner. They assay it and pay or credit you for the metal, minus a fee. Ask for the assay report.",
+     "f": 0
+    },
+    {
+     "t": "Don't melt dirty lemel",
+     "d": "Melting lemel at the bench traps steel, emery and solder in the metal and makes brittle, porous ingots. It's better refined."
     }
    ],
    "specs": [
@@ -374,6 +932,159 @@
    "checks": [
     "No metal is mixed between jars.",
     "Your floor and lap stay clear of filings at the end of a session."
+   ],
+   "figs": [
+    {
+     "cap": "Separate catches for each metal mean better returns. Magnet out the steel, then send lemel to a refiner for assay.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        60,
+        50,
+        70
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        30,
+        100,
+        50,
+        30
+       ],
+       "f": "silver",
+       "o": 0.5
+      },
+      {
+       "t": "silver",
+       "x": 55,
+       "y": 150,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        60,
+        50,
+        70
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        100,
+        100,
+        50,
+        30
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "t": "9 ct",
+       "x": 125,
+       "y": 150,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        60,
+        50,
+        70
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        170,
+        100,
+        50,
+        30
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "t": "18 ct",
+       "x": 195,
+       "y": 150,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        240,
+        60,
+        50,
+        70
+       ],
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "r": [
+        240,
+        100,
+        50,
+        30
+       ],
+       "f": "metal",
+       "o": 0.5
+      },
+      {
+       "t": "platinum",
+       "x": 265,
+       "y": 150,
+       "c": "metal",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "one jar per metal",
+       "x": 160,
+       "y": 40,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        100,
+        166,
+        230,
+        166
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "p": "M230,166 l-7,-4 l0,8 z",
+       "f": "mith",
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "refiner",
+       "x": 238,
+       "y": 170,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -397,28 +1108,38 @@
    ],
    "steps": [
     {
-     "t": "Make the ring",
-     "d": "Form a ring of 1.5–2 mm round wire round a mandrel, saw the ends flush, and solder it closed with hard solder. File the joint smooth."
+     "t": "How it works",
+     "d": "A toggle is a ring on one end of the chain and a bar on the other. The bar passes through the ring and turns sideways, so it can't slip back out.",
+     "f": 0
     },
     {
-     "t": "Make the bar",
-     "d": "Cut a bar comfortably longer than the ring's inside diameter, at least a third longer, so it can't slip through when turned sideways. Round the ends."
+     "t": "Size the ring",
+     "d": "Make the ring from wire or sheet, with an inside diameter comfortable to thread, often 8 to 12 mm."
     },
     {
-     "t": "Add jump rings",
-     "d": "Solder a jump ring to the outside of the ring, and one to the middle of the bar, using medium solder so the first joints don't open."
+     "t": "Size the bar",
+     "d": "Make the bar longer than the ring's inside diameter by at least 4 to 6 mm, so it can't slip through when turned."
     },
     {
-     "t": "Allow length",
-     "d": "Add two or three extra jump rings or a short chain to the bar's end, so the bar can fold and pass through the ring easily."
+     "t": "Add the attachment",
+     "d": "Solder a small loop at the middle of the bar and on the edge of the ring."
     },
     {
-     "t": "Harden and finish",
-     "d": "Pickle, then tumble or burnish to harden the parts, and polish."
+     "t": "Allow room to turn",
+     "d": "The chain next to the bar needs a few small links or a short extension so the bar can be tipped and pushed through the ring.",
+     "f": 0
     },
     {
-     "t": "Test it",
-     "d": "Fit the clasp to the piece, put it on, and move about. The bar should stay put when worn but pass through easily when you mean it to."
+     "t": "Solder and finish",
+     "d": "Solder all joins with hard or medium solder, then pickle and polish."
+    },
+    {
+     "t": "Harden",
+     "d": "Tumble or hammer the ring and bar so they keep their shape."
+    },
+    {
+     "t": "Test",
+     "d": "Fasten and unfasten it several times and pull on it; the bar mustn't slip out of the ring."
     }
    ],
    "specs": [
@@ -467,6 +1188,103 @@
     "The bar doesn't slip out of the ring when the bracelet is worn.",
     "The bar passes through easily when you mean it to.",
     "No sharp edges."
+   ],
+   "figs": [
+    {
+     "cap": "A toggle clasp: the bar must be longer than the ring's inside diameter, with small links next to it so it can tip through.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        90,
+        90,
+        30
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "l": [
+        60,
+        140,
+        120,
+        140
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "ID 8–12 mm",
+       "x": 90,
+       "y": 160,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        180,
+        86,
+        100,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        230,
+        104,
+        5
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        230,
+        116,
+        4
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "c": [
+        230,
+        126,
+        4
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "c": [
+        230,
+        136,
+        4
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "t": "bar ≥ ID + 4–6 mm",
+       "x": 230,
+       "y": 70,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "small links",
+       "x": 270,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

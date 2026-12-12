@@ -31,7 +31,8 @@
     },
     {
      "t": "Roll the tool",
-     "d": "Press the grooved edge onto the wire at a right angle and roll it back and forth with firm, steady pressure, so the wire rolls under it. The grooves press a row of beads into the wire."
+     "d": "Press the grooved edge onto the wire at a right angle and roll it back and forth with firm, steady pressure, so the wire rolls under it. The grooves press a row of beads into the wire.",
+     "f": 0
     },
     {
      "t": "Move along",
@@ -90,6 +91,146 @@
     "Beads are the same size and evenly spaced along the length.",
     "The wire hasn't twisted or flattened.",
     "Soldered beaded wire keeps its texture, with no solder flooded between beads."
+   ],
+   "figs": [
+    {
+     "cap": "Beaded wire: a beading file or wheel with a cupped edge is rolled along the wire to form a row of tiny beads.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        40,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        52,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        64,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        76,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        88,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        100,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        112,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        124,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        136,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        148,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        160,
+        110,
+        290,
+        110
+       ],
+       "s": "silver",
+       "w": 11
+      },
+      {
+       "r": [
+        150,
+        60,
+        24,
+        40
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        186,
+        80,
+        230,
+        80
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M230,80 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "roll along",
+       "x": 210,
+       "y": 70,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "beads",
+       "x": 90,
+       "y": 140,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -112,28 +253,38 @@
    ],
    "steps": [
     {
-     "t": "Make two panels",
-     "d": "Make two matching round filigree panels, each with a frame of heavier wire packed tightly with scrolls."
+     "t": "How they're made",
+     "d": "A hollow filigree bead is made as two domed filigree halves soldered together at the equator, often with a small tube or ring at each pole for stringing.",
+     "f": 0
     },
     {
-     "t": "Solder flat",
-     "d": "Flux each panel, dust it with powdered solder and solder it while it's flat, heating from underneath so the solder is drawn into every contact point."
+     "t": "Make two flat panels",
+     "d": "Make two identical round filigree panels: a heavy outer ring frame filled with tightly packed twisted wire scrolls. Solder each flat with powder solder."
     },
     {
-     "t": "Anneal and dome",
-     "d": "Anneal the panels and dome them gently in a wooden or horn dapping block. Steel punches and blocks crush fine filigree."
+     "t": "Anneal",
+     "d": "Anneal both panels evenly with a soft flame and quench."
     },
     {
-     "t": "Level the rims",
-     "d": "Rub the rims flat on sandpaper on glass so the two halves meet all round."
+     "t": "Dome them",
+     "d": "Dome each panel in a wooden or brass dapping block with a wooden or horn punch, gradually, annealing between steps, until each is a half-sphere."
+    },
+    {
+     "t": "True the edges",
+     "d": "Rub the edge of each dome on sandpaper on a flat surface so the two halves meet all round with no gaps."
+    },
+    {
+     "t": "Add the poles",
+     "d": "Drill a hole at the top of each dome and solder in a short tube or a ring of heavier wire, which strengthens the hole for stringing."
     },
     {
      "t": "Join the halves",
-     "d": "Solder the halves together with easy solder, adding a ring of twisted wire round the seam to hide and strengthen it if you like."
+     "d": "Bind the halves together with fine binding wire, flux the seam and solder with a lower-melting solder, heating evenly round the bead. A twisted wire round the equator can hide the seam.",
+     "f": 0
     },
     {
-     "t": "Add stringing holes",
-     "d": "Solder a short tube or a small ring at each pole for stringing, with easy solder and a small flame."
+     "t": "Finish",
+     "d": "Pickle, brush with a brass brush and soapy water, and tumble gently."
     }
    ],
    "specs": [
@@ -182,6 +333,117 @@
    "checks": [
     "The two halves match and close evenly.",
     "All joints are soldered."
+   ],
+   "figs": [
+    {
+     "cap": "A filigree bead: two flat filigree panels are domed, trued, given tubes at the poles, then soldered together at the equator.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        70,
+        70,
+        40
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M50,70 c0,-10 10,-10 10,0 c0,10 -10,10 -10,0",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "p": "M64,70 c0,-10 10,-10 10,0 c0,10 -10,10 -10,0",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "p": "M78,70 c0,-10 10,-10 10,0 c0,10 -10,10 -10,0",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "t": "flat panels",
+       "x": 70,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        120,
+        70,
+        160,
+        70
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M160,70 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "p": "M190,100 C190,40 290,40 290,100",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M190,100 C190,160 290,160 290,100",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        184,
+        100,
+        296,
+        100
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "r": [
+        236,
+        38,
+        8,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        236,
+        152,
+        8,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "seam + twisted wire",
+       "x": 240,
+       "y": 176,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "tube",
+       "x": 256,
+       "y": 40,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -204,28 +466,38 @@
    ],
    "steps": [
     {
+     "t": "What it is",
+     "d": "Damascene inlays fine gold or silver wire into a steel or iron surface by hammering it into a cross-hatched or undercut surface. It's associated with Toledo, Damascus and Japanese metalwork.",
+     "f": 0
+    },
+    {
      "t": "Prepare the steel",
-     "d": "Use mild steel or iron, filed and sanded clean. Hold it firmly in an engraving block or vice."
+     "d": "Clean and degrease the steel. For the 'overlay' method, cut a very fine cross-hatch over the design area with a knife or chisel, in three or four directions, so the surface is rough with tiny teeth."
     },
     {
-     "t": "Hatch the steel",
-     "d": "With a hatching knife or chisel, cut fine, close parallel lines across the design area, then a second set at an angle to the first. The surface becomes rough like a fine file, which gives the gold something to grip."
+     "t": "Or undercut grooves",
+     "d": "For true inlay, cut grooves along the design with a chisel, then undercut the groove walls so they're wider at the bottom."
     },
     {
-     "t": "Lay the wire or foil",
-     "d": "Lay fine fine-gold or fine-silver wire, or foil, along the design. Pure metals are soft enough to be pressed into the hatching."
+     "t": "Prepare the wire",
+     "d": "Use fine wire of 24 ct gold or fine silver, annealed and very soft, about 0.2 to 0.5 mm."
     },
     {
-     "t": "Hammer it in",
-     "d": "Tap the precious metal with a small flat punch or hammer, working along the line, so it is driven into the hatching and grips."
+     "t": "Hammer in",
+     "d": "Lay the wire along the design and tap it into the cross-hatch or groove with a small flat punch and light hammer. The soft metal grips the teeth or flows into the undercut.",
+     "f": 0
     },
     {
      "t": "Burnish",
-     "d": "Burnish the inlay to smooth it and lock it into the surface."
+     "d": "Burnish the gold flat and smooth with a steel or agate burnisher."
     },
     {
-     "t": "Darken the steel",
-     "d": "Blue or blacken the steel by gentle heat or chemical oxidation, so the gold stands out against a dark ground, then oil or wax it to prevent rust."
+     "t": "Blacken the steel",
+     "d": "Traditionally the steel is blued, blackened with heat and oil, or rusted and then oiled to give a dark background."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish the gold lightly and oil or wax the steel to protect it from rust."
     }
    ],
    "specs": [
@@ -274,6 +546,317 @@
    "checks": [
     "Wire is fully held in the groove and doesn't lift.",
     "Lines are crisp after finishing."
+   ],
+   "figs": [
+    {
+     "cap": "Damascene: the steel is cross-hatched or grooved with undercut walls, and soft gold wire is hammered in so it locks in place.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        80,
+        280,
+        60
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        30,
+        80,
+        38,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        38,
+        80,
+        46,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        46,
+        80,
+        54,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        54,
+        80,
+        62,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        62,
+        80,
+        70,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        70,
+        80,
+        78,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        78,
+        80,
+        86,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        86,
+        80,
+        94,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        94,
+        80,
+        102,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        102,
+        80,
+        110,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        110,
+        80,
+        118,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        118,
+        80,
+        126,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        38,
+        80,
+        30,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        46,
+        80,
+        38,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        54,
+        80,
+        46,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        62,
+        80,
+        54,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        70,
+        80,
+        62,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        78,
+        80,
+        70,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        86,
+        80,
+        78,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        94,
+        80,
+        86,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        102,
+        80,
+        94,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        110,
+        80,
+        102,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        118,
+        80,
+        110,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        126,
+        80,
+        118,
+        92
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "t": "cross-hatch",
+       "x": 80,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M190,80 L230,80 L236,100 L184,100 Z",
+       "f": "gold"
+      },
+      {
+       "t": "undercut groove",
+       "x": 210,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        196,
+        30,
+        28,
+        30
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        210,
+        60,
+        210,
+        76
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M210,76 l-4,-7 l8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "punch",
+       "x": 240,
+       "y": 46,
+       "c": "steel",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -296,28 +879,38 @@
    ],
    "steps": [
     {
-     "t": "Fire a base",
-     "d": "Prepare and counter-enamel the piece, then fire a base layer of clear flux or transparent enamel on the front."
+     "t": "What they are",
+     "d": "Paillons are small cut pieces of thin gold or silver foil fused into enamel. They shine through translucent enamel like tiny mirrors, adding sparkle and depth.",
+     "f": 0
     },
     {
-     "t": "Cut the foil",
-     "d": "Cut or punch gold or silver foil shapes between sheets of tracing paper. The paper stops the foil crumpling or sticking to the scissors."
+     "t": "Choose the foil",
+     "d": "Use very thin fine silver or 24 ct gold foil, sold for enamelling. Fine metal won't oxidise when fired."
     },
     {
-     "t": "Pierce larger pieces",
-     "d": "Prick tiny holes all over larger foil pieces with a needle. Air trapped under the foil would make bubbles when fired."
+     "t": "Cut the shapes",
+     "d": "Sandwich the foil between tracing paper and cut it with sharp scissors or a punch. Cut small, simple shapes; tiny dots and stars work well."
     },
     {
-     "t": "Place the foil",
-     "d": "Put a touch of holding agent on the base with a fine brush, pick up the foil with a damp brush and lay it in place. Press it flat with a dry brush."
+     "t": "Pierce the foil",
+     "d": "Prick the foil with a fine pin all over, so trapped air and gas can escape when firing, or it will lift and bubble."
     },
     {
-     "t": "Fire",
-     "d": "Dry, then fire until the foil sinks into the base and the base is glossy again."
+     "t": "Place on the base enamel",
+     "d": "Fire a base coat of enamel first. Wet the surface with a little binder and lay the paillons in place with a damp brush.",
+     "f": 0
     },
     {
-     "t": "Cover",
-     "d": "Sift or wet-pack a thin layer of transparent enamel over the foil and fire. The foil sparkles through the transparent colour."
+     "t": "Fire them in",
+     "d": "Dry and fire until the paillons sink into the enamel surface and lie flat."
+    },
+    {
+     "t": "Cover with translucent",
+     "d": "Pack translucent enamel over the paillons and fire. The foil shines through the coloured enamel."
+    },
+    {
+     "t": "Finish",
+     "d": "Stone and glaze as usual, taking care not to grind through to the foil."
     }
    ],
    "specs": [
@@ -365,6 +958,89 @@
    "checks": [
     "Foil lies flat with no bubbles.",
     "The transparent enamel above it is clear."
+   ],
+   "figs": [
+    {
+     "cap": "Paillons: pierced foil shapes are fired onto a base coat, then covered with translucent enamel that they shine through.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        110,
+        260,
+        20
+       ],
+       "f": "rose",
+       "o": 0.7
+      },
+      {
+       "r": [
+        30,
+        90,
+        260,
+        20
+       ],
+       "f": "blue",
+       "o": 0.4
+      },
+      {
+       "r": [
+        30,
+        70,
+        260,
+        20
+       ],
+       "f": "blue",
+       "o": 0.6
+      },
+      {
+       "p": "M60,92 l6,-8 l6,8 l-6,6 z",
+       "f": "gold"
+      },
+      {
+       "p": "M110,92 l6,-8 l6,8 l-6,6 z",
+       "f": "gold"
+      },
+      {
+       "p": "M160,92 l6,-8 l6,8 l-6,6 z",
+       "f": "gold"
+      },
+      {
+       "p": "M210,92 l6,-8 l6,8 l-6,6 z",
+       "f": "gold"
+      },
+      {
+       "p": "M260,92 l6,-8 l6,8 l-6,6 z",
+       "f": "gold"
+      },
+      {
+       "t": "gold foil shapes",
+       "x": 160,
+       "y": 170,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "translucent enamel over",
+       "x": 160,
+       "y": 60,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "base coat on metal",
+       "x": 160,
+       "y": 150,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -387,7 +1063,8 @@
    "steps": [
     {
      "t": "Know the metal",
-     "d": "Palladium is a white platinum-group metal, lighter than platinum (about 12 g/cm³ for 950 palladium against about 21 for platinum) and naturally white, so it needs no rhodium plating. It melts at about 1555 °C."
+     "d": "Palladium is a white platinum-group metal, lighter than platinum (about 12 g/cm³ for 950 palladium against about 21 for platinum) and naturally white, so it needs no rhodium plating. It melts at about 1555 °C.",
+     "f": 0
     },
     {
      "t": "Keep it separate",
@@ -457,6 +1134,127 @@
    ],
    "checks": [
     "The band is solid and the joint invisible."
+   ],
+   "figs": [
+    {
+     "cap": "Palladium is a white platinum-group metal, much lighter than platinum. It needs oxygen-fuel heat and absorbs gas if melted in air.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        130,
+        30,
+        57.2,
+        18
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "sterling",
+       "x": 124,
+       "y": 43,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "10.4 g/cm³",
+       "x": 193.2,
+       "y": 43,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        60,
+        66.0,
+        18
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "palladium 950",
+       "x": 124,
+       "y": 73,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "12.0 g/cm³",
+       "x": 202.0,
+       "y": 73,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        90,
+        85.25,
+        18
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "t": "18 ct yellow",
+       "x": 124,
+       "y": 103,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "15.5 g/cm³",
+       "x": 221.25,
+       "y": 103,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        120,
+        113.85,
+        18
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "t": "platinum 950",
+       "x": 124,
+       "y": 133,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "20.7 g/cm³",
+       "x": 249.85,
+       "y": 133,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "density",
+       "x": 160,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

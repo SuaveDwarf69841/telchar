@@ -109,6 +109,88 @@
     "Rivet heads are domed evenly on both sides and the parts don't move.",
     "The metal around the rivet isn't dented or bent.",
     "Moving parts turn freely without wobbling."
+   ],
+   "figs": [
+    {
+     "cap": "A rivet: the wire should stick out about half its diameter on each side, then be spread with light taps into a head.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        70,
+        200,
+        16
+       ],
+       "f": "metal",
+       "o": 0.7
+      },
+      {
+       "r": [
+        60,
+        90,
+        200,
+        16
+       ],
+       "f": "metal",
+       "o": 0.5
+      },
+      {
+       "r": [
+        154,
+        58,
+        12,
+        60
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "½ × wire ⌀ each side",
+       "x": 230,
+       "y": 52,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        166,
+        64,
+        200,
+        56
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "p": "M146,58 q14,-12 28,0",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M146,118 q14,12 28,0",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "spread into a head",
+       "x": 100,
+       "y": 140,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "snug-fitting hole",
+       "x": 62,
+       "y": 126,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -134,31 +216,37 @@
    "steps": [
     {
      "t": "Measure",
-     "d": "Check the current size on a mandrel and confirm the target size with sizing rings on the wearer."
+     "d": "Check the current size on a ring mandrel and confirm the new size with the customer's finger on sizers. Each UK or US size is roughly 0.8 mm of circumference.",
+     "f": 0
     },
     {
-     "t": "Work out the length",
-     "d": "Each US size is about 2.55 mm of shank (0.8128 mm of diameter times π). Use the ring blank calculator for the exact figure."
+     "t": "Check the stones",
+     "d": "Remove or protect stones. Avoid heating heat-sensitive stones; check for tension or eternity designs, which can't be sized normally."
     },
     {
-     "t": "Cut at the base",
-     "d": "Saw through the shank at the bottom, away from stones and the head."
+     "t": "Sizing down",
+     "d": "Saw out a piece at the bottom of the shank equal to the difference in circumference, file the ends square, close and solder."
     },
     {
-     "t": "Remove or add metal",
-     "d": "To go down, saw out the length and close the gap. To go up, open the gap and fit a piece of matching stock exactly."
+     "t": "Sizing up a little",
+     "d": "For up to about one size, stretch the ring on a ring stretcher or by hammering on a mandrel, if the band is plain and thick enough."
     },
     {
-     "t": "Close the joints tight",
-     "d": "Close every seam with no light showing, so the solder only has to bond, not fill."
+     "t": "Sizing up more",
+     "d": "Saw through the bottom, open the gap and solder in a piece of matching metal and profile, the length of the difference.",
+     "f": 0
     },
     {
-     "t": "Solder and round",
-     "d": "Protect stones, solder with hard solder, pickle, then round the ring on the mandrel with a rawhide mallet."
+     "t": "Solder",
+     "d": "Use solder matching the metal and karat, a grade lower than existing joins, and protect stones and earlier joints."
+    },
+    {
+     "t": "Round it",
+     "d": "Pickle, round on a mandrel, check the size, and adjust."
     },
     {
      "t": "Finish",
-     "d": "File and sand the seams flush inside and out, then polish so the join can't be found."
+     "d": "File, blend and polish the join so it's invisible. Check stones are still tight."
     }
    ],
    "specs": [
@@ -209,6 +297,77 @@
     "The new size is right on the mandrel, within a quarter size.",
     "The ring is round and the joint is invisible.",
     "The shank's thickness is even, with no thin spots."
+   ],
+   "figs": [
+    {
+     "cap": "Sizing: saw out a piece at the bottom to size down, or open the gap and solder in a matching piece to size up. Each size is about 0.8 mm of circumference.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        80,
+        90,
+        46
+       ],
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "r": [
+        72,
+        130,
+        16,
+        14
+       ],
+       "f": "red",
+       "o": 0.7
+      },
+      {
+       "t": "remove = smaller",
+       "x": 80,
+       "y": 168,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        240,
+        90,
+        46
+       ],
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "r": [
+        232,
+        130,
+        16,
+        14
+       ],
+       "f": "green",
+       "o": 0.8
+      },
+      {
+       "t": "add = bigger",
+       "x": 240,
+       "y": 168,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "≈ 0.8 mm per size",
+       "x": 160,
+       "y": 24,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -233,28 +392,38 @@
    ],
    "steps": [
     {
-     "t": "Cut the strip",
-     "d": "Cut a strip three times the finished tube's outside diameter plus a little, with one end tapered to a point for gripping."
+     "t": "Why make tube",
+     "d": "Hand-made tube is used for hinges, bezels, settings and beads. You can make any size you need from sheet."
     },
     {
-     "t": "Form a U",
-     "d": "Anneal, then form the strip into a U in a swage block, and close it round a steel rod with pliers."
+     "t": "Work out the width",
+     "d": "Cut a strip whose width is π × (outside diameter − thickness). For example, 4 mm outside diameter from 0.5 mm sheet needs a strip about 11 mm wide.",
+     "f": 0
     },
     {
-     "t": "Start the draw",
-     "d": "Feed the tapered point through a draw plate hole a little smaller than the tube, grip it with draw tongs and pull through, waxed."
+     "t": "Point one end",
+     "d": "Cut the strip long and taper one end to a point, so it can be fed through the draw plate."
     },
     {
-     "t": "Close the seam",
-     "d": "Draw through successively smaller holes until the edges meet tightly along the seam, annealing every three or four holes."
+     "t": "Start the curve",
+     "d": "Anneal, then lay the strip in a grooved swage block or on a groove in wood and tap a rod into it with a mallet to curl it into a U-shape along its length."
+    },
+    {
+     "t": "Draw it",
+     "d": "Lubricate and pull the strip through a draw plate, starting at a hole just larger than the U, with the edges up. Draw through smaller holes until the edges meet.",
+     "f": 0
+    },
+    {
+     "t": "Use a mandrel",
+     "d": "For an exact inside diameter, draw it over a steel wire mandrel, then pull the mandrel out."
     },
     {
      "t": "Solder the seam",
-     "d": "Solder the seam with hard solder along its full length, keeping the joint flat to the flame."
+     "d": "Solder the seam with hard solder along its length, and draw once more to even it out."
     },
     {
-     "t": "Draw to size",
-     "d": "Draw through more holes, over a greased steel mandrel to control the inside diameter if needed, until it reaches size."
+     "t": "Cut to length",
+     "d": "Cut pieces with a tube-cutting jig so the ends are square."
     }
    ],
    "specs": [
@@ -309,6 +478,124 @@
    "checks": [
     "The tube is round with an even wall.",
     "The seam is invisible and holds when the tube is drawn."
+   ],
+   "figs": [
+    {
+     "cap": "Tube from sheet: strip width = π × (OD − t). Curl it in a swage block, then draw it through smaller holes until the edges meet.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        40,
+        120,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M140,40 L160,50 L140,60 Z",
+       "f": "silver"
+      },
+      {
+       "t": "width = π × (OD − t)",
+       "x": 80,
+       "y": 30,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M30,120 Q50,150 70,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "U",
+       "x": 50,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        84,
+        130,
+        110,
+        130
+       ],
+       "s": "muted",
+       "w": 2
+      },
+      {
+       "p": "M110,130 l-7,-4 l0,8 z",
+       "f": "muted",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "r": [
+        150,
+        90,
+        20,
+        80
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        160,
+        100,
+        7
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        160,
+        118,
+        6
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        160,
+        136,
+        5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        160,
+        154,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "l": [
+        170,
+        130,
+        300,
+        130
+       ],
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "t": "draw",
+       "x": 240,
+       "y": 116,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -334,28 +621,38 @@
    ],
    "steps": [
     {
-     "t": "Plan the knuckles",
-     "d": "Use an odd number of knuckles, 3 or 5, with the outer two on the same part. Each knuckle is about 1.5–2 × the tube diameter long."
+     "t": "How a hinge works",
+     "d": "A knuckle hinge is a row of short tubes (knuckles) alternately attached to each part, with a pin through them all. An odd number, usually three or five, keeps it balanced.",
+     "f": 0
+    },
+    {
+     "t": "Make the tube",
+     "d": "Use or make a tube with a wall thick enough to be strong, about 0.4 to 0.6 mm, and a pin wire that fits the inside snugly."
     },
     {
      "t": "Cut the knuckles",
-     "d": "Cut the tube square in a joint tool and dress the ends flat so they meet with no gaps."
+     "d": "Cut knuckles of equal length in a tube-cutting jig so the ends are square. The total length should match the hinge edge."
     },
     {
-     "t": "File the seat",
-     "d": "File a groove along the edge of each part, with a round file, for the tube to lie in."
+     "t": "File a seat",
+     "d": "File a groove along the edge of each part for the knuckles to sit in, so they're held straight and have plenty of solder contact."
     },
     {
-     "t": "Assemble on the pin",
-     "d": "Thread all knuckles on a steel pin (it won't solder) and lay it in the seats. Paint anti-flux on the ends of each knuckle."
+     "t": "Line them up",
+     "d": "Thread all knuckles onto a steel wire or a pin coated with graphite or rouge, so solder won't stick to it, and lay them in the grooves.",
+     "f": 0
     },
     {
      "t": "Solder alternately",
-     "d": "Solder knuckles 1, 3 and 5 to one part and 2 and 4 to the other, using small pallions so solder can't run between knuckles."
+     "d": "Solder the outer knuckles to one part and the middle knuckle(s) to the other, with tiny pallions placed away from the gaps so solder doesn't flow between knuckles."
     },
     {
-     "t": "Pin it",
-     "d": "Remove the steel pin, fit a silver or gold pin, and rivet both ends lightly so it turns smoothly."
+     "t": "Fit the pin",
+     "d": "Remove the steel wire, push in the final pin of matching metal, and rivet or flare its ends so it can't fall out."
+    },
+    {
+     "t": "Check",
+     "d": "The hinge should open and close smoothly without wobble."
     }
    ],
    "specs": [
@@ -409,6 +706,114 @@
    "checks": [
     "The hinge moves smoothly without wobbling.",
     "Knuckles line up straight."
+   ],
+   "figs": [
+    {
+     "cap": "A knuckle hinge: an odd number of knuckles soldered alternately to each part, lined up on a pin.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        40,
+        240,
+        50
+       ],
+       "f": "silver",
+       "o": 0.5
+      },
+      {
+       "r": [
+        40,
+        110,
+        240,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        40,
+        90,
+        46,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        88,
+        90,
+        46,
+        20
+       ],
+       "f": "ember"
+      },
+      {
+       "r": [
+        136,
+        90,
+        46,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        184,
+        90,
+        46,
+        20
+       ],
+       "f": "ember"
+      },
+      {
+       "r": [
+        232,
+        90,
+        46,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        30,
+        100,
+        290,
+        100
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "part A",
+       "x": 160,
+       "y": 66,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "part B",
+       "x": 160,
+       "y": 140,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "5 knuckles, alternating",
+       "x": 160,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -432,28 +837,37 @@
    ],
    "steps": [
     {
-     "t": "Choose the wire",
-     "d": "Use 1.0–1.5 mm for clasps that take load and 0.8 mm (20 ga) for ear wires. Half-hard wire keeps its shape better than dead soft."
+     "t": "Know the clasps",
+     "d": "Common clasps are the lobster claw, bolt ring (spring ring), box clasp, toggle, hook-and-eye, and magnetic. Choose by the chain's weight, the wearer's dexterity and the style.",
+     "f": 0
     },
     {
-     "t": "Form the shape",
-     "d": "Bend hooks and loops round pliers jaws or dowels, keeping curves smooth and symmetrical."
+     "t": "Match the strength",
+     "d": "The clasp must be at least as strong as the chain. A tiny bolt ring on a heavy chain will fail first."
     },
     {
-     "t": "Work-harden",
-     "d": "Planish the curves lightly on a bench block. This stiffens the wire so it holds its shape without heat."
+     "t": "Use soldered jump rings",
+     "d": "Attach clasps with soldered jump rings so they can't open. Solder the jump ring closed through the chain end with easy solder."
     },
     {
-     "t": "Close and solder loops",
-     "d": "Solder closed any loop that carries load, such as the eye of a clasp and the jump ring it attaches to."
+     "t": "Protect springs",
+     "d": "Never heat a clasp that has a spring inside, such as a lobster or bolt ring. Attach it with a soldered jump ring that you solder before the clasp goes on, or keep heat well away."
     },
     {
-     "t": "Finish the ends",
-     "d": "Round every wire end with a cup bur or file so nothing scratches skin or snags fabric."
+     "t": "Make a hook clasp",
+     "d": "A simple S-hook or hook-and-eye can be made from 1.0 to 1.2 mm wire, bent with round-nose pliers, hammered flat at the curves to harden, and filed smooth."
     },
     {
-     "t": "Toggle bars",
-     "d": "Make the bar at least 4–5 mm longer than the ring's inside diameter so it can't slip back through."
+     "t": "Make a toggle",
+     "d": "Make a ring and a bar. The bar must be longer than the ring's inside diameter, and the chain next to the bar needs a few small links so the bar can pass through."
+    },
+    {
+     "t": "Box clasps",
+     "d": "Box clasps are a tongue that clicks into a box. They're more complex and usually made or bought for good necklaces and bracelets."
+    },
+    {
+     "t": "Test it",
+     "d": "Open and close the clasp many times, pull on it hard, and check it can't open by itself."
     }
    ],
    "specs": [
@@ -505,6 +919,92 @@
     "The clasp opens and closes easily with one hand but doesn't come undone when worn.",
     "Springy parts are work-hardened and keep their shape.",
     "No sharp ends or edges remain."
+   ],
+   "figs": [
+    {
+     "cap": "Common clasps: lobster claw, bolt ring, toggle and hook. Attach with soldered jump rings, and never heat spring clasps.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,50 C40,30 80,30 80,60 L80,90 C80,110 40,110 40,90 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "lobster",
+       "x": 60,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        130,
+        70,
+        20
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "bolt ring",
+       "x": 130,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        200,
+        70,
+        18
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        220,
+        66,
+        40,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "toggle",
+       "x": 220,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M280,40 C300,40 300,70 280,70 C260,70 260,100 280,100",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "hook",
+       "x": 285,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "springs: no heat",
+       "x": 160,
+       "y": 164,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -540,7 +1040,8 @@
     },
     {
      "t": "Hold the stamp upright",
-     "d": "Hold the stamp lightly between thumb and fingers, resting your hand on the block. Check from the side that it stands perfectly upright. A tilted stamp gives a mark that is deep on one side and faint on the other."
+     "d": "Hold the stamp lightly between thumb and fingers, resting your hand on the block. Check from the side that it stands perfectly upright. A tilted stamp gives a mark that is deep on one side and faint on the other.",
+     "f": 0
     },
     {
      "t": "Strike once, firmly",
@@ -608,6 +1109,71 @@
     "Letters are evenly deep, evenly spaced and on a straight line.",
     "There are no double strikes from a punch that bounced.",
     "The texture covers the surface evenly, with no flat patches."
+   ],
+   "figs": [
+    {
+     "cap": "Stamping: work on a steel block, hold the stamp upright, and strike once, firmly. A tilted stamp leaves half a letter.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        120,
+        280,
+        30
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        40,
+        112,
+        240,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        90,
+        40,
+        20,
+        70
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "upright ✓",
+       "x": 100,
+       "y": 30,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M200,40 L222,40 L232,110 L210,110 Z",
+       "f": "steel",
+       "o": 0.6
+      },
+      {
+       "t": "tilted ✗",
+       "x": 216,
+       "y": 30,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "steel block",
+       "x": 160,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -629,28 +1195,38 @@
    ],
    "steps": [
     {
-     "t": "Cut a slice",
-     "d": "Saw a slice from a ring tube a little wider than the finished ring."
+     "t": "Pick the wax",
+     "d": "Use a carving wax tube for rings: green is hard and holds detail, blue is medium, purple is softer and more flexible. Choose a tube with the right profile: flat-sided, half-round or round."
     },
     {
-     "t": "Ream to size",
-     "d": "Ream the hole with the wax sizer to about half a size under the target, to allow for cleanup and casting shrinkage."
+     "t": "Size the hole",
+     "d": "Slice off a section with a spiral saw blade, then open the hole with a ring-sizing reamer or a heated knife to about two sizes below the finished size. Wax shrinks a little in casting, and the inside will be cleaned up."
     },
     {
-     "t": "Rough the outside",
-     "d": "Mark the shape with a scribe and file away the bulk, checking thickness with calipers as you go."
+     "t": "Mark out",
+     "d": "Draw centre lines round the ring and the design on the top with a fine marker or scribe. Use dividers to scribe even widths.",
+     "f": 0
     },
     {
-     "t": "Carve the detail",
-     "d": "Refine with carving tools and small files. Add wax with a wax pen where you need more."
+     "t": "Rough out",
+     "d": "Remove large areas with a coarse wax file or a spiral saw blade. Keep turning the ring so both sides stay symmetrical."
+    },
+    {
+     "t": "Shape the shank",
+     "d": "Thin the shank toward the bottom, typically to about 1.5 to 2 mm, and shape the profile you want.",
+     "f": 0
+    },
+    {
+     "t": "Carve details",
+     "d": "Use small wax carvers, scalpels and dental tools for details. Hollow the underside of the head to save metal, leaving walls about 1 mm thick."
     },
     {
      "t": "Smooth",
-     "d": "Smooth with fine files, then nylon stocking or a little solvent on a cloth for a clean surface."
+     "d": "Smooth with fine files, then nylon stocking or a cloth with a little solvent. Any mark left in the wax appears in the metal."
     },
     {
      "t": "Weigh it",
-     "d": "Weigh the finished wax: multiply by the metal's density to know how much metal to melt, plus sprues."
+     "d": "Weigh the wax and multiply by the metal's factor (about 10.5 for sterling, about 15 to 16 for 18 ct) to estimate the metal weight before casting."
     }
    ],
    "specs": [
@@ -699,6 +1275,88 @@
     "The wax ring is round and the right size on the mandrel.",
     "The surface is smooth with no tool marks.",
     "Walls are an even thickness, checked with wax callipers."
+   ],
+   "figs": [
+    {
+     "cap": "Carving a wax ring: slice from the tube, open the hole two sizes under, mark centre lines, rough out, then thin the shank and hollow the head.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        90,
+        95,
+        60
+       ],
+       "f": "green",
+       "o": 0.7
+      },
+      {
+       "c": [
+        90,
+        95,
+        34
+       ],
+       "f": "void"
+      },
+      {
+       "l": [
+        90,
+        30,
+        90,
+        160
+       ],
+       "s": "ink",
+       "w": 1,
+       "d": true
+      },
+      {
+       "l": [
+        25,
+        95,
+        155,
+        95
+       ],
+       "s": "ink",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "centre lines",
+       "x": 90,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M230,40 C270,40 280,60 280,95 C280,140 260,160 230,160 C200,160 180,140 180,95 C180,60 190,40 230,40 Z",
+       "s": "green",
+       "w": 3
+      },
+      {
+       "p": "M200,50 L260,50 L254,80 L206,80 Z",
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "t": "head",
+       "x": 230,
+       "y": 68,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "shank ~1.5–2 mm",
+       "x": 230,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -722,24 +1380,38 @@
    ],
    "steps": [
     {
-     "t": "Lay out the strand",
-     "d": "Arrange the pearls on a bead board, grading them so the largest sit at the centre."
+     "t": "Why knot pearls",
+     "d": "A knot between each pearl stops them rubbing together and wearing their nacre, and if the strand breaks you lose only one pearl. It's the traditional way to string any good pearls."
     },
     {
-     "t": "Choose the thread",
-     "d": "Pick the thickest thread that passes twice through a pearl's hole. Pre-stretch silk so the strand won't sag later."
+     "t": "Choose silk",
+     "d": "Use silk or nylon thread sized to the pearls' drill holes, usually size 4 to 8 for 6 to 8 mm pearls. Use a carded thread with an attached needle, about four times the finished length."
     },
     {
-     "t": "Attach the clasp",
-     "d": "Thread on French wire and one side of the clasp, then pass back through the first pearls to secure it."
+     "t": "Stretch the thread",
+     "d": "Stretch the silk well by pulling it hard, or hang it with a weight. Unstretched silk lengthens with wear and leaves gaps."
     },
     {
-     "t": "Knot between each pearl",
-     "d": "Tie an overhand knot, put the awl in the loop and slide the knot tight against the pearl before pulling the awl out."
+     "t": "Start with the clasp",
+     "d": "Thread three pearls, slide them to the far end, then attach one side of the clasp with French wire (gimp) to protect the silk, and knot it securely.",
+     "f": 0
     },
     {
-     "t": "Finish",
-     "d": "Attach the other clasp end with French wire, knot back through the last pearls, cement the final knots and trim."
+     "t": "Knot between each",
+     "d": "After each pearl, tie an overhand knot loosely, put an awl or knotting tool in the loop, and slide it down tight against the pearl before pulling the knot closed.",
+     "f": 0
+    },
+    {
+     "t": "Keep it even",
+     "d": "Each knot should sit snug against the pearl, with no gap and no crowding. Consistent knots make the strand hang smoothly."
+    },
+    {
+     "t": "Finish the end",
+     "d": "After the last pearl, attach the other half of the clasp with French wire, pass the thread back through two or three pearls, knot between them and dab a tiny spot of glue before trimming."
+    },
+    {
+     "t": "Advise the customer",
+     "d": "Tell customers to put pearls on last, wipe them after wearing, and have them restrung every few years if worn often."
     }
    ],
    "specs": [
@@ -785,6 +1457,123 @@
     "Knots are tight against each pearl with no gaps.",
     "The strand hangs smoothly with no kinks.",
     "The ends are secure and the thread is protected by gimp."
+   ],
+   "figs": [
+    {
+     "cap": "Knotting pearls: tie a loose knot, guide it down against the pearl with an awl, then pull it tight. One knot between every pearl.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        40,
+        90,
+        20
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        100,
+        90,
+        20
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        160,
+        90,
+        20
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        220,
+        90,
+        20
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        280,
+        90,
+        20
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        70,
+        90,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        130,
+        90,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        190,
+        90,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        250,
+        90,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        20,
+        90,
+        300,
+        90
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "p": "M230,40 L248,82",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "t": "awl guides the knot",
+       "x": 240,
+       "y": 30,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "knot",
+       "x": 70,
+       "y": 130,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ],

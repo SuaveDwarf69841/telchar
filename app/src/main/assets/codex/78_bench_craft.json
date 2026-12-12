@@ -18,28 +18,38 @@
    ],
    "steps": [
     {
-     "t": "Open and close rings",
-     "d": "Close half the rings and open the rest. Open and close by twisting the ends sideways, never by pulling them apart."
+     "t": "What it is",
+     "d": "Byzantine is a classic chainmaille weave of jump rings in pairs, folded back on themselves to make a dense, round, flexible chain. It needs no soldering if the rings are closed tightly.",
+     "f": 0
     },
     {
-     "t": "Start the chain",
-     "d": "Put two closed rings on a scrap wire, then add two pairs of rings through them in a simple 2-2-2 chain."
+     "t": "Get the ring size right",
+     "d": "Byzantine needs a specific ring proportion: inside diameter about 3.5 times the wire thickness. For 1.0 mm wire, use rings of about 3.5 mm inside diameter."
     },
     {
-     "t": "Fold the pair back",
-     "d": "Flip the last pair of rings back on either side so they fall against the chain, then spread the pair beneath them."
+     "t": "Make the rings",
+     "d": "Wind wire on a mandrel, saw the rings apart, and close half of them. Open the other half sideways (twisting, not pulling apart)."
     },
     {
-     "t": "Lock the unit",
-     "d": "Thread a ring through the space between the spread rings, catching the folded pair, and close it. Add its partner beside it."
+     "t": "Start",
+     "d": "Hang two closed rings on a scrap wire. Add two open rings through them, closing each, then two more through those."
+    },
+    {
+     "t": "Fold back",
+     "d": "Fold the last pair of rings back, one to each side, so they lie against the pair before. Spread the middle pair apart to show a gap.",
+     "f": 0
+    },
+    {
+     "t": "Thread through the gap",
+     "d": "Put two new rings through the gap between the folded-back rings, catching both, and close them. That's one unit."
     },
     {
      "t": "Repeat",
-     "d": "Add two pairs, fold, spread and lock again. Each repeat forms one Byzantine unit."
+     "d": "Add two rings to the end pair, two more, fold back, thread through. Each unit repeats this pattern."
     },
     {
      "t": "Finish",
-     "d": "Attach a clasp to the end rings, checking every ring is closed tightly with no gap."
+     "d": "Close every ring so the ends meet with no gap, and attach a clasp with a soldered jump ring at each end."
     }
    ],
    "specs": [
@@ -89,6 +99,115 @@
     "Each unit of the pattern looks the same, and the chain doesn't twist when you hold it up.",
     "All rings are closed tightly with no gaps.",
     "The chain is flexible and lies flat."
+   ],
+   "figs": [
+    {
+     "cap": "Byzantine weave: pairs of rings, with the end pair folded back to either side and the next pair threaded through the gap between them.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        50,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        56,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M80,70 a10,20 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M80,110 a10,20 0 1 0 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        140,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        146,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M170,70 a10,20 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M170,110 a10,20 0 1 0 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        230,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        236,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M260,70 a10,20 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M260,110 a10,20 0 1 0 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "rings ID ≈ 3.5 × wire",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "folded back",
+       "x": 80,
+       "y": 30,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -111,24 +230,38 @@
    ],
    "steps": [
     {
-     "t": "Finish the form first",
-     "d": "File and sand out all deep marks first; a satin finish hides fine scratches but not dents or file marks."
+     "t": "Know the finishes",
+     "d": "Satin, brushed and matte finishes scatter light instead of reflecting it. They hide fingerprints and small scratches, and contrast well with polished areas.",
+     "f": 0
     },
     {
-     "t": "Choose the finish",
-     "d": "Abrasive pads give a fine satin, a brass brush with soapy water a soft glow, a steel brush or coarse pad a brushed line, bead-blasting an even matte."
+     "t": "Prepare first",
+     "d": "Remove deep scratches and fire scale before texturing. A satin finish shows deep defects as clearly as a polish does."
     },
     {
-     "t": "Work in one direction",
-     "d": "For a brushed finish, pass the pad or brush the same way every time, along the length of the piece."
+     "t": "Brushed lines",
+     "d": "For straight brushed lines, draw the piece in one direction along a sanding stick, Scotch-Brite pad or a fine wire brush. Keep every stroke parallel."
     },
     {
-     "t": "Mask polished areas",
-     "d": "If you want polished edges against satin faces, polish everything first, then tape over the parts to keep shiny."
+     "t": "Satin with wheels",
+     "d": "On a flex shaft or motor, use a radial bristle disc, a satin wheel or a brass brush at moderate speed. Move steadily so the texture is even."
     },
     {
-     "t": "Clean",
-     "d": "Wash in warm soapy water to remove abrasive and residue."
+     "t": "Matte with glass bead or sand",
+     "d": "Glass-bead blasting gives a soft, frosty matte. Sandblasting with aluminium oxide gives a coarser, grittier one. Mask areas you want to stay polished."
+    },
+    {
+     "t": "Steel wool",
+     "d": "Fine steel wool (0000) gives a soft, slightly lustrous satin, especially on silver."
+    },
+    {
+     "t": "Combine with polish",
+     "d": "Polish the areas you want bright first, then mask them with tape or nail varnish while you satin the rest, for crisp edges between finishes.",
+     "f": 0
+    },
+    {
+     "t": "Maintain",
+     "d": "Satin finishes polish up with wear on high points. Customers can refresh them with a fine Scotch-Brite pad, or bring them back for re-finishing."
     }
    ],
    "specs": [
@@ -178,6 +311,1587 @@
     "The lines all run in one direction and are evenly spaced.",
     "The boundary between polished and satin areas is crisp.",
     "There are no stray deep scratches."
+   ],
+   "figs": [
+    {
+     "cap": "From mirror polish to coarse matte: each finish scatters light more. Polished areas next to satin ones give strong contrast.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        40,
+        60,
+        90
+       ],
+       "f": "silver",
+       "o": 0.95
+      },
+      {
+       "t": "mirror",
+       "x": 50,
+       "y": 150,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        95,
+        40,
+        60,
+        90
+       ],
+       "f": "silver",
+       "o": 0.7999999999999999
+      },
+      {
+       "l": [
+        95,
+        44,
+        155,
+        44
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        48,
+        155,
+        48
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        52,
+        155,
+        52
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        56,
+        155,
+        56
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        60,
+        155,
+        60
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        64,
+        155,
+        64
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        68,
+        155,
+        68
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        72,
+        155,
+        72
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        76,
+        155,
+        76
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        80,
+        155,
+        80
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        84,
+        155,
+        84
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        88,
+        155,
+        88
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        92,
+        155,
+        92
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        96,
+        155,
+        96
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        100,
+        155,
+        100
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        104,
+        155,
+        104
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        108,
+        155,
+        108
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        112,
+        155,
+        112
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        116,
+        155,
+        116
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        120,
+        155,
+        120
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        124,
+        155,
+        124
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        128,
+        155,
+        128
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "t": "brushed",
+       "x": 125,
+       "y": 150,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        40,
+        60,
+        90
+       ],
+       "f": "silver",
+       "o": 0.6499999999999999
+      },
+      {
+       "c": [
+        174,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        187,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        200,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        213,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        226,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        183,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        196,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        209,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        222,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        179,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        192,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        205,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        218,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        175,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        188,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        201,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        214,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        227,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        184,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        197,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        210,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        223,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        180,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        193,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        206,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        219,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        176,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        189,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        202,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        215,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        228,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        185,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        198,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        211,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        224,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        181,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        194,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        207,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        220,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        177,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        190,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        203,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        216,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        229,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        186,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        199,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        212,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        225,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        182,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        195,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        208,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        221,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        178,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        191,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        204,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        217,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        174,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        187,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        200,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        213,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        226,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        183,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        196,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        209,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        222,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        179,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        192,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        205,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        218,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        175,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        188,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        201,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        214,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        227,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        184,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        197,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        210,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        223,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        180,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        193,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "t": "satin",
+       "x": 200,
+       "y": 150,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        245,
+        40,
+        60,
+        90
+       ],
+       "f": "silver",
+       "o": 0.5
+      },
+      {
+       "c": [
+        249,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        262,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        275,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        288,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        301,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        258,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        271,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        284,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        297,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        254,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        267,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        280,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        293,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        250,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        263,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        276,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        289,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        302,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        259,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        272,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        285,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        298,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        255,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        268,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        281,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        294,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        251,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        264,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        277,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        290,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        303,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        260,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        273,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        286,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        299,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        256,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        269,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        282,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        295,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        252,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        265,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        278,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        291,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        304,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        261,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        274,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        287,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        300,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        257,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        270,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        283,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        296,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        253,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        266,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        279,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        292,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        249,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        262,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        275,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        288,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        301,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        258,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        271,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        284,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        297,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        254,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        267,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        280,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        293,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        250,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        263,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        276,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        289,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        302,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        259,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        272,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        285,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        298,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        255,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        268,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "t": "bead-blast",
+       "x": 275,
+       "y": 150,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -201,28 +1915,38 @@
    ],
    "steps": [
     {
-     "t": "Shape the shank",
-     "d": "File a seat in the top of the shank that matches the curve and base of the head, so they touch all round."
+     "t": "Plan the order",
+     "d": "Make and size the shank first, then add the head. Do all sizing and soldering before setting the stone.",
+     "f": 0
     },
     {
      "t": "Fit the head",
-     "d": "Hold the head in the seat and check from the front and side that it is upright and centred. Adjust the seat until it is."
+     "d": "File a seat in the top of the shank, or a notch in the head's base, so the head sits upright and centred with full contact."
     },
     {
-     "t": "Hold it steady",
-     "d": "Clamp the head in a third hand, or bind it in place, so it can't move when the solder flows."
+     "t": "Check alignment",
+     "d": "Look from the front, side and top. The head must be centred on the shank, straight up and level."
     },
     {
-     "t": "Solder",
-     "d": "Flux, place hard solder at the joint, and heat the heavier shank first, letting heat travel into the lighter head."
+     "t": "Hold it",
+     "d": "Hold the shank in a third hand or on a soldering block with the head in place. Use a cross-lock tweezer or a binding wire to stop it moving."
     },
     {
-     "t": "Check and reinforce",
-     "d": "Pickle, check it is straight, and add a second, medium solder joint or a support wire if the head is tall."
+     "t": "Use the right solder",
+     "d": "If the shank's seam was soldered with hard solder, use medium or easy for the head. Protect the shank seam with heat paste."
+    },
+    {
+     "t": "Heat the heavier part",
+     "d": "Heat the shank, which is heavier, and let heat flow into the head. A thin head melts long before a heavy shank is hot.",
+     "f": 0
+    },
+    {
+     "t": "Check again",
+     "d": "After pickling, check the head is still straight. Adjust gently with pliers if needed before it hardens."
     },
     {
      "t": "Clean up",
-     "d": "File and finish the join so the head flows into the shank."
+     "d": "File away any extra solder and blend the joint into the shank so it looks like one piece."
     }
    ],
    "specs": [
@@ -271,6 +1995,106 @@
    "checks": [
     "The head is upright and centred on the band.",
     "The joint is strong and invisible."
+   ],
+   "figs": [
+    {
+     "cap": "Fitting a head: file a seat so it sits fully on the shank, hold it upright, and heat the heavier shank so heat flows into the head.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,60 C90,60 80,160 160,160 C240,160 230,60 160,60",
+       "s": "silver",
+       "w": 10
+      },
+      {
+       "p": "M140,36 L180,36 L172,60 L148,60 Z",
+       "f": "gold",
+       "s": "gold"
+      },
+      {
+       "l": [
+        146,
+        36,
+        146,
+        22
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        154,
+        36,
+        154,
+        22
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        162,
+        36,
+        162,
+        22
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        170,
+        36,
+        170,
+        22
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        178,
+        36,
+        178,
+        22
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "seat filed in shank",
+       "x": 240,
+       "y": 64,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        176,
+        62,
+        236,
+        62
+       ],
+       "s": "mith",
+       "w": 0.6
+      },
+      {
+       "p": "M80,150 C90,130 100,120 110,118",
+       "s": "ember",
+       "w": 4
+      },
+      {
+       "t": "heat the shank",
+       "x": 60,
+       "y": 170,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -294,28 +2118,38 @@
    ],
    "steps": [
     {
-     "t": "Prepare the master",
-     "d": "Polish the master fully; every mark is copied into each wax. Solder a sprue on where the wax will be injected."
+     "t": "Why mould",
+     "d": "A vulcanised rubber mould lets you make many identical waxes from one metal master, for repeat production. It's how most cast jewellery is produced."
+    },
+    {
+     "t": "Make the master",
+     "d": "Make the master in metal, usually sterling or brass, with a sprue attached. It must survive heat and pressure and be perfectly finished; every flaw is copied."
     },
     {
      "t": "Pack the frame",
-     "d": "Pack rubber sheets into the frame around the master, with the sprue touching the frame's injection hole."
+     "d": "Cut sheets of mould rubber to fit an aluminium mould frame. Layer half the sheets, lay the master on top with its sprue touching the frame's sprue hole, and fill gaps with small pieces of rubber. Add the remaining sheets.",
+     "f": 0
     },
     {
      "t": "Vulcanise",
-     "d": "Press and heat the frame in the vulcaniser for the time the rubber maker gives for its thickness."
+     "d": "Clamp the frame in a vulcaniser between hot plates, typically around 150 to 160 °C for about 7 to 8 minutes per 6 mm of mould thickness."
+    },
+    {
+     "t": "Cool",
+     "d": "Let the mould cool, then remove it from the frame."
     },
     {
      "t": "Cut the mould",
-     "d": "Cut the rubber open with a scalpel along a zig-zag line so the halves lock back together in register, and lift the master out."
+     "d": "With a sharp scalpel, cut the mould open along the master, starting at the sprue. Cut zigzag keys at the corners so the halves line up, and cut carefully around details so the wax releases.",
+     "f": 0
     },
     {
-     "t": "Inject waxes",
-     "d": "Dust the mould with talc, clamp it between plates, and inject wax at the injector's temperature and pressure."
+     "t": "Remove the master",
+     "d": "Peel the halves apart and lift out the master. Dust the mould with talc or spray release."
     },
     {
-     "t": "Remove the wax",
-     "d": "Let the wax cool, open the mould and lift the wax out carefully, ready to tree up and cast."
+     "t": "Test",
+     "d": "Inject a few waxes and check for tears, air traps and flash. Add small vents by cutting thin channels where air is trapped."
     }
    ],
    "specs": [
@@ -362,6 +2196,166 @@
    "checks": [
     "Waxes come out complete and without bubbles.",
     "The mould parting line is clean."
+   ],
+   "figs": [
+    {
+     "cap": "Rubber moulding: the master is packed between rubber sheets in a frame, vulcanised under heat and pressure, then cut open with keyed corners.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        40,
+        140,
+        100
+       ],
+       "f": "rose",
+       "o": 0.35,
+       "s": "steel",
+       "w": 4
+      },
+      {
+       "l": [
+        44,
+        50,
+        176,
+        50
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        60,
+        176,
+        60
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        70,
+        176,
+        70
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        80,
+        176,
+        80
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        90,
+        176,
+        90
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        100,
+        176,
+        100
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        110,
+        176,
+        110
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        120,
+        176,
+        120
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "l": [
+        44,
+        130,
+        176,
+        130
+       ],
+       "s": "rose",
+       "w": 0.6
+      },
+      {
+       "c": [
+        110,
+        90,
+        18
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        40,
+        86,
+        52,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "master + sprue",
+       "x": 110,
+       "y": 160,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        210,
+        50,
+        90,
+        80
+       ],
+       "f": "rose",
+       "o": 0.35,
+       "s": "line"
+      },
+      {
+       "p": "M210,90 l10,-8 l10,8 l10,-8 l10,8 l10,-8 l10,8 l10,-8 l10,8 l10,-8",
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "cut, keyed",
+       "x": 255,
+       "y": 150,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -398,7 +2392,8 @@
     },
     {
      "t": "Fill the lines",
-     "d": "Pack the paste into the lines with a spatula, slightly overfilling. Let it dry."
+     "d": "Pack the paste into the lines with a spatula, slightly overfilling. Let it dry.",
+     "f": 0
     },
     {
      "t": "Fuse gently",
@@ -460,6 +2455,96 @@
    "checks": [
     "The niello fills the recess without pinholes.",
     "The finished surface is smooth and black."
+   ],
+   "figs": [
+    {
+     "cap": "Niello: a black sulphide mix fills engraved lines, is fused gently, then filed and polished level so the lines show black.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        80,
+        260,
+        50
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M60,80 l8,14 l8,-14 z",
+       "f": "ink",
+       "o": 0.9
+      },
+      {
+       "p": "M110,80 l8,14 l8,-14 z",
+       "f": "ink",
+       "o": 0.9
+      },
+      {
+       "p": "M160,80 l8,14 l8,-14 z",
+       "f": "ink",
+       "o": 0.9
+      },
+      {
+       "p": "M210,80 l8,14 l8,-14 z",
+       "f": "ink",
+       "o": 0.9
+      },
+      {
+       "p": "M260,80 l8,14 l8,-14 z",
+       "f": "ink",
+       "o": 0.9
+      },
+      {
+       "p": "M60,80 l8,14 l8,-14 z",
+       "f": "#1A1A1A"
+      },
+      {
+       "p": "M110,80 l8,14 l8,-14 z",
+       "f": "#1A1A1A"
+      },
+      {
+       "p": "M160,80 l8,14 l8,-14 z",
+       "f": "#1A1A1A"
+      },
+      {
+       "p": "M210,80 l8,14 l8,-14 z",
+       "f": "#1A1A1A"
+      },
+      {
+       "p": "M260,80 l8,14 l8,-14 z",
+       "f": "#1A1A1A"
+      },
+      {
+       "t": "niello in the lines",
+       "x": 160,
+       "y": 60,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        30,
+        80,
+        290,
+        80
+       ],
+       "s": "ember",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "file level",
+       "x": 160,
+       "y": 150,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

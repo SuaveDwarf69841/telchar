@@ -2,6 +2,8 @@ package com.telchar.codex.ui.screens
 
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.foundation.Canvas
+import com.telchar.codex.ui.components.RankHex
+import com.telchar.codex.ui.components.SystemWindow
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -107,25 +109,43 @@ fun SkillTreeScreen(nav: Nav) {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp), userScrollEnabled = true) {
             item { Header("Skill tree", "From novice to master artisan", accent = Forge.Ember) }
             item {
-                Plate(Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Ember) {
+                val abbr = mapOf("silver" to "SIL", "gold" to "GLD", "setting" to "SET", "filigree" to "FIL", "enamel" to "ENM", "surface" to "SRF", "casting" to "CST", "finishing" to "FIN")
+                SystemWindow("Status", Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        MasteryRing(standing.mastered.toFloat() / standing.total.coerceAtLeast(1), Modifier.size(84.dp))
-                        Spacer(Modifier.width(16.dp))
+                        RankHex(standing.rank.letter)
+                        Spacer(Modifier.width(14.dp))
                         Column {
-                            Eyebrow("Rank ${standing.index + 1} of ${tree.ranks.size}", color = Forge.Ember)
+                            Eyebrow("Smith · Lv. ${standing.mastered}", color = Forge.Mithril)
                             Text(standing.rank.name, style = MaterialTheme.typography.headlineSmall, color = Forge.Text)
-                            Text("${standing.mastered} / ${standing.total} skills mastered".uppercase(), style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                            Text("Rank ${standing.rank.letter} · ${standing.mastered} / ${standing.total} skills".uppercase(), style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        }
+                    }
+                    Spacer(Modifier.height(12.dp))
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp), maxItemsInEachRow = 4) {
+                        codex.disciplines.forEach { d ->
+                            val n = tree.nodes.count { it.id !in tree.core && it.id in mastered && codex.technique(it.id)?.discipline == d.id }
+                            Row(
+                                Modifier.weight(1f).border(1.dp, Forge.Mithril.copy(alpha = 0.2f)).background(Forge.Mithril.copy(alpha = 0.04f)).padding(horizontal = 8.dp, vertical = 5.dp),
+                                horizontalArrangement = Arrangement.SpaceBetween,
+                            ) {
+                                Text(abbr[d.id] ?: d.id.take(3).uppercase(), color = Color(d.accent), style = MaterialTheme.typography.labelMedium)
+                                Text("$n", color = Forge.Text, style = MaterialTheme.typography.labelMedium)
+                            }
                         }
                     }
                     val next = standing.next
                     Spacer(Modifier.height(12.dp))
                     if (next != null) {
-                        Text("NEXT RANK: ${next.name.uppercase()}", style = MaterialTheme.typography.labelMedium, color = Forge.Text)
+                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                            Text("EXP TO RANK ${next.letter} · ${next.name.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Forge.Mithril)
+                            Text("${(standing.nextProgress * 100).toInt()}%", style = MaterialTheme.typography.labelSmall, color = Forge.Mithril)
+                        }
+                        Spacer(Modifier.height(6.dp))
+                        Bar(standing.nextProgress, Forge.Mithril)
+                        Spacer(Modifier.height(6.dp))
                         Text(next.blurb, style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
-                        Spacer(Modifier.height(8.dp))
-                        Bar(standing.nextProgress, Forge.Ember)
                     } else {
-                        Text("You have mastered every skill on the grid.", style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
+                        Text("Every skill on the grid is mastered. There is nothing left to forge but your own masterpieces.", style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
                     }
                 }
             }
@@ -137,11 +157,9 @@ fun SkillTreeScreen(nav: Nav) {
             }
             item {
                 if (goal.isEmpty()) {
-                    Plate(Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Gold) {
-                        Eyebrow("Plan a project", color = Forge.Gold)
-                        Spacer(Modifier.height(4.dp))
+                    SystemWindow("Quest board", Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Gold) {
                         Text(
-                            "Pick something to make and the grid lights up the route of skills that builds up to it. You can also tap any skill and set it as your goal.",
+                            "Choose a quest. The grid lights up every skill it needs, in order. You can also tap any skill and take it on as a quest.",
                             style = MaterialTheme.typography.bodyMedium, color = Forge.Muted,
                         )
                         Spacer(Modifier.height(8.dp))
@@ -154,19 +172,19 @@ fun SkillTreeScreen(nav: Nav) {
                 } else {
                     val names = goalName ?: goal.mapNotNull { codex.technique(it)?.title }.joinToString(" + ")
                     val next = todo.firstOrNull { tree.state(it, mastered) == State.Ready }?.let { codex.technique(it) }
-                    Plate(Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Gold) {
+                    SystemWindow(if (todo.isEmpty()) "Quest complete" else "Quest", Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Gold) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Column(Modifier.weight(1f)) {
-                                Eyebrow(if (todo.isEmpty()) "Your goal · reached" else "Your goal · ${todo.size} skill${if (todo.size > 1) "s" else ""} to go", color = Forge.Gold)
+                                Eyebrow("Objectives ${route.size - todo.size} / ${route.size}", color = Forge.Gold)
                                 Text(names, style = MaterialTheme.typography.titleLarge, color = Forge.Text)
                             }
-                            ActionButton("Clear", Forge.Gold, filled = false) { progress.setGoal(emptyList()) }
+                            ActionButton("Abandon", Forge.Gold, filled = false) { progress.setGoal(emptyList()) }
                         }
                         Spacer(Modifier.height(10.dp))
                         Bar(if (route.isEmpty()) 0f else (route.size - todo.size).toFloat() / route.size, Forge.Gold)
                         if (next != null) {
                             Spacer(Modifier.height(10.dp))
-                            Text("NEXT ON YOUR ROUTE:", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                            Text("NEXT OBJECTIVE:", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                             Spacer(Modifier.height(4.dp))
                             Tag(next.title, Forge.Gold) { view = "map"; focus(next.id) }
                         } else if (todo.isEmpty()) {
@@ -177,6 +195,30 @@ fun SkillTreeScreen(nav: Nav) {
                 }
             }
             if (view == "map") {
+                item(key = "find") {
+                    var q by rememberSaveable { mutableStateOf("") }
+                    Column(Modifier.padding(horizontal = 12.dp, vertical = 4.dp)) {
+                        androidx.compose.foundation.text.BasicTextField(
+                            value = q, onValueChange = { q = it }, singleLine = true,
+                            textStyle = MaterialTheme.typography.bodyLarge.copy(color = Forge.Text),
+                            cursorBrush = androidx.compose.ui.graphics.SolidColor(Forge.Mithril),
+                            modifier = Modifier.fillMaxWidth().background(Forge.Panel).border(1.dp, Forge.LineHi).padding(horizontal = 12.dp, vertical = 10.dp)
+                                .semantics { contentDescription = "Find a skill on the map" },
+                            decorationBox = { inner ->
+                                if (q.isEmpty()) Text("Find a skill on the map", style = MaterialTheme.typography.bodyLarge, color = Forge.Faint)
+                                inner()
+                            },
+                        )
+                        val hits = if (q.isBlank()) emptyList() else tree.nodes.mapNotNull { codex.technique(it.id) }.filter { it.title.contains(q.trim(), ignoreCase = true) }.take(6)
+                        if (q.isNotBlank()) {
+                            Spacer(Modifier.height(6.dp))
+                            if (hits.isEmpty()) Text("No skill matches.", style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
+                            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                hits.forEach { h -> Tag(h.title, colorOf(h.id)) { focus(h.id) } }
+                            }
+                        }
+                    }
+                }
                 item {
                     TreeMap(tree, mastered, selected, camera, goal, route, todo, ::colorOf) { selected = it }
                     Text(

@@ -21,28 +21,38 @@
    ],
    "steps": [
     {
-     "t": "Cut the overlay",
-     "d": "Saw the design out of the thinner sheet and file the edges clean."
+     "t": "What it is",
+     "d": "Sweat soldering joins two flat pieces face to face, such as a cut-out on a backing sheet. Solder is melted onto one piece first, then the pieces are heated together so the solder flows between them invisibly."
     },
     {
-     "t": "Tin the back",
-     "d": "Flux the back of the overlay, place small solder chips spread across it, and heat until they melt into a thin, even coat."
+     "t": "Prepare the top piece",
+     "d": "Saw and file the top piece, sand its back flat and clean, and flux it."
     },
     {
-     "t": "Clean and place",
-     "d": "Pickle, rinse and file the solder smooth. Flux both pieces and place the overlay on the base."
+     "t": "Melt solder onto it",
+     "d": "Put small pallions of solder spread across the back of the top piece, and heat until they melt into flat puddles. Don't let them ball up.",
+     "f": 0
     },
     {
-     "t": "Heat from below",
-     "d": "Heat the base from underneath until the solder melts and a thin bright line appears all round the overlay edge."
+     "t": "Flatten and clean",
+     "d": "Pickle, rinse, and sand the soldered side lightly so it's flat again."
     },
     {
-     "t": "Press down",
-     "d": "If an edge lifts, press it gently with a soldering pick while the solder is molten."
+     "t": "Flux and place",
+     "d": "Flux the base sheet and the soldered back, then put the top piece in place, solder side down."
     },
     {
-     "t": "Pickle and finish",
-     "d": "Pickle, then finish or oxidise the base so the overlay stands out."
+     "t": "Heat the base",
+     "d": "Heat the base sheet, not the top piece, until the heat soaks up through it. Watch for a thin, bright line of solder appearing all round the edge of the top piece.",
+     "f": 0
+    },
+    {
+     "t": "Press if needed",
+     "d": "If the top piece lifts on one side, press it gently with a steel tool while the solder is still molten."
+    },
+    {
+     "t": "Clean",
+     "d": "Pickle and remove any visible solder at the edges with a graver or file. Good sweat soldering shows only a hairline seam."
     }
    ],
    "specs": [
@@ -91,6 +101,113 @@
    "checks": [
     "The top piece is fully bonded with no gaps visible from the side.",
     "No excess solder runs out round the edges."
+   ],
+   "figs": [
+    {
+     "cap": "Sweat soldering: melt solder onto the back of the top piece, place it on the base, and heat from below until a fine silver line appears at the edge.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        50,
+        100,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        60,
+        66,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        80,
+        66,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        100,
+        66,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        120,
+        66,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "1 solder on the back",
+       "x": 90,
+       "y": 36,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        180,
+        100,
+        120,
+        14
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        200,
+        86,
+        80,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        200,
+        100,
+        280,
+        100
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "2 heat the base",
+       "x": 240,
+       "y": 70,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M240,170 C230,150 250,140 240,120 C255,140 250,150 240,170 Z",
+       "f": "ember"
+      },
+      {
+       "t": "solder line shows at the edge",
+       "x": 160,
+       "y": 172,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
    ]
   },
   {
@@ -115,27 +232,37 @@
    "steps": [
     {
      "t": "Measure",
-     "d": "For a closed bangle, measure round the hand with the thumb tucked in to the little finger. For a cuff, measure round the wrist and subtract the opening, typically about 2.5 cm."
+     "d": "For a closed bangle, measure round the widest part of the hand with fingers together and thumb tucked in. For a cuff, measure the wrist and subtract a gap of about 25 to 30 mm for the opening.",
+     "f": 0
     },
     {
-     "t": "Cut the blank",
-     "d": "Cut the length using the inner measurement plus the metal's thickness (blank length ≈ π × (inner diameter + thickness))."
+     "t": "Work out the length",
+     "d": "For a round bangle, length = π × (inside diameter + metal thickness). Typical inside diameters are 60 to 70 mm."
     },
     {
-     "t": "Anneal and form",
-     "d": "Anneal, then bend the blank round the mandrel with the mallet."
+     "t": "Choose the stock",
+     "d": "Use round, half-round or square wire of 3 to 5 mm, or sheet of 1.2 to 1.5 mm for cuffs. Thin metal bends out of shape when worn."
     },
     {
-     "t": "Close or finish ends",
-     "d": "For a bangle, file the ends to meet perfectly and solder with hard solder. For a cuff, file and round the ends smooth."
+     "t": "Texture first",
+     "d": "Texture, stamp or roll-print a cuff while it's flat. Then file the ends round and smooth."
     },
     {
-     "t": "True up",
-     "d": "Put it back on the mandrel and mallet it round and work-harden it."
+     "t": "Form a closed bangle",
+     "d": "Bend the stock into a loop, close the ends tightly and solder with hard solder. Round it on a bangle mandrel with a rawhide mallet."
+    },
+    {
+     "t": "Form a cuff",
+     "d": "Bend the cuff round a bangle mandrel or by hand over a wooden form, then shape it into an oval, which fits the wrist better than a circle.",
+     "f": 0
+    },
+    {
+     "t": "Work-harden",
+     "d": "Planish or tumble the bangle to harden it so it keeps its shape. Thin cuffs especially need this."
     },
     {
      "t": "Finish",
-     "d": "File, sand and polish or texture."
+     "d": "Round and polish all edges carefully, especially the cuff ends, which press against the wrist."
     }
    ],
    "specs": [
@@ -187,6 +314,80 @@
     "The bangle slides over your hand with a little effort and doesn't fall off.",
     "It is round or evenly oval when viewed from above.",
     "The seam is invisible and the edges are smooth all round."
+   ],
+   "figs": [
+    {
+     "cap": "A closed bangle must pass over the hand; a cuff is oval with a gap for the wrist to slide through.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        80,
+        90,
+        50
+       ],
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "l": [
+        30,
+        90,
+        130,
+        90
+       ],
+       "s": "mith",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "inside Ø 60–70 mm",
+       "x": 80,
+       "y": 160,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "closed bangle",
+       "x": 80,
+       "y": 26,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M226,50 A50,40 0 1 1 226,130",
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "t": "gap",
+       "x": 218,
+       "y": 86,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "25–30 mm",
+       "x": 218,
+       "y": 100,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "oval cuff",
+       "x": 240,
+       "y": 26,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -220,7 +421,8 @@
     },
     {
      "t": "Plan the layers",
-     "d": "Painted enamel is built up in thin layers, each fired. Plan the order: light, transparent colours first; darks and fine details last."
+     "d": "Painted enamel is built up in thin layers, each fired. Plan the order: light, transparent colours first; darks and fine details last.",
+     "f": 0
     },
     {
      "t": "Paint the first layer",
@@ -284,6 +486,119 @@
    "checks": [
     "Colours are bright and clear.",
     "No cracks or dull areas."
+   ],
+   "figs": [
+    {
+     "cap": "Painted enamel builds a picture in thin layers of fine enamel paint, firing after each, usually from the background forward and from light to dark.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        50,
+        56,
+        70
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "t": "ground",
+       "x": 58,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "fire 1",
+       "x": 58,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        100,
+        50,
+        56,
+        70
+       ],
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "t": "background",
+       "x": 128,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "fire 2",
+       "x": 128,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        170,
+        50,
+        56,
+        70
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "t": "midtones",
+       "x": 198,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "fire 3",
+       "x": 198,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        240,
+        50,
+        56,
+        70
+       ],
+       "f": "blue",
+       "o": 0.29999999999999993
+      },
+      {
+       "t": "details",
+       "x": 268,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "fire 4",
+       "x": 268,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
    ]
   },
   {
@@ -307,28 +622,38 @@
    ],
    "steps": [
     {
+     "t": "How it differs",
+     "d": "A bezel for a faceted stone needs a seat cut inside the bezel wall for the girdle, so the stone sits level with its pavilion below and enough wall above to fold over the crown.",
+     "f": 0
+    },
+    {
      "t": "Make the bezel",
-     "d": "Make a bezel from thick wire or tube a little smaller than the stone, tall enough to hold the pavilion clear of the base."
+     "d": "Make a bezel or tube with an inside diameter a little smaller than the stone, so the girdle rests on the inner edge before you cut the seat."
+    },
+    {
+     "t": "Mark the height",
+     "d": "Mark where the girdle will sit: leave enough wall above it to cover the crown's edge, usually about 0.5 to 1 mm, depending on the stone's size."
     },
     {
      "t": "Cut the seat",
-     "d": "Cut a seat inside the top with a setting bur the stone's size, so the girdle drops in level just below the rim."
+     "d": "Use a setting bur the size of the stone's girdle to cut a seat inside the bezel at the marked height. Cut slowly and check often."
     },
     {
-     "t": "Check the depth",
-     "d": "Make sure the culet (point) clears the bottom, or open the bottom with a drill so it doesn't touch."
+     "t": "Check the fit",
+     "d": "The stone should drop in level, girdle fully in the seat, and the culet clear of anything below."
     },
     {
-     "t": "Thin the rim",
-     "d": "File the top outside edge to a slight taper so the wall will close evenly."
+     "t": "Thin the top",
+     "d": "File the outside of the top edge slightly thinner so it bends easily over the crown."
     },
     {
-     "t": "Close the wall",
-     "d": "Push the wall down in opposite points, then all round, until it grips the crown evenly."
+     "t": "Push it over",
+     "d": "Push the bezel over at opposite points, then work round, keeping the stone level. Finish with a burnisher or hammer handpiece.",
+     "f": 0
     },
     {
-     "t": "Burnish and finish",
-     "d": "Burnish and file the rim clean, then polish."
+     "t": "Clean the edge",
+     "d": "Cut a clean, bright edge with a flat graver round the inside of the bezel so it lies neatly on the stone."
     }
    ],
    "specs": [
@@ -378,6 +703,79 @@
     "The stone is level and the table centred.",
     "The bezel is evenly pushed over the crown all round.",
     "The stone doesn't move."
+   ],
+   "figs": [
+    {
+     "cap": "A faceted stone in a bezel: the girdle sits in a seat cut inside the wall, with a little wall above to fold over the crown.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        70,
+        50,
+        22,
+        110
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        228,
+        50,
+        22,
+        110
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M92,80 l-6,6 l6,6 z",
+       "f": "void"
+      },
+      {
+       "p": "M228,80 l6,6 l-6,6 z",
+       "f": "void"
+      },
+      {
+       "p": "M92,86 L228,86 L206,64 L114,64 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M92,86 L160,150 L228,86 Z",
+       "f": "mith",
+       "o": 0.3,
+       "s": "mith"
+      },
+      {
+       "l": [
+        250,
+        50,
+        250,
+        80
+       ],
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "0.5–1 mm",
+       "x": 256,
+       "y": 66,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "seat",
+       "x": 54,
+       "y": 90,
+       "c": "mith",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -400,24 +798,37 @@
    ],
    "steps": [
     {
-     "t": "Fit the peg",
-     "d": "Cut the peg so it reaches about two-thirds into the pearl's drill hole without bottoming out."
+     "t": "What it is",
+     "d": "A pearl cup is a small cup with a central peg. A half-drilled pearl is glued onto the peg so it sits in the cup. It is the standard way to mount pearls in earrings, pendants and rings."
     },
     {
-     "t": "Roughen the peg",
-     "d": "Nick or twist the peg lightly so the glue has something to grip."
+     "t": "Pick the cup",
+     "d": "Choose a cup slightly smaller than the pearl's diameter so the edge hides under the pearl. Peg wire is usually 0.7 to 1.0 mm.",
+     "f": 0
     },
     {
-     "t": "Check the fit",
-     "d": "Push the pearl on dry; it should sit down into the cup with no gap."
+     "t": "Check the drill hole",
+     "d": "The pearl should be half-drilled to about two-thirds of its depth with a hole that fits the peg snugly. Open it carefully with a fine drill if needed, by hand or at low speed, under water."
+    },
+    {
+     "t": "Rough the peg",
+     "d": "Score the peg with a file or twist it with pliers so the glue has something to grip. Some setters solder a tiny barb or twist the peg into a spiral."
+    },
+    {
+     "t": "Trim the peg",
+     "d": "Trim the peg so the pearl seats fully against the cup without the peg touching the bottom of the hole."
     },
     {
      "t": "Glue",
-     "d": "Mix a small amount of epoxy, put a little into the hole and a trace on the peg, then press the pearl on and turn it to line it up."
+     "d": "Use a two-part epoxy made for pearls. Put a small drop in the hole, not on the peg, so excess doesn't squeeze out over the nacre."
     },
     {
-     "t": "Clean and cure",
-     "d": "Wipe away any glue that squeezes out, and leave it to cure fully before wear."
+     "t": "Seat and cure",
+     "d": "Push the pearl on, turn it so its best side faces out, wipe any glue at once and leave it to cure fully, usually 24 hours."
+    },
+    {
+     "t": "Never heat afterwards",
+     "d": "Pearls are damaged by heat, acid and solvents. Do all soldering, polishing and pickling before the pearl goes on."
     }
    ],
    "specs": [
@@ -468,6 +879,126 @@
     "The pearl sits straight and fully down in the cup.",
     "There's no glue showing round the edge.",
     "The pearl doesn't turn when you twist it gently."
+   ],
+   "figs": [
+    {
+     "cap": "A pearl cup: the half-drilled pearl fits on a roughened peg, held with a little epoxy, its edge hiding the cup.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        70,
+        50
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "p": "M160,120 l0,-70",
+       "s": "void",
+       "w": 6,
+       "o": 0.5
+      },
+      {
+       "t": "drill hole ⅔ deep",
+       "x": 300,
+       "y": 30,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "p": "M118,108 Q160,150 202,108",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "r": [
+        157,
+        60,
+        6,
+        60
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        155,
+        70,
+        165,
+        74
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        155,
+        78,
+        165,
+        82
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        155,
+        86,
+        165,
+        90
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        155,
+        94,
+        165,
+        98
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        155,
+        102,
+        165,
+        106
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "roughened peg",
+       "x": 60,
+       "y": 90,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "cup",
+       "x": 230,
+       "y": 130,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "epoxy in the hole",
+       "x": 160,
+       "y": 168,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

@@ -42,7 +42,8 @@
     },
     {
      "t": "Join the units",
-     "d": "Join the units with more open rings, soldering each one while keeping the rest of the chain away from the heat."
+     "d": "Join the units with more open rings, soldering each one while keeping the rest of the chain away from the heat.",
+     "f": 0
     },
     {
      "t": "Stretch and finish",
@@ -97,6 +98,102 @@
     "Every link is soldered with no gaps, and no link is soldered to its neighbour.",
     "Links are evenly sized and shaped.",
     "The chain hangs straight without kinks."
+   ],
+   "figs": [
+    {
+     "cap": "Cable chain: solder half the rings closed, then join units of three with an open ring, solder it, and join units together.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        40,
+        70,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        80,
+        70,
+        16
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        120,
+        70,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        160,
+        70,
+        16
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        200,
+        70,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        240,
+        70,
+        16
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        280,
+        70,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "soldered",
+       "x": 80,
+       "y": 110,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "joining ring",
+       "x": 160,
+       "y": 30,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "units of three, then join the units",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -118,28 +215,38 @@
    ],
    "steps": [
     {
-     "t": "Make the starter",
-     "d": "Make a flower of wire loops and fix it over the end of the dowel."
+     "t": "What it is",
+     "d": "Viking knit, or trichinopoly, is a hollow chain looped from a single wire around a dowel, then pulled through a draw plate. It was used for chains in Viking and earlier cultures, and needs no soldering."
     },
     {
-     "t": "First row",
-     "d": "Pass the wire behind the crossing of each loop and back, forming a new loop between each petal."
+     "t": "Gather tools",
+     "d": "You need a wooden dowel about 10 to 12 mm, fine wire (0.4 to 0.5 mm, 26 to 24 gauge, fine silver or copper), and a wooden draw plate.",
+     "f": 0
     },
     {
-     "t": "Keep knitting",
-     "d": "Carry on round and round, each new loop going behind the crossing of the loop below."
+     "t": "Make the start",
+     "d": "Make a flower of 5 to 7 loops from a length of wire, and twist the ends to the dowel, so the loops stand up around the top."
+    },
+    {
+     "t": "Loop the first row",
+     "d": "Take the working wire behind the cross of two loops, from right to left, and pull it round to form a new loop. Move round the dowel doing the same into each loop.",
+     "f": 0
+    },
+    {
+     "t": "Continue",
+     "d": "From the second row on, pass the wire behind the X where the two previous loops cross, not through the loop itself. Keep loops the same size and pull them down snugly."
     },
     {
      "t": "Add wire",
-     "d": "When the wire runs short, tuck the end in and start a new piece in the same loop."
+     "d": "When the wire runs out, leave a short tail inside the knit, and start the new wire tucked behind a few loops."
     },
     {
-     "t": "Draw it down",
-     "d": "Slide the knit off the dowel and pull it through the draw plate, hole by hole, to lengthen and tighten it."
+     "t": "Draw it",
+     "d": "Slide the knit off the dowel and pull it through the draw plate, one hole at a time, from larger to smaller. It lengthens and becomes smooth and even."
     },
     {
      "t": "Finish the ends",
-     "d": "Trim the ends, glue or solder on end caps, and add a clasp."
+     "d": "Cut the start off, and glue or crimp end caps over each end, or solder caps if you used fine silver."
     }
    ],
    "specs": [
@@ -186,6 +293,228 @@
    "checks": [
     "The stitches are even and the chain is the same thickness along its length.",
     "There are no gaps or loose loops."
+   ],
+   "figs": [
+    {
+     "cap": "Viking knit: loops are worked round a dowel, each passing behind the X of the two loops above, then the tube is drawn through a draw plate.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        30,
+        40,
+        130
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M40,40 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,40 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,40 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,56 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,56 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,56 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,72 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,72 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,72 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,88 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,88 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,88 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,104 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,104 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,104 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,120 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,120 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,120 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,136 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,136 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,136 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "t": "dowel",
+       "x": 60,
+       "y": 176,
+       "c": "wood",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        60,
+        20,
+        90
+       ],
+       "f": "wood"
+      },
+      {
+       "c": [
+        180,
+        70,
+        6
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        180,
+        86,
+        5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        180,
+        102,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        180,
+        118,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        180,
+        134,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "t": "draw plate",
+       "x": 180,
+       "y": 166,
+       "c": "wood",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        190,
+        102,
+        300,
+        102
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        240,
+        120,
+        290,
+        120
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M290,120 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "pull",
+       "x": 265,
+       "y": 136,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -208,32 +537,38 @@
    ],
    "steps": [
     {
-     "t": "Mark and drill",
-     "d": "Mark the stone's position, centre punch it and drill a pilot hole smaller than the stone."
-    },
-    {
-     "t": "Cut the seat",
-     "d": "Cut a seat with a setting bur the same size as the stone, deep enough that the girdle sits just below the surface."
+     "t": "What it is",
+     "d": "Star setting, also called gypsy star or star-cut, sets a stone flush into the metal and cuts a star of bright lines radiating from it. Beads raised at the star's inner points hold the stone.",
+     "f": 0
     },
     {
      "t": "Seat the stone",
-     "d": "Press the stone into the seat. Check under magnification that the table is level."
+     "d": "Drill and bur a seat so the stone's table sits just below the surface."
     },
     {
-     "t": "Cut the star",
-     "d": "With a flat graver, cut 4 to 6 bright lines radiating from the stone's edge, tapering to points. Keep them evenly spaced like the points of a star."
+     "t": "Mark the star",
+     "d": "Mark the star's points around the stone, usually four, five or six points, evenly spaced."
+    },
+    {
+     "t": "Cut the lines",
+     "d": "With a flat or onglette graver, cut V-shaped lines from each point toward the stone, deepening as they approach. Each line ends at the stone's edge.",
+     "f": 0
     },
     {
      "t": "Raise the beads",
-     "d": "At the inner end of each line, push a small amount of metal over the girdle with a graver, forming a bead that holds the stone."
+     "d": "At the inner end of each line, the graver pushes a small bead of metal onto the girdle. These beads hold the stone."
     },
     {
      "t": "Round the beads",
-     "d": "Round each bead with a beading tool, rocking it in a small circle."
+     "d": "Round each bead with a beading tool, or leave them as small bright cuts."
     },
     {
-     "t": "Clean the cuts",
-     "d": "Go over each star line with a polished graver to leave it bright and crisp, then check the stone doesn't move."
+     "t": "Bright-cut the star",
+     "d": "Recut each line with a polished flat graver so the walls are bright and catch the light."
+    },
+    {
+     "t": "Check",
+     "d": "Test the stone with a pin and inspect under magnification."
     }
    ],
    "specs": [
@@ -281,6 +616,108 @@
    "checks": [
     "Star lines are straight and even.",
     "The stone is secure."
+   ],
+   "figs": [
+    {
+     "cap": "Star setting: bright-cut lines radiate from the stone; each one ends in a small bead pushed onto the girdle.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        20,
+        200,
+        140
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "c": [
+        160,
+        90,
+        18
+       ],
+       "f": "mith",
+       "o": 0.7,
+       "s": "mith"
+      },
+      {
+       "p": "M159.99974287564277,20.00000000047224 L163.28755901129966,68.24702420938178 L156.71228118250568,68.24704836172586 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "p": "M226.57307494668407,68.36609854549614 L181.70408771395188,86.40381083574803 L179.67196039130798,80.15043278296908 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "p": "M201.14937322034297,146.62798851780735 L170.12783491205624,109.53015514516295 L175.44704573195412,105.66488998221557 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "p": "M118.86153712849811,146.63591504134158 L144.55597245197768,105.66786562030475 L149.87592783036777,109.5321059464687 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "p": "M93.42275844000858,68.3789244887644 L140.3261424192879,80.15422283951864 L138.29521987007834,86.40799227287046 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        159.99992286269284,
+        69.00000000014167,
+        3.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        179.97192248400523,
+        83.50982956364885,
+        3.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        172.3448119661029,
+        106.9883965553422,
+        3.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        147.65846113854943,
+        106.99077451240247,
+        3.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        140.02682753200259,
+        83.51367734662932,
+        3.5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "bead at each point",
+       "x": 290,
+       "y": 170,
+       "c": "gold",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -304,28 +741,38 @@
    ],
    "steps": [
     {
-     "t": "Check the stones",
-     "d": "Check every stone. Remove heat-sensitive stones, such as emerald, opal, pearl and treated stones. Protect hard stones like diamond and sapphire with heat-shield gel and a coat of boric acid."
+     "t": "Judge the wear",
+     "d": "Measure the shank thickness at the bottom with a calliper. When it's under about 1 mm, or cracked, it should be replaced. A half shank replaces the worn bottom half; a full shank replaces it all.",
+     "f": 0
     },
     {
-     "t": "Measure",
-     "d": "Measure the finger size needed and the thickness of the good part of the shank with the calliper."
+     "t": "Protect the stones",
+     "d": "Remove heat-sensitive stones, or protect hard stones with heat paste. Never heat emerald, opal, pearl or treated stones."
     },
     {
      "t": "Cut out the worn part",
-     "d": "Saw out the worn bottom of the shank, cutting square, on the sides where the metal is still full thickness."
+     "d": "Mark where the shank is still thick enough, usually at the sides, and saw out the worn bottom with angled or stepped cuts for more solder area."
     },
     {
-     "t": "Fit the new piece",
-     "d": "Shape a new half shank from matching metal, the same width and thickness. File its ends so they meet both cuts with no gap."
+     "t": "Make the new piece",
+     "d": "Make a new half shank from matching metal and profile, slightly long. Bend it to the curve."
+    },
+    {
+     "t": "Fit the joins",
+     "d": "File the ends so they meet the old shank perfectly. Angled or stepped joins are stronger than straight ones."
     },
     {
      "t": "Solder",
-     "d": "Solder one joint with hard solder, then the other with medium, keeping the heat away from the head and stones."
+     "d": "Solder one side, check the size and shape, then solder the other. Use a solder grade below the original joins.",
+     "f": 0
     },
     {
-     "t": "Size and finish",
-     "d": "Round the ring on the mandrel to the right size, file the joints invisible and polish. Check every stone again."
+     "t": "Size and round",
+     "d": "Round the ring on a mandrel and adjust to the right size."
+    },
+    {
+     "t": "Blend and finish",
+     "d": "File the joins flush, blend the profile, and polish so the repair can't be seen."
     }
    ],
    "specs": [
@@ -372,6 +819,74 @@
    "checks": [
     "The new section is the same thickness as the rest.",
     "The joint is invisible and the ring is round."
+   ],
+   "figs": [
+    {
+     "cap": "Half-shank replacement: saw out the worn bottom with angled cuts where the metal is still thick, and solder in a new half shank.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,40 C80,40 70,120 110,150",
+       "s": "silver",
+       "w": 10
+      },
+      {
+       "p": "M160,40 C240,40 250,120 210,150",
+       "s": "silver",
+       "w": 10
+      },
+      {
+       "p": "M110,150 C130,166 190,166 210,150",
+       "s": "gold",
+       "w": 10
+      },
+      {
+       "l": [
+        100,
+        140,
+        120,
+        160
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        200,
+        160,
+        220,
+        140
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "new half shank",
+       "x": 160,
+       "y": 178,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "angled joins",
+       "x": 300,
+       "y": 120,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "worn: < 1 mm",
+       "x": 60,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -407,7 +922,8 @@
     },
     {
      "t": "Fill",
-     "d": "Fill each recess with a toothpick or fine tool, working the resin into the corners first, then filling until slightly domed. The surface tension keeps it from spilling."
+     "d": "Fill each recess with a toothpick or fine tool, working the resin into the corners first, then filling until slightly domed. The surface tension keeps it from spilling.",
+     "f": 0
     },
     {
      "t": "Pop bubbles",
@@ -468,6 +984,51 @@
     "The surface is smooth and glossy with no bubbles or dust.",
     "The colour fills right to the edges of each recess.",
     "The resin is fully cured, with no tacky surface."
+   ],
+   "figs": [
+    {
+     "cap": "Cold enamel: coloured resin fills a recess and cures without a kiln. Fill level or slightly domed, cover from dust while it cures.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,80 L100,80 L100,110 L220,110 L220,80 L290,80 L290,140 L30,140 Z",
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "p": "M100,110 L220,110 L220,80 Q160,72 100,80 Z",
+       "f": "green",
+       "o": 0.7
+      },
+      {
+       "t": "resin, slightly domed",
+       "x": 160,
+       "y": 60,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        20,
+        160,
+        10
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "t": "cover while curing",
+       "x": 160,
+       "y": 16,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
    ]
   }
  ]

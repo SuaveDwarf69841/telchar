@@ -19,28 +19,38 @@
    ],
    "steps": [
     {
-     "t": "Know what's involved",
-     "d": "Invisible setting holds square stones on hidden metal rails, so no metal shows from above. It's very precise work, usually done under a microscope by specialist setters."
+     "t": "What it is",
+     "d": "Invisible setting holds square or rectangular stones, usually princess-cut, edge to edge with no metal visible from above. Grooves cut in each stone's pavilion slide onto thin metal rails beneath.",
+     "f": 0
     },
     {
-     "t": "Get grooved stones",
-     "d": "Each stone needs a fine groove cut into its pavilion just below the girdle. This is lapidary work, usually ordered from a specialist cutter with the stones matched in size."
+     "t": "Special stones",
+     "d": "Each stone must be specially cut with a groove (keel) around its pavilion, just below the girdle. Ordinary stones won't work."
     },
     {
-     "t": "Make the grid",
-     "d": "Build or cast a fine metal lattice of rails under the stone area, spaced exactly to the stones' size. The grid must be square and flat."
+     "t": "Make the framework",
+     "d": "The setting is a grid of fine rails, usually cast from a precise model, with an outer frame. Rail size and spacing must match the stones exactly."
     },
     {
-     "t": "Fit stone by stone",
-     "d": "Slide each stone so its grooves run onto the rails, with its girdle touching its neighbours. Work row by row."
+     "t": "Fit the stones",
+     "d": "Slide each stone onto the rails so the grooves engage. Work along each row, fitting stones tightly edge to edge.",
+     "f": 0
     },
     {
-     "t": "Close the last row",
-     "d": "Close the rails at the ends, or push over the frame's edge, to lock the rows in place."
+     "t": "Lock the rows",
+     "d": "The last stone in each row is held by closing the outer frame slightly with a pusher, or by a small tab of metal."
     },
     {
-     "t": "Inspect",
-     "d": "Check from above that no metal is visible and no stone can move. Check from below that every stone sits on its rails."
+     "t": "Check the surface",
+     "d": "From above, all tables should be at the same height and no metal should show between stones."
+    },
+    {
+     "t": "Check security",
+     "d": "Push on each stone with a pin. Invisible settings can lose stones if knocked; check them carefully."
+    },
+    {
+     "t": "Advise care",
+     "d": "Invisible-set pieces should be checked by a jeweller regularly and protected from hard knocks."
     }
    ],
    "specs": [
@@ -89,6 +99,116 @@
    "checks": [
     "No metal shows between the stones from the top.",
     "All stones are level and secure."
+   ],
+   "figs": [
+    {
+     "cap": "Invisible setting: grooves cut in each stone's pavilion slide onto hidden rails, so stones sit edge to edge with no metal visible from above.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,60 l60,0 l-8,20 l-44,0 z",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "p": "M100,60 l60,0 l-8,20 l-44,0 z",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "p": "M160,60 l60,0 l-8,20 l-44,0 z",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "p": "M220,60 l60,0 l-8,20 l-44,0 z",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "p": "M48,80 l44,0 l-22,40 z",
+       "f": "mith",
+       "o": 0.35,
+       "s": "mith"
+      },
+      {
+       "p": "M108,80 l44,0 l-22,40 z",
+       "f": "mith",
+       "o": 0.35,
+       "s": "mith"
+      },
+      {
+       "p": "M168,80 l44,0 l-22,40 z",
+       "f": "mith",
+       "o": 0.35,
+       "s": "mith"
+      },
+      {
+       "p": "M228,80 l44,0 l-22,40 z",
+       "f": "mith",
+       "o": 0.35,
+       "s": "mith"
+      },
+      {
+       "r": [
+        96,
+        80,
+        8,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        156,
+        80,
+        8,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        216,
+        80,
+        8,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        40,
+        83,
+        280,
+        83
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "hidden rail in pavilion grooves",
+       "x": 160,
+       "y": 140,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "no metal between stones",
+       "x": 160,
+       "y": 46,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -113,24 +233,38 @@
    ],
    "steps": [
     {
+     "t": "Why claws on a cabochon",
+     "d": "Claws hold a cabochon while showing more of its sides than a bezel. They suit tall or translucent cabs where light should reach the stone."
+    },
+    {
+     "t": "Measure the stone",
+     "d": "Measure the cab's outline and height. Claws should reach the point where the dome starts to curve in, usually about a third of the way up the side.",
+     "f": 0
+    },
+    {
      "t": "Make the base",
-     "d": "Saw a base plate a little smaller than the stone, or bend a wire gallery to its outline."
+     "d": "Make a base: either a plate or bearer ring the size of the stone's base, or a wire gallery. Solder the claws around it, usually four for round or oval and six for larger stones."
     },
     {
-     "t": "Mark the claws",
-     "d": "Mark claw positions evenly round the stone: four for most stones, five or six for large or irregular ones."
+     "t": "Space the claws",
+     "d": "Space the claws evenly; for an oval, put them at the ends and sides or in pairs near the ends. Solder with hard solder and file them all to the same height."
     },
     {
-     "t": "Solder the claws",
-     "d": "Solder each claw to the edge of the base with hard solder, all at the same height and angle."
+     "t": "Shape the tips",
+     "d": "Taper the claw tips with a file so they bend easily at the top and stay strong at the base."
     },
     {
-     "t": "Trim to length",
-     "d": "Seat the stone and cut each claw so it will reach about a third of the way up the dome when folded."
+     "t": "Seat the stone",
+     "d": "Place the cab. Its base must sit flat on the bearer with no rocking. Claws should touch the sides."
     },
     {
-     "t": "Fold the claws",
-     "d": "Push opposite claws in turn so the stone stays centred, then burnish them tight to the dome."
+     "t": "Push the claws",
+     "d": "Push opposite claws in pairs with a pusher, bending only the tips over the curve of the stone. A cab needs no seat cut; the dome itself holds it.",
+     "f": 0
+    },
+    {
+     "t": "Finish",
+     "d": "File the tips smooth, burnish, and check that the stone can't turn or lift."
     }
    ],
    "specs": [
@@ -181,6 +315,66 @@
     "The stone is held firmly and centred, with an even gap round the base.",
     "Claw tips are smooth, rounded and tight to the stone.",
     "The stone's surface has no scratches or chips from the pusher."
+   ],
+   "figs": [
+    {
+     "cap": "Claws on a cabochon reach about a third of the way up the dome and bend over its curve; the base sits flat on a bearer.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M80,130 C80,40 240,40 240,130 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "r": [
+        70,
+        130,
+        180,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M78,138 L78,98 Q82,88 92,86",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M242,138 L242,98 Q238,88 228,86",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "l": [
+        270,
+        130,
+        270,
+        98
+       ],
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "⅓ up",
+       "x": 276,
+       "y": 116,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "bearer",
+       "x": 160,
+       "y": 156,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -211,7 +405,8 @@
     },
     {
      "t": "Stack the press",
-     "d": "Tape the sheet over the die. Put the die on a steel plate, stack urethane pads on top of the metal, and a second steel plate above, all centred in the press."
+     "d": "Tape the sheet over the die. Put the die on a steel plate, stack urethane pads on top of the metal, and a second steel plate above, all centred in the press.",
+     "f": 0
     },
     {
      "t": "Press in stages",
@@ -272,6 +467,119 @@
    "checks": [
     "The pressed shape is smooth and even, without tears.",
     "Pairs match."
+   ],
+   "figs": [
+    {
+     "cap": "A hydraulic press stack: a pancake die or silhouette die, the metal, then urethane, pressed together so the metal is pushed through or into the die.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        20,
+        200,
+        16
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        80,
+        40,
+        160,
+        40
+       ],
+       "f": "rose",
+       "o": 0.5
+      },
+      {
+       "t": "urethane",
+       "x": 160,
+       "y": 64,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        80,
+        160,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "metal",
+       "x": 250,
+       "y": 86,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        86,
+        160,
+        30
+       ],
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "r": [
+        130,
+        86,
+        60,
+        30
+       ],
+       "f": "void"
+      },
+      {
+       "t": "die",
+       "x": 160,
+       "y": 132,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        60,
+        116,
+        200,
+        16
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        160,
+        160,
+        160,
+        136
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M160,136 l4,7 l-8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "press",
+       "x": 200,
+       "y": 160,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -309,7 +617,8 @@
     },
     {
      "t": "Work in a pattern",
-     "d": "Overlap each blow by about half in rows or a spiral, moving the piece between blows. A steady pattern gives an even surface; random blows leave patches."
+     "d": "Overlap each blow by about half in rows or a spiral, moving the piece between blows. A steady pattern gives an even surface; random blows leave patches.",
+     "f": 0
     },
     {
      "t": "Check in the light",
@@ -364,6 +673,122 @@
     "The surface has even facets with no flat patches or deep marks.",
     "The shape has not changed while being planished.",
     "There's no stretched or thinned area."
+   ],
+   "figs": [
+    {
+     "cap": "Planishing: light, overlapping blows with a polished hammer over a matching polished stake, working in a spiral or rows.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,140 Q160,40 260,140",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "p": "M80,160 Q160,70 240,160 Z",
+       "f": "steel"
+      },
+      {
+       "t": "stake matches the curve",
+       "x": 160,
+       "y": 176,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        140,
+        20,
+        40,
+        24
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        180,
+        32,
+        260,
+        20
+       ],
+       "s": "wood",
+       "w": 4
+      },
+      {
+       "c": [
+        110,
+        88,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        126,
+        90,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        142,
+        92,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        158,
+        100,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        174,
+        94,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        190,
+        88,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        206,
+        88,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "overlapping marks",
+       "x": 60,
+       "y": 60,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -393,7 +818,8 @@
     },
     {
      "t": "Load the barrel",
-     "d": "Fill the barrel about half full with mixed-shape stainless steel shot, cover it with water by about 1 cm, and add a few drops of burnishing compound or washing-up liquid."
+     "d": "Fill the barrel about half full with mixed-shape stainless steel shot, cover it with water by about 1 cm, and add a few drops of burnishing compound or washing-up liquid.",
+     "f": 0
     },
     {
      "t": "Add the work",
@@ -453,6 +879,374 @@
     "Pieces come out bright and evenly hardened.",
     "Fine textures and edges are still crisp.",
     "No shot is stuck inside hollow parts or chain links."
+   ],
+   "figs": [
+    {
+     "cap": "Tumbling: the barrel holds steel shot, water and a drop of burnishing compound, with the work about half covered by shot.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        70
+       ],
+       "s": "steel",
+       "w": 6
+      },
+      {
+       "p": "M98,120 Q160,170 222,120 Z",
+       "f": "blue",
+       "o": 0.3
+      },
+      {
+       "c": [
+        110,
+        112,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        133,
+        125,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        156,
+        138,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        179,
+        121,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        202,
+        134,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        125,
+        117,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        148,
+        130,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        171,
+        113,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        194,
+        126,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        117,
+        139,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        140,
+        122,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        163,
+        135,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        186,
+        118,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        209,
+        131,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        132,
+        114,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        155,
+        127,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        178,
+        140,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        201,
+        123,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        124,
+        136,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        147,
+        119,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        170,
+        132,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        193,
+        115,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        116,
+        128,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        139,
+        141,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        162,
+        124,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        185,
+        137,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        208,
+        120,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        131,
+        133,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        154,
+        116,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        177,
+        129,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        200,
+        112,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        123,
+        125,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        146,
+        138,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        169,
+        121,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        192,
+        134,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        115,
+        117,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        138,
+        130,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        161,
+        113,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        184,
+        126,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        207,
+        139,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        150,
+        118,
+        8
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "steel shot + water + compound",
+       "x": 160,
+       "y": 12,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "don't tumble soft stones or pearls",
+       "x": 160,
+       "y": 176,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

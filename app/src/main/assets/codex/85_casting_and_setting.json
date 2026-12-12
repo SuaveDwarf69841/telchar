@@ -22,24 +22,37 @@
    ],
    "steps": [
     {
-     "t": "Burn out",
-     "d": "Invest and burn out the flask on the investment maker's schedule."
+     "t": "How it works",
+     "d": "A centrifugal caster spins the flask and crucible on an arm. When released, the spinning throws molten metal out of the crucible into the flask with force, filling fine detail and thin sections.",
+     "f": 0
     },
     {
-     "t": "Prepare the machine",
-     "d": "For centrifugal, balance the arm with the flask's weight and wind it the set number of turns. For vacuum, check the table pulls a good vacuum with the flask in place."
+     "t": "Balance the arm",
+     "d": "Put the hot flask, empty crucible and metal on the arm and slide the counterweight until the arm balances. An unbalanced arm wobbles and can throw metal."
     },
     {
-     "t": "Melt",
-     "d": "Melt the metal until it is fully liquid and spinning freely under the flame."
+     "t": "Wind the spring",
+     "d": "Wind the arm two to four turns, depending on the caster and the piece, and lock it with the pin."
     },
     {
-     "t": "Cast",
-     "d": "Centrifugal: release the arm while keeping the flame on the crucible. Vacuum: pour in one stream into the flask while the vacuum runs."
+     "t": "Melt the metal",
+     "d": "Melt the metal in the crucible with a torch, adding a pinch of flux. Get it fully liquid and spinning, slightly above its flow point."
+    },
+    {
+     "t": "Load the flask",
+     "d": "Take the flask from the kiln at casting temperature and place it in the cradle, sprue facing the crucible, with the button side against the crucible opening."
+    },
+    {
+     "t": "Release",
+     "d": "Keep heating until the moment of release, then lift the torch away and let the pin go, all in one motion. Step back and let the arm spin down on its own."
     },
     {
      "t": "Cool and quench",
-     "d": "Let the button lose its red colour, then quench the flask in water to break out the investment."
+     "d": "Wait until the button loses its red glow, then quench the flask in water to break out the investment."
+    },
+    {
+     "t": "Compare with vacuum",
+     "d": "Centrifugal casting suits small, fine pieces and heavier metals like gold and platinum. Vacuum casting is gentler and easier for beginners and larger trees."
     }
    ],
    "specs": [
@@ -66,8 +79,8 @@
     "Note the flask temperature and metal temperature for every cast so you can repeat good results."
    ],
    "safety": [
-    "Keep the centrifugal machine in an enclosure or behind a shield.",
-    "Wear a face shield, leather apron, gloves and closed shoes."
+    "Use a caster with a splash guard, and never stand in line with the arm.",
+    "Face shield, leather gloves and apron for every cast."
    ],
    "eras": [
     "modern"
@@ -89,6 +102,98 @@
     "All pieces filled completely with sharp detail.",
     "The surface is smooth with little porosity.",
     "The button is solid and the sprues are full."
+   ],
+   "figs": [
+    {
+     "cap": "Centrifugal casting: the spinning arm throws metal from the crucible into the flask; a counterweight balances the arm.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        100,
+        6
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        40,
+        96,
+        240,
+        8
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        250,
+        84,
+        30,
+        32
+       ],
+       "f": "metal"
+      },
+      {
+       "t": "counterweight",
+       "x": 265,
+       "y": 134,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M100,86 l30,6 l0,16 l-30,6 z",
+       "f": "ember",
+       "o": 0.7
+      },
+      {
+       "t": "crucible",
+       "x": 115,
+       "y": 76,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        50,
+        82,
+        44,
+        36
+       ],
+       "f": "silver",
+       "o": 0.5,
+       "s": "line"
+      },
+      {
+       "t": "flask",
+       "x": 72,
+       "y": 134,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M160,40 A60,60 0 0 1 220,100",
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "p": "M220,100 l-6,-8 l10,0 z",
+       "f": "mith"
+      },
+      {
+       "t": "spin",
+       "x": 210,
+       "y": 50,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -111,24 +216,38 @@
    ],
    "steps": [
     {
-     "t": "Plan the order",
-     "d": "Put heavier pieces near the base of the tree and lighter ones higher up."
+     "t": "What a tree is",
+     "d": "A wax tree is several wax models joined by sprues to a central wax trunk so they cast in one flask. Good trees cast cleanly and save time and metal."
+    },
+    {
+     "t": "Plan the flask",
+     "d": "Know the flask's height and diameter. Leave at least 6 mm of investment between the waxes and the flask wall, and about 10 to 12 mm above the top waxes.",
+     "f": 0
+    },
+    {
+     "t": "Weigh the waxes",
+     "d": "Weigh the finished tree, including the rubber base. Multiply the wax weight by the metal's density ratio (about 10.5 for sterling, 15 to 16 for 18 ct) and add the button for the metal you'll need."
     },
     {
      "t": "Sprue each piece",
-     "d": "Attach a sprue to the thickest part of each wax, so metal flows from thick to thin."
+     "d": "Attach each wax at its thickest part with a sprue thick enough to feed it, angled up and away from the trunk at about 45 degrees. When the flask is turned over for casting, metal then runs downhill from the trunk into each piece."
     },
     {
-     "t": "Angle the sprues",
-     "d": "Fix sprues to the trunk angled upward at about 45°, so metal flows down and outward."
+     "t": "Build from the top down",
+     "d": "Start with the heaviest pieces near the base and finer pieces higher up, spiralling round the trunk so nothing touches its neighbour.",
+     "f": 0
     },
     {
-     "t": "Check clearances",
-     "d": "Keep pieces at least 5–10 mm from each other, from the flask wall and from the top of the investment."
+     "t": "Keep gaps",
+     "d": "Leave a few millimetres between pieces so investment fills between them. Touching waxes cast as one lump."
     },
     {
-     "t": "Weigh",
-     "d": "Weigh the finished tree, subtract the base, and multiply by the metal's density ratio to know how much metal to melt, plus extra for the button."
+     "t": "Seal the joins",
+     "d": "Smooth each join with a hot tool so it has no crease or gap, because sharp joins trap investment and cause flaws."
+    },
+    {
+     "t": "Clean and invest",
+     "d": "Dip the tree in debubbliser, let it dry, then invest under vacuum."
     }
    ],
    "specs": [
@@ -176,6 +295,181 @@
     "Sprues are attached at the thickest part of each piece.",
     "Pieces don't touch each other or the flask wall.",
     "Joins are smooth, with no gaps or sharp corners."
+   ],
+   "figs": [
+    {
+     "cap": "A wax tree: sprues angle up and out from the trunk at about 45°, heavy pieces low, fine pieces high, with space all round.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        150,
+        20,
+        10,
+        140
+       ],
+       "f": "ember",
+       "o": 0.7
+      },
+      {
+       "p": "M120,160 l70,0 l-10,10 l-50,0 z",
+       "f": "steel"
+      },
+      {
+       "t": "rubber base",
+       "x": 155,
+       "y": 178,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        155,
+        130,
+        125,
+        108
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        115,
+        100,
+        12
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        155,
+        115,
+        185,
+        93
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        195,
+        85,
+        11
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        155,
+        95,
+        125,
+        73
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        115,
+        65,
+        10
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        155,
+        80,
+        185,
+        58
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        195,
+        50,
+        9
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        155,
+        60,
+        125,
+        38
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        115,
+        30,
+        8
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        155,
+        45,
+        185,
+        23
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        195,
+        15,
+        7
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "≥ 6 mm to wall",
+       "x": 270,
+       "y": 60,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        250,
+        20,
+        250,
+        160
+       ],
+       "s": "mith",
+       "d": true,
+       "w": 1
+      },
+      {
+       "l": [
+        60,
+        20,
+        60,
+        160
+       ],
+       "s": "mith",
+       "d": true,
+       "w": 1
+      }
+     ]
+    }
    ]
   },
   {
@@ -199,28 +493,38 @@
    ],
    "steps": [
     {
-     "t": "Make the gallery rings",
-     "d": "Make a top gallery ring slightly smaller than the stone, and a lower ring smaller again so the basket tapers."
+     "t": "What it is",
+     "d": "A claw basket, or head, is a set of claws held by one or two wire rings (galleries) under the stone. Making one by hand lets you fit any stone size and design."
     },
     {
-     "t": "Mark the claws",
-     "d": "Mark the claw positions evenly round both rings with dividers."
+     "t": "Measure the stone",
+     "d": "Measure the stone's diameter and depth. The upper ring sits just under the girdle and is slightly smaller than the stone; the lower ring is smaller again near the culet.",
+     "f": 0
     },
     {
-     "t": "Solder the claws",
-     "d": "Solder the claw wires to the outside of the rings with hard solder, keeping every claw straight and the rings level."
+     "t": "Make the rings",
+     "d": "Make two rings from round or square wire, about 0.8 to 1.0 mm, solder them closed with hard solder and true them round on a mandrel."
+    },
+    {
+     "t": "Mark the claw positions",
+     "d": "Mark four or six equally spaced positions on each ring. A division plate or a paper template helps."
+    },
+    {
+     "t": "Notch and solder claws",
+     "d": "File small notches at each mark, then hold the claw wires (about 1.0 mm, longer than needed) in the notches with binding wire or a jig, and solder them to both rings with hard solder.",
+     "f": 0
     },
     {
      "t": "Shape the basket",
-     "d": "Taper the basket evenly so it narrows towards the base and the stone sits centred."
+     "d": "Bend the claws so they flare out evenly. Check from above that it's symmetrical and from the side that both rings are level."
     },
     {
-     "t": "Cut seats",
-     "d": "Seat the stone, mark the girdle height on each claw and cut the seats with a bur."
+     "t": "Fit the stone",
+     "d": "Cut seats into each claw just above the top ring with a setting bur, so the stone sits level with the girdle in all the seats."
     },
     {
-     "t": "Fit and set",
-     "d": "Solder the basket to the shank, then set the stone and finish the claw tips."
+     "t": "Solder to the ring",
+     "d": "Trim the claw ends below the lower ring, then solder the basket to the ring shank with medium solder."
     }
    ],
    "specs": [
@@ -269,6 +573,103 @@
    "checks": [
     "The basket is symmetrical when viewed from above.",
     "The stone sits level in the seats."
+   ],
+   "figs": [
+    {
+     "cap": "A hand-made claw basket: claws soldered to an upper ring just under the girdle and a smaller lower ring near the culet.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        100,
+        60,
+        220,
+        60
+       ],
+       "s": "mith",
+       "w": 1,
+       "d": true
+      },
+      {
+       "p": "M110,70 L210,70 L200,60 L120,60 Z",
+       "f": "mith",
+       "o": 0.4
+      },
+      {
+       "p": "M110,70 L160,130 L210,70",
+       "f": "mith",
+       "o": 0.25,
+       "s": "mith"
+      },
+      {
+       "p": "M120,80 L200,80",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M138,120 L182,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M140,140 L104,50",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M180,140 L216,50",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M152,140 L128,50",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M168,140 L192,50",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "upper ring",
+       "x": 250,
+       "y": 84,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "lower ring",
+       "x": 250,
+       "y": 124,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        204,
+        80,
+        246,
+        80
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        184,
+        120,
+        246,
+        120
+       ],
+       "s": "silver",
+       "w": 0.6
+      }
+     ]
+    }
    ]
   },
   {
@@ -293,28 +694,38 @@
    ],
    "steps": [
     {
-     "t": "Wrap the outline",
-     "d": "Wrap bezel wire tightly round the stone, following every curve and pushing it into the corners."
+     "t": "The challenge",
+     "d": "Freeform cabochons, beach stones and raw crystals don't have regular outlines or flat backs. The bezel must follow the stone's outline closely, and the stone needs support to sit level.",
+     "f": 0
     },
     {
-     "t": "Mark and cut",
-     "d": "Mark where the ends meet, cut, and solder the joint on a straight section if there is one."
+     "t": "Trace the stone",
+     "d": "Stand the stone on paper and trace round it, then check the height of the wall needed at several points, since an irregular stone's sides vary."
     },
     {
-     "t": "Check the fit",
-     "d": "The stone should drop in snugly with no rocking. Stretch or reshape gently if it's tight."
+     "t": "Form the bezel",
+     "d": "Wrap fine silver bezel strip around the stone, pressing it in with your fingers so it follows every curve. Mark the overlap and cut it."
+    },
+    {
+     "t": "Solder and true it",
+     "d": "Solder the join, re-fit it on the stone and shape it with pliers until it hugs the stone with no gaps."
+    },
+    {
+     "t": "Vary the height",
+     "d": "Trim the bezel height to follow the stone: taller where the stone's sides are steep, lower where they slope gently. Leave enough wall to fold over evenly everywhere.",
+     "f": 0
+    },
+    {
+     "t": "Support the stone",
+     "d": "For uneven backs, add a bearer wire inside, or pack the bezel with a sheet of card or a shim so the stone sits level and doesn't rock."
     },
     {
      "t": "Solder to the back",
-     "d": "Solder the bezel to the backing sheet, then saw away the excess."
+     "d": "Solder the bezel to a backplate, and pierce a window behind translucent stones to let light through."
     },
     {
-     "t": "Trim the height",
-     "d": "Trim the bezel height so it reaches just over the stone's edge; a tall uneven stone may need the height varied round the edge."
-    },
-    {
-     "t": "Push and burnish",
-     "d": "Push the bezel at opposite points first, then work round every curve and into the corners, and burnish smooth."
+     "t": "Push over",
+     "d": "Push the bezel over gradually, starting where the bezel is most supported, then working round. Burnish to finish."
     }
    ],
    "specs": [
@@ -362,6 +773,60 @@
    "checks": [
     "The bezel follows the stone's outline with no gaps.",
     "The stone doesn't move."
+   ],
+   "figs": [
+    {
+     "cap": "An irregular stone: the bezel follows its outline and varies in height, taller where the stone's sides are steep.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,120 C50,60 120,40 170,50 C240,60 270,90 250,120 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M56,140 L56,98 M254,140 L254,110",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "r": [
+        56,
+        120,
+        198,
+        20
+       ],
+       "f": "silver",
+       "o": 0.4
+      },
+      {
+       "t": "taller here",
+       "x": 40,
+       "y": 90,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "lower here",
+       "x": 280,
+       "y": 104,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "bearer / shim keeps it level",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -388,7 +853,8 @@
     },
     {
      "t": "Choose wax or lacquer",
-     "d": "Wax (microcrystalline) is easy, invisible and renewable, but wears off with handling. Lacquer is harder and lasts longer but can chip and is harder to repair. Use wax for rings and pieces that rub, lacquer for display pieces and brooches."
+     "d": "Wax (microcrystalline) is easy, invisible and renewable, but wears off with handling. Lacquer is harder and lasts longer but can chip and is harder to repair. Use wax for rings and pieces that rub, lacquer for display pieces and brooches.",
+     "f": 0
     },
     {
      "t": "Warm the piece",
@@ -451,6 +917,79 @@
    "checks": [
     "The coating is even and invisible, with no runs, bubbles or dust.",
     "Coated metal doesn't tarnish in a fortnight, while uncoated metal does."
+   ],
+   "figs": [
+    {
+     "cap": "Wax gives a soft, renewable protection; lacquer gives a harder, longer-lasting film. Both seal patinas against air and handling.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        90,
+        120,
+        30
+       ],
+       "f": "rose",
+       "o": 0.7
+      },
+      {
+       "r": [
+        30,
+        84,
+        120,
+        6
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "t": "wax: soft, renewable",
+       "x": 90,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        90,
+        120,
+        30
+       ],
+       "f": "rose",
+       "o": 0.7
+      },
+      {
+       "r": [
+        170,
+        82,
+        120,
+        8
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "t": "lacquer: harder film",
+       "x": 230,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "patina",
+       "x": 160,
+       "y": 60,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

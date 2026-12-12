@@ -22,7 +22,8 @@
    "steps": [
     {
      "t": "Know your torch and gas",
-     "d": "Store gas bottles upright, outside or in a ventilated place, and turn them off at the bottle when you finish. Check hoses and joints for leaks with soapy water: bubbles mean a leak. Fit flashback arrestors on oxygen-gas torches."
+     "d": "Store gas bottles upright, outside or in a ventilated place, and turn them off at the bottle when you finish. Check hoses and joints for leaks with soapy water: bubbles mean a leak. Fit flashback arrestors on oxygen-gas torches.",
+     "f": 0
     },
     {
      "t": "Keep a clear soldering area",
@@ -97,7 +98,100 @@
     "You can turn off the gas and find the fire extinguisher without looking.",
     "No loose hair, sleeves or jewellery when you use spinning tools."
    ],
-   "prereqs": []
+   "prereqs": [],
+   "figs": [
+    {
+     "cap": "A safe soldering corner: fireproof surface, clear of clutter, extraction or ventilation, a covered pickle pot and water to quench, with eye protection on.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        110,
+        280,
+        14
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        40,
+        90,
+        80,
+        20
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "t": "fireproof block",
+       "x": 80,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        140,
+        86,
+        40,
+        24
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "t": "quench",
+       "x": 160,
+       "y": 140,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        200,
+        80,
+        40,
+        30
+       ],
+       "f": "green",
+       "o": 0.5
+      },
+      {
+       "t": "pickle (lid)",
+       "x": 220,
+       "y": 140,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M100,30 l60,0 l20,30 l-100,0 z",
+       "f": "steel",
+       "o": 0.6
+      },
+      {
+       "t": "extraction",
+       "x": 130,
+       "y": 24,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "goggles on · gas off after use",
+       "x": 160,
+       "y": 170,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "metals-and-alloys",
@@ -188,6 +282,171 @@
    ],
    "prereqs": [
     "work-hardening"
+   ],
+   "figs": [
+    {
+     "cap": "Approximate melting points. Solders melt below the metal they join; platinum needs much more heat than gold or silver.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        120,
+        20,
+        60.0,
+        14
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "t": "easy silver solder",
+       "x": 114,
+       "y": 31,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "720°C",
+       "x": 184.0,
+       "y": 31,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        44,
+        74.4,
+        14
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "sterling silver",
+       "x": 114,
+       "y": 55,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "893°C",
+       "x": 198.4,
+       "y": 55,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        68,
+        80.1,
+        14
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "fine silver",
+       "x": 114,
+       "y": 79,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "961°C",
+       "x": 204.1,
+       "y": 79,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        92,
+        75.4,
+        14
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "t": "18 ct yellow",
+       "x": 114,
+       "y": 103,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "905°C",
+       "x": 199.4,
+       "y": 103,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        116,
+        90.4,
+        14
+       ],
+       "f": "rose",
+       "o": 0.85
+      },
+      {
+       "t": "copper",
+       "x": 114,
+       "y": 127,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "1085°C",
+       "x": 214.4,
+       "y": 127,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        140,
+        147.3,
+        14
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "t": "platinum",
+       "x": 114,
+       "y": 151,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "1768°C",
+       "x": 271.3,
+       "y": 151,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -278,6 +537,85 @@
    ],
    "prereqs": [
     "measuring-marking"
+   ],
+   "figs": [
+    {
+     "cap": "Ring blank length = (inside diameter + metal thickness) × π. Measure the middle of the metal, not the inside.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        90,
+        90,
+        50
+       ],
+       "s": "silver",
+       "w": 10
+      },
+      {
+       "c": [
+        90,
+        90,
+        45
+       ],
+       "s": "mith",
+       "w": 1,
+       "d": true
+      },
+      {
+       "l": [
+        45,
+        90,
+        135,
+        90
+       ],
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "t": "inside ⌀ + thickness",
+       "x": 90,
+       "y": 84,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        120,
+        130,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "blank = (ID + t) × π",
+       "x": 235,
+       "y": 110,
+       "c": "mith",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "e.g. (17.3 + 1.5) × 3.1416",
+       "x": 235,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "= 59.1 mm",
+       "x": 235,
+       "y": 166,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    }
    ]
   },
   {
@@ -310,7 +648,8 @@
     },
     {
      "t": "Draw three views",
-     "d": "Draw the piece from the top, the front and the side, lined up with each other on the page. Together they show every dimension. A ring also needs a view of the profile of the shank."
+     "d": "Draw the piece from the top, the front and the side, lined up with each other on the page. Together they show every dimension. A ring also needs a view of the profile of the shank.",
+     "f": 0
     },
     {
      "t": "Add the measurements",
@@ -370,6 +709,94 @@
    ],
    "prereqs": [
     "measuring-marking"
+   ],
+   "figs": [
+    {
+     "cap": "Three views at actual size: front, side and top, lined up so a measurement in one view matches the others.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        70,
+        90,
+        34
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "front",
+       "x": 70,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        150,
+        56,
+        20,
+        68
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "side",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M230,70 L290,70 L290,110 L230,110 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        260,
+        90,
+        12
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "top",
+       "x": 260,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        20,
+        56,
+        300,
+        56
+       ],
+       "s": "line",
+       "d": true,
+       "w": 0.8
+      },
+      {
+       "l": [
+        20,
+        124,
+        300,
+        124
+       ],
+       "s": "line",
+       "d": true,
+       "w": 0.8
+      }
+     ]
+    }
    ]
   },
   {
@@ -463,6 +890,197 @@
    ],
    "prereqs": [
     "bezel-setting"
+   ],
+   "figs": [
+    {
+     "cap": "Mohs hardness: each mineral scratches those below it. Pearls, opal and turquoise are soft and need protective settings and gentle cleaning.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        100,
+        20,
+        54,
+        14
+       ],
+       "f": "ember",
+       "o": 0.8
+      },
+      {
+       "t": "pearl",
+       "x": 94,
+       "y": 31,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "3",
+       "x": 158,
+       "y": 31,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        41,
+        99.0,
+        14
+       ],
+       "f": "ember",
+       "o": 0.8
+      },
+      {
+       "t": "turquoise",
+       "x": 94,
+       "y": 52,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "5.5",
+       "x": 203.0,
+       "y": 52,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        62,
+        108,
+        14
+       ],
+       "f": "ember",
+       "o": 0.8
+      },
+      {
+       "t": "opal",
+       "x": 94,
+       "y": 73,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "6",
+       "x": 212,
+       "y": 73,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        83,
+        126,
+        14
+       ],
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "quartz",
+       "x": 94,
+       "y": 94,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "7",
+       "x": 230,
+       "y": 94,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        104,
+        144,
+        14
+       ],
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "topaz",
+       "x": 94,
+       "y": 115,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "8",
+       "x": 248,
+       "y": 115,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        125,
+        162,
+        14
+       ],
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "sapphire",
+       "x": 94,
+       "y": 136,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "9",
+       "x": 266,
+       "y": 136,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        146,
+        180,
+        14
+       ],
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "diamond",
+       "x": 94,
+       "y": 157,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "10",
+       "x": 284,
+       "y": 157,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -486,7 +1104,8 @@
    "steps": [
     {
      "t": "Clean your files",
-     "d": "Brush files along the line of the teeth with a file card when they clog. Rub chalk into the teeth of fine files to stop metal sticking. Keep files for precious metal separate from those used on steel or base metal."
+     "d": "Brush files along the line of the teeth with a file card when they clog. Rub chalk into the teeth of fine files to stop metal sticking. Keep files for precious metal separate from those used on steel or base metal.",
+     "f": 0
     },
     {
      "t": "Store tools so they don't touch",
@@ -558,6 +1177,455 @@
    ],
    "prereqs": [
     "bench-setup"
+   ],
+   "figs": [
+    {
+     "cap": "Look after the tools that touch the work: clean files with a file card, polish hammer faces and stakes, smooth plier jaws, and keep steel dry.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        60,
+        120,
+        16
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        24,
+        60,
+        30,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        30,
+        60,
+        36,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        36,
+        60,
+        42,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        42,
+        60,
+        48,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        48,
+        60,
+        54,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        54,
+        60,
+        60,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        60,
+        60,
+        66,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        66,
+        60,
+        72,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        72,
+        60,
+        78,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        78,
+        60,
+        84,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        84,
+        60,
+        90,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        90,
+        60,
+        96,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        96,
+        60,
+        102,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        102,
+        60,
+        108,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        108,
+        60,
+        114,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        114,
+        60,
+        120,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        120,
+        60,
+        126,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        126,
+        60,
+        132,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        132,
+        60,
+        138,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "r": [
+        40,
+        90,
+        80,
+        30
+       ],
+       "f": "wood"
+      },
+      {
+       "l": [
+        44,
+        90,
+        44,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        48,
+        90,
+        48,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        52,
+        90,
+        52,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        56,
+        90,
+        56,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        60,
+        90,
+        60,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        64,
+        90,
+        64,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        68,
+        90,
+        68,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        72,
+        90,
+        72,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        76,
+        90,
+        76,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        80,
+        90,
+        80,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        84,
+        90,
+        84,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        88,
+        90,
+        88,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        92,
+        90,
+        92,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        96,
+        90,
+        96,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        100,
+        90,
+        100,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        104,
+        90,
+        104,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        108,
+        90,
+        108,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        112,
+        90,
+        112,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        116,
+        90,
+        116,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "file card",
+       "x": 80,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        190,
+        60,
+        60,
+        30
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        250,
+        66,
+        8,
+        18
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "polished face",
+       "x": 220,
+       "y": 110,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "no rust: oil or wax",
+       "x": 220,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -597,7 +1665,8 @@
     },
     {
      "t": "Snag test",
-     "d": "Run a cotton cloth or nylon stocking over claws, beads and edges. Anything that catches will catch on clothes and hair, so it needs smoothing."
+     "d": "Run a cotton cloth or nylon stocking over claws, beads and edges. Anything that catches will catch on clothes and hair, so it needs smoothing.",
+     "f": 0
     },
     {
      "t": "Check moving parts",
@@ -655,6 +1724,215 @@
    "prereqs": [
     "filing-finishing",
     "silver-soldering"
+   ],
+   "figs": [
+    {
+     "cap": "A final check before any piece leaves the bench: size, surface, joints, stones, snagging, moving parts and marks.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        20,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 32,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "size",
+       "x": 64,
+       "y": 32,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        41,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 53,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "surface",
+       "x": 64,
+       "y": 53,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        62,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 74,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "joints",
+       "x": 64,
+       "y": 74,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        83,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 95,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "stones",
+       "x": 64,
+       "y": 95,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        104,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 116,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "snag test",
+       "x": 64,
+       "y": 116,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        125,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 137,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "moving parts",
+       "x": 64,
+       "y": 137,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        146,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 158,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "marks + finish",
+       "x": 64,
+       "y": 158,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "t": "drag it over tights or a cloth",
+       "x": 230,
+       "y": 108,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        170,
+        104,
+        140,
+        104
+       ],
+       "s": "muted",
+       "w": 0.6
+      }
+     ]
+    }
    ]
   },
   {
@@ -686,7 +1964,8 @@
     },
     {
      "t": "Photograph it",
-     "d": "Take photos from several angles, including close-ups of damage. They protect both you and the customer."
+     "d": "Take photos from several angles, including close-ups of damage. They protect both you and the customer.",
+     "f": 0
     },
     {
      "t": "Agree the work",
@@ -750,6 +2029,133 @@
    "prereqs": [
     "gem-durability",
     "quality-control"
+   ],
+   "figs": [
+    {
+     "cap": "A repair envelope: who, what, condition notes, agreed work and price, and a photo reference, so nothing is in doubt at collection.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        20,
+        200,
+        140
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "t": "Customer",
+       "x": 76,
+       "y": 44,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        46,
+        244,
+        46
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "Item",
+       "x": 76,
+       "y": 64,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        66,
+        244,
+        66
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "Condition",
+       "x": 76,
+       "y": 84,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        86,
+        244,
+        86
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "Work agreed",
+       "x": 76,
+       "y": 104,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        106,
+        244,
+        106
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "Price / date",
+       "x": 76,
+       "y": 124,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        126,
+        244,
+        126
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "Photo ref",
+       "x": 76,
+       "y": 144,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        146,
+        244,
+        146
+       ],
+       "s": "line",
+       "w": 1
+      }
+     ]
+    }
    ]
   },
   {
@@ -791,7 +2197,8 @@
     },
     {
      "t": "Close the prongs",
-     "d": "Push the two sides of each V down over the crown with a pusher or pliers, working on opposite corners in turn. Press evenly; pointed stones break if forced."
+     "d": "Push the two sides of each V down over the crown with a pusher or pliers, working on opposite corners in turn. Press evenly; pointed stones break if forced.",
+     "f": 0
     },
     {
      "t": "Shape and finish",
@@ -844,6 +2251,39 @@
    "prereqs": [
     "prong-setting",
     "gem-durability"
+   ],
+   "figs": [
+    {
+     "cap": "A V-prong wraps the point of a pear, marquise or princess cut, protecting the tip that would otherwise chip.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,90 Q160,10 260,90 Q160,170 60,90 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M268,70 L250,90 L268,110",
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "p": "M52,70 L70,90 L52,110",
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "t": "V-prong over each point",
+       "x": 160,
+       "y": 170,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -884,7 +2324,8 @@
     },
     {
      "t": "Close the bars",
-     "d": "Push or tap the top of each bar so its edges fold over the girdles of the stones on both sides. Work along the row evenly."
+     "d": "Push or tap the top of each bar so its edges fold over the girdles of the stones on both sides. Work along the row evenly.",
+     "f": 0
     },
     {
      "t": "Finish the bars",
@@ -935,6 +2376,131 @@
    ],
    "prereqs": [
     "channel-setting"
+   ],
+   "figs": [
+    {
+     "cap": "Bar setting: a row of stones held between shared bars on each side, each bar closing over the girdles of the stones either side.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        50,
+        280,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        20,
+        116,
+        280,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        40,
+        64,
+        4,
+        52
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        100,
+        64,
+        4,
+        52
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        160,
+        64,
+        4,
+        52
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        220,
+        64,
+        4,
+        52
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        280,
+        64,
+        4,
+        52
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "c": [
+        72,
+        90,
+        22
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "c": [
+        132,
+        90,
+        22
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "c": [
+        192,
+        90,
+        22
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "c": [
+        252,
+        90,
+        22
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "t": "bars shared between stones",
+       "x": 160,
+       "y": 160,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -964,7 +2530,8 @@
     },
     {
      "t": "Make the tongue",
-     "d": "Make a strip that fits the slot, fold it back on itself to make a V-shaped spring, and add a thumb piece at the end. Work-harden it so it springs."
+     "d": "Make a strip that fits the slot, fold it back on itself to make a V-shaped spring, and add a thumb piece at the end. Work-harden it so it springs.",
+     "f": 0
     },
     {
      "t": "Fit the catch",
@@ -1028,6 +2595,69 @@
    "prereqs": [
     "box-construction",
     "work-hardening"
+   ],
+   "figs": [
+    {
+     "cap": "A box clasp: a folded spring tongue slides into the box and springs open behind the catch; press the thumb-piece to release.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        160,
+        60,
+        120,
+        60
+       ],
+       "s": "silver",
+       "w": 3,
+       "f": "panel"
+      },
+      {
+       "p": "M40,80 L200,80 L240,96 L200,100 L40,100",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M200,100 L230,108",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "r": [
+        270,
+        70,
+        20,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "box",
+       "x": 220,
+       "y": 140,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "spring tongue",
+       "x": 100,
+       "y": 70,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "thumb-piece",
+       "x": 300,
+       "y": 130,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    }
    ]
   },
   {
@@ -1050,28 +2680,38 @@
    ],
    "steps": [
     {
-     "t": "Draw the hook",
-     "d": "Draw a hook shape: a flat half-circle with a hooked end and a tab at the base for the rivet. Make two copies, one the mirror of the other."
+     "t": "What it is",
+     "d": "A sister hook is two mirror-image hooks on a pivot that close together into a ring. It's a traditional, secure clasp for chains and pocket watch chains.",
+     "f": 0
     },
     {
-     "t": "Saw both halves",
-     "d": "Glue the drawings on the sheet and saw both halves out together if possible, so they match."
+     "t": "Make the halves",
+     "d": "Saw two identical hook shapes from 1.0 to 1.2 mm sheet, one the mirror of the other. Each has a hooked tip and a pivot hole at the bottom."
     },
     {
-     "t": "File to match",
-     "d": "File both halves together, held side by side, so their outlines are identical. The hooked ends must overlap neatly when closed."
+     "t": "Fit the pivot",
+     "d": "Drill both pivot holes in the same place, line up the halves and rivet them together with a tube or wire rivet so they turn freely."
     },
     {
-     "t": "Drill and rivet",
-     "d": "Drill through both tabs at once and rivet them together with a wire rivet, firmly but not so tight that the hooks can't turn."
+     "t": "Add a loop",
+     "d": "Solder or rivet a loop or jump ring below the pivot to attach the chain."
     },
     {
-     "t": "Check the action",
-     "d": "The two halves should swing open and closed around the rivet and form a neat ring when closed, with the hooks catching each other."
+     "t": "Shape the tips",
+     "d": "File the tips so they overlap and close neatly, forming a full circle when closed.",
+     "f": 0
     },
     {
-     "t": "Attach and finish",
-     "d": "Add a jump ring to the base for the chain, harden the hooks by burnishing or tumbling, and polish."
+     "t": "Add a catch",
+     "d": "Some sister hooks have a sliding collar that holds the halves closed; make a short tube that slides over the bases."
+    },
+    {
+     "t": "Harden",
+     "d": "Hammer or tumble the hooks to harden them so they keep their shape."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish, and check the clasp opens and closes smoothly and can't open by accident."
     }
    ],
    "specs": [
@@ -1117,6 +2757,58 @@
    "prereqs": [
     "cold-connections",
     "piercing-saw"
+   ],
+   "figs": [
+    {
+     "cap": "A sister hook: two mirror-image hooks riveted on a common pivot that close together into a ring.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,150 L160,110 C160,60 110,40 100,80 C96,100 120,110 130,96",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M160,150 L160,110 C160,60 210,40 220,80 C224,100 200,110 190,96",
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "c": [
+        160,
+        140,
+        4
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        160,
+        160,
+        10
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "pivot rivet",
+       "x": 210,
+       "y": 144,
+       "c": "steel",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "mirror-image halves",
+       "x": 160,
+       "y": 24,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

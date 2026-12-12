@@ -7,27 +7,171 @@
    "level": 4,
    "time": "1–2 days",
    "summary": "A rigid oval bangle cut into two parts joined by a hinge on one side and a clasp on the other, so it opens to go round the wrist. It combines box or tube construction, hinge-making and a box clasp, and is a classic advanced bench project.",
-   "tools": ["Saw, files and drill", "Oval bracelet mandrel", "Joint tool for cutting tube square", "Hinge-pin draw plate or wire", "Soldering kit with a large flame", "Calliper"],
-   "materials": ["Sheet or rectangular wire for the band", "Thick-walled tube for the hinge knuckles", "Hard, medium and easy solder"],
-   "steps": [
-    {"t": "Size it", "d": "A hinged bangle opens, so it doesn't have to pass over the hand. Measure round the wrist and make an oval about 1–1.5 cm larger in circumference than the wrist."},
-    {"t": "Make the oval", "d": "Form the band round the oval mandrel and solder it closed with hard solder. Round and true it, then check it against the wrist size."},
-    {"t": "Mark the cut lines", "d": "Mark where the hinge and the clasp will go, directly opposite each other, usually with the hinge at the side and about a third of the bangle in the smaller opening part."},
-    {"t": "Seat the hinge knuckles", "d": "File a groove across the band where the hinge goes. Cut an odd number of knuckles (usually three or five) from tube with the joint tool so they are square and equal."},
-    {"t": "Solder the knuckles", "d": "Thread the knuckles on a steel wire as a spacer, coat it with anti-flux or graphite so it doesn't solder, and solder alternate knuckles to each side of the hinge line with medium solder. Then saw through the band beside the knuckles."},
-    {"t": "Cut and fit the clasp", "d": "Saw through the band at the clasp position and build a box clasp with a safety catch, soldering with easy solder."},
-    {"t": "Pin the hinge", "d": "Remove the steel spacer, push a work-hardened hinge pin through the knuckles, and rivet or spread its ends slightly so it can't slip out."},
-    {"t": "Finish and test", "d": "File, sand and polish. Open and close the bangle many times; it should swing smoothly, close flush and lock securely."}
+   "tools": [
+    "Saw, files and drill",
+    "Oval bracelet mandrel",
+    "Joint tool for cutting tube square",
+    "Hinge-pin draw plate or wire",
+    "Soldering kit with a large flame",
+    "Calliper"
    ],
-   "specs": [["Size", "Wrist + about 1–1.5 cm"], ["Knuckles", "Odd number, equal, cut square"], ["Solder order", "Hard band, medium hinge, easy clasp"]],
-   "pitfalls": ["Knuckles out of line, so the hinge binds.", "Solder flowing onto the spacer wire and locking the hinge.", "Cut lines not opposite each other, so the bangle closes crooked."],
-   "tips": ["Make the hinge and clasp on a copper practice bangle first.", "Leave a hair's gap between knuckles so they don't rub."],
-   "safety": ["Large pieces need lots of heat; use a hot, enclosed soldering area and long tongs."],
-   "eras": ["victorian", "edwardian", "modern"],
-   "related": ["hinge-making", "box-clasp", "bangle-making"],
-   "prereqs": ["hinge-making", "box-clasp", "bangle-making"],
-   "practice": ["Make a copper hinged bangle with a simple hook clasp.", "Make a silver hinged bangle with a box clasp and safety catch."],
-   "checks": ["The hinge swings smoothly with no wobble.", "The two halves close flush with no step.", "The clasp locks securely and the safety catch works."]
+   "materials": [
+    "Sheet or rectangular wire for the band",
+    "Thick-walled tube for the hinge knuckles",
+    "Hard, medium and easy solder"
+   ],
+   "steps": [
+    {
+     "t": "Size it",
+     "d": "A hinged bangle opens, so it doesn't have to pass over the hand. Measure round the wrist and make an oval about 1–1.5 cm larger in circumference than the wrist."
+    },
+    {
+     "t": "Make the oval",
+     "d": "Form the band round the oval mandrel and solder it closed with hard solder. Round and true it, then check it against the wrist size."
+    },
+    {
+     "t": "Mark the cut lines",
+     "d": "Mark where the hinge and the clasp will go, directly opposite each other, usually with the hinge at the side and about a third of the bangle in the smaller opening part.",
+     "f": 0
+    },
+    {
+     "t": "Seat the hinge knuckles",
+     "d": "File a groove across the band where the hinge goes. Cut an odd number of knuckles (usually three or five) from tube with the joint tool so they are square and equal."
+    },
+    {
+     "t": "Solder the knuckles",
+     "d": "Thread the knuckles on a steel wire as a spacer, coat it with anti-flux or graphite so it doesn't solder, and solder alternate knuckles to each side of the hinge line with medium solder. Then saw through the band beside the knuckles."
+    },
+    {
+     "t": "Cut and fit the clasp",
+     "d": "Saw through the band at the clasp position and build a box clasp with a safety catch, soldering with easy solder."
+    },
+    {
+     "t": "Pin the hinge",
+     "d": "Remove the steel spacer, push a work-hardened hinge pin through the knuckles, and rivet or spread its ends slightly so it can't slip out."
+    },
+    {
+     "t": "Finish and test",
+     "d": "File, sand and polish. Open and close the bangle many times; it should swing smoothly, close flush and lock securely."
+    }
+   ],
+   "specs": [
+    [
+     "Size",
+     "Wrist + about 1–1.5 cm"
+    ],
+    [
+     "Knuckles",
+     "Odd number, equal, cut square"
+    ],
+    [
+     "Solder order",
+     "Hard band, medium hinge, easy clasp"
+    ]
+   ],
+   "pitfalls": [
+    "Knuckles out of line, so the hinge binds.",
+    "Solder flowing onto the spacer wire and locking the hinge.",
+    "Cut lines not opposite each other, so the bangle closes crooked."
+   ],
+   "tips": [
+    "Make the hinge and clasp on a copper practice bangle first.",
+    "Leave a hair's gap between knuckles so they don't rub."
+   ],
+   "safety": [
+    "Large pieces need lots of heat; use a hot, enclosed soldering area and long tongs."
+   ],
+   "eras": [
+    "victorian",
+    "edwardian",
+    "modern"
+   ],
+   "related": [
+    "hinge-making",
+    "box-clasp",
+    "bangle-making"
+   ],
+   "prereqs": [
+    "hinge-making",
+    "box-clasp",
+    "bangle-making"
+   ],
+   "practice": [
+    "Make a copper hinged bangle with a simple hook clasp.",
+    "Make a silver hinged bangle with a box clasp and safety catch."
+   ],
+   "checks": [
+    "The hinge swings smoothly with no wobble.",
+    "The two halves close flush with no step.",
+    "The clasp locks securely and the safety catch works."
+   ],
+   "figs": [
+    {
+     "cap": "A hinged bangle: an oval hollow or solid band cut into two parts, with a knuckle hinge on one side and a box or tongue clasp opposite.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,30 C240,30 270,80 270,100 C270,140 220,160 160,160 C100,160 50,140 50,100 C50,80 80,30 160,30 Z",
+       "s": "gold",
+       "w": 8
+      },
+      {
+       "r": [
+        40,
+        92,
+        20,
+        18
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "hinge",
+       "x": 36,
+       "y": 84,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "r": [
+        262,
+        92,
+        16,
+        18
+       ],
+       "f": "mith"
+      },
+      {
+       "t": "clasp",
+       "x": 284,
+       "y": 84,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        40,
+        100,
+        280,
+        100
+       ],
+       "s": "muted",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "cut line",
+       "x": 160,
+       "y": 96,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "curb-chain",
@@ -36,26 +180,155 @@
    "level": 2,
    "time": "Several hours",
    "summary": "A chain of round or oval links twisted so they lie flat, then often filed or ground on their faces for sparkle. Curb chain is strong and popular for bracelets and neck chains, and making it by hand builds speed and consistency.",
-   "tools": ["Mandrel rod or knitting needle", "Saw or cutters", "Flat-nose pliers (two pairs)", "Soldering kit with fine tip", "Rawhide mallet and steel block", "Flat file"],
-   "materials": ["Round wire, about 1–1.5 mm", "Easy or medium solder, or fusing for fine silver"],
-   "steps": [
-    {"t": "Coil the wire", "d": "Anneal the wire and wind it tightly round a mandrel rod to make a long coil. The rod size sets the link size."},
-    {"t": "Cut the links", "d": "Saw along the coil to cut it into rings. Sawn ends meet flush and solder cleanly."},
-    {"t": "Close and solder half the links", "d": "Close half the rings so the ends meet perfectly, and solder them closed."},
-    {"t": "Join in threes", "d": "Use an open ring to join two soldered rings, close it and solder it. Repeat, then join the groups together until the chain is the right length."},
-    {"t": "Twist the links", "d": "Hold the chain on a rod or in two hands and twist it so each link turns about 90 degrees against the next. The links then lie flat in the curb pattern."},
-    {"t": "Flatten", "d": "Lay the chain on a steel block and tap it with a rawhide mallet, or pass it between rolls, so the links lie flat."},
-    {"t": "File the faces (optional)", "d": "File or grind both flat faces of the chain evenly to make a diamond-cut curb. Finish with a clasp at each end."}
+   "tools": [
+    "Mandrel rod or knitting needle",
+    "Saw or cutters",
+    "Flat-nose pliers (two pairs)",
+    "Soldering kit with fine tip",
+    "Rawhide mallet and steel block",
+    "Flat file"
    ],
-   "specs": [["Wire", "About 1–1.5 mm"], ["Links", "All soldered closed"], ["Twist", "About 90 degrees per link"]],
-   "pitfalls": ["Uneven links from a loose coil.", "Solder that fills the links and stops them moving.", "Twisting unevenly, so some sections don't lie flat."],
-   "tips": ["Count links per centimetre on your first sample to plan longer chains.", "Fine silver links can be fused instead of soldered."],
-   "safety": ["Use a fine flame and tweezers; small links heat very quickly."],
-   "eras": ["roman", "victorian", "modern"],
-   "related": ["cable-chain", "jump-rings", "chain-repair"],
-   "prereqs": ["jump-rings", "pick-soldering"],
-   "practice": ["Make 10 cm of curb chain in copper.", "Make a silver curb bracelet with a toggle clasp."],
-   "checks": ["Every link is soldered and moves freely.", "The chain lies flat along its whole length.", "The links are all the same size."]
+   "materials": [
+    "Round wire, about 1–1.5 mm",
+    "Easy or medium solder, or fusing for fine silver"
+   ],
+   "steps": [
+    {
+     "t": "Coil the wire",
+     "d": "Anneal the wire and wind it tightly round a mandrel rod to make a long coil. The rod size sets the link size."
+    },
+    {
+     "t": "Cut the links",
+     "d": "Saw along the coil to cut it into rings. Sawn ends meet flush and solder cleanly."
+    },
+    {
+     "t": "Close and solder half the links",
+     "d": "Close half the rings so the ends meet perfectly, and solder them closed."
+    },
+    {
+     "t": "Join in threes",
+     "d": "Use an open ring to join two soldered rings, close it and solder it. Repeat, then join the groups together until the chain is the right length."
+    },
+    {
+     "t": "Twist the links",
+     "d": "Hold the chain on a rod or in two hands and twist it so each link turns about 90 degrees against the next. The links then lie flat in the curb pattern.",
+     "f": 0
+    },
+    {
+     "t": "Flatten",
+     "d": "Lay the chain on a steel block and tap it with a rawhide mallet, or pass it between rolls, so the links lie flat."
+    },
+    {
+     "t": "File the faces (optional)",
+     "d": "File or grind both flat faces of the chain evenly to make a diamond-cut curb. Finish with a clasp at each end."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "About 1–1.5 mm"
+    ],
+    [
+     "Links",
+     "All soldered closed"
+    ],
+    [
+     "Twist",
+     "About 90 degrees per link"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven links from a loose coil.",
+    "Solder that fills the links and stops them moving.",
+    "Twisting unevenly, so some sections don't lie flat."
+   ],
+   "tips": [
+    "Count links per centimetre on your first sample to plan longer chains.",
+    "Fine silver links can be fused instead of soldered."
+   ],
+   "safety": [
+    "Use a fine flame and tweezers; small links heat very quickly."
+   ],
+   "eras": [
+    "roman",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "cable-chain",
+    "jump-rings",
+    "chain-repair"
+   ],
+   "prereqs": [
+    "jump-rings",
+    "pick-soldering"
+   ],
+   "practice": [
+    "Make 10 cm of curb chain in copper.",
+    "Make a silver curb bracelet with a toggle clasp."
+   ],
+   "checks": [
+    "Every link is soldered and moves freely.",
+    "The chain lies flat along its whole length.",
+    "The links are all the same size."
+   ],
+   "figs": [
+    {
+     "cap": "Curb chain: oval links twisted so they lie flat when the chain is laid down. Twist the whole length evenly, then flatten.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,90 a22,12 -20 1 1 44,0 a22,12 -20 1 1 -44,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M64,90 a22,12 20 1 1 44,0 a22,12 20 1 1 -44,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M98,90 a22,12 -20 1 1 44,0 a22,12 -20 1 1 -44,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M132,90 a22,12 20 1 1 44,0 a22,12 20 1 1 -44,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M166,90 a22,12 -20 1 1 44,0 a22,12 -20 1 1 -44,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M200,90 a22,12 20 1 1 44,0 a22,12 20 1 1 -44,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M234,90 a22,12 -20 1 1 44,0 a22,12 -20 1 1 -44,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M268,90 a22,12 20 1 1 44,0 a22,12 20 1 1 -44,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "links twisted to lie flat",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "pearl-drilling",
@@ -64,25 +337,192 @@
    "level": 2,
    "time": "5–15 min per pearl",
    "summary": "Drilling a straight, clean hole into or through a pearl so it can be glued onto a peg or strung. Pearls are soft and easily chipped or cracked, so this teaches gentle, controlled drilling.",
-   "tools": ["Pearl vice or clamp with soft jaws", "Pin vice or flex shaft at low speed", "Fine twist drills (0.6–1 mm)", "Magnification"],
-   "materials": ["Pearls", "Water"],
-   "steps": [
-    {"t": "Choose the drilling spot", "d": "Turn the pearl to find its best face and any blemishes. Drill through a blemish where possible so it's hidden under the cap or bead."},
-    {"t": "Clamp gently", "d": "Hold the pearl in a pearl vice with soft jaws. Don't tighten too hard; pearls crack under pressure."},
-    {"t": "Start the hole", "d": "Start drilling slowly, straight towards the centre, with a little water on the drill to cool it and clear the dust."},
-    {"t": "Drill in short pecks", "d": "Drill a little, withdraw, clear the dust, and continue. For a half-drilled pearl stop at about half to two-thirds of the way through."},
-    {"t": "For through-holes, drill from both sides", "d": "Drill halfway from one side, turn the pearl and drill from the other to meet in the middle. This stops the nacre chipping where the drill breaks out."},
-    {"t": "Check and clean", "d": "Check the hole is straight and clean, then rinse and dry the pearl."}
+   "tools": [
+    "Pearl vice or clamp with soft jaws",
+    "Pin vice or flex shaft at low speed",
+    "Fine twist drills (0.6–1 mm)",
+    "Magnification"
    ],
-   "specs": [["Drill", "0.6–1 mm"], ["Speed", "Slow, with water"], ["Half-drilled depth", "About half to two-thirds"]],
-   "pitfalls": ["Clamping too tightly and cracking the pearl.", "Drilling too fast, which burns the nacre.", "Breaking through on one side and chipping the surface."],
-   "tips": ["Practise on cheap freshwater pearls first.", "A drill that wanders makes a pearl sit crooked on its peg."],
-   "safety": ["Pearl dust is irritating; keep it damp."],
-   "eras": ["modern"],
-   "related": ["pearl-cup-setting", "pearl-knotting", "drilling"],
-   "prereqs": ["drilling", "gem-durability"],
-   "practice": ["Half-drill five freshwater pearls and fit them on pegs.", "Through-drill three pearls from both sides."],
-   "checks": ["The hole is straight and central.", "There are no chips or cracks around the hole.", "The pearl sits straight on its peg."]
+   "materials": [
+    "Pearls",
+    "Water"
+   ],
+   "steps": [
+    {
+     "t": "Know the drill sizes",
+     "d": "Pearls are drilled with very fine drills, about 0.6 to 1.0 mm, at low speed. Half-drilled pearls go about two-thirds of the way through; full-drilled go right through for stringing.",
+     "f": 0
+    },
+    {
+     "t": "Hold the pearl securely",
+     "d": "Use a pearl vice, or a wooden block with a hole, so the pearl can't spin. Pearls slip and scratch easily."
+    },
+    {
+     "t": "Find the best spot",
+     "d": "Turn the pearl to find its best side and any small blemish to drill through, which hides it."
+    },
+    {
+     "t": "Keep it cool",
+     "d": "Drill slowly with light pressure and a drop of water as coolant. Heat discolours and cracks nacre."
+    },
+    {
+     "t": "Clear the dust",
+     "d": "Lift the drill often to clear nacre dust, which packs into the hole and makes the drill grab."
+    },
+    {
+     "t": "Drill straight",
+     "d": "Keep the drill perpendicular to the pearl. For full drilling, drill halfway from each side so the holes meet in the middle without chipping the exit.",
+     "f": 0
+    },
+    {
+     "t": "Enlarge carefully",
+     "d": "To enlarge an old hole, use a pearl reamer or a drill only slightly bigger. Large jumps chip the nacre."
+    },
+    {
+     "t": "Clean",
+     "d": "Rinse the pearl in clean water and dry it with a soft cloth."
+    }
+   ],
+   "specs": [
+    [
+     "Drill",
+     "0.6–1 mm"
+    ],
+    [
+     "Speed",
+     "Slow, with water"
+    ],
+    [
+     "Half-drilled depth",
+     "About half to two-thirds"
+    ]
+   ],
+   "pitfalls": [
+    "Clamping too tightly and cracking the pearl.",
+    "Drilling too fast, which burns the nacre.",
+    "Breaking through on one side and chipping the surface."
+   ],
+   "tips": [
+    "Practise on cheap freshwater pearls first.",
+    "A drill that wanders makes a pearl sit crooked on its peg."
+   ],
+   "safety": [
+    "Pearl dust is irritating; keep it damp."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "pearl-cup-setting",
+    "pearl-knotting",
+    "drilling"
+   ],
+   "prereqs": [
+    "drilling",
+    "gem-durability"
+   ],
+   "practice": [
+    "Half-drill five freshwater pearls and fit them on pegs.",
+    "Through-drill three pearls from both sides."
+   ],
+   "checks": [
+    "The hole is straight and central.",
+    "There are no chips or cracks around the hole.",
+    "The pearl sits straight on its peg."
+   ],
+   "figs": [
+    {
+     "cap": "Drilling pearls: half-drilled for cups and pegs; full-drilled from both sides so the holes meet in the middle without chipping the exit.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        90,
+        90,
+        46
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "r": [
+        87,
+        90,
+        6,
+        46
+       ],
+       "f": "void",
+       "o": 0.6
+      },
+      {
+       "t": "half-drilled (⅔)",
+       "x": 90,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        230,
+        90,
+        46
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "r": [
+        227,
+        44,
+        6,
+        92
+       ],
+       "f": "void",
+       "o": 0.6
+      },
+      {
+       "l": [
+        230,
+        20,
+        230,
+        40
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M230,40 l-4,-7 l8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "p": "M230,160 l-4,-7 l8,0 z",
+       "f": "ember"
+      },
+      {
+       "l": [
+        230,
+        160,
+        230,
+        140
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "from both sides",
+       "x": 230,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "split-shank",
@@ -91,25 +531,157 @@
    "level": 3,
    "time": "Half a day",
    "summary": "A ring whose shank divides into two or more bands as it rises to the top, giving an open, airy look round a centre stone. It teaches careful sawing, filing and symmetry on both sides of a ring.",
-   "tools": ["Saw and files", "Ring mandrel and rawhide mallet", "Calliper and dividers", "Soldering kit"],
-   "materials": ["Rectangular wire, wider than usual", "Hard solder"],
-   "steps": [
-    {"t": "Make a wide band", "d": "Make a ring from wider-than-usual rectangular wire and solder the seam at the bottom with hard solder. Round it and check the size."},
-    {"t": "Mark the split", "d": "Mark a centre line round the band with dividers, and mark where the split starts on each side, the same distance from the bottom on both."},
-    {"t": "Saw the split", "d": "Drill a small hole at each starting point and saw along the centre line up to the top, so the band divides into two strips."},
-    {"t": "Spread the strips", "d": "Gently open the strips with a tapered tool or by bending, so they form a smooth V on each side. Keep both sides symmetrical."},
-    {"t": "Add the head", "d": "Solder a setting or head between the strips at the top, or let the strips curve round the stone themselves."},
-    {"t": "File and finish", "d": "File all edges smooth, round the inside of the split, check symmetry from the front and finish."}
+   "tools": [
+    "Saw and files",
+    "Ring mandrel and rawhide mallet",
+    "Calliper and dividers",
+    "Soldering kit"
    ],
-   "specs": [["Wire", "Wider than a normal band"], ["Split", "Same start point on both sides"], ["Joints", "Hard solder"]],
-   "pitfalls": ["Splits that start at different heights on each side.", "Sawing off the centre line, so one strip is thinner.", "Sharp edges inside the split."],
-   "tips": ["Look at the ring in a mirror to check symmetry.", "Cast split shanks are common, but fabricating one teaches the shape."],
-   "safety": ["Hold the ring in a ring clamp when sawing."],
-   "eras": ["retro", "modern"],
-   "related": ["ring-shank", "ring-head-assembly", "piercing-saw"],
-   "prereqs": ["ring-shank", "piercing-saw"],
-   "practice": ["Make a copper split shank with no stone.", "Make a silver split shank with a bezel set at the top."],
-   "checks": ["Both sides split at the same height.", "The two strips are the same width.", "The ring is symmetrical from the front."]
+   "materials": [
+    "Rectangular wire, wider than usual",
+    "Hard solder"
+   ],
+   "steps": [
+    {
+     "t": "What it is",
+     "d": "A split shank divides into two or more bands as it rises to the head, giving a wide, open look while staying comfortable on the finger.",
+     "f": 0
+    },
+    {
+     "t": "Design it",
+     "d": "Draw the shank from the side and top. Decide where the split starts, usually at the sides, and how far apart the bands spread under the head."
+    },
+    {
+     "t": "Make the shank",
+     "d": "Make the shank from a wide, thick wire or strip. At the split point, saw down the middle of the strip toward the top."
+    },
+    {
+     "t": "Spread the bands",
+     "d": "Anneal and gently spread the two bands apart with a tapered tool or pliers, so they curve evenly outward.",
+     "f": 0
+    },
+    {
+     "t": "Shape the head area",
+     "d": "Bend each band so it meets the head at the right angle. Check symmetry from above."
+    },
+    {
+     "t": "Fit the head",
+     "d": "File seats in the band tops for the head and solder it in place with a lower-melting solder."
+    },
+    {
+     "t": "Round and size",
+     "d": "Round the ring on a mandrel and check size, keeping the split even."
+    },
+    {
+     "t": "Finish",
+     "d": "File the inside of the split smooth, so it doesn't catch, and polish."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "Wider than a normal band"
+    ],
+    [
+     "Split",
+     "Same start point on both sides"
+    ],
+    [
+     "Joints",
+     "Hard solder"
+    ]
+   ],
+   "pitfalls": [
+    "Splits that start at different heights on each side.",
+    "Sawing off the centre line, so one strip is thinner.",
+    "Sharp edges inside the split."
+   ],
+   "tips": [
+    "Look at the ring in a mirror to check symmetry.",
+    "Cast split shanks are common, but fabricating one teaches the shape."
+   ],
+   "safety": [
+    "Hold the ring in a ring clamp when sawing."
+   ],
+   "eras": [
+    "retro",
+    "modern"
+   ],
+   "related": [
+    "ring-shank",
+    "ring-head-assembly",
+    "piercing-saw"
+   ],
+   "prereqs": [
+    "ring-shank",
+    "piercing-saw"
+   ],
+   "practice": [
+    "Make a copper split shank with no stone.",
+    "Make a silver split shank with a bezel set at the top."
+   ],
+   "checks": [
+    "Both sides split at the same height.",
+    "The two strips are the same width.",
+    "The ring is symmetrical from the front."
+   ],
+   "figs": [
+    {
+     "cap": "A split shank: one band divides into two as it rises, spreading under the head.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,170 C80,170 70,90 120,60 L150,40",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M160,170 C240,170 250,90 200,60 L170,40",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M110,110 C100,80 120,60 150,48",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M210,110 C220,80 200,60 170,48",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        160,
+        32,
+        14
+       ],
+       "f": "mith",
+       "o": 0.7,
+       "s": "mith"
+      },
+      {
+       "t": "split starts",
+       "x": 300,
+       "y": 140,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "l": [
+        214,
+        112,
+        270,
+        130
+       ],
+       "s": "ember",
+       "w": 0.6
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "dome-ring",
@@ -118,25 +690,163 @@
    "level": 2,
    "time": "2–4 hours",
    "summary": "A ring with a smooth domed top made from a dapped disc soldered onto a band. It teaches doming, fitting a curved part to a ring, and soldering hollow forms, which need an air hole.",
-   "tools": ["Dapping block and punches", "Disc cutter or saw", "Ring mandrel", "Soldering kit", "Files"],
-   "materials": ["Sheet about 0.8–1 mm", "Band or shank wire", "Hard and medium solder"],
-   "steps": [
-    {"t": "Cut and dome the disc", "d": "Cut a disc and dome it in the dapping block, moving to smaller depressions until it's the height you want. Anneal as needed."},
-    {"t": "Level the edge", "d": "Rub the dome's edge on sandpaper on a flat surface so it sits flat with no gaps."},
-    {"t": "Make the shank", "d": "Make and solder a shank with hard solder, round it, and file a flat on top where the dome will sit."},
-    {"t": "Drill an air hole", "d": "Drill a small hole where the dome will cover it, in the shank or the back of the dome. Hollow forms burst or won't solder without one."},
-    {"t": "Solder the dome", "d": "Solder the dome onto the shank or a backplate with medium solder, heating the heavier part more."},
-    {"t": "File and finish", "d": "File the joint smooth so the dome flows into the shank, then finish."}
+   "tools": [
+    "Dapping block and punches",
+    "Disc cutter or saw",
+    "Ring mandrel",
+    "Soldering kit",
+    "Files"
    ],
-   "specs": [["Sheet", "About 0.8–1 mm"], ["Air hole", "Always"], ["Edge", "Sanded flat"]],
-   "pitfalls": ["No air hole, so the dome bulges or the joint fails.", "A wavy edge that leaves gaps.", "Thinning the dome too much in the dapping block."],
-   "tips": ["Hide the air hole on the inside of the ring.", "A domed top is a good base for granulation or a set stone."],
-   "safety": ["Never heat a sealed hollow form; trapped air expands."],
-   "eras": ["modern"],
-   "related": ["doming-dapping", "box-construction", "ring-shank"],
-   "prereqs": ["doming-dapping", "ring-shank"],
-   "practice": ["Make a copper ring with a plain domed top.", "Make a silver dome ring with a small stone set in the top."],
-   "checks": ["There is no gap where the dome meets the shank.", "The dome is smooth and evenly curved.", "The air hole is hidden."]
+   "materials": [
+    "Sheet about 0.8–1 mm",
+    "Band or shank wire",
+    "Hard and medium solder"
+   ],
+   "steps": [
+    {
+     "t": "Plan it",
+     "d": "A domed ring has a curved, puffy top made from a domed sheet, often over a shank or a bezel wall. Decide whether it'll be hollow or solid, and the dome's diameter and height.",
+     "f": 0
+    },
+    {
+     "t": "Make the dome",
+     "d": "Cut a disc, anneal it and dome it in a dapping block, working from large to small depressions until it's the shape you want."
+    },
+    {
+     "t": "Make the base",
+     "d": "For a hollow dome, make a backplate or a bezel wall that the dome sits on. Drill a small vent hole in the back."
+    },
+    {
+     "t": "Solder the dome",
+     "d": "Sand the dome's edge flat, flux, and solder it to the base with hard solder, heating the base first."
+    },
+    {
+     "t": "Make the shank",
+     "d": "Make the shank from half-round or flat wire and size it."
+    },
+    {
+     "t": "Join them",
+     "d": "File a seat in the shank or the base so the dome sits snugly, and solder with medium solder, keeping the dome upright."
+    },
+    {
+     "t": "Finish the inside",
+     "d": "File the inside of the ring smooth and comfortable."
+    },
+    {
+     "t": "Finish the dome",
+     "d": "Polish, texture, or add stones. Domes catch light beautifully when polished."
+    }
+   ],
+   "specs": [
+    [
+     "Sheet",
+     "About 0.8–1 mm"
+    ],
+    [
+     "Air hole",
+     "Always"
+    ],
+    [
+     "Edge",
+     "Sanded flat"
+    ]
+   ],
+   "pitfalls": [
+    "No air hole, so the dome bulges or the joint fails.",
+    "A wavy edge that leaves gaps.",
+    "Thinning the dome too much in the dapping block."
+   ],
+   "tips": [
+    "Hide the air hole on the inside of the ring.",
+    "A domed top is a good base for granulation or a set stone."
+   ],
+   "safety": [
+    "Always vent hollow forms before soldering; trapped air can burst the joint."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "doming-dapping",
+    "box-construction",
+    "ring-shank"
+   ],
+   "prereqs": [
+    "doming-dapping",
+    "ring-shank"
+   ],
+   "practice": [
+    "Make a copper ring with a plain domed top.",
+    "Make a silver dome ring with a small stone set in the top."
+   ],
+   "checks": [
+    "There is no gap where the dome meets the shank.",
+    "The dome is smooth and evenly curved.",
+    "The air hole is hidden."
+   ],
+   "figs": [
+    {
+     "cap": "A domed ring: a domed disc soldered to a base with a vent hole, then joined to the shank.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,60 C100,60 90,170 160,170 C230,170 220,60 160,60",
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "p": "M110,60 C110,10 210,10 210,60 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "r": [
+        110,
+        58,
+        100,
+        6
+       ],
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        62,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "t": "vent hole",
+       "x": 250,
+       "y": 64,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        164,
+        62,
+        246,
+        62
+       ],
+       "s": "ember",
+       "w": 0.6
+      },
+      {
+       "t": "domed disc",
+       "x": 250,
+       "y": 30,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
+   ]
   }
  ]
 }

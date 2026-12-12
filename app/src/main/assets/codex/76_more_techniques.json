@@ -21,28 +21,39 @@
    ],
    "steps": [
     {
-     "t": "Mark and drill",
-     "d": "Mark the stone centres, then drill a pilot hole a little smaller than the stone for light to come through."
+     "t": "What it is",
+     "d": "Bead setting holds a stone with small beads of metal raised from the surrounding surface with a graver, then rounded with a beading tool. Bright-cutting the surrounding metal frames each stone.",
+     "f": 0
+    },
+    {
+     "t": "Lay out",
+     "d": "Mark the stone's centre and drill a pilot hole about half its diameter."
     },
     {
      "t": "Cut the seat",
-     "d": "Open the hole with a setting bur the stone's size until the girdle sits just below the surface and the table is level."
+     "d": "Open the hole with a setting bur the stone's diameter, to a depth where the table sits just below the surface."
+    },
+    {
+     "t": "Place the stone",
+     "d": "Drop the stone in and check it sits level with its girdle just below the surface."
     },
     {
      "t": "Raise the beads",
-     "d": "With an onglette graver, push into the metal beside the seat and lift a chip of metal towards the stone. Raise four beads for a single stone, or share beads between neighbours in a row."
-    },
-    {
-     "t": "Push the beads over",
-     "d": "Push each raised chip over the girdle so it holds the stone, checking the stone stays level."
+     "d": "With a sharp onglette graver, cut into the metal a short way from the stone and push forward and up, raising a curl of metal that leans onto the girdle. Usually four beads per stone.",
+     "f": 0
     },
     {
      "t": "Round the beads",
-     "d": "Seat a beading tool over each chip and rock it to form a round bead that grips the stone."
+     "d": "Press a beading tool of the right size over each bead and rock it in small circles to form a neat dome."
     },
     {
      "t": "Bright-cut",
-     "d": "With a flat graver, cut clean bright facets around the beads to frame the stone and remove the rough metal left by the raising."
+     "d": "With a flat graver, cut away the metal around the beads in clean, bright planes, often in a square or star shape, so the stone and beads stand out.",
+     "f": 0
+    },
+    {
+     "t": "Check",
+     "d": "Push on the stone with a pin to check it's tight. Look under magnification for cracked beads."
     }
    ],
    "specs": [
@@ -95,6 +106,121 @@
     "Each stone is level and the same height as its neighbours.",
     "Beads are round, polished and the same size.",
     "Bright-cut walls are clean and mirror-bright."
+   ],
+   "figs": [
+    {
+     "cap": "Bead setting: raise four beads from the metal onto the girdle with a graver, round them with a beading tool, and bright-cut around them.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        30,
+        120,
+        120
+       ],
+       "f": "silver",
+       "o": 0.5
+      },
+      {
+       "r": [
+        70,
+        40,
+        100,
+        100
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        120,
+        90,
+        30
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "c": [
+        142.63642461335039,
+        112.61840579537171,
+        6
+       ],
+       "f": "silver",
+       "s": "ink",
+       "w": 0.8
+      },
+      {
+       "c": [
+        97.37698424064419,
+        112.63181738066872,
+        6
+       ],
+       "f": "silver",
+       "s": "ink",
+       "w": 0.8
+      },
+      {
+       "c": [
+        97.37279079084352,
+        67.37237521512556,
+        6
+       ],
+       "f": "silver",
+       "s": "ink",
+       "w": 0.8
+      },
+      {
+       "c": [
+        142.63223287173642,
+        67.37739990099519,
+        6
+       ],
+       "f": "silver",
+       "s": "ink",
+       "w": 0.8
+      },
+      {
+       "t": "bead",
+       "x": 220,
+       "y": 60,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        148,
+        66,
+        216,
+        58
+       ],
+       "s": "ink",
+       "w": 0.6
+      },
+      {
+       "t": "bright-cut",
+       "x": 220,
+       "y": 140,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        172,
+        140,
+        216,
+        138
+       ],
+       "s": "mith",
+       "w": 0.6
+      }
+     ]
+    }
    ]
   },
   {
@@ -117,24 +243,38 @@
    ],
    "steps": [
     {
-     "t": "Choose the metal and stone",
-     "d": "Use only very hard stones such as diamond, sapphire and ruby, and a band made from a spring-tempered alloy thick enough to keep its grip."
+     "t": "What it is",
+     "d": "A tension setting holds the stone between the two ends of a ring shank by the spring pressure of the metal alone, so the stone appears to float. It's demanding and needs very hard metal and a hard stone.",
+     "f": 0
     },
     {
-     "t": "Form the band",
-     "d": "Make the band with an open gap a little narrower than the stone, and work-harden it fully by hammering or rolling."
+     "t": "Choose the stone",
+     "d": "Only use hard, tough stones: diamond, sapphire or ruby. Softer stones crack under the pressure."
     },
     {
-     "t": "Cut the seats",
-     "d": "Cut a matching groove into each end of the gap at exactly the same height and angle, so the girdle bears evenly on both sides."
+     "t": "Choose the metal",
+     "d": "Use a metal that is hard and springy, such as specially hardened gold, platinum alloys or titanium made for tension rings. Ordinary sterling or soft gold slowly relaxes and the stone falls out."
     },
     {
-     "t": "Spread and fit",
-     "d": "Spread the gap slightly with the stretcher or vise, slide the stone into both grooves and let the band close on it."
+     "t": "Make a strong shank",
+     "d": "Make the shank thick and heavy, so it can spring. Work-harden or heat-treat it as the alloy needs."
     },
     {
-     "t": "Check the grip",
-     "d": "Inspect from every angle that the girdle sits fully in both grooves, then press on the stone to make sure it can't move."
+     "t": "Cut the gap",
+     "d": "Saw a gap slightly narrower than the stone's girdle, at the top of the ring."
+    },
+    {
+     "t": "Cut the grooves",
+     "d": "Cut matching grooves into both faces of the gap with a hart bur or graver, at the same height, to grip the girdle. The fit must be exact.",
+     "f": 0
+    },
+    {
+     "t": "Spread and seat",
+     "d": "Spread the shank apart with a tool, drop the stone into the grooves, and let the shank spring back to grip it."
+    },
+    {
+     "t": "Check",
+     "d": "The stone must be level and unable to move under firm pressure. Many jewellers send tension settings to specialists; failures lose the stone."
     }
    ],
    "specs": [
@@ -180,6 +320,74 @@
    ],
    "checks": [
     "The stone is held by tension alone and doesn't move."
+   ],
+   "figs": [
+    {
+     "cap": "Tension setting: the stone sits in grooves cut in both ends of a strong, springy shank, held only by the metal's spring pressure.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M140,40 C60,40 50,160 160,160 C270,160 260,40 180,40",
+       "s": "silver",
+       "w": 16
+      },
+      {
+       "p": "M140,46 L160,34 L180,46 L160,72 Z",
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "l": [
+        108,
+        40,
+        132,
+        40
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M132,40 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "l": [
+        212,
+        40,
+        188,
+        40
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M188,40 l4,7 l-8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "spring pressure",
+       "x": 160,
+       "y": 100,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "grooves grip the girdle",
+       "x": 160,
+       "y": 20,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -202,24 +410,37 @@
    ],
    "steps": [
     {
-     "t": "Know your alloy",
-     "d": "Nickel white golds are bright and hard but can cause skin reactions. Palladium white golds are softer, greyer and easier to work."
+     "t": "Know the two types",
+     "d": "White gold is gold alloyed with whitening metals. Nickel white golds are hard, springy and whiter; palladium white golds are softer, more malleable and kinder to skin, but cost more. Many people react to nickel, and it's restricted in some countries.",
+     "f": 0
     },
     {
-     "t": "Anneal carefully",
-     "d": "Anneal nickel white gold to a dull red and quench straight away; letting it cool slowly leaves it hard and prone to cracking."
+     "t": "Expect rhodium plating",
+     "d": "Most white golds are slightly yellow-grey. They're usually rhodium plated for a bright white finish, which wears and needs re-plating every year or two on rings."
     },
     {
-     "t": "Work in small steps",
-     "d": "Roll and bend in small reductions and anneal often. Nickel white gold cracks if pushed too far between anneals."
+     "t": "Anneal correctly",
+     "d": "Nickel white gold is hard and can crack. Anneal it to a dull red, hold briefly and quench once the glow fades; don't work it while it's hard. Palladium white golds anneal like yellow gold."
     },
     {
-     "t": "Solder with white solder",
-     "d": "Use white gold solder of the same karat so joins don't show yellow, and flux well against firescale."
+     "t": "Use white solder",
+     "d": "Use white gold solder of the same carat. Nickel white solders flow higher and less easily, so heat the whole piece well and flux generously."
     },
     {
-     "t": "Finish and plate",
-     "d": "Polish fully, then rhodium plate for a bright white finish. Tell the customer the plating will wear and need renewing."
+     "t": "Watch for cracks",
+     "d": "Nickel white gold can crack in pickle or when soldered under stress. Anneal before soldering anything heavily worked, and inspect joints with a loupe."
+    },
+    {
+     "t": "Polish separately",
+     "d": "Use separate mops for white gold so yellow gold or silver compound doesn't stain it."
+    },
+    {
+     "t": "Plate last",
+     "d": "After polishing and cleaning thoroughly, the piece goes to rhodium plating. Any residue or fingerprint shows through the plating."
+    },
+    {
+     "t": "Tell the customer",
+     "d": "Explain that white gold is plated, will look warmer as it wears, and can be re-plated."
     }
    ],
    "specs": [
@@ -266,6 +487,93 @@
    "checks": [
     "The band has no cracks.",
     "Rhodium plating is even."
+   ],
+   "figs": [
+    {
+     "cap": "White gold types: nickel alloys are hard and whiter but some people react to them; palladium alloys are softer and skin-friendly. Both are often rhodium plated.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        40,
+        120,
+        100
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        170,
+        40,
+        120,
+        100
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "r": [
+        30,
+        40,
+        120,
+        8
+       ],
+       "f": "ink"
+      },
+      {
+       "r": [
+        170,
+        40,
+        120,
+        8
+       ],
+       "f": "ink"
+      },
+      {
+       "t": "nickel white",
+       "x": 90,
+       "y": 80,
+       "c": "void",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "hard, springy",
+       "x": 90,
+       "y": 100,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "palladium white",
+       "x": 230,
+       "y": 80,
+       "c": "void",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "soft, skin-friendly",
+       "x": 230,
+       "y": 100,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "rhodium plating",
+       "x": 160,
+       "y": 30,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -289,28 +597,38 @@
    ],
    "steps": [
     {
-     "t": "Make the solder powder",
-     "d": "File a strip of solder into fine filings and mix them with a little powdered borax."
+     "t": "Why powder solder",
+     "d": "Filigree has hundreds of tiny joints where wires touch. Powder solder settles into every contact point at once, which would be impossible with snipped pallions."
     },
     {
-     "t": "Flux the work",
-     "d": "Brush liquid flux over the whole filigree panel so it wets every contact."
+     "t": "Make or buy powder",
+     "d": "Buy filigree solder powder, or file a stick of solder into fine filings and mix them with a little powdered flux.",
+     "f": 0
+    },
+    {
+     "t": "Assemble tightly",
+     "d": "Pack the frame and fill so every wire touches its neighbours. Solder can't bridge gaps; loose pieces fall out later."
+    },
+    {
+     "t": "Flux",
+     "d": "Brush or spray liquid flux over the whole piece, or dip it, and let it dry a little."
     },
     {
      "t": "Sprinkle the solder",
-     "d": "Sieve a light, even dusting of solder powder over the work. Too much fills the spaces between wires."
+     "d": "Sprinkle the powder lightly and evenly over the surface from a salt shaker or folded paper. A little goes a long way; too much blobs and fills the openings.",
+     "f": 0
     },
     {
-     "t": "Dry out",
-     "d": "Warm the piece gently so the flux dries without bubbling and lifting the wires."
+     "t": "Heat from below",
+     "d": "Put the piece on a mesh tripod and heat evenly from underneath with a soft, bushy flame, so the whole piece comes up to temperature together."
     },
     {
-     "t": "Heat evenly",
-     "d": "Bring the whole panel up to temperature together with a soft flame. The solder flashes along the joints in one go."
+     "t": "Watch for the flash",
+     "d": "The solder flows in a quick bright flash across the piece. Remove the heat immediately; fine wires melt seconds later."
     },
     {
-     "t": "Pickle and check",
-     "d": "Pickle and look for joints that didn't take. Re-flux and add a little powder only where needed."
+     "t": "Clean and check",
+     "d": "Pickle, rinse, and check every wire is attached by tapping gently. Resolder loose areas with a touch more powder."
     }
    ],
    "specs": [
@@ -359,6 +677,400 @@
    "checks": [
     "Every contact point is joined.",
     "No solder floods between the wires."
+   ],
+   "figs": [
+    {
+     "cap": "Filigree soldering: sprinkle fine powder solder lightly over the fluxed piece, then heat evenly from below until the solder flashes.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        80,
+        70,
+        160,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M90,90 c0,-14 20,-14 20,0 c0,14 -20,14 -20,0",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M120,90 c0,-14 20,-14 20,0 c0,14 -20,14 -20,0",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M150,90 c0,-14 20,-14 20,0 c0,14 -20,14 -20,0",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M180,90 c0,-14 20,-14 20,0 c0,14 -20,14 -20,0",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M210,90 c0,-14 20,-14 20,0 c0,14 -20,14 -20,0",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "c": [
+        90,
+        60,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        113,
+        71,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        136,
+        62,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        159,
+        73,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        182,
+        64,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        205,
+        75,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        228,
+        66,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        101,
+        77,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        124,
+        68,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        147,
+        79,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        170,
+        70,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        193,
+        61,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        216,
+        72,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        239,
+        63,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        112,
+        74,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        135,
+        65,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        158,
+        76,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        181,
+        67,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        204,
+        78,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        227,
+        69,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        100,
+        60,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        123,
+        71,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        146,
+        62,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        169,
+        73,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        192,
+        64,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        215,
+        75,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        238,
+        66,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        111,
+        77,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        134,
+        68,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        157,
+        79,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        180,
+        70,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        203,
+        61,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        226,
+        72,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        99,
+        63,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        122,
+        74,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        145,
+        65,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        168,
+        76,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        191,
+        67,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        214,
+        78,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        237,
+        69,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "sprinkle lightly",
+       "x": 160,
+       "y": 46,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        60,
+        118,
+        260,
+        118
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "p": "M160,170 C150,150 170,140 160,124 C175,140 170,150 160,170 Z",
+       "f": "ember"
+      },
+      {
+       "t": "even heat below",
+       "x": 240,
+       "y": 150,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -382,28 +1094,38 @@
    ],
    "steps": [
     {
-     "t": "Cut the relief",
-     "d": "Engrave, chase or engine-turn a pattern into the surface. Deeper cuts will show as darker colour under the enamel."
+     "t": "What it is",
+     "d": "Basse-taille is translucent enamel over a carved, engraved or chased metal surface. Where the metal is deeper, the enamel is thicker and darker, so the carving reads as light and shade through the colour."
     },
     {
-     "t": "Clean the metal",
-     "d": "Degrease and pickle so the cut surface is bright; brightness is what shines through transparent enamel."
+     "t": "Carve the ground",
+     "d": "Engrave, chase or etch the design into the recess, using depth for shading. Deeper cuts become darker tones.",
+     "f": 0
     },
     {
-     "t": "Counter-enamel",
-     "d": "Fire a coat of enamel on the back so the piece doesn't warp."
+     "t": "Use the right metal",
+     "d": "Fine silver and high-carat gold give the brightest result. Sterling can cloud some colours; depletion gild it first if you use it."
     },
     {
-     "t": "Wet-pack transparent enamel",
-     "d": "Pack a thin, even layer of washed transparent enamel over the relief and fire."
+     "t": "Clean and brighten",
+     "d": "The metal shine is what lights the enamel. Bright-cut or polish the carving, then degrease. Don't touch it."
     },
     {
-     "t": "Build the layers",
-     "d": "Add and fire more thin layers until the surface is just above the metal edges."
+     "t": "Wet-pack thin coats",
+     "d": "Pack translucent enamel in thin, even coats. Fire each coat. The first coat should cover the carving without filling it."
     },
     {
-     "t": "Stone and polish",
-     "d": "Stone the enamel level with alundum stones and water, then fire once more or polish to a gloss."
+     "t": "Build up",
+     "d": "Add coats until the enamel is level with the surround. Darker shading appears naturally where it's thicker over deep carving.",
+     "f": 0
+    },
+    {
+     "t": "Stone and refire",
+     "d": "Stone the surface flat under water, rinse well and fire to glaze."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish the metal borders, keeping the enamel away from the mop."
     }
    ],
    "specs": [
@@ -455,6 +1177,49 @@
     "The pattern shows clearly through the enamel.",
     "Deeper areas look darker and shallow areas lighter, as planned.",
     "The enamel is clear, with no bubbles or cloudiness."
+   ],
+   "figs": [
+    {
+     "cap": "Basse-taille: translucent enamel over carved metal. Deeper carving holds thicker enamel, which looks darker.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,70 L60,70 L60,90 C100,140 140,90 180,130 C220,150 240,100 260,90 L260,70 L300,70 L300,150 L20,150 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M60,70 L260,70 L260,90 C240,100 220,150 180,130 C140,90 100,140 60,90 Z",
+       "f": "blue",
+       "o": 0.55
+      },
+      {
+       "t": "light",
+       "x": 120,
+       "y": 100,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "dark",
+       "x": 180,
+       "y": 112,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "carved metal",
+       "x": 160,
+       "y": 168,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -479,28 +1244,37 @@
    ],
    "steps": [
     {
+     "t": "What it is",
+     "d": "Sand casting presses a model into fine, oil-bound casting sand (often called Delft clay) in a two-part frame, then pours metal into the impression. It needs no wax, kiln or investment, and the model can be reused.",
+     "f": 0
+    },
+    {
+     "t": "Prepare the model",
+     "d": "Use a solid, smooth model with no undercuts: a carved piece, an existing object or a metal original. Dust it with talc so it releases cleanly."
+    },
+    {
      "t": "Pack the first half",
-     "d": "Fill the first flask half with sand and press it down firmly and evenly."
+     "d": "Place the lower frame on a flat board, fill it with sand and pack it hard with a mallet. Scrape it level."
     },
     {
      "t": "Press the model",
-     "d": "Press the model halfway into the sand, dust with parting powder, fit the second half and pack it too."
+     "d": "Press the model halfway into the sand. Dust the surface with parting powder."
     },
     {
-     "t": "Open and remove",
-     "d": "Separate the halves carefully and lift the model out, leaving a clean impression in both."
+     "t": "Pack the second half",
+     "d": "Put the upper frame on, aligned with its pins, and pack sand over the model. Pack firmly so the sand holds its shape."
     },
     {
-     "t": "Cut sprue and vents",
-     "d": "Cut a funnel-shaped sprue from the top of the flask to the impression, and thin vents so air can escape."
+     "t": "Open and cut the sprue",
+     "d": "Separate the halves carefully, lift out the model, and cut a funnel and sprue from the top edge down to the cavity. Add thin vents from the far side."
     },
     {
-     "t": "Melt and pour",
-     "d": "Close the flask, melt the metal with a little flux, and pour in one steady, quick stream."
+     "t": "Pour",
+     "d": "Close the frames, stand them upright, and pour the molten metal smoothly into the funnel in one stream."
     },
     {
-     "t": "Break out",
-     "d": "Let it cool, open the flask, cut off the sprue and finish the casting."
+     "t": "Remove and clean",
+     "d": "Let it cool a few minutes, open the frames and lift out the casting. Quench, pickle and saw off the sprue. The sand can be reused after sieving."
     }
    ],
    "specs": [
@@ -527,8 +1301,8 @@
     "Reuse the sand, but scrape off the burnt layer that touched the metal."
    ],
    "safety": [
-    "Pour over a tray of sand, never over concrete, which can spall when hot metal hits it.",
-    "Wear leather boots, a face shield and cotton or wool clothing when pouring."
+    "Face shield, leather gloves and apron.",
+    "Oil-bound sand smokes when metal is poured; ventilate well."
    ],
    "eras": [
     "bronze-age",
@@ -548,6 +1322,103 @@
    ],
    "checks": [
     "The casting is complete with clean edges."
+   ],
+   "figs": [
+    {
+     "cap": "Sand casting: the model is pressed into packed sand in a two-part frame, lifted out, then a sprue is cut and metal poured in.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        20,
+        200,
+        70
+       ],
+       "f": "ember",
+       "o": 0.25,
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "r": [
+        60,
+        90,
+        200,
+        70
+       ],
+       "f": "ember",
+       "o": 0.25,
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "c": [
+        160,
+        90,
+        28
+       ],
+       "f": "void",
+       "s": "silver"
+      },
+      {
+       "p": "M150,20 l20,0 l-6,30 l-8,0 z",
+       "f": "void",
+       "s": "silver"
+      },
+      {
+       "l": [
+        186,
+        96,
+        240,
+        110
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "upper half",
+       "x": 70,
+       "y": 34,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "lower half",
+       "x": 70,
+       "y": 154,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "sprue",
+       "x": 180,
+       "y": 36,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "cavity",
+       "x": 160,
+       "y": 94,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "vent",
+       "x": 240,
+       "y": 122,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

@@ -21,28 +21,38 @@
    ],
    "steps": [
     {
-     "t": "Size the halo",
-     "d": "Make or choose a halo frame whose inner edge sits just outside the centre stone's girdle, so the small stones frame it closely."
+     "t": "What it is",
+     "d": "A halo is a ring of small stones surrounding a centre stone. It makes the centre look bigger and adds sparkle. Each small stone is usually bead set or micro-claw set.",
+     "f": 0
     },
     {
-     "t": "Lay out the small stones",
-     "d": "Space the small stones evenly round the frame on paper or wax, adjusting the gaps so they meet without a large space at the end. Match their size and colour."
+     "t": "Plan the layout",
+     "d": "Choose the centre stone size and the melee size, often 1 to 1.5 mm. The number of stones depends on the halo's circumference: count = circumference ÷ (stone size + gap)."
     },
     {
-     "t": "Assemble before setting",
-     "d": "Solder the halo frame, the centre head and the shank together first, and pre-polish everything. Heat after setting can damage stones, so all soldering comes first."
+     "t": "Make or cast the halo",
+     "d": "Most halos are cast from CAD models or made by hand from a frame with a gallery. The halo must leave enough metal between stones for beads or claws."
     },
     {
-     "t": "Set the halo stones",
-     "d": "Drill and seat each small stone with a setting bur, then bead-set or claw-set it, working round the halo and keeping every stone level and the same height."
+     "t": "Set the centre last?",
+     "d": "Usually the halo is set first, then the centre stone, so the centre isn't at risk while you work on the halo."
+    },
+    {
+     "t": "Drill and seat",
+     "d": "Drill and bur a seat for each melee, all to the same depth so the tables form an even ring."
+    },
+    {
+     "t": "Set the melee",
+     "d": "Raise beads or bend micro claws over each melee under a microscope, as in pavé."
+    },
+    {
+     "t": "Bright-cut",
+     "d": "Bright-cut the inner and outer edges of the halo for a clean frame.",
+     "f": 0
     },
     {
      "t": "Set the centre",
-     "d": "Set the centre stone last, in its head."
-    },
-    {
-     "t": "Check everything",
-     "d": "Check every stone under magnification for movement, level and chips, and make sure no bead or claw is sharp."
+     "d": "Set the centre stone in its claws or bezel, then check every stone under magnification."
     }
    ],
    "specs": [
@@ -91,6 +101,221 @@
    "checks": [
     "Halo stones are evenly spaced around the centre stone.",
     "All stones are level."
+   ],
+   "figs": [
+    {
+     "cap": "A halo: a ring of small stones around the centre stone. Count ≈ circumference ÷ (stone size + gap).",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        34
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "c": [
+        210.0,
+        90.0,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        206.98463608141094,
+        107.10099331317853,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        198.3022411081049,
+        122.13935789801343,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        185.00003830125976,
+        133.30124807595672,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        168.68246695613607,
+        139.24037741077547,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        151.3176637076574,
+        139.2404004503078,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        135.0000766025782,
+        133.30131441565072,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        121.69784417670202,
+        122.13945953633635,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        113.01540929777579,
+        107.10111799106909,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        110.00000000017604,
+        90.00013267948967,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        113.01531853973317,
+        72.89913136483241,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        121.69767360735787,
+        57.86074374053578,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        134.99984679507833,
+        46.69881826404222,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        151.31740238013157,
+        40.75964562910361,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        168.68220562848796,
+        40.75957651050661,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        184.99980849340784,
+        46.69861924496017,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        198.30207053822133,
+        57.860438825567044,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        206.98454532270662,
+        72.89875733116078,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "t": "centre",
+       "x": 160,
+       "y": 94,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "melee halo",
+       "x": 260,
+       "y": 30,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -135,7 +360,8 @@
     },
     {
      "t": "Set from the centre out",
-     "d": "Set the centre stone first, then work outward, setting opposite stones in turn. Push each claw over gently so it touches all the stones it holds."
+     "d": "Set the centre stone first, then work outward, setting opposite stones in turn. Push each claw over gently so it touches all the stones it holds.",
+     "f": 0
     },
     {
      "t": "Check and finish",
@@ -190,6 +416,139 @@
     "All stones are level and at the same height.",
     "Stones touch or sit evenly spaced with no gaps.",
     "Every stone is tight and the claws are smooth."
+   ],
+   "figs": [
+    {
+     "cap": "A cluster: a centre stone ringed by smaller stones on a domed gallery. Set from the centre outward so you can reach every claw.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        22
+       ],
+       "f": "mith",
+       "o": 0.7,
+       "s": "mith"
+      },
+      {
+       "c": [
+        200.0,
+        90.0,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        188.2842712474619,
+        118.2842712474619,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        160.0,
+        130.0,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        131.7157287525381,
+        118.2842712474619,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        120.0,
+        90.0,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        131.7157287525381,
+        61.7157287525381,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        160.0,
+        50.0,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        188.2842712474619,
+        61.71572875253809,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "t": "1",
+       "x": 160,
+       "y": 94,
+       "c": "void",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "2 → outward",
+       "x": 160,
+       "y": 160,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        160,
+        90,
+        60
+       ],
+       "s": "gold",
+       "w": 2,
+       "d": true
+      },
+      {
+       "t": "gallery",
+       "x": 240,
+       "y": 30,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -212,28 +571,37 @@
    ],
    "steps": [
     {
-     "t": "Make two fronts",
-     "d": "Cut and finish both fronts at the same time, usually 15–20 mm across, so they match. Sand the edges together."
+     "t": "Know the parts",
+     "d": "A cufflink has a decorative face, a post or chain, and a back that holds it in the cuff: a fixed bar, a swivel toggle, a chain link to a second face, or a whale-back. Most bench jewellers buy swivel backs and make the faces.",
+     "f": 0
     },
     {
-     "t": "Choose the fixing",
-     "d": "Chain and solid-bar links are made by hand. Swivel backs are bought as findings and soldered on."
+     "t": "Size the face",
+     "d": "Faces are usually 15 to 20 mm across. Smaller faces slip through the buttonhole; larger ones look heavy."
     },
     {
-     "t": "Make the joining bar or chain",
-     "d": "For a solid link, use a short post about 15 mm long between front and back. For a chain link, use a short length of strong chain, with soldered links."
+     "t": "Make the faces",
+     "d": "Make two matching faces: domed, textured, engraved or stone-set. Make them together so they match."
     },
     {
-     "t": "Solder the fixing",
-     "d": "Solder the fixing to the centre of each front with easy solder, checking from the side that it stands straight."
+     "t": "Fit the post",
+     "d": "The post or swivel finding must be about 15 to 18 mm long from the face to the toggle, so it passes through two layers of cuff fabric."
     },
     {
-     "t": "Match and finish",
-     "d": "Compare the pair side by side, adjust until they match, and polish."
+     "t": "Solder",
+     "d": "Solder the finding's base to the back of the face with medium solder, centred and upright. If the finding has a spring or swivel, keep heat away from the moving parts or attach after soldering."
+    },
+    {
+     "t": "Toggle-and-chain style",
+     "d": "For chain cufflinks, make two faces, each with a soldered loop, and join them with a short length of strong chain."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish the faces and check the swivel turns freely and the toggle locks flat."
     },
     {
      "t": "Test",
-     "d": "Fit them through a shirt cuff. They should pass through easily and stay closed."
+     "d": "Try them through a real shirt cuff to check the length."
     }
    ],
    "specs": [
@@ -284,6 +652,102 @@
     "The pair matches in size and shape.",
     "They pass through a shirt cuff and stay closed when worn.",
     "No sharp edges catch the fabric."
+   ],
+   "figs": [
+    {
+     "cap": "A swivel cufflink: decorative face, post about 15 to 18 mm long through the cuff, and a toggle that turns flat to lock.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        50,
+        14,
+        80
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        54,
+        86,
+        120,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        174,
+        60,
+        14,
+        60
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        181,
+        90,
+        4
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        80,
+        40,
+        50,
+        100
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "t": "shirt cuff",
+       "x": 105,
+       "y": 156,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "face",
+       "x": 47,
+       "y": 40,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "toggle",
+       "x": 220,
+       "y": 94,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        54,
+        110,
+        174,
+        110
+       ],
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "15–18 mm",
+       "x": 114,
+       "y": 124,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -304,28 +768,37 @@
    ],
    "steps": [
     {
-     "t": "Check the rules",
-     "d": "Find out whether your country requires hallmarking and the weight thresholds; in the UK they are 7.78 g for silver, 1 g for gold, 0.5 g for platinum and 1 g for palladium."
+     "t": "Know your rules",
+     "d": "Hallmarking laws differ by country. In the UK and Ireland, items above set weights must be hallmarked by an assay office before sale; in many other countries, including Australia and the USA, marking is voluntary but must be accurate if used.",
+     "f": 0
+    },
+    {
+     "t": "Use the right alloys",
+     "d": "Every part, including solder, must meet the standard: for example 925 for sterling, 750 for 18 ct. Use solders made for that standard, and avoid low-grade findings."
+    },
+    {
+     "t": "Finish to pre-polish",
+     "d": "Send work at the pre-polish stage. Marking dents the surface slightly, and you'll polish afterwards."
+    },
+    {
+     "t": "Leave a place for the mark",
+     "d": "Plan a flat area big enough for the marks, usually inside a ring shank or on a clasp. The assay office may laser-mark delicate pieces."
+    },
+    {
+     "t": "Don't set stones first",
+     "d": "Send pieces before setting stones, especially fragile ones. Striking marks can crack stones."
     },
     {
      "t": "Register a sponsor's mark",
-     "d": "In the UK, register a sponsor's (maker's) mark with an assay office before sending work."
+     "d": "In compulsory countries, register your maker's (sponsor's) mark with the assay office before you send anything."
     },
     {
-     "t": "Use standard materials",
-     "d": "Make the whole piece in the declared fineness, with solders that keep it above standard."
+     "t": "Pack and label",
+     "d": "Bag each item separately with its standard, count and weight written on the paperwork."
     },
     {
-     "t": "Leave a space",
-     "d": "Leave a flat, accessible area for the mark, often inside a ring shank or on a clasp."
-    },
-    {
-     "t": "Send before final polish",
-     "d": "Send pieces before the final polish, because marking can distort the surface around it."
-    },
-    {
-     "t": "Finish",
-     "d": "Re-polish and set stones after the pieces return, if needed."
+     "t": "After marking",
+     "d": "Polish and finish. Don't remove or alter the marks; that's an offence in hallmarking countries."
     }
    ],
    "specs": [
@@ -375,6 +848,127 @@
     "The piece contains no base-metal parts or low-grade solder that would fail an assay.",
     "There's a smooth, flat space for the mark where it won't show from the front.",
     "You know which assay office or standard applies to you."
+   ],
+   "figs": [
+    {
+     "cap": "A typical UK-style hallmark set: sponsor's mark, fineness, assay office mark and, optionally, a date letter.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        60,
+        50,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "ABC",
+       "x": 55,
+       "y": 86,
+       "c": "silver",
+       "a": "m",
+       "z": 14
+      },
+      {
+       "t": "sponsor",
+       "x": 55,
+       "y": 124,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        60,
+        50,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "925",
+       "x": 125,
+       "y": 86,
+       "c": "silver",
+       "a": "m",
+       "z": 14
+      },
+      {
+       "t": "fineness",
+       "x": 125,
+       "y": 124,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        60,
+        50,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "⚓",
+       "x": 195,
+       "y": 86,
+       "c": "silver",
+       "a": "m",
+       "z": 14
+      },
+      {
+       "t": "office",
+       "x": 195,
+       "y": 124,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        240,
+        60,
+        50,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "y",
+       "x": 265,
+       "y": 86,
+       "c": "silver",
+       "a": "m",
+       "z": 14
+      },
+      {
+       "t": "date",
+       "x": 265,
+       "y": 124,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "struck after pre-polish, before stone setting",
+       "x": 160,
+       "y": 160,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -393,28 +987,37 @@
    ],
    "steps": [
     {
-     "t": "Incomplete fill",
-     "d": "Rounded, unfilled edges mean the metal or flask was too cold, the sprue too thin, or not enough force or metal."
+     "t": "Look before you file",
+     "d": "Inspect every casting under good light and magnification before cleaning up. The defect tells you what to change next time.",
+     "f": 0
     },
     {
      "t": "Shrinkage porosity",
-     "d": "Ragged holes near the sprue or in thick parts mean the sprue was too thin or on the wrong part, so the piece fed itself as it cooled."
+     "d": "Spongy, jagged holes at the thickest part or near the sprue. The metal shrank as it cooled and wasn't fed. Fix: thicker or shorter sprues to heavy parts, or a bigger button."
     },
     {
      "t": "Gas porosity",
-     "d": "Small round holes spread through the metal mean overheated metal, dirty scrap or too little flux."
+     "d": "Round, smooth bubbles spread through the casting. Gas was absorbed by overheated or dirty metal. Fix: clean metal, reducing flame, don't overheat."
     },
     {
-     "t": "Fins and flashing",
-     "d": "Thin fins of metal show the investment cracked, usually from heating the flask too fast or handling it too soon."
+     "t": "Misruns",
+     "d": "Incomplete edges or missing detail. The metal froze before filling. Fix: hotter flask or metal, wider sprues, more force."
     },
     {
-     "t": "Bubbles (nodules)",
-     "d": "Little balls of metal on the surface are air bubbles that clung to the wax in the investment; debubble and paint the wax with investment or a wetting agent."
+     "t": "Fins and flash",
+     "d": "Thin metal sheets sticking out where the investment cracked. Fix: slower burnout, correct water ratio, don't move the flask after investing."
+    },
+    {
+     "t": "Nodules",
+     "d": "Small metal balls on the surface, from air bubbles in the investment. Fix: vacuum the investment and debubbliser on the wax."
     },
     {
      "t": "Rough surface",
-     "d": "A rough skin means the flask was too hot, the burnout was incomplete, or the investment was mixed wrongly."
+     "d": "A gritty surface from investment breakdown, a too-hot flask, or too-hot metal. Fix: correct burnout and casting temperatures."
+    },
+    {
+     "t": "Keep notes",
+     "d": "Record temperatures, sprues and results for each cast, so you can tell what fixed the problem."
     }
    ],
    "specs": [
@@ -460,6 +1063,190 @@
    "checks": [
     "You can tell gas porosity (round bubbles) from shrinkage porosity (jagged holes).",
     "You can name the likely cause of each defect you find and what to change next time."
+   ],
+   "figs": [
+    {
+     "cap": "Common casting defects: shrinkage holes at thick parts, round gas bubbles, missing edges (misrun), fins, and nodules from air bubbles.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        14,
+        60,
+        50,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "shrinkage",
+       "x": 39,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        76,
+        60,
+        50,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "gas",
+       "x": 101,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        138,
+        60,
+        50,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "misrun",
+       "x": 163,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        200,
+        60,
+        50,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "fin",
+       "x": 225,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        262,
+        60,
+        50,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "nodules",
+       "x": 287,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M30,100 l6,-8 l4,6 l6,-4 l-2,8 z",
+       "f": "void"
+      },
+      {
+       "c": [
+        88,
+        72,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        100,
+        72,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        112,
+        72,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        88,
+        86,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        100,
+        86,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        112,
+        86,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "p": "M138,60 L188,60 L188,80 Q170,74 160,92 Q150,74 138,84 Z",
+       "f": "void"
+      },
+      {
+       "p": "M250,70 L260,74 L250,96 Z",
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "c": [
+        274,
+        60,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        287,
+        60,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        300,
+        60,
+        3
+       ],
+       "f": "silver"
+      }
+     ]
+    }
    ]
   }
  ]

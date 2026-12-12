@@ -20,28 +20,38 @@
    ],
    "steps": [
     {
-     "t": "Size the finger",
-     "d": "Use a ring sizer for the finger it will be worn on. Thin stacking rings fit about half a size smaller than a wide band."
+     "t": "What they are",
+     "d": "Stacking rings are thin bands made to be worn several at a time. They're the classic first ring project: simple, fast, and good practice in sizing and soldering.",
+     "f": 0
     },
     {
-     "t": "Cut the length",
-     "d": "Cut wire to the blank length for that size: π × (inside diameter + wire thickness)."
+     "t": "Choose the wire",
+     "d": "Use round, half-round, square or twisted wire, 1.2 to 2 mm. Mixing shapes and textures looks good in a stack."
+    },
+    {
+     "t": "Find the length",
+     "d": "Length = π × (inside diameter + wire thickness). Use a ring-size chart for the inside diameter, or wrap a strip round a ring mandrel."
+    },
+    {
+     "t": "Cut and file",
+     "d": "Cut the wire with a saw so the ends are square, and file them flat."
     },
     {
      "t": "Bend and close",
-     "d": "Bend the wire round until the ends meet with no gap, using flat pliers to push the ends past each other and spring them back flush."
+     "d": "Bend the wire into a ring with ring-bending pliers, and push the ends past each other and back so they meet tightly with spring tension and no light passing through.",
+     "f": 0
     },
     {
      "t": "Solder",
-     "d": "Flux, place a small chip of hard solder on the joint and heat the whole ring until it flows."
+     "d": "Flux and solder with hard solder, heating the whole ring evenly and drawing the solder through the joint."
     },
     {
-     "t": "True round",
-     "d": "Pickle, then put the ring on the mandrel and tap it round with the mallet, turning it over halfway to keep it even."
+     "t": "Round and size",
+     "d": "Put the ring on a steel mandrel and tap it round with a rawhide mallet. Flip it over and tap again to keep it parallel."
     },
     {
-     "t": "Finish",
-     "d": "File and sand the joint invisible, then polish, texture or tumble."
+     "t": "Texture and finish",
+     "d": "Hammer, file notches, or add granules. Polish or tumble. Make several and try combinations."
     }
    ],
    "specs": [
@@ -91,6 +101,81 @@
     "All the rings are the same size and stack without gaps.",
     "Each ring is round and has a smooth inside edge.",
     "The textures complement each other as a set."
+   ],
+   "figs": [
+    {
+     "cap": "A stacking ring: cut the wire to length, close it so the ends meet tightly, solder, then round it on a mandrel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        20,
+        40,
+        140,
+        40
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "L = π × (ID + t)",
+       "x": 80,
+       "y": 30,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M90,130 a30,30 0 1 1 6,0",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "ends meet tightly",
+       "x": 90,
+       "y": 170,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        240,
+        60,
+        30
+       ],
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "c": [
+        240,
+        86,
+        30
+       ],
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "c": [
+        240,
+        112,
+        30
+       ],
+       "s": "rose",
+       "w": 5
+      },
+      {
+       "t": "stack",
+       "x": 290,
+       "y": 120,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -125,7 +210,8 @@
     },
     {
      "t": "Pick it up",
-     "d": "While the ball is still hot, touch the pick's tip to it. It sticks to the tip. If it won't stick, warm the pick tip briefly in the flame."
+     "d": "While the ball is still hot, touch the pick's tip to it. It sticks to the tip. If it won't stick, warm the pick tip briefly in the flame.",
+     "f": 0
     },
     {
      "t": "Heat the work",
@@ -185,6 +271,72 @@
     "Solder flows to exactly where you placed it.",
     "Small balls of solder are not left around the joint.",
     "Each joint is complete."
+   ],
+   "figs": [
+    {
+     "cap": "Pick soldering: melt a pallion into a ball on the block, pick it up on a fluxed solder pick, and touch it to the joint once the work is hot.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        130,
+        140,
+        20
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "c": [
+        60,
+        124,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "1 ball the solder",
+       "x": 70,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M300,30 L210,110",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "c": [
+        210,
+        112,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        170,
+        120,
+        120,
+        14
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "2 touch to the hot joint",
+       "x": 230,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -209,28 +361,38 @@
    ],
    "steps": [
     {
-     "t": "Make two matching halves",
-     "d": "Build or press two shallow halves of exactly the same outline, each with a wall and a back."
+     "t": "Plan the locket",
+     "d": "A locket is two shallow trays joined by a hinge, with a catch on the opposite side. Draw the outline and decide its depth, usually 3 to 5 mm for each half.",
+     "f": 0
     },
     {
-     "t": "Level the rims",
-     "d": "Sand both rims flat on a plate so the halves meet with no gap all round."
+     "t": "Make the trays",
+     "d": "Dome or form two matching trays from 0.6 to 0.8 mm sheet, or make each from a wall and a back plate soldered together. They must close flat with no gaps."
     },
     {
-     "t": "Add the bezels",
-     "d": "If it will hold pictures, solder a thin inner bezel or ledge in each half."
+     "t": "Add bezels",
+     "d": "Solder a thin bezel wall inside one tray so it overlaps the other when closed; this keeps the locket closed tightly and keeps dust out."
     },
     {
      "t": "Make the hinge",
-     "d": "Solder hinge knuckles of tube alternately to each half, lined up exactly on one edge."
+     "d": "Make three short knuckles of tube: two soldered to one half and one to the other, all lined up on one axis. Use a steel wire as a jig through them while you solder.",
+     "f": 0
     },
     {
-     "t": "Fit the pin and catch",
-     "d": "Fit the hinge pin, then make a catch on the opposite edge, such as a small tab that springs over a lip."
+     "t": "Fit the hinge pin",
+     "d": "Cut a pin from wire that fits the tube snugly. Rivet or flare both ends so it doesn't fall out."
     },
     {
-     "t": "Bail and finish",
-     "d": "Add the bail above the hinge, then finish and polish both halves."
+     "t": "Make the catch",
+     "d": "Solder a small tongue or lip on one half that snaps over a bump or edge on the other. It should click shut and open with a fingernail."
+    },
+    {
+     "t": "Add the bail",
+     "d": "Solder a bail at the top, centred above the hinge or opposite the catch, so the locket hangs straight."
+    },
+    {
+     "t": "Fit the glass or frames",
+     "d": "Cut glass or acetate and a thin frame to hold photos inside. Finish, polish and check it opens and closes smoothly."
     }
    ],
    "specs": [
@@ -279,6 +441,112 @@
    "checks": [
     "The locket opens and closes with a firm catch.",
     "Front and back line up exactly."
+   ],
+   "figs": [
+    {
+     "cap": "A locket: two trays, a three-knuckle hinge on one side, a catch on the other, and a bail at the top.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        110,
+        95,
+        50
+       ],
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "c": [
+        230,
+        95,
+        50
+       ],
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "r": [
+        156,
+        62,
+        18,
+        16
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        156,
+        86,
+        18,
+        16
+       ],
+       "f": "ember"
+      },
+      {
+       "r": [
+        156,
+        110,
+        18,
+        16
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        165,
+        58,
+        165,
+        132
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "hinge",
+       "x": 165,
+       "y": 152,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        54,
+        88,
+        10,
+        14
+       ],
+       "f": "mith"
+      },
+      {
+       "t": "catch",
+       "x": 54,
+       "y": 124,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        110,
+        38,
+        8
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "bail",
+       "x": 128,
+       "y": 34,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -308,7 +576,8 @@
     },
     {
      "t": "Make the sandwich",
-     "d": "Lay the texture on the metal and sandwich both between two sheets of card or thin brass. This protects the rollers and spreads the pressure."
+     "d": "Lay the texture on the metal and sandwich both between two sheets of card or thin brass. This protects the rollers and spreads the pressure.",
+     "f": 0
     },
     {
      "t": "Set the gap",
@@ -371,6 +640,102 @@
    "checks": [
     "The texture is crisp and even across the whole piece.",
     "The metal is not curled or unevenly stretched."
+   ],
+   "figs": [
+    {
+     "cap": "Roll printing: a sandwich of annealed metal and texture (paper, lace, leaves) between card or brass sheets, rolled once through the mill.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        50,
+        30
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        160,
+        130,
+        30
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        40,
+        78,
+        200,
+        6
+       ],
+       "f": "wood",
+       "o": 0.7
+      },
+      {
+       "r": [
+        40,
+        84,
+        200,
+        6
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "r": [
+        40,
+        90,
+        200,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        40,
+        96,
+        200,
+        6
+       ],
+       "f": "wood",
+       "o": 0.7
+      },
+      {
+       "t": "card",
+       "x": 248,
+       "y": 76,
+       "c": "wood",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "texture",
+       "x": 248,
+       "y": 88,
+       "c": "green",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "metal",
+       "x": 248,
+       "y": 100,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "roll once",
+       "x": 60,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -392,28 +757,38 @@
    ],
    "steps": [
     {
-     "t": "Cut and shape",
-     "d": "Cut the rod to about 10–12 cm, then file and grind the working end to the shape you want."
+     "t": "Why make your own",
+     "d": "Hand-made punches give marks no one else has: your own textures, small motifs, a maker's mark. They are cheap to make from tool steel."
     },
     {
-     "t": "Smooth the face",
-     "d": "Sand the face smooth; every mark on the punch transfers to the work."
+     "t": "Choose the steel",
+     "d": "Use tool steel rod such as O1 or W1, about 4 to 6 mm, or old drill shanks and nails for practice. Cut it to about 100 mm long."
+    },
+    {
+     "t": "Shape the end",
+     "d": "File or grind the end to the outline of your mark. Dome it slightly so only the design strikes. Keep the punch's other end square for the hammer.",
+     "f": 0
+    },
+    {
+     "t": "Cut the design",
+     "d": "Cut the pattern into the face with needle files, gravers or a small cut-off disc. Remember a punch prints a mirror image, especially for letters."
+    },
+    {
+     "t": "Test it soft",
+     "d": "Strike it into copper before hardening. Adjust the design until you like the mark."
     },
     {
      "t": "Harden",
-     "d": "Heat the working end to cherry red, until a magnet no longer sticks, then quench in the medium the steel needs."
-    },
-    {
-     "t": "Clean",
-     "d": "Sand the end bright so you can see the temper colours."
+     "d": "Heat the working end to bright cherry red, until a magnet no longer sticks, and quench it straight down in oil or water, as the steel needs.",
+     "f": 0
     },
     {
      "t": "Temper",
-     "d": "Heat gently from further up the shank and watch the colours run towards the tip. Quench when the tip is straw to bronze."
+     "d": "Clean the end bright with sandpaper, then heat gently from the middle of the punch so colours run toward the tip. Quench when the tip turns straw to bronze."
     },
     {
-     "t": "Test",
-     "d": "Strike some scrap copper. The face shouldn't chip or deform."
+     "t": "Finish",
+     "d": "Polish the face, and chamfer the striking end so it doesn't mushroom. Label the punch."
     }
    ],
    "specs": [
@@ -440,8 +815,8 @@
     "Make a set of linear tracers and planishers first; they're the most used."
    ],
    "safety": [
-    "Hot oil quenching can flare: quench outdoors or with a lid ready.",
-    "Wear eye protection when grinding and striking hardened steel."
+    "Quench oil can flare; quench with a lid nearby and away from anything flammable.",
+    "Wear eye protection when grinding and striking."
    ],
    "eras": [
     "modern"
@@ -461,6 +836,134 @@
    "checks": [
     "The working face is smooth and polished.",
     "The punch doesn't deform after 100 strikes."
+   ],
+   "figs": [
+    {
+     "cap": "Hardening and tempering: harden at cherry red, then temper by heating behind the tip until straw or bronze colours reach the working end.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        80,
+        240,
+        22
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M260,80 l20,6 l0,10 l-20,6 z",
+       "f": "steel"
+      },
+      {
+       "r": [
+        150,
+        80,
+        22,
+        22
+       ],
+       "f": "blue"
+      },
+      {
+       "r": [
+        172,
+        80,
+        22,
+        22
+       ],
+       "f": "red"
+      },
+      {
+       "r": [
+        194,
+        80,
+        22,
+        22
+       ],
+       "f": "ember"
+      },
+      {
+       "r": [
+        216,
+        80,
+        22,
+        22
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        238,
+        80,
+        22,
+        22
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "blue",
+       "x": 161,
+       "y": 120,
+       "c": "blue",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "purple",
+       "x": 183,
+       "y": 72,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bronze",
+       "x": 205,
+       "y": 120,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "straw",
+       "x": 238,
+       "y": 72,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M150,150 C150,130 140,130 140,110",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "heat here",
+       "x": 140,
+       "y": 166,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "tip",
+       "x": 285,
+       "y": 74,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "hammer end",
+       "x": 40,
+       "y": 70,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

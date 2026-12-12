@@ -41,7 +41,8 @@
     },
     {
      "t": "Solder on the new tips",
-     "d": "Hold a short piece of matching wire on each claw end with heat-sink tweezers, flux it and flow a small piece of matching solder. Heat the claw, not the stone, and work quickly."
+     "d": "Hold a short piece of matching wire on each claw end with heat-sink tweezers, flux it and flow a small piece of matching solder. Heat the claw, not the stone, and work quickly.",
+     "f": 0
     },
     {
      "t": "Pickle and reshape",
@@ -102,6 +103,74 @@
    ],
    "checks": [
     "The new tip is rounded and the same size as the other claws."
+   ],
+   "figs": [
+    {
+     "cap": "Retipping: a worn claw is filed flat and a new tip of matching metal is soldered on, then shaped over the stone.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        70,
+        60,
+        16,
+        100
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M70,60 Q78,52 86,60",
+       "f": "gold"
+      },
+      {
+       "t": "worn",
+       "x": 78,
+       "y": 46,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        220,
+        80,
+        16,
+        80
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        228,
+        70,
+        12
+       ],
+       "f": "gold",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        214,
+        80,
+        242,
+        80
+       ],
+       "s": "ember",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "new tip",
+       "x": 270,
+       "y": 70,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -140,7 +209,8 @@
     },
     {
      "t": "Join the chain",
-     "d": "Open the ring sideways, thread both ends of the chain on, and close it so the joint meets with no gap."
+     "d": "Open the ring sideways, thread both ends of the chain on, and close it so the joint meets with no gap.",
+     "f": 0
     },
     {
      "t": "Protect the rest",
@@ -203,6 +273,74 @@
     "The repaired link matches the others in size and shape.",
     "Neighbouring links still move freely.",
     "The repair holds when you pull the chain firmly."
+   ],
+   "figs": [
+    {
+     "cap": "Chain repair: remove the broken link, fit a matching new one through both neighbours, and solder only that link.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M70,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M110,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M190,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M230,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M270,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M190,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        206,
+        80,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "new link, soldered",
+       "x": 206,
+       "y": 130,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "protect neighbours from heat",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -302,6 +440,87 @@
     "The dome is smooth and even, with no facets or punch marks.",
     "The edge stays level when you set the dome rim-down on a flat surface.",
     "Two matching domes meet all the way round with no gap."
+   ],
+   "figs": [
+    {
+     "cap": "Dome in stages: start in a depression larger than the disc, choose a punch a little smaller than the depression, and move to smaller depressions step by step.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        110,
+        280,
+        50
+       ],
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "p": "M50,110 A50,50 0 0 0 150,110",
+       "f": "void",
+       "s": "line"
+      },
+      {
+       "p": "M190,110 A35,35 0 0 0 260,110",
+       "f": "void",
+       "s": "line"
+      },
+      {
+       "p": "M62,112 A40,26 0 0 0 138,112",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "1 shallow, large",
+       "x": 100,
+       "y": 176,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M197,112 A28,28 0 0 0 253,112",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "2 smaller, deeper",
+       "x": 225,
+       "y": 176,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        100,
+        30,
+        100,
+        82
+       ],
+       "s": "wood",
+       "w": 6
+      },
+      {
+       "c": [
+        100,
+        92,
+        12
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "punch a size smaller",
+       "x": 100,
+       "y": 22,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -324,28 +543,38 @@
    ],
    "steps": [
     {
-     "t": "Anneal the sheet",
-     "d": "Anneal and pickle the sheet. Fold-forming always starts from soft metal."
+     "t": "What it is",
+     "d": "Fold-forming, developed by Charles Lewton-Brain, means folding sheet metal, hammering the fold to stretch one edge, then opening it. The result is a curved, three-dimensional form that would be hard to raise, made in minutes.",
+     "f": 0
     },
     {
-     "t": "Make the fold",
-     "d": "Bend the sheet in half by hand, then squeeze the fold flat in the vise."
+     "t": "Pick the metal",
+     "d": "Use annealed copper, brass, fine or sterling silver, about 0.3 to 0.6 mm. Thinner metal forms faster but tears more easily."
+    },
+    {
+     "t": "Fold",
+     "d": "Anneal, then fold the sheet in half with your fingers, and close it flat with a mallet on a steel block."
     },
     {
      "t": "Hammer the fold",
-     "d": "Hammer along the folded edge with the cross-peen. The fold thins and stretches, and the piece curves away from the hammered edge."
+     "d": "With a cross-peen or planishing hammer, strike along the folded edge, or across the sheet in lines toward the fold. Metal stretches where you hit, so hammering one side of the fold curves it.",
+     "f": 0
     },
     {
-     "t": "Anneal again",
-     "d": "Anneal the folded piece so it will open without cracking."
+     "t": "Anneal often",
+     "d": "The fold work-hardens fast. Anneal whenever it gets springy, and certainly before opening it."
     },
     {
-     "t": "Open the fold",
-     "d": "Slide a blunt knife into the open side and gently work the fold open, then open it fully by hand."
+     "t": "Open it",
+     "d": "Prise the fold open with a thin knife or screwdriver, then pull it apart with your fingers or pliers. The hammered edge now has a curved ridge, a 'line fold'."
     },
     {
-     "t": "Shape and finish",
-     "d": "Flatten or further form the opened piece with the mallet, then trim, file and patinate."
+     "t": "Try variations",
+     "d": "Try a T-fold (open and flatten one side), a cross fold, or rolling the folded sheet through a mill. Each gives a different family of forms."
+    },
+    {
+     "t": "Finish",
+     "d": "Pickle, trim edges, and add patina or polish. Fold-formed pieces make leaves, pods, earrings and bracelets."
     }
    ],
    "specs": [
@@ -393,6 +622,135 @@
    "checks": [
     "The fold opens without cracking along the edge.",
     "The shape is symmetrical."
+   ],
+   "figs": [
+    {
+     "cap": "Fold-forming: fold, hammer along the fold so one edge stretches, anneal, then open it into a curved ridge.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        60,
+        70,
+        50
+       ],
+       "f": "rose",
+       "o": 0.6
+      },
+      {
+       "l": [
+        55,
+        60,
+        55,
+        110
+       ],
+       "s": "void",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "1 fold",
+       "x": 55,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M120,60 L160,60 L160,110 L120,110 Z",
+       "f": "rose",
+       "o": 0.75
+      },
+      {
+       "l": [
+        124,
+        64,
+        156,
+        64
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        124,
+        73,
+        156,
+        73
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        124,
+        82,
+        156,
+        82
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        124,
+        91,
+        156,
+        91
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        124,
+        100,
+        156,
+        100
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        124,
+        109,
+        156,
+        109
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "2 hammer",
+       "x": 140,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M200,110 C210,40 260,40 290,110 Q245,80 200,110 Z",
+       "f": "rose",
+       "o": 0.75
+      },
+      {
+       "p": "M200,110 C230,60 260,60 290,110",
+       "s": "ink",
+       "w": 1.5
+      },
+      {
+       "t": "3 open",
+       "x": 245,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -417,28 +775,38 @@
    ],
    "steps": [
     {
-     "t": "Polish completely",
-     "d": "Plating shows every scratch underneath it, so take the piece to a full polish first."
+     "t": "What it is",
+     "d": "Electroplating deposits a thin layer of metal, such as rhodium, gold or silver, onto a piece using a solution and a DC current. Rhodium is used on white gold for whiteness and on silver to stop tarnish.",
+     "f": 0
     },
     {
-     "t": "Degrease",
-     "d": "Clean in the ultrasonic, then steam or rinse, to get all compound out of corners."
+     "t": "Clean perfectly",
+     "d": "Polish the piece first; plating shows every flaw. Then clean in an ultrasonic, steam clean, and electro-clean, so no grease or polishing compound remains."
     },
     {
-     "t": "Electroclean",
-     "d": "Hang the piece on the negative lead in warm electroclean and run current until it is water-break free: water sheets off evenly rather than beading."
+     "t": "Activate",
+     "d": "Dip in an acid activator and rinse in distilled water. From now on, don't touch the piece with bare hands."
     },
     {
-     "t": "Rinse and activate",
-     "d": "Rinse in distilled water, dip in activator if your bath requires it, and rinse again."
+     "t": "Set up",
+     "d": "Hang the piece on a wire on the negative (cathode) lead. Use a platinised titanium anode on the positive (anode) lead in the plating solution."
+    },
+    {
+     "t": "Set the voltage",
+     "d": "Use the voltage the solution maker recommends, typically about 3 to 5 V for rhodium. Too much voltage gives a dark, burnt layer."
     },
     {
      "t": "Plate",
-     "d": "Lower the piece into the bath on the negative lead with the anode on the positive. Use the voltage, temperature and time from the solution's data sheet, usually a few volts for well under a minute for rhodium."
+     "d": "Dip the piece and move it gently for the recommended time, usually 15 to 60 seconds for rhodium.",
+     "f": 0
     },
     {
-     "t": "Rinse and dry",
-     "d": "Rinse in distilled water, saving the first rinse to return to the bath, and dry with warm air."
+     "t": "Rinse",
+     "d": "Rinse in distilled water, recovering the rinse water if possible since plating solutions are expensive, then dry with warm air."
+    },
+    {
+     "t": "Pen plating",
+     "d": "For selective plating of small areas, use a plating pen with a felt tip that holds solution, connected to the anode lead."
     }
    ],
    "specs": [
@@ -469,9 +837,8 @@
     "Mask parts you don't want plated with stop-off lacquer."
    ],
    "safety": [
-    "Rhodium solutions contain sulphuric acid and electrocleaners are caustic: wear gloves and goggles.",
-    "Never use cyanide-based baths at home or in a small workshop.",
-    "Plate with good ventilation; baths give off fumes when warm."
+    "Plating solutions are toxic and corrosive: gloves, goggles, ventilation.",
+    "Store and dispose of solutions and rinse water as hazardous waste."
    ],
    "eras": [
     "victorian",
@@ -493,6 +860,96 @@
     "The plating is even, with no patches or streaks.",
     "It doesn't rub off with a cloth.",
     "The surface underneath was polished before plating, as plating shows every flaw."
+   ],
+   "figs": [
+    {
+     "cap": "Rhodium plating: the cleaned piece is on the negative lead, a platinised titanium anode on the positive, at a few volts for under a minute.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        70,
+        60,
+        180,
+        100
+       ],
+       "f": "blue",
+       "o": 0.15,
+       "s": "line"
+      },
+      {
+       "c": [
+        170,
+        110,
+        18
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "piece (−)",
+       "x": 170,
+       "y": 146,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        170,
+        92,
+        170,
+        40
+       ],
+       "s": "ink",
+       "w": 2
+      },
+      {
+       "r": [
+        96,
+        70,
+        10,
+        70
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "anode (+)",
+       "x": 101,
+       "y": 54,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        14,
+        80,
+        22
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "t": "3–5 V",
+       "x": 170,
+       "y": 30,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "15–60 s",
+       "x": 260,
+       "y": 100,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ],

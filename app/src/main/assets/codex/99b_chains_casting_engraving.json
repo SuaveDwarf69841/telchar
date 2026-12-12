@@ -1,0 +1,2305 @@
+{
+ "techniques": [
+  {
+   "id": "rope-chain",
+   "discipline": "finishing",
+   "title": "Rope chain (Prince of Wales)",
+   "level": 3,
+   "time": "Several hours",
+   "summary": "A chain of round links where each link passes through the two before it, forming a twisted rope. It's a strong, classic chain that teaches careful link-by-link assembly.",
+   "tools": [
+    "Mandrel rod",
+    "Saw",
+    "Two pairs of flat-nose pliers",
+    "Soldering kit (optional)"
+   ],
+   "materials": [
+    "Round wire, about 0.8–1 mm",
+    "Easy solder (optional, for soldered links)"
+   ],
+   "steps": [
+    {
+     "t": "How it's built",
+     "d": "Rope chain, or Prince of Wales chain, is made of soldered round links. Each new link passes through the two or three links before it, all twisted the same way, so the chain spirals like a rope.",
+     "f": 0
+    },
+    {
+     "t": "Make the links",
+     "d": "Wind wire of about 0.8 to 1.0 mm on a mandrel about 4 to 5 mm across, saw the rings apart, and close them. Solder every link closed; a rope chain is only as strong as its joints."
+    },
+    {
+     "t": "Anneal and sort",
+     "d": "Anneal the links and check they're all the same size. Uneven links make a lumpy rope."
+    },
+    {
+     "t": "Start the chain",
+     "d": "Lay two links on top of each other and tie a scrap wire through them as a handle."
+    },
+    {
+     "t": "Add links in a spiral",
+     "d": "Open the next ring sideways, thread it through the previous two links (or three for a denser rope), always entering from the same side, and close it. Each new link sits at a slight angle on top of the last, and together they stack into a spiral.",
+     "f": 0
+    },
+    {
+     "t": "Keep the twist",
+     "d": "Always add links from the same side and in the same direction, so the spiral stays even. Push each new link down snugly against the last."
+    },
+    {
+     "t": "Solder",
+     "d": "If you worked with open links, solder each closed with powder or pallion solder as you go, or in groups, keeping the joints hidden inside the rope."
+    },
+    {
+     "t": "Even it out",
+     "d": "Roll the chain between two boards, or pull it through a draw plate gently, to settle the spiral. Add end caps and a clasp."
+    }
+   ],
+   "specs": [
+    [
+     "Link ID",
+     "About 4–5 × wire thickness"
+    ],
+    [
+     "Each link",
+     "Through the previous two"
+    ]
+   ],
+   "pitfalls": [
+    "Changing direction partway, which breaks the spiral.",
+    "Links of different sizes.",
+    "Gaps in closed links that catch hair."
+   ],
+   "tips": [
+    "Use a stick through the first link as a handle.",
+    "Count links per centimetre on a sample."
+   ],
+   "safety": [
+    "Never polish chain on the polishing motor."
+   ],
+   "eras": [
+    "roman",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "cable-chain",
+    "curb-chain",
+    "byzantine-chain"
+   ],
+   "prereqs": [
+    "jump-rings"
+   ],
+   "practice": [
+    "Make 10 cm of rope chain in copper.",
+    "Make a silver rope chain bracelet with a clasp."
+   ],
+   "checks": [
+    "The spiral runs evenly in one direction.",
+    "All links are closed tight.",
+    "The chain is supple."
+   ],
+   "figs": [
+    {
+     "cap": "Rope chain: each new link passes through the previous two or three, always from the same side, so the links stack into a spiral.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M52,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M74,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M96,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M118,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M140,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M162,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M184,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M206,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M228,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M250,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M272,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "each link through the previous two",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "spiral",
+       "x": 160,
+       "y": 30,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "foxtail-chain",
+   "discipline": "finishing",
+   "title": "Foxtail chain",
+   "level": 3,
+   "time": "Several hours",
+   "summary": "A dense, flexible chain of folded oval links that forms a square or round tail. Foxtail is woven link by link and then pulled through a draw plate to make it even.",
+   "tools": [
+    "Oval mandrel or pliers",
+    "Saw",
+    "Pliers",
+    "Draw plate (wooden or steel)",
+    "Torch for fusing or soldering"
+   ],
+   "materials": [
+    "Fine silver wire, about 0.6–0.8 mm",
+    "Solder or fusing"
+   ],
+   "steps": [
+    {
+     "t": "What it is",
+     "d": "Foxtail, also called fox tail or Byzantine-style woven chain, is a hand-woven chain of round links folded back through each other. It is supple, round in section and looks like a braided rope."
+    },
+    {
+     "t": "Make the links",
+     "d": "Wind round wire, about 0.8 to 1.0 mm, on a mandrel to make jump rings, then saw them apart. Close each ring and solder it with hard solder; soldered links keep the chain strong.",
+     "f": 0
+    },
+    {
+     "t": "Stretch into ovals",
+     "d": "Stretch each ring into a long oval over two round-nose pliers or a pair of nails, about twice as long as wide. Anneal them all together."
+    },
+    {
+     "t": "Fold the first links",
+     "d": "Fold each oval in half into a U shape over a thin rod. Start the chain by tying a short scrap wire through the first link as a handle."
+    },
+    {
+     "t": "Weave",
+     "d": "Thread each new U-link through the last two links' loops, then fold its ends up alongside the chain. Each new link passes through two previous links, which gives foxtail its density.",
+     "f": 0
+    },
+    {
+     "t": "Keep it even",
+     "d": "Turn the chain a quarter turn after each link so the weave stays round. Push each new link down firmly with a smooth tool so spacing stays the same."
+    },
+    {
+     "t": "Draw it through a plate",
+     "d": "When the chain is long enough, anneal it and pull it through a wooden draw plate, or a steel plate with smooth holes, to even out and tighten the weave."
+    },
+    {
+     "t": "Finish the ends",
+     "d": "Saw off the starter wire, solder end caps or tubes onto each end and add a clasp. Clean and tumble to polish without catching the links."
+    }
+   ],
+   "specs": [
+    [
+     "Links",
+     "Closed, stretched, folded"
+    ],
+    [
+     "Wire",
+     "Fine silver, 0.6–0.8 mm"
+    ]
+   ],
+   "pitfalls": [
+    "Links of different lengths.",
+    "Pulling through the draw plate too hard.",
+    "Uneven folding that makes the chain twist."
+   ],
+   "tips": [
+    "Fine silver fuses easily and needs no solder.",
+    "Make a short sample first to learn the pattern."
+   ],
+   "safety": [
+    "Pull chains through draw plates slowly; they can snap back."
+   ],
+   "eras": [
+    "roman",
+    "viking",
+    "modern"
+   ],
+   "related": [
+    "loop-in-loop",
+    "viking-knit",
+    "fusing-silver"
+   ],
+   "prereqs": [
+    "loop-in-loop",
+    "fusing-silver"
+   ],
+   "practice": [
+    "Make 5 cm of foxtail in copper.",
+    "Make a silver foxtail bracelet."
+   ],
+   "checks": [
+    "The chain is even and the same thickness throughout.",
+    "Links are locked and don't separate.",
+    "The chain bends freely."
+   ],
+   "figs": [
+    {
+     "cap": "Foxtail: soldered rings stretched into ovals and folded into U-shapes, each passing through the two links before it, turned a quarter each time.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        40,
+        50,
+        18
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "solder",
+       "x": 40,
+       "y": 84,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        64,
+        50,
+        90,
+        50
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M90,50 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "p": "M100,38 l60,0 a12,12 0 0 1 0,24 l-60,0 a12,12 0 0 1 0,-24",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "stretch",
+       "x": 130,
+       "y": 84,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        186,
+        50,
+        212,
+        50
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M212,50 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "p": "M225,30 l0,40 a12,12 0 0 0 24,0 l0,-40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "fold",
+       "x": 270,
+       "y": 54,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M40,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 0.6
+      },
+      {
+       "p": "M64,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 1.0
+      },
+      {
+       "p": "M88,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 0.6
+      },
+      {
+       "p": "M112,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 1.0
+      },
+      {
+       "p": "M136,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 0.6
+      },
+      {
+       "p": "M160,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 1.0
+      },
+      {
+       "p": "M184,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 0.6
+      },
+      {
+       "p": "M208,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 1.0
+      },
+      {
+       "p": "M232,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 0.6
+      },
+      {
+       "p": "M256,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 1.0
+      },
+      {
+       "t": "woven chain",
+       "x": 160,
+       "y": 166,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "charcoal-casting",
+   "discipline": "casting",
+   "title": "Charcoal block casting",
+   "level": 2,
+   "time": "1–2 hours",
+   "summary": "Carving a simple mould into two charcoal blocks and pouring molten metal into it. Charcoal is easy to carve, reduces oxidation, and suits ingots, simple pendants and bars.",
+   "tools": [
+    "Two flat charcoal blocks",
+    "Carving tools and drill bits",
+    "Binding wire",
+    "Crucible and torch"
+   ],
+   "materials": [
+    "Silver or gold",
+    "Casting flux"
+   ],
+   "steps": [
+    {
+     "t": "What it is",
+     "d": "Charcoal block casting means carving a shape straight into a block of hard charcoal and pouring metal into it. It is quick, needs no wax or kiln, and suits simple ingots, bars, flat shapes and textured forms."
+    },
+    {
+     "t": "Choose the blocks",
+     "d": "Use two flat, dense charcoal blocks that meet cleanly. Rub them together on sandpaper so the faces are flat and touch all over.",
+     "f": 0
+    },
+    {
+     "t": "Carve the cavity",
+     "d": "Draw the design on one block and carve it with small chisels, burs or a dental tool. Keep walls sloping slightly so nothing undercuts, and keep the shape thick enough for metal to flow, at least about 1.5 mm."
+    },
+    {
+     "t": "Cut the sprue and vents",
+     "d": "Carve a funnel from the top edge down to the cavity, wide at the mouth. Scratch fine vents from the far end of the cavity to the edge so trapped air can escape.",
+     "f": 0
+    },
+    {
+     "t": "Bind the blocks",
+     "d": "Put the second block on top as a lid, line them up and bind them tightly with binding wire, funnel upwards. Stand the mould in a pan of sand."
+    },
+    {
+     "t": "Warm the mould",
+     "d": "Heat the mould gently with the torch, especially around the funnel. A warm mould keeps the metal liquid long enough to fill."
+    },
+    {
+     "t": "Melt and pour",
+     "d": "Melt the metal with a little borax in a crucible until it spins and looks mirror-bright, then pour in one smooth, steady stream into the funnel."
+    },
+    {
+     "t": "Open and clean",
+     "d": "Wait until the metal loses its red glow, cut the wire and open the block. Quench the casting, pickle it, and saw off the sprue. The block can be reused a few times."
+    }
+   ],
+   "specs": [
+    [
+     "Undercuts",
+     "None"
+    ],
+    [
+     "Vents",
+     "From the far end out"
+    ]
+   ],
+   "pitfalls": [
+    "Undercuts that trap the casting.",
+    "Blocks that aren't tight, so metal leaks.",
+    "Too little metal for the mould."
+   ],
+   "tips": [
+    "Charcoal moulds can be reused a few times.",
+    "Rub the cavity with graphite for a smoother surface."
+   ],
+   "safety": [
+    "Wear eye protection, leather shoes and natural-fibre clothes when pouring.",
+    "Never pour onto a damp surface; trapped water turns to steam and throws metal."
+   ],
+   "eras": [
+    "bronze-age",
+    "modern"
+   ],
+   "related": [
+    "tufa-casting",
+    "cuttlebone-casting",
+    "ingot-making"
+   ],
+   "prereqs": [
+    "crucible-melting"
+   ],
+   "practice": [
+    "Cast a silver bar in a charcoal mould.",
+    "Cast a simple pendant shape."
+   ],
+   "checks": [
+    "The casting is complete.",
+    "The surface is clean and smooth.",
+    "There are no leaks or flash."
+   ],
+   "figs": [
+    {
+     "cap": "A charcoal mould: the cavity, a wide funnel and fine air vents carved in one block, with a flat second block bound on as a lid.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        20,
+        110,
+        150
+       ],
+       "f": "void",
+       "s": "line"
+      },
+      {
+       "r": [
+        170,
+        20,
+        110,
+        150
+       ],
+       "f": "void",
+       "s": "line",
+       "o": 0.8
+      },
+      {
+       "p": "M75,20 L115,20 L100,45 L90,45 Z",
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "r": [
+        90,
+        45,
+        10,
+        20
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "r": [
+        65,
+        65,
+        60,
+        70
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "l": [
+        70,
+        135,
+        50,
+        165
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "l": [
+        120,
+        135,
+        140,
+        165
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "funnel",
+       "x": 125,
+       "y": 34,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "cavity",
+       "x": 95,
+       "y": 104,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "vents",
+       "x": 95,
+       "y": 160,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "lid block",
+       "x": 225,
+       "y": 100,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        30,
+        60,
+        290,
+        60
+       ],
+       "s": "steel",
+       "w": 1,
+       "d": true
+      },
+      {
+       "l": [
+        30,
+        140,
+        290,
+        140
+       ],
+       "s": "steel",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "binding wire",
+       "x": 230,
+       "y": 54,
+       "c": "steel",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gold-casting",
+   "discipline": "casting",
+   "title": "Casting gold",
+   "level": 4,
+   "time": "Most of a day",
+   "summary": "Lost-wax casting in gold alloys, which have different melting points, flask temperatures and quirks from silver. Gold is expensive, so getting castings right the first time matters.",
+   "tools": [
+    "Casting machine (vacuum or centrifugal)",
+    "Crucible kept only for that gold alloy",
+    "Burnout kiln",
+    "Scales"
+   ],
+   "materials": [
+    "Casting-grade gold alloy or grain of a known karat",
+    "Investment",
+    "Casting flux"
+   ],
+   "steps": [
+    {
+     "t": "How gold differs",
+     "d": "Gold is denser than silver and holds heat differently. It needs higher flask and metal temperatures for each alloy, and porosity is more costly because the metal is valuable.",
+     "f": 0
+    },
+    {
+     "t": "Use clean metal",
+     "d": "Use casting grain of the alloy you want, with at least half new metal if you reuse buttons and sprues. Old metal loses deoxidisers and casts poorly."
+    },
+    {
+     "t": "Sprue for density",
+     "d": "Gold needs strong feeding. Use sprues at least as thick as the thickest part, attached there, and a generous button."
+    },
+    {
+     "t": "Flask temperature",
+     "d": "Typical flask temperatures are about 550 to 700 °C for gold, lower for heavy pieces and higher for fine work. Follow your alloy supplier's chart."
+    },
+    {
+     "t": "Metal temperature",
+     "d": "Cast about 50 to 100 °C above the alloy's liquidus. Too hot causes gas porosity and rough surfaces."
+    },
+    {
+     "t": "Melt and cast",
+     "d": "Melt under a reducing flame with a little flux and cast by vacuum or centrifugal force.",
+     "f": 0
+    },
+    {
+     "t": "Quench",
+     "d": "Quench after the button loses its red glow. Red golds should be quenched promptly to stay soft."
+    },
+    {
+     "t": "Recover the metal",
+     "d": "Weigh the casting, sprues and button. Keep every scrap for re-melting or refining."
+    }
+   ],
+   "specs": [
+    [
+     "Metal",
+     "Casting-grade, max about half scrap"
+    ],
+    [
+     "Wax to 18 ct",
+     "About × 15–16 by weight"
+    ],
+    [
+     "Crucible",
+     "One per alloy"
+    ]
+   ],
+   "pitfalls": [
+    "Too much reused scrap, which causes porosity.",
+    "Using silver flask temperatures for gold.",
+    "Mixing alloys in one crucible."
+   ],
+   "tips": [
+    "Cast a test tree in silver first if the design is new.",
+    "Keep a casting log of temperatures and results."
+   ],
+   "safety": [
+    "Wear a face shield, leather apron and heat gloves."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "lost-wax-casting",
+    "investing-burnout",
+    "karat-alloying"
+   ],
+   "prereqs": [
+    "investing-burnout",
+    "crucible-melting",
+    "karat-alloying"
+   ],
+   "practice": [
+    "Cast a small 9 ct gold ring.",
+    "Calculate the metal needed for three waxes in 14 ct and 18 ct."
+   ],
+   "checks": [
+    "The casting is complete with no porosity.",
+    "Your metal estimate was close.",
+    "Sprues and buttons are labelled."
+   ],
+   "figs": [
+    {
+     "cap": "Gold castings need strong sprues to the thickest part and a generous button, with flask and metal temperatures set for the alloy.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        110,
+        120,
+        100,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "button",
+       "x": 160,
+       "y": 145,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        150,
+        60,
+        20,
+        60
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M120,30 C120,10 200,10 200,30 C200,60 120,60 120,30 Z",
+       "f": "gold",
+       "o": 0.8,
+       "s": "gold"
+      },
+      {
+       "t": "sprue ≥ thickest part",
+       "x": 250,
+       "y": 90,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "flask ~550–700°C",
+       "x": 60,
+       "y": 60,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "matting",
+   "discipline": "surface",
+   "title": "Matting and background punches",
+   "level": 2,
+   "time": "1–2 hours",
+   "summary": "Texturing backgrounds with matting punches, small punches with textured faces, so raised designs stand out. It's a chasing skill used round repoussé motifs, lettering and engraved designs.",
+   "tools": [
+    "Matting punches (dotted, lined, sand)",
+    "Chasing hammer",
+    "Pitch bowl or steel block"
+   ],
+   "materials": [
+    "Annealed sheet or a chased piece"
+   ],
+   "steps": [
+    {
+     "t": "What matting does",
+     "d": "A matting punch has a textured face. Struck over and over, it leaves an even, frosted background that makes raised or polished areas stand out. It is the classic background for chased and repoussé work."
+    },
+    {
+     "t": "Make or choose punches",
+     "d": "Grind a tool-steel rod to the size you need, file the face flat, then score it in a fine cross-hatch with a knife-edge file, or strike it on coarse emery. Harden and temper it to a straw colour so the face doesn't flatten.",
+     "f": 0
+    },
+    {
+     "t": "Prepare the metal",
+     "d": "Anneal the sheet, pickle it and set it in warm pitch, or tape it to a steel block if the piece is flat and won't be chased. Pitch gives a softer, deeper texture."
+    },
+    {
+     "t": "Mark the area",
+     "d": "Draw the boundary of the background area. Outline it first with a fine tracer so the texture has a crisp edge to work up to."
+    },
+    {
+     "t": "Strike evenly",
+     "d": "Hold the punch upright, rest your little finger on the work, and give light, even blows with a chasing hammer. Move half a punch-width after each blow so the impressions overlap and no pattern of rows shows.",
+     "f": 0
+    },
+    {
+     "t": "Reach the corners",
+     "d": "Switch to a smaller matting punch for tight spaces and against the outline. Tilting the big punch to reach a corner leaves a crescent-shaped dent."
+    },
+    {
+     "t": "Check in raking light",
+     "d": "Look across the surface under a low light. Shiny spots are missed areas; deep pits mean you hit too hard. Go over the whole area again lightly rather than fixing spots alone."
+    },
+    {
+     "t": "Clean and contrast",
+     "d": "Warm the piece off the pitch, clean off the pitch with solvent or by burning and pickling, then polish only the raised parts so they shine against the matt ground."
+    }
+   ],
+   "specs": [
+    [
+     "Blows",
+     "Light, even, overlapping"
+    ]
+   ],
+   "pitfalls": [
+    "Patchy texture from uneven blows.",
+    "Punching into the design's edge.",
+    "Too heavy blows that distort thin metal."
+   ],
+   "tips": [
+    "Make your own matting punches by texturing the end of a steel rod.",
+    "Matting hides small tool marks in backgrounds."
+   ],
+   "safety": [
+    "Hold punches firmly upright to avoid slips."
+   ],
+   "eras": [
+    "renaissance",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "chasing",
+    "making-punches",
+    "repousse"
+   ],
+   "prereqs": [
+    "chasing",
+    "pitch-work"
+   ],
+   "practice": [
+    "Matt the background round a chased leaf.",
+    "Make and test two matting punches."
+   ],
+   "checks": [
+    "The background texture is even.",
+    "The design's edges are crisp.",
+    "There are no gaps or heavy marks."
+   ],
+   "figs": [
+    {
+     "cap": "Matting: a cross-hatched punch face, struck in overlapping rows, gives an even frosted ground around the polished design.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        20,
+        30,
+        90
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M30,110 l0,20 l30,0 l0,-20 z",
+       "f": "steel"
+      },
+      {
+       "l": [
+        30,
+        130,
+        36,
+        140
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        36,
+        130,
+        42,
+        140
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        42,
+        130,
+        48,
+        140
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        48,
+        130,
+        54,
+        140
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        54,
+        130,
+        60,
+        140
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "r": [
+        30,
+        130,
+        30,
+        10
+       ],
+       "s": "steel",
+       "f": "steel",
+       "o": 0.4
+      },
+      {
+       "t": "textured face",
+       "x": 45,
+       "y": 156,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        30,
+        200,
+        130
+       ],
+       "f": "metal",
+       "o": 0.5
+      },
+      {
+       "c": [
+        200,
+        95,
+        32
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        110,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        126,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        142,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        158,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        174,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        190,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        206,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        222,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        238,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        254,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        270,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        286,
+        40,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        110,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        126,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        142,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        158,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        174,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        190,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        206,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        222,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        238,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        254,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        270,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        286,
+        56,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        110,
+        72,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        126,
+        72,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        142,
+        72,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        158,
+        72,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        238,
+        72,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        254,
+        72,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        270,
+        72,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        286,
+        72,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        110,
+        88,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        126,
+        88,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        142,
+        88,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        158,
+        88,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        238,
+        88,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        254,
+        88,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        270,
+        88,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        286,
+        88,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        110,
+        104,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        126,
+        104,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        142,
+        104,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        158,
+        104,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        238,
+        104,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        254,
+        104,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        270,
+        104,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        286,
+        104,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        110,
+        120,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        126,
+        120,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        142,
+        120,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        158,
+        120,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        238,
+        120,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        254,
+        120,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        270,
+        120,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        286,
+        120,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        110,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        126,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        142,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        158,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        174,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        190,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        206,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        222,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        238,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        254,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        270,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        286,
+        136,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        110,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        126,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        142,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        158,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        174,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        190,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        206,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        222,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        238,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        254,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        270,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "c": [
+        286,
+        152,
+        6
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "t": "polished design",
+       "x": 200,
+       "y": 99,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "overlapping strikes",
+       "x": 200,
+       "y": 174,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "script-engraving",
+   "discipline": "surface",
+   "title": "Script lettering by hand",
+   "level": 4,
+   "time": "Practice over months",
+   "summary": "Engraving flowing script lettering with shaded thick and thin strokes, as used for inscriptions inside rings, on lockets and on trophies. It's one of the most requested engraving skills.",
+   "tools": [
+    "Square and onglette gravers",
+    "Engraver's block",
+    "Magnification",
+    "Layout white"
+   ],
+   "materials": [
+    "Copper practice plates",
+    "Pieces to inscribe"
+   ],
+   "steps": [
+    {
+     "t": "Learn the letters on paper",
+     "d": "Practise the script with a pointed pen or pencil first: Copperplate or a simple engraver's script. Engraving follows the same rules: thin up-strokes, thick down-strokes, even slant."
+    },
+    {
+     "t": "Rule guidelines",
+     "d": "Scribe very light baseline, x-height and slant lines on the metal, or draw them on transfer wax. Slant is often about 55 degrees from the baseline.",
+     "f": 0
+    },
+    {
+     "t": "Lay out the word",
+     "d": "Write the word on the metal in fine marker or through the wax, checking spacing and centring. Most errors come from layout, not cutting."
+    },
+    {
+     "t": "Cut the thin lines",
+     "d": "Use a sharp square or onglette graver. Cut the hairlines first with light, shallow strokes."
+    },
+    {
+     "t": "Cut the shades",
+     "d": "Cut the thick strokes by widening the cut on the down-stroke: start thin, roll or press to widen in the middle, and taper back to thin.",
+     "f": 0
+    },
+    {
+     "t": "Turn the work",
+     "d": "Turn the piece into each curve rather than moving your hand. Keep your graver hand still and steady."
+    },
+    {
+     "t": "Join letters",
+     "d": "Connect letters with smooth hairline joins. Stop and re-enter cleanly rather than forcing a long curve."
+    },
+    {
+     "t": "Clean up",
+     "d": "Remove burrs with a light touch of a burnisher or a fine polishing cloth."
+    }
+   ],
+   "specs": [
+    [
+     "Order",
+     "Thin strokes, then thick"
+    ],
+    [
+     "Slope",
+     "Consistent"
+    ]
+   ],
+   "pitfalls": [
+    "Inconsistent slope that looks untidy.",
+    "Uneven spacing.",
+    "Cutting too deep inside thin rings."
+   ],
+   "tips": [
+    "Practise the alphabet daily on copper.",
+    "Mirror-check spacing before cutting."
+   ],
+   "safety": [
+    "Cut away from the holding hand."
+   ],
+   "eras": [
+    "georgian",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "monogram-engraving",
+    "engraving-layout",
+    "hand-engraving"
+   ],
+   "prereqs": [
+    "monogram-engraving",
+    "engraving-layout"
+   ],
+   "practice": [
+    "Engrave the full lowercase alphabet in script on copper.",
+    "Engrave a short inscription inside a practice ring."
+   ],
+   "checks": [
+    "The slope is consistent.",
+    "Thick and thin strokes flow smoothly.",
+    "Spacing is even."
+   ],
+   "figs": [
+    {
+     "cap": "Script engraving: rule a baseline, x-height and slant lines; down-strokes swell thick and up-strokes stay hairline.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        20,
+        130,
+        300,
+        130
+       ],
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "l": [
+        20,
+        100,
+        300,
+        100
+       ],
+       "s": "mith",
+       "w": 0.8,
+       "d": true
+      },
+      {
+       "l": [
+        30,
+        130,
+        50,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        70,
+        130,
+        90,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        110,
+        130,
+        130,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        150,
+        130,
+        170,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        190,
+        130,
+        210,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        230,
+        130,
+        250,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        270,
+        130,
+        290,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "p": "M50,130 C60,100 70,90 80,100 C86,108 82,130 90,130 C100,130 110,90 120,100 L114,130",
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "p": "M80,100 C84,110 86,120 90,130",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "x-height",
+       "x": 304,
+       "y": 94,
+       "c": "mith",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "baseline",
+       "x": 304,
+       "y": 144,
+       "c": "mith",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "thick down-stroke",
+       "x": 160,
+       "y": 160,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "slant ≈ 55°",
+       "x": 250,
+       "y": 50,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "platinum-setting",
+   "discipline": "setting",
+   "title": "Setting stones in platinum",
+   "level": 4,
+   "time": "Varies",
+   "summary": "Setting in platinum, which is dense, tough and moves differently from gold: it's harder to cut but very secure once pushed over. Fine diamond work is often done in platinum, so setters learn its feel.",
+   "tools": [
+    "Sharp setting burs kept for platinum",
+    "Gravers sharpened often",
+    "Prong pushers and pliers",
+    "Lubricant"
+   ],
+   "materials": [
+    "Platinum settings",
+    "Test stones"
+   ],
+   "steps": [
+    {
+     "t": "Know the metal",
+     "d": "Most bench platinum is Pt950: 95% platinum with ruthenium, iridium or cobalt. It is dense, gummy rather than brittle, and work-hardens as you push it. It drags on tools instead of chipping, so everything you do is slower and more deliberate than in gold."
+    },
+    {
+     "t": "Prepare the head",
+     "d": "Pre-polish the setting completely before the stone goes in, because you can't reach inside later. Check every prong is upright, even and about the same thickness, typically 0.9 to 1.2 mm for a stone around 6 mm."
+    },
+    {
+     "t": "Mark the seat height",
+     "d": "Sit the stone loosely in the head and mark each prong with a fine marker just above the girdle. Leave enough prong above the girdle to fold over the crown, usually 1 to 1.5 mm.",
+     "f": 0
+    },
+    {
+     "t": "Cut the seats",
+     "d": "Use a sharp setting or hart bur the stone's diameter, run slowly and dipped in cutting lubricant. Cut no deeper than about a third of the prong's thickness. Platinum smears if the bur is dull or hot, so stop and clean the bur often."
+    },
+    {
+     "t": "Check the fit",
+     "d": "Drop the stone in. It should click into all the seats, sit level when viewed side-on, and not rock. If it tilts, deepen the high seat a touch at a time. Never force the stone in."
+    },
+    {
+     "t": "Push in opposite pairs",
+     "d": "Push north, then south, then east, then west, a little at a time, with a prong pusher or flat pliers. Platinum needs firm pressure but doesn't spring back, so stop as soon as the prong touches the crown."
+    },
+    {
+     "t": "Trim and shape the tips",
+     "d": "Snip prongs to length, file them flat, then round each tip with a cup bur sized to the prong. Lubricate the cup bur; dry platinum grabs and chatters."
+    },
+    {
+     "t": "Burnish and polish",
+     "d": "Burnish the tips to harden and smooth them. Polish with compounds sold for platinum on mops kept only for platinum, because gold or silver compound leaves grey smears."
+    },
+    {
+     "t": "Collect the filings",
+     "d": "Platinum is worth far more than gold by the gram, so sweep filings and bur dust into their own labelled jar for refining."
+    }
+   ],
+   "specs": [
+    [
+     "Tools",
+     "Sharp, lubricated"
+    ],
+    [
+     "Cuts",
+     "Smaller and slower than gold"
+    ]
+   ],
+   "pitfalls": [
+    "Dull burs that chatter.",
+    "Under-pushed prongs because it feels stiff.",
+    "Contaminating platinum with gold or silver compound."
+   ],
+   "tips": [
+    "Keep separate burs, mops and compounds for platinum.",
+    "Platinum develops a soft patina as it wears rather than losing metal; tell customers so they expect it.",
+    "If a prong feels too stiff to push, re-check the seat depth before you push harder."
+   ],
+   "safety": [
+    "Platinum filings are valuable; collect them separately."
+   ],
+   "eras": [
+    "edwardian",
+    "art-deco",
+    "modern"
+   ],
+   "related": [
+    "platinum",
+    "prong-setting",
+    "bur-seats"
+   ],
+   "prereqs": [
+    "platinum",
+    "prong-setting",
+    "bur-seats"
+   ],
+   "practice": [
+    "Set a stone in a platinum four-prong head.",
+    "Cut seats in a platinum tube and compare with gold."
+   ],
+   "checks": [
+    "The stone is level and secure.",
+    "Prong tips are smooth and rounded.",
+    "Seats are clean with no tearing."
+   ],
+   "figs": [
+    {
+     "cap": "A prong seat in platinum: a shallow notch, no deeper than about a third of the prong, with enough metal left above the girdle to fold over the crown.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        20,
+        26,
+        150
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        234,
+        20,
+        26,
+        150
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M86,70 l-10,10 l10,10 z",
+       "f": "void"
+      },
+      {
+       "p": "M234,70 l10,10 l-10,10 z",
+       "f": "void"
+      },
+      {
+       "p": "M96,80 L224,80 L196,58 L124,58 Z",
+       "f": "mith",
+       "o": 0.25,
+       "s": "mith"
+      },
+      {
+       "p": "M96,80 L160,140 L224,80 Z",
+       "f": "mith",
+       "o": 0.15,
+       "s": "mith"
+      },
+      {
+       "t": "girdle in seat",
+       "x": 160,
+       "y": 96,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        30,
+        80,
+        60,
+        80
+       ],
+       "s": "ember",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "seat",
+       "x": 28,
+       "y": 76,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "l": [
+        228,
+        20,
+        228,
+        70
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "t": "1–1.5 mm",
+       "x": 222,
+       "y": 40,
+       "c": "gold",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "above girdle",
+       "x": 222,
+       "y": 52,
+       "c": "gold",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "≤ ⅓ depth",
+       "x": 160,
+       "y": 175,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

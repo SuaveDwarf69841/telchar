@@ -19,28 +19,38 @@
    ],
    "steps": [
     {
-     "t": "Make tight joins",
-     "d": "Close each joint so the ends meet with no gap at all; fusing cannot bridge a gap the way solder can."
+     "t": "What fusing is",
+     "d": "Fusing joins metal by melting the surfaces together without solder. Fine silver and Argentium sterling fuse well because they don't form firescale; ordinary sterling is hard to fuse cleanly.",
+     "f": 0
+    },
+    {
+     "t": "Make tight joints",
+     "d": "The parts must touch completely. File joints flat so no light passes through."
+    },
+    {
+     "t": "Set up on a clean block",
+     "d": "Use a charcoal or ceramic block. Charcoal helps by reducing oxygen around the metal."
     },
     {
      "t": "Heat the whole piece",
-     "d": "Warm the whole piece evenly first so the join and its surroundings reach temperature together."
+     "d": "Bring the whole piece up to temperature with a bushy flame, not just the joint. Fine silver must be evenly hot to fuse."
     },
     {
-     "t": "Watch the surface",
-     "d": "Bring the flame close to the joint. When the surface goes glassy and shimmers, the metal is just melting."
+     "t": "Watch for the flash",
+     "d": "The surface of the metal goes shiny and liquid-looking: this is the moment of fusing. Move the flame along the joint as soon as you see it.",
+     "f": 0
     },
     {
-     "t": "Pull the flame",
-     "d": "Hold that flash for a moment until the joint flows together, then take the flame away at once."
+     "t": "Pull away quickly",
+     "d": "Lift the flame as soon as the joint flashes. A second longer and the metal balls up or melts through."
     },
     {
-     "t": "Let Argentium rest",
-     "d": "Fine silver can be quenched straight away. Let Argentium cool until it loses its glow before moving it, because it is weak when hot."
+     "t": "Argentium tips",
+     "d": "Argentium is fragile when red hot. Don't move or quench it while it's still glowing; let it cool to black first, and support it well."
     },
     {
-     "t": "Check the join",
-     "d": "Look for a line or a notch. If you can see one, the joint did not fully fuse; reheat it."
+     "t": "Check",
+     "d": "Look at the joint with a loupe: a good fuse is a smooth line with no gaps or pits. Fused fine silver jump rings make strong, solder-free chains."
     }
    ],
    "specs": [
@@ -91,6 +101,60 @@
     "The fused joint is strong and doesn't break when bent.",
     "The metal around the joint hasn't melted or balled up.",
     "The joint line is barely visible."
+   ],
+   "figs": [
+    {
+     "cap": "Fusing: heat the whole piece evenly, watch the joint go shiny and liquid at the surface, then lift the flame straight away.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        40
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "c": [
+        160,
+        50,
+        8
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "t": "joint flashes",
+       "x": 160,
+       "y": 30,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M60,150 C70,120 100,110 120,100",
+       "s": "blue",
+       "w": 10,
+       "o": 0.5
+      },
+      {
+       "p": "M60,150 C70,124 96,114 116,104",
+       "s": "ember",
+       "w": 4
+      },
+      {
+       "t": "bushy flame round the whole ring",
+       "x": 160,
+       "y": 166,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -115,28 +179,38 @@
    ],
    "steps": [
     {
-     "t": "Clean the metal",
-     "d": "Scrub the blank with fine abrasive and water until water sheets off without beading."
+     "t": "What it is",
+     "d": "Torch-firing enamel means heating the enamelled piece with a torch instead of a kiln. It's cheap and quick to start, and suits small copper or fine silver pieces like charms and earrings."
     },
     {
-     "t": "Counter-enamel",
-     "d": "Sift enamel on the back and fire it first if the piece is thin, so it won't warp."
+     "t": "Set up",
+     "d": "Use a tripod with steel mesh, and a propane or MAPP torch. Work on a heatproof surface with good ventilation.",
+     "f": 0
     },
     {
-     "t": "Sift the front",
-     "d": "Spray a little holding agent on the front and sift an even, thin layer of enamel over it."
+     "t": "Prepare the metal",
+     "d": "Use copper or fine silver, about 0.5 to 0.8 mm. Clean it bright and degrease it; any oil shows as pits."
     },
     {
-     "t": "Fire from below",
-     "d": "Set the piece on the mesh and heat from underneath. The enamel goes grainy, then sugary, then smooth and glossy."
+     "t": "Counter-enamel or not",
+     "d": "Small domed pieces can skip counter-enamel. Flat pieces should be counter-enamelled on the back so they don't crack as they cool."
     },
     {
-     "t": "Stop at gloss",
-     "d": "Pull the flame away as soon as the surface is smooth and shiny."
+     "t": "Sift the enamel",
+     "d": "Sift a thin, even coat of 80-mesh enamel over the top surface, with a little enamel binder underneath on steep areas."
     },
     {
-     "t": "Build layers",
-     "d": "Add and fire more thin layers for depth, letting each cool before the next."
+     "t": "Heat from below",
+     "d": "Place the piece on the mesh and heat from underneath, never straight onto the enamel. The enamel goes through stages: grainy (sugar), orange peel, then smooth and glossy.",
+     "f": 0
+    },
+    {
+     "t": "Stop at glossy",
+     "d": "Remove the heat when the surface is smooth and glossy. Overheating burns colours and copper oxide bleeds through at the edges."
+    },
+    {
+     "t": "Cool and repeat",
+     "d": "Let it cool slowly on the mesh. Add more coats or colours and fire again. Clean the copper edges with a file or pickle."
     }
    ],
    "specs": [
@@ -163,8 +237,8 @@
     "Copper blanks are ideal to learn on: cheap and forgiving."
    ],
    "safety": [
-    "Never breathe enamel dust; sift over paper and collect the excess.",
-    "The mesh and piece stay hot for minutes after the flame goes off."
+    "Ventilate; enamel fumes and burning binder should not be breathed.",
+    "The mesh and piece stay hot long after they stop glowing."
    ],
    "eras": [
     "arts-crafts",
@@ -185,6 +259,200 @@
    "checks": [
     "The enamel is smooth and glossy.",
     "There's no burnt colour or black spots."
+   ],
+   "figs": [
+    {
+     "cap": "Torch-firing: heat from underneath through a mesh on a tripod. Enamel goes from grainy to orange peel to glossy; stop at glossy.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        80,
+        90,
+        240,
+        90
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "l": [
+        90,
+        86,
+        90,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        102,
+        86,
+        102,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        114,
+        86,
+        114,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        126,
+        86,
+        126,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        138,
+        86,
+        138,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        150,
+        86,
+        150,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        162,
+        86,
+        162,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        174,
+        86,
+        174,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        186,
+        86,
+        186,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        198,
+        86,
+        198,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        210,
+        86,
+        210,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        222,
+        86,
+        222,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        234,
+        86,
+        234,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        100,
+        90,
+        80,
+        160
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "l": [
+        220,
+        90,
+        240,
+        160
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "p": "M130,80 Q160,66 190,80 Z",
+       "f": "blue",
+       "o": 0.8
+      },
+      {
+       "p": "M160,150 C150,130 170,120 160,100 C175,120 170,130 160,150 Z",
+       "f": "ember"
+      },
+      {
+       "t": "heat from below",
+       "x": 300,
+       "y": 150,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "sugar → orange peel → glossy",
+       "x": 160,
+       "y": 40,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -208,24 +476,38 @@
    ],
    "steps": [
     {
-     "t": "Seal the form",
-     "d": "Seal organic material with lacquer so it doesn't absorb solution or rot."
+     "t": "What it is",
+     "d": "Electroforming builds up a thick layer of metal, usually copper, on a form by electroplating for many hours. It makes light, hollow pieces with organic textures that would be hard to fabricate."
+    },
+    {
+     "t": "Make the form",
+     "d": "Use wax, a leaf, a seed pod, a carved shape or a piece with stones. Seal porous forms with lacquer so they don't soak up the solution."
     },
     {
      "t": "Make it conductive",
-     "d": "Paint every surface you want metal on with conductive paint, joining it to a copper wire that will carry the current."
+     "d": "Paint the form with conductive paint, usually copper or graphite, in an even coat. Every area you paint will grow metal; gaps stay bare.",
+     "f": 0
     },
     {
-     "t": "Plate slowly",
-     "d": "Hang the form in the bath on the negative lead with copper anodes on the positive. Start at a low current so the first layer is even."
+     "t": "Attach the wire",
+     "d": "Fix a copper wire to the form so it touches the conductive paint, then paint over the join. This is where the current goes in."
     },
     {
-     "t": "Build thickness",
-     "d": "Keep plating for many hours, with agitation, until the copper skin is thick enough to be strong."
+     "t": "Set up the bath",
+     "d": "Use an acid copper sulphate solution with brighteners, a copper anode on the positive lead, and the form on the negative lead. Keep the solution moving with a pump or stirrer.",
+     "f": 0
+    },
+    {
+     "t": "Use low current",
+     "d": "Run a low, steady current for many hours, often 8 to 24. Too much current gives rough, burnt, nodular growth; too little is slow. Lift and check regularly."
+    },
+    {
+     "t": "Remove the form",
+     "d": "Once thick enough, rinse and remove wax forms by heating, or leave organic forms inside if sealed. Drill a small vent first if you'll heat it."
     },
     {
      "t": "Finish",
-     "d": "Rinse, trim, then file, polish or patinate. It can then be silver or gold plated."
+     "d": "Copper can be left raw, patinated, or plated with silver or gold. Plating a thin layer of precious metal over the copper is common."
     }
    ],
    "specs": [
@@ -252,8 +534,8 @@
     "Turn the piece now and then so the thickness builds evenly."
    ],
    "safety": [
-    "Acid copper baths contain sulphuric acid: gloves and goggles.",
-    "Ventilate the work area."
+    "Acid copper baths are corrosive: gloves, goggles and ventilation.",
+    "Store and dispose of solutions as hazardous waste."
    ],
    "eras": [
     "victorian",
@@ -274,6 +556,87 @@
    "checks": [
     "The deposit is even, without nodules or burnt spots.",
     "The form is strong enough to handle."
+   ],
+   "figs": [
+    {
+     "cap": "Electroforming: the painted form is on the negative lead and a copper anode on the positive; copper grows over the form for many hours.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        60,
+        200,
+        100
+       ],
+       "f": "blue",
+       "o": 0.15,
+       "s": "line"
+      },
+      {
+       "c": [
+        170,
+        110,
+        24
+       ],
+       "f": "void",
+       "s": "rose",
+       "w": 4
+      },
+      {
+       "t": "form + copper layer",
+       "x": 170,
+       "y": 150,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        90,
+        70,
+        12,
+        70
+       ],
+       "f": "rose"
+      },
+      {
+       "t": "anode (+)",
+       "x": 96,
+       "y": 54,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        170,
+        86,
+        170,
+        40
+       ],
+       "s": "ink",
+       "w": 2
+      },
+      {
+       "t": "wire (−)",
+       "x": 176,
+       "y": 40,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "acid copper sulphate",
+       "x": 160,
+       "y": 174,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -296,28 +659,38 @@
    ],
    "steps": [
     {
-     "t": "Prepare the surface",
-     "d": "Polish the surface, then coat it with Chinese white so pencil and scribe lines show."
+     "t": "Plan the letters",
+     "d": "Draw the monogram at full size first. Decide the style (block, script or interlaced) and the order of letters; traditionally a woman's monogram puts the surname initial in the centre and larger.",
+     "f": 0
     },
     {
-     "t": "Lay out",
-     "d": "Draw guide lines for the letter height, then sketch the letters, checking spacing by eye from a distance."
+     "t": "Transfer the design",
+     "d": "Coat the metal with a thin layer of white transfer wax or Chinese white, then scribe the design through it, or print and burnish a reverse-printed transfer."
     },
     {
-     "t": "Scribe the design",
-     "d": "Scribe over the drawing so the lines survive handling."
+     "t": "Hold the work",
+     "d": "Fix the piece in an engraver's block or on a shellac stick so you can turn the work, not your hand. You cut curves by rotating the piece into the graver."
     },
     {
-     "t": "Cut the outlines",
-     "d": "Cut each letter's main strokes with a square or onglette graver, rolling it to make thick and thin lines."
+     "t": "Choose the gravers",
+     "d": "Use a square or onglette graver for outlines and a flat graver for bright-cut wider strokes. Sharpen the face and heel carefully; a dull graver slips."
     },
     {
-     "t": "Bright-cut and shade",
-     "d": "Use a flat graver to brighten wide strokes and add shading if the style calls for it."
+     "t": "Cut the outline",
+     "d": "Cut the outline with light, shallow strokes, always pushing away from yourself. Keep the graver at a steady angle so the cut has a constant depth."
+    },
+    {
+     "t": "Widen thick strokes",
+     "d": "In script and serif letters, thick strokes are made by rolling the graver or making several passes side by side. Shade where a pen would press harder, on the down-strokes.",
+     "f": 0
     },
     {
      "t": "Clean up",
-     "d": "Remove burrs with a light touch of polish, taking care not to round the cut edges."
+     "d": "Remove burrs with a burnisher or very light pass with a polishing cloth. Don't buff hard, or you'll round off the crisp edges."
+    },
+    {
+     "t": "Check",
+     "d": "Look at the monogram upside down and in a mirror; spacing problems show up that way."
     }
    ],
    "specs": [
@@ -365,6 +738,63 @@
    ],
    "checks": [
     "Letters are balanced and evenly cut."
+   ],
+   "figs": [
+    {
+     "cap": "A three-letter monogram: the surname initial in the centre and larger. Thick strokes fall on the down-strokes, as with a pen.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "A",
+       "x": 90,
+       "y": 115,
+       "c": "silver",
+       "a": "m",
+       "z": 44
+      },
+      {
+       "t": "S",
+       "x": 160,
+       "y": 130,
+       "c": "gold",
+       "a": "m",
+       "z": 80
+      },
+      {
+       "t": "M",
+       "x": 230,
+       "y": 115,
+       "c": "silver",
+       "a": "m",
+       "z": 44
+      },
+      {
+       "t": "first",
+       "x": 90,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "surname",
+       "x": 160,
+       "y": 160,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "middle",
+       "x": 230,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -389,32 +819,38 @@
    ],
    "steps": [
     {
-     "t": "Weigh the alloy",
-     "d": "For shakudo, use about 3–5% gold in copper. For shibuichi, use about 25% silver in copper, or other proportions for lighter or darker greys. Weigh carefully and record the recipe."
+     "t": "What they are",
+     "d": "Shakudo and shibuichi are traditional Japanese alloys made to be coloured with patinas. Shakudo is copper with a few percent gold, which patinates blue-black. Shibuichi is copper with silver, usually about 25%, which patinates silvery grey to olive.",
+     "f": 0
     },
     {
-     "t": "Melt and pour",
-     "d": "Melt under borax flux in a clean crucible, stir with a carbon rod and pour into a warmed ingot mould."
+     "t": "Alloy them",
+     "d": "Melt and alloy carefully by weight, pour ingots, and roll them out, annealing often. Shakudo is about 95 to 97% copper with 3 to 5% gold; shibuichi typically 75% copper, 25% silver."
     },
     {
-     "t": "Work the ingot",
-     "d": "Forge the ingot gently, then roll and anneal in small steps. Both alloys work much like copper, but crack if rolled too far between anneals."
+     "t": "Work them like copper",
+     "d": "Both forge, raise, chase and roll well, much like copper. Use them for inlay, mokume-gane and chased plaques."
     },
     {
-     "t": "Make the piece",
-     "d": "Fabricate the piece. Avoid solder joints where possible, or use solder that won't stain in the patina."
+     "t": "Prepare for colouring",
+     "d": "Polish or finish the surface, then degrease carefully with a paste of pumice or by boiling in a weak alkali. Any grease spoils the colour."
     },
     {
-     "t": "Finish finely",
-     "d": "Sand to a fine, even finish. The patina shows every scratch and change in texture."
+     "t": "Colour with niiro",
+     "d": "The traditional patina, niiro, is a hot solution of copper sulphate and other salts, often with daikon radish to clean. Simmer the piece in it until the colour develops.",
+     "f": 0
     },
     {
-     "t": "Degrease",
-     "d": "Clean scrupulously, for example with pumice and a mild alkaline solution. Grease and fingerprints stay uncoloured."
+     "t": "Check the colour",
+     "d": "Shakudo turns deep purple-black; shibuichi turns soft grey. Colour develops over minutes; lift and check."
     },
     {
-     "t": "Patinate",
-     "d": "Simmer in a traditional rokushō patina solution until the colour develops: blue-black for shakudo, soft greys for shibuichi. Rinse well, dry and wax."
+     "t": "Rinse and wax",
+     "d": "Rinse well and dry, then protect with wax."
+    },
+    {
+     "t": "Combine",
+     "d": "These alloys shine when combined with gold, silver and copper inlays, which colour differently in the same patina bath."
     }
    ],
    "specs": [
@@ -462,6 +898,108 @@
    ],
    "checks": [
     "The colour is even after patination."
+   ],
+   "figs": [
+    {
+     "cap": "Japanese patina alloys: after the same patina bath, copper turns red-brown, shibuichi grey, shakudo blue-black, while gold and silver stay bright.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        50,
+        50,
+        70
+       ],
+       "f": "#8A4A30"
+      },
+      {
+       "t": "copper",
+       "x": 45,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        78,
+        50,
+        50,
+        70
+       ],
+       "f": "#7A7F78"
+      },
+      {
+       "t": "shibuichi",
+       "x": 103,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        136,
+        50,
+        50,
+        70
+       ],
+       "f": "#1E2030"
+      },
+      {
+       "t": "shakudo",
+       "x": 161,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        194,
+        50,
+        50,
+        70
+       ],
+       "f": "#E8C46A"
+      },
+      {
+       "t": "gold",
+       "x": 219,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        252,
+        50,
+        50,
+        70
+       ],
+       "f": "#D9E2EA"
+      },
+      {
+       "t": "silver",
+       "x": 277,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "after niiro patina",
+       "x": 160,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

@@ -7,24 +7,376 @@
    "level": 2,
    "time": "1–2 hours",
    "summary": "Preparing the fine twisted and flattened wire that filigree is built from: drawing it down, twisting two strands together, then rolling the twist flat into a beaded ribbon. Good filigree starts with even wire, so filigree makers usually make their own.",
-   "tools": ["Draw plate and draw tongs", "Hand drill or twisting hook", "Rolling mill with flat rolls", "Vice", "Torch"],
-   "materials": ["Fine silver or high-karat gold wire, about 0.3–0.4 mm", "Thicker wire for frames, about 0.8–1 mm"],
-   "steps": [
-    {"t": "Draw the wire down", "d": "Draw fine silver wire through the draw plate to about 0.3–0.4 mm, annealing every few holes. Fine silver is used because it stays soft and doesn't firescale."},
-    {"t": "Double and twist", "d": "Fold a length in half, clamp the two ends in a vice and put the loop on a hook in a hand drill. Twist slowly and evenly until the twist is tight, about 6–10 twists per centimetre."},
-    {"t": "Anneal the twist", "d": "Anneal the twisted wire gently; it is thin and melts easily, so use a soft, bushy flame and keep it moving."},
-    {"t": "Roll it flat", "d": "Pass the twisted wire through flat rolls in one or two passes until it is a flat ribbon with a beaded edge, about half its original thickness."},
-    {"t": "Check and store", "d": "Look along the ribbon for even width and twist. Anneal again and coil it loosely, labelled by size."}
+   "tools": [
+    "Draw plate and draw tongs",
+    "Hand drill or twisting hook",
+    "Rolling mill with flat rolls",
+    "Vice",
+    "Torch"
    ],
-   "specs": [["Strand", "Fine silver, 0.3–0.4 mm"], ["Twist", "About 6–10 per cm, even"], ["Rolled", "About half thickness"]],
-   "pitfalls": ["Uneven twisting, which gives a ribbon that varies in width.", "Melting the fine twist while annealing.", "Rolling too thin in one pass, so the ribbon splits."],
-   "tips": ["Count the turns of the hand drill so every batch matches.", "Make more than you need; filigree uses a lot of wire."],
-   "safety": ["Hold the twisting wire under tension and keep your face clear in case it snaps."],
-   "eras": ["etruscan", "greek-hellenistic", "byzantine", "modern"],
-   "related": ["twisted-wire", "filigree-basics", "wire-drawing"],
-   "prereqs": ["wire-drawing", "annealing"],
-   "practice": ["Make 2 m of twisted, flattened fine silver ribbon.", "Make samples with three different twist counts and compare them."],
-   "checks": ["The ribbon is the same width along its length.", "The beaded edge is even, with no flat or loose spots."]
+   "materials": [
+    "Fine silver or high-karat gold wire, about 0.3–0.4 mm",
+    "Thicker wire for frames, about 0.8–1 mm"
+   ],
+   "steps": [
+    {
+     "t": "What it is",
+     "d": "Filigree wire is fine wire, usually two strands twisted together and flattened, so it shows a beaded or ropelike edge. Fine silver or high-karat gold is used because it's soft and fuses well.",
+     "f": 0
+    },
+    {
+     "t": "Draw the wire",
+     "d": "Draw round wire down to about 0.25 to 0.4 mm, annealing as you go."
+    },
+    {
+     "t": "Double it",
+     "d": "Fold a length in half, hook the loop over a hook in a drill or a fixed hook, and hold the two ends in a vice."
+    },
+    {
+     "t": "Twist",
+     "d": "Twist the wire with a hand drill or a cup hook in a drill until it's tightly and evenly twisted, about 4 to 6 twists per centimetre. Don't over-twist; it snaps."
+    },
+    {
+     "t": "Anneal",
+     "d": "Anneal the twisted wire gently; fine wire melts easily."
+    },
+    {
+     "t": "Flatten",
+     "d": "Pass the twisted wire through a rolling mill, or hammer it lightly on a polished steel block, until it's flat with a crisp beaded pattern.",
+     "f": 0
+    },
+    {
+     "t": "Anneal again",
+     "d": "Anneal it so it's soft for bending into scrolls."
+    },
+    {
+     "t": "Store",
+     "d": "Wind it on a card and label it with size and metal."
+    }
+   ],
+   "specs": [
+    [
+     "Strand",
+     "Fine silver, 0.3–0.4 mm"
+    ],
+    [
+     "Twist",
+     "About 6–10 per cm, even"
+    ],
+    [
+     "Rolled",
+     "About half thickness"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven twisting, which gives a ribbon that varies in width.",
+    "Melting the fine twist while annealing.",
+    "Rolling too thin in one pass, so the ribbon splits."
+   ],
+   "tips": [
+    "Count the turns of the hand drill so every batch matches.",
+    "Make more than you need; filigree uses a lot of wire."
+   ],
+   "safety": [
+    "Hold the twisting wire under tension and keep your face clear in case it snaps."
+   ],
+   "eras": [
+    "etruscan",
+    "greek-hellenistic",
+    "byzantine",
+    "modern"
+   ],
+   "related": [
+    "twisted-wire",
+    "filigree-basics",
+    "wire-drawing"
+   ],
+   "prereqs": [
+    "wire-drawing",
+    "annealing"
+   ],
+   "practice": [
+    "Make 2 m of twisted, flattened fine silver ribbon.",
+    "Make samples with three different twist counts and compare them."
+   ],
+   "checks": [
+    "The ribbon is the same width along its length.",
+    "The beaded edge is even, with no flat or loose spots."
+   ],
+   "figs": [
+    {
+     "cap": "Filigree wire: two fine wires twisted tightly, annealed, then rolled flat so the twist shows as a beaded edge.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M44,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M58,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M72,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M86,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M100,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M114,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M128,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M142,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M156,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M170,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M184,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M198,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M212,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M226,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M240,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M30,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M44,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M58,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M72,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M86,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M100,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M114,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M128,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M142,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M156,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M170,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M184,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M198,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M212,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M226,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M240,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "twisted pair",
+       "x": 150,
+       "y": 90,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        30,
+        120,
+        224,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M30,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M44,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M58,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M72,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M86,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M100,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M114,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M128,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M142,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M156,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M170,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M184,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M198,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M212,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M226,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M240,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "rolled flat",
+       "x": 150,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "applied-filigree",
@@ -33,25 +385,167 @@
    "level": 3,
    "time": "Half a day",
    "summary": "Soldering filigree onto a solid sheet instead of leaving it open. Applied filigree is stronger and easier to wear, and is the usual form for rings, bracelets and buttons in many folk traditions.",
-   "tools": ["Tweezers", "Flat soldering block", "Soldering kit with a soft flame", "Shears"],
-   "materials": ["Backing sheet, 0.5–0.8 mm", "Filigree ribbon and frame wire", "Powdered or filed filigree solder", "Flux"],
-   "steps": [
-    {"t": "Prepare the backing", "d": "Cut and clean the backing sheet, and solder a frame wire round its edge with hard solder if the design has one."},
-    {"t": "Form the filling", "d": "Bend scrolls, coils and loops from flat filigree ribbon to fill the shape, fitting them snugly against each other and the frame."},
-    {"t": "Lay out on the sheet", "d": "Arrange the pieces on the backing so each touches its neighbours and the sheet. Gaps between wire and sheet won't solder."},
-    {"t": "Flux and sprinkle solder", "d": "Paint flux over the whole piece and sprinkle a fine layer of filigree solder powder over it."},
-    {"t": "Heat from below", "d": "Heat the backing from underneath and round the edges so the sheet reaches temperature before the fine wire does. The solder flashes and pulls into every contact point."},
-    {"t": "Clean and check", "d": "Pickle, then check from the side that every element is joined. Re-solder any loose pieces with a touch of solder and flux."}
+   "tools": [
+    "Tweezers",
+    "Flat soldering block",
+    "Soldering kit with a soft flame",
+    "Shears"
    ],
-   "specs": [["Backing", "0.5–0.8 mm"], ["Solder", "Powdered filigree solder"], ["Heat", "From below, sheet first"]],
-   "pitfalls": ["Heating from above and melting the fine wire.", "Too much solder, which fills the spaces and hides the pattern.", "Pieces that don't touch the sheet."],
-   "tips": ["A light hammer tap with a soft mallet before soldering helps wires sit flat.", "Oxidise afterwards and polish the high points so the pattern shows."],
-   "safety": ["Solder powder is fine; keep it in a closed jar and don't breathe it."],
-   "eras": ["byzantine", "medieval", "modern"],
-   "related": ["filigree-soldering", "filigree-scrolls", "filigree-frames"],
-   "prereqs": ["filigree-scrolls", "filigree-soldering"],
-   "practice": ["Fill a round 25 mm disc with scrolls and solder it.", "Make a ring with an applied filigree band."],
-   "checks": ["Every scroll is joined to the sheet and its neighbours.", "The spaces between wires are clean, not flooded with solder.", "No wire is melted or thinned."]
+   "materials": [
+    "Backing sheet, 0.5–0.8 mm",
+    "Filigree ribbon and frame wire",
+    "Powdered or filed filigree solder",
+    "Flux"
+   ],
+   "steps": [
+    {
+     "t": "What it is",
+     "d": "Applied filigree is filigree soldered onto a solid backing sheet, instead of standing open. It's stronger and easier for beginners, and can be oxidised for contrast.",
+     "f": 0
+    },
+    {
+     "t": "Prepare the base",
+     "d": "Cut and file the backing sheet, sand it flat and clean."
+    },
+    {
+     "t": "Make the wires",
+     "d": "Make twisted and flattened filigree wire and a heavier frame wire."
+    },
+    {
+     "t": "Lay out the design",
+     "d": "Draw the design on the backing sheet. Bend the wires to shape with fine pliers and tweezers."
+    },
+    {
+     "t": "Glue in place",
+     "d": "Hold the wires in place with a little flux or a water-based glue like gum tragacanth, which burns away cleanly."
+    },
+    {
+     "t": "Solder",
+     "d": "Flux, sprinkle a little filigree solder powder along the wires, and heat from underneath until the solder flows. The base must reach temperature for the wires to join.",
+     "f": 0
+    },
+    {
+     "t": "Clean",
+     "d": "Pickle and check every wire is attached."
+    },
+    {
+     "t": "Finish",
+     "d": "Oxidise and polish the high points, so the wires stand out bright against the darker base."
+    }
+   ],
+   "specs": [
+    [
+     "Backing",
+     "0.5–0.8 mm"
+    ],
+    [
+     "Solder",
+     "Powdered filigree solder"
+    ],
+    [
+     "Heat",
+     "From below, sheet first"
+    ]
+   ],
+   "pitfalls": [
+    "Heating from above and melting the fine wire.",
+    "Too much solder, which fills the spaces and hides the pattern.",
+    "Pieces that don't touch the sheet."
+   ],
+   "tips": [
+    "A light hammer tap with a soft mallet before soldering helps wires sit flat.",
+    "Oxidise afterwards and polish the high points so the pattern shows."
+   ],
+   "safety": [
+    "Solder powder is fine; keep it in a closed jar and don't breathe it."
+   ],
+   "eras": [
+    "byzantine",
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "filigree-soldering",
+    "filigree-scrolls",
+    "filigree-frames"
+   ],
+   "prereqs": [
+    "filigree-scrolls",
+    "filigree-soldering"
+   ],
+   "practice": [
+    "Fill a round 25 mm disc with scrolls and solder it.",
+    "Make a ring with an applied filigree band."
+   ],
+   "checks": [
+    "Every scroll is joined to the sheet and its neighbours.",
+    "The spaces between wires are clean, not flooded with solder.",
+    "No wire is melted or thinned."
+   ],
+   "figs": [
+    {
+     "cap": "Applied filigree: shaped filigree wires are soldered onto a solid backing sheet, heated from below.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        100,
+        240,
+        20
+       ],
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "p": "M60,100 c0,-24 30,-24 30,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M110,100 c0,-24 30,-24 30,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M160,100 c0,-24 30,-24 30,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M210,100 c0,-24 30,-24 30,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M260,100 c0,-24 30,-24 30,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "filigree wires",
+       "x": 160,
+       "y": 60,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "backing sheet",
+       "x": 160,
+       "y": 140,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M160,176 C150,160 170,150 160,130 C175,150 170,160 160,176 Z",
+       "f": "ember"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "filigree-doming",
@@ -60,25 +554,155 @@
    "level": 4,
    "time": "1–2 days",
    "summary": "Making domed and rounded filigree forms such as beads, earring drops and butterfly wings, either by soldering flat panels and doming them, or by building on a curved former. It's the step from flat filigree to sculpture.",
-   "tools": ["Dapping block and wooden punches", "Shaped formers (wood or steel)", "Tweezers", "Soldering kit"],
-   "materials": ["Finished flat filigree panels", "Frame wire", "Filigree solder"],
-   "steps": [
-    {"t": "Make flat panels", "d": "Make each part as a flat, fully soldered filigree panel with a strong frame. The frame is what holds the shape when it's domed."},
-    {"t": "Anneal", "d": "Anneal the panels gently and evenly so they bend without cracking joints."},
-    {"t": "Dome slowly", "d": "Press the panel into the dapping block with a wooden punch, working through larger depressions to smaller in small steps. Wood won't crush the wire."},
-    {"t": "Check and re-solder joints", "d": "Doming can open joints. Check every one and re-solder with a small amount of easy filigree solder."},
-    {"t": "Join the halves", "d": "For beads, file the edges of two domed halves flat, bind them together with binding wire and solder them along the seam."},
-    {"t": "Finish", "d": "Pickle, brass-brush and burnish the high points."}
+   "tools": [
+    "Dapping block and wooden punches",
+    "Shaped formers (wood or steel)",
+    "Tweezers",
+    "Soldering kit"
    ],
-   "specs": [["Punches", "Wood, not steel"], ["Steps", "Many small doming steps"], ["Frames", "Heavier than the filling"]],
-   "pitfalls": ["Doming too fast and tearing joints.", "Steel punches that flatten the beaded wire.", "Weak frames that collapse."],
-   "tips": ["Make a test bead in copper wire first.", "Butterfly wings can be curved by hand over a wooden former."],
-   "safety": ["Use the smallest flame you can; domed filigree has little mass."],
-   "eras": ["greek-hellenistic", "mughal", "modern"],
-   "related": ["filigree-beads", "doming-dapping", "applied-filigree"],
-   "prereqs": ["filigree-frames", "doming-dapping"],
-   "practice": ["Make a domed filigree earring drop.", "Make a round filigree bead from two domed halves."],
-   "checks": ["The dome is even with no flat spots.", "No joints have opened.", "Two halves meet with a neat, even seam."]
+   "materials": [
+    "Finished flat filigree panels",
+    "Frame wire",
+    "Filigree solder"
+   ],
+   "steps": [
+    {
+     "t": "The challenge",
+     "d": "Filigree is fragile and open, so it tears or springs apart when shaped like solid sheet. It's usually soldered flat first, then gently domed or curved."
+    },
+    {
+     "t": "Solder it well first",
+     "d": "Make sure every joint is soldered. Check for loose wires against a light; they'll pop out when the piece bends.",
+     "f": 0
+    },
+    {
+     "t": "Anneal",
+     "d": "Anneal the soldered filigree evenly with a soft flame, and quench. Work only when it's fully soft."
+    },
+    {
+     "t": "Use soft tools",
+     "d": "Dome in a wooden dapping block or over a wooden or horn punch, with a rawhide or nylon mallet. Steel tools mark and flatten the wires."
+    },
+    {
+     "t": "Shape slowly",
+     "d": "Start in a shallow depression and move to deeper ones a little at a time, annealing between steps.",
+     "f": 0
+    },
+    {
+     "t": "Support with a frame",
+     "d": "For deep domes, solder a heavier wire ring round the edge first; the ring holds the shape and stops the edge distorting."
+    },
+    {
+     "t": "Fix tears",
+     "d": "If a joint opens, clean, flux and resolder it with a lower-melting solder."
+    },
+    {
+     "t": "Finish gently",
+     "d": "Pickle and brush with a soft brass brush and soapy water. Avoid polishing mops."
+    }
+   ],
+   "specs": [
+    [
+     "Punches",
+     "Wood, not steel"
+    ],
+    [
+     "Steps",
+     "Many small doming steps"
+    ],
+    [
+     "Frames",
+     "Heavier than the filling"
+    ]
+   ],
+   "pitfalls": [
+    "Doming too fast and tearing joints.",
+    "Steel punches that flatten the beaded wire.",
+    "Weak frames that collapse."
+   ],
+   "tips": [
+    "Make a test bead in copper wire first.",
+    "Butterfly wings can be curved by hand over a wooden former."
+   ],
+   "safety": [
+    "Use the smallest flame you can; domed filigree has little mass."
+   ],
+   "eras": [
+    "greek-hellenistic",
+    "mughal",
+    "modern"
+   ],
+   "related": [
+    "filigree-beads",
+    "doming-dapping",
+    "applied-filigree"
+   ],
+   "prereqs": [
+    "filigree-frames",
+    "doming-dapping"
+   ],
+   "practice": [
+    "Make a domed filigree earring drop.",
+    "Make a round filigree bead from two domed halves."
+   ],
+   "checks": [
+    "The dome is even with no flat spots.",
+    "No joints have opened.",
+    "Two halves meet with a neat, even seam."
+   ],
+   "figs": [
+    {
+     "cap": "Shaping filigree: solder it flat, anneal, then dome gradually in a wooden block with soft punches, from shallow to deeper.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        110,
+        260,
+        50
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M60,110 a20,10 0 0 0 40,0",
+       "f": "void"
+      },
+      {
+       "p": "M140,110 a25,18 0 0 0 50,0",
+       "f": "void"
+      },
+      {
+       "p": "M220,110 a30,26 0 0 0 60,0",
+       "f": "void"
+      },
+      {
+       "p": "M60,110 Q80,96 100,110",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "p": "M140,110 Q165,86 190,110",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "p": "M220,110 Q250,70 280,110",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "shallow → deeper, annealing between",
+       "x": 160,
+       "y": 60,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "granule-patterns",
@@ -87,25 +711,347 @@
    "level": 5,
    "time": "Days",
    "summary": "Laying granules into precise lines, triangles, rosettes and filled areas, the way ancient goldsmiths decorated their finest work. It builds on basic granulation and is mostly about sorting granules by size and placing them with patience.",
-   "tools": ["Sieves or sorting dishes", "Fine sable brush", "Magnification", "Tweezers", "Kiln or torch with a large soft flame"],
-   "materials": ["Granules sorted by size", "High-karat gold or fine silver base", "Gum tragacanth or similar glue", "Copper salt or eutectic bonding agent, or fine solder"],
-   "steps": [
-    {"t": "Sort granules", "d": "Sort granules into exact sizes with sieves; mixed sizes ruin a pattern. Keep each size in its own dish."},
-    {"t": "Draw the pattern", "d": "Scribe the pattern lightly on the base, or press a guide line with a liner, so each granule has a place."},
-    {"t": "Place one by one", "d": "Dip a damp brush in glue, pick up a granule and place it. Work from one end of a line or from the centre of a rosette outward, touching each granule to its neighbour."},
-    {"t": "Fill triangles in rows", "d": "For triangles, lay the bottom row first and stack each row in the hollows of the one below, as the Etruscans did."},
-    {"t": "Dry and fuse", "d": "Let the glue dry completely, then heat evenly until the granules fuse or the bonding agent flows. Watch for the flash that shows they've joined."},
-    {"t": "Check under magnification", "d": "Every granule should stand proud and round, joined at a tiny neck, not sunk into a puddle."}
+   "tools": [
+    "Sieves or sorting dishes",
+    "Fine sable brush",
+    "Magnification",
+    "Tweezers",
+    "Kiln or torch with a large soft flame"
    ],
-   "specs": [["Granules", "Sorted to one size"], ["Placement", "Each touching its neighbour"], ["Joint", "Tiny neck, granule stays round"]],
-   "pitfalls": ["Mixed sizes that break the line.", "Heating before the glue is dry, so granules jump.", "Overheating, which sinks granules into the base."],
-   "tips": ["Work on a small area at a time and fuse in stages.", "Pulviscolo, the finest dust granulation, is the ultimate test."],
-   "safety": ["If you use copper salts, follow the maker's safety sheet; some are toxic."],
-   "eras": ["etruscan", "greek-hellenistic", "modern"],
-   "related": ["granulation", "balled-wire", "high-karat-gold"],
-   "prereqs": ["granulation", "balled-wire"],
-   "practice": ["Lay and fuse a straight line of 30 granules.", "Make a triangle of granules six rows high."],
-   "checks": ["The line is straight with no gaps.", "Every granule is round and attached.", "The base shows no melted areas."]
+   "materials": [
+    "Granules sorted by size",
+    "High-karat gold or fine silver base",
+    "Gum tragacanth or similar glue",
+    "Copper salt or eutectic bonding agent, or fine solder"
+   ],
+   "steps": [
+    {
+     "t": "What granulation is",
+     "d": "Granulation fuses tiny spheres of gold or silver onto a surface in patterns, without visible solder. It's one of the oldest and most demanding techniques, perfected by the Etruscans.",
+     "f": 0
+    },
+    {
+     "t": "Make the granules",
+     "d": "Cut short, equal lengths of fine wire, or punch small discs, and melt them in charcoal powder in a crucible, so each balls up into a sphere. Sieve them to sort by size."
+    },
+    {
+     "t": "Choose the method",
+     "d": "Fuse fine silver or high-karat gold granules directly with careful heat, or use copper-salt (colloidal) bonding, where a copper compound reduces to copper that alloys the joint."
+    },
+    {
+     "t": "Prepare the base",
+     "d": "The base must be the same metal or a compatible one, clean and slightly roughened. Draw the pattern lightly on it."
+    },
+    {
+     "t": "Set the granules",
+     "d": "Pick up each granule with a moistened brush dipped in a binder such as gum tragacanth with a copper salt, and place it on the pattern. Rows, triangles, rosettes and diamonds are classic.",
+     "f": 0
+    },
+    {
+     "t": "Dry",
+     "d": "Let the binder dry fully so the granules stay put."
+    },
+    {
+     "t": "Heat evenly",
+     "d": "Heat the whole piece slowly and evenly from below. At the moment of fusing, the surface shimmers; pull the flame away immediately."
+    },
+    {
+     "t": "Check",
+     "d": "Each granule should be attached by a tiny neck, still round, not slumped. Re-fuse loose granules."
+    }
+   ],
+   "specs": [
+    [
+     "Granules",
+     "Sorted to one size"
+    ],
+    [
+     "Placement",
+     "Each touching its neighbour"
+    ],
+    [
+     "Joint",
+     "Tiny neck, granule stays round"
+    ]
+   ],
+   "pitfalls": [
+    "Mixed sizes that break the line.",
+    "Heating before the glue is dry, so granules jump.",
+    "Overheating, which sinks granules into the base."
+   ],
+   "tips": [
+    "Work on a small area at a time and fuse in stages.",
+    "Pulviscolo, the finest dust granulation, is the ultimate test."
+   ],
+   "safety": [
+    "If you use copper salts, follow the maker's safety sheet; some are toxic."
+   ],
+   "eras": [
+    "etruscan",
+    "greek-hellenistic",
+    "modern"
+   ],
+   "related": [
+    "granulation",
+    "balled-wire",
+    "high-karat-gold"
+   ],
+   "prereqs": [
+    "granulation",
+    "balled-wire"
+   ],
+   "practice": [
+    "Lay and fuse a straight line of 30 granules.",
+    "Make a triangle of granules six rows high."
+   ],
+   "checks": [
+    "The line is straight with no gaps.",
+    "Every granule is round and attached.",
+    "The base shows no melted areas."
+   ],
+   "figs": [
+    {
+     "cap": "Granulation patterns: rows, triangles and rosettes of tiny granules fused onto a matching base without visible solder.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        30,
+        280,
+        120
+       ],
+       "f": "gold",
+       "o": 0.3
+      },
+      {
+       "c": [
+        40,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        52,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        64,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        76,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        88,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        100,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        112,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        124,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        180,
+        120,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        190,
+        120,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        200,
+        120,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        210,
+        120,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        185,
+        111,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        195,
+        111,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        205,
+        111,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        190,
+        102,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        200,
+        102,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        195,
+        93,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        90,
+        110,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        101.0,
+        110.0,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        95.499976671998,
+        119.52629291001898,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        84.49995334409495,
+        119.52625250467715,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        79.00000000029684,
+        109.99991918948773,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        84.50009331220588,
+        100.47366668515333,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        95.50011663951527,
+        100.47378790117881,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "row",
+       "x": 80,
+       "y": 70,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "triangle",
+       "x": 200,
+       "y": 145,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "rosette",
+       "x": 90,
+       "y": 142,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "filigree-repair",
@@ -114,25 +1060,177 @@
    "level": 4,
    "time": "1–3 hours",
    "summary": "Mending broken, bent or missing parts of filigree jewellery, which is fragile and comes into repair often. It needs very low, local heat and matching wire, and teaches you to work next to delicate joints without melting them.",
-   "tools": ["Fine tweezers", "Small torch or micro-torch", "Heat sink tweezers or paste", "Magnification", "Brass brush"],
-   "materials": ["Matching filigree wire", "Easy or extra-easy solder", "Heat-shield paste"],
-   "steps": [
-    {"t": "Assess the piece", "d": "Clean it gently and look under magnification. Note which joints are broken, which wires are bent and whether any parts are missing. Check the metal; old filigree may be low-grade silver or gold."},
-    {"t": "Straighten carefully", "d": "Ease bent wires back with fine tweezers. Anneal first if needed, with a very small, soft flame."},
-    {"t": "Make replacements", "d": "Make missing scrolls from matching ribbon wire, copying the shapes nearby."},
-    {"t": "Protect the rest", "d": "Cover nearby joints with heat-shield paste or clamp heat-sink tweezers between the repair and the rest of the piece."},
-    {"t": "Solder locally", "d": "Use the lowest-melting solder that matches, a tiny pallion, and a small, pointed flame aimed at the repair only."},
-    {"t": "Finish to match", "d": "Pickle, then re-oxidise and brush to match the original surface."}
+   "tools": [
+    "Fine tweezers",
+    "Small torch or micro-torch",
+    "Heat sink tweezers or paste",
+    "Magnification",
+    "Brass brush"
    ],
-   "specs": [["Solder", "Easy or extra-easy"], ["Heat", "Small, local, pointed flame"], ["Protection", "Heat-shield paste or heat sinks"]],
-   "pitfalls": ["Heating the whole piece and opening dozens of old joints.", "Replacement wire that doesn't match.", "Polishing away the old patina."],
-   "tips": ["Photograph the piece before you start.", "Tell the customer in advance that filigree repair can't always be invisible."],
-   "safety": ["Old pieces can contain cadmium solder; ventilate well."],
-   "eras": ["modern"],
-   "related": ["filigree-soldering", "repair-intake", "pick-soldering"],
-   "prereqs": ["filigree-soldering", "repair-intake", "pick-soldering"],
-   "practice": ["Break three joints on a filigree practice piece and repair them without opening others.", "Replace one missing scroll on a filigree panel."],
-   "checks": ["The repaired joints hold and nearby joints are untouched.", "The new wire matches the old in size and shape.", "The finish matches the rest of the piece."]
+   "materials": [
+    "Matching filigree wire",
+    "Easy or extra-easy solder",
+    "Heat-shield paste"
+   ],
+   "steps": [
+    {
+     "t": "Assess the damage",
+     "d": "Look under magnification. Common problems are broken joints, missing wires, crushed areas and old solder blobs. Old filigree may be low-carat gold or silver; test the metal first.",
+     "f": 0
+    },
+    {
+     "t": "Clean",
+     "d": "Clean the piece in an ultrasonic or with soapy water and a soft brush. Dirt stops solder flowing."
+    },
+    {
+     "t": "Remove stones",
+     "d": "Take out stones, pearls and any enamel-sensitive parts before heating."
+    },
+    {
+     "t": "Reshape gently",
+     "d": "Anneal the area with a soft flame, then gently push crushed wires back into shape with a wooden tool or burnisher."
+    },
+    {
+     "t": "Make replacement wire",
+     "d": "Make new twisted and flattened wire to match the original's thickness and twist."
+    },
+    {
+     "t": "Fit and solder",
+     "d": "Fit new wires tightly, flux the area and apply a little filigree solder powder only where needed. Use a lower-temperature solder than the original joints so they don't reflow.",
+     "f": 0
+    },
+    {
+     "t": "Protect other areas",
+     "d": "Paint heat-protective paste or wet tissue over areas you don't want to heat."
+    },
+    {
+     "t": "Finish to match",
+     "d": "Pickle and brush the repair to match the original finish, which on old pieces may be soft and worn rather than bright."
+    }
+   ],
+   "specs": [
+    [
+     "Solder",
+     "Easy or extra-easy"
+    ],
+    [
+     "Heat",
+     "Small, local, pointed flame"
+    ],
+    [
+     "Protection",
+     "Heat-shield paste or heat sinks"
+    ]
+   ],
+   "pitfalls": [
+    "Heating the whole piece and opening dozens of old joints.",
+    "Replacement wire that doesn't match.",
+    "Polishing away the old patina."
+   ],
+   "tips": [
+    "Photograph the piece before you start.",
+    "Tell the customer in advance that filigree repair can't always be invisible."
+   ],
+   "safety": [
+    "Old pieces can contain cadmium solder; ventilate well."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "filigree-soldering",
+    "repair-intake",
+    "pick-soldering"
+   ],
+   "prereqs": [
+    "filigree-soldering",
+    "repair-intake",
+    "pick-soldering"
+   ],
+   "practice": [
+    "Break three joints on a filigree practice piece and repair them without opening others.",
+    "Replace one missing scroll on a filigree panel."
+   ],
+   "checks": [
+    "The repaired joints hold and nearby joints are untouched.",
+    "The new wire matches the old in size and shape.",
+    "The finish matches the rest of the piece."
+   ],
+   "figs": [
+    {
+     "cap": "Repairing filigree: replace broken or missing wires with matching twisted wire, and solder with a lower-melting solder so old joints stay put.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        40,
+        240,
+        100
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M60,90 c0,-24 30,-24 30,0 c0,24 -30,24 -30,0",
+       "s": "gold",
+       "w": 1.5,
+       "o": 1
+      },
+      {
+       "p": "M110,90 c0,-24 30,-24 30,0 c0,24 -30,24 -30,0",
+       "s": "gold",
+       "w": 1.5,
+       "o": 1
+      },
+      {
+       "p": "M160,90 c0,-24 30,-24 30,0 c0,24 -30,24 -30,0",
+       "s": "gold",
+       "w": 1.5,
+       "o": 0.5
+      },
+      {
+       "p": "M210,90 c0,-24 30,-24 30,0 c0,24 -30,24 -30,0",
+       "s": "gold",
+       "w": 1.5,
+       "o": 1
+      },
+      {
+       "p": "M260,90 c0,-24 30,-24 30,0 c0,24 -30,24 -30,0",
+       "s": "gold",
+       "w": 1.5,
+       "o": 1
+      },
+      {
+       "c": [
+        175,
+        90,
+        26
+       ],
+       "s": "ember",
+       "d": true,
+       "w": 1.5
+      },
+      {
+       "t": "new wire",
+       "x": 175,
+       "y": 156,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "easy solder only",
+       "x": 175,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "wet-packing",
@@ -141,25 +1239,225 @@
    "level": 2,
    "time": "30–60 min per coat",
    "summary": "Laying washed, damp enamel grains into cells or onto a surface with a fine tool, instead of sifting dry powder. Wet-packing gives control over colour placement and is used for cloisonné, champlevé and shading.",
-   "tools": ["Fine quill, spatula or brush", "Small palette or dishes", "Pipette", "Tissue or blotting paper", "Kiln and trivet"],
-   "materials": ["Enamel, ground and washed", "Distilled water", "Holding agent (optional)"],
-   "steps": [
-    {"t": "Wash the enamel", "d": "Cover the enamel with distilled water, stir, let it settle, and pour off the cloudy water. Repeat until the water is clear. Fine dust makes transparents cloudy."},
-    {"t": "Keep it damp", "d": "Keep each colour in its own dish, just covered with water."},
-    {"t": "Pick up and place", "d": "Pick up a small amount on the tool and lay it into the cell or area. Push it into corners and against the wires."},
-    {"t": "Pack it down", "d": "Tap the edge of the piece gently with the tool to settle the grains, then touch a tissue to the edge to draw out water."},
-    {"t": "Fill evenly", "d": "Fill each cell level, slightly mounded, in thin layers. Several thin coats fire better than one thick one."},
-    {"t": "Dry and fire", "d": "Let it dry completely on top of the kiln, then fire."}
+   "tools": [
+    "Fine quill, spatula or brush",
+    "Small palette or dishes",
+    "Pipette",
+    "Tissue or blotting paper",
+    "Kiln and trivet"
    ],
-   "specs": [["Enamel", "Washed until water runs clear"], ["Layers", "Thin, packed, several coats"], ["Before firing", "Fully dry"]],
-   "pitfalls": ["Unwashed enamel, which fires cloudy.", "Wet enamel in the kiln, which spits and bubbles.", "Colours bleeding into each other because cells were overfilled."],
-   "tips": ["Keep a wet brush handy to tidy stray grains.", "Label your dishes; colours look alike wet."],
-   "safety": ["Don't eat or drink at the enamel bench; some enamels contain lead."],
-   "eras": ["byzantine", "medieval", "modern"],
-   "related": ["cloisonne", "champleve", "enamel-basics"],
-   "prereqs": ["enamel-basics"],
-   "practice": ["Wet-pack three colours into a copper test tile with wire dividers.", "Wash a transparent enamel and fire washed and unwashed samples side by side."],
-   "checks": ["Each colour stays in its own area.", "The fired surface is smooth with no bubbles.", "Transparents are clear, not cloudy."]
+   "materials": [
+    "Enamel, ground and washed",
+    "Distilled water",
+    "Holding agent (optional)"
+   ],
+   "steps": [
+    {
+     "t": "What it is",
+     "d": "Wet-packing means applying enamel as a wet paste with a small tool, instead of sifting it dry. It gives control over where each colour goes, which is essential for cloisonné and champlevé.",
+     "f": 0
+    },
+    {
+     "t": "Wash the enamel",
+     "d": "Put a little enamel in a dish, cover it with distilled water, swirl and pour off the cloudy water. Repeat until the water is clear; cloudy fines make enamel muddy."
+    },
+    {
+     "t": "Keep it wet",
+     "d": "Keep each colour in its own dish under a little water. Label the dishes."
+    },
+    {
+     "t": "Pick up a little",
+     "d": "With a quill, fine brush or dental tool, pick up a small amount of wet enamel, about the size of a grain of rice."
+    },
+    {
+     "t": "Pack it in",
+     "d": "Lay the enamel into the cell and spread it to the walls, packing it gently so there are no gaps. Keep the layer thin and even, about the thickness of a few grains.",
+     "f": 0
+    },
+    {
+     "t": "Draw off the water",
+     "d": "Touch the edge of the cell with a tissue to wick away extra water. Packed enamel should look damp, not wet."
+    },
+    {
+     "t": "Dry",
+     "d": "Let the piece dry on top of the kiln, or near it, until no moisture remains. Wet enamel bubbles and pops in the kiln."
+    },
+    {
+     "t": "Fire and repeat",
+     "d": "Fire, then pack and fire further thin layers until the cells are full."
+    }
+   ],
+   "specs": [
+    [
+     "Enamel",
+     "Washed until water runs clear"
+    ],
+    [
+     "Layers",
+     "Thin, packed, several coats"
+    ],
+    [
+     "Before firing",
+     "Fully dry"
+    ]
+   ],
+   "pitfalls": [
+    "Unwashed enamel, which fires cloudy.",
+    "Wet enamel in the kiln, which spits and bubbles.",
+    "Colours bleeding into each other because cells were overfilled."
+   ],
+   "tips": [
+    "Keep a wet brush handy to tidy stray grains.",
+    "Label your dishes; colours look alike wet."
+   ],
+   "safety": [
+    "Don't eat or drink at the enamel bench; some enamels contain lead."
+   ],
+   "eras": [
+    "byzantine",
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "cloisonne",
+    "champleve",
+    "enamel-basics"
+   ],
+   "prereqs": [
+    "enamel-basics"
+   ],
+   "practice": [
+    "Wet-pack three colours into a copper test tile with wire dividers.",
+    "Wash a transparent enamel and fire washed and unwashed samples side by side."
+   ],
+   "checks": [
+    "Each colour stays in its own area.",
+    "The fired surface is smooth with no bubbles.",
+    "Transparents are clear, not cloudy."
+   ],
+   "figs": [
+    {
+     "cap": "Wet-packing: washed enamel is laid into each cell with a fine tool in a thin, even layer, then the extra water is wicked away with tissue.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        100,
+        260,
+        30
+       ],
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "r": [
+        30,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        95,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        160,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        225,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        290,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        34,
+        88,
+        61,
+        12
+       ],
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "r": [
+        99,
+        92,
+        61,
+        8
+       ],
+       "f": "green",
+       "o": 0.7
+      },
+      {
+       "p": "M180,30 L206,84",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "t": "quill / fine tool",
+       "x": 180,
+       "y": 22,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        240,
+        60,
+        40,
+        20
+       ],
+       "f": "ink",
+       "o": 0.8
+      },
+      {
+       "t": "tissue",
+       "x": 260,
+       "y": 52,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "thin, even layers",
+       "x": 160,
+       "y": 156,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "enamel-stoning",
@@ -168,25 +1466,197 @@
    "level": 2,
    "time": "30–90 min",
    "summary": "Grinding fired enamel level with the metal using wet abrasive stones, then re-firing or polishing it to a gloss. It's how cloisonné and champlevé get their smooth, flush surface with clean metal lines.",
-   "tools": ["Alundum or carborundum stones", "Diamond files and pads", "Glass brush", "Bowl of water", "Kiln"],
-   "materials": ["Fired enamel piece, slightly overfilled", "Water", "Pumice or polishing compound for a matte or high finish"],
-   "steps": [
-    {"t": "Overfill first", "d": "Fire enough coats that the enamel stands slightly above the wires or metal edges."},
-    {"t": "Stone under water", "d": "Grind the surface flat with a coarse stone under running water or in a bowl, moving in circles or figure-eights, until the metal lines appear everywhere."},
-    {"t": "Fill any pits", "d": "Grinding opens bubbles. Fill pits with fresh enamel, fire, and stone again."},
-    {"t": "Refine", "d": "Work through finer stones or diamond pads until the surface is evenly matte with no scratches."},
-    {"t": "Clean thoroughly", "d": "Scrub with a glass brush under water to remove all grit. Any grit left behind fires into the surface."},
-    {"t": "Gloss fire or polish", "d": "Fire once more briefly to restore the gloss, or leave matte, or polish the stoned surface for a satin gloss."}
+   "tools": [
+    "Alundum or carborundum stones",
+    "Diamond files and pads",
+    "Glass brush",
+    "Bowl of water",
+    "Kiln"
    ],
-   "specs": [["Grinding", "Always wet"], ["Result", "Enamel flush with metal"], ["After stoning", "Glass-brush clean, then gloss fire"]],
-   "pitfalls": ["Stoning dry, which clogs stones and releases dust.", "Grit left behind that fires in as dark specks.", "Stoning through to the metal so the enamel is too thin."],
-   "tips": ["A felt-tip line on the surface shows high spots as you stone.", "Keep separate stones for transparent and opaque work."],
-   "safety": ["Enamel dust is glass; always grind wet."],
-   "eras": ["byzantine", "medieval", "modern"],
-   "related": ["cloisonne", "champleve", "wet-packing"],
-   "prereqs": ["wet-packing"],
-   "practice": ["Stone a cloisonné test tile flush and gloss fire it.", "Stone half a tile and polish the other half to compare."],
-   "checks": ["The enamel is level with the metal everywhere.", "There are no pits, scratches or dark specks.", "The wire lines are clean and bright."]
+   "materials": [
+    "Fired enamel piece, slightly overfilled",
+    "Water",
+    "Pumice or polishing compound for a matte or high finish"
+   ],
+   "steps": [
+    {
+     "t": "Why stone enamel",
+     "d": "Fired enamel is rarely perfectly level. Stoning grinds it flat with the surrounding metal, removes bumps and bubbles, and makes cloisonné wires show cleanly.",
+     "f": 0
+    },
+    {
+     "t": "Choose stones",
+     "d": "Use alundum or carborundum stones, or diamond files and pads, from coarse to fine. Always use them wet."
+    },
+    {
+     "t": "Keep it under water",
+     "d": "Work under running water or in a bowl. Water carries away grit and glass dust and keeps the stone cutting."
+    },
+    {
+     "t": "Stone flat",
+     "d": "Rub the stone in small circles or figure-eights over the whole surface, keeping it flat so you don't dish soft areas. Low spots show as shiny patches."
+    },
+    {
+     "t": "Fill low spots",
+     "d": "If shiny low spots remain after stoning, clean the piece, fill them with more enamel and fire again. Then stone again."
+    },
+    {
+     "t": "Clean thoroughly",
+     "d": "Scrub with a glass brush under water and rinse well so no grit is trapped in the surface. Dry completely."
+    },
+    {
+     "t": "Fire to glaze",
+     "d": "Fire once more briefly to bring back the gloss. Or leave a matte finish by finishing with a fine stone and skipping the last firing."
+    },
+    {
+     "t": "Finish the metal",
+     "d": "Polish exposed metal with the enamel protected. Pickle copper carefully, as pickle can dull some enamels."
+    }
+   ],
+   "specs": [
+    [
+     "Grinding",
+     "Always wet"
+    ],
+    [
+     "Result",
+     "Enamel flush with metal"
+    ],
+    [
+     "After stoning",
+     "Glass-brush clean, then gloss fire"
+    ]
+   ],
+   "pitfalls": [
+    "Stoning dry, which clogs stones and releases dust.",
+    "Grit left behind that fires in as dark specks.",
+    "Stoning through to the metal so the enamel is too thin."
+   ],
+   "tips": [
+    "A felt-tip line on the surface shows high spots as you stone.",
+    "Keep separate stones for transparent and opaque work."
+   ],
+   "safety": [
+    "Enamel dust is glass; always grind wet."
+   ],
+   "eras": [
+    "byzantine",
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "cloisonne",
+    "champleve",
+    "wet-packing"
+   ],
+   "prereqs": [
+    "wet-packing"
+   ],
+   "practice": [
+    "Stone a cloisonné test tile flush and gloss fire it.",
+    "Stone half a tile and polish the other half to compare."
+   ],
+   "checks": [
+    "The enamel is level with the metal everywhere.",
+    "There are no pits, scratches or dark specks.",
+    "The wire lines are clean and bright."
+   ],
+   "figs": [
+    {
+     "cap": "Stoning enamel: grind under water until the enamel is level with the wires or rim. Shiny spots are low and need more enamel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        100,
+        260,
+        30
+       ],
+       "f": "rose",
+       "o": 0.6
+      },
+      {
+       "r": [
+        30,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        95,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        160,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        225,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        290,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M34,100 Q60,76 95,96 L95,100 Z M99,100 Q130,90 160,100 Z M164,100 Q190,80 225,96 L225,100 Z M229,100 Q260,92 290,100 Z",
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "l": [
+        30,
+        80,
+        290,
+        80
+       ],
+       "s": "ember",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "stone down to here",
+       "x": 160,
+       "y": 70,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "low spot: refill",
+       "x": 130,
+       "y": 150,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "enamel-test-tiles",
@@ -195,25 +1665,193 @@
    "level": 1,
    "time": "A few hours",
    "summary": "Firing every enamel you own on small samples over different metals and foils, so you know how each colour really looks. Enamels look nothing like their fired colour in the jar, and enamellers rely on their own charts.",
-   "tools": ["Kiln", "Sifter", "Trivets", "Tile cutter or shears", "Labels or a scribe"],
-   "materials": ["Copper and fine silver sample strips", "Enamel colours", "Flux (clear enamel)", "Silver foil"],
-   "steps": [
-    {"t": "Cut and number strips", "d": "Cut small strips of copper and fine silver and scribe a number on the back of each to match the enamel."},
-    {"t": "Prepare zones", "d": "On each strip, plan zones: bare copper, over flux, over silver foil, and one coat versus two."},
-    {"t": "Counter-enamel", "d": "Counter-enamel the backs so the strips don't warp."},
-    {"t": "Apply and fire", "d": "Sift or wet-pack each zone and fire at your usual temperature and time."},
-    {"t": "Record", "d": "Note the colour number, metal, layers, temperature and time. Mount the strips on a board."},
-    {"t": "Test reactions", "d": "Fire some colours over and next to each other; some react and change colour or form dark lines."}
+   "tools": [
+    "Kiln",
+    "Sifter",
+    "Trivets",
+    "Tile cutter or shears",
+    "Labels or a scribe"
    ],
-   "specs": [["Zones", "Bare, over flux, over foil, 1–2 coats"], ["Record", "Number, metal, temperature, time"]],
-   "pitfalls": ["Skipping labels, so the chart is useless.", "Testing only on copper when you'll work on silver.", "Not testing colour combinations."],
-   "tips": ["Transparent reds and pinks often need flux or silver underneath.", "Keep the chart near the kiln."],
-   "safety": ["Use tongs and a kiln fork; never reach into the kiln."],
-   "eras": ["modern"],
-   "related": ["enamel-basics", "paillons", "sifted-enamel"],
-   "prereqs": ["enamel-basics"],
-   "practice": ["Make a chart of every colour you own on copper and silver.", "Test five transparent colours over silver foil."],
-   "checks": ["Every strip is labelled and recorded.", "You can predict a colour's fired look before using it."]
+   "materials": [
+    "Copper and fine silver sample strips",
+    "Enamel colours",
+    "Flux (clear enamel)",
+    "Silver foil"
+   ],
+   "steps": [
+    {
+     "t": "Why test",
+     "d": "Every enamel colour looks different over copper, fine silver, gold, flux or white, and changes with thickness and firing. Test tiles show you what you'll really get before you risk a finished piece."
+    },
+    {
+     "t": "Cut the tiles",
+     "d": "Cut small tiles, about 25 by 50 mm, from the metals you use. Dome them slightly so they resist warping, and punch a hole at one end to hang them on a board.",
+     "f": 0
+    },
+    {
+     "t": "Clean and counter-enamel",
+     "d": "Clean each tile until water sheets off it, then counter-enamel the back so the tile stays flat."
+    },
+    {
+     "t": "Lay out the bands",
+     "d": "On the front, lay a band of flux, a band of opaque white, and leave a band of bare metal. Fire. Now each colour can be tested over three grounds at once.",
+     "f": 0
+    },
+    {
+     "t": "Apply the colour",
+     "d": "Sift or wet-pack the colour across all three bands, in one thin coat at one end and two coats at the other, to see the effect of thickness."
+    },
+    {
+     "t": "Fire and note",
+     "d": "Fire at your normal temperature and time. Scratch the colour code, temperature and time on the back with a scribe."
+    },
+    {
+     "t": "Overfire one",
+     "d": "Fire a second tile of the same colour longer or hotter. Some colours burn out or change, especially reds and pinks, and you'll want to know."
+    },
+    {
+     "t": "Build a chart",
+     "d": "Hang the tiles in order on a board near the kiln. Re-test when you buy a new batch; colours vary between batches."
+    }
+   ],
+   "specs": [
+    [
+     "Zones",
+     "Bare, over flux, over foil, 1–2 coats"
+    ],
+    [
+     "Record",
+     "Number, metal, temperature, time"
+    ]
+   ],
+   "pitfalls": [
+    "Skipping labels, so the chart is useless.",
+    "Testing only on copper when you'll work on silver.",
+    "Not testing colour combinations."
+   ],
+   "tips": [
+    "Transparent reds and pinks often need flux or silver underneath.",
+    "Keep the chart near the kiln."
+   ],
+   "safety": [
+    "Use tongs and a kiln fork; never reach into the kiln."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "enamel-basics",
+    "paillons",
+    "sifted-enamel"
+   ],
+   "prereqs": [
+    "enamel-basics"
+   ],
+   "practice": [
+    "Make a chart of every colour you own on copper and silver.",
+    "Test five transparent colours over silver foil."
+   ],
+   "checks": [
+    "Every strip is labelled and recorded.",
+    "You can predict a colour's fired look before using it."
+   ],
+   "figs": [
+    {
+     "cap": "A test tile: each colour over bare metal, flux and white, with thin coats at one end and thicker at the other.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        30,
+        190,
+        36
+       ],
+       "f": "rose"
+      },
+      {
+       "r": [
+        30,
+        66,
+        190,
+        37
+       ],
+       "f": "silver",
+       "o": 0.3
+      },
+      {
+       "r": [
+        30,
+        103,
+        190,
+        37
+       ],
+       "f": "ink",
+       "o": 0.9
+      },
+      {
+       "p": "M30,30 L220,30 L220,140 L30,140 Z",
+       "f": "blue",
+       "o": 0.35
+      },
+      {
+       "p": "M125,30 L220,30 L220,140 L125,140 Z",
+       "f": "blue",
+       "o": 0.35
+      },
+      {
+       "t": "over copper",
+       "x": 228,
+       "y": 52,
+       "c": "rose",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "over flux",
+       "x": 228,
+       "y": 89,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "over white",
+       "x": 228,
+       "y": 126,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "1 coat",
+       "x": 78,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "2 coats",
+       "x": 172,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        20,
+        85,
+        5
+       ],
+       "f": "void",
+       "s": "line"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "en-ronde-bosse",
@@ -222,25 +1860,237 @@
    "level": 5,
    "time": "Days",
    "summary": "Enamelling small sculpted or curved surfaces, such as figures, beads and domed rings, where enamel tends to slide and crack. It was the showpiece of Renaissance goldsmiths and remains one of the hardest enamel skills.",
-   "tools": ["Kiln with good visibility", "Custom trivets and supports", "Wet-packing tools", "Stones and diamond files"],
-   "materials": ["Fine gold or fine silver forms", "Holding agent (gum)", "Enamels with matched expansion"],
-   "steps": [
-    {"t": "Choose the metal", "d": "Use fine gold or fine silver so the enamel bonds well and the metal won't firescale under it."},
-    {"t": "Roughen and clean", "d": "Engrave or texture the surface lightly so enamel grips, then clean and degrease."},
-    {"t": "Use a holding agent", "d": "Mix enamel with a little gum so it stays on curves. Apply very thin coats."},
-    {"t": "Support the piece", "d": "Make a trivet that supports the form at points that won't be enamelled, so it can't tip in the kiln."},
-    {"t": "Fire short and often", "d": "Fire each coat briefly and turn the piece between firings so enamel doesn't sag to one side."},
-    {"t": "Finish", "d": "Stone and polish carefully, following the curve."}
+   "tools": [
+    "Kiln with good visibility",
+    "Custom trivets and supports",
+    "Wet-packing tools",
+    "Stones and diamond files"
    ],
-   "specs": [["Metal", "Fine gold or fine silver"], ["Coats", "Very thin, with holding agent"], ["Firing", "Short, piece supported"]],
-   "pitfalls": ["Thick coats that slide and pool.", "Cracking from mismatched enamels or sudden cooling.", "Pieces that tip on the trivet."],
-   "tips": ["Practise on fine silver beads first.", "Cool pieces slowly on top of the kiln."],
-   "safety": ["Kilns are at 750–850 °C; wear heat gloves and eye protection."],
-   "eras": ["renaissance", "modern"],
-   "related": ["painted-enamel", "enamel-stoning", "wet-packing"],
-   "prereqs": ["wet-packing", "enamel-stoning", "painted-enamel"],
-   "practice": ["Enamel a fine silver bead all round.", "Enamel the domed top of a small ring."],
-   "checks": ["The enamel covers the curve evenly.", "There are no cracks or bare patches.", "The colour is the same thickness all round."]
+   "materials": [
+    "Fine gold or fine silver forms",
+    "Holding agent (gum)",
+    "Enamels with matched expansion"
+   ],
+   "steps": [
+    {
+     "t": "What it is",
+     "d": "En ronde bosse means enamelling over small three-dimensional forms, such as figures, flowers and animals, rather than flat plates. It was perfected by Renaissance goldsmiths."
+    },
+    {
+     "t": "Rough the surface",
+     "d": "Enamel doesn't grip curved, polished metal well. Engrave, scratch or sandblast the surface so the enamel has a key to hold on to.",
+     "f": 0
+    },
+    {
+     "t": "Clean",
+     "d": "Degrease and anneal the piece, then pickle it. Fine silver and high-carat gold give the best results."
+    },
+    {
+     "t": "Use a binder",
+     "d": "Mix the enamel with a gum binder such as Klyr-Fire so it stays on steep and curved surfaces. Wet-pack in thin layers with a fine brush."
+    },
+    {
+     "t": "Support the piece",
+     "d": "Fire the piece on a stilt or trivet that supports it without touching the enamelled areas. Turn it between firings so enamel doesn't sag downhill."
+    },
+    {
+     "t": "Fire short and often",
+     "d": "Fire briefly and in many thin coats. Thick coats crack where the curve changes direction."
+    },
+    {
+     "t": "Watch the solder",
+     "d": "Assemble with enamelling-grade or hard solder only, because enamel firing temperatures will melt easy solders. Or assemble with cold connections after enamelling."
+    },
+    {
+     "t": "Finish",
+     "d": "Stone back high spots gently with a diamond file, then refire to glaze. Polish only the bare metal."
+    }
+   ],
+   "specs": [
+    [
+     "Metal",
+     "Fine gold or fine silver"
+    ],
+    [
+     "Coats",
+     "Very thin, with holding agent"
+    ],
+    [
+     "Firing",
+     "Short, piece supported"
+    ]
+   ],
+   "pitfalls": [
+    "Thick coats that slide and pool.",
+    "Cracking from mismatched enamels or sudden cooling.",
+    "Pieces that tip on the trivet."
+   ],
+   "tips": [
+    "Practise on fine silver beads first.",
+    "Cool pieces slowly on top of the kiln."
+   ],
+   "safety": [
+    "Kilns are at 750–850 °C; wear heat gloves and eye protection."
+   ],
+   "eras": [
+    "renaissance",
+    "modern"
+   ],
+   "related": [
+    "painted-enamel",
+    "enamel-stoning",
+    "wet-packing"
+   ],
+   "prereqs": [
+    "wet-packing",
+    "enamel-stoning",
+    "painted-enamel"
+   ],
+   "practice": [
+    "Enamel a fine silver bead all round.",
+    "Enamel the domed top of a small ring."
+   ],
+   "checks": [
+    "The enamel covers the curve evenly.",
+    "There are no cracks or bare patches.",
+    "The colour is the same thickness all round."
+   ],
+   "figs": [
+    {
+     "cap": "Enamel holds on a rounded form when the surface is keyed by engraving or texture, and is fired in thin, even coats.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,150 C60,40 260,40 260,150 Z",
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "p": "M70,150 C70,52 250,52 250,150",
+       "s": "blue",
+       "w": 10,
+       "o": 0.7
+      },
+      {
+       "l": [
+        90,
+        100,
+        100,
+        92
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        104,
+        97,
+        114,
+        89
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        118,
+        94,
+        128,
+        86
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        132,
+        100,
+        142,
+        92
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        146,
+        97,
+        156,
+        89
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        160,
+        94,
+        170,
+        86
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        174,
+        100,
+        184,
+        92
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        188,
+        97,
+        198,
+        89
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        202,
+        94,
+        212,
+        86
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        216,
+        100,
+        226,
+        92
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "keyed surface",
+       "x": 160,
+       "y": 40,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "thin coats",
+       "x": 160,
+       "y": 170,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "enamel-repair",
@@ -249,25 +2099,152 @@
    "level": 3,
    "time": "1–3 hours",
    "summary": "Mending chipped or cracked enamel, either by re-firing (when the piece can take the heat) or by cold-filling with resin to match. Knowing which method a piece can survive is the main skill.",
-   "tools": ["Magnification", "Diamond burs", "Fine brushes", "Kiln (for refiring)", "UV lamp (for UV resins)"],
-   "materials": ["Matching enamel (for refiring)", "Two-part epoxy or UV resin with pigments (for cold repair)", "Polishing compounds"],
-   "steps": [
-    {"t": "Assess the piece", "d": "Check for stones, soft solder, glue, pearls or plated areas. If any are present, or the piece is valuable and old, plan a cold repair; refiring could destroy it."},
-    {"t": "Clean the damage", "d": "Clean out the chip with a fine bur so the edges are sound and there's no loose enamel or dirt."},
-    {"t": "Refire repair", "d": "For pieces that can take heat, pack matching enamel into the chip, fire, stone and gloss fire. Test the colour on a tile first."},
-    {"t": "Cold repair", "d": "For pieces that can't be fired, mix resin and pigments to match the colour, fill slightly proud and cure."},
-    {"t": "Level and polish", "d": "Level the repair with fine abrasives and polish it to match the surrounding gloss."},
-    {"t": "Tell the customer", "d": "Explain which method was used; cold repairs are softer and can discolour over the years."}
+   "tools": [
+    "Magnification",
+    "Diamond burs",
+    "Fine brushes",
+    "Kiln (for refiring)",
+    "UV lamp (for UV resins)"
    ],
-   "specs": [["Refire if", "All metal, no stones or soft solder"], ["Otherwise", "Cold resin fill"]],
-   "pitfalls": ["Refiring a piece with soft solder or stones.", "Colour mismatches from untested enamel or pigment.", "Overfilling and leaving a bump."],
-   "tips": ["Mix pigment in daylight to judge colour.", "Record what you used on the repair ticket."],
-   "safety": ["Wear gloves with resins and ventilate."],
-   "eras": ["modern"],
-   "related": ["cold-enamel", "repair-intake", "enamel-test-tiles"],
-   "prereqs": ["repair-intake", "enamel-test-tiles", "cold-enamel"],
-   "practice": ["Chip an enamelled test tile and refire the repair.", "Cold-fill a chip on a second tile and compare."],
-   "checks": ["The repair is level and the colour matches.", "The rest of the piece is undamaged.", "The method suits the piece."]
+   "materials": [
+    "Matching enamel (for refiring)",
+    "Two-part epoxy or UV resin with pigments (for cold repair)",
+    "Polishing compounds"
+   ],
+   "steps": [
+    {
+     "t": "Assess it",
+     "d": "Identify the type of enamel and metal, and the damage: chips, cracks, or loss. Check whether the piece has solder joints, stones or pearls that won't survive firing.",
+     "f": 0
+    },
+    {
+     "t": "Decide: fire or cold",
+     "d": "If the piece can be fired safely, a fired repair is permanent and matches best. If not, use a cold repair with a coloured epoxy or resin made for enamel restoration."
+    },
+    {
+     "t": "Clean the area",
+     "d": "Clean out the damaged area with a diamond bur or graver, removing loose enamel and dirt to sound enamel. Degrease."
+    },
+    {
+     "t": "Match the colour",
+     "d": "Make test tiles to match the colour, mixing enamels if needed. Old enamel colours may be hard to match exactly."
+    },
+    {
+     "t": "Fired repair",
+     "d": "Wet-pack the new enamel into the damaged area, dry it, and fire at a slightly lower temperature than the original, for a short time, so the surrounding enamel isn't damaged."
+    },
+    {
+     "t": "Cold repair",
+     "d": "Mix the resin with pigment to match, fill the area slightly proud, let it cure, then sand flush and polish."
+    },
+    {
+     "t": "Blend",
+     "d": "Stone or sand the repair flush with the surrounding enamel, then fire to glaze or polish the resin.",
+     "f": 0
+    },
+    {
+     "t": "Tell the customer",
+     "d": "Explain what was done. Cold repairs are less durable and must be cleaned gently."
+    }
+   ],
+   "specs": [
+    [
+     "Refire if",
+     "All metal, no stones or soft solder"
+    ],
+    [
+     "Otherwise",
+     "Cold resin fill"
+    ]
+   ],
+   "pitfalls": [
+    "Refiring a piece with soft solder or stones.",
+    "Colour mismatches from untested enamel or pigment.",
+    "Overfilling and leaving a bump."
+   ],
+   "tips": [
+    "Mix pigment in daylight to judge colour.",
+    "Record what you used on the repair ticket."
+   ],
+   "safety": [
+    "Wear gloves with resins and ventilate."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "cold-enamel",
+    "repair-intake",
+    "enamel-test-tiles"
+   ],
+   "prereqs": [
+    "repair-intake",
+    "enamel-test-tiles",
+    "cold-enamel"
+   ],
+   "practice": [
+    "Chip an enamelled test tile and refire the repair.",
+    "Cold-fill a chip on a second tile and compare."
+   ],
+   "checks": [
+    "The repair is level and the colour matches.",
+    "The rest of the piece is undamaged.",
+    "The method suits the piece."
+   ],
+   "figs": [
+    {
+     "cap": "Enamel repair: clean out the damaged area back to sound enamel, fill it slightly proud, then stone or sand it flush.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        100,
+        260,
+        30
+       ],
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "r": [
+        30,
+        80,
+        260,
+        20
+       ],
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "p": "M130,80 L140,92 L170,94 L180,80 Z",
+       "f": "void"
+      },
+      {
+       "p": "M130,80 Q155,70 180,80",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "fill proud, then stone flush",
+       "x": 155,
+       "y": 60,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "cleaned-out chip",
+       "x": 155,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   }
  ]
 }

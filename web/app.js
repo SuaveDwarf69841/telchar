@@ -130,7 +130,8 @@ const views = {
       (freeFigs.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Visual guide</div></div><div class="figs">${freeFigs.map(figSvg).join('')}</div>` : '') +
       (t.heat?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Heat map</div></div><div class="figs">${heatSvg(t.heat)}</div>` : '') +
       (t.specs?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Specifications</div></div><div class="specs" style="--accent:${a}">${t.specs.map(([k, v]) => `<div class="spec"><div class="lab">${esc(k)}</div><b>${esc(v)}</b></div>`).join('')}</div>` : '') +
-      ((t.prereqs || []).map(tech).filter(Boolean).length ? `<div class="sec" style="--accent:${a}"><div class="eb">Learn these first</div></div>${t.prereqs.map(tech).filter(Boolean).map(techRow).join('')}` : '') +
+      ((t.prereqs || []).map(tech).filter(Boolean).length ? `<div class="sec" style="--accent:${a}"><div class="eb">Learn these first</div></div>${t.prereqs.map(tech).filter(Boolean).map(techRow).join('')}` : '') + (C.tree ? (() => { const left = goalRoute([t.id]).filter(id => !P.mastered.has(id)).length;
+        return `<button class="goalbtn" data-gototree="${t.id}">★ ${left ? `Set as goal: ${left} skill${left > 1 ? 's' : ''} to get here` : 'Mastered, along with everything it builds on'}</button>`; })() : '') +
       (t.tools?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Tools</div></div><div class="tags">${t.tools.map(x => `<span class="tag" style="--c:var(--silver)">${esc(x)}</span>`).join('')}</div>` : '') +
       (t.materials?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Materials</div></div><div class="tags">${t.materials.map(x => `<span class="tag" style="--c:var(--gold)">${esc(x)}</span>`).join('')}</div>` : '') +
       (t.steps?.length ? `<div class="sec row" style="--accent:${a}"><div class="eb grow">Bench procedure</div><button class="lab" data-reset="${t.id}" style="background:none;border:0;cursor:pointer;min-height:32px">${done}/${t.steps.length}${done ? ' ↺' : ''}</button></div>` +
@@ -322,27 +323,32 @@ function treeCard(id) {
 }
 function goalBanner() {
   const projects = C.tree.projects || [];
-  if (!TREE.goal) return `<div class="plate" style="--accent:var(--gold)"><div class="eb" style="--accent:var(--gold)">Plan a project</div>
-    <div class="muted small" style="margin-top:4px">Pick something to make and the grid lights up the route of skills that builds up to it. You can also tap any skill and set it as your goal.</div>
+  if (!TREE.goal) return `<div class="syswin quest"><div class="sys-h"><span>Quest board</span></div>
+    <div class="muted small">Choose a quest. The grid lights up every skill it needs, in order. You can also tap any skill and take it on as a quest.</div>
     <div class="projrow">${projects.map((p, i) => `<a class="chip" href="#" data-project="${i}">${esc(p.name)}</a>`).join('')}</div></div>`;
   const names = TREE.project || TREE.goal.map(tech).filter(Boolean).map(t => t.title).join(' + ');
   const r = goalRoute(TREE.goal), todo = r.filter(id => !P.mastered.has(id)), next = todo.map(tech).find(t => skillState(t.id) === 'ready');
   const done = r.length - todo.length;
-  return `<div class="plate goal" style="--accent:var(--gold)"><div class="row"><div class="grow"><div class="eb" style="--accent:var(--gold)">Your goal · ${todo.length ? `${todo.length} skill${todo.length > 1 ? 's' : ''} to go` : 'reached'}</div>
-    <h3>${esc(names)}</h3></div><button class="btn ghost" style="--accent:var(--gold)" data-goal="">Clear</button></div>
-    <div class="bar"><i style="width:${done / r.length * 100}%;background:var(--gold)"></i></div>
-    ${next ? `<div class="lab" style="margin-top:10px">Next on your route:</div><a class="chip" href="#" data-treesel="${next.id}">${esc(next.title)}</a>` : todo.length ? '' : '<div class="muted small" style="margin-top:8px">You have mastered every skill on this route, and the goal itself.</div>'}</div>`;
+  return `<div class="syswin quest"><div class="sys-h"><span>${todo.length ? 'Quest' : 'Quest complete'}</span></div>
+    <div class="row"><div class="grow"><div class="lab">Forge</div><h3 class="sys-name">${esc(names)}</h3></div><button class="btn ghost" style="--accent:var(--gold)" data-goal="">Abandon</button></div>
+    <div class="exp"><span>Objectives</span><span>${done} / ${r.length}</span></div><div class="bar sysbar gold"><i style="width:${done / r.length * 100}%"></i></div>
+    ${next ? `<div class="lab" style="margin-top:10px">Next objective</div><a class="chip" href="#" data-treesel="${next.id}">▸ ${esc(next.title)}</a>` : todo.length ? '' : '<div class="muted small" style="margin-top:8px">Every skill on this route is mastered, including the goal itself.</div>'}</div>`;
 }
 views.tree = function () {
   const R = rankInfo(), T = C.tree;
-  const rankBox = `<div class="plate" style="--accent:var(--ember)"><div class="row">${ring(R.got / R.all)}<div class="grow"><div class="eb" style="--accent:var(--ember)">Rank ${R.level + 1} of ${T.ranks.length}</div>
-    <h3 style="font-size:20px">${esc(R.rank.name)}</h3><div class="lab">${R.got} / ${R.all} skills mastered</div></div></div>
-    ${R.next ? `<div class="lab" style="margin-top:12px;color:var(--ink)">Next rank: ${esc(R.next.name)}</div><div class="muted small">${esc(R.next.blurb)}</div><div class="bar"><i style="width:${R.nextProg * 100}%"></i></div>` : '<div class="muted small" style="margin-top:10px">You have mastered every skill on the grid.</div>'}</div>`;
+  const ABBR = { silver: 'SIL', gold: 'GLD', setting: 'SET', filigree: 'FIL', enamel: 'ENM', surface: 'SRF', casting: 'CST', finishing: 'FIN' };
+  const stats = C.disciplines.map(d => `<div class="stat"><span style="color:${d.accent}">${ABBR[d.id] || d.glyph}</span><b>${T.nodes.filter(n => !T.core.includes(n.id) && tech(n.id)?.discipline === d.id && P.mastered.has(n.id)).length}</b></div>`).join('');
+  const rankBox = `<div class="syswin"><div class="sys-h"><span>Status</span></div>
+    <div class="row" style="gap:14px"><div class="rankhex"><b>${esc(R.rank.letter || '')}</b><i>rank</i></div>
+      <div class="grow"><div class="lab">Smith · Lv. ${R.got}</div><h3 class="sys-name">${esc(R.rank.name)}</h3>
+      <div class="lab" style="color:var(--muted)">${R.got} / ${R.all} skills · core ${R.core}/${T.core.length} · masterworks ${R.caps}/${T.capstones.length}</div></div></div>
+    <div class="stats">${stats}</div>
+    ${R.next ? `<div class="exp"><span>EXP to Rank ${esc(R.next.letter || '')} · ${esc(R.next.name)}</span><span>${Math.round(R.nextProg * 100)}%</span></div><div class="bar sysbar"><i style="width:${R.nextProg * 100}%"></i></div><div class="muted small" style="margin-top:6px">${esc(R.next.blurb)}</div>` : '<div class="muted small" style="margin-top:10px">Every skill on the grid is mastered. There is nothing left to forge but your own masterpieces.</div>'}</div>`;
   const toggleBar = `<div class="seg"><button data-treeview="map" class="${TREE.view === 'map' ? 'on' : ''}">Map</button><button data-treeview="list" class="${TREE.view === 'list' ? 'on' : ''}">Next skills</button></div>`;
   let body;
   if (TREE.view === 'map') {
     if (!TREE.sel) TREE.sel = T.nodes.map(n => n.id).find(id => skillState(id) === 'ready') || T.core[0];
-    body = `<div class="treemap" id="treemap">${treeSvg()}<div class="treectl"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="fit" aria-label="Show whole grid">⤢</button><button data-zoom="core" aria-label="Back to the centre">◎</button></div></div>
+    body = `<div class="treefind"><input id="treeq" type="search" placeholder="Find a skill on the map" value="${esc(TREE.q || '')}" autocomplete="off"><div id="treehits"></div></div><div class="treemap" id="treemap">${treeSvg()}<div class="embers">${Array.from({ length: 16 }, (_, i) => `<i style="left:${(i * 37) % 100}%;animation-delay:${(i * 0.7) % 6}s;animation-duration:${5 + (i % 5)}s"></i>`).join('')}</div><div class="treectl"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="fit" aria-label="Show whole grid">⤢</button><button data-zoom="core" aria-label="Back to the centre">◎</button></div></div>
       <div class="lab" style="margin:6px 16px 0;color:var(--faint)">Drag to move, pinch or scroll to zoom, tap a hexagon to see it.</div>${treeCard(TREE.sel)}`;
   } else {
     const groups = [{ name: 'Core skills', accent: '#5FE3D6', ids: T.core }, ...C.disciplines.map(d => ({ name: d.name, accent: d.accent, ids: T.nodes.map(n => n.id).filter(id => !T.core.includes(id) && tech(id)?.discipline === d.id) }))];
@@ -356,7 +362,15 @@ views.tree = function () {
   }
   return header('Skill tree', 'From novice to master artisan', '#FF9A3D', false) + rankBox + toggleBar + goalBanner() + body;
 };
+function treeHits() {
+  const out = document.getElementById('treehits'); if (!out) return;
+  const q = (TREE.q || '').toLowerCase().trim();
+  out.innerHTML = q ? C.tree.nodes.map(n => tech(n.id)).filter(t => t && t.title.toLowerCase().includes(q)).slice(0, 6)
+    .map(t => `<a class="chip" href="#" data-treesel="${t.id}">${esc(t.title)}</a>`).join('') || '<span class="muted small">No skill matches.</span>' : '';
+}
 function treeWire() {
+  const q = document.getElementById('treeq');
+  if (q) { q.addEventListener('input', () => { TREE.q = q.value; treeHits(); }); treeHits(); }
   const box = document.getElementById('treemap'); if (!box) return;
   const svg = document.getElementById('treesvg');
   const apply = () => { const v = TREE.vb; svg.setAttribute('viewBox', `${v.x} ${v.y} ${v.w} ${v.h}`); svg.classList.toggle('far', v.w > 20); };
@@ -383,6 +397,25 @@ function treeWire() {
     if (b.dataset.zoom === 'fit') { Object.assign(TREE.vb, TREE.full); apply(); } if (b.dataset.zoom === 'core') { Object.assign(TREE.vb, { x: -6.5, y: -6.5, w: 13, h: 13 }); apply(); } });
 }
 
+/** Game-style system messages: a toast for each mastered skill, and a full screen for a rank up or a finished quest. */
+function sysAlert(id, before) {
+  const after = rankInfo(), t = tech(id);
+  const toast = document.createElement('div');
+  toast.className = 'systoast';
+  toast.innerHTML = `<div class="sys-h"><span>System</span></div><div><b>Skill mastered</b> · ${esc(t?.title)}</div><div class="lab">Lv. ${before.got} → Lv. ${after.got}</div>`;
+  document.getElementById('phone').appendChild(toast);
+  setTimeout(() => toast.classList.add('out'), 2600); setTimeout(() => toast.remove(), 3200);
+  const questDone = TREE.goal && goalRoute(TREE.goal).every(x => P.mastered.has(x));
+  if (after.level > before.level || (questDone && TREE.goal.includes(id))) {
+    const o = document.createElement('div');
+    o.className = 'rankup';
+    o.innerHTML = after.level > before.level
+      ? `<div class="rk-flash"></div><div class="rk-label">Rank up</div><div class="rk-letter">${esc(after.rank.letter || '')}</div><div class="rk-name">${esc(after.rank.name)}</div><div class="rk-sub">${after.next ? `Next: Rank ${esc(after.next.letter || '')} · ${esc(after.next.name)}` : 'The grid is complete.'}</div><div class="rk-tap">Tap to continue</div>`
+      : `<div class="rk-flash"></div><div class="rk-label">Quest complete</div><div class="rk-letter" style="font-size:64px">★</div><div class="rk-name">${esc(TREE.project || t?.title)}</div><div class="rk-sub">Every skill on the route is mastered.</div><div class="rk-tap">Tap to continue</div>`;
+    o.addEventListener('click', () => o.remove());
+    document.getElementById('phone').appendChild(o);
+  }
+}
 const hist = [];
 function route(keepScroll) {
   if (!C) return;
@@ -399,15 +432,16 @@ function route(keepScroll) {
 }
 window.addEventListener('hashchange', () => { hist.push(location.hash); route(false); });
 S.addEventListener('click', ev => {
-  const b = ev.target.closest('[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel],[data-goal],[data-project]');
+  const b = ev.target.closest('[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel],[data-goal],[data-project],[data-gototree]');
   if (!b) return;
   if (b.dataset.treeview) { TREE.view = b.dataset.treeview; store.set('treeView', TREE.view); route(true); return; }
   if (b.dataset.goal !== undefined) { setGoal(b.dataset.goal ? [b.dataset.goal] : null); if (b.dataset.goal) { TREE.sel = b.dataset.goal; Object.assign(TREE.vb || {}, TREE.full || {}); } route(true); return; }
+  if (b.dataset.gototree) { setGoal([b.dataset.gototree]); TREE.sel = b.dataset.gototree; TREE.view = 'map'; if (TREE.vb && TREE.full) Object.assign(TREE.vb, TREE.full); location.hash = 'tree'; return; }
   if (b.dataset.project !== undefined) { ev.preventDefault(); const pj = C.tree.projects[+b.dataset.project]; setGoal(pj.goal, pj.name); TREE.sel = pj.goal.at(-1); Object.assign(TREE.vb || {}, TREE.full || {}); route(true); return; }
   if (b.dataset.treesel) { ev.preventDefault(); TREE.sel = b.dataset.treesel; const n = nodeOf(TREE.sel); if (n && TREE.vb) { const [x, y] = hxy(n); TREE.vb.x = x - TREE.vb.w / 2; TREE.vb.y = y - TREE.vb.h / 2; } route(true); return; }
   if (b.dataset.back !== undefined) { history.length > 1 ? history.back() : (location.hash = 'hall'); return; }
   if (b.dataset.mark) toggle(P.marked, b.dataset.mark);
-  if (b.dataset.master) toggle(P.mastered, b.dataset.master);
+  if (b.dataset.master) { const before = C.tree ? rankInfo() : null, adding = !P.mastered.has(b.dataset.master); toggle(P.mastered, b.dataset.master); if (adding && before) sysAlert(b.dataset.master, before); }
   if (b.dataset.step) toggle(P.steps, b.dataset.step);
   if (b.dataset.reset) { [...P.steps].filter(s => s.startsWith(b.dataset.reset + '#')).forEach(s => P.steps.delete(s)); save(); }
   route(true);
