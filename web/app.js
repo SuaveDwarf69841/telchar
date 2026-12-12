@@ -191,7 +191,17 @@ function runSearch(q) {
 }
 
 // ---- Skill tree: a hexagon grid from the core skills out to each discipline's masterwork ----
-const TREE = { vb: null, sel: null, view: store.get('treeView', 'map') };
+const TREE = { vb: null, sel: null, view: store.get('treeView', 'map'), goal: store.get('goal', null), project: store.get('goalProject', null) };
+if (typeof TREE.goal === 'string') TREE.goal = [TREE.goal];
+/** Every skill the goal builds on, prerequisites first, ending with the goal itself. */
+function goalRoute(goal) {
+  const out = [], seen = new Set();
+  const visit = id => { if (seen.has(id)) return; seen.add(id); const n = nodeOf(id); (n ? n.req : []).forEach(visit); out.push(id); };
+  (goal || []).filter(nodeOf).forEach(visit);
+  return out;
+}
+const setGoal = (ids, project = null) => { TREE.goal = ids && ids.length ? ids : null; TREE.project = TREE.goal ? project : null; store.set('goal', TREE.goal); store.set('goalProject', TREE.project); };
+const isGoal = id => !!TREE.goal && TREE.goal.includes(id);
 const SQ3 = Math.sqrt(3);
 const SHORT = { silver: 'SILVER', gold: 'GOLD', setting: 'SETTING', filigree: 'FILIGREE', enamel: 'ENAMEL', surface: 'SURFACE', casting: 'CASTING', finishing: 'FINISHING' };
 const hxy = n => [SQ3 * (n.q + n.r / 2), 1.5 * n.r];
@@ -232,28 +242,71 @@ function wrap(title, max = 11) {
 }
 function treeSvg() {
   const T = C.tree, pos = Object.fromEntries(T.nodes.map(n => [n.id, hxy(n)]));
-  const S1 = 0.94, hex = (x, y, s) => [0, 1, 2, 3, 4, 5].map(k => { const a = Math.PI / 180 * (60 * k - 90); return `${(x + s * Math.cos(a)).toFixed(3)},${(y + s * Math.sin(a)).toFixed(3)}`; }).join(' ');
-  // One line into each skill from its main prerequisite; the selected skill shows all of its prerequisites.
-  const line = (r, id, hi) => { const [x1, y1] = pos[r], [x2, y2] = pos[id], on = P.mastered.has(r);
-    return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${hi ? '#FFFFFF' : on ? treeColor(id) : treeColor(id)}" stroke-opacity="${hi ? 0.8 : on ? 0.6 : 0.18}" stroke-width="${hi ? 0.08 : on ? 0.07 : 0.05}"${hi && !on ? ' stroke-dasharray="0.15 0.1"' : ''}/>`; };
+  const S1 = 0.9, f3 = v => v.toFixed(3);
+  const hex = (x, y, s) => [0, 1, 2, 3, 4, 5].map(k => { const a = Math.PI / 180 * (60 * k - 90); return `${f3(x + s * Math.cos(a))},${f3(y + s * Math.sin(a))}`; }).join(' ');
+  const col = id => treeColor(id);
+  const maxR = Math.max(...T.modules.map(m => m.reach)) + 1;
+  // Soft coloured wedge behind each discipline, and faint rings marking distance from the core.
+  const wedge = m => { const d = disc(m.discipline), r0 = 4.3, r1 = maxR, a0 = m.a0 * Math.PI / 180, a1 = (m.a0 + m.span) * Math.PI / 180, big = m.span > 180 ? 1 : 0;
+    const P = (r, a) => `${f3(r * Math.cos(a))} ${f3(r * Math.sin(a))}`;
+    return `<path d="M ${P(r0, a0)} L ${P(r1, a0)} A ${r1} ${r1} 0 ${big} 1 ${P(r1, a1)} L ${P(r0, a1)} A ${r0} ${r0} 0 ${big} 0 ${P(r0, a0)} Z" fill="url(#wg-${m.discipline})"/>
+      <line x1="${P(r0, a0).split(' ')[0]}" y1="${P(r0, a0).split(' ')[1]}" x2="${P(r1, a0).split(' ')[0]}" y2="${P(r1, a0).split(' ')[1]}" stroke="${d.accent}" stroke-opacity="0.12" stroke-width="0.03"/>`; };
+  const grads = T.modules.map(m => { const d = disc(m.discipline);
+    return `<radialGradient id="wg-${m.discipline}" cx="0" cy="0" r="${maxR}" gradientUnits="userSpaceOnUse"><stop offset="0.3" stop-color="${d.accent}" stop-opacity="0"/><stop offset="1" stop-color="${d.accent}" stop-opacity="0.13"/></radialGradient>`; }).join('');
+  const rings = [4.3, 7.5, 10.7, 13.9, 17.1].filter(r => r < maxR).map((r, i) => `<circle r="${r}" fill="none" stroke="#5FE3D6" stroke-opacity="${i ? 0.07 : 0.3}" stroke-width="${i ? 0.03 : 0.05}" stroke-dasharray="${i ? '0.08 0.22' : '0.3 0.12'}"/>`).join('');
+  // Curved links: one into each skill from its main prerequisite; the selected skill shows all of its own.
+  const curve = (a, b) => { const [x1, y1] = pos[a], [x2, y2] = pos[b], mx = (x1 + x2) / 2, my = (y1 + y2) / 2, k = 0.18;
+    return `M${f3(x1)} ${f3(y1)} Q${f3(mx - (y2 - y1) * k)} ${f3(my + (x2 - x1) * k)} ${f3(x2)} ${f3(y2)}`; };
+  const link = (r, id, hi) => { const on = P.mastered.has(r);
+    if (hi) return `<path d="${curve(r, id)}" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="0.07" stroke-linecap="round"${on ? '' : ' stroke-dasharray="0.14 0.1"'}/>`;
+    return on ? `<path d="${curve(r, id)}" fill="none" stroke="${col(id)}" stroke-opacity="0.9" stroke-width="0.06" stroke-linecap="round" filter="url(#glow)"/>`
+      : `<path d="${curve(r, id)}" fill="none" stroke="${col(id)}" stroke-opacity="0.16" stroke-width="0.045"/>`; };
   const selN = TREE.sel && nodeOf(TREE.sel);
   const near = (a, b, lim) => Math.hypot(pos[a][0] - pos[b][0], pos[a][1] - pos[b][1]) < lim;
-  const edges = T.nodes.filter(n => n.up && (T.core.includes(n.up) ? near(n.up, n.id, 2.2) : near(n.up, n.id, 4.5))).map(n => line(n.up, n.id, false)).join('') + (selN ? selN.req.map(r => line(r, selN.id, true)).join('') : '');
-  const labels = T.modules.map(m => { const d = disc(m.discipline); const x = m.x * 1, y = m.y * 1;
-    return `<text x="${x}" y="${y}" text-anchor="middle" fill="${d.accent}" font-family="Chakra Petch" font-size="0.75" letter-spacing="0.06" opacity="0.9">${esc(SHORT[d.id] || d.name)}</text>`; }).join('');
-  const cells = T.nodes.map(n => { const [x, y] = pos[n.id], t = tech(n.id), st = skillState(n.id), col = treeColor(n.id), cap = T.capstones.includes(n.id), sel = TREE.sel === n.id;
-    const fill = st === 'done' ? col : st === 'ready' ? col + '38' : col + '0A', stroke = st === 'locked' ? col + '40' : col;
-    const txt = st === 'done' ? '#07090D' : st === 'ready' ? '#FFFFFF' : '#6F7B8A';
-    const lines = wrap(t.title), fs = 0.2;
-    return `<g data-node="${n.id}" class="tn ${st}${sel ? ' sel' : ''}"><polygon points="${hex(x, y, S1)}" fill="${fill}" stroke="${sel ? '#FFFFFF' : stroke}" stroke-width="${sel ? 0.09 : cap ? 0.08 : 0.045}"/>
-      ${cap ? `<polygon points="${hex(x, y, S1 - 0.14)}" fill="none" stroke="${st === 'done' ? '#07090D' : col}" stroke-width="0.035" stroke-dasharray="0.12 0.08"/>` : ''}
-      ${lines.map((l, i) => `<text x="${x}" y="${(y + (i - (lines.length - 1) / 2) * fs * 1.2 + fs * 0.35).toFixed(3)}" text-anchor="middle" font-size="${fs}" fill="${txt}" font-family="IBM Plex Sans">${esc(l)}</text>`).join('')}</g>`; }).join('');
+  const routeIds = goalRoute(TREE.goal), onRoute = new Set(routeIds);
+  const todo = routeIds.filter(id => !P.mastered.has(id)), stepNo = Object.fromEntries(todo.map((id, i) => [id, i + 1]));
+  const goldLink = (r, id) => `<path d="${curve(r, id)}" fill="none" stroke="#E8C46A" stroke-opacity="${P.mastered.has(r) ? 0.95 : 0.75}" stroke-width="0.07" stroke-linecap="round" filter="url(#glow)"${P.mastered.has(r) ? '' : ' stroke-dasharray="0.16 0.1"'}/>`;
+  const routeEdges = routeIds.flatMap(id => nodeOf(id).req.filter(r => onRoute.has(r)).map(r => goldLink(r, id))).join('');
+  const edges = `<g${TREE.goal ? ' opacity="0.35"' : ''}>` + T.nodes.filter(n => n.up && (T.core.includes(n.up) ? near(n.up, n.id, 2.2) : near(n.up, n.id, 4.5))).map(n => link(n.up, n.id, false)).join('') + '</g>'
+    + routeEdges + (selN && !TREE.goal ? selN.req.map(r => link(r, selN.id, true)).join('') : '');
+  const labels = T.modules.map(m => { const d = disc(m.discipline);
+    return `<g class="mlab"><polygon points="${hex(m.x, m.y - 0.75, 0.42)}" fill="${d.accent}22" stroke="${d.accent}" stroke-width="0.04"/>
+      <text x="${m.x}" y="${f3(m.y - 0.66)}" text-anchor="middle" fill="${d.accent}" font-family="Chakra Petch" font-weight="600" font-size="0.3">${esc(d.glyph)}</text>
+      <text x="${m.x}" y="${f3(m.y + 0.12)}" text-anchor="middle" fill="${d.accent}" font-family="Chakra Petch" font-weight="600" font-size="0.5" letter-spacing="0.08">${esc(SHORT[d.id] || d.name)}</text></g>`; }).join('');
+  const cells = T.nodes.map(n => { const [x, y] = pos[n.id], t = tech(n.id), st = skillState(n.id), c = col(n.id), cap = T.capstones.includes(n.id), sel = TREE.sel === n.id;
+    const lines = wrap(t.title), fs = 0.19, txt = st === 'done' ? '#07090D' : st === 'ready' ? '#FFFFFF' : '#6F7B8A';
+    const body = st === 'done'
+      ? `<polygon points="${hex(x, y, S1)}" fill="url(#mg-${n.id})" stroke="${c}" stroke-width="0.04" filter="url(#glow)"/><polygon points="${hex(x, y, S1 - 0.09)}" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="0.025"/>`
+      : st === 'ready'
+      ? `<polygon class="halo" points="${hex(x, y, S1 + 0.05)}" fill="none" stroke="${c}" stroke-width="0.12" filter="url(#glow)"/><polygon points="${hex(x, y, S1)}" fill="url(#rg)" stroke="${c}" stroke-width="0.05"/>`
+      : `<polygon points="${hex(x, y, S1)}" fill="url(#lg)" stroke="${c}" stroke-opacity="0.28" stroke-width="0.035"/>`;
+    const grad = st === 'done' ? `<linearGradient id="mg-${n.id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="1"/><stop offset="0.18" stop-color="${c}"/><stop offset="1" stop-color="${c}" stop-opacity="0.75"/></linearGradient>` : '';
+    const capMark = cap ? `<polygon points="${hex(x, y, S1 + 0.16)}" fill="none" stroke="#E8C46A" stroke-width="0.05" stroke-opacity="${st === 'locked' ? 0.5 : 1}"/>
+      <path d="M${f3(x)} ${f3(y - S1 - 0.38)} l0.09 0.2 0.21 0.02 -0.16 0.14 0.05 0.21 -0.19 -0.11 -0.19 0.11 0.05 -0.21 -0.16 -0.14 0.21 -0.02z" fill="#E8C46A"/>` : '';
+    const ring = sel ? `<polygon points="${hex(x, y, S1 + 0.12)}" fill="none" stroke="#FFFFFF" stroke-width="0.07"/>` : '';
+    const dot = `<circle class="dot" cx="${x}" cy="${y}" r="0.14" fill="${st === 'done' ? '#07090D' : c}" opacity="${st === 'locked' ? 0.35 : 0.9}"/>`;
+    const text = `<g class="tt">${lines.map((l, i) => `<text x="${x}" y="${f3(y + (i - (lines.length - 1) / 2) * fs * 1.22 + fs * 0.35)}" text-anchor="middle" font-size="${fs}" font-weight="${st === 'locked' ? 400 : 500}" fill="${txt}" font-family="IBM Plex Sans">${esc(l)}</text>`).join('')}</g>`;
+    const off = TREE.goal && !onRoute.has(n.id);
+    const goalHere = isGoal(n.id), no = stepNo[n.id];
+    const routeMark = onRoute.has(n.id) && !goalHere && no ? `<polygon points="${hex(x, y, S1 + 0.1)}" fill="none" stroke="#E8C46A" stroke-width="0.06" stroke-dasharray="0.18 0.1"/>` : '';
+    const goalMark = goalHere ? `<polygon points="${hex(x, y, S1 + 0.2)}" fill="none" stroke="#E8C46A" stroke-width="0.09" filter="url(#glow)"/>` : '';
+    const badge = no ? `<g class="nb"><circle cx="${f3(x + 0.62)}" cy="${f3(y - 0.56)}" r="0.22" fill="#E8C46A"/><text x="${f3(x + 0.62)}" y="${f3(y - 0.49)}" text-anchor="middle" font-size="0.2" font-weight="700" fill="#07090D" font-family="IBM Plex Mono">${goalHere ? '★' : no}</text></g>` : '';
+    return `<g data-node="${n.id}" class="tn ${st}"${off ? ' opacity="0.3"' : ''}>${grad}${capMark}${goalMark}${body}${routeMark}${ring}${dot}${text}${badge}</g>`; }).join('');
   const ext = Math.max(...T.nodes.map(n => Math.hypot(...hxy(n)))) + 4;
   TREE.full = { x: -ext, y: -ext, w: 2 * ext, h: 2 * ext };
   if (!TREE.vb) TREE.vb = { x: -6.5, y: -6.5, w: 13, h: 13 };
   const v = TREE.vb;
-  return `<svg id="treesvg" viewBox="${v.x} ${v.y} ${v.w} ${v.h}" preserveAspectRatio="xMidYMid meet">
-    <circle cx="0" cy="0" r="4.1" fill="none" stroke="#5FE3D6" stroke-opacity="0.25" stroke-width="0.04" stroke-dasharray="0.2 0.15"/>${edges}${labels}${cells}</svg>`;
+  const stars = Array.from({ length: 140 }, (_, i) => { const a = i * 2.399963, r = ext * Math.sqrt((i * 0.618034) % 1);
+    return `<circle cx="${f3(r * Math.cos(a))}" cy="${f3(r * Math.sin(a))}" r="${f3(0.02 + (i % 5) * 0.008)}" fill="#D9E2EA" opacity="${f3(0.15 + (i % 7) * 0.05)}"/>`; }).join('');
+  return `<svg id="treesvg" class="${v.w > 20 ? 'far' : ''}" viewBox="${v.x} ${v.y} ${v.w} ${v.h}" preserveAspectRatio="xMidYMid meet">
+    <defs>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="0.12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A3A4A"/><stop offset="1" stop-color="#121B24"/></linearGradient>
+      <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141D27"/><stop offset="1" stop-color="#0A0F15"/></linearGradient>
+      <radialGradient id="coreglow"><stop offset="0" stop-color="#5FE3D6" stop-opacity="0.22"/><stop offset="1" stop-color="#5FE3D6" stop-opacity="0"/></radialGradient>
+      ${grads}
+    </defs>
+    ${stars}${T.modules.map(wedge).join('')}<circle r="4.6" fill="url(#coreglow)"/>${rings}${edges}${cells}${labels}</svg>`;
 }
 function treeCard(id) {
   const t = tech(id); if (!t) return '';
@@ -264,7 +317,21 @@ function treeCard(id) {
     <h3>${esc(t.title)}</h3><div class="muted small">${esc(t.summary)}</div>
     ${missing.length ? `<div class="lab" style="margin-top:10px">Master first:</div>${missing.map(m => `<a class="chip" href="#" data-treesel="${m.id}">${esc(m.title)}</a>`).join(' ')}` : ''}
     <div class="row" style="margin-top:12px;gap:8px"><a class="btn" href="#t-${t.id}">Open the guide</a>
-    <button class="btn ghost" data-master="${t.id}">${st === 'done' ? 'Unmark mastered' : 'Mark mastered'}</button></div></div>`;
+    <button class="btn ghost" data-master="${t.id}">${st === 'done' ? 'Unmark mastered' : 'Mark mastered'}</button>
+    <button class="btn ghost" style="--accent:var(--gold)" data-goal="${isGoal(t.id) && TREE.goal.length === 1 ? '' : t.id}">${isGoal(t.id) && TREE.goal.length === 1 ? 'Clear goal' : 'Set as goal'}</button></div></div>`;
+}
+function goalBanner() {
+  const projects = C.tree.projects || [];
+  if (!TREE.goal) return `<div class="plate" style="--accent:var(--gold)"><div class="eb" style="--accent:var(--gold)">Plan a project</div>
+    <div class="muted small" style="margin-top:4px">Pick something to make and the grid lights up the route of skills that builds up to it. You can also tap any skill and set it as your goal.</div>
+    <div class="projrow">${projects.map((p, i) => `<a class="chip" href="#" data-project="${i}">${esc(p.name)}</a>`).join('')}</div></div>`;
+  const names = TREE.project || TREE.goal.map(tech).filter(Boolean).map(t => t.title).join(' + ');
+  const r = goalRoute(TREE.goal), todo = r.filter(id => !P.mastered.has(id)), next = todo.map(tech).find(t => skillState(t.id) === 'ready');
+  const done = r.length - todo.length;
+  return `<div class="plate goal" style="--accent:var(--gold)"><div class="row"><div class="grow"><div class="eb" style="--accent:var(--gold)">Your goal · ${todo.length ? `${todo.length} skill${todo.length > 1 ? 's' : ''} to go` : 'reached'}</div>
+    <h3>${esc(names)}</h3></div><button class="btn ghost" style="--accent:var(--gold)" data-goal="">Clear</button></div>
+    <div class="bar"><i style="width:${done / r.length * 100}%;background:var(--gold)"></i></div>
+    ${next ? `<div class="lab" style="margin-top:10px">Next on your route:</div><a class="chip" href="#" data-treesel="${next.id}">${esc(next.title)}</a>` : todo.length ? '' : '<div class="muted small" style="margin-top:8px">You have mastered every skill on this route, and the goal itself.</div>'}</div>`;
 }
 views.tree = function () {
   const R = rankInfo(), T = C.tree;
@@ -279,17 +346,20 @@ views.tree = function () {
       <div class="lab" style="margin:6px 16px 0;color:var(--faint)">Drag to move, pinch or scroll to zoom, tap a hexagon to see it.</div>${treeCard(TREE.sel)}`;
   } else {
     const groups = [{ name: 'Core skills', accent: '#5FE3D6', ids: T.core }, ...C.disciplines.map(d => ({ name: d.name, accent: d.accent, ids: T.nodes.map(n => n.id).filter(id => !T.core.includes(id) && tech(id)?.discipline === d.id) }))];
-    body = groups.map(g => { const done = g.ids.filter(id => P.mastered.has(id)).length, ready = g.ids.filter(id => skillState(id) === 'ready').map(tech).sort((a, b) => a.level - b.level);
+    const todo = goalRoute(TREE.goal).filter(id => !P.mastered.has(id)).map(tech);
+    body = (todo.length ? `<div class="sec" style="--accent:var(--gold)"><div class="eb">In order, prerequisites first</div><h2>Your route</h2></div>`
+      + todo.map((t, i) => `<div class="routestep"><span class="no">${i + 1}</span>${techRow(t)}</div>`).join('') : '')
+      + groups.map(g => { const done = g.ids.filter(id => P.mastered.has(id)).length, ready = g.ids.filter(id => skillState(id) === 'ready').map(tech).sort((a, b) => a.level - b.level);
       return `<div class="sec" style="--accent:${g.accent}"><div class="eb">${done} / ${g.ids.length} mastered · ${ready.length} ready</div><h2>${esc(g.name)}</h2></div>
         <div class="bar" style="margin:0 16px 8px"><i style="width:${done / g.ids.length * 100}%;background:${g.accent}"></i></div>
         ${ready.slice(0, 4).map(techRow).join('') || `<p class="muted small" style="margin:0 16px 8px">${done === g.ids.length ? 'Every skill here is mastered.' : 'Master the core skills first to open this.'}</p>`}`; }).join('');
   }
-  return header('Skill tree', 'From novice to master artisan', '#FF9A3D', false) + rankBox + toggleBar + body;
+  return header('Skill tree', 'From novice to master artisan', '#FF9A3D', false) + rankBox + toggleBar + goalBanner() + body;
 };
 function treeWire() {
   const box = document.getElementById('treemap'); if (!box) return;
   const svg = document.getElementById('treesvg');
-  const apply = () => { const v = TREE.vb; svg.setAttribute('viewBox', `${v.x} ${v.y} ${v.w} ${v.h}`); };
+  const apply = () => { const v = TREE.vb; svg.setAttribute('viewBox', `${v.x} ${v.y} ${v.w} ${v.h}`); svg.classList.toggle('far', v.w > 20); };
   const zoomAt = (f, cx, cy) => { const v = TREE.vb, w = Math.min(TREE.full.w * 1.2, Math.max(3, v.w * f)), k = w / v.w;
     v.x = cx - (cx - v.x) * k; v.y = cy - (cy - v.y) * k; v.w = w; v.h = w; apply(); };
   const toUnits = (px, py) => { const r = svg.getBoundingClientRect(), s = TREE.vb.w / Math.min(r.width, r.height);
@@ -315,6 +385,7 @@ function treeWire() {
 
 const hist = [];
 function route(keepScroll) {
+  if (!C) return;
   const h = location.hash.slice(1) || 'hall';
   const m = h.match(/^([dtep])-(.+)$/);
   const tab = m ? { d: 'codex', t: 'codex', e: 'ages', p: 'hall' }[m[1]] : h;
@@ -328,9 +399,11 @@ function route(keepScroll) {
 }
 window.addEventListener('hashchange', () => { hist.push(location.hash); route(false); });
 S.addEventListener('click', ev => {
-  const b = ev.target.closest('[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel]');
+  const b = ev.target.closest('[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel],[data-goal],[data-project]');
   if (!b) return;
   if (b.dataset.treeview) { TREE.view = b.dataset.treeview; store.set('treeView', TREE.view); route(true); return; }
+  if (b.dataset.goal !== undefined) { setGoal(b.dataset.goal ? [b.dataset.goal] : null); if (b.dataset.goal) { TREE.sel = b.dataset.goal; Object.assign(TREE.vb || {}, TREE.full || {}); } route(true); return; }
+  if (b.dataset.project !== undefined) { ev.preventDefault(); const pj = C.tree.projects[+b.dataset.project]; setGoal(pj.goal, pj.name); TREE.sel = pj.goal.at(-1); Object.assign(TREE.vb || {}, TREE.full || {}); route(true); return; }
   if (b.dataset.treesel) { ev.preventDefault(); TREE.sel = b.dataset.treesel; const n = nodeOf(TREE.sel); if (n && TREE.vb) { const [x, y] = hxy(n); TREE.vb.x = x - TREE.vb.w / 2; TREE.vb.y = y - TREE.vb.h / 2; } route(true); return; }
   if (b.dataset.back !== undefined) { history.length > 1 ? history.back() : (location.hash = 'hall'); return; }
   if (b.dataset.mark) toggle(P.marked, b.dataset.mark);

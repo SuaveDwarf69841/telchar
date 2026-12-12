@@ -63,12 +63,14 @@ object CodexRepository {
         val ranks = mutableListOf<Rank>()
         optJSONArray("ranks")?.forEachObject { ranks += Rank(it.getString("name"), it.getString("rule"), it.optString("blurb")) }
         val modules = mutableListOf<TreeModule>()
-        optJSONArray("modules")?.forEachObject { modules += TreeModule(it.getString("discipline"), it.getDouble("x").toFloat(), it.getDouble("y").toFloat()) }
+        optJSONArray("modules")?.forEachObject { modules += TreeModule(it.getString("discipline"), it.getDouble("x").toFloat(), it.getDouble("y").toFloat(), it.optDouble("a0", 0.0).toFloat(), it.optDouble("span", 0.0).toFloat(), it.optDouble("reach", 0.0).toFloat()) }
         val nodes = mutableListOf<TreeNode>()
         optJSONArray("nodes")?.forEachObject {
             nodes += TreeNode(it.getString("id"), it.getInt("q"), it.getInt("r"), it.optJSONArray("req").strings(), it.optString("up").ifEmpty { null })
         }
-        return SkillTree(optJSONArray("core").strings(), optJSONArray("capstones").strings(), ranks, modules, nodes)
+        val projects = mutableListOf<Project>()
+        optJSONArray("projects")?.forEachObject { projects += Project(it.getString("name"), it.optJSONArray("goal").strings()) }
+        return SkillTree(optJSONArray("core").strings(), optJSONArray("capstones").strings(), ranks, modules, nodes, projects)
     }
 
     private fun JSONObject.toDiscipline() = Discipline(

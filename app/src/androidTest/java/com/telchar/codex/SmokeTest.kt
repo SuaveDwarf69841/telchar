@@ -76,7 +76,8 @@ class SmokeTest {
     @Test fun skillTree() {
         tap("Tree"); sees("Skill tree"); sees("Rank ", substring = true)
         rule.waitForIdle(); shot("07-skill-tree")
-        tap("Next skills"); sees("Core skills"); shot("08-next-skills")
+        tap("Wedding band"); sees("Your goal", substring = true); shot("08-goal-route")
+        tap("Next skills"); sees("Your route"); tap("Clear"); sees("Core skills"); shot("09-next-skills")
     }
 
     @Test fun agesAndSearch() {
