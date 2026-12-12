@@ -1040,7 +1040,8 @@
     },
     {
      "t": "Hold the stamp upright",
-     "d": "Hold the stamp lightly between thumb and fingers, resting your hand on the block. Check from the side that it stands perfectly upright. A tilted stamp gives a mark that is deep on one side and faint on the other."
+     "d": "Hold the stamp lightly between thumb and fingers, resting your hand on the block. Check from the side that it stands perfectly upright. A tilted stamp gives a mark that is deep on one side and faint on the other.",
+     "f": 0
     },
     {
      "t": "Strike once, firmly",
@@ -1108,6 +1109,71 @@
     "Letters are evenly deep, evenly spaced and on a straight line.",
     "There are no double strikes from a punch that bounced.",
     "The texture covers the surface evenly, with no flat patches."
+   ],
+   "figs": [
+    {
+     "cap": "Stamping: work on a steel block, hold the stamp upright, and strike once, firmly. A tilted stamp leaves half a letter.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        120,
+        280,
+        30
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        40,
+        112,
+        240,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        90,
+        40,
+        20,
+        70
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "upright ✓",
+       "x": 100,
+       "y": 30,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M200,40 L222,40 L232,110 L210,110 Z",
+       "f": "steel",
+       "o": 0.6
+      },
+      {
+       "t": "tilted ✗",
+       "x": 216,
+       "y": 30,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "steel block",
+       "x": 160,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

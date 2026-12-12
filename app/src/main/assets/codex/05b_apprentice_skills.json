@@ -22,7 +22,8 @@
    "steps": [
     {
      "t": "Know your torch and gas",
-     "d": "Store gas bottles upright, outside or in a ventilated place, and turn them off at the bottle when you finish. Check hoses and joints for leaks with soapy water: bubbles mean a leak. Fit flashback arrestors on oxygen-gas torches."
+     "d": "Store gas bottles upright, outside or in a ventilated place, and turn them off at the bottle when you finish. Check hoses and joints for leaks with soapy water: bubbles mean a leak. Fit flashback arrestors on oxygen-gas torches.",
+     "f": 0
     },
     {
      "t": "Keep a clear soldering area",
@@ -97,7 +98,100 @@
     "You can turn off the gas and find the fire extinguisher without looking.",
     "No loose hair, sleeves or jewellery when you use spinning tools."
    ],
-   "prereqs": []
+   "prereqs": [],
+   "figs": [
+    {
+     "cap": "A safe soldering corner: fireproof surface, clear of clutter, extraction or ventilation, a covered pickle pot and water to quench, with eye protection on.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        110,
+        280,
+        14
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        40,
+        90,
+        80,
+        20
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "t": "fireproof block",
+       "x": 80,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        140,
+        86,
+        40,
+        24
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "t": "quench",
+       "x": 160,
+       "y": 140,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        200,
+        80,
+        40,
+        30
+       ],
+       "f": "green",
+       "o": 0.5
+      },
+      {
+       "t": "pickle (lid)",
+       "x": 220,
+       "y": 140,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M100,30 l60,0 l20,30 l-100,0 z",
+       "f": "steel",
+       "o": 0.6
+      },
+      {
+       "t": "extraction",
+       "x": 130,
+       "y": 24,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "goggles on · gas off after use",
+       "x": 160,
+       "y": 170,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "metals-and-alloys",
@@ -554,7 +648,8 @@
     },
     {
      "t": "Draw three views",
-     "d": "Draw the piece from the top, the front and the side, lined up with each other on the page. Together they show every dimension. A ring also needs a view of the profile of the shank."
+     "d": "Draw the piece from the top, the front and the side, lined up with each other on the page. Together they show every dimension. A ring also needs a view of the profile of the shank.",
+     "f": 0
     },
     {
      "t": "Add the measurements",
@@ -614,6 +709,94 @@
    ],
    "prereqs": [
     "measuring-marking"
+   ],
+   "figs": [
+    {
+     "cap": "Three views at actual size: front, side and top, lined up so a measurement in one view matches the others.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        70,
+        90,
+        34
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "front",
+       "x": 70,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        150,
+        56,
+        20,
+        68
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "side",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M230,70 L290,70 L290,110 L230,110 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        260,
+        90,
+        12
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "top",
+       "x": 260,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        20,
+        56,
+        300,
+        56
+       ],
+       "s": "line",
+       "d": true,
+       "w": 0.8
+      },
+      {
+       "l": [
+        20,
+        124,
+        300,
+        124
+       ],
+       "s": "line",
+       "d": true,
+       "w": 0.8
+      }
+     ]
+    }
    ]
   },
   {
@@ -1226,7 +1409,8 @@
     },
     {
      "t": "Close the prongs",
-     "d": "Push the two sides of each V down over the crown with a pusher or pliers, working on opposite corners in turn. Press evenly; pointed stones break if forced."
+     "d": "Push the two sides of each V down over the crown with a pusher or pliers, working on opposite corners in turn. Press evenly; pointed stones break if forced.",
+     "f": 0
     },
     {
      "t": "Shape and finish",
@@ -1279,6 +1463,39 @@
    "prereqs": [
     "prong-setting",
     "gem-durability"
+   ],
+   "figs": [
+    {
+     "cap": "A V-prong wraps the point of a pear, marquise or princess cut, protecting the tip that would otherwise chip.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,90 Q160,10 260,90 Q160,170 60,90 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M268,70 L250,90 L268,110",
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "p": "M52,70 L70,90 L52,110",
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "t": "V-prong over each point",
+       "x": 160,
+       "y": 170,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -1319,7 +1536,8 @@
     },
     {
      "t": "Close the bars",
-     "d": "Push or tap the top of each bar so its edges fold over the girdles of the stones on both sides. Work along the row evenly."
+     "d": "Push or tap the top of each bar so its edges fold over the girdles of the stones on both sides. Work along the row evenly.",
+     "f": 0
     },
     {
      "t": "Finish the bars",
@@ -1370,6 +1588,131 @@
    ],
    "prereqs": [
     "channel-setting"
+   ],
+   "figs": [
+    {
+     "cap": "Bar setting: a row of stones held between shared bars on each side, each bar closing over the girdles of the stones either side.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        50,
+        280,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        20,
+        116,
+        280,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        40,
+        64,
+        4,
+        52
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        100,
+        64,
+        4,
+        52
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        160,
+        64,
+        4,
+        52
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        220,
+        64,
+        4,
+        52
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        280,
+        64,
+        4,
+        52
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "c": [
+        72,
+        90,
+        22
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "c": [
+        132,
+        90,
+        22
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "c": [
+        192,
+        90,
+        22
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "c": [
+        252,
+        90,
+        22
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "t": "bars shared between stones",
+       "x": 160,
+       "y": 160,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -1399,7 +1742,8 @@
     },
     {
      "t": "Make the tongue",
-     "d": "Make a strip that fits the slot, fold it back on itself to make a V-shaped spring, and add a thumb piece at the end. Work-harden it so it springs."
+     "d": "Make a strip that fits the slot, fold it back on itself to make a V-shaped spring, and add a thumb piece at the end. Work-harden it so it springs.",
+     "f": 0
     },
     {
      "t": "Fit the catch",
@@ -1463,6 +1807,69 @@
    "prereqs": [
     "box-construction",
     "work-hardening"
+   ],
+   "figs": [
+    {
+     "cap": "A box clasp: a folded spring tongue slides into the box and springs open behind the catch; press the thumb-piece to release.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        160,
+        60,
+        120,
+        60
+       ],
+       "s": "silver",
+       "w": 3,
+       "f": "panel"
+      },
+      {
+       "p": "M40,80 L200,80 L240,96 L200,100 L40,100",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M200,100 L230,108",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "r": [
+        270,
+        70,
+        20,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "box",
+       "x": 220,
+       "y": 140,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "spring tongue",
+       "x": 100,
+       "y": 70,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "thumb-piece",
+       "x": 300,
+       "y": 130,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    }
    ]
   },
   {

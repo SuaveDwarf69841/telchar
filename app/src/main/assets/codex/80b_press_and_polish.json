@@ -405,7 +405,8 @@
     },
     {
      "t": "Stack the press",
-     "d": "Tape the sheet over the die. Put the die on a steel plate, stack urethane pads on top of the metal, and a second steel plate above, all centred in the press."
+     "d": "Tape the sheet over the die. Put the die on a steel plate, stack urethane pads on top of the metal, and a second steel plate above, all centred in the press.",
+     "f": 0
     },
     {
      "t": "Press in stages",
@@ -466,6 +467,119 @@
    "checks": [
     "The pressed shape is smooth and even, without tears.",
     "Pairs match."
+   ],
+   "figs": [
+    {
+     "cap": "A hydraulic press stack: a pancake die or silhouette die, the metal, then urethane, pressed together so the metal is pushed through or into the die.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        20,
+        200,
+        16
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        80,
+        40,
+        160,
+        40
+       ],
+       "f": "rose",
+       "o": 0.5
+      },
+      {
+       "t": "urethane",
+       "x": 160,
+       "y": 64,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        80,
+        160,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "metal",
+       "x": 250,
+       "y": 86,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        86,
+        160,
+        30
+       ],
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "r": [
+        130,
+        86,
+        60,
+        30
+       ],
+       "f": "void"
+      },
+      {
+       "t": "die",
+       "x": 160,
+       "y": 132,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        60,
+        116,
+        200,
+        16
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        160,
+        160,
+        160,
+        136
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M160,136 l4,7 l-8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "press",
+       "x": 200,
+       "y": 160,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -503,7 +617,8 @@
     },
     {
      "t": "Work in a pattern",
-     "d": "Overlap each blow by about half in rows or a spiral, moving the piece between blows. A steady pattern gives an even surface; random blows leave patches."
+     "d": "Overlap each blow by about half in rows or a spiral, moving the piece between blows. A steady pattern gives an even surface; random blows leave patches.",
+     "f": 0
     },
     {
      "t": "Check in the light",
@@ -558,6 +673,122 @@
     "The surface has even facets with no flat patches or deep marks.",
     "The shape has not changed while being planished.",
     "There's no stretched or thinned area."
+   ],
+   "figs": [
+    {
+     "cap": "Planishing: light, overlapping blows with a polished hammer over a matching polished stake, working in a spiral or rows.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,140 Q160,40 260,140",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "p": "M80,160 Q160,70 240,160 Z",
+       "f": "steel"
+      },
+      {
+       "t": "stake matches the curve",
+       "x": 160,
+       "y": 176,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        140,
+        20,
+        40,
+        24
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        180,
+        32,
+        260,
+        20
+       ],
+       "s": "wood",
+       "w": 4
+      },
+      {
+       "c": [
+        110,
+        88,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        126,
+        90,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        142,
+        92,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        158,
+        100,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        174,
+        94,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        190,
+        88,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        206,
+        88,
+        5
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "overlapping marks",
+       "x": 60,
+       "y": 60,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -587,7 +818,8 @@
     },
     {
      "t": "Load the barrel",
-     "d": "Fill the barrel about half full with mixed-shape stainless steel shot, cover it with water by about 1 cm, and add a few drops of burnishing compound or washing-up liquid."
+     "d": "Fill the barrel about half full with mixed-shape stainless steel shot, cover it with water by about 1 cm, and add a few drops of burnishing compound or washing-up liquid.",
+     "f": 0
     },
     {
      "t": "Add the work",
@@ -647,6 +879,374 @@
     "Pieces come out bright and evenly hardened.",
     "Fine textures and edges are still crisp.",
     "No shot is stuck inside hollow parts or chain links."
+   ],
+   "figs": [
+    {
+     "cap": "Tumbling: the barrel holds steel shot, water and a drop of burnishing compound, with the work about half covered by shot.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        70
+       ],
+       "s": "steel",
+       "w": 6
+      },
+      {
+       "p": "M98,120 Q160,170 222,120 Z",
+       "f": "blue",
+       "o": 0.3
+      },
+      {
+       "c": [
+        110,
+        112,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        133,
+        125,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        156,
+        138,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        179,
+        121,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        202,
+        134,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        125,
+        117,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        148,
+        130,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        171,
+        113,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        194,
+        126,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        117,
+        139,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        140,
+        122,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        163,
+        135,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        186,
+        118,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        209,
+        131,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        132,
+        114,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        155,
+        127,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        178,
+        140,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        201,
+        123,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        124,
+        136,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        147,
+        119,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        170,
+        132,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        193,
+        115,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        116,
+        128,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        139,
+        141,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        162,
+        124,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        185,
+        137,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        208,
+        120,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        131,
+        133,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        154,
+        116,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        177,
+        129,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        200,
+        112,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        123,
+        125,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        146,
+        138,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        169,
+        121,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        192,
+        134,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        115,
+        117,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        138,
+        130,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        161,
+        113,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        184,
+        126,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        207,
+        139,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        150,
+        118,
+        8
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "steel shot + water + compound",
+       "x": 160,
+       "y": 12,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "don't tumble soft stones or pearls",
+       "x": 160,
+       "y": 176,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

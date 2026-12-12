@@ -41,7 +41,8 @@
     },
     {
      "t": "Solder on the new tips",
-     "d": "Hold a short piece of matching wire on each claw end with heat-sink tweezers, flux it and flow a small piece of matching solder. Heat the claw, not the stone, and work quickly."
+     "d": "Hold a short piece of matching wire on each claw end with heat-sink tweezers, flux it and flow a small piece of matching solder. Heat the claw, not the stone, and work quickly.",
+     "f": 0
     },
     {
      "t": "Pickle and reshape",
@@ -102,6 +103,74 @@
    ],
    "checks": [
     "The new tip is rounded and the same size as the other claws."
+   ],
+   "figs": [
+    {
+     "cap": "Retipping: a worn claw is filed flat and a new tip of matching metal is soldered on, then shaped over the stone.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        70,
+        60,
+        16,
+        100
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M70,60 Q78,52 86,60",
+       "f": "gold"
+      },
+      {
+       "t": "worn",
+       "x": 78,
+       "y": 46,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        220,
+        80,
+        16,
+        80
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        228,
+        70,
+        12
+       ],
+       "f": "gold",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        214,
+        80,
+        242,
+        80
+       ],
+       "s": "ember",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "new tip",
+       "x": 270,
+       "y": 70,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -140,7 +209,8 @@
     },
     {
      "t": "Join the chain",
-     "d": "Open the ring sideways, thread both ends of the chain on, and close it so the joint meets with no gap."
+     "d": "Open the ring sideways, thread both ends of the chain on, and close it so the joint meets with no gap.",
+     "f": 0
     },
     {
      "t": "Protect the rest",
@@ -203,6 +273,74 @@
     "The repaired link matches the others in size and shape.",
     "Neighbouring links still move freely.",
     "The repair holds when you pull the chain firmly."
+   ],
+   "figs": [
+    {
+     "cap": "Chain repair: remove the broken link, fit a matching new one through both neighbours, and solder only that link.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M70,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M110,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M190,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M230,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M270,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M190,90 a16,10 0 1 1 32,0 a16,10 0 1 1 -32,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        206,
+        80,
+        4
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "new link, soldered",
+       "x": 206,
+       "y": 130,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "protect neighbours from heat",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -234,7 +234,8 @@
     },
     {
      "t": "Cut the sides away",
-     "d": "Saw out the marked sections down to the seat level and file the cut edges smooth and square."
+     "d": "Saw out the marked sections down to the seat level and file the cut edges smooth and square.",
+     "f": 0
     },
     {
      "t": "Cut the seat",
@@ -294,6 +295,55 @@
    "checks": [
     "The stone is held tightly by both sides.",
     "The open sides are smooth and even."
+   ],
+   "figs": [
+    {
+     "cap": "A half-bezel: a full bezel with two sides cut away, leaving walls on opposite sides that hold the stone while its sides show.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M70,90 Q160,40 250,90 Q160,140 70,90 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M60,70 Q50,90 60,110",
+       "s": "gold",
+       "w": 8
+      },
+      {
+       "p": "M260,70 Q270,90 260,110",
+       "s": "gold",
+       "w": 8
+      },
+      {
+       "t": "wall",
+       "x": 40,
+       "y": 90,
+       "c": "gold",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "wall",
+       "x": 280,
+       "y": 90,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "sides open",
+       "x": 160,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -2392,7 +2392,8 @@
     },
     {
      "t": "Fill the lines",
-     "d": "Pack the paste into the lines with a spatula, slightly overfilling. Let it dry."
+     "d": "Pack the paste into the lines with a spatula, slightly overfilling. Let it dry.",
+     "f": 0
     },
     {
      "t": "Fuse gently",
@@ -2454,6 +2455,96 @@
    "checks": [
     "The niello fills the recess without pinholes.",
     "The finished surface is smooth and black."
+   ],
+   "figs": [
+    {
+     "cap": "Niello: a black sulphide mix fills engraved lines, is fused gently, then filed and polished level so the lines show black.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        80,
+        260,
+        50
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M60,80 l8,14 l8,-14 z",
+       "f": "ink",
+       "o": 0.9
+      },
+      {
+       "p": "M110,80 l8,14 l8,-14 z",
+       "f": "ink",
+       "o": 0.9
+      },
+      {
+       "p": "M160,80 l8,14 l8,-14 z",
+       "f": "ink",
+       "o": 0.9
+      },
+      {
+       "p": "M210,80 l8,14 l8,-14 z",
+       "f": "ink",
+       "o": 0.9
+      },
+      {
+       "p": "M260,80 l8,14 l8,-14 z",
+       "f": "ink",
+       "o": 0.9
+      },
+      {
+       "p": "M60,80 l8,14 l8,-14 z",
+       "f": "#1A1A1A"
+      },
+      {
+       "p": "M110,80 l8,14 l8,-14 z",
+       "f": "#1A1A1A"
+      },
+      {
+       "p": "M160,80 l8,14 l8,-14 z",
+       "f": "#1A1A1A"
+      },
+      {
+       "p": "M210,80 l8,14 l8,-14 z",
+       "f": "#1A1A1A"
+      },
+      {
+       "p": "M260,80 l8,14 l8,-14 z",
+       "f": "#1A1A1A"
+      },
+      {
+       "t": "niello in the lines",
+       "x": 160,
+       "y": 60,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        30,
+        80,
+        290,
+        80
+       ],
+       "s": "ember",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "file level",
+       "x": 160,
+       "y": 150,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]
