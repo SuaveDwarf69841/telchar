@@ -7,26 +7,100 @@
    "level": 3,
    "time": "Most of a day",
    "summary": "Mixing investment plaster, pouring it round a wax tree without bubbles, and burning the wax out in a kiln on a timed schedule. Most casting faults start here, so careful investing and a correct burnout are what make clean castings.",
-   "tools": ["Flask and rubber base", "Scales and measuring jug", "Vacuum investing machine or vibrating table", "Burnout kiln with programmer", "Timer"],
-   "materials": ["Jewellery investment powder", "Distilled or deionised water at room temperature", "Debubblizer (optional)", "Flask tape or sleeves for perforated flasks"],
-   "steps": [
-    {"t": "Prepare the tree", "d": "Check the wax tree is clean and the waxes are at least 6 mm from the flask wall and from the top. Spray with debubblizer and let it dry."},
-    {"t": "Measure exactly", "d": "Weigh the powder and measure the water to the ratio on the investment's data sheet, usually about 38–40 parts water to 100 parts powder."},
-    {"t": "Mix and de-gas", "d": "Add powder to water, mix smoothly for the time the maker gives (about 3 minutes), then vacuum the mix until it rises, breaks and settles."},
-    {"t": "Pour and vacuum again", "d": "Pour slowly down the flask wall, not onto the waxes, then vacuum the filled flask. Finish within the investment's working time, usually about 9–10 minutes from first mixing."},
-    {"t": "Let it set", "d": "Leave it undisturbed for at least 1–2 hours before burnout."},
-    {"t": "Burn out", "d": "Remove the rubber base, place the flask sprue-down in the kiln and run the burnout schedule from the data sheet. A typical one steps up to about 150 °C to melt out wax, to about 370 °C, then to about 730 °C to burn out residue, before dropping to the casting temperature."},
-    {"t": "Cast at the right flask temperature", "d": "Hold the flask at the casting temperature for your metal and piece size, often about 480–650 °C for silver and gold, then cast."}
+   "tools": [
+    "Flask and rubber base",
+    "Scales and measuring jug",
+    "Vacuum investing machine or vibrating table",
+    "Burnout kiln with programmer",
+    "Timer"
    ],
-   "specs": [["Water to powder", "As the data sheet says, about 38–40:100"], ["Working time", "About 9–10 min"], ["Full burnout", "About 730 °C"], ["Flask for casting", "About 480–650 °C, per metal and piece"]],
-   "pitfalls": ["Guessing the water ratio, which gives weak, cracking investment.", "Bubbles stuck to the waxes, which cast as metal balls.", "Cutting the burnout short, which leaves carbon and causes porosity."],
-   "tips": ["Write each flask's start time and schedule on its tag.", "Water temperature affects setting time; keep it consistent."],
-   "safety": ["Investment contains silica; wear a respirator when mixing powder.", "Burnout gives off fumes; vent the kiln."],
-   "eras": ["modern"],
-   "related": ["lost-wax-casting", "wax-trees", "casting-defects"],
-   "prereqs": ["wax-trees"],
-   "practice": ["Invest a test tree with a range of wax thicknesses and cast it.", "Run your kiln's schedule with a thermometer to check it."],
-   "checks": ["The investment is smooth with no cracks.", "Castings come out with no metal bubbles on the surface.", "There's no black residue in the casting."]
+   "materials": [
+    "Jewellery investment powder",
+    "Distilled or deionised water at room temperature",
+    "Debubblizer (optional)",
+    "Flask tape or sleeves for perforated flasks"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the tree",
+     "d": "Check the wax tree is clean and the waxes are at least 6 mm from the flask wall and from the top. Spray with debubblizer and let it dry."
+    },
+    {
+     "t": "Measure exactly",
+     "d": "Weigh the powder and measure the water to the ratio on the investment's data sheet, usually about 38–40 parts water to 100 parts powder."
+    },
+    {
+     "t": "Mix and de-gas",
+     "d": "Add powder to water, mix smoothly for the time the maker gives (about 3 minutes), then vacuum the mix until it rises, breaks and settles."
+    },
+    {
+     "t": "Pour and vacuum again",
+     "d": "Pour slowly down the flask wall, not onto the waxes, then vacuum the filled flask. Finish within the investment's working time, usually about 9–10 minutes from first mixing."
+    },
+    {
+     "t": "Let it set",
+     "d": "Leave it undisturbed for at least 1–2 hours before burnout."
+    },
+    {
+     "t": "Burn out",
+     "d": "Remove the rubber base, place the flask sprue-down in the kiln and run the burnout schedule from the data sheet. A typical one steps up to about 150 °C to melt out wax, to about 370 °C, then to about 730 °C to burn out residue, before dropping to the casting temperature."
+    },
+    {
+     "t": "Cast at the right flask temperature",
+     "d": "Hold the flask at the casting temperature for your metal and piece size, often about 480–650 °C for silver and gold, then cast."
+    }
+   ],
+   "specs": [
+    [
+     "Water to powder",
+     "As the data sheet says, about 38–40:100"
+    ],
+    [
+     "Working time",
+     "About 9–10 min"
+    ],
+    [
+     "Full burnout",
+     "About 730 °C"
+    ],
+    [
+     "Flask for casting",
+     "About 480–650 °C, per metal and piece"
+    ]
+   ],
+   "pitfalls": [
+    "Guessing the water ratio, which gives weak, cracking investment.",
+    "Bubbles stuck to the waxes, which cast as metal balls.",
+    "Cutting the burnout short, which leaves carbon and causes porosity."
+   ],
+   "tips": [
+    "Write each flask's start time and schedule on its tag.",
+    "Water temperature affects setting time; keep it consistent."
+   ],
+   "safety": [
+    "Investment contains silica; wear a respirator when mixing powder.",
+    "Burnout gives off fumes; vent the kiln."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "lost-wax-casting",
+    "wax-trees",
+    "casting-defects"
+   ],
+   "prereqs": [
+    "wax-trees"
+   ],
+   "practice": [
+    "Invest a test tree with a range of wax thicknesses and cast it.",
+    "Run your kiln's schedule with a thermometer to check it."
+   ],
+   "checks": [
+    "The investment is smooth with no cracks.",
+    "Castings come out with no metal bubbles on the surface.",
+    "There's no black residue in the casting."
+   ]
   },
   {
    "id": "crucible-melting",
@@ -35,25 +109,91 @@
    "level": 2,
    "time": "15–30 min",
    "summary": "Melting silver or gold cleanly in a crucible with a torch or electric melter, ready to pour into a flask or ingot mould. Clean, well-fluxed metal at the right temperature is essential for good castings.",
-   "tools": ["Crucible (clay-graphite or ceramic) for each metal", "Crucible tongs", "Torch with a large tip, or electric melter", "Stirring rod (graphite or quartz)"],
-   "materials": ["Clean metal: new grain plus no more than about half clean scrap", "Casting flux (borax or a commercial flux)"],
-   "steps": [
-    {"t": "Prepare the crucible", "d": "Use a separate crucible for each metal. Glaze a new crucible with a thin layer of melted borax."},
-    {"t": "Prepare the metal", "d": "Use clean metal only: pickle and dry scrap, and remove solder joints and any steel. Weigh enough for the tree, plus the button."},
-    {"t": "Heat with a reducing flame", "d": "Heat with a large, slightly reducing flame (a soft, bushy flame with a little excess gas) to keep oxygen away from the metal."},
-    {"t": "Flux and stir", "d": "As it melts, add a pinch of flux and stir gently with the rod to gather any dirt into the flux."},
-    {"t": "Read the melt", "d": "The melt is ready when it's fully liquid, spinning and mirror-bright. Don't overheat; extra heat adds gas and porosity."},
-    {"t": "Pour without stopping", "d": "Keep the flame on the metal as you pour in one smooth movement into the flask or mould."}
+   "tools": [
+    "Crucible (clay-graphite or ceramic) for each metal",
+    "Crucible tongs",
+    "Torch with a large tip, or electric melter",
+    "Stirring rod (graphite or quartz)"
    ],
-   "specs": [["Flame", "Large, slightly reducing"], ["Scrap", "No more than about half"], ["Crucibles", "One per metal"]],
-   "pitfalls": ["Dirty or mixed scrap, which brings in porosity and hard spots.", "An oxidising flame that leaves the melt dull and gassy.", "Overheating the metal."],
-   "tips": ["Keep scrap sorted by alloy from the start.", "Preheat the ingot mould and oil it lightly before pouring ingots."],
-   "safety": ["Molten metal explodes on contact with water; keep everything dry.", "Wear a face shield, leather apron and closed shoes."],
-   "eras": ["bronze-age", "modern"],
-   "related": ["ingot-making", "lost-wax-casting", "lemel-and-refining"],
-   "prereqs": ["workshop-safety", "metals-and-alloys"],
-   "practice": ["Melt and pour three small silver ingots.", "Compare a melt with an oxidising flame and one with a reducing flame."],
-   "checks": ["The melt is bright and spinning before you pour.", "Ingots are smooth with no pits or cracks.", "The crucible stays clean between melts."]
+   "materials": [
+    "Clean metal: new grain plus no more than about half clean scrap",
+    "Casting flux (borax or a commercial flux)"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the crucible",
+     "d": "Use a separate crucible for each metal. Glaze a new crucible with a thin layer of melted borax."
+    },
+    {
+     "t": "Prepare the metal",
+     "d": "Use clean metal only: pickle and dry scrap, and remove solder joints and any steel. Weigh enough for the tree, plus the button."
+    },
+    {
+     "t": "Heat with a reducing flame",
+     "d": "Heat with a large, slightly reducing flame (a soft, bushy flame with a little excess gas) to keep oxygen away from the metal."
+    },
+    {
+     "t": "Flux and stir",
+     "d": "As it melts, add a pinch of flux and stir gently with the rod to gather any dirt into the flux."
+    },
+    {
+     "t": "Read the melt",
+     "d": "The melt is ready when it's fully liquid, spinning and mirror-bright. Don't overheat; extra heat adds gas and porosity."
+    },
+    {
+     "t": "Pour without stopping",
+     "d": "Keep the flame on the metal as you pour in one smooth movement into the flask or mould."
+    }
+   ],
+   "specs": [
+    [
+     "Flame",
+     "Large, slightly reducing"
+    ],
+    [
+     "Scrap",
+     "No more than about half"
+    ],
+    [
+     "Crucibles",
+     "One per metal"
+    ]
+   ],
+   "pitfalls": [
+    "Dirty or mixed scrap, which brings in porosity and hard spots.",
+    "An oxidising flame that leaves the melt dull and gassy.",
+    "Overheating the metal."
+   ],
+   "tips": [
+    "Keep scrap sorted by alloy from the start.",
+    "Preheat the ingot mould and oil it lightly before pouring ingots."
+   ],
+   "safety": [
+    "Molten metal explodes on contact with water; keep everything dry.",
+    "Wear a face shield, leather apron and closed shoes."
+   ],
+   "eras": [
+    "bronze-age",
+    "modern"
+   ],
+   "related": [
+    "ingot-making",
+    "lost-wax-casting",
+    "lemel-and-refining"
+   ],
+   "prereqs": [
+    "workshop-safety",
+    "metals-and-alloys"
+   ],
+   "practice": [
+    "Melt and pour three small silver ingots.",
+    "Compare a melt with an oxidising flame and one with a reducing flame."
+   ],
+   "checks": [
+    "The melt is bright and spinning before you pour.",
+    "Ingots are smooth with no pits or cracks.",
+    "The crucible stays clean between melts."
+   ]
   },
   {
    "id": "wax-injection",
@@ -62,25 +202,84 @@
    "level": 2,
    "time": "Minutes per wax",
    "summary": "Filling a rubber mould with molten wax from a wax injector to make copies of a model for casting. It's how a workshop makes many identical pieces from one master.",
-   "tools": ["Wax injector (pressure or vacuum)", "Mould plates or clamps", "Scalpel", "Talc or mould release"],
-   "materials": ["Vulcanised rubber or silicone mould", "Injection wax"],
-   "steps": [
-    {"t": "Set the injector", "d": "Heat the wax to the temperature the wax maker gives, usually about 65–75 °C, and set the pressure low to start."},
-    {"t": "Dust the mould", "d": "Dust the mould halves lightly with talc or spray release so the wax doesn't stick and air can escape."},
-    {"t": "Clamp evenly", "d": "Put the mould between plates and press evenly with your hands or a clamp. Too much pressure distorts thin parts; too little lets wax leak."},
-    {"t": "Inject", "d": "Press the mould's sprue opening to the nozzle and hold for a few seconds while it fills."},
-    {"t": "Cool and open", "d": "Wait a little for the wax to set, then open the mould carefully and peel the wax out."},
-    {"t": "Check and adjust", "d": "Look for short fills, bubbles and flash. Adjust temperature, pressure or clamping until waxes come out complete."}
+   "tools": [
+    "Wax injector (pressure or vacuum)",
+    "Mould plates or clamps",
+    "Scalpel",
+    "Talc or mould release"
    ],
-   "specs": [["Wax temperature", "About 65–75 °C, per wax"], ["Pressure", "As low as gives a full fill"]],
-   "pitfalls": ["Wax too cold, giving short fills.", "Too much pressure, giving flash and swollen waxes.", "Opening too soon and bending the wax."],
-   "tips": ["Chill thin moulds in a fridge to speed up cooling.", "Number the moulds and note the best settings for each."],
-   "safety": ["Hot wax burns; wear gloves when handling the nozzle."],
-   "eras": ["modern"],
-   "related": ["rubber-moulding", "wax-trees", "lost-wax-casting"],
-   "prereqs": ["rubber-moulding"],
-   "practice": ["Inject 10 waxes from one mould and keep the best settings.", "Try three temperatures and compare the waxes."],
-   "checks": ["Waxes are complete, with no short spots or bubbles.", "Flash lines are thin and easy to trim.", "Copies are the same size as the model."]
+   "materials": [
+    "Vulcanised rubber or silicone mould",
+    "Injection wax"
+   ],
+   "steps": [
+    {
+     "t": "Set the injector",
+     "d": "Heat the wax to the temperature the wax maker gives, usually about 65–75 °C, and set the pressure low to start."
+    },
+    {
+     "t": "Dust the mould",
+     "d": "Dust the mould halves lightly with talc or spray release so the wax doesn't stick and air can escape."
+    },
+    {
+     "t": "Clamp evenly",
+     "d": "Put the mould between plates and press evenly with your hands or a clamp. Too much pressure distorts thin parts; too little lets wax leak."
+    },
+    {
+     "t": "Inject",
+     "d": "Press the mould's sprue opening to the nozzle and hold for a few seconds while it fills."
+    },
+    {
+     "t": "Cool and open",
+     "d": "Wait a little for the wax to set, then open the mould carefully and peel the wax out."
+    },
+    {
+     "t": "Check and adjust",
+     "d": "Look for short fills, bubbles and flash. Adjust temperature, pressure or clamping until waxes come out complete."
+    }
+   ],
+   "specs": [
+    [
+     "Wax temperature",
+     "About 65–75 °C, per wax"
+    ],
+    [
+     "Pressure",
+     "As low as gives a full fill"
+    ]
+   ],
+   "pitfalls": [
+    "Wax too cold, giving short fills.",
+    "Too much pressure, giving flash and swollen waxes.",
+    "Opening too soon and bending the wax."
+   ],
+   "tips": [
+    "Chill thin moulds in a fridge to speed up cooling.",
+    "Number the moulds and note the best settings for each."
+   ],
+   "safety": [
+    "Hot wax burns; wear gloves when handling the nozzle."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "rubber-moulding",
+    "wax-trees",
+    "lost-wax-casting"
+   ],
+   "prereqs": [
+    "rubber-moulding"
+   ],
+   "practice": [
+    "Inject 10 waxes from one mould and keep the best settings.",
+    "Try three temperatures and compare the waxes."
+   ],
+   "checks": [
+    "Waxes are complete, with no short spots or bubbles.",
+    "Flash lines are thin and easy to trim.",
+    "Copies are the same size as the model."
+   ]
   },
   {
    "id": "rtv-moulds",
@@ -89,25 +288,86 @@
    "level": 2,
    "time": "1 hour plus curing",
    "summary": "Making a rubber mould from room-temperature (RTV) silicone instead of heat-vulcanised rubber. RTV moulds copy models that can't take heat, such as waxes, resin prints, shells and found objects.",
-   "tools": ["Mould frame", "Scales", "Mixing cups", "Vacuum chamber (optional)", "Scalpel"],
-   "materials": ["Two-part RTV silicone made for jewellery moulds", "Model and sprue", "Release agent if the model is silicone or porous"],
-   "steps": [
-    {"t": "Mount the model", "d": "Attach a sprue to the model and fix it so it's suspended in the middle of the frame, not touching the sides."},
-    {"t": "Mix exactly", "d": "Weigh the two parts in the ratio given by the maker and mix thoroughly, scraping the sides."},
-    {"t": "Remove bubbles", "d": "Vacuum the mix if you can, or pour from a height in a thin stream to break bubbles."},
-    {"t": "Pour", "d": "Pour slowly into a corner of the frame so the silicone flows round the model without trapping air."},
-    {"t": "Cure", "d": "Leave it to cure for the time on the label, at room temperature."},
-    {"t": "Cut the mould", "d": "Cut the mould open with a scalpel in a zigzag line so the halves locate, then remove the model."}
+   "tools": [
+    "Mould frame",
+    "Scales",
+    "Mixing cups",
+    "Vacuum chamber (optional)",
+    "Scalpel"
    ],
-   "specs": [["Mix", "Exact weight ratio"], ["Cure", "Room temperature, per the label"]],
-   "pitfalls": ["Wrong ratio, so the silicone stays sticky.", "Bubbles against the model.", "Using a model with sulphur clay, which stops some silicones curing."],
-   "tips": ["Test a small batch on your model material first.", "Silicone moulds don't need talc for most waxes."],
-   "safety": ["Wear gloves; uncured silicone irritates skin."],
-   "eras": ["modern"],
-   "related": ["rubber-moulding", "wax-injection", "organic-casting"],
-   "prereqs": ["rubber-moulding"],
-   "practice": ["Make an RTV mould of a small shell and inject waxes from it.", "Make a mould of a resin print."],
-   "checks": ["The mould is fully cured, not sticky.", "Details of the model are sharp in the mould.", "The halves line up when closed."]
+   "materials": [
+    "Two-part RTV silicone made for jewellery moulds",
+    "Model and sprue",
+    "Release agent if the model is silicone or porous"
+   ],
+   "steps": [
+    {
+     "t": "Mount the model",
+     "d": "Attach a sprue to the model and fix it so it's suspended in the middle of the frame, not touching the sides."
+    },
+    {
+     "t": "Mix exactly",
+     "d": "Weigh the two parts in the ratio given by the maker and mix thoroughly, scraping the sides."
+    },
+    {
+     "t": "Remove bubbles",
+     "d": "Vacuum the mix if you can, or pour from a height in a thin stream to break bubbles."
+    },
+    {
+     "t": "Pour",
+     "d": "Pour slowly into a corner of the frame so the silicone flows round the model without trapping air."
+    },
+    {
+     "t": "Cure",
+     "d": "Leave it to cure for the time on the label, at room temperature."
+    },
+    {
+     "t": "Cut the mould",
+     "d": "Cut the mould open with a scalpel in a zigzag line so the halves locate, then remove the model."
+    }
+   ],
+   "specs": [
+    [
+     "Mix",
+     "Exact weight ratio"
+    ],
+    [
+     "Cure",
+     "Room temperature, per the label"
+    ]
+   ],
+   "pitfalls": [
+    "Wrong ratio, so the silicone stays sticky.",
+    "Bubbles against the model.",
+    "Using a model with sulphur clay, which stops some silicones curing."
+   ],
+   "tips": [
+    "Test a small batch on your model material first.",
+    "Silicone moulds don't need talc for most waxes."
+   ],
+   "safety": [
+    "Wear gloves; uncured silicone irritates skin."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "rubber-moulding",
+    "wax-injection",
+    "organic-casting"
+   ],
+   "prereqs": [
+    "rubber-moulding"
+   ],
+   "practice": [
+    "Make an RTV mould of a small shell and inject waxes from it.",
+    "Make a mould of a resin print."
+   ],
+   "checks": [
+    "The mould is fully cured, not sticky.",
+    "Details of the model are sharp in the mould.",
+    "The halves line up when closed."
+   ]
   },
   {
    "id": "tufa-casting",
@@ -116,25 +376,92 @@
    "level": 3,
    "time": "Half a day",
    "summary": "Carving a design into two blocks of soft volcanic tufa stone and pouring molten metal into it. Tufa casting, famous in Navajo silverwork, leaves a distinctive layered texture from the stone.",
-   "tools": ["Tufa blocks", "Carving tools, files and old dental tools", "Flat sanding board", "Binding wire or clamps", "Crucible and torch"],
-   "materials": ["Silver or gold", "Casting flux", "Soot from a candle or carbon spray"],
-   "steps": [
-    {"t": "Flatten the blocks", "d": "Rub the two blocks on a flat board with sandpaper until they meet perfectly."},
-    {"t": "Carve the design", "d": "Carve the design in one block, keeping it fairly shallow. Carve a funnel-shaped sprue from the design to the top edge."},
-    {"t": "Cut vents", "d": "Scratch fine vent lines from the far ends of the design out to the edges, so air can escape."},
-    {"t": "Smoke the mould", "d": "Coat the carved face with soot from a candle to help the metal flow and release."},
-    {"t": "Bind and preheat", "d": "Bind the two blocks together and warm them gently with the torch."},
-    {"t": "Pour and open", "d": "Melt the metal, pour it smoothly into the sprue, wait for it to set, open the mould and quench the casting."}
+   "tools": [
+    "Tufa blocks",
+    "Carving tools, files and old dental tools",
+    "Flat sanding board",
+    "Binding wire or clamps",
+    "Crucible and torch"
    ],
-   "specs": [["Depth", "Shallow designs"], ["Vents", "From the far ends to the edge"], ["Mould life", "A few castings"]],
-   "pitfalls": ["Undercuts that lock the metal in the stone.", "No vents, so the metal doesn't fill.", "Damp tufa that cracks or spits."],
-   "tips": ["Tufa texture is the charm; don't over-polish it.", "Pour a test in pewter or tin first."],
-   "safety": ["Dry tufa thoroughly before use.", "Wear a face shield when pouring."],
-   "eras": ["modern"],
-   "related": ["cuttlebone-casting", "sand-casting", "crucible-melting"],
-   "prereqs": ["crucible-melting", "cuttlebone-casting"],
-   "practice": ["Tufa cast a simple pendant shape.", "Cast the same design twice and compare."],
-   "checks": ["The casting is complete to the ends.", "The texture is clear.", "There are no cracks or gas holes."]
+   "materials": [
+    "Silver or gold",
+    "Casting flux",
+    "Soot from a candle or carbon spray"
+   ],
+   "steps": [
+    {
+     "t": "Flatten the blocks",
+     "d": "Rub the two blocks on a flat board with sandpaper until they meet perfectly."
+    },
+    {
+     "t": "Carve the design",
+     "d": "Carve the design in one block, keeping it fairly shallow. Carve a funnel-shaped sprue from the design to the top edge."
+    },
+    {
+     "t": "Cut vents",
+     "d": "Scratch fine vent lines from the far ends of the design out to the edges, so air can escape."
+    },
+    {
+     "t": "Smoke the mould",
+     "d": "Coat the carved face with soot from a candle to help the metal flow and release."
+    },
+    {
+     "t": "Bind and preheat",
+     "d": "Bind the two blocks together and warm them gently with the torch."
+    },
+    {
+     "t": "Pour and open",
+     "d": "Melt the metal, pour it smoothly into the sprue, wait for it to set, open the mould and quench the casting."
+    }
+   ],
+   "specs": [
+    [
+     "Depth",
+     "Shallow designs"
+    ],
+    [
+     "Vents",
+     "From the far ends to the edge"
+    ],
+    [
+     "Mould life",
+     "A few castings"
+    ]
+   ],
+   "pitfalls": [
+    "Undercuts that lock the metal in the stone.",
+    "No vents, so the metal doesn't fill.",
+    "Damp tufa that cracks or spits."
+   ],
+   "tips": [
+    "Tufa texture is the charm; don't over-polish it.",
+    "Pour a test in pewter or tin first."
+   ],
+   "safety": [
+    "Dry tufa thoroughly before use.",
+    "Wear a face shield when pouring."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "cuttlebone-casting",
+    "sand-casting",
+    "crucible-melting"
+   ],
+   "prereqs": [
+    "crucible-melting",
+    "cuttlebone-casting"
+   ],
+   "practice": [
+    "Tufa cast a simple pendant shape.",
+    "Cast the same design twice and compare."
+   ],
+   "checks": [
+    "The casting is complete to the ends.",
+    "The texture is clear.",
+    "There are no cracks or gas holes."
+   ]
   },
   {
    "id": "florentine-finish",
@@ -143,24 +470,509 @@
    "level": 3,
    "time": "1–3 hours",
    "summary": "A soft, shimmering texture made by engraving close parallel lines and then crossing them with a second set, traditional on Italian gold. It hides scratches and gives a fabric-like sheen.",
-   "tools": ["Lining graver (multi-line)", "Flat graver", "Engraver's block or ball vice", "Magnification"],
-   "materials": ["Gold or silver piece, pre-finished"],
-   "steps": [
-    {"t": "Prepare the surface", "d": "Finish the area smooth and mark its edges. Bright-cut a border if the design has one."},
-    {"t": "Cut the first lines", "d": "With a lining graver, cut close parallel lines across the whole area, keeping the depth even."},
-    {"t": "Cross-hatch", "d": "Turn the piece and cut a second set of lines across the first at an angle, usually 45–90 degrees."},
-    {"t": "Keep borders crisp", "d": "Stop each line cleanly at the border; a bright-cut edge hides small overruns."},
-    {"t": "Brighten the edges", "d": "Polish only the borders and raised areas so the textured field stays soft."}
+   "tools": [
+    "Lining graver (multi-line)",
+    "Flat graver",
+    "Engraver's block or ball vice",
+    "Magnification"
    ],
-   "specs": [["Tool", "Lining graver"], ["Second pass", "Crossed at 45–90 degrees"]],
-   "pitfalls": ["Uneven pressure, giving patchy depth.", "Lines that wander off parallel.", "Polishing the texture flat."],
-   "tips": ["Practise on copper with a 10- or 12-line graver.", "Florentine finish suits wedding bands well."],
-   "safety": ["Keep the hand that holds the work behind the graver."],
-   "eras": ["renaissance", "retro", "modern"],
-   "related": ["hand-engraving", "bright-cutting", "satin-finishes"],
-   "prereqs": ["hand-engraving"],
-   "practice": ["Cover a 20 mm square of copper in Florentine finish.", "Finish a band with a Florentine centre and bright-cut edges."],
-   "checks": ["The texture is even across the area.", "Lines stop cleanly at the borders.", "The sheen looks the same from every angle."]
+   "materials": [
+    "Gold or silver piece, pre-finished"
+   ],
+   "steps": [
+    {
+     "t": "What it is",
+     "d": "A Florentine finish is a fine cross-hatched texture cut with a lining graver, a graver with several parallel teeth. It gives gold a soft, silky shimmer and was a favourite of mid-century jewellery."
+    },
+    {
+     "t": "Choose the liner",
+     "d": "Lining gravers come by the number of lines and their spacing. A medium liner with about 8 to 12 lines gives the classic look. Sharpen only the face, never the teeth, and keep it polished.",
+     "f": 0
+    },
+    {
+     "t": "Finish the piece first",
+     "d": "Do all forming, soldering and setting, then pre-polish. The Florentine texture is the last step, because any polishing afterwards rubs it away."
+    },
+    {
+     "t": "Hold the work",
+     "d": "Fix the piece firmly in an engraver's block, shellac stick or ring clamp. A small movement of the work under the graver gives wobbly lines."
+    },
+    {
+     "t": "Cut the first pass",
+     "d": "Cut shallow, straight parallel strokes across the whole area, all in one direction, with even pressure. Each stroke should overlap the last by one tooth so the spacing stays regular.",
+     "f": 0
+    },
+    {
+     "t": "Cut the second pass",
+     "d": "Turn the work and cut a second set of strokes across the first, usually at 90 degrees for a square hatch, or 45 degrees for a diamond pattern. Keep the depth the same as the first pass."
+    },
+    {
+     "t": "Frame it",
+     "d": "Bright-cut or polish a narrow border around the textured area with a flat graver. The bright edge frames the texture and hides where strokes start and stop."
+    },
+    {
+     "t": "Clean, don't polish",
+     "d": "Wash the piece in an ultrasonic or with a soft brush and soapy water. Don't run it on a polishing mop, which would round over the hatching."
+    }
+   ],
+   "specs": [
+    [
+     "Tool",
+     "Lining graver"
+    ],
+    [
+     "Second pass",
+     "Crossed at 45–90 degrees"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven pressure, giving patchy depth.",
+    "Lines that wander off parallel.",
+    "Polishing the texture flat."
+   ],
+   "tips": [
+    "Practise on copper with a 10- or 12-line graver.",
+    "Florentine finish suits wedding bands well."
+   ],
+   "safety": [
+    "Keep the hand that holds the work behind the graver."
+   ],
+   "eras": [
+    "renaissance",
+    "retro",
+    "modern"
+   ],
+   "related": [
+    "hand-engraving",
+    "bright-cutting",
+    "satin-finishes"
+   ],
+   "prereqs": [
+    "hand-engraving"
+   ],
+   "practice": [
+    "Cover a 20 mm square of copper in Florentine finish.",
+    "Finish a band with a Florentine centre and bright-cut edges."
+   ],
+   "checks": [
+    "The texture is even across the area.",
+    "Lines stop cleanly at the borders.",
+    "The sheen looks the same from every angle."
+   ],
+   "figs": [
+    {
+     "cap": "A lining graver has parallel teeth. Two passes at right angles give the Florentine cross-hatch; a bright-cut border frames it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,60 L110,60 L130,80 L110,100 L20,100 Z",
+       "f": "steel"
+      },
+      {
+       "l": [
+        120,
+        72,
+        130,
+        72
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        120,
+        75,
+        130,
+        75
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        120,
+        78,
+        130,
+        78
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        120,
+        81,
+        130,
+        81
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        120,
+        84,
+        130,
+        84
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        120,
+        87,
+        130,
+        87
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "liner teeth",
+       "x": 75,
+       "y": 118,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        160,
+        30,
+        140,
+        120
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "r": [
+        170,
+        40,
+        120,
+        100
+       ],
+       "s": "ink",
+       "w": 1
+      },
+      {
+       "l": [
+        170,
+        44,
+        290,
+        44
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        170,
+        52,
+        290,
+        52
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        170,
+        60,
+        290,
+        60
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        170,
+        68,
+        290,
+        68
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        170,
+        76,
+        290,
+        76
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        170,
+        84,
+        290,
+        84
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        170,
+        92,
+        290,
+        92
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        170,
+        100,
+        290,
+        100
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        170,
+        108,
+        290,
+        108
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        170,
+        116,
+        290,
+        116
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        170,
+        124,
+        290,
+        124
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        170,
+        132,
+        290,
+        132
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        174,
+        40,
+        174,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        182,
+        40,
+        182,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        190,
+        40,
+        190,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        198,
+        40,
+        198,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        206,
+        40,
+        206,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        214,
+        40,
+        214,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        222,
+        40,
+        222,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        230,
+        40,
+        230,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        238,
+        40,
+        238,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        246,
+        40,
+        246,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        254,
+        40,
+        254,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        262,
+        40,
+        262,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        270,
+        40,
+        270,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        278,
+        40,
+        278,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        286,
+        40,
+        286,
+        140
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "t": "pass 1 + pass 2 at 90°",
+       "x": 230,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "bright border",
+       "x": 230,
+       "y": 24,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "electro-etching",
@@ -169,24 +981,234 @@
    "level": 2,
    "time": "1–3 hours",
    "summary": "Etching metal with a low-voltage current in a salt or copper-sulphate solution instead of strong acid. It gives crisp etched designs with fewer hazards and is popular for small workshops.",
-   "tools": ["Low-voltage DC power supply (a few volts)", "Plastic container", "Copper or stainless cathode", "Wires and clips"],
-   "materials": ["Copper sulphate solution for copper and brass; for silver, a silver nitrate electrolyte (stains skin and is toxic, so take extra care)", "Resist (paint marker, nail varnish, toner transfer or vinyl)", "Packing tape for the back"],
-   "steps": [
-    {"t": "Apply resist", "d": "Clean the metal and apply resist to everything that shouldn't be etched, including the back and edges."},
-    {"t": "Connect", "d": "Connect the piece to the positive terminal (it becomes the anode) and a matching metal plate to the negative."},
-    {"t": "Suspend face down", "d": "Hang the piece face down in the solution, opposite the cathode, so the etched metal falls away."},
-    {"t": "Etch at low voltage", "d": "Run at a few volts and check every 15–30 minutes. Depth depends on time and current."},
-    {"t": "Clean off", "d": "Rinse, remove the resist, and neutralise if needed. Oxidise to bring out the design."}
+   "tools": [
+    "Low-voltage DC power supply (a few volts)",
+    "Plastic container",
+    "Copper or stainless cathode",
+    "Wires and clips"
    ],
-   "specs": [["Voltage", "Low, a few volts"], ["Piece", "Positive terminal, face down"]],
-   "pitfalls": ["Connecting the wrong terminal, which plates instead of etches.", "Resist lifting at the edges.", "Etching too long and undercutting fine lines."],
-   "tips": ["Copper sulphate on copper works especially well and the solution lasts.", "Keep a log of time and depth."],
-   "safety": ["Copper sulphate is harmful; wear gloves and glasses and dispose of it properly, not down the drain."],
-   "eras": ["modern"],
-   "related": ["etching", "roll-printing", "patina"],
-   "prereqs": ["etching"],
-   "practice": ["Electro-etch a copper tag with your initials.", "Etch three plates for different times and measure the depth."],
-   "checks": ["Lines are crisp with no undercutting.", "The background is evenly etched.", "No resist has lifted."]
+   "materials": [
+    "Copper sulphate solution for copper and brass; for silver, a silver nitrate electrolyte (stains skin and is toxic, so take extra care)",
+    "Resist (paint marker, nail varnish, toner transfer or vinyl)",
+    "Packing tape for the back"
+   ],
+   "steps": [
+    {
+     "t": "How it works",
+     "d": "Electro-etching uses a low DC current instead of a harsh acid. The piece is the positive side (anode), a sheet of the same metal is the negative side (cathode), and metal leaves the exposed areas of the piece and plates onto the cathode.",
+     "f": 0
+    },
+    {
+     "t": "Pick a solution",
+     "d": "For copper and brass, use copper sulphate in water. Silver is usually etched in silver nitrate, which stains skin and is more hazardous, so many beginners practise on copper first. Keep each metal's solution separate."
+    },
+    {
+     "t": "Clean the metal",
+     "d": "Scrub the sheet with pumice or a degreaser until water sheets off it. Any grease stops the resist sticking."
+    },
+    {
+     "t": "Apply the resist",
+     "d": "Cover what should stay raised with a resist: toner transferred from a laser print, stencil vinyl, nail varnish or permanent marker. Cover the back and edges too, or tape them."
+    },
+    {
+     "t": "Connect it up",
+     "d": "Hang the piece from a copper wire on the positive (red) lead and the cathode sheet on the negative (black) lead, facing each other about 3 to 5 cm apart. Make sure the clips don't touch the solution."
+    },
+    {
+     "t": "Etch at low power",
+     "d": "Use a bench power supply or a battery at 1 to 3 volts. Low, steady current gives a cleaner etch than high current, which undercuts the resist. Bubbles should be gentle."
+    },
+    {
+     "t": "Check progress",
+     "d": "Lift the piece out every 15 to 20 minutes, rinse and look. Typical depths take 30 to 90 minutes. Brush away dark sludge, which slows the etch, and turn the piece so it etches evenly."
+    },
+    {
+     "t": "Clean up",
+     "d": "Rinse, remove the resist with acetone or the right solvent, and scrub. Keep the used solution in a labelled, closed container; it can be reused and must not go down the drain."
+    }
+   ],
+   "specs": [
+    [
+     "Voltage",
+     "Low, a few volts"
+    ],
+    [
+     "Piece",
+     "Positive terminal, face down"
+    ]
+   ],
+   "pitfalls": [
+    "Connecting the wrong terminal, which plates instead of etches.",
+    "Resist lifting at the edges.",
+    "Etching too long and undercutting fine lines."
+   ],
+   "tips": [
+    "Copper sulphate on copper works especially well and the solution lasts.",
+    "Keep a log of time and depth."
+   ],
+   "safety": [
+    "Wear gloves and eye protection.",
+    "Silver nitrate stains skin and is toxic; handle with care.",
+    "Never pour used solutions down the drain; take them to a hazardous waste point."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "etching",
+    "roll-printing",
+    "patina"
+   ],
+   "prereqs": [
+    "etching"
+   ],
+   "practice": [
+    "Electro-etch a copper tag with your initials.",
+    "Etch three plates for different times and measure the depth."
+   ],
+   "checks": [
+    "Lines are crisp with no undercutting.",
+    "The background is evenly etched.",
+    "No resist has lifted."
+   ],
+   "figs": [
+    {
+     "cap": "Electro-etching: the piece is on the positive lead and a sheet of the same metal on the negative lead, in a salt solution, at low voltage.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        70,
+        60,
+        180,
+        100
+       ],
+       "s": "line",
+       "f": "blue",
+       "o": 0.15
+      },
+      {
+       "t": "copper sulphate solution",
+       "x": 160,
+       "y": 152,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        70,
+        12,
+        70
+       ],
+       "f": "rose"
+      },
+      {
+       "t": "piece (+)",
+       "x": 106,
+       "y": 54,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        210,
+        70,
+        12,
+        70
+       ],
+       "f": "rose",
+       "o": 0.6
+      },
+      {
+       "t": "cathode (−)",
+       "x": 216,
+       "y": 54,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        10,
+        60,
+        26
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "t": "1–3 V DC",
+       "x": 160,
+       "y": 27,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        130,
+        23,
+        106,
+        23
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "l": [
+        106,
+        23,
+        106,
+        70
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "l": [
+        190,
+        23,
+        216,
+        23
+       ],
+       "s": "ink",
+       "w": 2
+      },
+      {
+       "l": [
+        216,
+        23,
+        216,
+        70
+       ],
+       "s": "ink",
+       "w": 2
+      },
+      {
+       "r": [
+        112,
+        90,
+        4,
+        30
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "resist",
+       "x": 64,
+       "y": 108,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "pitch-work",
@@ -195,25 +1217,87 @@
    "level": 2,
    "time": "Ongoing",
    "summary": "Preparing a pitch bowl, setting metal into the pitch, and removing it cleanly, which is the base of all chasing and repoussé. The pitch supports the metal while letting it move under the punches.",
-   "tools": ["Pitch bowl and ring stand", "Heat gun or soft torch", "Spatula", "Tweezers"],
-   "materials": ["Chaser's pitch (soft, medium or hard)", "Light oil or solvent for cleaning"],
-   "steps": [
-    {"t": "Choose the pitch", "d": "Use softer pitch for deep repoussé and in cold rooms, harder pitch for fine chasing and in warm rooms."},
-    {"t": "Warm the surface", "d": "Warm the pitch surface gently with a soft flame or heat gun until it's soft, without boiling or smoking."},
-    {"t": "Set the metal", "d": "Oil the back of the metal lightly, press it into the soft pitch and push pitch up over the edges so it's held all round."},
-    {"t": "Let it cool", "d": "Let the pitch cool and firm before chasing; soft pitch lets the metal sink unevenly."},
-    {"t": "Turn the piece", "d": "To work from the other side, warm the pitch, lift the piece out, anneal and reset it face down, filling any hollows with pitch."},
-    {"t": "Clean off", "d": "Warm the piece gently and lift it out, then remove remaining pitch with oil or solvent before annealing."}
+   "tools": [
+    "Pitch bowl and ring stand",
+    "Heat gun or soft torch",
+    "Spatula",
+    "Tweezers"
    ],
-   "specs": [["Pitch", "Softer for repoussé, harder for chasing"], ["Before setting", "Oil the back lightly"]],
-   "pitfalls": ["Overheating the pitch so it burns and goes brittle.", "Annealing with pitch still on the metal.", "Air pockets under the metal."],
-   "tips": ["Fill deep repoussé forms with pitch before turning them over.", "Keep the bowl covered when not in use."],
-   "safety": ["Burning pitch gives off harmful fumes; never let it smoke, and ventilate."],
-   "eras": ["ancient-egypt", "renaissance", "modern"],
-   "related": ["chasing", "repousse", "making-punches"],
-   "prereqs": ["workshop-safety", "annealing"],
-   "practice": ["Set, chase, turn and reset a copper plate twice.", "Clean a piece fully and anneal it with no residue."],
-   "checks": ["The metal sits firmly with no air under it.", "The pitch surface is smooth, not burnt.", "Removed pieces are completely clean."]
+   "materials": [
+    "Chaser's pitch (soft, medium or hard)",
+    "Light oil or solvent for cleaning"
+   ],
+   "steps": [
+    {
+     "t": "Choose the pitch",
+     "d": "Use softer pitch for deep repoussé and in cold rooms, harder pitch for fine chasing and in warm rooms."
+    },
+    {
+     "t": "Warm the surface",
+     "d": "Warm the pitch surface gently with a soft flame or heat gun until it's soft, without boiling or smoking."
+    },
+    {
+     "t": "Set the metal",
+     "d": "Oil the back of the metal lightly, press it into the soft pitch and push pitch up over the edges so it's held all round."
+    },
+    {
+     "t": "Let it cool",
+     "d": "Let the pitch cool and firm before chasing; soft pitch lets the metal sink unevenly."
+    },
+    {
+     "t": "Turn the piece",
+     "d": "To work from the other side, warm the pitch, lift the piece out, anneal and reset it face down, filling any hollows with pitch."
+    },
+    {
+     "t": "Clean off",
+     "d": "Warm the piece gently and lift it out, then remove remaining pitch with oil or solvent before annealing."
+    }
+   ],
+   "specs": [
+    [
+     "Pitch",
+     "Softer for repoussé, harder for chasing"
+    ],
+    [
+     "Before setting",
+     "Oil the back lightly"
+    ]
+   ],
+   "pitfalls": [
+    "Overheating the pitch so it burns and goes brittle.",
+    "Annealing with pitch still on the metal.",
+    "Air pockets under the metal."
+   ],
+   "tips": [
+    "Fill deep repoussé forms with pitch before turning them over.",
+    "Keep the bowl covered when not in use."
+   ],
+   "safety": [
+    "Burning pitch gives off harmful fumes; never let it smoke, and ventilate."
+   ],
+   "eras": [
+    "ancient-egypt",
+    "renaissance",
+    "modern"
+   ],
+   "related": [
+    "chasing",
+    "repousse",
+    "making-punches"
+   ],
+   "prereqs": [
+    "workshop-safety",
+    "annealing"
+   ],
+   "practice": [
+    "Set, chase, turn and reset a copper plate twice.",
+    "Clean a piece fully and anneal it with no residue."
+   ],
+   "checks": [
+    "The metal sits firmly with no air under it.",
+    "The pitch surface is smooth, not burnt.",
+    "Removed pieces are completely clean."
+   ]
   },
   {
    "id": "hammer-textures",
@@ -222,24 +1306,584 @@
    "level": 1,
    "time": "30 min",
    "summary": "Texturing metal with the faces and peens of different hammers: planished facets, cross-peen lines, ball-peen dimples and rough forged surfaces. It's the quickest way to give work character, and teaches you to control hammer blows.",
-   "tools": ["Ball-peen, cross-peen and planishing hammers", "Textured hammers (optional)", "Steel bench block", "Masking tape"],
-   "materials": ["Annealed sheet or wire"],
-   "steps": [
-    {"t": "Prepare the hammers", "d": "Polish each hammer face you'll use; marks on the hammer print onto the metal."},
-    {"t": "Anneal the metal", "d": "Anneal so the metal takes texture easily."},
-    {"t": "Practise each texture", "d": "On a test strip, try ball-peen dimples, cross-peen lines in one direction and crossed, and overlapping planishing facets."},
-    {"t": "Keep blows even", "d": "Let the hammer fall from the same height each time and overlap blows by about half for an even texture."},
-    {"t": "Watch the shape", "d": "Texturing stretches metal; it will curl and spread. Texture before cutting final shapes, or flatten after with a rawhide mallet."}
+   "tools": [
+    "Ball-peen, cross-peen and planishing hammers",
+    "Textured hammers (optional)",
+    "Steel bench block",
+    "Masking tape"
    ],
-   "specs": [["Overlap", "About half each blow"], ["Metal", "Annealed"]],
-   "pitfalls": ["Marked hammer faces printing scratches.", "Uneven blows, giving patchy texture.", "Thin metal stretching out of shape."],
-   "tips": ["Make a sample board of textures and label the hammers used.", "Oxidise and polish back to make textures stand out."],
-   "safety": ["Wear eye protection; hammers can chip."],
-   "eras": ["bronze-age", "arts-crafts", "modern"],
-   "related": ["planishing", "stamping-texturing", "forging-silver"],
-   "prereqs": ["annealing"],
-   "practice": ["Make a sample strip with six different hammer textures.", "Texture a pair of earrings so they match."],
-   "checks": ["Each texture is even over the area.", "Matching pieces have the same texture.", "There are no stray scratches from the hammer."]
+   "materials": [
+    "Annealed sheet or wire"
+   ],
+   "steps": [
+    {
+     "t": "Know your hammers",
+     "d": "Each hammer face leaves its own mark: a ball-peen gives round dimples, a cross-peen gives lines, a chasing hammer's small face gives fine facets, and a planishing hammer gives broad, shallow facets.",
+     "f": 0
+    },
+    {
+     "t": "Polish the faces",
+     "d": "Any scratch on a hammer face prints into the metal. Sand and polish the face you're using, or rough it on purpose with coarse paper for a frosted mark."
+    },
+    {
+     "t": "Anneal the metal",
+     "d": "Anneal and pickle the sheet first. Soft metal takes a deeper, crisper mark with less effort."
+    },
+    {
+     "t": "Texture before cutting out",
+     "d": "Texturing stretches and curls the sheet, so texture a piece larger than you need, then flatten it and saw out the shape."
+    },
+    {
+     "t": "Work on steel",
+     "d": "Put the sheet on a clean, polished steel block. Hit squarely so the hammer face lands flat, and let the hammer's weight do the work."
+    },
+    {
+     "t": "Overlap in a rhythm",
+     "d": "Work in rows, overlapping each mark by about half. Rotate the sheet a little each row so the pattern looks natural rather than gridded.",
+     "f": 0
+    },
+    {
+     "t": "Flatten",
+     "d": "When the sheet bows, turn it over and tap it flat with a rawhide or nylon mallet, which flattens without erasing the texture."
+    },
+    {
+     "t": "Finish",
+     "d": "Pickle, then brush with brass or steel wool for a soft sheen, or tumble for a bright one. Oxidising then polishing the high points deepens the contrast."
+    }
+   ],
+   "specs": [
+    [
+     "Overlap",
+     "About half each blow"
+    ],
+    [
+     "Metal",
+     "Annealed"
+    ]
+   ],
+   "pitfalls": [
+    "Marked hammer faces printing scratches.",
+    "Uneven blows, giving patchy texture.",
+    "Thin metal stretching out of shape."
+   ],
+   "tips": [
+    "Make a sample board of textures and label the hammers used.",
+    "Oxidise and polish back to make textures stand out."
+   ],
+   "safety": [
+    "Wear eye protection; hammers can chip."
+   ],
+   "eras": [
+    "bronze-age",
+    "arts-crafts",
+    "modern"
+   ],
+   "related": [
+    "planishing",
+    "stamping-texturing",
+    "forging-silver"
+   ],
+   "prereqs": [
+    "annealing"
+   ],
+   "practice": [
+    "Make a sample strip with six different hammer textures.",
+    "Texture a pair of earrings so they match."
+   ],
+   "checks": [
+    "Each texture is even over the area.",
+    "Matching pieces have the same texture.",
+    "There are no stray scratches from the hammer."
+   ],
+   "figs": [
+    {
+     "cap": "Different hammer faces and the marks they leave. Overlap marks by about half and rotate the sheet for an even pattern.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        20,
+        60,
+        20
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "ball-peen",
+       "x": 50,
+       "y": 56,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        20,
+        70,
+        60,
+        80
+       ],
+       "f": "silver",
+       "o": 0.45
+      },
+      {
+       "c": [
+        32,
+        84,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        50,
+        84,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        68,
+        84,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        32,
+        100,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        50,
+        100,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        68,
+        100,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        32,
+        116,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        50,
+        116,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        68,
+        116,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        32,
+        132,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        50,
+        132,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        68,
+        132,
+        7
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "r": [
+        95,
+        20,
+        60,
+        20
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "cross-peen",
+       "x": 125,
+       "y": 56,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        95,
+        70,
+        60,
+        80
+       ],
+       "f": "silver",
+       "o": 0.45
+      },
+      {
+       "l": [
+        99,
+        78,
+        151,
+        78
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "l": [
+        99,
+        87,
+        151,
+        87
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "l": [
+        99,
+        96,
+        151,
+        96
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "l": [
+        99,
+        105,
+        151,
+        105
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "l": [
+        99,
+        114,
+        151,
+        114
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "l": [
+        99,
+        123,
+        151,
+        123
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "l": [
+        99,
+        132,
+        151,
+        132
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "l": [
+        99,
+        141,
+        151,
+        141
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "r": [
+        170,
+        20,
+        60,
+        20
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "chasing",
+       "x": 200,
+       "y": 56,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        70,
+        60,
+        80
+       ],
+       "f": "silver",
+       "o": 0.45
+      },
+      {
+       "p": "M176,80 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M189,80 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M202,80 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M215,80 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M176,98 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M189,98 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M202,98 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M215,98 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M176,116 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M189,116 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M202,116 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M215,116 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M176,134 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M189,134 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M202,134 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M215,134 l6,-5 l6,5 l-6,5 z",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "r": [
+        245,
+        20,
+        60,
+        20
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "planishing",
+       "x": 275,
+       "y": 56,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        245,
+        70,
+        60,
+        80
+       ],
+       "f": "silver",
+       "o": 0.45
+      },
+      {
+       "r": [
+        249,
+        74,
+        26,
+        18
+       ],
+       "s": "muted",
+       "w": 0.6,
+       "o": 0.7
+      },
+      {
+       "r": [
+        275,
+        74,
+        26,
+        18
+       ],
+       "s": "muted",
+       "w": 0.6,
+       "o": 0.7
+      },
+      {
+       "r": [
+        249,
+        92,
+        26,
+        18
+       ],
+       "s": "muted",
+       "w": 0.6,
+       "o": 0.7
+      },
+      {
+       "r": [
+        275,
+        92,
+        26,
+        18
+       ],
+       "s": "muted",
+       "w": 0.6,
+       "o": 0.7
+      },
+      {
+       "r": [
+        249,
+        110,
+        26,
+        18
+       ],
+       "s": "muted",
+       "w": 0.6,
+       "o": 0.7
+      },
+      {
+       "r": [
+        275,
+        110,
+        26,
+        18
+       ],
+       "s": "muted",
+       "w": 0.6,
+       "o": 0.7
+      },
+      {
+       "r": [
+        249,
+        128,
+        26,
+        18
+       ],
+       "s": "muted",
+       "w": 0.6,
+       "o": 0.7
+      },
+      {
+       "r": [
+        275,
+        128,
+        26,
+        18
+       ],
+       "s": "muted",
+       "w": 0.6,
+       "o": 0.7
+      },
+      {
+       "t": "hammer face",
+       "x": 160,
+       "y": 14,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "mark in silver",
+       "x": 160,
+       "y": 172,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "engraving-layout",
@@ -248,25 +1892,87 @@
    "level": 2,
    "time": "30–60 min",
    "summary": "Transferring a design onto metal accurately before cutting, with layout white, scribed lines or a transfer, and planning the cuts. Good layout decides how good an engraving looks before the graver touches the metal.",
-   "tools": ["Fine scribe", "Dividers", "Ruler and templates", "Fine pencil or pen", "Magnification"],
-   "materials": ["Layout white (Chinese white or similar)", "Clear tape or transfer film", "Wax or burnishing powder for transfers"],
-   "steps": [
-    {"t": "Draw the design to size", "d": "Draw the design at the exact size of the piece, checking that it fits the space and leaves room at the edges."},
-    {"t": "Coat the metal", "d": "Paint a thin, even coat of layout white on the clean metal and let it dry."},
-    {"t": "Transfer", "d": "Draw directly on the white with a pencil, or trace the design onto tape or film, press it onto the metal and burnish so it transfers."},
-    {"t": "Scribe the lines", "d": "Scribe over the transferred lines lightly so they survive handling. Use dividers for borders and centre lines."},
-    {"t": "Plan the cuts", "d": "Decide which lines are cut first, which are deeper, and which direction each cut runs so you always push away from finished work."},
-    {"t": "Check before cutting", "d": "Look at the layout from a distance and in a mirror to catch spacing and symmetry errors."}
+   "tools": [
+    "Fine scribe",
+    "Dividers",
+    "Ruler and templates",
+    "Fine pencil or pen",
+    "Magnification"
    ],
-   "specs": [["Layout", "Thin coat of white, scribed lines"], ["Letters", "Check spacing in a mirror"]],
-   "pitfalls": ["Designs that are too big for the space.", "Uneven letter spacing that only shows after cutting.", "Smudging the layout while working."],
-   "tips": ["Engrave outlines first, then shading.", "Keep a library of your best transfers."],
-   "safety": ["Keep scribes capped; they're very sharp."],
-   "eras": ["modern"],
-   "related": ["hand-engraving", "monogram-engraving", "jewellery-drawing"],
-   "prereqs": ["jewellery-drawing", "measuring-marking"],
-   "practice": ["Lay out a three-letter monogram on a copper disc.", "Transfer the same design to two pieces and compare."],
-   "checks": ["The design is centred and fits the space.", "Letters are evenly spaced.", "The layout lines are clear enough to cut to."]
+   "materials": [
+    "Layout white (Chinese white or similar)",
+    "Clear tape or transfer film",
+    "Wax or burnishing powder for transfers"
+   ],
+   "steps": [
+    {
+     "t": "Draw the design to size",
+     "d": "Draw the design at the exact size of the piece, checking that it fits the space and leaves room at the edges."
+    },
+    {
+     "t": "Coat the metal",
+     "d": "Paint a thin, even coat of layout white on the clean metal and let it dry."
+    },
+    {
+     "t": "Transfer",
+     "d": "Draw directly on the white with a pencil, or trace the design onto tape or film, press it onto the metal and burnish so it transfers."
+    },
+    {
+     "t": "Scribe the lines",
+     "d": "Scribe over the transferred lines lightly so they survive handling. Use dividers for borders and centre lines."
+    },
+    {
+     "t": "Plan the cuts",
+     "d": "Decide which lines are cut first, which are deeper, and which direction each cut runs so you always push away from finished work."
+    },
+    {
+     "t": "Check before cutting",
+     "d": "Look at the layout from a distance and in a mirror to catch spacing and symmetry errors."
+    }
+   ],
+   "specs": [
+    [
+     "Layout",
+     "Thin coat of white, scribed lines"
+    ],
+    [
+     "Letters",
+     "Check spacing in a mirror"
+    ]
+   ],
+   "pitfalls": [
+    "Designs that are too big for the space.",
+    "Uneven letter spacing that only shows after cutting.",
+    "Smudging the layout while working."
+   ],
+   "tips": [
+    "Engrave outlines first, then shading.",
+    "Keep a library of your best transfers."
+   ],
+   "safety": [
+    "Keep scribes capped; they're very sharp."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "hand-engraving",
+    "monogram-engraving",
+    "jewellery-drawing"
+   ],
+   "prereqs": [
+    "jewellery-drawing",
+    "measuring-marking"
+   ],
+   "practice": [
+    "Lay out a three-letter monogram on a copper disc.",
+    "Transfer the same design to two pieces and compare."
+   ],
+   "checks": [
+    "The design is centred and fits the space.",
+    "Letters are evenly spaced.",
+    "The layout lines are clear enough to cut to."
+   ]
   }
  ]
 }

@@ -721,28 +721,38 @@
    ],
    "steps": [
     {
-     "t": "Prepare thrums",
-     "d": "Tie a bundle of threads to a hook or the bench pin and rub compound into them."
+     "t": "What it is",
+     "d": "Thrumming is polishing with strings or cords charged with compound. It reaches inside pierced work, between claws and under galleries where a mop or wheel can't go."
+    },
+    {
+     "t": "Choose the threads",
+     "d": "Use bundles of cotton or linen thread for fine openings, and thicker cord or braided string for bigger ones. Keep a separate bundle for each compound."
+    },
+    {
+     "t": "Set up",
+     "d": "Tie one end of a bundle to a hook or nail on the bench. Hold the other end in one hand, so the threads run taut at an angle you can work against.",
+     "f": 0
+    },
+    {
+     "t": "Charge the threads",
+     "d": "Rub a bar of compound along the threads, starting with tripoli or another cutting compound. Reload often; dry threads only rub."
     },
     {
      "t": "Thread the piece",
-     "d": "Pass a few threads through the opening you want to polish."
+     "d": "Pass one or a few threads through the opening you want to polish. Hold the piece in your hand or a ring clamp."
     },
     {
-     "t": "Pull back and forth",
-     "d": "Hold the threads tight and slide the piece back and forth along them, changing angles to reach every surface."
+     "t": "Work the threads",
+     "d": "Pull the piece along the taut threads with short, firm strokes. Change the angle so the threads touch every surface of the opening, not just one edge.",
+     "f": 0
     },
     {
-     "t": "Use sticks for flats",
-     "d": "Use flat or shaped sticks charged with compound for flat areas and inside curves."
+     "t": "Clean and move to rouge",
+     "d": "Wash the piece in hot soapy water or an ultrasonic to remove every trace of the cutting compound. Then repeat with fresh threads charged with rouge or another finishing compound."
     },
     {
-     "t": "Move to finer compound",
-     "d": "Change to clean threads with the final compound and repeat."
-    },
-    {
-     "t": "Clean",
-     "d": "Clean in warm soapy water to remove all compound."
+     "t": "Finish",
+     "d": "Clean again and check inside the openings with a loupe. Any remaining scratches mean going back to the cutting compound for that area."
     }
    ],
    "specs": [
@@ -785,6 +795,147 @@
    "checks": [
     "Inside surfaces are as bright as outside ones.",
     "There are no grooves from the threads."
+   ],
+   "figs": [
+    {
+     "cap": "Thrumming: threads tied to a hook, loaded with compound and pulled taut, polish inside openings as the piece slides along them.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        10,
+        60,
+        20,
+        60
+       ],
+       "f": "wood"
+      },
+      {
+       "c": [
+        30,
+        90,
+        5
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        30,
+        90,
+        290,
+        60
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        30,
+        90,
+        290,
+        66
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        30,
+        90,
+        290,
+        72
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        30,
+        90,
+        290,
+        78
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        30,
+        90,
+        290,
+        84
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "threads charged with tripoli",
+       "x": 160,
+       "y": 50,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        170,
+        76,
+        22
+       ],
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "t": "pierced piece",
+       "x": 170,
+       "y": 124,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        220,
+        140,
+        280,
+        140
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "p": "M280,140 l-7,-4 l0,8 z",
+       "f": "mith",
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "l": [
+        120,
+        140,
+        60,
+        140
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "p": "M60,140 l4,7 l-8,0 z",
+       "f": "mith",
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "short strokes",
+       "x": 170,
+       "y": 144,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

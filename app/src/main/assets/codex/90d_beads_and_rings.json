@@ -22,28 +22,38 @@
    ],
    "steps": [
     {
-     "t": "Make the frame flat",
-     "d": "Make the frame as a flat ladder: two long rails joined at intervals, at the ring's length."
+     "t": "Plan the panels",
+     "d": "Sketch the ring as flat panels laid out end to end: an outer frame of heavier wire filled with lighter, twisted filigree wire. Measure the finger size and add the metal thickness to find the strip length.",
+     "f": 0
     },
     {
-     "t": "Fill the cells",
-     "d": "Bend scrolls and coils to fit each cell tightly, so they hold by tension."
+     "t": "Make the wires",
+     "d": "Draw round wire for the frames, about 0.8 to 1.0 mm. For the filling, twist two fine wires of about 0.3 mm tightly together, anneal, and roll or hammer them flat so the twist shows as a bead pattern."
     },
     {
-     "t": "Solder flat",
-     "d": "Flux, dust with fine solder and solder the whole strip flat on a soldering block."
+     "t": "Build the frame",
+     "d": "Bend the frame wire into the outline of the band or panels, solder the joins with hard solder and flatten it on a steel block."
     },
     {
-     "t": "Form the band",
-     "d": "Anneal and bend the strip round a mandrel with a mallet, working gently."
+     "t": "Coil the fill",
+     "d": "Bend the flat twisted wire into scrolls, S-shapes and teardrops with fine round-nose pliers and tweezers. Each piece should fit snugly into its cell, pressing against the frame and its neighbours."
     },
     {
-     "t": "Close the band",
-     "d": "Solder the band closed with the joint on a frame bar, using easy solder."
+     "t": "Pack tightly",
+     "d": "Press the fillings into the frame so every piece touches something on both sides. Filigree only holds together where wires touch; gaps become weak points."
     },
     {
-     "t": "Finish",
-     "d": "Round on the mandrel, pickle and brighten with a brass brush."
+     "t": "Solder with powder",
+     "d": "Sprinkle filigree solder powder over the flat assembly after fluxing, and heat evenly from underneath on a mesh so the whole panel reaches flow at once.",
+     "f": 0
+    },
+    {
+     "t": "Form the ring",
+     "d": "Anneal and carefully bend the panel around a ring mandrel with a rawhide mallet, keeping it flat across the width. Solder the shank closed with a lower-temperature solder."
+    },
+    {
+     "t": "Clean and finish",
+     "d": "Pickle, then brush with soapy water and a brass brush. Tumble or burnish; a polishing mop catches and tears filigree."
     }
    ],
    "specs": [
@@ -90,6 +100,99 @@
    "checks": [
     "The ring is round and the filling is secure.",
     "It is the right size."
+   ],
+   "figs": [
+    {
+     "cap": "A filigree band starts flat: a heavy frame filled with flattened, twisted wire scrolls that touch everywhere, soldered, then bent round.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        50,
+        280,
+        70
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        90,
+        50,
+        90,
+        120
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        160,
+        50,
+        160,
+        120
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        230,
+        50,
+        230,
+        120
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M22,54 C62,54 62,84 44,84 C30,84 30,68 42,68 C50,68 50,78 43,78 M68,116 C28,116 28,86 46,86 C60,86 60,102 48,102 C40,102 40,92 47,92",
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "p": "M92,54 C132,54 132,84 114,84 C100,84 100,68 112,68 C120,68 120,78 113,78 M138,116 C98,116 98,86 116,86 C130,86 130,102 118,102 C110,102 110,92 117,92",
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "p": "M162,54 C202,54 202,84 184,84 C170,84 170,68 182,68 C190,68 190,78 183,78 M208,116 C168,116 168,86 186,86 C200,86 200,102 188,102 C180,102 180,92 187,92",
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "p": "M232,54 C272,54 272,84 254,84 C240,84 240,68 252,68 C260,68 260,78 253,78 M278,116 C238,116 238,86 256,86 C270,86 270,102 258,102 C250,102 250,92 257,92",
+       "s": "gold",
+       "w": 1.6
+      },
+      {
+       "t": "frame wire",
+       "x": 160,
+       "y": 40,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "twisted, flattened fill",
+       "x": 160,
+       "y": 138,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "bend round when soldered",
+       "x": 160,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -382,24 +382,37 @@
    ],
    "steps": [
     {
-     "t": "Anneal and quench straight away",
-     "d": "Heat to a dull red and quench immediately. Slow cooling lets rose gold harden and become brittle."
+     "t": "What makes it pink",
+     "d": "Rose and red golds have more copper and less silver than yellow gold. A common 18 ct rose is 75% gold with around 20 to 22% copper and a little silver; 9 ct rose is about 37.5% gold with much more copper.",
+     "f": 0
     },
     {
-     "t": "Work it gently",
-     "d": "Roll and draw in small steps and anneal often. Watch for fine cracks at the edges and stop to anneal if you see any."
+     "t": "Expect it to be harder",
+     "d": "The extra copper makes rose gold harder and springier than yellow gold of the same carat. It also work-hardens quickly, so anneal more often when forming."
+    },
+    {
+     "t": "Anneal and quench",
+     "d": "Heat it to a dull red and quench it in water as soon as the glow fades. High-copper golds harden and can turn brittle if left to cool slowly, so don't air-cool them."
+    },
+    {
+     "t": "Watch for cracking",
+     "d": "Rose gold can crack if it is worked while hard or heated with stresses locked in. Anneal before heavy bending, and anneal again before soldering anything you've worked hard."
     },
     {
      "t": "Use matching solder",
-     "d": "Use rose-coloured gold solder of the same karat so the joints don't show."
+     "d": "Use rose or red gold solder of the same carat so joints don't show yellow lines. Flux well, because the copper oxidises readily."
     },
     {
-     "t": "Watch for firescale",
-     "d": "The high copper content gives firescale easily. Flux the whole piece before heating."
+     "t": "Pickle and clean",
+     "d": "Pickle after every heating. Copper in rose gold forms dark oxide that can leave a pink-brown stain; it polishes away but is easier to prevent with flux."
     },
     {
-     "t": "Finish carefully",
-     "d": "Some rose golds tarnish slightly over time; polish well and tell customers it may need re-polishing."
+     "t": "Mix carefully",
+     "d": "When alloying from fine gold, weigh precisely, melt with borax and stir. Small changes in copper change the colour a lot, so keep notes of each mix."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish with the same compounds as yellow gold. Rose gold doesn't tarnish in normal wear, but the higher copper can darken slightly in some skin chemistries."
     }
    ],
    "specs": [
@@ -446,6 +459,144 @@
     "The seam is invisible.",
     "There are no cracks at edges or bends.",
     "The colour is even."
+   ],
+   "figs": [
+    {
+     "cap": "Rough make-up of 18 ct golds. More copper turns the colour from yellow to rose to red.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "yellow",
+       "x": 60,
+       "y": 46,
+       "c": "gold",
+       "a": "e",
+       "z": 12
+      },
+      {
+       "r": [
+        70,
+        34,
+        180.0,
+        18
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        250,
+        34,
+        30.0,
+        18
+       ],
+       "f": "rose"
+      },
+      {
+       "r": [
+        280.0,
+        34,
+        30.0,
+        18
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "rose",
+       "x": 60,
+       "y": 90,
+       "c": "rose",
+       "a": "e",
+       "z": 12
+      },
+      {
+       "r": [
+        70,
+        78,
+        180.0,
+        18
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        250,
+        78,
+        50.4,
+        18
+       ],
+       "f": "rose"
+      },
+      {
+       "r": [
+        300.4,
+        78,
+        9.6,
+        18
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "red",
+       "x": 60,
+       "y": 134,
+       "c": "red",
+       "a": "e",
+       "z": 12
+      },
+      {
+       "r": [
+        70,
+        122,
+        180.0,
+        18
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        250,
+        122,
+        57.599999999999994,
+        18
+       ],
+       "f": "rose"
+      },
+      {
+       "r": [
+        307.6,
+        122,
+        2.4,
+        18
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "gold 75%",
+       "x": 160,
+       "y": 26,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "Cu",
+       "x": 268,
+       "y": 26,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "Ag",
+       "x": 300,
+       "y": 26,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
