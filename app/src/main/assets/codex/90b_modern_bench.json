@@ -20,28 +20,37 @@
    ],
    "steps": [
     {
-     "t": "Record the stone",
-     "d": "Note the stone, its size and its position, and photograph the piece before you start."
+     "t": "Why unset",
+     "d": "Stones come out for repairs, re-sizing, re-polishing, soldering near heat-sensitive stones, or remounting. Done carefully, neither the stone nor the setting is damaged."
     },
     {
-     "t": "Check for damage",
-     "d": "Look for chips or cracks under the loupe and point them out to the owner before touching it."
+     "t": "Inspect first",
+     "d": "Under a loupe, note the stone's condition and any existing chips, so you're not blamed for them. Photograph it if it's a customer's stone."
     },
     {
-     "t": "Open claws",
-     "d": "Lift each claw tip gently with a thin knife, a little at a time, working round the stone."
+     "t": "Claws",
+     "d": "Lift each claw tip with a thin knife, a claw lifter or a sharp graver slid under the tip, and lever it up gently. Then pull the claws open just enough to lift the stone out.",
+     "f": 0
     },
     {
-     "t": "Open a bezel",
-     "d": "Slide a thin blade between bezel and stone and lever the wall out gradually all the way round."
+     "t": "Bezels",
+     "d": "Work a thin, sharp tool, such as a bezel lifter or graver, between the bezel and the stone, and lever the bezel back a little at a time all the way round. Never pry against the stone."
     },
     {
-     "t": "Lift out",
-     "d": "Once loose, tip the piece over a tray and let the stone drop out rather than prising it."
+     "t": "Stubborn bezels",
+     "d": "For thick or very tight bezels, file or bur away the top edge of the bezel slightly to free the stone. The bezel can be rebuilt or replaced."
     },
     {
-     "t": "Store safely",
-     "d": "Put each stone in a labelled bag straight away."
+     "t": "Glued stones",
+     "d": "Soften epoxy with acetone or a gentle heat (only for heat-safe stones), then twist the stone off. Pearls are usually soaked out with a solvent, not heated."
+    },
+    {
+     "t": "Catch it",
+     "d": "Work over a tray or with a cloth in your lap; stones always jump when they come free."
+    },
+    {
+     "t": "Store and label",
+     "d": "Put each stone in a labelled stone paper or envelope with its position in the piece."
     }
    ],
    "specs": [
@@ -89,6 +98,73 @@
    "checks": [
     "Stones come out with no chips or scratches.",
     "The setting can be reused."
+   ],
+   "figs": [
+    {
+     "cap": "Lifting a claw: slide a thin, sharp tool under the tip and lever it up away from the stone, never against it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,120 L220,120 L200,96 L120,96 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M100,120 L160,160 L220,120",
+       "f": "mith",
+       "o": 0.3,
+       "s": "mith"
+      },
+      {
+       "p": "M226,150 L226,100 Q224,86 210,84",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M300,40 L215,90",
+       "s": "steel",
+       "w": 4
+      },
+      {
+       "p": "M215,90 l6,-1 l-2,6 z",
+       "f": "steel"
+      },
+      {
+       "l": [
+        250,
+        110,
+        250,
+        70
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M250,70 l4,7 l-8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "lever up",
+       "x": 256,
+       "y": 84,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "never pry on the stone",
+       "x": 120,
+       "y": 40,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

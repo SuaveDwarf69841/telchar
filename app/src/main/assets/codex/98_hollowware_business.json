@@ -481,24 +481,38 @@
    ],
    "steps": [
     {
+     "t": "The challenge",
+     "d": "Fancy shapes such as pear, marquise, princess, emerald, heart and trillion have points and corners that chip easily. Setting them is about protecting the points and fitting the seat to an irregular outline."
+    },
+    {
      "t": "Protect the points",
-     "d": "Put V-prongs over sharp points (pear, marquise, heart, princess, trillion) and on the corners of emerald cuts."
+     "d": "Every sharp point needs a claw or V-prong covering it: one V at each marquise point, a V at the pear's tip, corner claws on princess cuts.",
+     "f": 0
     },
     {
-     "t": "Cut the seat to the shape",
-     "d": "Cut seats with burs and then refine the shape with a graver, so the stone sits evenly with no pressure on the points."
+     "t": "Fit the head",
+     "d": "Choose or make a head made for that shape. The claws must line up with the stone's corners and sides; a round head won't do."
     },
     {
-     "t": "Leave the points free",
-     "d": "Make sure the tips of points sit in the V-prong without touching metal hard; pressure on a point snaps it."
+     "t": "Mark the girdle",
+     "d": "Sit the stone in the head and mark each claw just above the girdle."
     },
     {
-     "t": "Close carefully",
-     "d": "Close the side prongs first to hold the stone, then bring the V-prongs down gently over the points."
+     "t": "Cut the seats",
+     "d": "Cut seats that match the stone's angle at each claw. For V-prongs, cut a V-shaped seat with a graver or a small bur so the point sits fully inside it."
     },
     {
-     "t": "Check alignment",
-     "d": "Check from above that the stone is straight and centred, and from the side that it's level."
+     "t": "Check the stone",
+     "d": "The stone must sit level, with every corner and point resting in a seat. Check under magnification that no point is pressing on metal."
+    },
+    {
+     "t": "Close V-prongs first",
+     "d": "Fold V-prongs down over the points before pushing side claws. Push gently, because points are the most fragile part of the stone.",
+     "f": 0
+    },
+    {
+     "t": "Finish",
+     "d": "Shape and polish the claws so V-prongs follow the stone's outline. Check that nothing catches on fabric."
     }
    ],
    "specs": [
@@ -545,6 +559,78 @@
     "Points and corners are covered and undamaged.",
     "The stone is straight and level.",
     "Nothing rattles when tapped."
+   ],
+   "figs": [
+    {
+     "cap": "Fancy shapes need their points covered: V-prongs at each point of a pear or marquise, corner claws on a princess cut.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,90 Q90,30 150,90 Q90,150 30,90 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M22,82 L32,90 L22,98",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M158,82 L148,90 L158,98",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "marquise",
+       "x": 90,
+       "y": 160,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        200,
+        50,
+        80,
+        80
+       ],
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M194,50 l6,6 l6,-6",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M274,50 l6,6 l6,-6",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M194,130 l6,-6 l6,6",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M274,130 l6,-6 l6,6",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "princess",
+       "x": 240,
+       "y": 160,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -1088,28 +1174,37 @@
    ],
    "steps": [
     {
-     "t": "Listen first",
-     "d": "Ask what the piece is for, who will wear it, their style, how they'll wear it, budget and deadline."
+     "t": "First conversation",
+     "d": "Listen more than you talk. Ask what the piece is for, who will wear it, how often, their style, any stones or metal they already have, the budget and the date they need it. Write it all down.",
+     "f": 0
+    },
+    {
+     "t": "Look at references",
+     "d": "Ask for photos of pieces they like and dislike. Show them examples of your own work in a similar style so you both picture the same thing."
     },
     {
      "t": "Measure",
-     "d": "Size fingers or wrists properly, and measure and inspect any stones the client brings."
+     "d": "Take the ring size with sizers on a warm day, or chain length with a string. For heirloom stones, measure and inspect them in front of the customer and note any chips."
     },
     {
-     "t": "Sketch options",
-     "d": "Draw two or three options and talk through what each will cost and how it will wear."
+     "t": "Quote",
+     "d": "Cost the metal, stones, findings, outside work such as casting or hallmarking, and your hours, then add your margin. Give a quote in writing with what's included and how long it's valid."
     },
     {
-     "t": "Agree in writing",
-     "d": "Write down the design, metal, stones, size, price, deposit and date, and both keep a copy."
+     "t": "Sketch and agree",
+     "d": "Present a sketch or render showing front, side and key measurements. Agree changes before you start. Two rounds of revisions are usually included; more cost extra."
     },
     {
-     "t": "Update the client",
-     "d": "Send progress photos at key stages, such as the wax or the finished setting."
+     "t": "Take a deposit",
+     "d": "Take a deposit before buying materials, often 30 to 50%, or enough to cover metal and stones. Write down the balance, timeline and what happens if they cancel."
+    },
+    {
+     "t": "Keep them updated",
+     "d": "Send a photo at key stages, such as the wax or the unset piece. Customers love seeing the work, and it catches problems early."
     },
     {
      "t": "Hand over",
-     "d": "Check the piece against the agreement, then explain care and any warranty when you hand it over."
+     "d": "Present the piece cleaned and boxed, with care instructions and, for valuable pieces, a description for insurance. Ask for feedback and permission to photograph it."
     }
    ],
    "specs": [
@@ -1153,6 +1248,240 @@
    "checks": [
     "The agreement covers design, price, deposit and date.",
     "The finished piece matches the agreement."
+   ],
+   "figs": [
+    {
+     "cap": "A commission in stages: brief, quote, design, deposit, making with updates, then hand-over. Agree each stage before moving on.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        30,
+        80,
+        18
+       ],
+       "f": "mith",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "1",
+       "x": 30,
+       "y": 85,
+       "c": "void",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "brief",
+       "x": 30,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        82,
+        80,
+        18
+       ],
+       "f": "panel",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "2",
+       "x": 82,
+       "y": 85,
+       "c": "mith",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "quote",
+       "x": 82,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        134,
+        80,
+        18
+       ],
+       "f": "panel",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "3",
+       "x": 134,
+       "y": 85,
+       "c": "mith",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "design",
+       "x": 134,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        186,
+        80,
+        18
+       ],
+       "f": "panel",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "4",
+       "x": 186,
+       "y": 85,
+       "c": "mith",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "deposit",
+       "x": 186,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        238,
+        80,
+        18
+       ],
+       "f": "panel",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "5",
+       "x": 238,
+       "y": 85,
+       "c": "mith",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "make",
+       "x": 238,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        290,
+        80,
+        18
+       ],
+       "f": "mith",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "6",
+       "x": 290,
+       "y": 85,
+       "c": "void",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "hand over",
+       "x": 290,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        48,
+        80,
+        64,
+        80
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "l": [
+        100,
+        80,
+        116,
+        80
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "l": [
+        152,
+        80,
+        168,
+        80
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "l": [
+        204,
+        80,
+        220,
+        80
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "l": [
+        256,
+        80,
+        272,
+        80
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "send photos while making",
+       "x": 300,
+       "y": 150,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "l": [
+        238,
+        98,
+        238,
+        140
+       ],
+       "s": "muted",
+       "d": true,
+       "w": 1
+      }
+     ]
+    }
    ]
   },
   {
@@ -1172,28 +1501,37 @@
    ],
    "steps": [
     {
-     "t": "Cost the metal",
-     "d": "Weigh the piece and add metal lost to filings, sprues and polishing, often 10–20%. Use today's metal price, not what you paid long ago."
+     "t": "Know your costs",
+     "d": "List every cost of a piece: metal at today's price including waste, stones, findings, solder and consumables, outside work like casting, plating or hallmarking, and packaging.",
+     "f": 0
     },
     {
-     "t": "Add stones and findings",
-     "d": "Add the cost of stones, findings, plating, casting and any outside services."
+     "t": "Cost your time",
+     "d": "Decide an hourly rate that covers your pay plus overheads: rent, tools, insurance, power, marketing and the time you spend not making. Divide yearly overheads by realistic billable hours."
     },
     {
-     "t": "Time the work",
-     "d": "Log your time honestly, including design, setting up, finishing and photography."
+     "t": "Time each job",
+     "d": "Time yourself on every piece for a while. Most people guess too low. Include design, setting up, finishing and photography."
     },
     {
-     "t": "Set an hourly rate",
-     "d": "Work out an hourly rate that covers your pay plus overheads: rent, tools, insurance, power, marketing."
+     "t": "Add it up",
+     "d": "Materials + time × rate gives your cost price. That's the minimum you can charge without losing money."
     },
     {
-     "t": "Build the price",
-     "d": "Add materials and labour to get your cost price, then add a margin for wholesale and a further one for retail."
+     "t": "Add margin",
+     "d": "Add a profit margin for the business on top of your wage, commonly 20 to 50%. This pays for growth, bad months and new tools."
     },
     {
-     "t": "Review",
-     "d": "Review prices whenever metal prices change a lot."
+     "t": "Wholesale and retail",
+     "d": "If you sell to shops, your wholesale price must include your margin. Shops usually double wholesale for retail, so your own retail price should match theirs, not undercut them."
+    },
+    {
+     "t": "Check the market",
+     "d": "Compare with similar work by makers of similar skill. If you're far below, raise prices; if far above, look at speed and costs before cutting price."
+    },
+    {
+     "t": "Update",
+     "d": "Metal prices move. Review prices against the metal price regularly, and quote commissions with a validity date."
     }
    ],
    "specs": [
@@ -1236,6 +1574,129 @@
    "checks": [
     "Your price covers materials, time and overheads.",
     "You can explain how you reached the price."
+   ],
+   "figs": [
+    {
+     "cap": "Building a price: materials, your time at a rate that covers overheads, then profit. Shops usually double wholesale for retail.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        120,
+        100,
+        40
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "materials",
+       "x": 70,
+       "y": 145,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        20,
+        70,
+        100,
+        50
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "t": "time × rate",
+       "x": 70,
+       "y": 99,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        20,
+        50,
+        100,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "profit",
+       "x": 70,
+       "y": 64,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "wholesale",
+       "x": 70,
+       "y": 40,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        190,
+        50,
+        100,
+        110
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "r": [
+        190,
+        10,
+        100,
+        40
+       ],
+       "f": "ember",
+       "o": 0.3,
+       "s": "ember"
+      },
+      {
+       "t": "shop's margin",
+       "x": 240,
+       "y": 34,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "retail ≈ 2× wholesale",
+       "x": 240,
+       "y": 176,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        126,
+        100,
+        184,
+        100
+       ],
+       "s": "muted",
+       "w": 2
+      },
+      {
+       "p": "M184,100 l-7,-4 l0,8 z",
+       "f": "muted",
+       "s": "muted",
+       "w": 1
+      }
+     ]
+    }
    ]
   },
   {

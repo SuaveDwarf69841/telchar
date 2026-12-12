@@ -595,28 +595,38 @@
    ],
    "steps": [
     {
-     "t": "Prepare the cells",
-     "d": "Make the cells with a back, or seal open backs with tape. Roughen and clean the metal so the resin grips."
+     "t": "What it is",
+     "d": "Resin inlay fills recesses in metal with coloured epoxy or UV resin, sanded flush and polished. It gives the look of enamel without a kiln and works over any metal, stones or soldered joints."
     },
     {
-     "t": "Mix the resin",
-     "d": "Mix the resin exactly to the maker's ratio, slowly to avoid bubbles, then add pigment or inclusions."
+     "t": "Make a recess",
+     "d": "Design cells at least about 0.5 mm deep, with walls on all sides. Roughen the bottom with a bur or sandpaper so the resin grips.",
+     "f": 0
     },
     {
-     "t": "Fill",
-     "d": "Fill each cell slightly proud with a fine applicator."
+     "t": "Clean",
+     "d": "Degrease with alcohol and don't touch the cells afterwards."
     },
     {
-     "t": "Pop bubbles",
-     "d": "Pass a heat gun or quick soft flame over the surface to bring bubbles up and pop them."
+     "t": "Mix and colour",
+     "d": "Mix two-part epoxy exactly by the stated ratio, slowly to avoid bubbles. Add tiny amounts of pigment, mica powder or alcohol ink."
     },
     {
-     "t": "Cure",
-     "d": "Cure fully, under UV or at room temperature, for the time given."
+     "t": "Fill slightly proud",
+     "d": "Fill each cell a little above the surface with a toothpick. Pop bubbles with a quick pass of a heat gun or a pin.",
+     "f": 0
     },
     {
-     "t": "Level and polish",
-     "d": "File or sand the resin level with the metal, then polish it, or add a thin top coat for gloss."
+     "t": "Cure fully",
+     "d": "Let epoxy cure as long as the maker says, often 24 to 72 hours for full hardness. UV resin cures in minutes under a UV lamp, in thin layers."
+    },
+    {
+     "t": "Sand flush",
+     "d": "Sand the resin down level with the metal with wet-and-dry paper on a flat block, 400 up to 2000 grit, keeping it wet."
+    },
+    {
+     "t": "Polish",
+     "d": "Polish with a plastic polish or a soft mop with fine compound, at low speed so friction heat doesn't soften the resin."
     }
    ],
    "specs": [
@@ -660,6 +670,132 @@
     "The resin is level with the metal and fully cured.",
     "There are no bubbles or gaps.",
     "Colours stay inside their cells."
+   ],
+   "figs": [
+    {
+     "cap": "Resin inlay: fill a keyed recess slightly proud, cure fully, then sand flush with the metal and polish.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,80 L100,80 L100,110 L220,110 L220,80 L300,80 L300,140 L20,140 Z",
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "p": "M100,110 L220,110 L220,80 Q160,66 100,80 Z",
+       "f": "blue",
+       "o": 0.6
+      },
+      {
+       "l": [
+        100,
+        80,
+        220,
+        80
+       ],
+       "s": "ember",
+       "d": true,
+       "w": 1.5
+      },
+      {
+       "l": [
+        108,
+        110,
+        114,
+        106
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        122,
+        110,
+        128,
+        106
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        136,
+        110,
+        142,
+        106
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        150,
+        110,
+        156,
+        106
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        164,
+        110,
+        170,
+        106
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        178,
+        110,
+        184,
+        106
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        192,
+        110,
+        198,
+        106
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        206,
+        110,
+        212,
+        106
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "keyed floor",
+       "x": 160,
+       "y": 128,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "fill proud, then sand to here",
+       "x": 160,
+       "y": 58,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

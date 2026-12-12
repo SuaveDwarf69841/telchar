@@ -391,28 +391,38 @@
    ],
    "steps": [
     {
-     "t": "Prepare the surface",
-     "d": "Polish the surface, then coat it with Chinese white so pencil and scribe lines show."
+     "t": "Plan the letters",
+     "d": "Draw the monogram at full size first. Decide the style (block, script or interlaced) and the order of letters; traditionally a woman's monogram puts the surname initial in the centre and larger.",
+     "f": 0
     },
     {
-     "t": "Lay out",
-     "d": "Draw guide lines for the letter height, then sketch the letters, checking spacing by eye from a distance."
+     "t": "Transfer the design",
+     "d": "Coat the metal with a thin layer of white transfer wax or Chinese white, then scribe the design through it, or print and burnish a reverse-printed transfer."
     },
     {
-     "t": "Scribe the design",
-     "d": "Scribe over the drawing so the lines survive handling."
+     "t": "Hold the work",
+     "d": "Fix the piece in an engraver's block or on a shellac stick so you can turn the work, not your hand. You cut curves by rotating the piece into the graver."
     },
     {
-     "t": "Cut the outlines",
-     "d": "Cut each letter's main strokes with a square or onglette graver, rolling it to make thick and thin lines."
+     "t": "Choose the gravers",
+     "d": "Use a square or onglette graver for outlines and a flat graver for bright-cut wider strokes. Sharpen the face and heel carefully; a dull graver slips."
     },
     {
-     "t": "Bright-cut and shade",
-     "d": "Use a flat graver to brighten wide strokes and add shading if the style calls for it."
+     "t": "Cut the outline",
+     "d": "Cut the outline with light, shallow strokes, always pushing away from yourself. Keep the graver at a steady angle so the cut has a constant depth."
+    },
+    {
+     "t": "Widen thick strokes",
+     "d": "In script and serif letters, thick strokes are made by rolling the graver or making several passes side by side. Shade where a pen would press harder, on the down-strokes.",
+     "f": 0
     },
     {
      "t": "Clean up",
-     "d": "Remove burrs with a light touch of polish, taking care not to round the cut edges."
+     "d": "Remove burrs with a burnisher or very light pass with a polishing cloth. Don't buff hard, or you'll round off the crisp edges."
+    },
+    {
+     "t": "Check",
+     "d": "Look at the monogram upside down and in a mirror; spacing problems show up that way."
     }
    ],
    "specs": [
@@ -460,6 +470,63 @@
    ],
    "checks": [
     "Letters are balanced and evenly cut."
+   ],
+   "figs": [
+    {
+     "cap": "A three-letter monogram: the surname initial in the centre and larger. Thick strokes fall on the down-strokes, as with a pen.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "A",
+       "x": 90,
+       "y": 115,
+       "c": "silver",
+       "a": "m",
+       "z": 44
+      },
+      {
+       "t": "S",
+       "x": 160,
+       "y": 130,
+       "c": "gold",
+       "a": "m",
+       "z": 80
+      },
+      {
+       "t": "M",
+       "x": 230,
+       "y": 115,
+       "c": "silver",
+       "a": "m",
+       "z": 44
+      },
+      {
+       "t": "first",
+       "x": 90,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "surname",
+       "x": 160,
+       "y": 160,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "middle",
+       "x": 230,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

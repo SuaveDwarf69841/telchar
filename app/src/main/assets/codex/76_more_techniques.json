@@ -382,28 +382,38 @@
    ],
    "steps": [
     {
-     "t": "Cut the relief",
-     "d": "Engrave, chase or engine-turn a pattern into the surface. Deeper cuts will show as darker colour under the enamel."
+     "t": "What it is",
+     "d": "Basse-taille is translucent enamel over a carved, engraved or chased metal surface. Where the metal is deeper, the enamel is thicker and darker, so the carving reads as light and shade through the colour."
     },
     {
-     "t": "Clean the metal",
-     "d": "Degrease and pickle so the cut surface is bright; brightness is what shines through transparent enamel."
+     "t": "Carve the ground",
+     "d": "Engrave, chase or etch the design into the recess, using depth for shading. Deeper cuts become darker tones.",
+     "f": 0
     },
     {
-     "t": "Counter-enamel",
-     "d": "Fire a coat of enamel on the back so the piece doesn't warp."
+     "t": "Use the right metal",
+     "d": "Fine silver and high-carat gold give the brightest result. Sterling can cloud some colours; depletion gild it first if you use it."
     },
     {
-     "t": "Wet-pack transparent enamel",
-     "d": "Pack a thin, even layer of washed transparent enamel over the relief and fire."
+     "t": "Clean and brighten",
+     "d": "The metal shine is what lights the enamel. Bright-cut or polish the carving, then degrease. Don't touch it."
     },
     {
-     "t": "Build the layers",
-     "d": "Add and fire more thin layers until the surface is just above the metal edges."
+     "t": "Wet-pack thin coats",
+     "d": "Pack translucent enamel in thin, even coats. Fire each coat. The first coat should cover the carving without filling it."
     },
     {
-     "t": "Stone and polish",
-     "d": "Stone the enamel level with alundum stones and water, then fire once more or polish to a gloss."
+     "t": "Build up",
+     "d": "Add coats until the enamel is level with the surround. Darker shading appears naturally where it's thicker over deep carving.",
+     "f": 0
+    },
+    {
+     "t": "Stone and refire",
+     "d": "Stone the surface flat under water, rinse well and fire to glaze."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish the metal borders, keeping the enamel away from the mop."
     }
    ],
    "specs": [
@@ -455,6 +465,49 @@
     "The pattern shows clearly through the enamel.",
     "Deeper areas look darker and shallow areas lighter, as planned.",
     "The enamel is clear, with no bubbles or cloudiness."
+   ],
+   "figs": [
+    {
+     "cap": "Basse-taille: translucent enamel over carved metal. Deeper carving holds thicker enamel, which looks darker.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,70 L60,70 L60,90 C100,140 140,90 180,130 C220,150 240,100 260,90 L260,70 L300,70 L300,150 L20,150 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M60,70 L260,70 L260,90 C240,100 220,150 180,130 C140,90 100,140 60,90 Z",
+       "f": "blue",
+       "o": 0.55
+      },
+      {
+       "t": "light",
+       "x": 120,
+       "y": 100,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "dark",
+       "x": 180,
+       "y": 112,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "carved metal",
+       "x": 160,
+       "y": 168,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

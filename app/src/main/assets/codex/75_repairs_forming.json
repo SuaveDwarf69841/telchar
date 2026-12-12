@@ -405,28 +405,38 @@
    ],
    "steps": [
     {
-     "t": "Anneal the sheet",
-     "d": "Anneal and pickle the sheet. Fold-forming always starts from soft metal."
+     "t": "What it is",
+     "d": "Fold-forming, developed by Charles Lewton-Brain, means folding sheet metal, hammering the fold to stretch one edge, then opening it. The result is a curved, three-dimensional form that would be hard to raise, made in minutes.",
+     "f": 0
     },
     {
-     "t": "Make the fold",
-     "d": "Bend the sheet in half by hand, then squeeze the fold flat in the vise."
+     "t": "Pick the metal",
+     "d": "Use annealed copper, brass, fine or sterling silver, about 0.3 to 0.6 mm. Thinner metal forms faster but tears more easily."
+    },
+    {
+     "t": "Fold",
+     "d": "Anneal, then fold the sheet in half with your fingers, and close it flat with a mallet on a steel block."
     },
     {
      "t": "Hammer the fold",
-     "d": "Hammer along the folded edge with the cross-peen. The fold thins and stretches, and the piece curves away from the hammered edge."
+     "d": "With a cross-peen or planishing hammer, strike along the folded edge, or across the sheet in lines toward the fold. Metal stretches where you hit, so hammering one side of the fold curves it.",
+     "f": 0
     },
     {
-     "t": "Anneal again",
-     "d": "Anneal the folded piece so it will open without cracking."
+     "t": "Anneal often",
+     "d": "The fold work-hardens fast. Anneal whenever it gets springy, and certainly before opening it."
     },
     {
-     "t": "Open the fold",
-     "d": "Slide a blunt knife into the open side and gently work the fold open, then open it fully by hand."
+     "t": "Open it",
+     "d": "Prise the fold open with a thin knife or screwdriver, then pull it apart with your fingers or pliers. The hammered edge now has a curved ridge, a 'line fold'."
     },
     {
-     "t": "Shape and finish",
-     "d": "Flatten or further form the opened piece with the mallet, then trim, file and patinate."
+     "t": "Try variations",
+     "d": "Try a T-fold (open and flatten one side), a cross fold, or rolling the folded sheet through a mill. Each gives a different family of forms."
+    },
+    {
+     "t": "Finish",
+     "d": "Pickle, trim edges, and add patina or polish. Fold-formed pieces make leaves, pods, earrings and bracelets."
     }
    ],
    "specs": [
@@ -474,6 +484,135 @@
    "checks": [
     "The fold opens without cracking along the edge.",
     "The shape is symmetrical."
+   ],
+   "figs": [
+    {
+     "cap": "Fold-forming: fold, hammer along the fold so one edge stretches, anneal, then open it into a curved ridge.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        60,
+        70,
+        50
+       ],
+       "f": "rose",
+       "o": 0.6
+      },
+      {
+       "l": [
+        55,
+        60,
+        55,
+        110
+       ],
+       "s": "void",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "1 fold",
+       "x": 55,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M120,60 L160,60 L160,110 L120,110 Z",
+       "f": "rose",
+       "o": 0.75
+      },
+      {
+       "l": [
+        124,
+        64,
+        156,
+        64
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        124,
+        73,
+        156,
+        73
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        124,
+        82,
+        156,
+        82
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        124,
+        91,
+        156,
+        91
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        124,
+        100,
+        156,
+        100
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        124,
+        109,
+        156,
+        109
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "2 hammer",
+       "x": 140,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M200,110 C210,40 260,40 290,110 Q245,80 200,110 Z",
+       "f": "rose",
+       "o": 0.75
+      },
+      {
+       "p": "M200,110 C230,60 260,60 290,110",
+       "s": "ink",
+       "w": 1.5
+      },
+      {
+       "t": "3 open",
+       "x": 245,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -22,32 +22,38 @@
    ],
    "steps": [
     {
-     "t": "Design the motif",
-     "d": "Draw the rosettes, scrolls and domes at full size."
+     "t": "What it is",
+     "d": "Cannetille is a 19th-century filigree style using tightly coiled wire springs, spirals and granules, built up into raised, lacy gold work. It was popular in Georgian and early Victorian jewellery."
     },
     {
-     "t": "Wind the coils",
-     "d": "Wind fine wire tightly around a needle to make long close coils, then slide them off."
+     "t": "Make coils",
+     "d": "Wind fine gold or silver wire, about 0.25 to 0.4 mm, tightly round a thin steel mandrel to make long springs. Slide them off and anneal.",
+     "f": 0
     },
     {
-     "t": "Form the shapes",
-     "d": "Bend coils into rings and rosettes, and coil flat spirals with tweezers."
+     "t": "Cut and shape",
+     "d": "Cut the springs into lengths and bend them into rings, rosettes and spirals. Flattened coils make borders."
     },
     {
-     "t": "Dome the backing",
-     "d": "Dap small domes and pierce or shape the backing sheet."
+     "t": "Make granules and wire spirals",
+     "d": "Make small granules by melting snippets, and flat spirals of round wire to sit between the coils."
     },
     {
-     "t": "Arrange and solder",
-     "d": "Lay the coils on the backing, flux, dust with fine solder and heat the whole area gently until the solder flows."
+     "t": "Build on a frame",
+     "d": "Make a frame or a domed base plate. Arrange coils, spirals and granules in tight patterns so each piece touches its neighbours.",
+     "f": 0
     },
     {
-     "t": "Add the beads",
-     "d": "Solder small balls or granules at the centres of the rosettes."
+     "t": "Solder",
+     "d": "Flux, dust with filigree solder powder or use paillons, and heat evenly from below until the solder runs. Keep heat even; coils melt fast."
+    },
+    {
+     "t": "Build in layers",
+     "d": "Cannetille is often built in tiers, with a rosette on top of a ring of coils. Solder each tier with a lower-melting solder."
     },
     {
      "t": "Finish",
-     "d": "Pickle and finish with a soft brass brush; the texture should stay crisp."
+     "d": "Pickle and brush. Traditional cannetille often has a matte or bloomed finish on gold with bright highlights."
     }
    ],
    "specs": [
@@ -95,6 +101,171 @@
    "checks": [
     "Coils are tight and even.",
     "Solder holds every coil without filling it."
+   ],
+   "figs": [
+    {
+     "cap": "Cannetille: tightly coiled wire springs bent into rings and rosettes, with spirals and granules, built up in tiers.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M28,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M36,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M44,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M52,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M60,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M68,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M76,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M84,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M92,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M100,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M108,60 a4,10 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "t": "coiled spring",
+       "x": 66,
+       "y": 90,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        250.0,
+        90.0,
+        9
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "c": [
+        241.21320343559643,
+        111.21320343559643,
+        9
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "c": [
+        220.0,
+        120.0,
+        9
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "c": [
+        198.78679656440357,
+        111.21320343559643,
+        9
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "c": [
+        190.0,
+        90.0,
+        9
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "c": [
+        198.78679656440357,
+        68.78679656440357,
+        9
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "c": [
+        220.0,
+        60.0,
+        9
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "c": [
+        241.21320343559643,
+        68.78679656440357,
+        9
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "c": [
+        220,
+        90,
+        12
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "rosette",
+       "x": 220,
+       "y": 150,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

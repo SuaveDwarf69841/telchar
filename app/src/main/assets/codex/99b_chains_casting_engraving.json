@@ -1705,28 +1705,38 @@
    ],
    "steps": [
     {
-     "t": "Learn the letterforms",
-     "d": "Practise the script on paper first, at the size you'll cut, until the slope and spacing are consistent."
+     "t": "Learn the letters on paper",
+     "d": "Practise the script with a pointed pen or pencil first: Copperplate or a simple engraver's script. Engraving follows the same rules: thin up-strokes, thick down-strokes, even slant."
     },
     {
-     "t": "Lay out",
-     "d": "Lay out the inscription with base and slope lines on layout white."
+     "t": "Rule guidelines",
+     "d": "Scribe very light baseline, x-height and slant lines on the metal, or draw them on transfer wax. Slant is often about 55 degrees from the baseline.",
+     "f": 0
+    },
+    {
+     "t": "Lay out the word",
+     "d": "Write the word on the metal in fine marker or through the wax, checking spacing and centring. Most errors come from layout, not cutting."
     },
     {
      "t": "Cut the thin lines",
-     "d": "Cut the hairline strokes first with a light, shallow cut."
+     "d": "Use a sharp square or onglette graver. Cut the hairlines first with light, shallow strokes."
     },
     {
-     "t": "Shade the thick strokes",
-     "d": "Cut the thick downstrokes by rolling the graver as you cut, or with several side-by-side cuts, so they swell and taper."
+     "t": "Cut the shades",
+     "d": "Cut the thick strokes by widening the cut on the down-stroke: start thin, roll or press to widen in the middle, and taper back to thin.",
+     "f": 0
     },
     {
-     "t": "Connect and finish",
-     "d": "Join letters cleanly, then remove burrs and brighten the cuts."
+     "t": "Turn the work",
+     "d": "Turn the piece into each curve rather than moving your hand. Keep your graver hand still and steady."
     },
     {
-     "t": "Inside rings",
-     "d": "For ring insides, use a ring vice and a graver with a bent shank to reach, and keep letters small and shallow."
+     "t": "Join letters",
+     "d": "Connect letters with smooth hairline joins. Stop and re-enter cleanly rather than forcing a long curve."
+    },
+    {
+     "t": "Clean up",
+     "d": "Remove burrs with a light touch of a burnisher or a fine polishing cloth."
     }
    ],
    "specs": [
@@ -1773,6 +1783,148 @@
     "The slope is consistent.",
     "Thick and thin strokes flow smoothly.",
     "Spacing is even."
+   ],
+   "figs": [
+    {
+     "cap": "Script engraving: rule a baseline, x-height and slant lines; down-strokes swell thick and up-strokes stay hairline.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        20,
+        130,
+        300,
+        130
+       ],
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "l": [
+        20,
+        100,
+        300,
+        100
+       ],
+       "s": "mith",
+       "w": 0.8,
+       "d": true
+      },
+      {
+       "l": [
+        30,
+        130,
+        50,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        70,
+        130,
+        90,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        110,
+        130,
+        130,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        150,
+        130,
+        170,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        190,
+        130,
+        210,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        230,
+        130,
+        250,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "l": [
+        270,
+        130,
+        290,
+        60
+       ],
+       "s": "line",
+       "w": 0.8
+      },
+      {
+       "p": "M50,130 C60,100 70,90 80,100 C86,108 82,130 90,130 C100,130 110,90 120,100 L114,130",
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "p": "M80,100 C84,110 86,120 90,130",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "x-height",
+       "x": 304,
+       "y": 94,
+       "c": "mith",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "baseline",
+       "x": 304,
+       "y": 144,
+       "c": "mith",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "thick down-stroke",
+       "x": 160,
+       "y": 160,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "slant ≈ 55°",
+       "x": 250,
+       "y": 50,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
