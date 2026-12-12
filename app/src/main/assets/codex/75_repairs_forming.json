@@ -302,6 +302,87 @@
     "The dome is smooth and even, with no facets or punch marks.",
     "The edge stays level when you set the dome rim-down on a flat surface.",
     "Two matching domes meet all the way round with no gap."
+   ],
+   "figs": [
+    {
+     "cap": "Dome in stages: start in a depression larger than the disc, choose a punch a little smaller than the depression, and move to smaller depressions step by step.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        110,
+        280,
+        50
+       ],
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "p": "M50,110 A50,50 0 0 0 150,110",
+       "f": "void",
+       "s": "line"
+      },
+      {
+       "p": "M190,110 A35,35 0 0 0 260,110",
+       "f": "void",
+       "s": "line"
+      },
+      {
+       "p": "M62,112 A40,26 0 0 0 138,112",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "1 shallow, large",
+       "x": 100,
+       "y": 176,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M197,112 A28,28 0 0 0 253,112",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "2 smaller, deeper",
+       "x": 225,
+       "y": 176,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        100,
+        30,
+        100,
+        82
+       ],
+       "s": "wood",
+       "w": 6
+      },
+      {
+       "c": [
+        100,
+        92,
+        12
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "punch a size smaller",
+       "x": 100,
+       "y": 22,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

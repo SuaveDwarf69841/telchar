@@ -7,25 +7,87 @@
    "level": 2,
    "time": "Practice over weeks",
    "summary": "Choosing the right bur and cutting a seat that matches the stone's girdle and pavilion exactly, in prongs, bezels, tubes and flush settings. Almost every setting depends on a good seat, and a poor seat is the main reason stones sit crooked or break.",
-   "tools": ["Flex shaft or micromotor", "Setting burs (90° and 70°)", "Hart burs", "Bud and ball burs", "Magnification", "Cutting lubricant"],
-   "materials": ["Practice tube and prong settings", "Cheap test stones of known sizes"],
-   "steps": [
-    {"t": "Measure the stone", "d": "Measure the stone's diameter at the girdle with a gauge or calliper, and look at its pavilion angle."},
-    {"t": "Choose the bur", "d": "Use a setting bur a little smaller than the stone, about 0.1–0.2 mm under, for the first cut. Use a 90° bur for most round brilliants and a hart bur where you want a ledge with an undercut."},
-    {"t": "Lubricate", "d": "Dip the bur in cutting lubricant; it cuts cleaner and lasts longer."},
-    {"t": "Cut straight down", "d": "Hold the handpiece upright over the setting and cut steadily at medium speed, keeping the bur centred and level."},
-    {"t": "Try the stone", "d": "Try the stone often. It should drop in level, with the girdle just below the top of the metal, and sit without rocking."},
-    {"t": "Adjust", "d": "If it sits high, cut a little deeper. If it tilts, check which side is shallow and correct it with the bur held at a slight angle."}
+   "tools": [
+    "Flex shaft or micromotor",
+    "Setting burs (90° and 70°)",
+    "Hart burs",
+    "Bud and ball burs",
+    "Magnification",
+    "Cutting lubricant"
    ],
-   "specs": [["First bur", "About 0.1–0.2 mm under the stone"], ["Seat", "Level, stone sits without rocking"]],
-   "pitfalls": ["Starting with a bur that's too big, so the stone falls through.", "Cutting at an angle, so the stone tilts.", "Cutting dry and overheating the bur."],
-   "tips": ["Keep a bur block with each size labelled.", "Replace burs that chatter; dull burs cut crooked seats."],
-   "safety": ["Wear eye protection; burs can shatter."],
-   "eras": ["modern"],
-   "related": ["prong-setting", "tube-setting", "flush-setting"],
-   "prereqs": ["flex-shaft", "measuring-marking"],
-   "practice": ["Cut 10 seats in a tube and set test stones in each.", "Cut seats for three stone sizes in a four-prong head."],
-   "checks": ["Each stone sits level without rocking.", "The girdle is just below the setting edge.", "Seats are clean, not chattered."]
+   "materials": [
+    "Practice tube and prong settings",
+    "Cheap test stones of known sizes"
+   ],
+   "steps": [
+    {
+     "t": "Measure the stone",
+     "d": "Measure the stone's diameter at the girdle with a gauge or calliper, and look at its pavilion angle."
+    },
+    {
+     "t": "Choose the bur",
+     "d": "Use a setting bur a little smaller than the stone, about 0.1–0.2 mm under, for the first cut. Use a 90° bur for most round brilliants and a hart bur where you want a ledge with an undercut."
+    },
+    {
+     "t": "Lubricate",
+     "d": "Dip the bur in cutting lubricant; it cuts cleaner and lasts longer."
+    },
+    {
+     "t": "Cut straight down",
+     "d": "Hold the handpiece upright over the setting and cut steadily at medium speed, keeping the bur centred and level."
+    },
+    {
+     "t": "Try the stone",
+     "d": "Try the stone often. It should drop in level, with the girdle just below the top of the metal, and sit without rocking."
+    },
+    {
+     "t": "Adjust",
+     "d": "If it sits high, cut a little deeper. If it tilts, check which side is shallow and correct it with the bur held at a slight angle."
+    }
+   ],
+   "specs": [
+    [
+     "First bur",
+     "About 0.1–0.2 mm under the stone"
+    ],
+    [
+     "Seat",
+     "Level, stone sits without rocking"
+    ]
+   ],
+   "pitfalls": [
+    "Starting with a bur that's too big, so the stone falls through.",
+    "Cutting at an angle, so the stone tilts.",
+    "Cutting dry and overheating the bur."
+   ],
+   "tips": [
+    "Keep a bur block with each size labelled.",
+    "Replace burs that chatter; dull burs cut crooked seats."
+   ],
+   "safety": [
+    "Wear eye protection; burs can shatter."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "prong-setting",
+    "tube-setting",
+    "flush-setting"
+   ],
+   "prereqs": [
+    "flex-shaft",
+    "measuring-marking"
+   ],
+   "practice": [
+    "Cut 10 seats in a tube and set test stones in each.",
+    "Cut seats for three stone sizes in a four-prong head."
+   ],
+   "checks": [
+    "Each stone sits level without rocking.",
+    "The girdle is just below the setting edge.",
+    "Seats are clean, not chattered."
+   ]
   },
   {
    "id": "stone-gauging",
@@ -34,25 +96,173 @@
    "level": 1,
    "time": "15–30 min",
    "summary": "Measuring a gemstone's size, depth and shape, judging how tough it is, and choosing a setting style that will hold it safely. Setters do this before every job, and it prevents broken stones and stones that won't fit.",
-   "tools": ["Leveridge or digital gauge", "Calliper", "Loupe", "Stone sizing plate"],
-   "materials": ["Stones to measure"],
-   "steps": [
-    {"t": "Measure the girdle", "d": "Measure the diameter, or the length and width for fancy shapes, at the girdle."},
-    {"t": "Measure the depth", "d": "Measure total depth from table to culet. Deep stones need taller settings."},
-    {"t": "Check the shape", "d": "Note the cut: round, oval, pear, marquise, emerald, cabochon. Points and corners need protection with V-prongs or bezels."},
-    {"t": "Look for weak spots", "d": "Look for chips, feathers and thin girdles under the loupe, and note how hard and tough the stone is."},
-    {"t": "Choose the setting", "d": "Pick a setting that suits size, shape, toughness and how the piece will be worn. Soft or fragile stones need bezels or protective settings, especially in rings."},
-    {"t": "Record", "d": "Write the measurements and condition on the job ticket before you start."}
+   "tools": [
+    "Leveridge or digital gauge",
+    "Calliper",
+    "Loupe",
+    "Stone sizing plate"
    ],
-   "specs": [["Measure", "Girdle diameter and total depth"], ["Points", "Need V-prongs or bezels"]],
-   "pitfalls": ["Measuring across facets instead of the girdle.", "Missing existing chips, then being blamed for them.", "Choosing open prongs for a soft stone in a ring."],
-   "tips": ["Keep a chart of common stone sizes and their settings.", "Photograph valuable stones before setting."],
-   "safety": ["Handle stones with tweezers over a tray so they don't fly off."],
-   "eras": ["modern"],
-   "related": ["gem-durability", "repair-intake", "prong-setting"],
-   "prereqs": ["gem-durability", "measuring-marking"],
-   "practice": ["Measure 20 stones and record their size and condition.", "Choose and justify settings for five stones of different hardness."],
-   "checks": ["Measurements are within 0.05 mm on a recheck.", "Existing damage is recorded.", "The setting suits the stone and the wear."]
+   "materials": [
+    "Stones to measure"
+   ],
+   "steps": [
+    {
+     "t": "Measure the girdle",
+     "d": "Measure the diameter, or the length and width for fancy shapes, at the girdle.",
+     "f": 0
+    },
+    {
+     "t": "Measure the depth",
+     "d": "Measure total depth from table to culet. Deep stones need taller settings.",
+     "f": 0
+    },
+    {
+     "t": "Check the shape",
+     "d": "Note the cut: round, oval, pear, marquise, emerald, cabochon. Points and corners need protection with V-prongs or bezels."
+    },
+    {
+     "t": "Look for weak spots",
+     "d": "Look for chips, feathers and thin girdles under the loupe, and note how hard and tough the stone is."
+    },
+    {
+     "t": "Choose the setting",
+     "d": "Pick a setting that suits size, shape, toughness and how the piece will be worn. Soft or fragile stones need bezels or protective settings, especially in rings."
+    },
+    {
+     "t": "Record",
+     "d": "Write the measurements and condition on the job ticket before you start."
+    }
+   ],
+   "specs": [
+    [
+     "Measure",
+     "Girdle diameter and total depth"
+    ],
+    [
+     "Points",
+     "Need V-prongs or bezels"
+    ]
+   ],
+   "pitfalls": [
+    "Measuring across facets instead of the girdle.",
+    "Missing existing chips, then being blamed for them.",
+    "Choosing open prongs for a soft stone in a ring."
+   ],
+   "tips": [
+    "Keep a chart of common stone sizes and their settings.",
+    "Photograph valuable stones before setting."
+   ],
+   "safety": [
+    "Handle stones with tweezers over a tray so they don't fly off."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "gem-durability",
+    "repair-intake",
+    "prong-setting"
+   ],
+   "prereqs": [
+    "gem-durability",
+    "measuring-marking"
+   ],
+   "practice": [
+    "Measure 20 stones and record their size and condition.",
+    "Choose and justify settings for five stones of different hardness."
+   ],
+   "checks": [
+    "Measurements are within 0.05 mm on a recheck.",
+    "Existing damage is recorded.",
+    "The setting suits the stone and the wear."
+   ],
+   "figs": [
+    {
+     "cap": "Measure a faceted stone across the girdle for its diameter, and from table to culet for its depth.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,60 L220,60 L250,80 L160,160 L70,80 Z",
+       "f": "blue",
+       "o": 0.25,
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        70,
+        80,
+        250,
+        80
+       ],
+       "s": "blue",
+       "w": 1
+      },
+      {
+       "t": "table",
+       "x": 160,
+       "y": 54,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "girdle",
+       "x": 262,
+       "y": 84,
+       "c": "blue",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "culet",
+       "x": 160,
+       "y": 174,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        70,
+        100,
+        250,
+        100
+       ],
+       "s": "ember",
+       "w": 1.5,
+       "d": true
+      },
+      {
+       "t": "diameter at girdle",
+       "x": 160,
+       "y": 114,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        40,
+        60,
+        40,
+        160
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "depth",
+       "x": 34,
+       "y": 110,
+       "c": "mith",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "hammer-setting",
@@ -61,24 +271,81 @@
    "level": 3,
    "time": "Practice over weeks",
    "summary": "Using a hammer handpiece on a flex shaft or a pneumatic engraver to push bezels and prongs over stones with fast, light blows. It speeds up heavy bezels and gives even pressure all round.",
-   "tools": ["Hammer handpiece or pneumatic setting system", "Flat and shaped setting tips", "Ring clamp or engraver's block", "Magnification"],
-   "materials": ["Practice bezels and heavy settings", "Test stones"],
-   "steps": [
-    {"t": "Choose the tip", "d": "Use a polished flat or slightly cupped tip. Any mark on the tip transfers to the metal."},
-    {"t": "Set the strength low", "d": "Start with the lowest impact and raise it only if the metal won't move."},
-    {"t": "Work opposite points", "d": "As in hand setting, push north, south, east and west first to lock the stone, then work in between."},
-    {"t": "Angle the tip", "d": "Hold the tip at about 45° to the bezel and move it along steadily so the bezel goes over evenly."},
-    {"t": "Finish by hand", "d": "Smooth the bezel with a burnisher or file and check the stone is tight and level."}
+   "tools": [
+    "Hammer handpiece or pneumatic setting system",
+    "Flat and shaped setting tips",
+    "Ring clamp or engraver's block",
+    "Magnification"
    ],
-   "specs": [["Impact", "Start low"], ["Order", "Opposite points first"]],
-   "pitfalls": ["Too much power, which chips the stone.", "Staying in one spot and denting the bezel.", "Using it on fragile stones like emerald or opal."],
-   "tips": ["Practise on copper bezels with glass stones.", "Clean tips often with fine abrasive and polish."],
-   "safety": ["Never use hammer setting on brittle or included stones."],
-   "eras": ["modern"],
-   "related": ["bezel-setting", "faceted-bezel", "prong-setting"],
-   "prereqs": ["bezel-setting", "flex-shaft"],
-   "practice": ["Set three cabochons in heavy bezels with the hammer handpiece.", "Compare a hand-pushed and a hammer-set bezel."],
-   "checks": ["The bezel is even and tight all round.", "No tool marks or dents.", "The stone is undamaged and level."]
+   "materials": [
+    "Practice bezels and heavy settings",
+    "Test stones"
+   ],
+   "steps": [
+    {
+     "t": "Choose the tip",
+     "d": "Use a polished flat or slightly cupped tip. Any mark on the tip transfers to the metal."
+    },
+    {
+     "t": "Set the strength low",
+     "d": "Start with the lowest impact and raise it only if the metal won't move."
+    },
+    {
+     "t": "Work opposite points",
+     "d": "As in hand setting, push north, south, east and west first to lock the stone, then work in between."
+    },
+    {
+     "t": "Angle the tip",
+     "d": "Hold the tip at about 45° to the bezel and move it along steadily so the bezel goes over evenly."
+    },
+    {
+     "t": "Finish by hand",
+     "d": "Smooth the bezel with a burnisher or file and check the stone is tight and level."
+    }
+   ],
+   "specs": [
+    [
+     "Impact",
+     "Start low"
+    ],
+    [
+     "Order",
+     "Opposite points first"
+    ]
+   ],
+   "pitfalls": [
+    "Too much power, which chips the stone.",
+    "Staying in one spot and denting the bezel.",
+    "Using it on fragile stones like emerald or opal."
+   ],
+   "tips": [
+    "Practise on copper bezels with glass stones.",
+    "Clean tips often with fine abrasive and polish."
+   ],
+   "safety": [
+    "Never use hammer setting on brittle or included stones."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "bezel-setting",
+    "faceted-bezel",
+    "prong-setting"
+   ],
+   "prereqs": [
+    "bezel-setting",
+    "flex-shaft"
+   ],
+   "practice": [
+    "Set three cabochons in heavy bezels with the hammer handpiece.",
+    "Compare a hand-pushed and a hammer-set bezel."
+   ],
+   "checks": [
+    "The bezel is even and tight all round.",
+    "No tool marks or dents.",
+    "The stone is undamaged and level."
+   ]
   },
   {
    "id": "fragile-stones",
@@ -87,25 +354,86 @@
    "level": 4,
    "time": "Varies",
    "summary": "Setting stones that crack, chip or are damaged by heat, such as opals, emeralds, tanzanite, pearls and treated stones. It needs gentle pressure, cold techniques and knowing what each stone can't survive.",
-   "tools": ["Burnishers and bezel rockers", "Soft-jawed holders", "Magnification", "Thin brass pushers"],
-   "materials": ["Bezel or protective settings", "Fragile stones (practise with cheap ones)"],
-   "steps": [
-    {"t": "Know the risks", "d": "Check whether the stone is heat-sensitive, treated, oiled, cleaved easily or brittle. Opal, emerald, tanzanite and many treated stones can't go in the ultrasonic, steam cleaner, pickle or near a torch."},
-    {"t": "Finish the setting first", "d": "Complete all soldering, cleaning and most polishing before the stone goes in."},
-    {"t": "Cut a perfect seat", "d": "Cut the seat so the stone is supported evenly. Point loads crack fragile stones."},
-    {"t": "Use soft pressure", "d": "Push metal over with brass pushers or a burnisher, little by little, working opposite points."},
-    {"t": "Avoid harsh finishing", "d": "Finish by hand with fine abrasives or a burnisher, never with the stone in the ultrasonic or steam."},
-    {"t": "Advise the customer", "d": "Tell the customer how to care for the stone and that it shouldn't be worn for heavy work."}
+   "tools": [
+    "Burnishers and bezel rockers",
+    "Soft-jawed holders",
+    "Magnification",
+    "Thin brass pushers"
    ],
-   "specs": [["Before setting", "All heat and cleaning done"], ["Pressure", "Gentle, even, opposite points"]],
-   "pitfalls": ["Putting an emerald in the ultrasonic.", "Heating near a set opal.", "Point loads from an uneven seat."],
-   "tips": ["Bezels and rub-over settings protect fragile stones best.", "Test the setting with a glass stone of the same size first."],
-   "safety": ["Never apply heat near set stones."],
-   "eras": ["modern"],
-   "related": ["gem-durability", "bezel-setting", "unsetting-stones"],
-   "prereqs": ["gem-durability", "bezel-setting", "stone-gauging"],
-   "practice": ["Set a doublet or cheap opal in a bezel.", "Write a care card for five fragile stones."],
-   "checks": ["The stone is secure and undamaged.", "There are no cracks under magnification.", "The care advice is correct."]
+   "materials": [
+    "Bezel or protective settings",
+    "Fragile stones (practise with cheap ones)"
+   ],
+   "steps": [
+    {
+     "t": "Know the risks",
+     "d": "Check whether the stone is heat-sensitive, treated, oiled, cleaved easily or brittle. Opal, emerald, tanzanite and many treated stones can't go in the ultrasonic, steam cleaner, pickle or near a torch."
+    },
+    {
+     "t": "Finish the setting first",
+     "d": "Complete all soldering, cleaning and most polishing before the stone goes in."
+    },
+    {
+     "t": "Cut a perfect seat",
+     "d": "Cut the seat so the stone is supported evenly. Point loads crack fragile stones."
+    },
+    {
+     "t": "Use soft pressure",
+     "d": "Push metal over with brass pushers or a burnisher, little by little, working opposite points."
+    },
+    {
+     "t": "Avoid harsh finishing",
+     "d": "Finish by hand with fine abrasives or a burnisher, never with the stone in the ultrasonic or steam."
+    },
+    {
+     "t": "Advise the customer",
+     "d": "Tell the customer how to care for the stone and that it shouldn't be worn for heavy work."
+    }
+   ],
+   "specs": [
+    [
+     "Before setting",
+     "All heat and cleaning done"
+    ],
+    [
+     "Pressure",
+     "Gentle, even, opposite points"
+    ]
+   ],
+   "pitfalls": [
+    "Putting an emerald in the ultrasonic.",
+    "Heating near a set opal.",
+    "Point loads from an uneven seat."
+   ],
+   "tips": [
+    "Bezels and rub-over settings protect fragile stones best.",
+    "Test the setting with a glass stone of the same size first."
+   ],
+   "safety": [
+    "Never apply heat near set stones."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "gem-durability",
+    "bezel-setting",
+    "unsetting-stones"
+   ],
+   "prereqs": [
+    "gem-durability",
+    "bezel-setting",
+    "stone-gauging"
+   ],
+   "practice": [
+    "Set a doublet or cheap opal in a bezel.",
+    "Write a care card for five fragile stones."
+   ],
+   "checks": [
+    "The stone is secure and undamaged.",
+    "There are no cracks under magnification.",
+    "The care advice is correct."
+   ]
   },
   {
    "id": "gem-identification",
@@ -114,25 +442,84 @@
    "level": 2,
    "time": "15–60 min",
    "summary": "Telling common gems, imitations and synthetics apart with simple bench tools: loupe, refractometer, polariscope and thermal tester. Jewellers need to know what stone they're setting or repairing, both for safety and for their customer's trust.",
-   "tools": ["10× loupe", "Refractometer and RI liquid", "Polariscope", "Thermal or multi tester", "Dichroscope", "Chelsea filter"],
-   "materials": ["Reference stones of known identity"],
-   "steps": [
-    {"t": "Look first", "d": "Look at colour, lustre, cut quality and wear under a loupe. Glass shows rounded facet edges and gas bubbles; many natural stones show crystals and feathers."},
-    {"t": "Test diamond", "d": "Use a thermal or multi tester to separate diamond, moissanite and simulants."},
-    {"t": "Take a refractive index", "d": "Put a drop of RI liquid on the refractometer, set the stone table-down and read the shadow edge. Compare with tables."},
-    {"t": "Check single or double refraction", "d": "Turn the stone in the polariscope to see if it's singly or doubly refractive, or a strained glass."},
-    {"t": "Use helpers", "d": "A dichroscope shows two colours in many coloured gems; a Chelsea filter helps with some emeralds and imitations."},
-    {"t": "Record and refer", "d": "Write down your findings, and send stones you can't identify to a gem lab rather than guessing."}
+   "tools": [
+    "10× loupe",
+    "Refractometer and RI liquid",
+    "Polariscope",
+    "Thermal or multi tester",
+    "Dichroscope",
+    "Chelsea filter"
    ],
-   "specs": [["Tools", "Loupe, refractometer, polariscope, thermal tester"], ["Unsure", "Send to a gem lab"]],
-   "pitfalls": ["Relying on one test.", "Using RI liquid on porous stones like opal or turquoise.", "Calling a stone with confidence when you're unsure."],
-   "tips": ["Build a reference box of known stones to practise on.", "Short gemmology courses are worth taking."],
-   "safety": ["RI liquid is toxic; avoid skin contact."],
-   "eras": ["modern"],
-   "related": ["gem-durability", "stone-gauging", "repair-intake"],
-   "prereqs": ["gem-durability"],
-   "practice": ["Identify 10 stones from a reference set.", "Separate glass, cubic zirconia and quartz in a mixed parcel."],
-   "checks": ["Your identifications match the reference set.", "You can name which test told you what."]
+   "materials": [
+    "Reference stones of known identity"
+   ],
+   "steps": [
+    {
+     "t": "Look first",
+     "d": "Look at colour, lustre, cut quality and wear under a loupe. Glass shows rounded facet edges and gas bubbles; many natural stones show crystals and feathers."
+    },
+    {
+     "t": "Test diamond",
+     "d": "Use a thermal or multi tester to separate diamond, moissanite and simulants."
+    },
+    {
+     "t": "Take a refractive index",
+     "d": "Put a drop of RI liquid on the refractometer, set the stone table-down and read the shadow edge. Compare with tables."
+    },
+    {
+     "t": "Check single or double refraction",
+     "d": "Turn the stone in the polariscope to see if it's singly or doubly refractive, or a strained glass."
+    },
+    {
+     "t": "Use helpers",
+     "d": "A dichroscope shows two colours in many coloured gems; a Chelsea filter helps with some emeralds and imitations."
+    },
+    {
+     "t": "Record and refer",
+     "d": "Write down your findings, and send stones you can't identify to a gem lab rather than guessing."
+    }
+   ],
+   "specs": [
+    [
+     "Tools",
+     "Loupe, refractometer, polariscope, thermal tester"
+    ],
+    [
+     "Unsure",
+     "Send to a gem lab"
+    ]
+   ],
+   "pitfalls": [
+    "Relying on one test.",
+    "Using RI liquid on porous stones like opal or turquoise.",
+    "Calling a stone with confidence when you're unsure."
+   ],
+   "tips": [
+    "Build a reference box of known stones to practise on.",
+    "Short gemmology courses are worth taking."
+   ],
+   "safety": [
+    "RI liquid is toxic; avoid skin contact."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "gem-durability",
+    "stone-gauging",
+    "repair-intake"
+   ],
+   "prereqs": [
+    "gem-durability"
+   ],
+   "practice": [
+    "Identify 10 stones from a reference set.",
+    "Separate glass, cubic zirconia and quartz in a mixed parcel."
+   ],
+   "checks": [
+    "Your identifications match the reference set.",
+    "You can name which test told you what."
+   ]
   },
   {
    "id": "polishing-motor",
@@ -141,25 +528,180 @@
    "level": 1,
    "time": "30 min",
    "summary": "Polishing on a bench polishing motor with mops and compounds, from pre-polish to a mirror finish. It's the fastest way to finish work, and safe technique prevents the most common workshop injuries.",
-   "tools": ["Polishing motor with dust extraction", "Stitched and loose cotton mops", "Felt and bristle brushes", "Tapered spindles"],
-   "materials": ["Pre-polish compound (such as tripoli)", "Final polish compound (such as rouge)", "Ultrasonic or soapy water"],
-   "steps": [
-    {"t": "Use one mop per compound", "d": "Label mops and never mix compounds; a mop used with coarse compound will scratch a mirror finish."},
-    {"t": "Load the mop lightly", "d": "Touch the compound bar to the spinning mop for a second. Too much compound clogs and smears."},
-    {"t": "Hold the work below centre", "d": "Hold the piece firmly with both hands against the lower front quarter of the mop, so the mop spins away from you and down."},
-    {"t": "Keep it moving", "d": "Keep the work moving and turn it often, so you don't polish dips or round off edges."},
-    {"t": "Clean between stages", "d": "Clean the piece in the ultrasonic or with soapy water before moving to the final compound."},
-    {"t": "Final polish", "d": "Polish with the final compound on a soft mop, then clean again."}
+   "tools": [
+    "Polishing motor with dust extraction",
+    "Stitched and loose cotton mops",
+    "Felt and bristle brushes",
+    "Tapered spindles"
    ],
-   "specs": [["Contact", "Lower front quarter of the mop"], ["Compounds", "One mop each"]],
-   "pitfalls": ["Chains on the polishing motor; never polish chains on a mop.", "Holding at the top of the mop, so it snatches the work.", "Too much pressure, which rounds edges and makes ripples."],
-   "tips": ["Polish chains by hand or in a tumbler.", "A bright light at a low angle shows scratches you'd otherwise miss."],
-   "safety": ["Never polish chains or anything that can wrap on the mop.", "Tie back hair, remove gloves and loose clothing, wear eye protection and use the extraction."],
-   "eras": ["modern"],
-   "related": ["filing-finishing", "tumble-finishing", "satin-finishes"],
-   "prereqs": ["filing-finishing", "workshop-safety"],
-   "practice": ["Polish a flat silver plate to a mirror without rounding the edges.", "Polish a ring inside and out with a tapered spindle."],
-   "checks": ["The surface is mirror-bright with no scratches or haze.", "Edges are still crisp.", "No compound is left in corners."]
+   "materials": [
+    "Pre-polish compound (such as tripoli)",
+    "Final polish compound (such as rouge)",
+    "Ultrasonic or soapy water"
+   ],
+   "steps": [
+    {
+     "t": "Use one mop per compound",
+     "d": "Label mops and never mix compounds; a mop used with coarse compound will scratch a mirror finish."
+    },
+    {
+     "t": "Load the mop lightly",
+     "d": "Touch the compound bar to the spinning mop for a second. Too much compound clogs and smears."
+    },
+    {
+     "t": "Hold the work below centre",
+     "d": "Hold the piece firmly with both hands against the lower front quarter of the mop, so the mop spins away from you and down.",
+     "f": 0
+    },
+    {
+     "t": "Keep it moving",
+     "d": "Keep the work moving and turn it often, so you don't polish dips or round off edges."
+    },
+    {
+     "t": "Clean between stages",
+     "d": "Clean the piece in the ultrasonic or with soapy water before moving to the final compound."
+    },
+    {
+     "t": "Final polish",
+     "d": "Polish with the final compound on a soft mop, then clean again."
+    }
+   ],
+   "specs": [
+    [
+     "Contact",
+     "Lower front quarter of the mop"
+    ],
+    [
+     "Compounds",
+     "One mop each"
+    ]
+   ],
+   "pitfalls": [
+    "Chains on the polishing motor; never polish chains on a mop.",
+    "Holding at the top of the mop, so it snatches the work.",
+    "Too much pressure, which rounds edges and makes ripples."
+   ],
+   "tips": [
+    "Polish chains by hand or in a tumbler.",
+    "A bright light at a low angle shows scratches you'd otherwise miss."
+   ],
+   "safety": [
+    "Never polish chains or anything that can wrap on the mop.",
+    "Tie back hair, remove gloves and loose clothing, wear eye protection and use the extraction."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "filing-finishing",
+    "tumble-finishing",
+    "satin-finishes"
+   ],
+   "prereqs": [
+    "filing-finishing",
+    "workshop-safety"
+   ],
+   "practice": [
+    "Polish a flat silver plate to a mirror without rounding the edges.",
+    "Polish a ring inside and out with a tapered spindle."
+   ],
+   "checks": [
+    "The surface is mirror-bright with no scratches or haze.",
+    "Edges are still crisp.",
+    "No compound is left in corners."
+   ],
+   "figs": [
+    {
+     "cap": "Hold work against the lower front quarter of the mop, below the centre line, so the mop spins down and away from you.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        60
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        160,
+        90,
+        6
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        80,
+        90,
+        240,
+        90
+       ],
+       "s": "line",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "centre line",
+       "x": 250,
+       "y": 94,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M160,90 L100,90 A60,60 0 0 0 160,150 Z",
+       "f": "green",
+       "o": 0.25,
+       "s": "green",
+       "w": 1.5
+      },
+      {
+       "t": "work here",
+       "x": 112,
+       "y": 130,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M160,90 L160,30 A60,60 0 0 1 220,90 Z",
+       "f": "red",
+       "o": 0.2,
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "never here",
+       "x": 236,
+       "y": 44,
+       "c": "red",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "p": "M120,40 a50,50 0 0 0 -10,40",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M110,80 l-4,-7 l8,0 z",
+       "f": "ember"
+      },
+      {
+       "t": "mop spins toward you, down",
+       "x": 90,
+       "y": 22,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "thrumming",
@@ -168,25 +710,82 @@
    "level": 1,
    "time": "15–45 min",
    "summary": "Polishing the inside of pierced work, under settings and in tight corners by pulling compound-loaded threads through openings and using shaped polishing sticks. It reaches places mops can't and is gentle on delicate pieces.",
-   "tools": ["Bench pin or vice", "Polishing sticks (wood or felt)", "Thrums (bundles of cotton thread)"],
-   "materials": ["Pre-polish and final compounds", "Cotton or linen thread"],
-   "steps": [
-    {"t": "Prepare thrums", "d": "Tie a bundle of threads to a hook or the bench pin and rub compound into them."},
-    {"t": "Thread the piece", "d": "Pass a few threads through the opening you want to polish."},
-    {"t": "Pull back and forth", "d": "Hold the threads tight and slide the piece back and forth along them, changing angles to reach every surface."},
-    {"t": "Use sticks for flats", "d": "Use flat or shaped sticks charged with compound for flat areas and inside curves."},
-    {"t": "Move to finer compound", "d": "Change to clean threads with the final compound and repeat."},
-    {"t": "Clean", "d": "Clean in warm soapy water to remove all compound."}
+   "tools": [
+    "Bench pin or vice",
+    "Polishing sticks (wood or felt)",
+    "Thrums (bundles of cotton thread)"
    ],
-   "specs": [["Threads", "Separate for each compound"], ["Use", "Openings, corners, under settings"]],
-   "pitfalls": ["Cutting grooves by staying in one spot.", "Mixing compounds on the same threads."],
-   "tips": ["Fine thrums polish filigree and pierced work without catching.", "Keep a set of sticks cut to different shapes."],
-   "safety": ["Keep the threads tied securely so they can't whip."],
-   "eras": ["medieval", "modern"],
-   "related": ["polishing-motor", "filing-finishing", "piercing-saw"],
-   "prereqs": ["filing-finishing"],
-   "practice": ["Polish the inside of a pierced pendant with thrums.", "Polish under the gallery of a ring head."],
-   "checks": ["Inside surfaces are as bright as outside ones.", "There are no grooves from the threads."]
+   "materials": [
+    "Pre-polish and final compounds",
+    "Cotton or linen thread"
+   ],
+   "steps": [
+    {
+     "t": "Prepare thrums",
+     "d": "Tie a bundle of threads to a hook or the bench pin and rub compound into them."
+    },
+    {
+     "t": "Thread the piece",
+     "d": "Pass a few threads through the opening you want to polish."
+    },
+    {
+     "t": "Pull back and forth",
+     "d": "Hold the threads tight and slide the piece back and forth along them, changing angles to reach every surface."
+    },
+    {
+     "t": "Use sticks for flats",
+     "d": "Use flat or shaped sticks charged with compound for flat areas and inside curves."
+    },
+    {
+     "t": "Move to finer compound",
+     "d": "Change to clean threads with the final compound and repeat."
+    },
+    {
+     "t": "Clean",
+     "d": "Clean in warm soapy water to remove all compound."
+    }
+   ],
+   "specs": [
+    [
+     "Threads",
+     "Separate for each compound"
+    ],
+    [
+     "Use",
+     "Openings, corners, under settings"
+    ]
+   ],
+   "pitfalls": [
+    "Cutting grooves by staying in one spot.",
+    "Mixing compounds on the same threads."
+   ],
+   "tips": [
+    "Fine thrums polish filigree and pierced work without catching.",
+    "Keep a set of sticks cut to different shapes."
+   ],
+   "safety": [
+    "Keep the threads tied securely so they can't whip."
+   ],
+   "eras": [
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "polishing-motor",
+    "filing-finishing",
+    "piercing-saw"
+   ],
+   "prereqs": [
+    "filing-finishing"
+   ],
+   "practice": [
+    "Polish the inside of a pierced pendant with thrums.",
+    "Polish under the gallery of a ring head."
+   ],
+   "checks": [
+    "Inside surfaces are as bright as outside ones.",
+    "There are no grooves from the threads."
+   ]
   },
   {
    "id": "cord-ends",
@@ -195,25 +794,87 @@
    "level": 1,
    "time": "30 min",
    "summary": "Finishing necklaces and bracelets on leather, silk, rubber and beading wire with crimps, cord ends, end caps and clasps. Strung pieces are common in commissions and repairs, and a good finish keeps them from coming apart.",
-   "tools": ["Crimping pliers", "Flat-nose pliers", "Flush cutters", "Glue applicator"],
-   "materials": ["Beading wire, silk, leather or rubber cord", "Crimp beads and covers", "Cord ends or end caps to fit", "Clasps and jump rings", "Two-part epoxy or jewellery glue"],
-   "steps": [
-    {"t": "Choose the finding", "d": "Measure the cord diameter and choose end caps or crimp ends that fit it snugly."},
-    {"t": "Beading wire", "d": "Thread a crimp bead and the clasp loop, pass the wire back through the crimp, snug it up, and press the crimp with the crimping pliers in two stages. Cover it with a crimp cover."},
-    {"t": "Leather and rubber", "d": "Cut the cord square, put a little glue in the end cap, push the cord fully in and let it cure. For crimp ends, squeeze the crimp section evenly."},
-    {"t": "Silk", "d": "Finish silk with bead tips or gimp (French wire) to protect the thread at the clasp."},
-    {"t": "Add the clasp", "d": "Join the clasp with closed or soldered jump rings so it can't pull open."},
-    {"t": "Test", "d": "Pull firmly on each end to check it holds."}
+   "tools": [
+    "Crimping pliers",
+    "Flat-nose pliers",
+    "Flush cutters",
+    "Glue applicator"
    ],
-   "specs": [["Fit", "Finding sized to the cord"], ["Glue", "Two-part epoxy for strength"]],
-   "pitfalls": ["Crimps squashed flat instead of folded, which slip.", "Glue on show.", "Open jump rings that let the clasp fall off."],
-   "tips": ["Leave a little slack in beaded strands so they drape.", "Use gimp on pearls and silk for a professional finish."],
-   "safety": ["Use glue in a ventilated area."],
-   "eras": ["modern"],
-   "related": ["pearl-knotting", "clasps-findings", "jump-rings"],
-   "prereqs": ["jump-rings"],
-   "practice": ["Finish a leather cord necklace with glued end caps and a lobster clasp.", "Crimp a beaded bracelet with crimp covers."],
-   "checks": ["Each end holds when pulled firmly.", "No glue shows.", "The clasp opens and closes freely."]
+   "materials": [
+    "Beading wire, silk, leather or rubber cord",
+    "Crimp beads and covers",
+    "Cord ends or end caps to fit",
+    "Clasps and jump rings",
+    "Two-part epoxy or jewellery glue"
+   ],
+   "steps": [
+    {
+     "t": "Choose the finding",
+     "d": "Measure the cord diameter and choose end caps or crimp ends that fit it snugly."
+    },
+    {
+     "t": "Beading wire",
+     "d": "Thread a crimp bead and the clasp loop, pass the wire back through the crimp, snug it up, and press the crimp with the crimping pliers in two stages. Cover it with a crimp cover."
+    },
+    {
+     "t": "Leather and rubber",
+     "d": "Cut the cord square, put a little glue in the end cap, push the cord fully in and let it cure. For crimp ends, squeeze the crimp section evenly."
+    },
+    {
+     "t": "Silk",
+     "d": "Finish silk with bead tips or gimp (French wire) to protect the thread at the clasp."
+    },
+    {
+     "t": "Add the clasp",
+     "d": "Join the clasp with closed or soldered jump rings so it can't pull open."
+    },
+    {
+     "t": "Test",
+     "d": "Pull firmly on each end to check it holds."
+    }
+   ],
+   "specs": [
+    [
+     "Fit",
+     "Finding sized to the cord"
+    ],
+    [
+     "Glue",
+     "Two-part epoxy for strength"
+    ]
+   ],
+   "pitfalls": [
+    "Crimps squashed flat instead of folded, which slip.",
+    "Glue on show.",
+    "Open jump rings that let the clasp fall off."
+   ],
+   "tips": [
+    "Leave a little slack in beaded strands so they drape.",
+    "Use gimp on pearls and silk for a professional finish."
+   ],
+   "safety": [
+    "Use glue in a ventilated area."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "pearl-knotting",
+    "clasps-findings",
+    "jump-rings"
+   ],
+   "prereqs": [
+    "jump-rings"
+   ],
+   "practice": [
+    "Finish a leather cord necklace with glued end caps and a lobster clasp.",
+    "Crimp a beaded bracelet with crimp covers."
+   ],
+   "checks": [
+    "Each end holds when pulled firmly.",
+    "No glue shows.",
+    "The clasp opens and closes freely."
+   ]
   }
  ]
 }

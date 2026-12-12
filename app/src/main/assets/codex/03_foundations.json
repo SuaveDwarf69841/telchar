@@ -30,7 +30,8 @@
     },
     {
      "t": "Catch the filings",
-     "d": "Fit a tray or leather skin under the pin to catch filings and dropped parts. Precious metal filings are saved, and dropped stones land somewhere you can find them."
+     "d": "Fit a tray or leather skin under the pin to catch filings and dropped parts. Precious metal filings are saved, and dropped stones land somewhere you can find them.",
+     "f": 0
     },
     {
      "t": "Light it well",
@@ -95,6 +96,147 @@
    ],
    "prereqs": [
     "workshop-safety"
+   ],
+   "figs": [
+    {
+     "cap": "Bench height: the bench pin sits at about chest or armpit height when seated, so you work close to your eyes with elbows supported.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        150,
+        70,
+        160,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "r": [
+        150,
+        80,
+        10,
+        90
+       ],
+       "f": "wood"
+      },
+      {
+       "r": [
+        300,
+        80,
+        10,
+        90
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M150,70 l-40,0 l0,8 l40,0 z",
+       "f": "wood",
+       "s": "wood"
+      },
+      {
+       "t": "bench pin",
+       "x": 110,
+       "y": 64,
+       "c": "wood",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        70,
+        40,
+        12
+       ],
+       "s": "silver"
+      },
+      {
+       "l": [
+        70,
+        52,
+        70,
+        110
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "l": [
+        70,
+        70,
+        105,
+        72
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "l": [
+        70,
+        110,
+        95,
+        140
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "l": [
+        70,
+        110,
+        45,
+        140
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        40,
+        140,
+        70,
+        6
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "stool",
+       "x": 75,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        20,
+        72,
+        300,
+        72
+       ],
+       "s": "mith",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "pin ≈ chest height",
+       "x": 230,
+       "y": 64,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "sweep tray / skin below",
+       "x": 230,
+       "y": 100,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -126,7 +268,8 @@
     },
     {
      "t": "Prepare the surface",
-     "d": "Colour the metal with a fine marker so scribed lines show up clearly as bright metal."
+     "d": "Colour the metal with a fine marker so scribed lines show up clearly as bright metal.",
+     "f": 0
     },
     {
      "t": "Scribe straight lines",
@@ -192,6 +335,164 @@
     "Your measurements agree with the stock sizes to within 0.05 mm.",
     "Scribed lines are thin, single and continuous.",
     "A square you mark measures the same on all four sides and is square to the edge."
+   ],
+   "figs": [
+    {
+     "cap": "Reading a dial or digital calliper: outside jaws for thickness and diameter, inside jaws for holes, the depth rod for depth.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        60,
+        260,
+        22
+       ],
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "r": [
+        40,
+        82,
+        14,
+        50
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        100,
+        82,
+        14,
+        40
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        40,
+        38,
+        8,
+        22
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        106,
+        38,
+        8,
+        22
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        54,
+        92,
+        46,
+        20
+       ],
+       "f": "metal",
+       "o": 0.6
+      },
+      {
+       "t": "work",
+       "x": 77,
+       "y": 106,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        125,
+        112,
+        125
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M112,125 l4,7 l-8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "outside jaws",
+       "x": 165,
+       "y": 129,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        45,
+        112,
+        45
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "p": "M112,45 l4,7 l-8,0 z",
+       "f": "mith",
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "inside jaws (holes)",
+       "x": 165,
+       "y": 49,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        200,
+        64,
+        70,
+        14
+       ],
+       "f": "void",
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "02.40 mm",
+       "x": 235,
+       "y": 75,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        290,
+        71,
+        310,
+        71
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "depth rod",
+       "x": 296,
+       "y": 100,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -214,11 +515,13 @@
    "steps": [
     {
      "t": "Mark and punch",
-     "d": "Mark the hole and give it a small, clear dent with a centre punch. Without a dent, the drill skates across the surface."
+     "d": "Mark the hole and give it a small, clear dent with a centre punch. Without a dent, the drill skates across the surface.",
+     "f": 0
     },
     {
      "t": "Support the work",
-     "d": "Put the metal on a block of wood, so the drill doesn't hit the bench when it breaks through. Hold small pieces with pliers or a clamp, never with your fingers."
+     "d": "Put the metal on a block of wood, so the drill doesn't hit the bench when it breaks through. Hold small pieces with pliers or a clamp, never with your fingers.",
+     "f": 0
     },
     {
      "t": "Lubricate",
@@ -285,6 +588,112 @@
     "Each hole sits on its mark, within about a quarter of a millimetre.",
     "Holes are round and straight, not oval or angled.",
     "No burrs remain on either side."
+   ],
+   "figs": [
+    {
+     "cap": "Centre-punch the mark, drill a small pilot hole, then open it to size. Lubricate and clear chips often.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        120,
+        280,
+        14
+       ],
+       "f": "metal",
+       "o": 0.7
+      },
+      {
+       "p": "M60,40 l0,60 l-5,0 l5,14 l5,-14 l-5,0",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "t": "1 centre punch",
+       "x": 60,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M54,120 l6,8 l6,-8",
+       "f": "void"
+      },
+      {
+       "l": [
+        160,
+        40,
+        160,
+        122
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "p": "M158,122 l2,8 l2,-8 z",
+       "f": "steel"
+      },
+      {
+       "t": "2 pilot ~0.8 mm",
+       "x": 160,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        158,
+        120,
+        4,
+        14
+       ],
+       "f": "void"
+      },
+      {
+       "l": [
+        260,
+        40,
+        260,
+        120
+       ],
+       "s": "steel",
+       "w": 6
+      },
+      {
+       "p": "M256,120 l4,10 l4,-10 z",
+       "f": "steel"
+      },
+      {
+       "t": "3 final size",
+       "x": 260,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        255,
+        120,
+        10,
+        14
+       ],
+       "f": "void"
+      },
+      {
+       "t": "keep the drill upright",
+       "x": 160,
+       "y": 160,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -369,6 +778,119 @@
     "Closed rings have no visible gap, even under a loupe.",
     "Each ring is round, not oval or twisted.",
     "Rings from one coil are all the same size."
+   ],
+   "figs": [
+    {
+     "cap": "Open and close jump rings by twisting the ends sideways past each other, never by pulling them apart.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        80,
+        90,
+        32
+       ],
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "r": [
+        74,
+        54,
+        12,
+        8
+       ],
+       "f": "void",
+       "s": "void"
+      },
+      {
+       "l": [
+        60,
+        40,
+        60,
+        54
+       ],
+       "s": "green",
+       "w": 2
+      },
+      {
+       "p": "M60,54 l-4,-7 l8,0 z",
+       "f": "green",
+       "s": "green",
+       "w": 1
+      },
+      {
+       "l": [
+        100,
+        70,
+        100,
+        56
+       ],
+       "s": "green",
+       "w": 2
+      },
+      {
+       "p": "M100,56 l4,7 l-8,0 z",
+       "f": "green",
+       "s": "green",
+       "w": 1
+      },
+      {
+       "t": "twist sideways ✓",
+       "x": 80,
+       "y": 150,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M228,60 A32,32 0 1 0 252,60",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "l": [
+        226,
+        64,
+        206,
+        64
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M206,64 l4,7 l-8,0 z",
+       "f": "red",
+       "s": "red",
+       "w": 1
+      },
+      {
+       "l": [
+        254,
+        64,
+        274,
+        64
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M274,64 l-7,-4 l0,8 z",
+       "f": "red",
+       "s": "red",
+       "w": 1
+      },
+      {
+       "t": "pull apart ✗",
+       "x": 240,
+       "y": 150,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    }
    ]
   },
   {

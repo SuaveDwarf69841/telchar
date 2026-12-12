@@ -183,6 +183,84 @@
     "The work has no skid marks or scratches where the tool slipped.",
     "Burs aren't discoloured from overheating.",
     "You can stop and start without the tool jumping."
+   ],
+   "figs": [
+    {
+     "cap": "The bur spins clockwise seen from behind the handpiece, so it pulls toward one side; brace your hands and let the bur do the cutting.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        80,
+        150,
+        22
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        190,
+        86,
+        40,
+        10
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        230,
+        91,
+        262,
+        91
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        266,
+        91,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M100,60 a16,16 0 1,1 0.1,0",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M116,60 l-4,-6 l8,0 z",
+       "f": "ember"
+      },
+      {
+       "t": "clockwise from behind",
+       "x": 100,
+       "y": 36,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "speed: start low",
+       "x": 115,
+       "y": 130,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "bur",
+       "x": 266,
+       "y": 112,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
