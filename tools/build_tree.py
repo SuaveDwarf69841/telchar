@@ -42,6 +42,9 @@ PROJECTS = [
     {"name": "Kundan pendant", "goal": ["kundan-setting", "pendant-bails"]},
     {"name": "Celtic knot pendant", "goal": ["celtic-knotwork", "pendant-bails"]},
     {"name": "Metal clay charm", "goal": ["metal-clay"]},
+    {"name": "Engraved inscription locket", "goal": ["locket-making", "script-engraving"]},
+    {"name": "Platinum solitaire ring", "goal": ["platinum-setting", "ring-head-assembly"]},
+    {"name": "Cast gold ring", "goal": ["gold-casting", "casting-cleanup"]},
     {"name": "Bench jeweller's repair kit", "goal": ["shank-repair", "retipping-claws", "chain-repair", "ring-sizing"]},
 ]
 RANKS = [
