@@ -29,6 +29,12 @@ PROJECTS = [
     {"name": "Locket", "goal": ["locket-making"]},
     {"name": "Granulated gold pendant", "goal": ["granulation", "high-karat-gold", "pendant-bails"]},
     {"name": "Raised silver cup", "goal": ["raising", "planishing"]},
+    {"name": "Cloisonné pendant", "goal": ["cloisonne", "enamel-stoning", "pendant-bails"]},
+    {"name": "Etched copper and silver cuff", "goal": ["electro-etching", "cuff-bracelet"]},
+    {"name": "Tufa-cast pendant", "goal": ["tufa-casting", "pendant-bails"]},
+    {"name": "Rose gold stacking rings", "goal": ["rose-gold", "stacking-rings"]},
+    {"name": "Filigree bead necklace", "goal": ["filigree-doming", "filigree-beads"]},
+    {"name": "Bench jeweller's repair kit", "goal": ["shank-repair", "retipping-claws", "chain-repair", "ring-sizing"]},
 ]
 RANKS = [
     {"name": "Novice", "rule": "start", "blurb": "Every master started here. Learn the core skills in the centre of the grid."},
