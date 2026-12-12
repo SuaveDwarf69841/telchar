@@ -80,6 +80,7 @@ object Render3D {
         var n = 0
         for (m in scene) {
             val t = m.t; val gem = m.kind == "gem" || m.kind == "marker"; val marker = m.kind == "marker"
+            val sn = if (gem) null else smoothNormals(t)
             val br = (m.color shr 16) and 255; val bgc = (m.color shr 8) and 255; val bb = m.color and 255
             var j = 0
             while (j < t.size) {
@@ -115,7 +116,13 @@ object Render3D {
                 val argb = (alpha shl 24) or (min(255, r.toInt()) shl 16) or (min(255, g.toInt()) shl 8) or min(255, b.toInt())
                 val o = n * 6
                 pos[o] = pa[0]; pos[o + 1] = pa[1]; pos[o + 2] = pb[0]; pos[o + 3] = pb[1]; pos[o + 4] = pc[0]; pos[o + 5] = pc[1]
-                col[n * 3] = argb; col[n * 3 + 1] = argb; col[n * 3 + 2] = argb
+                if (sn != null) {
+                    // Gouraud: shade each corner with its smooth normal, so curved metal reads as polished, not faceted
+                    for (q in 0..2) {
+                        val vi = j + q * 3
+                        col[n * 3 + q] = metalShade(sn[vi].toDouble(), sn[vi + 1].toDouble(), sn[vi + 2].toDouble(), ex - t[vi], ey - t[vi + 1], ez - t[vi + 2], br, bgc, bb)
+                    }
+                } else { col[n * 3] = argb; col[n * 3 + 1] = argb; col[n * 3 + 2] = argb }
                 depth[n] = (pa[2] + pb[2] + pc[2]) / 3; isGem[n] = gem
                 n++
                 j += 9
@@ -145,6 +152,53 @@ object Render3D {
         }
         return n
     }
+
+    private val L3 = norm(-0.2, 0.9, -0.3)
+
+    /** Polished metal at one point: Fresnel reflection of a studio (softboxes above, dark floor below) tinted by the metal. Mirrors the web GPU shader. */
+    private fun metalShade(nx0: Double, ny0: Double, nz0: Double, vx0: Double, vy0: Double, vz0: Double, br: Int, bg: Int, bb: Int): Int {
+        val vl = sqrt(vx0 * vx0 + vy0 * vy0 + vz0 * vz0).takeIf { it > 0 } ?: 1.0; val vx = vx0 / vl; val vy = vy0 / vl; val vz = vz0 / vl
+        var nx = nx0; var ny = ny0; var nz = nz0
+        var dn = nx * vx + ny * vy + nz * vz
+        if (dn < 0) { nx = -nx; ny = -ny; nz = -nz; dn = -dn }
+        val ry = 2 * dn * ny - vy
+        val d1 = max(0.0, nx * L1[0] + ny * L1[1] + nz * L1[2]); val d2 = max(0.0, nx * L2[0] + ny * L2[1] + nz * L2[2])
+        val t = ((ry + 0.25) / 0.6).coerceIn(0.0, 1.0); val sky = t * t * (3 - 2 * t)
+        val ring = ((kotlin.math.abs(ry - 0.12)) / 0.08).coerceIn(0.0, 1.0)
+        var env = (0.08 + (0.96 - 0.08) * sky) * (0.55 + 0.45 * ring)
+        env += 1.6 * max(0.0, reflectDot(nx, ny, nz, vx, vy, vz, L1)).pow(60) + 0.9 * max(0.0, reflectDot(nx, ny, nz, vx, vy, vz, L3)).pow(24) + 0.5 * max(0.0, reflectDot(nx, ny, nz, vx, vy, vz, L2)).pow(10)
+        val fr = (1 - dn).pow(5)
+        fun ch(c: Int): Int { val b = c / 255.0; val f = b + (1 - b) * fr; val v = b * (0.06 + 0.18 * d1 + 0.06 * d2) + f * env * 0.82; return (min(1.0, v).pow(0.92) * 255).toInt() }
+        return (0xFF shl 24) or (ch(br) shl 16) or (ch(bg) shl 8) or ch(bb)
+    }
+
+    private val normCache = java.util.WeakHashMap<DoubleArray, FloatArray>()
+
+    /** Per-corner normals: the average of neighbouring faces within 38° of this face, so edges stay crisp and curves go smooth. */
+    fun smoothNormals(t: DoubleArray, crease: Double = 38.0): FloatArray = synchronized(normCache) { normCache.getOrPut(t) {
+        val nt = t.size / 9; val fn = DoubleArray(nt * 3); val cosC = cos(crease * PI / 180)
+        val map = HashMap<Long, MutableList<Int>>()
+        fun key(i: Int): Long { val x = Math.round(t[i] * 1e4); val y = Math.round(t[i + 1] * 1e4); val z = Math.round(t[i + 2] * 1e4); return (x * 73856093L) xor (y * 19349663L) xor (z * 83492791L) }
+        for (f in 0 until nt) {
+            val i = f * 9; val ax = t[i]; val ay = t[i + 1]; val az = t[i + 2]
+            fn[f * 3] = (t[i + 4] - ay) * (t[i + 8] - az) - (t[i + 5] - az) * (t[i + 7] - ay)
+            fn[f * 3 + 1] = (t[i + 5] - az) * (t[i + 6] - ax) - (t[i + 3] - ax) * (t[i + 8] - az)
+            fn[f * 3 + 2] = (t[i + 3] - ax) * (t[i + 7] - ay) - (t[i + 4] - ay) * (t[i + 6] - ax)
+            for (q in 0..2) map.getOrPut(key(i + q * 3)) { mutableListOf() }.add(f)
+        }
+        val un = DoubleArray(nt * 3)
+        for (f in 0 until nt) { val l = sqrt(fn[f * 3] * fn[f * 3] + fn[f * 3 + 1] * fn[f * 3 + 1] + fn[f * 3 + 2] * fn[f * 3 + 2]).takeIf { it > 0 } ?: 1.0; for (k in 0..2) un[f * 3 + k] = fn[f * 3 + k] / l }
+        val out = FloatArray(t.size)
+        for (f in 0 until nt) for (q in 0..2) {
+            val i = f * 9 + q * 3; var sx = 0.0; var sy = 0.0; var sz = 0.0
+            for (g in map[key(i)]!!) {
+                if (un[g * 3] * un[f * 3] + un[g * 3 + 1] * un[f * 3 + 1] + un[g * 3 + 2] * un[f * 3 + 2] >= cosC) { sx += fn[g * 3]; sy += fn[g * 3 + 1]; sz += fn[g * 3 + 2] }
+            }
+            val l = sqrt(sx * sx + sy * sy + sz * sz).takeIf { it > 0 } ?: 1.0
+            out[i] = (sx / l).toFloat(); out[i + 1] = (sy / l).toFloat(); out[i + 2] = (sz / l).toFloat()
+        }
+        out
+    } }
 
     private fun reflectDot(nx: Double, ny: Double, nz: Double, vx: Double, vy: Double, vz: Double, l: DoubleArray): Double {
         val d = nx * l[0] + ny * l[1] + nz * l[2]

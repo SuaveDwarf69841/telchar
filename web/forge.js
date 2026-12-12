@@ -405,9 +405,12 @@ function draw3() {
   const cv = document.getElementById('cv3'); if (!cv || !scene3) return;
   const dpr = window.devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
   if (cv.width !== w * dpr) { cv.width = w * dpr; cv.height = h * dpr; }
-  const ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   const id = G3().ringId(S.us), fy = last3?.info?.floorY ?? -id / 2 - S.tBot - 0.5;
   R3().fit(cam3, scene3);
+  // GPU renderer when WebGL is available (smooth shading, true depth); the software renderer otherwise
+  if (cv.__gl === undefined) { let gl = null; if (!window.__noGL) try { gl = cv.getContext('webgl', { antialias: true, premultipliedAlpha: false }); } catch (e) {} cv.__gl = gl; if (gl) cv.style.background = 'radial-gradient(ellipse at 50% 42%, #16222c, #05080b 75%)'; }
+  if (cv.__gl) { try { R3().renderGL(cv.__gl, w, h, scene3, cam3, { wire: S.wire, floorY: fy }); return; } catch (e) { console.warn('WebGL render failed, using the software renderer', e); window.__noGL = true; setTimeout(() => rerender(true)); return; } }
+  const ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   R3().render(ctx, w, h, scene3, cam3, { wire: S.wire, floorY: fy });
 }
 function fitCam(R) {
