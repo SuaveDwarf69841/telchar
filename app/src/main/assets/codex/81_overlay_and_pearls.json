@@ -421,7 +421,8 @@
     },
     {
      "t": "Plan the layers",
-     "d": "Painted enamel is built up in thin layers, each fired. Plan the order: light, transparent colours first; darks and fine details last."
+     "d": "Painted enamel is built up in thin layers, each fired. Plan the order: light, transparent colours first; darks and fine details last.",
+     "f": 0
     },
     {
      "t": "Paint the first layer",
@@ -485,6 +486,119 @@
    "checks": [
     "Colours are bright and clear.",
     "No cracks or dull areas."
+   ],
+   "figs": [
+    {
+     "cap": "Painted enamel builds a picture in thin layers of fine enamel paint, firing after each, usually from the background forward and from light to dark.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        50,
+        56,
+        70
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "t": "ground",
+       "x": 58,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "fire 1",
+       "x": 58,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        100,
+        50,
+        56,
+        70
+       ],
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "t": "background",
+       "x": 128,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "fire 2",
+       "x": 128,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        170,
+        50,
+        56,
+        70
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "t": "midtones",
+       "x": 198,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "fire 3",
+       "x": 198,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        240,
+        50,
+        56,
+        70
+       ],
+       "f": "blue",
+       "o": 0.29999999999999993
+      },
+      {
+       "t": "details",
+       "x": 268,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "fire 4",
+       "x": 268,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
    ]
   },
   {

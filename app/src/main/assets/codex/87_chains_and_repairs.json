@@ -42,7 +42,8 @@
     },
     {
      "t": "Join the units",
-     "d": "Join the units with more open rings, soldering each one while keeping the rest of the chain away from the heat."
+     "d": "Join the units with more open rings, soldering each one while keeping the rest of the chain away from the heat.",
+     "f": 0
     },
     {
      "t": "Stretch and finish",
@@ -97,6 +98,102 @@
     "Every link is soldered with no gaps, and no link is soldered to its neighbour.",
     "Links are evenly sized and shaped.",
     "The chain hangs straight without kinks."
+   ],
+   "figs": [
+    {
+     "cap": "Cable chain: solder half the rings closed, then join units of three with an open ring, solder it, and join units together.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        40,
+        70,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        80,
+        70,
+        16
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        120,
+        70,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        160,
+        70,
+        16
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        200,
+        70,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        240,
+        70,
+        16
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        280,
+        70,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "soldered",
+       "x": 80,
+       "y": 110,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "joining ring",
+       "x": 160,
+       "y": 30,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "units of three, then join the units",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -825,7 +922,8 @@
     },
     {
      "t": "Fill",
-     "d": "Fill each recess with a toothpick or fine tool, working the resin into the corners first, then filling until slightly domed. The surface tension keeps it from spilling."
+     "d": "Fill each recess with a toothpick or fine tool, working the resin into the corners first, then filling until slightly domed. The surface tension keeps it from spilling.",
+     "f": 0
     },
     {
      "t": "Pop bubbles",
@@ -886,6 +984,51 @@
     "The surface is smooth and glossy with no bubbles or dust.",
     "The colour fills right to the edges of each recess.",
     "The resin is fully cured, with no tacky surface."
+   ],
+   "figs": [
+    {
+     "cap": "Cold enamel: coloured resin fills a recess and cures without a kiln. Fill level or slightly domed, cover from dust while it cures.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,80 L100,80 L100,110 L220,110 L220,80 L290,80 L290,140 L30,140 Z",
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "p": "M100,110 L220,110 L220,80 Q160,72 100,80 Z",
+       "f": "green",
+       "o": 0.7
+      },
+      {
+       "t": "resin, slightly domed",
+       "x": 160,
+       "y": 60,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        20,
+        160,
+        10
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "t": "cover while curing",
+       "x": 160,
+       "y": 16,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
    ]
   }
  ]

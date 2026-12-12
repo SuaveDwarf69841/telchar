@@ -366,7 +366,8 @@
    "steps": [
     {
      "t": "Know why it's historical",
-     "d": "Fire gilding was the main way to gild silver and bronze for over two thousand years, until electroplating replaced it in the 19th century. It uses mercury, which is highly toxic, so it isn't practised in normal workshops today. Learn it to recognise and understand antique pieces."
+     "d": "Fire gilding was the main way to gild silver and bronze for over two thousand years, until electroplating replaced it in the 19th century. It uses mercury, which is highly toxic, so it isn't practised in normal workshops today. Learn it to recognise and understand antique pieces.",
+     "f": 0
     },
     {
      "t": "How the amalgam was made",
@@ -431,6 +432,49 @@
    ],
    "checks": [
     "You can recognise fire-gilded pieces by their soft colour and wear pattern."
+   ],
+   "figs": [
+    {
+     "cap": "Fire gilding is historical only: the mercury vapour it gives off is highly toxic. Use electroplating or keum-boo instead today.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        40,
+        200,
+        100
+       ],
+       "s": "red",
+       "w": 3
+      },
+      {
+       "t": "☠ Hg vapour",
+       "x": 160,
+       "y": 80,
+       "c": "red",
+       "a": "m",
+       "z": 16
+      },
+      {
+       "t": "do not attempt",
+       "x": 160,
+       "y": 110,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "modern alternatives: plating, keum-boo",
+       "x": 160,
+       "y": 164,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

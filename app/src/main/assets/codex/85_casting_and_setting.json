@@ -853,7 +853,8 @@
     },
     {
      "t": "Choose wax or lacquer",
-     "d": "Wax (microcrystalline) is easy, invisible and renewable, but wears off with handling. Lacquer is harder and lasts longer but can chip and is harder to repair. Use wax for rings and pieces that rub, lacquer for display pieces and brooches."
+     "d": "Wax (microcrystalline) is easy, invisible and renewable, but wears off with handling. Lacquer is harder and lasts longer but can chip and is harder to repair. Use wax for rings and pieces that rub, lacquer for display pieces and brooches.",
+     "f": 0
     },
     {
      "t": "Warm the piece",
@@ -916,6 +917,79 @@
    "checks": [
     "The coating is even and invisible, with no runs, bubbles or dust.",
     "Coated metal doesn't tarnish in a fortnight, while uncoated metal does."
+   ],
+   "figs": [
+    {
+     "cap": "Wax gives a soft, renewable protection; lacquer gives a harder, longer-lasting film. Both seal patinas against air and handling.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        90,
+        120,
+        30
+       ],
+       "f": "rose",
+       "o": 0.7
+      },
+      {
+       "r": [
+        30,
+        84,
+        120,
+        6
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "t": "wax: soft, renewable",
+       "x": 90,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        90,
+        120,
+        30
+       ],
+       "f": "rose",
+       "o": 0.7
+      },
+      {
+       "r": [
+        170,
+        82,
+        120,
+        8
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "t": "lacquer: harder film",
+       "x": 230,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "patina",
+       "x": 160,
+       "y": 60,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

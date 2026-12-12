@@ -184,7 +184,8 @@
     },
     {
      "t": "Make scrolls",
-     "d": "Coil both ends towards each other for a C-scroll, or in opposite directions for an S-scroll. Keep the coils tight and the curves smooth."
+     "d": "Coil both ends towards each other for a C-scroll, or in opposite directions for an S-scroll. Keep the coils tight and the curves smooth.",
+     "f": 0
     },
     {
      "t": "Make teardrops and loops",
@@ -246,6 +247,67 @@
    "checks": [
     "The scrolls are evenly curved and the same size when laid side by side.",
     "The wire's twist is intact, with no kinks or flat spots."
+   ],
+   "figs": [
+    {
+     "cap": "Filigree shapes: tight coils, open scrolls, S-shapes and teardrops, all bent from flattened twisted wire with fine pliers and tweezers.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,90 a6,6 0 1 1 6,6 a10,10 0 1 1 -12,-12 a16,16 0 1 1 20,20",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "coil",
+       "x": 50,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M100,110 C100,60 150,60 150,90 C150,110 125,110 125,95",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "scroll",
+       "x": 125,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M180,60 C210,60 210,90 195,90 C180,90 180,120 210,120",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "S",
+       "x": 195,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M260,50 C290,90 280,120 260,120 C240,120 230,90 260,50 Z",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "teardrop",
+       "x": 260,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -274,7 +336,8 @@
     },
     {
      "t": "Prepare the mould",
-     "d": "Coat the ingot mould with oil or candle soot, and warm it with the torch so the metal doesn't chill and crack when it hits the mould."
+     "d": "Coat the ingot mould with oil or candle soot, and warm it with the torch so the metal doesn't chill and crack when it hits the mould.",
+     "f": 0
     },
     {
      "t": "Melt",
@@ -344,6 +407,84 @@
    "checks": [
     "The ingot is solid, with no holes on the surface.",
     "It rolls out without cracking."
+   ],
+   "figs": [
+    {
+     "cap": "Ingot moulds: an adjustable steel mould makes bars for wire or plates for sheet. Warm and lightly oil it before pouring.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        40,
+        240,
+        90
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        70,
+        60,
+        60,
+        50
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        170,
+        74,
+        90,
+        22
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        70,
+        80,
+        60,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        170,
+        84,
+        90,
+        12
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "plate (sheet)",
+       "x": 100,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "bar (wire)",
+       "x": 215,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "warm + oiled",
+       "x": 160,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

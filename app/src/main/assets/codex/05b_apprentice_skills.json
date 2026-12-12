@@ -1104,7 +1104,8 @@
    "steps": [
     {
      "t": "Clean your files",
-     "d": "Brush files along the line of the teeth with a file card when they clog. Rub chalk into the teeth of fine files to stop metal sticking. Keep files for precious metal separate from those used on steel or base metal."
+     "d": "Brush files along the line of the teeth with a file card when they clog. Rub chalk into the teeth of fine files to stop metal sticking. Keep files for precious metal separate from those used on steel or base metal.",
+     "f": 0
     },
     {
      "t": "Store tools so they don't touch",
@@ -1176,6 +1177,455 @@
    ],
    "prereqs": [
     "bench-setup"
+   ],
+   "figs": [
+    {
+     "cap": "Look after the tools that touch the work: clean files with a file card, polish hammer faces and stakes, smooth plier jaws, and keep steel dry.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        60,
+        120,
+        16
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        24,
+        60,
+        30,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        30,
+        60,
+        36,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        36,
+        60,
+        42,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        42,
+        60,
+        48,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        48,
+        60,
+        54,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        54,
+        60,
+        60,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        60,
+        60,
+        66,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        66,
+        60,
+        72,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        72,
+        60,
+        78,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        78,
+        60,
+        84,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        84,
+        60,
+        90,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        90,
+        60,
+        96,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        96,
+        60,
+        102,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        102,
+        60,
+        108,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        108,
+        60,
+        114,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        114,
+        60,
+        120,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        120,
+        60,
+        126,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        126,
+        60,
+        132,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        132,
+        60,
+        138,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "r": [
+        40,
+        90,
+        80,
+        30
+       ],
+       "f": "wood"
+      },
+      {
+       "l": [
+        44,
+        90,
+        44,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        48,
+        90,
+        48,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        52,
+        90,
+        52,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        56,
+        90,
+        56,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        60,
+        90,
+        60,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        64,
+        90,
+        64,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        68,
+        90,
+        68,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        72,
+        90,
+        72,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        76,
+        90,
+        76,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        80,
+        90,
+        80,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        84,
+        90,
+        84,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        88,
+        90,
+        88,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        92,
+        90,
+        92,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        96,
+        90,
+        96,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        100,
+        90,
+        100,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        104,
+        90,
+        104,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        108,
+        90,
+        108,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        112,
+        90,
+        112,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        116,
+        90,
+        116,
+        84
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "file card",
+       "x": 80,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        190,
+        60,
+        60,
+        30
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        250,
+        66,
+        8,
+        18
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "polished face",
+       "x": 220,
+       "y": 110,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "no rust: oil or wax",
+       "x": 220,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -1215,7 +1665,8 @@
     },
     {
      "t": "Snag test",
-     "d": "Run a cotton cloth or nylon stocking over claws, beads and edges. Anything that catches will catch on clothes and hair, so it needs smoothing."
+     "d": "Run a cotton cloth or nylon stocking over claws, beads and edges. Anything that catches will catch on clothes and hair, so it needs smoothing.",
+     "f": 0
     },
     {
      "t": "Check moving parts",
@@ -1273,6 +1724,215 @@
    "prereqs": [
     "filing-finishing",
     "silver-soldering"
+   ],
+   "figs": [
+    {
+     "cap": "A final check before any piece leaves the bench: size, surface, joints, stones, snagging, moving parts and marks.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        20,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 32,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "size",
+       "x": 64,
+       "y": 32,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        41,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 53,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "surface",
+       "x": 64,
+       "y": 53,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        62,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 74,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "joints",
+       "x": 64,
+       "y": 74,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        83,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 95,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "stones",
+       "x": 64,
+       "y": 95,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        104,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 116,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "snag test",
+       "x": 64,
+       "y": 116,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        125,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 137,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "moving parts",
+       "x": 64,
+       "y": 137,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        146,
+        14,
+        14
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "✓",
+       "x": 47,
+       "y": 158,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "marks + finish",
+       "x": 64,
+       "y": 158,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "t": "drag it over tights or a cloth",
+       "x": 230,
+       "y": 108,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        170,
+        104,
+        140,
+        104
+       ],
+       "s": "muted",
+       "w": 0.6
+      }
+     ]
+    }
    ]
   },
   {
@@ -1304,7 +1964,8 @@
     },
     {
      "t": "Photograph it",
-     "d": "Take photos from several angles, including close-ups of damage. They protect both you and the customer."
+     "d": "Take photos from several angles, including close-ups of damage. They protect both you and the customer.",
+     "f": 0
     },
     {
      "t": "Agree the work",
@@ -1368,6 +2029,133 @@
    "prereqs": [
     "gem-durability",
     "quality-control"
+   ],
+   "figs": [
+    {
+     "cap": "A repair envelope: who, what, condition notes, agreed work and price, and a photo reference, so nothing is in doubt at collection.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        20,
+        200,
+        140
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "t": "Customer",
+       "x": 76,
+       "y": 44,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        46,
+        244,
+        46
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "Item",
+       "x": 76,
+       "y": 64,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        66,
+        244,
+        66
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "Condition",
+       "x": 76,
+       "y": 84,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        86,
+        244,
+        86
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "Work agreed",
+       "x": 76,
+       "y": 104,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        106,
+        244,
+        106
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "Price / date",
+       "x": 76,
+       "y": 124,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        126,
+        244,
+        126
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "Photo ref",
+       "x": 76,
+       "y": 144,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        146,
+        244,
+        146
+       ],
+       "s": "line",
+       "w": 1
+      }
+     ]
+    }
    ]
   },
   {

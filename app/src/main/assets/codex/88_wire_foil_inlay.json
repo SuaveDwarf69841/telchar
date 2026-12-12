@@ -31,7 +31,8 @@
     },
     {
      "t": "Roll the tool",
-     "d": "Press the grooved edge onto the wire at a right angle and roll it back and forth with firm, steady pressure, so the wire rolls under it. The grooves press a row of beads into the wire."
+     "d": "Press the grooved edge onto the wire at a right angle and roll it back and forth with firm, steady pressure, so the wire rolls under it. The grooves press a row of beads into the wire.",
+     "f": 0
     },
     {
      "t": "Move along",
@@ -90,6 +91,146 @@
     "Beads are the same size and evenly spaced along the length.",
     "The wire hasn't twisted or flattened.",
     "Soldered beaded wire keeps its texture, with no solder flooded between beads."
+   ],
+   "figs": [
+    {
+     "cap": "Beaded wire: a beading file or wheel with a cupped edge is rolled along the wire to form a row of tiny beads.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        40,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        52,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        64,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        76,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        88,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        100,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        112,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        124,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        136,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        148,
+        110,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        160,
+        110,
+        290,
+        110
+       ],
+       "s": "silver",
+       "w": 11
+      },
+      {
+       "r": [
+        150,
+        60,
+        24,
+        40
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        186,
+        80,
+        230,
+        80
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M230,80 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "roll along",
+       "x": 210,
+       "y": 70,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "beads",
+       "x": 90,
+       "y": 140,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -922,7 +1063,8 @@
    "steps": [
     {
      "t": "Know the metal",
-     "d": "Palladium is a white platinum-group metal, lighter than platinum (about 12 g/cm³ for 950 palladium against about 21 for platinum) and naturally white, so it needs no rhodium plating. It melts at about 1555 °C."
+     "d": "Palladium is a white platinum-group metal, lighter than platinum (about 12 g/cm³ for 950 palladium against about 21 for platinum) and naturally white, so it needs no rhodium plating. It melts at about 1555 °C.",
+     "f": 0
     },
     {
      "t": "Keep it separate",
@@ -992,6 +1134,127 @@
    ],
    "checks": [
     "The band is solid and the joint invisible."
+   ],
+   "figs": [
+    {
+     "cap": "Palladium is a white platinum-group metal, much lighter than platinum. It needs oxygen-fuel heat and absorbs gas if melted in air.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        130,
+        30,
+        57.2,
+        18
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "sterling",
+       "x": 124,
+       "y": 43,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "10.4 g/cm³",
+       "x": 193.2,
+       "y": 43,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        60,
+        66.0,
+        18
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "palladium 950",
+       "x": 124,
+       "y": 73,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "12.0 g/cm³",
+       "x": 202.0,
+       "y": 73,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        90,
+        85.25,
+        18
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "t": "18 ct yellow",
+       "x": 124,
+       "y": 103,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "15.5 g/cm³",
+       "x": 221.25,
+       "y": 103,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        120,
+        113.85,
+        18
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "t": "platinum 950",
+       "x": 124,
+       "y": 133,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "20.7 g/cm³",
+       "x": 249.85,
+       "y": 133,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "density",
+       "x": 160,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

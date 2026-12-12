@@ -206,7 +206,8 @@
    "steps": [
     {
      "t": "Find the balance",
-     "d": "Hang the pendant from a pin at different points near the top to find where it hangs straight and facing forward. Place the bail there; for symmetrical pieces it's usually the centre line, just behind the top."
+     "d": "Hang the pendant from a pin at different points near the top to find where it hangs straight and facing forward. Place the bail there; for symmetrical pieces it's usually the centre line, just behind the top.",
+     "f": 0
     },
     {
      "t": "Size for the chain",
@@ -276,6 +277,56 @@
     "The pendant hangs straight, facing forward.",
     "The chain moves freely through the bail without catching.",
     "The joint is strong enough to hold the pendant's weight when you pull on it firmly."
+   ],
+   "figs": [
+    {
+     "cap": "Put the bail at the balance point, so the pendant hangs straight. Hang it from a pin to find where it balances before soldering.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,60 C160,40 230,60 240,120 C200,160 120,160 90,120 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        150,
+        40,
+        8
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        150,
+        20,
+        150,
+        170
+       ],
+       "s": "mith",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "balance point",
+       "x": 220,
+       "y": 30,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "hangs straight",
+       "x": 160,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ],

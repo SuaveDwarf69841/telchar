@@ -210,7 +210,8 @@
     },
     {
      "t": "Pick it up",
-     "d": "While the ball is still hot, touch the pick's tip to it. It sticks to the tip. If it won't stick, warm the pick tip briefly in the flame."
+     "d": "While the ball is still hot, touch the pick's tip to it. It sticks to the tip. If it won't stick, warm the pick tip briefly in the flame.",
+     "f": 0
     },
     {
      "t": "Heat the work",
@@ -270,6 +271,72 @@
     "Solder flows to exactly where you placed it.",
     "Small balls of solder are not left around the joint.",
     "Each joint is complete."
+   ],
+   "figs": [
+    {
+     "cap": "Pick soldering: melt a pallion into a ball on the block, pick it up on a fluxed solder pick, and touch it to the joint once the work is hot.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        130,
+        140,
+        20
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "c": [
+        60,
+        124,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "1 ball the solder",
+       "x": 70,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M300,30 L210,110",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "c": [
+        210,
+        112,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        170,
+        120,
+        120,
+        14
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "2 touch to the hot joint",
+       "x": 230,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -509,7 +576,8 @@
     },
     {
      "t": "Make the sandwich",
-     "d": "Lay the texture on the metal and sandwich both between two sheets of card or thin brass. This protects the rollers and spreads the pressure."
+     "d": "Lay the texture on the metal and sandwich both between two sheets of card or thin brass. This protects the rollers and spreads the pressure.",
+     "f": 0
     },
     {
      "t": "Set the gap",
@@ -572,6 +640,102 @@
    "checks": [
     "The texture is crisp and even across the whole piece.",
     "The metal is not curled or unevenly stretched."
+   ],
+   "figs": [
+    {
+     "cap": "Roll printing: a sandwich of annealed metal and texture (paper, lace, leaves) between card or brass sheets, rolled once through the mill.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        50,
+        30
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        160,
+        130,
+        30
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        40,
+        78,
+        200,
+        6
+       ],
+       "f": "wood",
+       "o": 0.7
+      },
+      {
+       "r": [
+        40,
+        84,
+        200,
+        6
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "r": [
+        40,
+        90,
+        200,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        40,
+        96,
+        200,
+        6
+       ],
+       "f": "wood",
+       "o": 0.7
+      },
+      {
+       "t": "card",
+       "x": 248,
+       "y": 76,
+       "c": "wood",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "texture",
+       "x": 248,
+       "y": 88,
+       "c": "green",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "metal",
+       "x": 248,
+       "y": 100,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "roll once",
+       "x": 60,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
