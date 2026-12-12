@@ -91,7 +91,8 @@ for d in ORDER:
         pos[i] = place(i, rad * math.cos(ang), rad * math.sin(ang))
     mid = math.radians(a0 + span / 2)
     far = max(math.hypot(*to_xy(*pos[i])) for i in mine) + 1.6
-    modules.append({"discipline": d, "x": round(far * math.cos(mid), 2), "y": round(far * math.sin(mid), 2)})
+    modules.append({"discipline": d, "x": round(far * math.cos(mid), 2), "y": round(far * math.sin(mid), 2),
+                    "a0": round(a0, 2), "span": round(span, 2), "reach": round(far - 0.6, 2)})
 
 # The masterwork of each discipline: its hardest skill, unless chosen by hand.
 # Fire-gilding is left out because it is taught for recognition only (mercury).

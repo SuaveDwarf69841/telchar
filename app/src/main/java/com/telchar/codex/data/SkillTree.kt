@@ -11,7 +11,7 @@ data class TreeNode(val id: String, val q: Int, val r: Int, val req: List<String
 }
 
 data class Rank(val name: String, val rule: String, val blurb: String)
-data class TreeModule(val discipline: String, val x: Float, val y: Float)
+data class TreeModule(val discipline: String, val x: Float, val y: Float, val a0: Float = 0f, val span: Float = 0f, val reach: Float = 0f)
 
 /** The skill tree: core skills at the centre, each discipline's wedge around them, masterworks at the edge. */
 data class SkillTree(

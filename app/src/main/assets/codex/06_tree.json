@@ -60,42 +60,66 @@
    {
     "discipline": "silver",
     "x": 10.6,
-    "y": -11.25
+    "y": -11.25,
+    "a0": -90.0,
+    "span": 86.58,
+    "reach": 14.86
    },
    {
     "discipline": "finishing",
     "x": 13.1,
-    "y": 5.2
+    "y": 5.2,
+    "a0": -3.42,
+    "span": 50.13,
+    "reach": 13.49
    },
    {
     "discipline": "casting",
     "x": 6.47,
-    "y": 12.52
+    "y": 12.52,
+    "a0": 46.71,
+    "span": 31.9,
+    "reach": 13.49
    },
    {
     "discipline": "setting",
     "x": -5.79,
-    "y": 16.49
+    "y": 16.49,
+    "a0": 78.61,
+    "span": 61.52,
+    "reach": 16.87
    },
    {
     "discipline": "gold",
     "x": -14.38,
-    "y": 5.38
+    "y": 5.38,
+    "a0": 140.13,
+    "span": 38.73,
+    "reach": 14.75
    },
    {
     "discipline": "filigree",
     "x": -15.47,
-    "y": -3.12
+    "y": -3.12,
+    "a0": 178.86,
+    "span": 25.06,
+    "reach": 15.18
    },
    {
     "discipline": "enamel",
     "x": -11.8,
-    "y": -9.47
+    "y": -9.47,
+    "a0": 203.92,
+    "span": 29.62,
+    "reach": 14.53
    },
    {
     "discipline": "surface",
     "x": -4.41,
-    "y": -13.38
+    "y": -13.38,
+    "a0": 233.54,
+    "span": 36.46,
+    "reach": 13.49
    }
   ],
   "nodes": [
