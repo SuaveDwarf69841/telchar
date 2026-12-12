@@ -690,28 +690,38 @@
    ],
    "steps": [
     {
-     "t": "Use casting-grade alloy",
-     "d": "Use grain made for casting, which includes deoxidisers, and keep reused scrap to no more than about half of the melt."
+     "t": "How gold differs",
+     "d": "Gold is denser than silver and holds heat differently. It needs higher flask and metal temperatures for each alloy, and porosity is more costly because the metal is valuable.",
+     "f": 0
     },
     {
-     "t": "Weigh the metal",
-     "d": "Work out the metal from the wax weight: multiply the wax weight by the density ratio for that alloy (for example about 15–16 for 18 ct yellow gold) and add for the button."
+     "t": "Use clean metal",
+     "d": "Use casting grain of the alloy you want, with at least half new metal if you reuse buttons and sprues. Old metal loses deoxidisers and casts poorly."
     },
     {
-     "t": "Set the flask temperature",
-     "d": "Use the flask temperature the alloy maker recommends, usually lower for heavy pieces and higher for fine, thin ones."
+     "t": "Sprue for density",
+     "d": "Gold needs strong feeding. Use sprues at least as thick as the thickest part, attached there, and a generous button."
     },
     {
-     "t": "Melt cleanly",
-     "d": "Melt in its own crucible with a reducing flame or under inert gas, flux lightly and don't overheat."
+     "t": "Flask temperature",
+     "d": "Typical flask temperatures are about 550 to 700 °C for gold, lower for heavy pieces and higher for fine work. Follow your alloy supplier's chart."
     },
     {
-     "t": "Cast and quench",
-     "d": "Cast at the right moment, wait as the maker advises, then quench. Some gold alloys must be quenched quickly to stay soft."
+     "t": "Metal temperature",
+     "d": "Cast about 50 to 100 °C above the alloy's liquidus. Too hot causes gas porosity and rough surfaces."
     },
     {
-     "t": "Check and recover",
-     "d": "Inspect for porosity, then keep sprues and buttons, sorted by alloy, for reuse or refining."
+     "t": "Melt and cast",
+     "d": "Melt under a reducing flame with a little flux and cast by vacuum or centrifugal force.",
+     "f": 0
+    },
+    {
+     "t": "Quench",
+     "d": "Quench after the button loses its red glow. Red golds should be quenched promptly to stay soft."
+    },
+    {
+     "t": "Recover the metal",
+     "d": "Weigh the casting, sprues and button. Keep every scrap for re-melting or refining."
     }
    ],
    "specs": [
@@ -761,6 +771,63 @@
     "The casting is complete with no porosity.",
     "Your metal estimate was close.",
     "Sprues and buttons are labelled."
+   ],
+   "figs": [
+    {
+     "cap": "Gold castings need strong sprues to the thickest part and a generous button, with flask and metal temperatures set for the alloy.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        110,
+        120,
+        100,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "button",
+       "x": 160,
+       "y": 145,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        150,
+        60,
+        20,
+        60
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M120,30 C120,10 200,10 200,30 C200,60 120,60 120,30 Z",
+       "f": "gold",
+       "o": 0.8,
+       "s": "gold"
+      },
+      {
+       "t": "sprue ≥ thickest part",
+       "x": 250,
+       "y": 90,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "flask ~550–700°C",
+       "x": 60,
+       "y": 60,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

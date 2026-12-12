@@ -315,28 +315,38 @@
    ],
    "steps": [
     {
-     "t": "Cut the strip",
-     "d": "Cut a strip three times the finished tube's outside diameter plus a little, with one end tapered to a point for gripping."
+     "t": "Why make tube",
+     "d": "Hand-made tube is used for hinges, bezels, settings and beads. You can make any size you need from sheet."
     },
     {
-     "t": "Form a U",
-     "d": "Anneal, then form the strip into a U in a swage block, and close it round a steel rod with pliers."
+     "t": "Work out the width",
+     "d": "Cut a strip whose width is π × (outside diameter − thickness). For example, 4 mm outside diameter from 0.5 mm sheet needs a strip about 11 mm wide.",
+     "f": 0
     },
     {
-     "t": "Start the draw",
-     "d": "Feed the tapered point through a draw plate hole a little smaller than the tube, grip it with draw tongs and pull through, waxed."
+     "t": "Point one end",
+     "d": "Cut the strip long and taper one end to a point, so it can be fed through the draw plate."
     },
     {
-     "t": "Close the seam",
-     "d": "Draw through successively smaller holes until the edges meet tightly along the seam, annealing every three or four holes."
+     "t": "Start the curve",
+     "d": "Anneal, then lay the strip in a grooved swage block or on a groove in wood and tap a rod into it with a mallet to curl it into a U-shape along its length."
+    },
+    {
+     "t": "Draw it",
+     "d": "Lubricate and pull the strip through a draw plate, starting at a hole just larger than the U, with the edges up. Draw through smaller holes until the edges meet.",
+     "f": 0
+    },
+    {
+     "t": "Use a mandrel",
+     "d": "For an exact inside diameter, draw it over a steel wire mandrel, then pull the mandrel out."
     },
     {
      "t": "Solder the seam",
-     "d": "Solder the seam with hard solder along its full length, keeping the joint flat to the flame."
+     "d": "Solder the seam with hard solder along its length, and draw once more to even it out."
     },
     {
-     "t": "Draw to size",
-     "d": "Draw through more holes, over a greased steel mandrel to control the inside diameter if needed, until it reaches size."
+     "t": "Cut to length",
+     "d": "Cut pieces with a tube-cutting jig so the ends are square."
     }
    ],
    "specs": [
@@ -391,6 +401,124 @@
    "checks": [
     "The tube is round with an even wall.",
     "The seam is invisible and holds when the tube is drawn."
+   ],
+   "figs": [
+    {
+     "cap": "Tube from sheet: strip width = π × (OD − t). Curl it in a swage block, then draw it through smaller holes until the edges meet.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        40,
+        120,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M140,40 L160,50 L140,60 Z",
+       "f": "silver"
+      },
+      {
+       "t": "width = π × (OD − t)",
+       "x": 80,
+       "y": 30,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M30,120 Q50,150 70,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "U",
+       "x": 50,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        84,
+        130,
+        110,
+        130
+       ],
+       "s": "muted",
+       "w": 2
+      },
+      {
+       "p": "M110,130 l-7,-4 l0,8 z",
+       "f": "muted",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "r": [
+        150,
+        90,
+        20,
+        80
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        160,
+        100,
+        7
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        160,
+        118,
+        6
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        160,
+        136,
+        5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        160,
+        154,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "l": [
+        170,
+        130,
+        300,
+        130
+       ],
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "t": "draw",
+       "x": 240,
+       "y": 116,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -121,28 +121,38 @@
    ],
    "steps": [
     {
-     "t": "Prepare the crucible",
-     "d": "Use a separate crucible for each metal. Glaze a new crucible with a thin layer of melted borax."
+     "t": "Choose the crucible",
+     "d": "Use a ceramic or fused-silica crucible sized for the metal, ideally kept for one metal only. Glaze a new one by melting borax in it and swirling it round.",
+     "f": 0
     },
     {
-     "t": "Prepare the metal",
-     "d": "Use clean metal only: pickle and dry scrap, and remove solder joints and any steel. Weigh enough for the tree, plus the button."
+     "t": "Clean the metal",
+     "d": "Melt only clean scrap or grain of a known alloy. Remove solder, stones, steel and enamel; contaminated metal makes porous, brittle castings."
     },
     {
-     "t": "Heat with a reducing flame",
-     "d": "Heat with a large, slightly reducing flame (a soft, bushy flame with a little excess gas) to keep oxygen away from the metal."
+     "t": "Heat the crucible",
+     "d": "Warm the empty crucible first. Then add the metal and a pinch of borax or casting flux."
     },
     {
-     "t": "Flux and stir",
-     "d": "As it melts, add a pinch of flux and stir gently with the rod to gather any dirt into the flux."
+     "t": "Use a reducing flame",
+     "d": "Use a large, bushy flame with a slight excess of fuel (reducing), covering the metal so air can't reach it. An oxidising flame makes dross."
     },
     {
-     "t": "Read the melt",
-     "d": "The melt is ready when it's fully liquid, spinning and mirror-bright. Don't overheat; extra heat adds gas and porosity."
+     "t": "Melt fully",
+     "d": "Heat until all the metal is liquid, forms a ball and spins, with a bright, mirror-like surface. Stir gently with a carbon rod if needed.",
+     "f": 0
+    },
+    {
+     "t": "Skim",
+     "d": "Skim off any dross or flux crust with a carbon rod or steel tool before pouring."
     },
     {
      "t": "Pour without stopping",
-     "d": "Keep the flame on the metal as you pour in one smooth movement into the flask or mould."
+     "d": "Keep the flame on the metal while you pick up the crucible and pour in one smooth movement into a warmed, oiled ingot mould or flask."
+    },
+    {
+     "t": "Clean the crucible",
+     "d": "Tap out any remaining flux. Label the crucible with the metal it's used for."
     }
    ],
    "specs": [
@@ -169,8 +179,8 @@
     "Preheat the ingot mould and oil it lightly before pouring ingots."
    ],
    "safety": [
-    "Molten metal explodes on contact with water; keep everything dry.",
-    "Wear a face shield, leather apron and closed shoes."
+    "Wear eye protection, leather gloves, natural-fibre clothes and closed leather shoes.",
+    "Pour over a dry tray of sand; water and molten metal explode."
    ],
    "eras": [
     "bronze-age",
@@ -193,6 +203,52 @@
     "The melt is bright and spinning before you pour.",
     "Ingots are smooth with no pits or cracks.",
     "The crucible stays clean between melts."
+   ],
+   "figs": [
+    {
+     "cap": "Melting in a crucible: a bushy reducing flame covers the metal; melt until it spins with a mirror-bright surface, then pour in one movement.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,80 L220,80 L200,140 L120,140 Z",
+       "f": "steel",
+       "o": 0.6,
+       "s": "line"
+      },
+      {
+       "p": "M130,110 Q160,100 190,110 Q160,124 130,110 Z",
+       "f": "silver"
+      },
+      {
+       "t": "mirror-bright, spinning",
+       "x": 160,
+       "y": 160,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M40,40 C80,50 110,70 140,96",
+       "s": "blue",
+       "w": 16,
+       "o": 0.35
+      },
+      {
+       "p": "M40,40 C80,50 110,70 140,96",
+       "s": "ember",
+       "w": 5
+      },
+      {
+       "t": "bushy reducing flame",
+       "x": 70,
+       "y": 28,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

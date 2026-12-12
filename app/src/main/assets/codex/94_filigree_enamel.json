@@ -20,24 +20,38 @@
    ],
    "steps": [
     {
-     "t": "Draw the wire down",
-     "d": "Draw fine silver wire through the draw plate to about 0.3–0.4 mm, annealing every few holes. Fine silver is used because it stays soft and doesn't firescale."
+     "t": "What it is",
+     "d": "Filigree wire is fine wire, usually two strands twisted together and flattened, so it shows a beaded or ropelike edge. Fine silver or high-karat gold is used because it's soft and fuses well.",
+     "f": 0
     },
     {
-     "t": "Double and twist",
-     "d": "Fold a length in half, clamp the two ends in a vice and put the loop on a hook in a hand drill. Twist slowly and evenly until the twist is tight, about 6–10 twists per centimetre."
+     "t": "Draw the wire",
+     "d": "Draw round wire down to about 0.25 to 0.4 mm, annealing as you go."
     },
     {
-     "t": "Anneal the twist",
-     "d": "Anneal the twisted wire gently; it is thin and melts easily, so use a soft, bushy flame and keep it moving."
+     "t": "Double it",
+     "d": "Fold a length in half, hook the loop over a hook in a drill or a fixed hook, and hold the two ends in a vice."
     },
     {
-     "t": "Roll it flat",
-     "d": "Pass the twisted wire through flat rolls in one or two passes until it is a flat ribbon with a beaded edge, about half its original thickness."
+     "t": "Twist",
+     "d": "Twist the wire with a hand drill or a cup hook in a drill until it's tightly and evenly twisted, about 4 to 6 twists per centimetre. Don't over-twist; it snaps."
     },
     {
-     "t": "Check and store",
-     "d": "Look along the ribbon for even width and twist. Anneal again and coil it loosely, labelled by size."
+     "t": "Anneal",
+     "d": "Anneal the twisted wire gently; fine wire melts easily."
+    },
+    {
+     "t": "Flatten",
+     "d": "Pass the twisted wire through a rolling mill, or hammer it lightly on a polished steel block, until it's flat with a crisp beaded pattern.",
+     "f": 0
+    },
+    {
+     "t": "Anneal again",
+     "d": "Anneal it so it's soft for bending into scrolls."
+    },
+    {
+     "t": "Store",
+     "d": "Wind it on a card and label it with size and metal."
     }
    ],
    "specs": [
@@ -88,6 +102,280 @@
    "checks": [
     "The ribbon is the same width along its length.",
     "The beaded edge is even, with no flat or loose spots."
+   ],
+   "figs": [
+    {
+     "cap": "Filigree wire: two fine wires twisted tightly, annealed, then rolled flat so the twist shows as a beaded edge.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M44,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M58,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M72,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M86,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M100,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M114,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M128,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M142,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M156,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M170,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M184,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M198,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M212,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M226,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M240,60 q7,-12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M30,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M44,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M58,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M72,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M86,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M100,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M114,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M128,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M142,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M156,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M170,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M184,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M198,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M212,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M226,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M240,60 q7,12 14,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "twisted pair",
+       "x": 150,
+       "y": 90,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        30,
+        120,
+        224,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M30,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M44,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M58,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M72,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M86,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M100,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M114,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M128,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M142,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M156,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M170,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M184,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M198,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M212,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M226,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M240,120 l7,10",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "rolled flat",
+       "x": 150,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

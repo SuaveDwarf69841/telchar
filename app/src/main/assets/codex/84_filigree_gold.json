@@ -366,28 +366,37 @@
    ],
    "steps": [
     {
+     "t": "Know the metal",
+     "d": "22 ct (91.6%) and 24 ct (99.9%) gold are very soft, a rich deep yellow, and don't tarnish. They're traditional in South Asian, Middle Eastern and ancient jewellery, and fuse beautifully.",
+     "f": 0
+    },
+    {
+     "t": "Design for softness",
+     "d": "High-karat gold bends and wears easily. Use heavier gauges, avoid thin claws, and choose bezels over prongs."
+    },
+    {
+     "t": "Work-harden",
+     "d": "Hammer, twist or burnish to harden it where strength is needed. Don't anneal more than you have to."
+    },
+    {
+     "t": "Fuse rather than solder",
+     "d": "24 ct gold fuses to itself readily, as in granulation. 22 ct can be soldered with 22 ct solder or fused carefully."
+    },
+    {
+     "t": "Watch the heat",
+     "d": "High-karat gold melts at around 1000 to 1064 °C with little warning. Use a soft flame and watch for the surface to go shiny."
+    },
+    {
      "t": "Keep it clean",
-     "d": "Use clean files, sandpaper and tools kept only for gold, and collect every filing. High-karat gold is soft and valuable."
+     "d": "It picks up contamination from steel tools and other metals at high heat. Use clean blocks and tweezers."
     },
     {
-     "t": "Form gently",
-     "d": "Use brass, wooden or rawhide mallets and polished stakes and punches. High-karat gold takes every mark, so a scratched tool scratches the work."
+     "t": "Polish gently",
+     "d": "It scratches easily. Polish with fine compounds and soft mops, and burnish for shine."
     },
     {
-     "t": "Join by fusing or matching solder",
-     "d": "Fine gold (24k) can be fused to itself without solder. For 22k, use 22k solder so the join doesn't change colour. Heat gently; high-karat gold melts lower than you might expect."
-    },
-    {
-     "t": "Avoid over-polishing",
-     "d": "Soft gold polishes quickly and wears away. Burnish instead of heavy buffing where you can."
-    },
-    {
-     "t": "Harden where needed",
-     "d": "Work-harden thin parts like bezels, ear wires and pins by hammering, twisting, burnishing or tumbling so they keep their shape."
-    },
-    {
-     "t": "Finish",
-     "d": "Give a soft burnished or satin finish, which suits the rich colour and wears well."
+     "t": "Tell customers",
+     "d": "Explain that high-karat gold is soft and will show wear, and that this is part of its character."
     }
    ],
    "specs": [
@@ -438,6 +447,153 @@
     "The colour is rich and even.",
     "The joint is invisible.",
     "Soft high-karat parts have been work-hardened where they need to hold shape."
+   ],
+   "figs": [
+    {
+     "cap": "Gold content by karat: higher karat means more gold, a deeper colour, and a softer metal.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        80,
+        30,
+        75.0,
+        18
+       ],
+       "f": "gold",
+       "o": 0.6205882352941177
+      },
+      {
+       "t": "9 ct",
+       "x": 72,
+       "y": 43,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "37.5%",
+       "x": 161.0,
+       "y": 43,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        56,
+        117.0,
+        18
+       ],
+       "f": "gold",
+       "o": 0.7441176470588236
+      },
+      {
+       "t": "14 ct",
+       "x": 72,
+       "y": 69,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "58.5%",
+       "x": 203.0,
+       "y": 69,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        82,
+        150,
+        18
+       ],
+       "f": "gold",
+       "o": 0.8411764705882353
+      },
+      {
+       "t": "18 ct",
+       "x": 72,
+       "y": 95,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "75%",
+       "x": 236,
+       "y": 95,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        108,
+        183.2,
+        18
+       ],
+       "f": "gold",
+       "o": 0.9388235294117647
+      },
+      {
+       "t": "22 ct",
+       "x": 72,
+       "y": 121,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "91.6%",
+       "x": 269.2,
+       "y": 121,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        80,
+        134,
+        199.8,
+        18
+       ],
+       "f": "gold",
+       "o": 0.9876470588235294
+      },
+      {
+       "t": "24 ct",
+       "x": 72,
+       "y": 147,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "99.9%",
+       "x": 285.8,
+       "y": 147,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "softer →",
+       "x": 290,
+       "y": 170,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

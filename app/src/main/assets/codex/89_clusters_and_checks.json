@@ -628,28 +628,37 @@
    ],
    "steps": [
     {
-     "t": "Incomplete fill",
-     "d": "Rounded, unfilled edges mean the metal or flask was too cold, the sprue too thin, or not enough force or metal."
+     "t": "Look before you file",
+     "d": "Inspect every casting under good light and magnification before cleaning up. The defect tells you what to change next time.",
+     "f": 0
     },
     {
      "t": "Shrinkage porosity",
-     "d": "Ragged holes near the sprue or in thick parts mean the sprue was too thin or on the wrong part, so the piece fed itself as it cooled."
+     "d": "Spongy, jagged holes at the thickest part or near the sprue. The metal shrank as it cooled and wasn't fed. Fix: thicker or shorter sprues to heavy parts, or a bigger button."
     },
     {
      "t": "Gas porosity",
-     "d": "Small round holes spread through the metal mean overheated metal, dirty scrap or too little flux."
+     "d": "Round, smooth bubbles spread through the casting. Gas was absorbed by overheated or dirty metal. Fix: clean metal, reducing flame, don't overheat."
     },
     {
-     "t": "Fins and flashing",
-     "d": "Thin fins of metal show the investment cracked, usually from heating the flask too fast or handling it too soon."
+     "t": "Misruns",
+     "d": "Incomplete edges or missing detail. The metal froze before filling. Fix: hotter flask or metal, wider sprues, more force."
     },
     {
-     "t": "Bubbles (nodules)",
-     "d": "Little balls of metal on the surface are air bubbles that clung to the wax in the investment; debubble and paint the wax with investment or a wetting agent."
+     "t": "Fins and flash",
+     "d": "Thin metal sheets sticking out where the investment cracked. Fix: slower burnout, correct water ratio, don't move the flask after investing."
+    },
+    {
+     "t": "Nodules",
+     "d": "Small metal balls on the surface, from air bubbles in the investment. Fix: vacuum the investment and debubbliser on the wax."
     },
     {
      "t": "Rough surface",
-     "d": "A rough skin means the flask was too hot, the burnout was incomplete, or the investment was mixed wrongly."
+     "d": "A gritty surface from investment breakdown, a too-hot flask, or too-hot metal. Fix: correct burnout and casting temperatures."
+    },
+    {
+     "t": "Keep notes",
+     "d": "Record temperatures, sprues and results for each cast, so you can tell what fixed the problem."
     }
    ],
    "specs": [
@@ -695,6 +704,190 @@
    "checks": [
     "You can tell gas porosity (round bubbles) from shrinkage porosity (jagged holes).",
     "You can name the likely cause of each defect you find and what to change next time."
+   ],
+   "figs": [
+    {
+     "cap": "Common casting defects: shrinkage holes at thick parts, round gas bubbles, missing edges (misrun), fins, and nodules from air bubbles.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        14,
+        60,
+        50,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "shrinkage",
+       "x": 39,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        76,
+        60,
+        50,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "gas",
+       "x": 101,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        138,
+        60,
+        50,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "misrun",
+       "x": 163,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        200,
+        60,
+        50,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "fin",
+       "x": 225,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        262,
+        60,
+        50,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "nodules",
+       "x": 287,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M30,100 l6,-8 l4,6 l6,-4 l-2,8 z",
+       "f": "void"
+      },
+      {
+       "c": [
+        88,
+        72,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        100,
+        72,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        112,
+        72,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        88,
+        86,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        100,
+        86,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        112,
+        86,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "p": "M138,60 L188,60 L188,80 Q170,74 160,92 Q150,74 138,84 Z",
+       "f": "void"
+      },
+      {
+       "p": "M250,70 L260,74 L250,96 Z",
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "c": [
+        274,
+        60,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        287,
+        60,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        300,
+        60,
+        3
+       ],
+       "f": "silver"
+      }
+     ]
+    }
    ]
   }
  ]

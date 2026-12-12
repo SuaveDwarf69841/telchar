@@ -340,28 +340,38 @@
    ],
    "steps": [
     {
-     "t": "Clean the copper",
-     "d": "Sand or scrub the copper bright, then degrease it with soapy water. Hold it by the edges; fingerprints show as marks in the colour."
+     "t": "What it is",
+     "d": "Heating clean copper with a torch makes a thin oxide layer that shows colours by light interference: gold, rose, purple, blue and green, in that order as the layer thickens.",
+     "f": 0
     },
     {
-     "t": "Set up",
-     "d": "Rest the piece on a mesh or trivet so you can heat it from underneath, in dim light so you can see the colours clearly."
+     "t": "Clean the copper",
+     "d": "Sand or brush the copper clean and degrease it. Fingerprints show as dull spots."
     },
     {
      "t": "Heat gently",
-     "d": "Play a soft, bushy flame under or over the copper, keeping it moving. The colours rise in order: gold, rose, purple, blue, then silvery green."
+     "d": "Use a soft, bushy flame and move it slowly over the copper. Watch the colours move across the surface."
     },
     {
-     "t": "Stop at your colour",
-     "d": "Pull the flame away just before the colour you want; it keeps changing for a few seconds as the heat spreads."
+     "t": "Control the colour",
+     "d": "Colours appear in order: pale gold, orange, red, purple, blue, then green-grey. Pull the flame away when you see the colour you want.",
+     "f": 0
     },
     {
-     "t": "Cool",
-     "d": "Let it air cool. Quenching fixes the colour sooner but can shift it, so test on scrap first."
+     "t": "Stop quickly",
+     "d": "Colours continue changing as the metal stays hot. Remove heat just before the colour you want, or quench in water to freeze it."
     },
     {
-     "t": "Seal",
-     "d": "Once it's fully cool, seal with microcrystalline wax or clear lacquer, as the colours fade and tarnish if left bare."
+     "t": "Patterns",
+     "d": "Move the flame in patterns, or heat from behind, for flowing colour gradients."
+    },
+    {
+     "t": "Seal it",
+     "d": "The colours wear and change in air. Seal them with a clear lacquer or microcrystalline wax."
+    },
+    {
+     "t": "Expect variation",
+     "d": "No two pieces come out the same; that is part of the charm."
     }
    ],
    "specs": [
@@ -410,6 +420,141 @@
     "Colours are clean and bright with no black firescale.",
     "There are no fingerprint marks in the colour.",
     "The sealed colour stays the same after a week."
+   ],
+   "figs": [
+    {
+     "cap": "Heat colours on copper appear in order as the oxide thickens. Remove the flame just before the colour you want.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        50,
+        44,
+        70
+       ],
+       "f": "#D8A848"
+      },
+      {
+       "t": "gold",
+       "x": 42,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        68,
+        50,
+        44,
+        70
+       ],
+       "f": "#D07838"
+      },
+      {
+       "t": "orange",
+       "x": 90,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        116,
+        50,
+        44,
+        70
+       ],
+       "f": "#B04838"
+      },
+      {
+       "t": "red",
+       "x": 138,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        164,
+        50,
+        44,
+        70
+       ],
+       "f": "#7A3F8A"
+      },
+      {
+       "t": "purple",
+       "x": 186,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        212,
+        50,
+        44,
+        70
+       ],
+       "f": "#3F5FB0"
+      },
+      {
+       "t": "blue",
+       "x": 234,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        260,
+        50,
+        44,
+        70
+       ],
+       "f": "#6A8A7A"
+      },
+      {
+       "t": "green-grey",
+       "x": 282,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        30,
+        160,
+        290,
+        160
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M290,160 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "more heat",
+       "x": 160,
+       "y": 174,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

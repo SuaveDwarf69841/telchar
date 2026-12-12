@@ -440,27 +440,37 @@
    "steps": [
     {
      "t": "Look for marks",
-     "d": "Look for hallmarks or stamps with a loupe. Remember stamps can be false, so test anyway."
+     "d": "Check for stamps such as 375, 585, 750 (9, 14, 18 ct), 916 (22 ct), or 925 for silver, and maker's marks. Marks can be fake or misleading, so test anyway.",
+     "f": 0
     },
     {
-     "t": "File a small notch",
-     "d": "File a tiny notch in a hidden spot to see if the colour goes all the way through or if it's plated."
+     "t": "Use a magnet",
+     "d": "Gold, silver and platinum aren't magnetic. A strong pull means a steel or nickel core, though a non-magnetic result doesn't prove the metal is precious."
     },
     {
-     "t": "Rub on the stone",
-     "d": "Rub the piece firmly on the touchstone to leave a streak, and rub reference needles beside it."
+     "t": "Touchstone test",
+     "d": "Rub the item on a black touchstone to leave a streak. Rub known test needles beside it."
     },
     {
-     "t": "Apply acids",
-     "d": "Put a drop of the acid for the expected karat on the streaks. If the streak stays, it's at least that karat; if it dissolves, it's lower. Compare with the needle streaks."
+     "t": "Apply acid",
+     "d": "Put a drop of testing acid for the karat you suspect across the streaks. If the item's streak dissolves while the needle's stays, it's lower than that karat; if it stays, it's at least that karat.",
+     "f": 0
     },
     {
-     "t": "Test silver and platinum",
-     "d": "Use silver acid for silver (it turns red on sterling) and platinum acid for platinum."
+     "t": "Test silver",
+     "d": "Silver testing solution turns red on sterling and fine silver; other colours indicate other metals."
     },
     {
-     "t": "Record the result",
-     "d": "Write the result on the job ticket or scrap bag, and clean the stone with fine abrasive or oil."
+     "t": "Check for plating",
+     "d": "File a small notch in a hidden place and test the exposed metal. Plated or filled items test as gold on the surface but fail underneath."
+    },
+    {
+     "t": "Electronic testers",
+     "d": "Electronic gold testers measure conductivity and are quick, but can be fooled by thick plating."
+    },
+    {
+     "t": "Send it out",
+     "d": "For valuable or doubtful items, use an XRF analyser or an assay office, which give exact compositions."
     }
    ],
    "specs": [
@@ -483,7 +493,8 @@
     "An electronic tester is quick, but confirm surprising results with acid."
    ],
    "safety": [
-    "Testing acids are strong; wear gloves and glasses and keep baking soda solution nearby."
+    "Testing acids are strong and corrosive: gloves, eye protection and good ventilation.",
+    "Store acids upright and away from children."
    ],
    "eras": [
     "modern"
@@ -504,6 +515,129 @@
     "Your results match the known needles.",
     "Plated pieces are correctly identified.",
     "Results are recorded."
+   ],
+   "figs": [
+    {
+     "cap": "Touchstone testing: streak the item beside known test needles, then apply acid. Streaks below the acid's karat dissolve.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        30,
+        260,
+        120
+       ],
+       "f": "void",
+       "s": "line"
+      },
+      {
+       "r": [
+        60,
+        50,
+        10,
+        70
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "r": [
+        110,
+        50,
+        10,
+        70
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "r": [
+        160,
+        50,
+        10,
+        70
+       ],
+       "f": "gold",
+       "o": 0.25
+      },
+      {
+       "r": [
+        210,
+        50,
+        10,
+        70
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "r": [
+        260,
+        50,
+        10,
+        70
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "t": "9",
+       "x": 65,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "14",
+       "x": 115,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "item",
+       "x": 165,
+       "y": 140,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "18",
+       "x": 215,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "22",
+       "x": 265,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M40,86 L290,86",
+       "s": "blue",
+       "w": 8,
+       "o": 0.35
+      },
+      {
+       "t": "14 ct acid across: item fades → below 14 ct",
+       "x": 160,
+       "y": 22,
+       "c": "blue",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
    ]
   },
   {

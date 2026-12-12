@@ -112,28 +112,38 @@
    ],
    "steps": [
     {
-     "t": "Make two panels",
-     "d": "Make two matching round filigree panels, each with a frame of heavier wire packed tightly with scrolls."
+     "t": "How they're made",
+     "d": "A hollow filigree bead is made as two domed filigree halves soldered together at the equator, often with a small tube or ring at each pole for stringing.",
+     "f": 0
     },
     {
-     "t": "Solder flat",
-     "d": "Flux each panel, dust it with powdered solder and solder it while it's flat, heating from underneath so the solder is drawn into every contact point."
+     "t": "Make two flat panels",
+     "d": "Make two identical round filigree panels: a heavy outer ring frame filled with tightly packed twisted wire scrolls. Solder each flat with powder solder."
     },
     {
-     "t": "Anneal and dome",
-     "d": "Anneal the panels and dome them gently in a wooden or horn dapping block. Steel punches and blocks crush fine filigree."
+     "t": "Anneal",
+     "d": "Anneal both panels evenly with a soft flame and quench."
     },
     {
-     "t": "Level the rims",
-     "d": "Rub the rims flat on sandpaper on glass so the two halves meet all round."
+     "t": "Dome them",
+     "d": "Dome each panel in a wooden or brass dapping block with a wooden or horn punch, gradually, annealing between steps, until each is a half-sphere."
+    },
+    {
+     "t": "True the edges",
+     "d": "Rub the edge of each dome on sandpaper on a flat surface so the two halves meet all round with no gaps."
+    },
+    {
+     "t": "Add the poles",
+     "d": "Drill a hole at the top of each dome and solder in a short tube or a ring of heavier wire, which strengthens the hole for stringing."
     },
     {
      "t": "Join the halves",
-     "d": "Solder the halves together with easy solder, adding a ring of twisted wire round the seam to hide and strengthen it if you like."
+     "d": "Bind the halves together with fine binding wire, flux the seam and solder with a lower-melting solder, heating evenly round the bead. A twisted wire round the equator can hide the seam.",
+     "f": 0
     },
     {
-     "t": "Add stringing holes",
-     "d": "Solder a short tube or a small ring at each pole for stringing, with easy solder and a small flame."
+     "t": "Finish",
+     "d": "Pickle, brush with a brass brush and soapy water, and tumble gently."
     }
    ],
    "specs": [
@@ -182,6 +192,117 @@
    "checks": [
     "The two halves match and close evenly.",
     "All joints are soldered."
+   ],
+   "figs": [
+    {
+     "cap": "A filigree bead: two flat filigree panels are domed, trued, given tubes at the poles, then soldered together at the equator.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        70,
+        70,
+        40
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M50,70 c0,-10 10,-10 10,0 c0,10 -10,10 -10,0",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "p": "M64,70 c0,-10 10,-10 10,0 c0,10 -10,10 -10,0",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "p": "M78,70 c0,-10 10,-10 10,0 c0,10 -10,10 -10,0",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "t": "flat panels",
+       "x": 70,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        120,
+        70,
+        160,
+        70
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M160,70 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "p": "M190,100 C190,40 290,40 290,100",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M190,100 C190,160 290,160 290,100",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        184,
+        100,
+        296,
+        100
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "r": [
+        236,
+        38,
+        8,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        236,
+        152,
+        8,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "seam + twisted wire",
+       "x": 240,
+       "y": 176,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "tube",
+       "x": 256,
+       "y": 40,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -296,28 +417,38 @@
    ],
    "steps": [
     {
-     "t": "Fire a base",
-     "d": "Prepare and counter-enamel the piece, then fire a base layer of clear flux or transparent enamel on the front."
+     "t": "What they are",
+     "d": "Paillons are small cut pieces of thin gold or silver foil fused into enamel. They shine through translucent enamel like tiny mirrors, adding sparkle and depth.",
+     "f": 0
     },
     {
-     "t": "Cut the foil",
-     "d": "Cut or punch gold or silver foil shapes between sheets of tracing paper. The paper stops the foil crumpling or sticking to the scissors."
+     "t": "Choose the foil",
+     "d": "Use very thin fine silver or 24 ct gold foil, sold for enamelling. Fine metal won't oxidise when fired."
     },
     {
-     "t": "Pierce larger pieces",
-     "d": "Prick tiny holes all over larger foil pieces with a needle. Air trapped under the foil would make bubbles when fired."
+     "t": "Cut the shapes",
+     "d": "Sandwich the foil between tracing paper and cut it with sharp scissors or a punch. Cut small, simple shapes; tiny dots and stars work well."
     },
     {
-     "t": "Place the foil",
-     "d": "Put a touch of holding agent on the base with a fine brush, pick up the foil with a damp brush and lay it in place. Press it flat with a dry brush."
+     "t": "Pierce the foil",
+     "d": "Prick the foil with a fine pin all over, so trapped air and gas can escape when firing, or it will lift and bubble."
     },
     {
-     "t": "Fire",
-     "d": "Dry, then fire until the foil sinks into the base and the base is glossy again."
+     "t": "Place on the base enamel",
+     "d": "Fire a base coat of enamel first. Wet the surface with a little binder and lay the paillons in place with a damp brush.",
+     "f": 0
     },
     {
-     "t": "Cover",
-     "d": "Sift or wet-pack a thin layer of transparent enamel over the foil and fire. The foil sparkles through the transparent colour."
+     "t": "Fire them in",
+     "d": "Dry and fire until the paillons sink into the enamel surface and lie flat."
+    },
+    {
+     "t": "Cover with translucent",
+     "d": "Pack translucent enamel over the paillons and fire. The foil shines through the coloured enamel."
+    },
+    {
+     "t": "Finish",
+     "d": "Stone and glaze as usual, taking care not to grind through to the foil."
     }
    ],
    "specs": [
@@ -365,6 +496,89 @@
    "checks": [
     "Foil lies flat with no bubbles.",
     "The transparent enamel above it is clear."
+   ],
+   "figs": [
+    {
+     "cap": "Paillons: pierced foil shapes are fired onto a base coat, then covered with translucent enamel that they shine through.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        110,
+        260,
+        20
+       ],
+       "f": "rose",
+       "o": 0.7
+      },
+      {
+       "r": [
+        30,
+        90,
+        260,
+        20
+       ],
+       "f": "blue",
+       "o": 0.4
+      },
+      {
+       "r": [
+        30,
+        70,
+        260,
+        20
+       ],
+       "f": "blue",
+       "o": 0.6
+      },
+      {
+       "p": "M60,92 l6,-8 l6,8 l-6,6 z",
+       "f": "gold"
+      },
+      {
+       "p": "M110,92 l6,-8 l6,8 l-6,6 z",
+       "f": "gold"
+      },
+      {
+       "p": "M160,92 l6,-8 l6,8 l-6,6 z",
+       "f": "gold"
+      },
+      {
+       "p": "M210,92 l6,-8 l6,8 l-6,6 z",
+       "f": "gold"
+      },
+      {
+       "p": "M260,92 l6,-8 l6,8 l-6,6 z",
+       "f": "gold"
+      },
+      {
+       "t": "gold foil shapes",
+       "x": 160,
+       "y": 170,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "translucent enamel over",
+       "x": 160,
+       "y": 60,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "base coat on metal",
+       "x": 160,
+       "y": 150,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
