@@ -205,28 +205,38 @@
    ],
    "steps": [
     {
-     "t": "Make flat panels",
-     "d": "Make each part as a flat, fully soldered filigree panel with a strong frame. The frame is what holds the shape when it's domed."
+     "t": "The challenge",
+     "d": "Filigree is fragile and open, so it tears or springs apart when shaped like solid sheet. It's usually soldered flat first, then gently domed or curved."
+    },
+    {
+     "t": "Solder it well first",
+     "d": "Make sure every joint is soldered. Check for loose wires against a light; they'll pop out when the piece bends.",
+     "f": 0
     },
     {
      "t": "Anneal",
-     "d": "Anneal the panels gently and evenly so they bend without cracking joints."
+     "d": "Anneal the soldered filigree evenly with a soft flame, and quench. Work only when it's fully soft."
     },
     {
-     "t": "Dome slowly",
-     "d": "Press the panel into the dapping block with a wooden punch, working through larger depressions to smaller in small steps. Wood won't crush the wire."
+     "t": "Use soft tools",
+     "d": "Dome in a wooden dapping block or over a wooden or horn punch, with a rawhide or nylon mallet. Steel tools mark and flatten the wires."
     },
     {
-     "t": "Check and re-solder joints",
-     "d": "Doming can open joints. Check every one and re-solder with a small amount of easy filigree solder."
+     "t": "Shape slowly",
+     "d": "Start in a shallow depression and move to deeper ones a little at a time, annealing between steps.",
+     "f": 0
     },
     {
-     "t": "Join the halves",
-     "d": "For beads, file the edges of two domed halves flat, bind them together with binding wire and solder them along the seam."
+     "t": "Support with a frame",
+     "d": "For deep domes, solder a heavier wire ring round the edge first; the ring holds the shape and stops the edge distorting."
     },
     {
-     "t": "Finish",
-     "d": "Pickle, brass-brush and burnish the high points."
+     "t": "Fix tears",
+     "d": "If a joint opens, clean, flux and resolder it with a lower-melting solder."
+    },
+    {
+     "t": "Finish gently",
+     "d": "Pickle and brush with a soft brass brush and soapy water. Avoid polishing mops."
     }
    ],
    "specs": [
@@ -277,6 +287,59 @@
     "The dome is even with no flat spots.",
     "No joints have opened.",
     "Two halves meet with a neat, even seam."
+   ],
+   "figs": [
+    {
+     "cap": "Shaping filigree: solder it flat, anneal, then dome gradually in a wooden block with soft punches, from shallow to deeper.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        110,
+        260,
+        50
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M60,110 a20,10 0 0 0 40,0",
+       "f": "void"
+      },
+      {
+       "p": "M140,110 a25,18 0 0 0 50,0",
+       "f": "void"
+      },
+      {
+       "p": "M220,110 a30,26 0 0 0 60,0",
+       "f": "void"
+      },
+      {
+       "p": "M60,110 Q80,96 100,110",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "p": "M140,110 Q165,86 190,110",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "p": "M220,110 Q250,70 280,110",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "shallow → deeper, annealing between",
+       "x": 160,
+       "y": 60,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

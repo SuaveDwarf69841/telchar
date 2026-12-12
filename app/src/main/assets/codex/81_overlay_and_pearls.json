@@ -232,27 +232,37 @@
    "steps": [
     {
      "t": "Measure",
-     "d": "For a closed bangle, measure round the hand with the thumb tucked in to the little finger. For a cuff, measure round the wrist and subtract the opening, typically about 2.5 cm."
+     "d": "For a closed bangle, measure round the widest part of the hand with fingers together and thumb tucked in. For a cuff, measure the wrist and subtract a gap of about 25 to 30 mm for the opening.",
+     "f": 0
     },
     {
-     "t": "Cut the blank",
-     "d": "Cut the length using the inner measurement plus the metal's thickness (blank length ≈ π × (inner diameter + thickness))."
+     "t": "Work out the length",
+     "d": "For a round bangle, length = π × (inside diameter + metal thickness). Typical inside diameters are 60 to 70 mm."
     },
     {
-     "t": "Anneal and form",
-     "d": "Anneal, then bend the blank round the mandrel with the mallet."
+     "t": "Choose the stock",
+     "d": "Use round, half-round or square wire of 3 to 5 mm, or sheet of 1.2 to 1.5 mm for cuffs. Thin metal bends out of shape when worn."
     },
     {
-     "t": "Close or finish ends",
-     "d": "For a bangle, file the ends to meet perfectly and solder with hard solder. For a cuff, file and round the ends smooth."
+     "t": "Texture first",
+     "d": "Texture, stamp or roll-print a cuff while it's flat. Then file the ends round and smooth."
     },
     {
-     "t": "True up",
-     "d": "Put it back on the mandrel and mallet it round and work-harden it."
+     "t": "Form a closed bangle",
+     "d": "Bend the stock into a loop, close the ends tightly and solder with hard solder. Round it on a bangle mandrel with a rawhide mallet."
+    },
+    {
+     "t": "Form a cuff",
+     "d": "Bend the cuff round a bangle mandrel or by hand over a wooden form, then shape it into an oval, which fits the wrist better than a circle.",
+     "f": 0
+    },
+    {
+     "t": "Work-harden",
+     "d": "Planish or tumble the bangle to harden it so it keeps its shape. Thin cuffs especially need this."
     },
     {
      "t": "Finish",
-     "d": "File, sand and polish or texture."
+     "d": "Round and polish all edges carefully, especially the cuff ends, which press against the wrist."
     }
    ],
    "specs": [
@@ -304,6 +314,80 @@
     "The bangle slides over your hand with a little effort and doesn't fall off.",
     "It is round or evenly oval when viewed from above.",
     "The seam is invisible and the edges are smooth all round."
+   ],
+   "figs": [
+    {
+     "cap": "A closed bangle must pass over the hand; a cuff is oval with a gap for the wrist to slide through.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        80,
+        90,
+        50
+       ],
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "l": [
+        30,
+        90,
+        130,
+        90
+       ],
+       "s": "mith",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "inside Ø 60–70 mm",
+       "x": 80,
+       "y": 160,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "closed bangle",
+       "x": 80,
+       "y": 26,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M226,50 A50,40 0 1 1 226,130",
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "t": "gap",
+       "x": 218,
+       "y": 86,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "25–30 mm",
+       "x": 218,
+       "y": 100,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "oval cuff",
+       "x": 240,
+       "y": 26,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

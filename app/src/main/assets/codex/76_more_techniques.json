@@ -202,24 +202,37 @@
    ],
    "steps": [
     {
-     "t": "Know your alloy",
-     "d": "Nickel white golds are bright and hard but can cause skin reactions. Palladium white golds are softer, greyer and easier to work."
+     "t": "Know the two types",
+     "d": "White gold is gold alloyed with whitening metals. Nickel white golds are hard, springy and whiter; palladium white golds are softer, more malleable and kinder to skin, but cost more. Many people react to nickel, and it's restricted in some countries.",
+     "f": 0
     },
     {
-     "t": "Anneal carefully",
-     "d": "Anneal nickel white gold to a dull red and quench straight away; letting it cool slowly leaves it hard and prone to cracking."
+     "t": "Expect rhodium plating",
+     "d": "Most white golds are slightly yellow-grey. They're usually rhodium plated for a bright white finish, which wears and needs re-plating every year or two on rings."
     },
     {
-     "t": "Work in small steps",
-     "d": "Roll and bend in small reductions and anneal often. Nickel white gold cracks if pushed too far between anneals."
+     "t": "Anneal correctly",
+     "d": "Nickel white gold is hard and can crack. Anneal it to a dull red, hold briefly and quench once the glow fades; don't work it while it's hard. Palladium white golds anneal like yellow gold."
     },
     {
-     "t": "Solder with white solder",
-     "d": "Use white gold solder of the same karat so joins don't show yellow, and flux well against firescale."
+     "t": "Use white solder",
+     "d": "Use white gold solder of the same carat. Nickel white solders flow higher and less easily, so heat the whole piece well and flux generously."
     },
     {
-     "t": "Finish and plate",
-     "d": "Polish fully, then rhodium plate for a bright white finish. Tell the customer the plating will wear and need renewing."
+     "t": "Watch for cracks",
+     "d": "Nickel white gold can crack in pickle or when soldered under stress. Anneal before soldering anything heavily worked, and inspect joints with a loupe."
+    },
+    {
+     "t": "Polish separately",
+     "d": "Use separate mops for white gold so yellow gold or silver compound doesn't stain it."
+    },
+    {
+     "t": "Plate last",
+     "d": "After polishing and cleaning thoroughly, the piece goes to rhodium plating. Any residue or fingerprint shows through the plating."
+    },
+    {
+     "t": "Tell the customer",
+     "d": "Explain that white gold is plated, will look warmer as it wears, and can be re-plated."
     }
    ],
    "specs": [
@@ -266,6 +279,93 @@
    "checks": [
     "The band has no cracks.",
     "Rhodium plating is even."
+   ],
+   "figs": [
+    {
+     "cap": "White gold types: nickel alloys are hard and whiter but some people react to them; palladium alloys are softer and skin-friendly. Both are often rhodium plated.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        40,
+        120,
+        100
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        170,
+        40,
+        120,
+        100
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "r": [
+        30,
+        40,
+        120,
+        8
+       ],
+       "f": "ink"
+      },
+      {
+       "r": [
+        170,
+        40,
+        120,
+        8
+       ],
+       "f": "ink"
+      },
+      {
+       "t": "nickel white",
+       "x": 90,
+       "y": 80,
+       "c": "void",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "hard, springy",
+       "x": 90,
+       "y": 100,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "palladium white",
+       "x": 230,
+       "y": 80,
+       "c": "void",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "soft, skin-friendly",
+       "x": 230,
+       "y": 100,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "rhodium plating",
+       "x": 160,
+       "y": 30,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

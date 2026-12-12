@@ -211,28 +211,38 @@
    ],
    "steps": [
     {
-     "t": "Plan the proportions",
-     "d": "Draw the spoon at full size and decide how much bar goes to the bowl and how much to the handle."
+     "t": "Plan the spoon",
+     "d": "Draw the spoon at full size from the side and top. Choose the stock: a bar of silver or copper about 6 to 8 mm square works for a small spoon."
     },
     {
-     "t": "Spread the bowl end",
-     "d": "Anneal, then spread one end with the cross-peen, working across and then along, until it's a flat oval."
+     "t": "Forge the bowl blank",
+     "d": "Flatten one end of the bar with a forging hammer into a paddle that will become the bowl. Anneal whenever the metal gets springy.",
+     "f": 0
     },
     {
      "t": "Draw out the handle",
-     "d": "Forge the rest of the bar to taper and lengthen it into the handle, annealing often. Keep the cross-section even."
+     "d": "Hammer the rest of the bar to draw it out longer and thinner, tapering toward the bowl. Use the hammer's cross-peen to move metal lengthwise."
     },
     {
      "t": "Shape the outline",
-     "d": "Saw and file the bowl and handle outlines to the drawing."
+     "d": "Saw or file the bowl paddle to the bowl's outline, and refine the handle's shape."
     },
     {
-     "t": "Dome the bowl",
-     "d": "Anneal and dome the bowl in a wooden block with a round-faced punch or hammer, from the edges in."
+     "t": "Sink the bowl",
+     "d": "Anneal, then sink the bowl into a hollow in a wooden stump or a lead block with a doming hammer, working from the edges inward."
     },
     {
-     "t": "Bend and finish",
-     "d": "Give the handle a gentle curve, planish the bowl and finish."
+     "t": "Bend the neck",
+     "d": "Bend the handle slightly where it meets the bowl so the spoon rests level on the table and the bowl tilts naturally.",
+     "f": 0
+    },
+    {
+     "t": "Planish",
+     "d": "Planish the bowl and handle on smooth stakes with a polished hammer to remove forging marks and harden the metal."
+    },
+    {
+     "t": "Finish",
+     "d": "File and sand the edges, then polish. Leave some planishing marks if you like the hand-forged look."
     }
    ],
    "specs": [
@@ -279,6 +289,70 @@
     "The bowl is smooth and evenly domed.",
     "The handle tapers evenly with no cracks.",
     "The spoon matches the drawing."
+   ],
+   "figs": [
+    {
+     "cap": "Forging a spoon: flatten one end into a paddle, draw out the handle, saw the outline, sink the bowl and bend the neck.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        30,
+        120,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "1 bar",
+       "x": 160,
+       "y": 38,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M20,70 l40,-10 l0,20 z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        60,
+        66,
+        80,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "2 paddle + draw out",
+       "x": 160,
+       "y": 72,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M20,120 C20,100 70,100 70,120 C70,140 20,140 20,120 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M70,120 Q100,112 150,104",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "3 bowl, bent neck",
+       "x": 160,
+       "y": 124,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

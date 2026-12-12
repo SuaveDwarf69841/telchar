@@ -114,28 +114,38 @@
    ],
    "steps": [
     {
-     "t": "Make the wall",
-     "d": "Bend the strip to the outline, file the ends to meet perfectly and solder the joint with hard solder."
+     "t": "Plan it",
+     "d": "Draw the form with exact dimensions: a box or hollow form is a wall, a base, and usually a lid or top. Decide how each joint will be made and in what order.",
+     "f": 0
     },
     {
-     "t": "Level the wall",
-     "d": "Rub both edges of the wall flat on sandpaper on a flat plate so it sits without gaps."
+     "t": "Cut the wall",
+     "d": "Cut a strip for the wall, its length the perimeter of the shape. Its edges must be straight and square; check with a square."
     },
     {
-     "t": "Solder the back",
-     "d": "Place the wall on an oversize back sheet and solder all round with medium solder, heating from underneath."
+     "t": "Form the wall",
+     "d": "Bend it to shape, close the ends tightly and solder with hard solder. For square boxes, score and fold corners, or solder four separate walls."
     },
     {
-     "t": "Drill an air hole",
-     "d": "Drill a small hole somewhere hidden. A sealed hollow form traps air that expands and bursts the joints when heated."
+     "t": "True the edges",
+     "d": "Sand both edges of the wall flat on sandpaper on a flat surface so it sits flat with no gaps."
     },
     {
-     "t": "Solder the front",
-     "d": "Level the open edge again and solder the front on with easy solder."
+     "t": "Solder the base",
+     "d": "Put the wall on a slightly oversize base sheet, flux and place pallions inside along the joint. Heat the base until solder flows along the whole seam.",
+     "f": 0
     },
     {
-     "t": "Trim and finish",
-     "d": "Saw off the overhanging sheet, file the edges flush with the wall and finish."
+     "t": "Trim",
+     "d": "Saw off the extra base and file it flush with the wall."
+    },
+    {
+     "t": "Add the top",
+     "d": "For a closed form, drill a small hole somewhere hidden before soldering on the top. Trapped air expands when heated and can blow the joint or the piece apart."
+    },
+    {
+     "t": "Finish",
+     "d": "File seams, clean and polish. For lidded boxes, add a bezel inside so the lid fits snugly."
     }
    ],
    "specs": [
@@ -162,7 +172,7 @@
     "Cut the back and front oversize; trimming after soldering is easier than matching exactly first."
    ],
    "safety": [
-    "Never heat a sealed hollow form."
+    "Never heat a sealed hollow form without a vent hole; trapped air or moisture can burst it."
    ],
    "eras": [
     "georgian",
@@ -187,6 +197,127 @@
     "Corners are square: check with a try square.",
     "Seams are invisible and fully soldered all along.",
     "The lid fits without rocking or gaps."
+   ],
+   "figs": [
+    {
+     "cap": "Box construction: solder the wall closed, true its edges flat, solder it to an oversize base and trim. Vent any closed form.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        110,
+        120,
+        10
+       ],
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "r": [
+        45,
+        60,
+        90,
+        50
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "oversize base",
+       "x": 90,
+       "y": 140,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        55,
+        108,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        69,
+        108,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        83,
+        108,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        97,
+        108,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        111,
+        108,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        125,
+        108,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "solder inside",
+       "x": 90,
+       "y": 50,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        190,
+        60,
+        100,
+        60
+       ],
+       "s": "silver",
+       "w": 4,
+       "f": "panel"
+      },
+      {
+       "c": [
+        240,
+        90,
+        3
+       ],
+       "f": "void",
+       "s": "ember"
+      },
+      {
+       "t": "vent hole",
+       "x": 240,
+       "y": 140,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -396,28 +527,38 @@
    ],
    "steps": [
     {
+     "t": "Types of inlay",
+     "d": "Inlay sets one material flush into a recess in another: metal into metal (such as gold into silver or steel), or stone into metal. The inlay is held by undercut walls, solder or adhesive.",
+     "f": 0
+    },
+    {
      "t": "Cut the recess",
-     "d": "Cut the design into the base to an even depth with gravers or burs."
+     "d": "Cut the recess with gravers, burs or a saw. For hammered metal inlay, undercut the walls so the base is wider than the opening, like a dovetail."
     },
     {
-     "t": "Undercut the walls",
-     "d": "For metal inlay, lean the graver to undercut both sides of each channel slightly so it is wider at the bottom than the top."
+     "t": "Fit the inlay",
+     "d": "Cut the inlay material slightly larger than the recess. For metal, use annealed fine silver or high-carat gold wire or sheet."
     },
     {
-     "t": "Hammer in the wire",
-     "d": "Lay soft fine silver or gold wire along the channel and hammer it down so it spreads into the undercuts and locks."
+     "t": "Hammer it in",
+     "d": "Lay the inlay over the recess and tap it in with a flat punch. The soft metal flows into the undercut and locks in place.",
+     "f": 0
     },
     {
-     "t": "Or pack stone and resin",
-     "d": "For stone inlay, pack crushed stone into the recess and flood it with clear epoxy, then let it cure fully."
+     "t": "Or solder it",
+     "d": "For solder inlay, fit the piece snugly, flux and solder from below so solder draws into the joint."
     },
     {
-     "t": "Level",
-     "d": "File and sand the surface flush, so inlay and base are one level surface."
+     "t": "Stone inlay",
+     "d": "For stone, cut and polish the stone to fit exactly and set it with epoxy, leaving it slightly proud."
     },
     {
-     "t": "Finish",
-     "d": "Polish, or patinate the base so the inlay stands out."
+     "t": "File flush",
+     "d": "File and sand the whole surface down flush, so the inlay and base meet without a step."
+    },
+    {
+     "t": "Polish",
+     "d": "Polish carefully so the softer material doesn't dish below the harder one."
     }
    ],
    "specs": [
@@ -468,6 +609,74 @@
    "checks": [
     "The inlay is flush with no gaps.",
     "The surface is smooth."
+   ],
+   "figs": [
+    {
+     "cap": "Hammered metal inlay: the recess is undercut like a dovetail, and soft metal is punched in so it spreads and locks.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,60 L120,60 L110,100 L210,100 L200,60 L300,60 L300,150 L20,150 Z",
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "p": "M120,60 L200,60 L210,100 L110,100 Z",
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "r": [
+        140,
+        20,
+        40,
+        34
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        160,
+        20,
+        160,
+        52
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M160,52 l-4,-7 l8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "undercut walls",
+       "x": 260,
+       "y": 90,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "soft gold",
+       "x": 160,
+       "y": 84,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "punch",
+       "x": 196,
+       "y": 34,
+       "c": "steel",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ],

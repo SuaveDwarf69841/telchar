@@ -504,28 +504,38 @@
    ],
    "steps": [
     {
-     "t": "Draw the grid",
-     "d": "Draw a grid of dots on graph paper and mark which lines are the knot's 'walls'."
+     "t": "How knots work",
+     "d": "Celtic knotwork is one or more continuous bands that pass alternately over and under each other. Every crossing alternates, which is what makes it look woven.",
+     "f": 0
+    },
+    {
+     "t": "Draw a grid",
+     "d": "Draw a grid of dots on paper. Most knots can be built on a square grid; the band runs diagonally between dots."
     },
     {
      "t": "Draw the path",
-     "d": "Draw the band so it runs diagonally between the dots and turns at the walls. Every crossing alternates over and under."
+     "d": "Draw the centre line of the band, crossing diagonally and turning at the edges of the grid. Add breaks (walls) where you want the pattern to turn back."
     },
     {
-     "t": "Thicken the band",
-     "d": "Draw parallel lines on each side of the path to give it width, and erase where it passes under."
+     "t": "Add the width",
+     "d": "Draw both edges of the band either side of the centre line, the same width throughout."
     },
     {
-     "t": "Transfer and drill",
-     "d": "Glue the design to the metal and drill a small hole in each space to be cut out."
+     "t": "Mark over and under",
+     "d": "At each crossing, erase the lines of the band going under, so the band on top is continuous. Alternate over and under along each band."
     },
     {
-     "t": "Pierce",
-     "d": "Saw out each space carefully, keeping the band an even width."
+     "t": "Decide the negative space",
+     "d": "In piercing, the gaps between bands are cut away. Make sure every gap is closed, and that the bands are wide enough to be strong, at least 1.5 mm in silver."
     },
     {
-     "t": "Show over and under",
-     "d": "Engrave or chase a small dip where each band goes under another, so the interlace reads clearly."
+     "t": "Transfer and pierce",
+     "d": "Glue the design to the sheet, drill a hole in each gap, and pierce them out with a fine saw blade."
+    },
+    {
+     "t": "Add the weave",
+     "d": "To show the over-under, file or engrave a small notch either side of each 'under' band at the crossing, or chase the bands to dome slightly.",
+     "f": 0
     }
    ],
    "specs": [
@@ -573,6 +583,117 @@
     "Every crossing alternates.",
     "The band is an even width.",
     "The cut edges are clean and smooth."
+   ],
+   "figs": [
+    {
+     "cap": "Celtic knotwork: bands cross diagonally and alternate over and under at every crossing. Small notches or doming show which band passes underneath.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,60 L120,120 L200,60 L280,120",
+       "s": "silver",
+       "w": 10
+      },
+      {
+       "p": "M40,120 L120,60 L200,120 L280,60",
+       "s": "gold",
+       "w": 10
+      },
+      {
+       "l": [
+        66,
+        79.5,
+        94,
+        100.5
+       ],
+       "s": "void",
+       "w": 18
+      },
+      {
+       "l": [
+        66,
+        79.5,
+        94,
+        100.5
+       ],
+       "s": "silver",
+       "w": 10
+      },
+      {
+       "l": [
+        146,
+        79.5,
+        174,
+        100.5
+       ],
+       "s": "void",
+       "w": 18
+      },
+      {
+       "l": [
+        146,
+        79.5,
+        174,
+        100.5
+       ],
+       "s": "gold",
+       "w": 10
+      },
+      {
+       "l": [
+        226,
+        79.5,
+        254,
+        100.5
+       ],
+       "s": "void",
+       "w": 18
+      },
+      {
+       "l": [
+        226,
+        79.5,
+        254,
+        100.5
+       ],
+       "s": "silver",
+       "w": 10
+      },
+      {
+       "t": "over",
+       "x": 80,
+       "y": 150,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "under",
+       "x": 160,
+       "y": 150,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "over",
+       "x": 240,
+       "y": 150,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "each band alternates over, under, over",
+       "x": 160,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

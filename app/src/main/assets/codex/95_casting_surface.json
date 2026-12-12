@@ -302,28 +302,38 @@
    ],
    "steps": [
     {
-     "t": "Mount the model",
-     "d": "Attach a sprue to the model and fix it so it's suspended in the middle of the frame, not touching the sides."
+     "t": "What they're for",
+     "d": "Cold-cure (RTV) silicone moulds copy a master model without heat. You can then inject or pour wax to make many identical waxes for casting, or cast resin directly."
     },
     {
-     "t": "Mix exactly",
-     "d": "Weigh the two parts in the ratio given by the maker and mix thoroughly, scraping the sides."
+     "t": "Prepare the master",
+     "d": "Make the master clean and smooth with no undercuts you can't cut around. Attach a sprue to it where the wax will be injected."
     },
     {
-     "t": "Remove bubbles",
-     "d": "Vacuum the mix if you can, or pour from a height in a thin stream to break bubbles."
+     "t": "Build a frame",
+     "d": "Make a box or use a mould frame slightly larger than the master. Fix the master by its sprue so it's suspended in the middle.",
+     "f": 0
+    },
+    {
+     "t": "Mix the silicone",
+     "d": "Weigh the two parts accurately and mix slowly. Degas it in a vacuum chamber if you can, to remove bubbles."
     },
     {
      "t": "Pour",
-     "d": "Pour slowly into a corner of the frame so the silicone flows round the model without trapping air."
+     "d": "Pour slowly into one corner, letting it flow up around the master, until it's covered by at least 10 mm."
     },
     {
      "t": "Cure",
-     "d": "Leave it to cure for the time on the label, at room temperature."
+     "d": "Leave it to cure for the time on the label, often 4 to 24 hours at room temperature. Cold slows curing."
     },
     {
-     "t": "Cut the mould",
-     "d": "Cut the mould open with a scalpel in a zigzag line so the halves locate, then remove the model."
+     "t": "Cut it open",
+     "d": "Cut the mould open with a scalpel in a zigzag line so the halves key back together, and remove the master.",
+     "f": 0
+    },
+    {
+     "t": "Use it",
+     "d": "Dust with talc or mould release, clamp the halves between two plates, and inject wax at low pressure. Let it cool before opening."
     }
    ],
    "specs": [
@@ -367,6 +377,83 @@
     "The mould is fully cured, not sticky.",
     "Details of the model are sharp in the mould.",
     "The halves line up when closed."
+   ],
+   "figs": [
+    {
+     "cap": "Cold-cure silicone mould: the master hangs by its sprue in a frame, silicone is poured round it, then the mould is cut open in a zigzag so it keys back together.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        30,
+        120,
+        130
+       ],
+       "f": "rose",
+       "o": 0.25,
+       "s": "line"
+      },
+      {
+       "r": [
+        95,
+        30,
+        10,
+        40
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        100,
+        100,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "master",
+       "x": 100,
+       "y": 104,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "sprue",
+       "x": 112,
+       "y": 44,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        190,
+        30,
+        100,
+        130
+       ],
+       "f": "rose",
+       "o": 0.25,
+       "s": "line"
+      },
+      {
+       "p": "M190,95 l12,-8 l12,8 l12,-8 l12,8 l12,-8 l12,8 l12,-8 l14,8",
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "zigzag cut",
+       "x": 240,
+       "y": 176,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -390,28 +477,38 @@
    ],
    "steps": [
     {
-     "t": "Flatten the blocks",
-     "d": "Rub the two blocks on a flat board with sandpaper until they meet perfectly."
+     "t": "What it is",
+     "d": "Tufa is a soft, porous volcanic stone. Carved into a mould, it leaves a distinctive grainy, organic texture on the casting. It's an old, simple open or two-part casting method."
+    },
+    {
+     "t": "Prepare the blocks",
+     "d": "Saw a tufa block in half and rub the faces flat on coarse sandpaper so they meet with no gaps.",
+     "f": 0
     },
     {
      "t": "Carve the design",
-     "d": "Carve the design in one block, keeping it fairly shallow. Carve a funnel-shaped sprue from the design to the top edge."
+     "d": "Carve the shape into one face with simple tools: an old dental pick, a small gouge or a nail. Tufa is soft, so press gently. Avoid undercuts."
     },
     {
-     "t": "Cut vents",
-     "d": "Scratch fine vent lines from the far ends of the design out to the edges, so air can escape."
+     "t": "Cut the sprue and vents",
+     "d": "Carve a funnel at the top edge and a channel to the design, plus thin scratched vents at the far end so air escapes.",
+     "f": 0
     },
     {
-     "t": "Smoke the mould",
-     "d": "Coat the carved face with soot from a candle to help the metal flow and release."
+     "t": "Bind",
+     "d": "Put the halves together and bind them with wire, funnel up, standing in a dish of sand."
     },
     {
-     "t": "Bind and preheat",
-     "d": "Bind the two blocks together and warm them gently with the torch."
+     "t": "Warm the mould",
+     "d": "Warm the tufa gently with the torch so it's dry and doesn't chill the metal."
     },
     {
-     "t": "Pour and open",
-     "d": "Melt the metal, pour it smoothly into the sprue, wait for it to set, open the mould and quench the casting."
+     "t": "Pour",
+     "d": "Melt the metal in a crucible with a pinch of flux and pour it in one smooth stream."
+    },
+    {
+     "t": "Clean up",
+     "d": "Open the block when the metal darkens, quench and pickle. Tufa usually gives one or two casts before it crumbles."
     }
    ],
    "specs": [
@@ -438,8 +535,8 @@
     "Pour a test in pewter or tin first."
    ],
    "safety": [
-    "Dry tufa thoroughly before use.",
-    "Wear a face shield when pouring."
+    "Face shield, leather gloves and apron.",
+    "Tufa must be dry; damp stone can crack or spit when the metal hits it."
    ],
    "eras": [
     "modern"
@@ -461,6 +558,570 @@
     "The casting is complete to the ends.",
     "The texture is clear.",
     "There are no cracks or gas holes."
+   ],
+   "figs": [
+    {
+     "cap": "Tufa casting: carve the design in one face of a split block, add a funnel and vents, bind the halves together and pour.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        50,
+        20,
+        110,
+        150
+       ],
+       "f": "muted",
+       "o": 0.4,
+       "s": "line"
+      },
+      {
+       "c": [
+        60,
+        30,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        97,
+        53,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        134,
+        76,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        76,
+        99,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        113,
+        122,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        150,
+        145,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        92,
+        33,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        129,
+        56,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        71,
+        79,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        108,
+        102,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        145,
+        125,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        87,
+        148,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        124,
+        36,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        66,
+        59,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        103,
+        82,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        140,
+        105,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        82,
+        128,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        119,
+        151,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        61,
+        39,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        98,
+        62,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        135,
+        85,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        77,
+        108,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        114,
+        131,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        151,
+        154,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        93,
+        42,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        130,
+        65,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        72,
+        88,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        109,
+        111,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        146,
+        134,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        88,
+        157,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        125,
+        45,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        67,
+        68,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        104,
+        91,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        141,
+        114,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        83,
+        137,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        120,
+        160,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        62,
+        48,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        99,
+        71,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        136,
+        94,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        78,
+        117,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        115,
+        140,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        152,
+        163,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        94,
+        51,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        131,
+        74,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        73,
+        97,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        110,
+        120,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        147,
+        143,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        89,
+        31,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        126,
+        54,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        68,
+        77,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        105,
+        100,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        142,
+        123,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        84,
+        146,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        121,
+        34,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        63,
+        57,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        100,
+        80,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        137,
+        103,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        79,
+        126,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        116,
+        149,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        153,
+        37,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "p": "M90,20 L120,20 L110,40 L100,40 Z",
+       "f": "ember",
+       "o": 0.7
+      },
+      {
+       "r": [
+        100,
+        40,
+        10,
+        20
+       ],
+       "f": "ember",
+       "o": 0.7
+      },
+      {
+       "p": "M80,60 l50,0 l-10,70 l-30,0 z",
+       "f": "ember",
+       "o": 0.7
+      },
+      {
+       "l": [
+        90,
+        130,
+        70,
+        166
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "l": [
+        120,
+        130,
+        140,
+        166
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "grainy texture",
+       "x": 240,
+       "y": 80,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "funnel",
+       "x": 130,
+       "y": 32,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "vents",
+       "x": 105,
+       "y": 178,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -209,28 +209,38 @@
    ],
    "steps": [
     {
-     "t": "Make two matching halves",
-     "d": "Build or press two shallow halves of exactly the same outline, each with a wall and a back."
+     "t": "Plan the locket",
+     "d": "A locket is two shallow trays joined by a hinge, with a catch on the opposite side. Draw the outline and decide its depth, usually 3 to 5 mm for each half.",
+     "f": 0
     },
     {
-     "t": "Level the rims",
-     "d": "Sand both rims flat on a plate so the halves meet with no gap all round."
+     "t": "Make the trays",
+     "d": "Dome or form two matching trays from 0.6 to 0.8 mm sheet, or make each from a wall and a back plate soldered together. They must close flat with no gaps."
     },
     {
-     "t": "Add the bezels",
-     "d": "If it will hold pictures, solder a thin inner bezel or ledge in each half."
+     "t": "Add bezels",
+     "d": "Solder a thin bezel wall inside one tray so it overlaps the other when closed; this keeps the locket closed tightly and keeps dust out."
     },
     {
      "t": "Make the hinge",
-     "d": "Solder hinge knuckles of tube alternately to each half, lined up exactly on one edge."
+     "d": "Make three short knuckles of tube: two soldered to one half and one to the other, all lined up on one axis. Use a steel wire as a jig through them while you solder.",
+     "f": 0
     },
     {
-     "t": "Fit the pin and catch",
-     "d": "Fit the hinge pin, then make a catch on the opposite edge, such as a small tab that springs over a lip."
+     "t": "Fit the hinge pin",
+     "d": "Cut a pin from wire that fits the tube snugly. Rivet or flare both ends so it doesn't fall out."
     },
     {
-     "t": "Bail and finish",
-     "d": "Add the bail above the hinge, then finish and polish both halves."
+     "t": "Make the catch",
+     "d": "Solder a small tongue or lip on one half that snaps over a bump or edge on the other. It should click shut and open with a fingernail."
+    },
+    {
+     "t": "Add the bail",
+     "d": "Solder a bail at the top, centred above the hinge or opposite the catch, so the locket hangs straight."
+    },
+    {
+     "t": "Fit the glass or frames",
+     "d": "Cut glass or acetate and a thin frame to hold photos inside. Finish, polish and check it opens and closes smoothly."
     }
    ],
    "specs": [
@@ -279,6 +289,112 @@
    "checks": [
     "The locket opens and closes with a firm catch.",
     "Front and back line up exactly."
+   ],
+   "figs": [
+    {
+     "cap": "A locket: two trays, a three-knuckle hinge on one side, a catch on the other, and a bail at the top.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        110,
+        95,
+        50
+       ],
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "c": [
+        230,
+        95,
+        50
+       ],
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "r": [
+        156,
+        62,
+        18,
+        16
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        156,
+        86,
+        18,
+        16
+       ],
+       "f": "ember"
+      },
+      {
+       "r": [
+        156,
+        110,
+        18,
+        16
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        165,
+        58,
+        165,
+        132
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "hinge",
+       "x": 165,
+       "y": 152,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        54,
+        88,
+        10,
+        14
+       ],
+       "f": "mith"
+      },
+      {
+       "t": "catch",
+       "x": 54,
+       "y": 124,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        110,
+        38,
+        8
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "bail",
+       "x": 128,
+       "y": 34,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
