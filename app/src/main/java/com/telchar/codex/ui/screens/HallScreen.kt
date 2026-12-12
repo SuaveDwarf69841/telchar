@@ -238,7 +238,7 @@ fun TechniqueRow(t: com.telchar.codex.data.Technique, nav: Nav, modifier: Modifi
 }
 
 @Composable
-private fun MasteryRing(ratio: Float, modifier: Modifier) {
+internal fun MasteryRing(ratio: Float, modifier: Modifier) {
     Box(modifier, contentAlignment = Alignment.Center) {
         Canvas(Modifier.fillMaxSize()) {
             val stroke = 7.dp.toPx()

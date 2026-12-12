@@ -4,6 +4,7 @@ Exits non-zero on errors; prints warnings for dangling links."""
 import json, pathlib, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/codex"
+tree = None
 data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": []}
 errors, warnings = [], []
 for f in sorted(root.glob("*.json")):
@@ -14,6 +15,8 @@ for f in sorted(root.glob("*.json")):
         continue
     for k in data:
         data[k] += [dict(x, _file=f.name) for x in obj.get(k, [])]
+    if "tree" in obj:
+        tree = obj["tree"]
 
 def ids(kind):
     seen = {}
@@ -86,6 +89,26 @@ for g in data["glossary"]:
     for r in g.get("see", []):
         if r not in tech:
             errors.append(f"glossary {g.get('term')}: technique '{r}' not found")
+
+# The skill tree must place every technique exactly once; rebuild it with tools/build_tree.py.
+if tree is None:
+    errors.append("skill tree missing: run tools/build_tree.py")
+else:
+    placed = [n["id"] for n in tree["nodes"]]
+    cells = [(n["q"], n["r"]) for n in tree["nodes"]]
+    missing, extra = set(tech) - set(placed), set(placed) - set(tech)
+    if missing or extra or len(placed) != len(set(placed)):
+        errors.append(f"skill tree out of date (missing {sorted(missing)[:5]}, extra {sorted(extra)[:5]}): run tools/build_tree.py")
+    if len(cells) != len(set(cells)):
+        errors.append("skill tree has two skills on one hexagon")
+    for x in tree["core"] + tree["capstones"]:
+        if x not in tech:
+            errors.append(f"skill tree: core or masterwork '{x}' not found")
+    by_id = {t["id"]: t for t in data["techniques"]}
+    for n in tree["nodes"]:
+        want = [r for r in by_id.get(n["id"], {}).get("prereqs", []) if r in tech] or (["workshop-safety"] if n["id"] != "workshop-safety" else [])
+        if sorted(n["req"]) != sorted(want):
+            errors.append(f"skill tree out of date for {n['id']}: run tools/build_tree.py")
 
 strict = "--strict" in sys.argv
 for w in warnings:

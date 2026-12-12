@@ -73,6 +73,12 @@ class SmokeTest {
         tap("Done, next ›"); sees("Step 2 of", substring = true); shot("04-bench-mode")
     }
 
+    @Test fun skillTree() {
+        tap("Tree"); sees("Skill tree"); sees("Rank ", substring = true)
+        rule.waitForIdle(); shot("07-skill-tree")
+        tap("Next skills"); sees("Core skills"); shot("08-next-skills")
+    }
+
     @Test fun agesAndSearch() {
         tap("Ages"); rule.waitForIdle(); shot("05-ages")
         tap("Hall"); rule.onAllNodes(hasText("Search") or hasContentDescription("Search")).onFirst().performClick()
