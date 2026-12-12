@@ -216,31 +216,37 @@
    "steps": [
     {
      "t": "Measure",
-     "d": "Check the current size on a mandrel and confirm the target size with sizing rings on the wearer."
+     "d": "Check the current size on a ring mandrel and confirm the new size with the customer's finger on sizers. Each UK or US size is roughly 0.8 mm of circumference.",
+     "f": 0
     },
     {
-     "t": "Work out the length",
-     "d": "Each US size is about 2.55 mm of shank (0.8128 mm of diameter times π). Use the ring blank calculator for the exact figure."
+     "t": "Check the stones",
+     "d": "Remove or protect stones. Avoid heating heat-sensitive stones; check for tension or eternity designs, which can't be sized normally."
     },
     {
-     "t": "Cut at the base",
-     "d": "Saw through the shank at the bottom, away from stones and the head."
+     "t": "Sizing down",
+     "d": "Saw out a piece at the bottom of the shank equal to the difference in circumference, file the ends square, close and solder."
     },
     {
-     "t": "Remove or add metal",
-     "d": "To go down, saw out the length and close the gap. To go up, open the gap and fit a piece of matching stock exactly."
+     "t": "Sizing up a little",
+     "d": "For up to about one size, stretch the ring on a ring stretcher or by hammering on a mandrel, if the band is plain and thick enough."
     },
     {
-     "t": "Close the joints tight",
-     "d": "Close every seam with no light showing, so the solder only has to bond, not fill."
+     "t": "Sizing up more",
+     "d": "Saw through the bottom, open the gap and solder in a piece of matching metal and profile, the length of the difference.",
+     "f": 0
     },
     {
-     "t": "Solder and round",
-     "d": "Protect stones, solder with hard solder, pickle, then round the ring on the mandrel with a rawhide mallet."
+     "t": "Solder",
+     "d": "Use solder matching the metal and karat, a grade lower than existing joins, and protect stones and earlier joints."
+    },
+    {
+     "t": "Round it",
+     "d": "Pickle, round on a mandrel, check the size, and adjust."
     },
     {
      "t": "Finish",
-     "d": "File and sand the seams flush inside and out, then polish so the join can't be found."
+     "d": "File, blend and polish the join so it's invisible. Check stones are still tight."
     }
    ],
    "specs": [
@@ -291,6 +297,77 @@
     "The new size is right on the mandrel, within a quarter size.",
     "The ring is round and the joint is invisible.",
     "The shank's thickness is even, with no thin spots."
+   ],
+   "figs": [
+    {
+     "cap": "Sizing: saw out a piece at the bottom to size down, or open the gap and solder in a matching piece to size up. Each size is about 0.8 mm of circumference.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        80,
+        90,
+        46
+       ],
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "r": [
+        72,
+        130,
+        16,
+        14
+       ],
+       "f": "red",
+       "o": 0.7
+      },
+      {
+       "t": "remove = smaller",
+       "x": 80,
+       "y": 168,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        240,
+        90,
+        46
+       ],
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "r": [
+        232,
+        130,
+        16,
+        14
+       ],
+       "f": "green",
+       "o": 0.8
+      },
+      {
+       "t": "add = bigger",
+       "x": 240,
+       "y": 168,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "≈ 0.8 mm per size",
+       "x": 160,
+       "y": 24,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -544,28 +621,38 @@
    ],
    "steps": [
     {
-     "t": "Plan the knuckles",
-     "d": "Use an odd number of knuckles, 3 or 5, with the outer two on the same part. Each knuckle is about 1.5–2 × the tube diameter long."
+     "t": "How a hinge works",
+     "d": "A knuckle hinge is a row of short tubes (knuckles) alternately attached to each part, with a pin through them all. An odd number, usually three or five, keeps it balanced.",
+     "f": 0
+    },
+    {
+     "t": "Make the tube",
+     "d": "Use or make a tube with a wall thick enough to be strong, about 0.4 to 0.6 mm, and a pin wire that fits the inside snugly."
     },
     {
      "t": "Cut the knuckles",
-     "d": "Cut the tube square in a joint tool and dress the ends flat so they meet with no gaps."
+     "d": "Cut knuckles of equal length in a tube-cutting jig so the ends are square. The total length should match the hinge edge."
     },
     {
-     "t": "File the seat",
-     "d": "File a groove along the edge of each part, with a round file, for the tube to lie in."
+     "t": "File a seat",
+     "d": "File a groove along the edge of each part for the knuckles to sit in, so they're held straight and have plenty of solder contact."
     },
     {
-     "t": "Assemble on the pin",
-     "d": "Thread all knuckles on a steel pin (it won't solder) and lay it in the seats. Paint anti-flux on the ends of each knuckle."
+     "t": "Line them up",
+     "d": "Thread all knuckles onto a steel wire or a pin coated with graphite or rouge, so solder won't stick to it, and lay them in the grooves.",
+     "f": 0
     },
     {
      "t": "Solder alternately",
-     "d": "Solder knuckles 1, 3 and 5 to one part and 2 and 4 to the other, using small pallions so solder can't run between knuckles."
+     "d": "Solder the outer knuckles to one part and the middle knuckle(s) to the other, with tiny pallions placed away from the gaps so solder doesn't flow between knuckles."
     },
     {
-     "t": "Pin it",
-     "d": "Remove the steel pin, fit a silver or gold pin, and rivet both ends lightly so it turns smoothly."
+     "t": "Fit the pin",
+     "d": "Remove the steel wire, push in the final pin of matching metal, and rivet or flare its ends so it can't fall out."
+    },
+    {
+     "t": "Check",
+     "d": "The hinge should open and close smoothly without wobble."
     }
    ],
    "specs": [
@@ -619,6 +706,114 @@
    "checks": [
     "The hinge moves smoothly without wobbling.",
     "Knuckles line up straight."
+   ],
+   "figs": [
+    {
+     "cap": "A knuckle hinge: an odd number of knuckles soldered alternately to each part, lined up on a pin.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        40,
+        240,
+        50
+       ],
+       "f": "silver",
+       "o": 0.5
+      },
+      {
+       "r": [
+        40,
+        110,
+        240,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        40,
+        90,
+        46,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        88,
+        90,
+        46,
+        20
+       ],
+       "f": "ember"
+      },
+      {
+       "r": [
+        136,
+        90,
+        46,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        184,
+        90,
+        46,
+        20
+       ],
+       "f": "ember"
+      },
+      {
+       "r": [
+        232,
+        90,
+        46,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        30,
+        100,
+        290,
+        100
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "part A",
+       "x": 160,
+       "y": 66,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "part B",
+       "x": 160,
+       "y": 140,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "5 knuckles, alternating",
+       "x": 160,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

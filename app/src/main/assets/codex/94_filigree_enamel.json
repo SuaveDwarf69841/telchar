@@ -399,28 +399,38 @@
    ],
    "steps": [
     {
-     "t": "Prepare the backing",
-     "d": "Cut and clean the backing sheet, and solder a frame wire round its edge with hard solder if the design has one."
+     "t": "What it is",
+     "d": "Applied filigree is filigree soldered onto a solid backing sheet, instead of standing open. It's stronger and easier for beginners, and can be oxidised for contrast.",
+     "f": 0
     },
     {
-     "t": "Form the filling",
-     "d": "Bend scrolls, coils and loops from flat filigree ribbon to fill the shape, fitting them snugly against each other and the frame."
+     "t": "Prepare the base",
+     "d": "Cut and file the backing sheet, sand it flat and clean."
     },
     {
-     "t": "Lay out on the sheet",
-     "d": "Arrange the pieces on the backing so each touches its neighbours and the sheet. Gaps between wire and sheet won't solder."
+     "t": "Make the wires",
+     "d": "Make twisted and flattened filigree wire and a heavier frame wire."
     },
     {
-     "t": "Flux and sprinkle solder",
-     "d": "Paint flux over the whole piece and sprinkle a fine layer of filigree solder powder over it."
+     "t": "Lay out the design",
+     "d": "Draw the design on the backing sheet. Bend the wires to shape with fine pliers and tweezers."
     },
     {
-     "t": "Heat from below",
-     "d": "Heat the backing from underneath and round the edges so the sheet reaches temperature before the fine wire does. The solder flashes and pulls into every contact point."
+     "t": "Glue in place",
+     "d": "Hold the wires in place with a little flux or a water-based glue like gum tragacanth, which burns away cleanly."
     },
     {
-     "t": "Clean and check",
-     "d": "Pickle, then check from the side that every element is joined. Re-solder any loose pieces with a touch of solder and flux."
+     "t": "Solder",
+     "d": "Flux, sprinkle a little filigree solder powder along the wires, and heat from underneath until the solder flows. The base must reach temperature for the wires to join.",
+     "f": 0
+    },
+    {
+     "t": "Clean",
+     "d": "Pickle and check every wire is attached."
+    },
+    {
+     "t": "Finish",
+     "d": "Oxidise and polish the high points, so the wires stand out bright against the darker base."
     }
    ],
    "specs": [
@@ -471,6 +481,70 @@
     "Every scroll is joined to the sheet and its neighbours.",
     "The spaces between wires are clean, not flooded with solder.",
     "No wire is melted or thinned."
+   ],
+   "figs": [
+    {
+     "cap": "Applied filigree: shaped filigree wires are soldered onto a solid backing sheet, heated from below.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        100,
+        240,
+        20
+       ],
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "p": "M60,100 c0,-24 30,-24 30,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M110,100 c0,-24 30,-24 30,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M160,100 c0,-24 30,-24 30,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M210,100 c0,-24 30,-24 30,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M260,100 c0,-24 30,-24 30,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "filigree wires",
+       "x": 160,
+       "y": 60,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "backing sheet",
+       "x": 160,
+       "y": 140,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M160,176 C150,160 170,150 160,130 C175,150 170,160 160,176 Z",
+       "f": "ember"
+      }
+     ]
+    }
    ]
   },
   {

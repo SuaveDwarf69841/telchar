@@ -225,28 +225,38 @@
    ],
    "steps": [
     {
-     "t": "Calculate the pattern",
-     "d": "For a cylinder, the sheet's length is the diameter (measured to the middle of the sheet's thickness) times pi. For a cone, draw it out as part of a ring (an arc) using the two diameters and the height."
+     "t": "What they are",
+     "d": "Cylinders and cones made from flat sheet with one soldered seam: the basis of bezels, napkin rings, cups, beads and stone settings."
     },
     {
-     "t": "Cut and true the edges",
-     "d": "Saw the pattern out and file the two seam edges straight and square, so they meet with no gap."
+     "t": "Cylinder layout",
+     "d": "For a cylinder, cut a rectangle whose length is π × (diameter + thickness) and whose height is the cylinder's height."
+    },
+    {
+     "t": "Cone layout",
+     "d": "For a cone, draw the flat pattern as part of a ring: work out the cone's slant height, then draw two arcs from one centre and mark the sector angle. Online cone calculators help.",
+     "f": 0
+    },
+    {
+     "t": "Cut and file",
+     "d": "Cut the shape out and file the seam edges straight and square, so they'll meet perfectly."
     },
     {
      "t": "Form",
-     "d": "Anneal, then bend the sheet round a mandrel or stake with a rawhide mallet until the edges meet."
+     "d": "Anneal, then bend the sheet round a mandrel or with half-round pliers, bringing the edges together. For cones, use a cone mandrel."
     },
     {
-     "t": "Fit and bind",
-     "d": "Spring the edges past each other and back so they press together. Bind with wire if needed."
+     "t": "Close the seam",
+     "d": "Push the edges past each other and back so they press together with spring tension and no gap.",
+     "f": 0
     },
     {
-     "t": "Solder the seam",
-     "d": "Flux, place hard solder inside along the seam and heat the whole form evenly, drawing the solder through."
+     "t": "Solder",
+     "d": "Solder with hard solder, placing pallions inside along the seam and heating until it flows along the full length."
     },
     {
-     "t": "True up",
-     "d": "Pickle, then true the form on the mandrel or stake. Level the top and bottom edges on a flat file or sandpaper."
+     "t": "True it",
+     "d": "Round it on a mandrel, then sand top and bottom flat on sandpaper on a flat surface."
     }
    ],
    "specs": [
@@ -296,6 +306,66 @@
     "The seam is invisible.",
     "The form is round and the edges are level.",
     "The measured size matches the plan."
+   ],
+   "figs": [
+    {
+     "cap": "Flat patterns: a rectangle rolls into a cylinder; a sector of a ring rolls into a cone. Each has one soldered seam.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        50,
+        110,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "length = π × (D + t)",
+       "x": 75,
+       "y": 120,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "cylinder",
+       "x": 75,
+       "y": 40,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M230,150 L170,60 A110,110 0 0 1 290,60 Z",
+       "f": "silver",
+       "o": 0.4
+      },
+      {
+       "p": "M230,150 L195,98 A63,63 0 0 1 265,98 Z",
+       "f": "void"
+      },
+      {
+       "t": "cone: part of a ring",
+       "x": 230,
+       "y": 40,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        230,
+        150,
+        3
+       ],
+       "f": "mith"
+      }
+     ]
+    }
    ]
   },
   {

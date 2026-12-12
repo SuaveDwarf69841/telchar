@@ -536,28 +536,38 @@
    ],
    "steps": [
     {
-     "t": "Check the stones",
-     "d": "Check every stone. Remove heat-sensitive stones, such as emerald, opal, pearl and treated stones. Protect hard stones like diamond and sapphire with heat-shield gel and a coat of boric acid."
+     "t": "Judge the wear",
+     "d": "Measure the shank thickness at the bottom with a calliper. When it's under about 1 mm, or cracked, it should be replaced. A half shank replaces the worn bottom half; a full shank replaces it all.",
+     "f": 0
     },
     {
-     "t": "Measure",
-     "d": "Measure the finger size needed and the thickness of the good part of the shank with the calliper."
+     "t": "Protect the stones",
+     "d": "Remove heat-sensitive stones, or protect hard stones with heat paste. Never heat emerald, opal, pearl or treated stones."
     },
     {
      "t": "Cut out the worn part",
-     "d": "Saw out the worn bottom of the shank, cutting square, on the sides where the metal is still full thickness."
+     "d": "Mark where the shank is still thick enough, usually at the sides, and saw out the worn bottom with angled or stepped cuts for more solder area."
     },
     {
-     "t": "Fit the new piece",
-     "d": "Shape a new half shank from matching metal, the same width and thickness. File its ends so they meet both cuts with no gap."
+     "t": "Make the new piece",
+     "d": "Make a new half shank from matching metal and profile, slightly long. Bend it to the curve."
+    },
+    {
+     "t": "Fit the joins",
+     "d": "File the ends so they meet the old shank perfectly. Angled or stepped joins are stronger than straight ones."
     },
     {
      "t": "Solder",
-     "d": "Solder one joint with hard solder, then the other with medium, keeping the heat away from the head and stones."
+     "d": "Solder one side, check the size and shape, then solder the other. Use a solder grade below the original joins.",
+     "f": 0
     },
     {
-     "t": "Size and finish",
-     "d": "Round the ring on the mandrel to the right size, file the joints invisible and polish. Check every stone again."
+     "t": "Size and round",
+     "d": "Round the ring on a mandrel and adjust to the right size."
+    },
+    {
+     "t": "Blend and finish",
+     "d": "File the joins flush, blend the profile, and polish so the repair can't be seen."
     }
    ],
    "specs": [
@@ -604,6 +614,74 @@
    "checks": [
     "The new section is the same thickness as the rest.",
     "The joint is invisible and the ring is round."
+   ],
+   "figs": [
+    {
+     "cap": "Half-shank replacement: saw out the worn bottom with angled cuts where the metal is still thick, and solder in a new half shank.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,40 C80,40 70,120 110,150",
+       "s": "silver",
+       "w": 10
+      },
+      {
+       "p": "M160,40 C240,40 250,120 210,150",
+       "s": "silver",
+       "w": 10
+      },
+      {
+       "p": "M110,150 C130,166 190,166 210,150",
+       "s": "gold",
+       "w": 10
+      },
+      {
+       "l": [
+        100,
+        140,
+        120,
+        160
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        200,
+        160,
+        220,
+        140
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "new half shank",
+       "x": 160,
+       "y": 178,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "angled joins",
+       "x": 300,
+       "y": 120,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "worn: < 1 mm",
+       "x": 60,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

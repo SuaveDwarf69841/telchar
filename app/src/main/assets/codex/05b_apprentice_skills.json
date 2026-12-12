@@ -1485,28 +1485,38 @@
    ],
    "steps": [
     {
-     "t": "Draw the hook",
-     "d": "Draw a hook shape: a flat half-circle with a hooked end and a tab at the base for the rivet. Make two copies, one the mirror of the other."
+     "t": "What it is",
+     "d": "A sister hook is two mirror-image hooks on a pivot that close together into a ring. It's a traditional, secure clasp for chains and pocket watch chains.",
+     "f": 0
     },
     {
-     "t": "Saw both halves",
-     "d": "Glue the drawings on the sheet and saw both halves out together if possible, so they match."
+     "t": "Make the halves",
+     "d": "Saw two identical hook shapes from 1.0 to 1.2 mm sheet, one the mirror of the other. Each has a hooked tip and a pivot hole at the bottom."
     },
     {
-     "t": "File to match",
-     "d": "File both halves together, held side by side, so their outlines are identical. The hooked ends must overlap neatly when closed."
+     "t": "Fit the pivot",
+     "d": "Drill both pivot holes in the same place, line up the halves and rivet them together with a tube or wire rivet so they turn freely."
     },
     {
-     "t": "Drill and rivet",
-     "d": "Drill through both tabs at once and rivet them together with a wire rivet, firmly but not so tight that the hooks can't turn."
+     "t": "Add a loop",
+     "d": "Solder or rivet a loop or jump ring below the pivot to attach the chain."
     },
     {
-     "t": "Check the action",
-     "d": "The two halves should swing open and closed around the rivet and form a neat ring when closed, with the hooks catching each other."
+     "t": "Shape the tips",
+     "d": "File the tips so they overlap and close neatly, forming a full circle when closed.",
+     "f": 0
     },
     {
-     "t": "Attach and finish",
-     "d": "Add a jump ring to the base for the chain, harden the hooks by burnishing or tumbling, and polish."
+     "t": "Add a catch",
+     "d": "Some sister hooks have a sliding collar that holds the halves closed; make a short tube that slides over the bases."
+    },
+    {
+     "t": "Harden",
+     "d": "Hammer or tumble the hooks to harden them so they keep their shape."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish, and check the clasp opens and closes smoothly and can't open by accident."
     }
    ],
    "specs": [
@@ -1552,6 +1562,58 @@
    "prereqs": [
     "cold-connections",
     "piercing-saw"
+   ],
+   "figs": [
+    {
+     "cap": "A sister hook: two mirror-image hooks riveted on a common pivot that close together into a ring.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,150 L160,110 C160,60 110,40 100,80 C96,100 120,110 130,96",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M160,150 L160,110 C160,60 210,40 220,80 C224,100 200,110 190,96",
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "c": [
+        160,
+        140,
+        4
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        160,
+        160,
+        10
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "pivot rivet",
+       "x": 210,
+       "y": 144,
+       "c": "steel",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "mirror-image halves",
+       "x": 160,
+       "y": 24,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

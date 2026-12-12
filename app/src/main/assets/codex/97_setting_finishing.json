@@ -21,28 +21,37 @@
    ],
    "steps": [
     {
-     "t": "Measure the stone",
-     "d": "Measure the stone's diameter at the girdle with a gauge or calliper, and look at its pavilion angle."
+     "t": "What a seat is",
+     "d": "A seat is the ledge cut inside a claw, bezel or hole that holds the stone's girdle, so the stone sits level and can't drop through. Setting burs cut it quickly and accurately.",
+     "f": 0
     },
     {
-     "t": "Choose the bur",
-     "d": "Use a setting bur a little smaller than the stone, about 0.1–0.2 mm under, for the first cut. Use a 90° bur for most round brilliants and a hart bur where you want a ledge with an undercut."
+     "t": "Know your burs",
+     "d": "A hart bur cuts a notch the shape of the girdle, good for claws. A setting bur (90 degree or 70 degree) cuts a cone that matches the pavilion, good for bezels and flush settings. A bearing bur combines both."
     },
     {
-     "t": "Lubricate",
-     "d": "Dip the bur in cutting lubricant; it cuts cleaner and lasts longer."
+     "t": "Choose the size",
+     "d": "Choose a bur the stone's diameter, or slightly smaller for a snug fit, then go up if needed."
     },
     {
-     "t": "Cut straight down",
-     "d": "Hold the handpiece upright over the setting and cut steadily at medium speed, keeping the bur centred and level."
+     "t": "Mark the height",
+     "d": "Mark where the girdle will sit: on claws, so enough claw remains above to fold over; in a bezel, so enough wall stands above to push over."
     },
     {
-     "t": "Try the stone",
-     "d": "Try the stone often. It should drop in level, with the girdle just below the top of the metal, and sit without rocking."
+     "t": "Cut slowly",
+     "d": "Run the flex shaft at moderate speed with cutting lubricant. Hold the piece firmly and bring the bur straight down in short bursts."
     },
     {
-     "t": "Adjust",
-     "d": "If it sits high, cut a little deeper. If it tilts, check which side is shallow and correct it with the bur held at a slight angle."
+     "t": "Check often",
+     "d": "Try the stone after every small cut. It should drop in and sit level, with no rocking."
+    },
+    {
+     "t": "Clean up",
+     "d": "Remove burrs from the seat with a graver so the stone sits on clean metal."
+    },
+    {
+     "t": "Don't overcut",
+     "d": "If you cut too deep, the stone sits too low and there's not enough metal to close over it. Stop early and check."
     }
    ],
    "specs": [
@@ -87,6 +96,70 @@
     "Each stone sits level without rocking.",
     "The girdle is just below the setting edge.",
     "Seats are clean, not chattered."
+   ],
+   "figs": [
+    {
+     "cap": "Burs for seats: a hart bur cuts a notch for the girdle in claws; a setting bur cuts a cone matching the pavilion in a bezel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        20,
+        8,
+        60
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M50,80 L78,80 L64,100 Z M50,80 L64,70 L78,80",
+       "f": "steel"
+      },
+      {
+       "t": "hart bur",
+       "x": 64,
+       "y": 120,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        220,
+        20,
+        8,
+        60
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M200,80 L248,80 L224,120 Z",
+       "f": "steel"
+      },
+      {
+       "t": "setting bur",
+       "x": 224,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M30,150 L100,150 L100,140 L88,134 L100,128 L100,100",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "notch in claw",
+       "x": 66,
+       "y": 170,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -21,28 +21,38 @@
    ],
    "steps": [
     {
-     "t": "Size the halo",
-     "d": "Make or choose a halo frame whose inner edge sits just outside the centre stone's girdle, so the small stones frame it closely."
+     "t": "What it is",
+     "d": "A halo is a ring of small stones surrounding a centre stone. It makes the centre look bigger and adds sparkle. Each small stone is usually bead set or micro-claw set.",
+     "f": 0
     },
     {
-     "t": "Lay out the small stones",
-     "d": "Space the small stones evenly round the frame on paper or wax, adjusting the gaps so they meet without a large space at the end. Match their size and colour."
+     "t": "Plan the layout",
+     "d": "Choose the centre stone size and the melee size, often 1 to 1.5 mm. The number of stones depends on the halo's circumference: count = circumference ÷ (stone size + gap)."
     },
     {
-     "t": "Assemble before setting",
-     "d": "Solder the halo frame, the centre head and the shank together first, and pre-polish everything. Heat after setting can damage stones, so all soldering comes first."
+     "t": "Make or cast the halo",
+     "d": "Most halos are cast from CAD models or made by hand from a frame with a gallery. The halo must leave enough metal between stones for beads or claws."
     },
     {
-     "t": "Set the halo stones",
-     "d": "Drill and seat each small stone with a setting bur, then bead-set or claw-set it, working round the halo and keeping every stone level and the same height."
+     "t": "Set the centre last?",
+     "d": "Usually the halo is set first, then the centre stone, so the centre isn't at risk while you work on the halo."
+    },
+    {
+     "t": "Drill and seat",
+     "d": "Drill and bur a seat for each melee, all to the same depth so the tables form an even ring."
+    },
+    {
+     "t": "Set the melee",
+     "d": "Raise beads or bend micro claws over each melee under a microscope, as in pavé."
+    },
+    {
+     "t": "Bright-cut",
+     "d": "Bright-cut the inner and outer edges of the halo for a clean frame.",
+     "f": 0
     },
     {
      "t": "Set the centre",
-     "d": "Set the centre stone last, in its head."
-    },
-    {
-     "t": "Check everything",
-     "d": "Check every stone under magnification for movement, level and chips, and make sure no bead or claw is sharp."
+     "d": "Set the centre stone in its claws or bezel, then check every stone under magnification."
     }
    ],
    "specs": [
@@ -91,6 +101,221 @@
    "checks": [
     "Halo stones are evenly spaced around the centre stone.",
     "All stones are level."
+   ],
+   "figs": [
+    {
+     "cap": "A halo: a ring of small stones around the centre stone. Count ≈ circumference ÷ (stone size + gap).",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        34
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "c": [
+        210.0,
+        90.0,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        206.98463608141094,
+        107.10099331317853,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        198.3022411081049,
+        122.13935789801343,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        185.00003830125976,
+        133.30124807595672,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        168.68246695613607,
+        139.24037741077547,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        151.3176637076574,
+        139.2404004503078,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        135.0000766025782,
+        133.30131441565072,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        121.69784417670202,
+        122.13945953633635,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        113.01540929777579,
+        107.10111799106909,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        110.00000000017604,
+        90.00013267948967,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        113.01531853973317,
+        72.89913136483241,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        121.69767360735787,
+        57.86074374053578,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        134.99984679507833,
+        46.69881826404222,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        151.31740238013157,
+        40.75964562910361,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        168.68220562848796,
+        40.75957651050661,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        184.99980849340784,
+        46.69861924496017,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        198.30207053822133,
+        57.860438825567044,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "c": [
+        206.98454532270662,
+        72.89875733116078,
+        7
+       ],
+       "f": "silver",
+       "s": "mith",
+       "w": 0.8
+      },
+      {
+       "t": "centre",
+       "x": 160,
+       "y": 94,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "melee halo",
+       "x": 260,
+       "y": 30,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

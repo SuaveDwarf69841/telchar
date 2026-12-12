@@ -223,28 +223,38 @@
    ],
    "steps": [
     {
-     "t": "Choose the drilling spot",
-     "d": "Turn the pearl to find its best face and any blemishes. Drill through a blemish where possible so it's hidden under the cap or bead."
+     "t": "Know the drill sizes",
+     "d": "Pearls are drilled with very fine drills, about 0.6 to 1.0 mm, at low speed. Half-drilled pearls go about two-thirds of the way through; full-drilled go right through for stringing.",
+     "f": 0
     },
     {
-     "t": "Clamp gently",
-     "d": "Hold the pearl in a pearl vice with soft jaws. Don't tighten too hard; pearls crack under pressure."
+     "t": "Hold the pearl securely",
+     "d": "Use a pearl vice, or a wooden block with a hole, so the pearl can't spin. Pearls slip and scratch easily."
     },
     {
-     "t": "Start the hole",
-     "d": "Start drilling slowly, straight towards the centre, with a little water on the drill to cool it and clear the dust."
+     "t": "Find the best spot",
+     "d": "Turn the pearl to find its best side and any small blemish to drill through, which hides it."
     },
     {
-     "t": "Drill in short pecks",
-     "d": "Drill a little, withdraw, clear the dust, and continue. For a half-drilled pearl stop at about half to two-thirds of the way through."
+     "t": "Keep it cool",
+     "d": "Drill slowly with light pressure and a drop of water as coolant. Heat discolours and cracks nacre."
     },
     {
-     "t": "For through-holes, drill from both sides",
-     "d": "Drill halfway from one side, turn the pearl and drill from the other to meet in the middle. This stops the nacre chipping where the drill breaks out."
+     "t": "Clear the dust",
+     "d": "Lift the drill often to clear nacre dust, which packs into the hole and makes the drill grab."
     },
     {
-     "t": "Check and clean",
-     "d": "Check the hole is straight and clean, then rinse and dry the pearl."
+     "t": "Drill straight",
+     "d": "Keep the drill perpendicular to the pearl. For full drilling, drill halfway from each side so the holes meet in the middle without chipping the exit.",
+     "f": 0
+    },
+    {
+     "t": "Enlarge carefully",
+     "d": "To enlarge an old hole, use a pearl reamer or a drill only slightly bigger. Large jumps chip the nacre."
+    },
+    {
+     "t": "Clean",
+     "d": "Rinse the pearl in clean water and dry it with a soft cloth."
     }
    ],
    "specs": [
@@ -293,6 +303,99 @@
     "The hole is straight and central.",
     "There are no chips or cracks around the hole.",
     "The pearl sits straight on its peg."
+   ],
+   "figs": [
+    {
+     "cap": "Drilling pearls: half-drilled for cups and pegs; full-drilled from both sides so the holes meet in the middle without chipping the exit.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        90,
+        90,
+        46
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "r": [
+        87,
+        90,
+        6,
+        46
+       ],
+       "f": "void",
+       "o": 0.6
+      },
+      {
+       "t": "half-drilled (⅔)",
+       "x": 90,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        230,
+        90,
+        46
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "r": [
+        227,
+        44,
+        6,
+        92
+       ],
+       "f": "void",
+       "o": 0.6
+      },
+      {
+       "l": [
+        230,
+        20,
+        230,
+        40
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M230,40 l-4,-7 l8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "p": "M230,160 l-4,-7 l8,0 z",
+       "f": "ember"
+      },
+      {
+       "l": [
+        230,
+        160,
+        230,
+        140
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "from both sides",
+       "x": 230,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -314,28 +417,38 @@
    ],
    "steps": [
     {
-     "t": "Make a wide band",
-     "d": "Make a ring from wider-than-usual rectangular wire and solder the seam at the bottom with hard solder. Round it and check the size."
+     "t": "What it is",
+     "d": "A split shank divides into two or more bands as it rises to the head, giving a wide, open look while staying comfortable on the finger.",
+     "f": 0
     },
     {
-     "t": "Mark the split",
-     "d": "Mark a centre line round the band with dividers, and mark where the split starts on each side, the same distance from the bottom on both."
+     "t": "Design it",
+     "d": "Draw the shank from the side and top. Decide where the split starts, usually at the sides, and how far apart the bands spread under the head."
     },
     {
-     "t": "Saw the split",
-     "d": "Drill a small hole at each starting point and saw along the centre line up to the top, so the band divides into two strips."
+     "t": "Make the shank",
+     "d": "Make the shank from a wide, thick wire or strip. At the split point, saw down the middle of the strip toward the top."
     },
     {
-     "t": "Spread the strips",
-     "d": "Gently open the strips with a tapered tool or by bending, so they form a smooth V on each side. Keep both sides symmetrical."
+     "t": "Spread the bands",
+     "d": "Anneal and gently spread the two bands apart with a tapered tool or pliers, so they curve evenly outward.",
+     "f": 0
     },
     {
-     "t": "Add the head",
-     "d": "Solder a setting or head between the strips at the top, or let the strips curve round the stone themselves."
+     "t": "Shape the head area",
+     "d": "Bend each band so it meets the head at the right angle. Check symmetry from above."
     },
     {
-     "t": "File and finish",
-     "d": "File all edges smooth, round the inside of the split, check symmetry from the front and finish."
+     "t": "Fit the head",
+     "d": "File seats in the band tops for the head and solder it in place with a lower-melting solder."
+    },
+    {
+     "t": "Round and size",
+     "d": "Round the ring on a mandrel and check size, keeping the split even."
+    },
+    {
+     "t": "Finish",
+     "d": "File the inside of the split smooth, so it doesn't catch, and polish."
     }
    ],
    "specs": [
@@ -385,6 +498,63 @@
     "Both sides split at the same height.",
     "The two strips are the same width.",
     "The ring is symmetrical from the front."
+   ],
+   "figs": [
+    {
+     "cap": "A split shank: one band divides into two as it rises, spreading under the head.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,170 C80,170 70,90 120,60 L150,40",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M160,170 C240,170 250,90 200,60 L170,40",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M110,110 C100,80 120,60 150,48",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M210,110 C220,80 200,60 170,48",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        160,
+        32,
+        14
+       ],
+       "f": "mith",
+       "o": 0.7,
+       "s": "mith"
+      },
+      {
+       "t": "split starts",
+       "x": 300,
+       "y": 140,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "l": [
+        214,
+        112,
+        270,
+        130
+       ],
+       "s": "ember",
+       "w": 0.6
+      }
+     ]
+    }
    ]
   },
   {
