@@ -22,24 +22,37 @@
    ],
    "steps": [
     {
-     "t": "Burn out",
-     "d": "Invest and burn out the flask on the investment maker's schedule."
+     "t": "How it works",
+     "d": "A centrifugal caster spins the flask and crucible on an arm. When released, the spinning throws molten metal out of the crucible into the flask with force, filling fine detail and thin sections.",
+     "f": 0
     },
     {
-     "t": "Prepare the machine",
-     "d": "For centrifugal, balance the arm with the flask's weight and wind it the set number of turns. For vacuum, check the table pulls a good vacuum with the flask in place."
+     "t": "Balance the arm",
+     "d": "Put the hot flask, empty crucible and metal on the arm and slide the counterweight until the arm balances. An unbalanced arm wobbles and can throw metal."
     },
     {
-     "t": "Melt",
-     "d": "Melt the metal until it is fully liquid and spinning freely under the flame."
+     "t": "Wind the spring",
+     "d": "Wind the arm two to four turns, depending on the caster and the piece, and lock it with the pin."
     },
     {
-     "t": "Cast",
-     "d": "Centrifugal: release the arm while keeping the flame on the crucible. Vacuum: pour in one stream into the flask while the vacuum runs."
+     "t": "Melt the metal",
+     "d": "Melt the metal in the crucible with a torch, adding a pinch of flux. Get it fully liquid and spinning, slightly above its flow point."
+    },
+    {
+     "t": "Load the flask",
+     "d": "Take the flask from the kiln at casting temperature and place it in the cradle, sprue facing the crucible, with the button side against the crucible opening."
+    },
+    {
+     "t": "Release",
+     "d": "Keep heating until the moment of release, then lift the torch away and let the pin go, all in one motion. Step back and let the arm spin down on its own."
     },
     {
      "t": "Cool and quench",
-     "d": "Let the button lose its red colour, then quench the flask in water to break out the investment."
+     "d": "Wait until the button loses its red glow, then quench the flask in water to break out the investment."
+    },
+    {
+     "t": "Compare with vacuum",
+     "d": "Centrifugal casting suits small, fine pieces and heavier metals like gold and platinum. Vacuum casting is gentler and easier for beginners and larger trees."
     }
    ],
    "specs": [
@@ -66,8 +79,8 @@
     "Note the flask temperature and metal temperature for every cast so you can repeat good results."
    ],
    "safety": [
-    "Keep the centrifugal machine in an enclosure or behind a shield.",
-    "Wear a face shield, leather apron, gloves and closed shoes."
+    "Use a caster with a splash guard, and never stand in line with the arm.",
+    "Face shield, leather gloves and apron for every cast."
    ],
    "eras": [
     "modern"
@@ -89,6 +102,98 @@
     "All pieces filled completely with sharp detail.",
     "The surface is smooth with little porosity.",
     "The button is solid and the sprues are full."
+   ],
+   "figs": [
+    {
+     "cap": "Centrifugal casting: the spinning arm throws metal from the crucible into the flask; a counterweight balances the arm.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        100,
+        6
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        40,
+        96,
+        240,
+        8
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        250,
+        84,
+        30,
+        32
+       ],
+       "f": "metal"
+      },
+      {
+       "t": "counterweight",
+       "x": 265,
+       "y": 134,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M100,86 l30,6 l0,16 l-30,6 z",
+       "f": "ember",
+       "o": 0.7
+      },
+      {
+       "t": "crucible",
+       "x": 115,
+       "y": 76,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        50,
+        82,
+        44,
+        36
+       ],
+       "f": "silver",
+       "o": 0.5,
+       "s": "line"
+      },
+      {
+       "t": "flask",
+       "x": 72,
+       "y": 134,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M160,40 A60,60 0 0 1 220,100",
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "p": "M220,100 l-6,-8 l10,0 z",
+       "f": "mith"
+      },
+      {
+       "t": "spin",
+       "x": 210,
+       "y": 50,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

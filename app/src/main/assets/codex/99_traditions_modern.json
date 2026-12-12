@@ -7,25 +7,92 @@
    "level": 4,
    "time": "Hours per stone",
    "summary": "The traditional Indian method of setting stones in a bed of very pure gold foil (kundan), pressed in layer by layer round each stone, often with gold foil behind it to brighten it. It holds irregular stones without prongs and was the court style of Mughal jewellery.",
-   "tools": ["Steel pushers and burnishers", "Small spatulas", "Lac stick or setting cement", "Magnification"],
-   "materials": ["Kundan (24 ct gold foil strips)", "Lac or setting compound", "Stones, often flat-backed or irregular", "Foil for backing (optional)"],
-   "steps": [
-    {"t": "Prepare the frame", "d": "Make a gold frame with open cells for each stone, filled with lac (a natural resin) that supports the stone from below."},
-    {"t": "Back the stone", "d": "Place a piece of bright foil behind transparent stones if wanted, to reflect light through them."},
-    {"t": "Bed the stone", "d": "Warm the lac slightly and press the stone into its cell so it sits level."},
-    {"t": "Press in the kundan", "d": "Lay thin strips of pure gold foil round the stone and press them down into the gap with a pusher, layer on layer, until the stone is gripped."},
-    {"t": "Burnish", "d": "Burnish the gold smooth and shape it into a neat rim round the stone."},
-    {"t": "Finish", "d": "Clean away excess and polish the gold rim. The pure gold stays bright and doesn't need firing."}
+   "tools": [
+    "Steel pushers and burnishers",
+    "Small spatulas",
+    "Lac stick or setting cement",
+    "Magnification"
    ],
-   "specs": [["Kundan", "24 ct gold foil"], ["Support", "Lac bed under the stone"], ["Heat", "None on the stone"]],
-   "pitfalls": ["Gaps where the foil wasn't pushed in fully.", "Overheating the lac so the stone sinks unevenly.", "Lower-karat foil that won't compress."],
-   "tips": ["Practise with brass frames and glass stones and fine silver foil.", "Kundan pieces are often enamelled (meenakari) on the back."],
-   "safety": ["Warm lac gently; it smokes and burns if overheated."],
-   "eras": ["mughal", "modern"],
-   "related": ["bezel-setting", "high-karat-gold", "champleve"],
-   "prereqs": ["bezel-setting", "high-karat-gold"],
-   "practice": ["Set three glass stones in kundan in a brass frame.", "Set an irregular flat stone with foil backing."],
-   "checks": ["The stone is firm with no movement.", "The gold rim is smooth and even.", "No lac shows round the stone."]
+   "materials": [
+    "Kundan (24 ct gold foil strips)",
+    "Lac or setting compound",
+    "Stones, often flat-backed or irregular",
+    "Foil for backing (optional)"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the frame",
+     "d": "Make a gold frame with open cells for each stone, filled with lac (a natural resin) that supports the stone from below."
+    },
+    {
+     "t": "Back the stone",
+     "d": "Place a piece of bright foil behind transparent stones if wanted, to reflect light through them."
+    },
+    {
+     "t": "Bed the stone",
+     "d": "Warm the lac slightly and press the stone into its cell so it sits level."
+    },
+    {
+     "t": "Press in the kundan",
+     "d": "Lay thin strips of pure gold foil round the stone and press them down into the gap with a pusher, layer on layer, until the stone is gripped."
+    },
+    {
+     "t": "Burnish",
+     "d": "Burnish the gold smooth and shape it into a neat rim round the stone."
+    },
+    {
+     "t": "Finish",
+     "d": "Clean away excess and polish the gold rim. The pure gold stays bright and doesn't need firing."
+    }
+   ],
+   "specs": [
+    [
+     "Kundan",
+     "24 ct gold foil"
+    ],
+    [
+     "Support",
+     "Lac bed under the stone"
+    ],
+    [
+     "Heat",
+     "None on the stone"
+    ]
+   ],
+   "pitfalls": [
+    "Gaps where the foil wasn't pushed in fully.",
+    "Overheating the lac so the stone sinks unevenly.",
+    "Lower-karat foil that won't compress."
+   ],
+   "tips": [
+    "Practise with brass frames and glass stones and fine silver foil.",
+    "Kundan pieces are often enamelled (meenakari) on the back."
+   ],
+   "safety": [
+    "Warm lac gently; it smokes and burns if overheated."
+   ],
+   "eras": [
+    "mughal",
+    "modern"
+   ],
+   "related": [
+    "bezel-setting",
+    "high-karat-gold",
+    "champleve"
+   ],
+   "prereqs": [
+    "bezel-setting",
+    "high-karat-gold"
+   ],
+   "practice": [
+    "Set three glass stones in kundan in a brass frame.",
+    "Set an irregular flat stone with foil backing."
+   ],
+   "checks": [
+    "The stone is firm with no movement.",
+    "The gold rim is smooth and even.",
+    "No lac shows round the stone."
+   ]
   },
   {
    "id": "guilloche-enamel",
@@ -34,25 +101,389 @@
    "level": 5,
    "time": "Days",
    "summary": "Transparent enamel fired over a finely engraved or engine-turned pattern, so the pattern shimmers through the colour. It's famous from Fabergé, and needs perfectly matched, thin layers of transparent enamel.",
-   "tools": ["Engraved or engine-turned metal (or a hand-engraved pattern)", "Kiln", "Sifter and wet-packing tools", "Stones for finishing"],
-   "materials": ["Fine silver or high-karat gold", "Transparent enamels, finely washed", "Flux"],
-   "steps": [
-    {"t": "Prepare the pattern", "d": "Cut a regular pattern of fine lines into fine silver or gold, by hand engraving or engine turning, and leave a frame round the edge."},
-    {"t": "Clean thoroughly", "d": "Degrease and clean the metal; any fingerprint shows under transparent enamel."},
-    {"t": "Lay thin even coats", "d": "Wet-pack or sift very thin, even coats of a single transparent colour, firing each coat."},
-    {"t": "Build to level", "d": "Build up coats until the enamel just covers the pattern and is level with the frame. Thicker enamel hides the pattern."},
-    {"t": "Stone flat", "d": "Stone the surface flat and level with the metal edge."},
-    {"t": "Gloss fire", "d": "Clean and fire once more to bring back the gloss."}
+   "tools": [
+    "Engraved or engine-turned metal (or a hand-engraved pattern)",
+    "Kiln",
+    "Sifter and wet-packing tools",
+    "Stones for finishing"
    ],
-   "specs": [["Enamel", "Transparent, finely washed"], ["Coats", "Many thin, even coats"], ["Metal", "Fine silver or high-karat gold"]],
-   "pitfalls": ["Thick coats that hide the pattern.", "Unwashed enamel that makes it cloudy.", "Uneven coats that show as dark and light patches."],
-   "tips": ["Test each transparent colour over a patterned test tile first.", "Pale colours show the pattern best."],
-   "safety": ["Use tongs and heat gloves at the kiln."],
-   "eras": ["edwardian", "art-deco", "modern"],
-   "related": ["basse-taille", "enamel-stoning", "florentine-finish"],
-   "prereqs": ["basse-taille", "enamel-stoning"],
-   "practice": ["Make a guilloché test tile in three transparent colours.", "Enamel a small pendant over an engraved sunburst."],
-   "checks": ["The pattern shimmers evenly through the enamel.", "The colour is even, with no dark patches.", "The surface is level and glossy."]
+   "materials": [
+    "Fine silver or high-karat gold",
+    "Transparent enamels, finely washed",
+    "Flux"
+   ],
+   "steps": [
+    {
+     "t": "What it is",
+     "d": "Guilloché enamel is a translucent enamel laid over metal that has been engine-turned into a fine repeating pattern. The pattern shimmers through the enamel, as in Fabergé's work."
+    },
+    {
+     "t": "Get the ground",
+     "d": "The pattern is cut on a rose engine or straight-line engine by a specialist, or bought as engine-turned blanks. Hand engraving with a liner can imitate it on small areas.",
+     "f": 0
+    },
+    {
+     "t": "Choose translucent enamels",
+     "d": "Use clear, translucent colours made for the metal, usually fine silver or high-carat gold. Opaque enamel would hide the pattern."
+    },
+    {
+     "t": "Clean perfectly",
+     "d": "Degrease and pickle. Any dirt in the grooves shows through as dark specks."
+    },
+    {
+     "t": "Lay a thin first coat",
+     "d": "Wet-pack a thin, even layer that just fills the grooves. Too thick a first coat traps bubbles in the pattern."
+    },
+    {
+     "t": "Fire and build",
+     "d": "Fire, then add further thin coats until the enamel is level with the surround, usually three to five coats.",
+     "f": 0
+    },
+    {
+     "t": "Stone and glaze",
+     "d": "Stone the surface flat with diamond files or alundum stones under water, then fire once more to glaze."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish the metal borders. Some pieces get a final layer of clear flux for depth."
+    }
+   ],
+   "specs": [
+    [
+     "Enamel",
+     "Transparent, finely washed"
+    ],
+    [
+     "Coats",
+     "Many thin, even coats"
+    ],
+    [
+     "Metal",
+     "Fine silver or high-karat gold"
+    ]
+   ],
+   "pitfalls": [
+    "Thick coats that hide the pattern.",
+    "Unwashed enamel that makes it cloudy.",
+    "Uneven coats that show as dark and light patches."
+   ],
+   "tips": [
+    "Test each transparent colour over a patterned test tile first.",
+    "Pale colours show the pattern best."
+   ],
+   "safety": [
+    "Use tongs and heat gloves at the kiln."
+   ],
+   "eras": [
+    "edwardian",
+    "art-deco",
+    "modern"
+   ],
+   "related": [
+    "basse-taille",
+    "enamel-stoning",
+    "florentine-finish"
+   ],
+   "prereqs": [
+    "basse-taille",
+    "enamel-stoning"
+   ],
+   "practice": [
+    "Make a guilloché test tile in three transparent colours.",
+    "Enamel a small pendant over an engraved sunburst."
+   ],
+   "checks": [
+    "The pattern shimmers evenly through the enamel.",
+    "The colour is even, with no dark patches.",
+    "The surface is level and glossy."
+   ],
+   "figs": [
+    {
+     "cap": "Guilloché: an engine-turned pattern under translucent enamel. The grooves catch the light and shimmer through the glass.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        75
+       ],
+       "f": "silver",
+       "o": 0.5
+      },
+      {
+       "c": [
+        160,
+        90,
+        8
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        14
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        20
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        26
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        32
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        38
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        44
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        50
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        56
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        62
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        68
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        74
+       ],
+       "s": "void",
+       "w": 0.8,
+       "o": 0.6
+      },
+      {
+       "l": [
+        160,
+        90,
+        235.0,
+        90.0
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160,
+        90,
+        224.95248436102474,
+        127.49899699099744
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160,
+        90,
+        197.50200599117773,
+        154.95074708298336
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160,
+        90,
+        160.00347450961598,
+        164.99999991951856
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160,
+        90,
+        122.50401208966215,
+        154.95422149966697
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160,
+        90,
+        95.05099033445353,
+        127.50501491087226
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160,
+        90,
+        85.00000032192578,
+        90.00694901922454
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160,
+        90,
+        95.04404150109377,
+        52.507021250794544
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160,
+        90,
+        122.49197624992536,
+        25.052727891282174
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160,
+        90,
+        159.98957647118183,
+        15.00000072433302
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160,
+        90,
+        197.48996950760665,
+        25.04230464126114
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "l": [
+        160,
+        90,
+        224.94553441250122,
+        52.48896749122173
+       ],
+       "s": "void",
+       "w": 0.6,
+       "o": 0.5
+      },
+      {
+       "c": [
+        160,
+        90,
+        75
+       ],
+       "f": "blue",
+       "o": 0.35
+      },
+      {
+       "t": "translucent enamel over the pattern",
+       "x": 160,
+       "y": 176,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "celtic-knotwork",
@@ -61,25 +492,88 @@
    "level": 3,
    "time": "Half a day",
    "summary": "Drawing interlaced knot patterns on a grid and turning them into pierced, engraved or chased metalwork. It combines drawing, piercing and surface work, and is a much-requested style.",
-   "tools": ["Graph paper, pencil and compass", "Piercing saw and fine blades", "Needle files", "Gravers or chasing tools for the over-and-under detail"],
-   "materials": ["Sheet, 0.8–1.2 mm", "Glue stick for the design"],
-   "steps": [
-    {"t": "Draw the grid", "d": "Draw a grid of dots on graph paper and mark which lines are the knot's 'walls'."},
-    {"t": "Draw the path", "d": "Draw the band so it runs diagonally between the dots and turns at the walls. Every crossing alternates over and under."},
-    {"t": "Thicken the band", "d": "Draw parallel lines on each side of the path to give it width, and erase where it passes under."},
-    {"t": "Transfer and drill", "d": "Glue the design to the metal and drill a small hole in each space to be cut out."},
-    {"t": "Pierce", "d": "Saw out each space carefully, keeping the band an even width."},
-    {"t": "Show over and under", "d": "Engrave or chase a small dip where each band goes under another, so the interlace reads clearly."}
+   "tools": [
+    "Graph paper, pencil and compass",
+    "Piercing saw and fine blades",
+    "Needle files",
+    "Gravers or chasing tools for the over-and-under detail"
    ],
-   "specs": [["Crossings", "Always alternate over and under"], ["Band", "Even width throughout"]],
-   "pitfalls": ["Crossings that don't alternate.", "Bands that narrow and break when pierced.", "Too many tiny spaces for the sheet's thickness."],
-   "tips": ["Start with a simple four-cord plait.", "Oxidise and polish to make the interlace stand out."],
-   "safety": ["Keep fingers behind the saw blade."],
-   "eras": ["celtic", "viking", "medieval", "modern"],
-   "related": ["piercing-saw", "jewellery-drawing", "engraving-layout"],
-   "prereqs": ["jewellery-drawing", "piercing-saw"],
-   "practice": ["Draw and pierce a four-cord plait pendant.", "Draw a square knot panel and engrave the crossings."],
-   "checks": ["Every crossing alternates.", "The band is an even width.", "The cut edges are clean and smooth."]
+   "materials": [
+    "Sheet, 0.8–1.2 mm",
+    "Glue stick for the design"
+   ],
+   "steps": [
+    {
+     "t": "Draw the grid",
+     "d": "Draw a grid of dots on graph paper and mark which lines are the knot's 'walls'."
+    },
+    {
+     "t": "Draw the path",
+     "d": "Draw the band so it runs diagonally between the dots and turns at the walls. Every crossing alternates over and under."
+    },
+    {
+     "t": "Thicken the band",
+     "d": "Draw parallel lines on each side of the path to give it width, and erase where it passes under."
+    },
+    {
+     "t": "Transfer and drill",
+     "d": "Glue the design to the metal and drill a small hole in each space to be cut out."
+    },
+    {
+     "t": "Pierce",
+     "d": "Saw out each space carefully, keeping the band an even width."
+    },
+    {
+     "t": "Show over and under",
+     "d": "Engrave or chase a small dip where each band goes under another, so the interlace reads clearly."
+    }
+   ],
+   "specs": [
+    [
+     "Crossings",
+     "Always alternate over and under"
+    ],
+    [
+     "Band",
+     "Even width throughout"
+    ]
+   ],
+   "pitfalls": [
+    "Crossings that don't alternate.",
+    "Bands that narrow and break when pierced.",
+    "Too many tiny spaces for the sheet's thickness."
+   ],
+   "tips": [
+    "Start with a simple four-cord plait.",
+    "Oxidise and polish to make the interlace stand out."
+   ],
+   "safety": [
+    "Keep fingers behind the saw blade."
+   ],
+   "eras": [
+    "celtic",
+    "viking",
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "piercing-saw",
+    "jewellery-drawing",
+    "engraving-layout"
+   ],
+   "prereqs": [
+    "jewellery-drawing",
+    "piercing-saw"
+   ],
+   "practice": [
+    "Draw and pierce a four-cord plait pendant.",
+    "Draw a square knot panel and engrave the crossings."
+   ],
+   "checks": [
+    "Every crossing alternates.",
+    "The band is an even width.",
+    "The cut edges are clean and smooth."
+   ]
   },
   {
    "id": "resin-inlay",
@@ -88,25 +582,85 @@
    "level": 2,
    "time": "1–2 hours plus curing",
    "summary": "Filling cells or channels in metal with coloured resin, sometimes mixed with crushed stone, shell, wood or metal flakes. It gives colour without a kiln and is popular in modern work.",
-   "tools": ["Mixing cups and sticks", "Fine applicator or toothpick", "Heat gun or torch for bubbles", "Files and sanding sticks"],
-   "materials": ["Jewellery-grade epoxy or UV resin", "Pigments, crushed stone or inclusions", "Tape to seal openings"],
-   "steps": [
-    {"t": "Prepare the cells", "d": "Make the cells with a back, or seal open backs with tape. Roughen and clean the metal so the resin grips."},
-    {"t": "Mix the resin", "d": "Mix the resin exactly to the maker's ratio, slowly to avoid bubbles, then add pigment or inclusions."},
-    {"t": "Fill", "d": "Fill each cell slightly proud with a fine applicator."},
-    {"t": "Pop bubbles", "d": "Pass a heat gun or quick soft flame over the surface to bring bubbles up and pop them."},
-    {"t": "Cure", "d": "Cure fully, under UV or at room temperature, for the time given."},
-    {"t": "Level and polish", "d": "File or sand the resin level with the metal, then polish it, or add a thin top coat for gloss."}
+   "tools": [
+    "Mixing cups and sticks",
+    "Fine applicator or toothpick",
+    "Heat gun or torch for bubbles",
+    "Files and sanding sticks"
    ],
-   "specs": [["Mix", "Exact ratio, stirred slowly"], ["Fill", "Slightly proud"]],
-   "pitfalls": ["Wrong ratio, so resin stays soft.", "Bubbles trapped under the surface.", "Heating metal after resin is in."],
-   "tips": ["Do all soldering before resin goes in.", "Crushed turquoise in resin is a common reconstituted inlay; tell customers what it is."],
-   "safety": ["Wear gloves and ventilate; uncured resin can cause skin allergies."],
-   "eras": ["modern"],
-   "related": ["inlay", "cold-enamel", "box-construction"],
-   "prereqs": ["box-construction"],
-   "practice": ["Inlay three cells with different colours.", "Inlay crushed stone in a ring channel."],
-   "checks": ["The resin is level with the metal and fully cured.", "There are no bubbles or gaps.", "Colours stay inside their cells."]
+   "materials": [
+    "Jewellery-grade epoxy or UV resin",
+    "Pigments, crushed stone or inclusions",
+    "Tape to seal openings"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the cells",
+     "d": "Make the cells with a back, or seal open backs with tape. Roughen and clean the metal so the resin grips."
+    },
+    {
+     "t": "Mix the resin",
+     "d": "Mix the resin exactly to the maker's ratio, slowly to avoid bubbles, then add pigment or inclusions."
+    },
+    {
+     "t": "Fill",
+     "d": "Fill each cell slightly proud with a fine applicator."
+    },
+    {
+     "t": "Pop bubbles",
+     "d": "Pass a heat gun or quick soft flame over the surface to bring bubbles up and pop them."
+    },
+    {
+     "t": "Cure",
+     "d": "Cure fully, under UV or at room temperature, for the time given."
+    },
+    {
+     "t": "Level and polish",
+     "d": "File or sand the resin level with the metal, then polish it, or add a thin top coat for gloss."
+    }
+   ],
+   "specs": [
+    [
+     "Mix",
+     "Exact ratio, stirred slowly"
+    ],
+    [
+     "Fill",
+     "Slightly proud"
+    ]
+   ],
+   "pitfalls": [
+    "Wrong ratio, so resin stays soft.",
+    "Bubbles trapped under the surface.",
+    "Heating metal after resin is in."
+   ],
+   "tips": [
+    "Do all soldering before resin goes in.",
+    "Crushed turquoise in resin is a common reconstituted inlay; tell customers what it is."
+   ],
+   "safety": [
+    "Wear gloves and ventilate; uncured resin can cause skin allergies."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "inlay",
+    "cold-enamel",
+    "box-construction"
+   ],
+   "prereqs": [
+    "box-construction"
+   ],
+   "practice": [
+    "Inlay three cells with different colours.",
+    "Inlay crushed stone in a ring channel."
+   ],
+   "checks": [
+    "The resin is level with the metal and fully cured.",
+    "There are no bubbles or gaps.",
+    "Colours stay inside their cells."
+   ]
   },
   {
    "id": "titanium-anodising",
@@ -115,25 +669,90 @@
    "level": 2,
    "time": "30–60 min",
    "summary": "Colouring titanium or niobium with an electric current in a mild electrolyte, which grows a thin oxide layer whose thickness creates colour. It gives bright blues, golds and purples without dyes, and niobium is safe for sensitive ears.",
-   "tools": ["Adjustable DC power supply (up to about 100 V)", "Stainless steel cathode", "Plastic container", "Titanium or niobium hook or clip", "Brush for paint-on anodising (optional)"],
-   "materials": ["Titanium or niobium parts", "Electrolyte such as trisodium phosphate or a commercial solution", "Degreaser"],
-   "steps": [
-    {"t": "Clean thoroughly", "d": "Degrease and clean the metal; fingerprints stop the colour forming evenly."},
-    {"t": "Connect", "d": "Connect the part to the positive terminal with a titanium clip, and the stainless cathode to the negative."},
-    {"t": "Set the voltage", "d": "Each voltage gives a colour; for example, around 15–20 V gives bronze and blues appear in the 20s, but check a voltage chart for your metal."},
-    {"t": "Dip and hold", "d": "Lower the part into the electrolyte for a few seconds. The colour forms almost at once."},
-    {"t": "Rinse and check", "d": "Rinse and look at the colour. Go to a higher voltage for the next colour; you can't go back down without stripping."},
-    {"t": "Mask for patterns", "d": "Mask areas with tape or resist, or paint electrolyte on with a brush connected to the cathode, for several colours on one piece."}
+   "tools": [
+    "Adjustable DC power supply (up to about 100 V)",
+    "Stainless steel cathode",
+    "Plastic container",
+    "Titanium or niobium hook or clip",
+    "Brush for paint-on anodising (optional)"
    ],
-   "specs": [["Metal", "Titanium or niobium"], ["Colour", "Set by voltage"], ["Order", "Low voltage colours first"]],
-   "pitfalls": ["Dirty metal giving patchy colour.", "Going too high and losing the colour you wanted.", "Touching the part while the power is on."],
-   "tips": ["Make a voltage test strip for your metal and solution.", "Anodised colour wears on rubbing surfaces; use it where it won't be scratched."],
-   "safety": ["High voltages can give shocks; turn off the power before handling, and never touch both leads."],
-   "eras": ["modern"],
-   "related": ["electroplating", "patina", "protective-coatings"],
-   "prereqs": ["electroplating"],
-   "practice": ["Make a colour strip from 10 V to 90 V on titanium.", "Anodise a pair of niobium ear wires to match."],
-   "checks": ["The colour is even.", "Matching pieces are the same colour.", "Masked edges are crisp."]
+   "materials": [
+    "Titanium or niobium parts",
+    "Electrolyte such as trisodium phosphate or a commercial solution",
+    "Degreaser"
+   ],
+   "steps": [
+    {
+     "t": "Clean thoroughly",
+     "d": "Degrease and clean the metal; fingerprints stop the colour forming evenly."
+    },
+    {
+     "t": "Connect",
+     "d": "Connect the part to the positive terminal with a titanium clip, and the stainless cathode to the negative."
+    },
+    {
+     "t": "Set the voltage",
+     "d": "Each voltage gives a colour; for example, around 15–20 V gives bronze and blues appear in the 20s, but check a voltage chart for your metal."
+    },
+    {
+     "t": "Dip and hold",
+     "d": "Lower the part into the electrolyte for a few seconds. The colour forms almost at once."
+    },
+    {
+     "t": "Rinse and check",
+     "d": "Rinse and look at the colour. Go to a higher voltage for the next colour; you can't go back down without stripping."
+    },
+    {
+     "t": "Mask for patterns",
+     "d": "Mask areas with tape or resist, or paint electrolyte on with a brush connected to the cathode, for several colours on one piece."
+    }
+   ],
+   "specs": [
+    [
+     "Metal",
+     "Titanium or niobium"
+    ],
+    [
+     "Colour",
+     "Set by voltage"
+    ],
+    [
+     "Order",
+     "Low voltage colours first"
+    ]
+   ],
+   "pitfalls": [
+    "Dirty metal giving patchy colour.",
+    "Going too high and losing the colour you wanted.",
+    "Touching the part while the power is on."
+   ],
+   "tips": [
+    "Make a voltage test strip for your metal and solution.",
+    "Anodised colour wears on rubbing surfaces; use it where it won't be scratched."
+   ],
+   "safety": [
+    "High voltages can give shocks; turn off the power before handling, and never touch both leads."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "electroplating",
+    "patina",
+    "protective-coatings"
+   ],
+   "prereqs": [
+    "electroplating"
+   ],
+   "practice": [
+    "Make a colour strip from 10 V to 90 V on titanium.",
+    "Anodise a pair of niobium ear wires to match."
+   ],
+   "checks": [
+    "The colour is even.",
+    "Matching pieces are the same colour.",
+    "Masked edges are crisp."
+   ]
   },
   {
    "id": "metal-clay",
@@ -142,25 +761,91 @@
    "level": 1,
    "time": "1–3 hours plus firing",
    "summary": "Modelling with clay made of fine silver particles and binder, then drying and firing it so it becomes solid fine silver. It's a quick way to make textured and sculpted pieces with few tools, and a good first step for some learners.",
-   "tools": ["Non-stick work surface and roller", "Spacers (playing cards or slats)", "Texture sheets", "Craft knife", "Kiln or torch (for small pieces)", "Brass brush"],
-   "materials": ["Silver metal clay", "Olive oil or balm to stop sticking", "Water and paste (slip) for joins"],
-   "steps": [
-    {"t": "Roll and texture", "d": "Oil your hands and tools lightly, roll the clay between spacers to an even thickness, and press in a texture."},
-    {"t": "Cut and shape", "d": "Cut the shape with a knife or cutter and make any holes for bails now. Join parts with a little slip."},
-    {"t": "Dry completely", "d": "Let it dry fully, then refine edges with files and sandpaper while it is still in the dry, fragile state."},
-    {"t": "Fire", "d": "Fire in a kiln at the temperature and time for that clay, or torch-fire small pieces as the maker allows. The binder burns away and the silver sinters."},
-    {"t": "Allow for shrinkage", "d": "Expect the piece to shrink, typically about 8–15% depending on the brand. Rings must be made larger."},
-    {"t": "Finish", "d": "Brass-brush, burnish or tumble to bring up the silver shine, and oxidise if you like."}
+   "tools": [
+    "Non-stick work surface and roller",
+    "Spacers (playing cards or slats)",
+    "Texture sheets",
+    "Craft knife",
+    "Kiln or torch (for small pieces)",
+    "Brass brush"
    ],
-   "specs": [["Shrinkage", "About 8–15% by brand"], ["Before firing", "Completely dry"], ["Result", "Fine silver"]],
-   "pitfalls": ["Firing damp clay, which cracks or blisters.", "Forgetting shrinkage on rings.", "Under-firing, which leaves weak, brittle silver."],
-   "tips": ["Keep unused clay wrapped tightly; it dries quickly.", "Fired metal clay can be soldered and set like other fine silver."],
-   "safety": ["Use a kiln in a ventilated area while the binder burns out."],
-   "eras": ["modern"],
-   "related": ["fusing-silver", "stamping-texturing", "tumble-finishing"],
-   "prereqs": ["workshop-safety"],
-   "practice": ["Make a textured pendant and fire it.", "Make a ring in metal clay that fits after shrinkage."],
-   "checks": ["The fired piece is strong and doesn't bend easily.", "The texture is crisp.", "Rings come out the right size."]
+   "materials": [
+    "Silver metal clay",
+    "Olive oil or balm to stop sticking",
+    "Water and paste (slip) for joins"
+   ],
+   "steps": [
+    {
+     "t": "Roll and texture",
+     "d": "Oil your hands and tools lightly, roll the clay between spacers to an even thickness, and press in a texture."
+    },
+    {
+     "t": "Cut and shape",
+     "d": "Cut the shape with a knife or cutter and make any holes for bails now. Join parts with a little slip."
+    },
+    {
+     "t": "Dry completely",
+     "d": "Let it dry fully, then refine edges with files and sandpaper while it is still in the dry, fragile state."
+    },
+    {
+     "t": "Fire",
+     "d": "Fire in a kiln at the temperature and time for that clay, or torch-fire small pieces as the maker allows. The binder burns away and the silver sinters."
+    },
+    {
+     "t": "Allow for shrinkage",
+     "d": "Expect the piece to shrink, typically about 8–15% depending on the brand. Rings must be made larger."
+    },
+    {
+     "t": "Finish",
+     "d": "Brass-brush, burnish or tumble to bring up the silver shine, and oxidise if you like."
+    }
+   ],
+   "specs": [
+    [
+     "Shrinkage",
+     "About 8–15% by brand"
+    ],
+    [
+     "Before firing",
+     "Completely dry"
+    ],
+    [
+     "Result",
+     "Fine silver"
+    ]
+   ],
+   "pitfalls": [
+    "Firing damp clay, which cracks or blisters.",
+    "Forgetting shrinkage on rings.",
+    "Under-firing, which leaves weak, brittle silver."
+   ],
+   "tips": [
+    "Keep unused clay wrapped tightly; it dries quickly.",
+    "Fired metal clay can be soldered and set like other fine silver."
+   ],
+   "safety": [
+    "Use a kiln in a ventilated area while the binder burns out."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "fusing-silver",
+    "stamping-texturing",
+    "tumble-finishing"
+   ],
+   "prereqs": [
+    "workshop-safety"
+   ],
+   "practice": [
+    "Make a textured pendant and fire it.",
+    "Make a ring in metal clay that fits after shrinkage."
+   ],
+   "checks": [
+    "The fired piece is strong and doesn't bend easily.",
+    "The texture is crisp.",
+    "Rings come out the right size."
+   ]
   }
  ]
 }

@@ -392,28 +392,38 @@
    ],
    "steps": [
     {
-     "t": "Cut and shape",
-     "d": "Cut the rod to about 10–12 cm, then file and grind the working end to the shape you want."
+     "t": "Why make your own",
+     "d": "Hand-made punches give marks no one else has: your own textures, small motifs, a maker's mark. They are cheap to make from tool steel."
     },
     {
-     "t": "Smooth the face",
-     "d": "Sand the face smooth; every mark on the punch transfers to the work."
+     "t": "Choose the steel",
+     "d": "Use tool steel rod such as O1 or W1, about 4 to 6 mm, or old drill shanks and nails for practice. Cut it to about 100 mm long."
+    },
+    {
+     "t": "Shape the end",
+     "d": "File or grind the end to the outline of your mark. Dome it slightly so only the design strikes. Keep the punch's other end square for the hammer.",
+     "f": 0
+    },
+    {
+     "t": "Cut the design",
+     "d": "Cut the pattern into the face with needle files, gravers or a small cut-off disc. Remember a punch prints a mirror image, especially for letters."
+    },
+    {
+     "t": "Test it soft",
+     "d": "Strike it into copper before hardening. Adjust the design until you like the mark."
     },
     {
      "t": "Harden",
-     "d": "Heat the working end to cherry red, until a magnet no longer sticks, then quench in the medium the steel needs."
-    },
-    {
-     "t": "Clean",
-     "d": "Sand the end bright so you can see the temper colours."
+     "d": "Heat the working end to bright cherry red, until a magnet no longer sticks, and quench it straight down in oil or water, as the steel needs.",
+     "f": 0
     },
     {
      "t": "Temper",
-     "d": "Heat gently from further up the shank and watch the colours run towards the tip. Quench when the tip is straw to bronze."
+     "d": "Clean the end bright with sandpaper, then heat gently from the middle of the punch so colours run toward the tip. Quench when the tip turns straw to bronze."
     },
     {
-     "t": "Test",
-     "d": "Strike some scrap copper. The face shouldn't chip or deform."
+     "t": "Finish",
+     "d": "Polish the face, and chamfer the striking end so it doesn't mushroom. Label the punch."
     }
    ],
    "specs": [
@@ -440,8 +450,8 @@
     "Make a set of linear tracers and planishers first; they're the most used."
    ],
    "safety": [
-    "Hot oil quenching can flare: quench outdoors or with a lid ready.",
-    "Wear eye protection when grinding and striking hardened steel."
+    "Quench oil can flare; quench with a lid nearby and away from anything flammable.",
+    "Wear eye protection when grinding and striking."
    ],
    "eras": [
     "modern"
@@ -461,6 +471,134 @@
    "checks": [
     "The working face is smooth and polished.",
     "The punch doesn't deform after 100 strikes."
+   ],
+   "figs": [
+    {
+     "cap": "Hardening and tempering: harden at cherry red, then temper by heating behind the tip until straw or bronze colours reach the working end.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        80,
+        240,
+        22
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M260,80 l20,6 l0,10 l-20,6 z",
+       "f": "steel"
+      },
+      {
+       "r": [
+        150,
+        80,
+        22,
+        22
+       ],
+       "f": "blue"
+      },
+      {
+       "r": [
+        172,
+        80,
+        22,
+        22
+       ],
+       "f": "red"
+      },
+      {
+       "r": [
+        194,
+        80,
+        22,
+        22
+       ],
+       "f": "ember"
+      },
+      {
+       "r": [
+        216,
+        80,
+        22,
+        22
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        238,
+        80,
+        22,
+        22
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "blue",
+       "x": 161,
+       "y": 120,
+       "c": "blue",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "purple",
+       "x": 183,
+       "y": 72,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bronze",
+       "x": 205,
+       "y": 120,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "straw",
+       "x": 238,
+       "y": 72,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M150,150 C150,130 140,130 140,110",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "heat here",
+       "x": 140,
+       "y": 166,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "tip",
+       "x": 285,
+       "y": 74,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "hammer end",
+       "x": 40,
+       "y": 70,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

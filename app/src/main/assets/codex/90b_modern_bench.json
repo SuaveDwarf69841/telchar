@@ -111,28 +111,38 @@
    ],
    "steps": [
     {
-     "t": "Make the base band",
-     "d": "Make a band a half size larger than usual, as wide bands fit tighter, and solder it closed."
+     "t": "How it works",
+     "d": "A spinner ring is a wide inner band with a narrower outer band that turns freely around it. The edges of the inner band are flared over to trap the outer band.",
+     "f": 0
     },
     {
-     "t": "Make the spinners",
-     "d": "Make thin rings that slide onto the band with a little play, and solder them closed."
+     "t": "Make the inner band",
+     "d": "Cut a strip about 8 to 10 mm wide and at least 1.2 mm thick, make it into a ring one size smaller than the finished size, and solder it closed. Round it on a mandrel."
     },
     {
-     "t": "Fit the spinners",
-     "d": "Slide the spinners onto the base band."
+     "t": "Make the outer band",
+     "d": "Make a narrower band, about 2 to 3 mm narrower than the inner band, that slides over the inner band with a little play. Texture or decorate it before fitting."
     },
     {
-     "t": "Flare one edge",
-     "d": "Support the band on a mandrel or stake and flare one edge outward with a large ball punch, working round evenly."
+     "t": "Fit the spinner",
+     "d": "Slide the outer band onto the inner band and centre it."
     },
     {
-     "t": "Flare the other edge",
-     "d": "Flare the other edge the same, so the spinners can't come off but still turn freely."
+     "t": "Flare the edges",
+     "d": "Put the ring on a steel ring mandrel or a doming punch held in a vice, and flare one edge of the inner band outward with a round-faced hammer or a flaring tool, working round evenly.",
+     "f": 0
+    },
+    {
+     "t": "Flare the other side",
+     "d": "Turn the ring over and flare the other edge. Stop when the outer band can't slip off but still turns freely."
+    },
+    {
+     "t": "Size up",
+     "d": "Flaring stretches the ring slightly. Check the size on the mandrel and adjust if needed by stretching gently."
     },
     {
      "t": "Finish",
-     "d": "Polish or texture the band and spinners for contrast."
+     "d": "Polish the flared edges and inside of the band, and make sure the spinner still turns. Tumbling helps polish both bands without jamming."
     }
    ],
    "specs": [
@@ -179,6 +189,60 @@
    "checks": [
     "Spinners turn freely without wobbling.",
     "The edges are evenly flared."
+   ],
+   "figs": [
+    {
+     "cap": "Spinner ring in cross-section: the inner band's edges are flared over so the narrower outer band turns but can't slide off.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,94 L80,110 L240,110 L260,94 L260,108 L244,124 L76,124 L60,108 Z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        96,
+        92,
+        128,
+        18
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "inner band, flared edges",
+       "x": 160,
+       "y": 150,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "outer spinner",
+       "x": 160,
+       "y": 80,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "flare",
+       "x": 50,
+       "y": 86,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "flare",
+       "x": 270,
+       "y": 86,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

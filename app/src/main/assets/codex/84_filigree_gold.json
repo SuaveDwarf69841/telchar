@@ -21,28 +21,38 @@
    ],
    "steps": [
     {
+     "t": "What frames do",
+     "d": "In filigree, the frame is the strong outline that holds the fine fill wires. Dividers are heavier wires inside the frame that split it into cells. Together they carry the piece's strength."
+    },
+    {
+     "t": "Choose the wire",
+     "d": "Use a heavier, usually plain or square wire for frames, about two to three times the thickness of the fill. Twisted and flattened wire is often used for inner dividers."
+    },
+    {
      "t": "Draw the design",
-     "d": "Draw the outline and the cells it will be divided into, full size."
+     "d": "Draw the outline and cells at full size. Plan cells small enough that the fill wires can be packed tightly, usually no wider than about 10 mm.",
+     "f": 0
     },
     {
      "t": "Bend the frame",
-     "d": "Bend the frame wire to the outline and solder the joint with hard solder."
+     "d": "Bend the frame wire to the drawing with flat and round-nose pliers, starting from a corner. Check it against the drawing as you go."
     },
     {
-     "t": "Add the dividers",
-     "d": "Bend inner walls to split the frame into cells and solder them in, so each cell is small enough to fill."
+     "t": "Solder the frame",
+     "d": "Close the frame and solder the join with hard solder. File it flat on both faces on a flat file so everything sits level."
     },
     {
-     "t": "Flatten",
-     "d": "Check the frame sits flat on the block and true it if needed."
+     "t": "Fit dividers",
+     "d": "Cut and bend each divider to touch the frame snugly at both ends, then solder them in with medium solder.",
+     "f": 0
     },
     {
-     "t": "Fill the cells",
-     "d": "Pack each cell tightly with coils and scrolls so every piece touches its neighbours and the walls."
+     "t": "Check it's flat",
+     "d": "Lay the frame on a flat steel block. Tap it down with a mallet if it rocks; a twisted frame makes filling much harder."
     },
     {
-     "t": "Solder the infill",
-     "d": "Solder the filled frame with powder solder in one even firing."
+     "t": "Ready for fill",
+     "d": "Pickle and clean. The frame is now ready to be packed with fill wires and soldered with filigree powder."
     }
    ],
    "specs": [
@@ -92,6 +102,59 @@
    "checks": [
     "Frames are symmetrical and joints invisible.",
     "Scrolls fill the frame with even spacing."
+   ],
+   "figs": [
+    {
+     "cap": "Filigree frame and dividers: a heavy outline split into small cells, each soon packed tightly with fine fill wire.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,20 C240,20 280,90 160,160 C40,90 80,20 160,20 Z",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        160,
+        20,
+        160,
+        160
+       ],
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M96,70 Q160,90 224,70",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "t": "frame",
+       "x": 260,
+       "y": 40,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "dividers",
+       "x": 168,
+       "y": 100,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "cells ≲ 10 mm",
+       "x": 160,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

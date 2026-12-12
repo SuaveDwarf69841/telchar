@@ -382,28 +382,37 @@
    ],
    "steps": [
     {
-     "t": "Identify the stones",
-     "d": "Check what stones are in the piece and whether any are treated, filled or porous."
+     "t": "Know what's in the piece",
+     "d": "Before cleaning, identify the metal and every stone. Hard stones in good settings can take an ultrasonic; soft, porous, treated or fragile stones cannot.",
+     "f": 0
     },
     {
-     "t": "Start gently",
-     "d": "Soak in warm, soapy water and brush behind the stones with a soft brush."
+     "t": "Warm soapy water",
+     "d": "For most jewellery, a soft brush, warm water and a little washing-up liquid is the safest clean. Brush under stones and around claws, rinse and dry with a lint-free cloth."
     },
     {
-     "t": "Ultrasonic for hard stones only",
-     "d": "Diamonds, rubies and sapphires in sound settings can go in the ultrasonic. Never emeralds, opals, pearls, turquoise, amber, coral or fracture-filled stones."
+     "t": "Ultrasonic",
+     "d": "Use an ultrasonic cleaner only for diamonds, sapphires, rubies and solid metal. Never for emerald, opal, pearl, turquoise, coral, amber, tanzanite or fracture-filled stones."
     },
     {
      "t": "Steam",
-     "d": "Steam blasts away loosened dirt on hard stones; keep it off heat-sensitive stones and pearls."
+     "d": "A steamer blasts out loosened dirt. Avoid it on stones that crack with heat or are oiled, like emerald."
     },
     {
-     "t": "Check the settings",
-     "d": "While it's clean, check every claw and bezel under a loupe and tighten anything loose."
+     "t": "Silver tarnish",
+     "d": "Polish silver with a silver cloth. For heavy tarnish, use a silver dip briefly and rinse well, but not on oxidised (blackened) designs you want to keep."
     },
     {
-     "t": "Dry and polish",
-     "d": "Dry with a soft cloth and finish with a polishing cloth."
+     "t": "Pearls and organics",
+     "d": "Wipe pearls with a damp soft cloth after wearing. No soaking, chemicals or ultrasonic. Restring pearls every few years."
+    },
+    {
+     "t": "Check while cleaning",
+     "d": "Look at every claw and setting under a loupe. Cleaning is the best time to spot worn claws, loose stones and thin shanks."
+    },
+    {
+     "t": "Store properly",
+     "d": "Store pieces apart so harder stones don't scratch softer ones. Silver keeps longer in anti-tarnish bags."
     }
    ],
    "specs": [
@@ -449,6 +458,231 @@
     "No soap film or polish residue is left in claws or settings.",
     "Stones are bright underneath, where dirt collects.",
     "Soft stones and pearls show no dulling or damage."
+   ],
+   "figs": [
+    {
+     "cap": "Which cleaning method is safe depends on the stone. When unsure, warm soapy water and a soft brush.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "ultrasonic",
+       "x": 150,
+       "y": 24,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "steam",
+       "x": 210,
+       "y": 24,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "soap & brush",
+       "x": 275,
+       "y": 24,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "diamond",
+       "x": 110,
+       "y": 50,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✓",
+       "x": 150,
+       "y": 50,
+       "c": "green",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 210,
+       "y": 50,
+       "c": "green",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 275,
+       "y": 50,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "sapphire / ruby",
+       "x": 110,
+       "y": 72,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✓",
+       "x": 150,
+       "y": 72,
+       "c": "green",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 210,
+       "y": 72,
+       "c": "green",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 275,
+       "y": 72,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "emerald",
+       "x": 110,
+       "y": 94,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✗",
+       "x": 150,
+       "y": 94,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✗",
+       "x": 210,
+       "y": 94,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 275,
+       "y": 94,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "opal",
+       "x": 110,
+       "y": 116,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✗",
+       "x": 150,
+       "y": 116,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✗",
+       "x": 210,
+       "y": 116,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 275,
+       "y": 116,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "pearl",
+       "x": 110,
+       "y": 138,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✗",
+       "x": 150,
+       "y": 138,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✗",
+       "x": 210,
+       "y": 138,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "damp cloth",
+       "x": 275,
+       "y": 138,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "turquoise",
+       "x": 110,
+       "y": 160,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "✗",
+       "x": 150,
+       "y": 160,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✗",
+       "x": 210,
+       "y": 160,
+       "c": "red",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "✓",
+       "x": 275,
+       "y": 160,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    }
    ]
   }
  ]

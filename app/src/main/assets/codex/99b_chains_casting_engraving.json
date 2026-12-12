@@ -108,28 +108,38 @@
    ],
    "steps": [
     {
-     "t": "Make closed oval links",
-     "d": "Make round links, fuse or solder them closed, then stretch them into ovals."
+     "t": "What it is",
+     "d": "Foxtail, also called fox tail or Byzantine-style woven chain, is a hand-woven chain of round links folded back through each other. It is supple, round in section and looks like a braided rope."
     },
     {
-     "t": "Fold the links",
-     "d": "Fold each oval in half into a U shape."
+     "t": "Make the links",
+     "d": "Wind round wire, about 0.8 to 1.0 mm, on a mandrel to make jump rings, then saw them apart. Close each ring and solder it with hard solder; soldered links keep the chain strong.",
+     "f": 0
     },
     {
-     "t": "Start the chain",
-     "d": "Thread one folded link through another so their ends point the same way."
+     "t": "Stretch into ovals",
+     "d": "Stretch each ring into a long oval over two round-nose pliers or a pair of nails, about twice as long as wide. Anneal them all together."
     },
     {
-     "t": "Add links",
-     "d": "Pass each new folded link through the loops of the link two back, so the links stack and lock into each other."
+     "t": "Fold the first links",
+     "d": "Fold each oval in half into a U shape over a thin rod. Start the chain by tying a short scrap wire through the first link as a handle."
     },
     {
-     "t": "Even it up",
-     "d": "Pull the finished chain through a wooden draw plate to make it even and round."
+     "t": "Weave",
+     "d": "Thread each new U-link through the last two links' loops, then fold its ends up alongside the chain. Each new link passes through two previous links, which gives foxtail its density.",
+     "f": 0
+    },
+    {
+     "t": "Keep it even",
+     "d": "Turn the chain a quarter turn after each link so the weave stays round. Push each new link down firmly with a smooth tool so spacing stays the same."
+    },
+    {
+     "t": "Draw it through a plate",
+     "d": "When the chain is long enough, anneal it and pull it through a wooden draw plate, or a steel plate with smooth holes, to even out and tighten the weave."
     },
     {
      "t": "Finish the ends",
-     "d": "Solder end caps on each end and add a clasp."
+     "d": "Saw off the starter wire, solder end caps or tubes onto each end and add a clasp. Clean and tumble to polish without catching the links."
     }
    ],
    "specs": [
@@ -176,6 +186,158 @@
     "The chain is even and the same thickness throughout.",
     "Links are locked and don't separate.",
     "The chain bends freely."
+   ],
+   "figs": [
+    {
+     "cap": "Foxtail: soldered rings stretched into ovals and folded into U-shapes, each passing through the two links before it, turned a quarter each time.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        40,
+        50,
+        18
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "solder",
+       "x": 40,
+       "y": 84,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        64,
+        50,
+        90,
+        50
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M90,50 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "p": "M100,38 l60,0 a12,12 0 0 1 0,24 l-60,0 a12,12 0 0 1 0,-24",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "stretch",
+       "x": 130,
+       "y": 84,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        186,
+        50,
+        212,
+        50
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M212,50 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "p": "M225,30 l0,40 a12,12 0 0 0 24,0 l0,-40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "fold",
+       "x": 270,
+       "y": 54,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M40,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 0.6
+      },
+      {
+       "p": "M64,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 1.0
+      },
+      {
+       "p": "M88,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 0.6
+      },
+      {
+       "p": "M112,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 1.0
+      },
+      {
+       "p": "M136,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 0.6
+      },
+      {
+       "p": "M160,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 1.0
+      },
+      {
+       "p": "M184,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 0.6
+      },
+      {
+       "p": "M208,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 1.0
+      },
+      {
+       "p": "M232,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 0.6
+      },
+      {
+       "p": "M256,120 l12,24 l12,-24",
+       "s": "silver",
+       "w": 3,
+       "o": 1.0
+      },
+      {
+       "t": "woven chain",
+       "x": 160,
+       "y": 166,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

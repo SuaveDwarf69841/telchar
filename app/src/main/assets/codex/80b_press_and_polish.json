@@ -113,24 +113,38 @@
    ],
    "steps": [
     {
+     "t": "Why claws on a cabochon",
+     "d": "Claws hold a cabochon while showing more of its sides than a bezel. They suit tall or translucent cabs where light should reach the stone."
+    },
+    {
+     "t": "Measure the stone",
+     "d": "Measure the cab's outline and height. Claws should reach the point where the dome starts to curve in, usually about a third of the way up the side.",
+     "f": 0
+    },
+    {
      "t": "Make the base",
-     "d": "Saw a base plate a little smaller than the stone, or bend a wire gallery to its outline."
+     "d": "Make a base: either a plate or bearer ring the size of the stone's base, or a wire gallery. Solder the claws around it, usually four for round or oval and six for larger stones."
     },
     {
-     "t": "Mark the claws",
-     "d": "Mark claw positions evenly round the stone: four for most stones, five or six for large or irregular ones."
+     "t": "Space the claws",
+     "d": "Space the claws evenly; for an oval, put them at the ends and sides or in pairs near the ends. Solder with hard solder and file them all to the same height."
     },
     {
-     "t": "Solder the claws",
-     "d": "Solder each claw to the edge of the base with hard solder, all at the same height and angle."
+     "t": "Shape the tips",
+     "d": "Taper the claw tips with a file so they bend easily at the top and stay strong at the base."
     },
     {
-     "t": "Trim to length",
-     "d": "Seat the stone and cut each claw so it will reach about a third of the way up the dome when folded."
+     "t": "Seat the stone",
+     "d": "Place the cab. Its base must sit flat on the bearer with no rocking. Claws should touch the sides."
     },
     {
-     "t": "Fold the claws",
-     "d": "Push opposite claws in turn so the stone stays centred, then burnish them tight to the dome."
+     "t": "Push the claws",
+     "d": "Push opposite claws in pairs with a pusher, bending only the tips over the curve of the stone. A cab needs no seat cut; the dome itself holds it.",
+     "f": 0
+    },
+    {
+     "t": "Finish",
+     "d": "File the tips smooth, burnish, and check that the stone can't turn or lift."
     }
    ],
    "specs": [
@@ -181,6 +195,66 @@
     "The stone is held firmly and centred, with an even gap round the base.",
     "Claw tips are smooth, rounded and tight to the stone.",
     "The stone's surface has no scratches or chips from the pusher."
+   ],
+   "figs": [
+    {
+     "cap": "Claws on a cabochon reach about a third of the way up the dome and bend over its curve; the base sits flat on a bearer.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M80,130 C80,40 240,40 240,130 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "r": [
+        70,
+        130,
+        180,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M78,138 L78,98 Q82,88 92,86",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M242,138 L242,98 Q238,88 228,86",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "l": [
+        270,
+        130,
+        270,
+        98
+       ],
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "⅓ up",
+       "x": 276,
+       "y": 116,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "bearer",
+       "x": 160,
+       "y": 156,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
