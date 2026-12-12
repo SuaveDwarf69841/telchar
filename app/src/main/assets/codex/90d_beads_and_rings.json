@@ -226,7 +226,8 @@
     },
     {
      "t": "Sift the base coat",
-     "d": "Turn the piece over. Mist with holding agent, then hold the sifter about 10 cm above and tap it gently while moving across the piece, so the powder falls evenly. Aim for a coat about as thick as a postcard, just hiding the metal."
+     "d": "Turn the piece over. Mist with holding agent, then hold the sifter about 10 cm above and tap it gently while moving across the piece, so the powder falls evenly. Aim for a coat about as thick as a postcard, just hiding the metal.",
+     "f": 0
     },
     {
      "t": "Fire the base",
@@ -292,6 +293,376 @@
     "The enamel is glossy and smooth with no bare spots or pits.",
     "The edge of a stencilled shape is clean.",
     "The piece is flat, with no cracks, thanks to the counter enamel."
+   ],
+   "figs": [
+    {
+     "cap": "Sifting enamel: tap a fine sieve held 5 to 10 cm above the piece for an even coat, working from the edges in.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M120,30 L200,30 L190,60 L130,60 Z",
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "l": [
+        130,
+        60,
+        190,
+        60
+       ],
+       "s": "steel",
+       "w": 1,
+       "d": true
+      },
+      {
+       "c": [
+        130,
+        70,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        147,
+        81,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        164,
+        92,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        181,
+        103,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        138,
+        114,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        155,
+        75,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        172,
+        86,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        189,
+        97,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        146,
+        108,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        163,
+        119,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        180,
+        80,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        137,
+        91,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        154,
+        102,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        171,
+        113,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        188,
+        74,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        145,
+        85,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        162,
+        96,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        179,
+        107,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        136,
+        118,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        153,
+        79,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        170,
+        90,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        187,
+        101,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        144,
+        112,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        161,
+        73,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        178,
+        84,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        135,
+        95,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        152,
+        106,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        169,
+        117,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        186,
+        78,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        143,
+        89,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        160,
+        100,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        177,
+        111,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        134,
+        72,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        151,
+        83,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        168,
+        94,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        185,
+        105,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        142,
+        116,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        159,
+        77,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        176,
+        88,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        133,
+        99,
+        1.5
+       ],
+       "f": "blue"
+      },
+      {
+       "p": "M90,130 Q160,116 230,130 L230,136 Q160,122 90,136 Z",
+       "f": "rose"
+      },
+      {
+       "p": "M90,128 Q160,114 230,128",
+       "s": "blue",
+       "w": 3
+      },
+      {
+       "t": "5–10 cm",
+       "x": 250,
+       "y": 90,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "even coat",
+       "x": 160,
+       "y": 160,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -332,7 +703,8 @@
     },
     {
      "t": "Solder",
-     "d": "Flux the edges, put small pallions of matching solder on the seam, and set the halves together on the block. Heat the whole bead evenly until the solder runs round the seam."
+     "d": "Flux the edges, put small pallions of matching solder on the seam, and set the halves together on the block. Heat the whole bead evenly until the solder runs round the seam.",
+     "f": 0
     },
     {
      "t": "Clean inside",
@@ -389,6 +761,79 @@
    "checks": [
     "Beads are round with an invisible seam.",
     "The vent hole is clean and the bead is undented."
+   ],
+   "figs": [
+    {
+     "cap": "A hollow bead: two domed discs, edges trued flat, holes drilled at the poles, soldered at the equator. The holes vent the air while soldering.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,90 C100,40 220,40 220,90 Z",
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "p": "M100,96 C100,146 220,146 220,96 Z",
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "l": [
+        94,
+        93,
+        226,
+        93
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "r": [
+        157,
+        54,
+        6,
+        8
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        157,
+        124,
+        6,
+        8
+       ],
+       "f": "void"
+      },
+      {
+       "t": "vent / string hole",
+       "x": 300,
+       "y": 40,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "l": [
+        164,
+        56,
+        240,
+        44
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "seam",
+       "x": 240,
+       "y": 96,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

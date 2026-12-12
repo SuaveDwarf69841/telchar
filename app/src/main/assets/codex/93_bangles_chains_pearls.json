@@ -31,7 +31,8 @@
     },
     {
      "t": "Mark the cut lines",
-     "d": "Mark where the hinge and the clasp will go, directly opposite each other, usually with the hinge at the side and about a third of the bangle in the smaller opening part."
+     "d": "Mark where the hinge and the clasp will go, directly opposite each other, usually with the hinge at the side and about a third of the bangle in the smaller opening part.",
+     "f": 0
     },
     {
      "t": "Seat the hinge knuckles",
@@ -103,6 +104,73 @@
     "The hinge swings smoothly with no wobble.",
     "The two halves close flush with no step.",
     "The clasp locks securely and the safety catch works."
+   ],
+   "figs": [
+    {
+     "cap": "A hinged bangle: an oval hollow or solid band cut into two parts, with a knuckle hinge on one side and a box or tongue clasp opposite.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,30 C240,30 270,80 270,100 C270,140 220,160 160,160 C100,160 50,140 50,100 C50,80 80,30 160,30 Z",
+       "s": "gold",
+       "w": 8
+      },
+      {
+       "r": [
+        40,
+        92,
+        20,
+        18
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "hinge",
+       "x": 36,
+       "y": 84,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "r": [
+        262,
+        92,
+        16,
+        18
+       ],
+       "f": "mith"
+      },
+      {
+       "t": "clasp",
+       "x": 284,
+       "y": 84,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        40,
+        100,
+        280,
+        100
+       ],
+       "s": "muted",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "cut line",
+       "x": 160,
+       "y": 96,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
    ]
   },
   {
@@ -143,7 +211,8 @@
     },
     {
      "t": "Twist the links",
-     "d": "Hold the chain on a rod or in two hands and twist it so each link turns about 90 degrees against the next. The links then lie flat in the curb pattern."
+     "d": "Hold the chain on a rod or in two hands and twist it so each link turns about 90 degrees against the next. The links then lie flat in the curb pattern.",
+     "f": 0
     },
     {
      "t": "Flatten",
@@ -202,6 +271,63 @@
     "Every link is soldered and moves freely.",
     "The chain lies flat along its whole length.",
     "The links are all the same size."
+   ],
+   "figs": [
+    {
+     "cap": "Curb chain: oval links twisted so they lie flat when the chain is laid down. Twist the whole length evenly, then flatten.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,90 a22,12 -20 1 1 44,0 a22,12 -20 1 1 -44,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M64,90 a22,12 20 1 1 44,0 a22,12 20 1 1 -44,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M98,90 a22,12 -20 1 1 44,0 a22,12 -20 1 1 -44,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M132,90 a22,12 20 1 1 44,0 a22,12 20 1 1 -44,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M166,90 a22,12 -20 1 1 44,0 a22,12 -20 1 1 -44,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M200,90 a22,12 20 1 1 44,0 a22,12 20 1 1 -44,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M234,90 a22,12 -20 1 1 44,0 a22,12 -20 1 1 -44,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M268,90 a22,12 20 1 1 44,0 a22,12 20 1 1 -44,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "links twisted to lie flat",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

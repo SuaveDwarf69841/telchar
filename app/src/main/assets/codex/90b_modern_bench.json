@@ -759,7 +759,8 @@
     },
     {
      "t": "Tack the parts",
-     "d": "Hold the parts together with your fingers inside the chamber (the laser is shielded) and fix them with two or three small tack spots."
+     "d": "Hold the parts together with your fingers inside the chamber (the laser is shielded) and fix them with two or three small tack spots.",
+     "f": 0
     },
     {
      "t": "Weld along the joint",
@@ -814,6 +815,191 @@
    "checks": [
     "Welds are smooth, without holes or spatter.",
     "Welds don't crack when bent."
+   ],
+   "figs": [
+    {
+     "cap": "Laser welding: small tack spots hold parts first, then overlapping spots weld along the joint, under argon, with almost no heat spreading to stones or nearby joints.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        90,
+        120,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        150,
+        90,
+        140,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        60,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        78,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        96,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        114,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        132,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        150,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        168,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        186,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        204,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        222,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        240,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        258,
+        90,
+        6
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        90,
+        90,
+        7
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        220,
+        90,
+        7
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "tack",
+       "x": 90,
+       "y": 140,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "tack",
+       "x": 220,
+       "y": 140,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "overlapping spots along the joint",
+       "x": 160,
+       "y": 60,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "argon shield",
+       "x": 160,
+       "y": 168,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

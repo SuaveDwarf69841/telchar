@@ -360,7 +360,8 @@
     },
     {
      "t": "Set from the centre out",
-     "d": "Set the centre stone first, then work outward, setting opposite stones in turn. Push each claw over gently so it touches all the stones it holds."
+     "d": "Set the centre stone first, then work outward, setting opposite stones in turn. Push each claw over gently so it touches all the stones it holds.",
+     "f": 0
     },
     {
      "t": "Check and finish",
@@ -415,6 +416,139 @@
     "All stones are level and at the same height.",
     "Stones touch or sit evenly spaced with no gaps.",
     "Every stone is tight and the claws are smooth."
+   ],
+   "figs": [
+    {
+     "cap": "A cluster: a centre stone ringed by smaller stones on a domed gallery. Set from the centre outward so you can reach every claw.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        22
+       ],
+       "f": "mith",
+       "o": 0.7,
+       "s": "mith"
+      },
+      {
+       "c": [
+        200.0,
+        90.0,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        188.2842712474619,
+        118.2842712474619,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        160.0,
+        130.0,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        131.7157287525381,
+        118.2842712474619,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        120.0,
+        90.0,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        131.7157287525381,
+        61.7157287525381,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        160.0,
+        50.0,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "c": [
+        188.2842712474619,
+        61.71572875253809,
+        13
+       ],
+       "f": "mith",
+       "o": 0.45,
+       "s": "mith"
+      },
+      {
+       "t": "1",
+       "x": 160,
+       "y": 94,
+       "c": "void",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "2 → outward",
+       "x": 160,
+       "y": 160,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        160,
+        90,
+        60
+       ],
+       "s": "gold",
+       "w": 2,
+       "d": true
+      },
+      {
+       "t": "gallery",
+       "x": 240,
+       "y": 30,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -43,7 +43,8 @@
     },
     {
      "t": "Burn out",
-     "d": "Remove the rubber base, place the flask sprue-down in the kiln and run the burnout schedule from the data sheet. A typical one steps up to about 150 °C to melt out wax, to about 370 °C, then to about 730 °C to burn out residue, before dropping to the casting temperature."
+     "d": "Remove the rubber base, place the flask sprue-down in the kiln and run the burnout schedule from the data sheet. A typical one steps up to about 150 °C to melt out wax, to about 370 °C, then to about 730 °C to burn out residue, before dropping to the casting temperature.",
+     "f": 0
     },
     {
      "t": "Cast at the right flask temperature",
@@ -100,6 +101,78 @@
     "The investment is smooth with no cracks.",
     "Castings come out with no metal bubbles on the surface.",
     "There's no black residue in the casting."
+   ],
+   "figs": [
+    {
+     "cap": "A typical gypsum investment burnout: dry out low, then step up to burn out the wax, hold at the top, and cool to casting temperature.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        30,
+        150,
+        300,
+        150
+       ],
+       "s": "line"
+      },
+      {
+       "l": [
+        30,
+        150,
+        30,
+        20
+       ],
+       "s": "line"
+      },
+      {
+       "p": "M30,140 L60,120 L100,120 L130,80 L170,80 L190,40 L240,40 L270,90 L300,90",
+       "s": "ember",
+       "w": 2.5
+      },
+      {
+       "t": "150°C dry",
+       "x": 80,
+       "y": 114,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "370°C wax out",
+       "x": 150,
+       "y": 74,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "≈730°C hold",
+       "x": 215,
+       "y": 34,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "cast temp",
+       "x": 285,
+       "y": 84,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "time →",
+       "x": 290,
+       "y": 168,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    }
    ]
   },
   {
