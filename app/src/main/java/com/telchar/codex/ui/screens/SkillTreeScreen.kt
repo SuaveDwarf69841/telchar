@@ -177,6 +177,30 @@ fun SkillTreeScreen(nav: Nav) {
                 }
             }
             if (view == "map") {
+                item(key = "find") {
+                    var q by rememberSaveable { mutableStateOf("") }
+                    Column(Modifier.padding(horizontal = 12.dp, vertical = 4.dp)) {
+                        androidx.compose.foundation.text.BasicTextField(
+                            value = q, onValueChange = { q = it }, singleLine = true,
+                            textStyle = MaterialTheme.typography.bodyLarge.copy(color = Forge.Text),
+                            cursorBrush = androidx.compose.ui.graphics.SolidColor(Forge.Mithril),
+                            modifier = Modifier.fillMaxWidth().background(Forge.Panel).border(1.dp, Forge.LineHi).padding(horizontal = 12.dp, vertical = 10.dp)
+                                .semantics { contentDescription = "Find a skill on the map" },
+                            decorationBox = { inner ->
+                                if (q.isEmpty()) Text("Find a skill on the map", style = MaterialTheme.typography.bodyLarge, color = Forge.Faint)
+                                inner()
+                            },
+                        )
+                        val hits = if (q.isBlank()) emptyList() else tree.nodes.mapNotNull { codex.technique(it.id) }.filter { it.title.contains(q.trim(), ignoreCase = true) }.take(6)
+                        if (q.isNotBlank()) {
+                            Spacer(Modifier.height(6.dp))
+                            if (hits.isEmpty()) Text("No skill matches.", style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
+                            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                hits.forEach { h -> Tag(h.title, colorOf(h.id)) { focus(h.id) } }
+                            }
+                        }
+                    }
+                }
                 item {
                     TreeMap(tree, mastered, selected, camera, goal, route, todo, ::colorOf) { selected = it }
                     Text(

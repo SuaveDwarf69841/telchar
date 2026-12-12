@@ -167,3 +167,7 @@ select{font:16px var(--body);color:var(--ink);background:var(--panel);border:1px
 .projrow{display:flex;gap:6px;overflow-x:auto;margin-top:8px;padding-bottom:4px;scrollbar-width:none}
 .projrow .chip{flex:none;margin:0;border-color:color-mix(in srgb,var(--gold) 45%,var(--line));color:var(--gold)}
 .goalbtn{display:block;margin:10px 16px;padding:10px 14px;border:1px solid color-mix(in srgb,var(--gold) 60%,transparent);background:transparent;color:var(--gold);font:500 13px var(--mono);text-align:left;cursor:pointer;width:calc(100% - 32px)}
+.treefind{margin:0 12px 8px}
+.treefind input{width:100%;box-sizing:border-box;padding:10px 12px;background:var(--panel);border:1px solid var(--linehi);color:var(--ink);font:14px var(--body)}
+.treefind input:focus{outline:none;border-color:var(--mith)}
+#treehits{margin-top:2px}

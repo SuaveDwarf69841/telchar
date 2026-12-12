@@ -343,7 +343,7 @@ views.tree = function () {
   let body;
   if (TREE.view === 'map') {
     if (!TREE.sel) TREE.sel = T.nodes.map(n => n.id).find(id => skillState(id) === 'ready') || T.core[0];
-    body = `<div class="treemap" id="treemap">${treeSvg()}<div class="treectl"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="fit" aria-label="Show whole grid">⤢</button><button data-zoom="core" aria-label="Back to the centre">◎</button></div></div>
+    body = `<div class="treefind"><input id="treeq" type="search" placeholder="Find a skill on the map" value="${esc(TREE.q || '')}" autocomplete="off"><div id="treehits"></div></div><div class="treemap" id="treemap">${treeSvg()}<div class="treectl"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="fit" aria-label="Show whole grid">⤢</button><button data-zoom="core" aria-label="Back to the centre">◎</button></div></div>
       <div class="lab" style="margin:6px 16px 0;color:var(--faint)">Drag to move, pinch or scroll to zoom, tap a hexagon to see it.</div>${treeCard(TREE.sel)}`;
   } else {
     const groups = [{ name: 'Core skills', accent: '#5FE3D6', ids: T.core }, ...C.disciplines.map(d => ({ name: d.name, accent: d.accent, ids: T.nodes.map(n => n.id).filter(id => !T.core.includes(id) && tech(id)?.discipline === d.id) }))];
@@ -357,7 +357,15 @@ views.tree = function () {
   }
   return header('Skill tree', 'From novice to master artisan', '#FF9A3D', false) + rankBox + toggleBar + goalBanner() + body;
 };
+function treeHits() {
+  const out = document.getElementById('treehits'); if (!out) return;
+  const q = (TREE.q || '').toLowerCase().trim();
+  out.innerHTML = q ? C.tree.nodes.map(n => tech(n.id)).filter(t => t && t.title.toLowerCase().includes(q)).slice(0, 6)
+    .map(t => `<a class="chip" href="#" data-treesel="${t.id}">${esc(t.title)}</a>`).join('') || '<span class="muted small">No skill matches.</span>' : '';
+}
 function treeWire() {
+  const q = document.getElementById('treeq');
+  if (q) { q.addEventListener('input', () => { TREE.q = q.value; treeHits(); }); treeHits(); }
   const box = document.getElementById('treemap'); if (!box) return;
   const svg = document.getElementById('treesvg');
   const apply = () => { const v = TREE.vb; svg.setAttribute('viewBox', `${v.x} ${v.y} ${v.w} ${v.h}`); svg.classList.toggle('far', v.w > 20); };
