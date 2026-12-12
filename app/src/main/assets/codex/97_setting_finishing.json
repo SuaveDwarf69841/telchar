@@ -474,28 +474,37 @@
    ],
    "steps": [
     {
-     "t": "Know the risks",
-     "d": "Check whether the stone is heat-sensitive, treated, oiled, cleaved easily or brittle. Opal, emerald, tanzanite and many treated stones can't go in the ultrasonic, steam cleaner, pickle or near a torch."
+     "t": "Know which are fragile",
+     "d": "Emerald, opal, tanzanite, peridot, moonstone, pearl, and stones with cleavage like topaz or kunzite crack under pressure, heat or vibration. Many emeralds are oiled; opals may contain water.",
+     "f": 0
     },
     {
-     "t": "Finish the setting first",
-     "d": "Complete all soldering, cleaning and most polishing before the stone goes in."
+     "t": "Check before you set",
+     "d": "Look under magnification for inclusions, fractures and chips. Note them and tell the customer before setting."
     },
     {
-     "t": "Cut a perfect seat",
-     "d": "Cut the seat so the stone is supported evenly. Point loads crack fragile stones."
+     "t": "Do all heat work first",
+     "d": "Finish all soldering, sizing and polishing before the stone goes in. Never heat a fragile stone or put it in pickle or an ultrasonic."
     },
     {
-     "t": "Use soft pressure",
-     "d": "Push metal over with brass pushers or a burnisher, little by little, working opposite points."
+     "t": "Use a protective setting",
+     "d": "Choose bezels or many claws over few claws. Bezels spread the pressure and protect edges and corners."
     },
     {
-     "t": "Avoid harsh finishing",
-     "d": "Finish by hand with fine abrasives or a burnisher, never with the stone in the ultrasonic or steam."
+     "t": "Seat perfectly",
+     "d": "Cut the seat to match the stone exactly so it sits evenly. Uneven seats leave the stone resting on points of pressure that crack it."
     },
     {
-     "t": "Advise the customer",
-     "d": "Tell the customer how to care for the stone and that it shouldn't be worn for heavy work."
+     "t": "Push gently",
+     "d": "Push claws or bezels by hand, not with a hammer handpiece. Use small movements and support the opposite side with your finger."
+    },
+    {
+     "t": "Watch the girdle",
+     "d": "Thin girdles and sharp corners chip. Keep claws covering corners and don't push metal onto a thin edge."
+    },
+    {
+     "t": "Clean with care",
+     "d": "Clean fragile stones only with soapy water and a soft brush, and tell the customer to do the same."
     }
    ],
    "specs": [
@@ -541,6 +550,83 @@
     "The stone is secure and undamaged.",
     "There are no cracks under magnification.",
     "The care advice is correct."
+   ],
+   "figs": [
+    {
+     "cap": "Fragile stones: a bezel spreads pressure evenly round the edge, while a few claws press on small points that can crack the stone.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,110 L130,110 L115,90 L45,90 Z",
+       "f": "green",
+       "o": 0.6,
+       "s": "green"
+      },
+      {
+       "p": "M30,110 L80,150 L130,110",
+       "f": "green",
+       "o": 0.4,
+       "s": "green"
+      },
+      {
+       "p": "M26,120 L26,86 L36,88 M134,120 L134,86 L124,88",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "bezel: even",
+       "x": 80,
+       "y": 50,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M190,110 L290,110 L275,90 L205,90 Z",
+       "f": "green",
+       "o": 0.6,
+       "s": "green"
+      },
+      {
+       "p": "M190,110 L240,150 L290,110",
+       "f": "green",
+       "o": 0.4,
+       "s": "green"
+      },
+      {
+       "p": "M186,130 L186,92 L198,86 M294,130 L294,92 L282,86",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "few claws: point loads",
+       "x": 240,
+       "y": 50,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        198,
+        88,
+        6
+       ],
+       "s": "red",
+       "w": 1
+      },
+      {
+       "c": [
+        282,
+        88,
+        6
+       ],
+       "s": "red",
+       "w": 1
+      }
+     ]
+    }
    ]
   },
   {
@@ -563,28 +649,37 @@
    ],
    "steps": [
     {
-     "t": "Look first",
-     "d": "Look at colour, lustre, cut quality and wear under a loupe. Glass shows rounded facet edges and gas bubbles; many natural stones show crystals and feathers."
+     "t": "Start by looking",
+     "d": "Look at the stone's colour, lustre, transparency and cut under a 10× loupe in good daylight. Note inclusions, wear on facet edges and any doubling of back facets.",
+     "f": 0
     },
     {
-     "t": "Test diamond",
-     "d": "Use a thermal or multi tester to separate diamond, moissanite and simulants."
+     "t": "Check hardness carefully",
+     "d": "Hardness gives clues, but scratch tests damage stones and are a last resort. Facet edge wear suggests a softer stone; crisp edges suggest a harder one."
     },
     {
-     "t": "Take a refractive index",
-     "d": "Put a drop of RI liquid on the refractometer, set the stone table-down and read the shadow edge. Compare with tables."
+     "t": "Use a refractometer",
+     "d": "A refractometer measures how much the stone bends light (refractive index). It's the single most useful test for faceted stones; each gem has a typical range."
     },
     {
-     "t": "Check single or double refraction",
-     "d": "Turn the stone in the polariscope to see if it's singly or doubly refractive, or a strained glass."
+     "t": "Check for double refraction",
+     "d": "With a loupe, look through the table at the back facet edges. Doubled lines mean a doubly refractive stone like zircon, peridot or tourmaline; diamond and garnet show single lines."
     },
     {
-     "t": "Use helpers",
-     "d": "A dichroscope shows two colours in many coloured gems; a Chelsea filter helps with some emeralds and imitations."
+     "t": "Use a polariscope",
+     "d": "A polariscope tells singly refractive stones from doubly refractive ones and spots strain in glass."
     },
     {
-     "t": "Record and refer",
-     "d": "Write down your findings, and send stones you can't identify to a gem lab rather than guessing."
+     "t": "Weigh and measure",
+     "d": "Specific gravity, measured with a scale and water, separates similar-looking stones."
+    },
+    {
+     "t": "Look at the inclusions",
+     "d": "Natural stones have typical inclusions: needles in sapphire, 'jardin' in emerald, crystals in garnet. Bubbles and swirl marks point to glass or synthetics."
+    },
+    {
+     "t": "Know when to send it out",
+     "d": "Treatments and lab-grown stones are hard to spot without lab equipment. For valuable stones, send them to a gem laboratory."
     }
    ],
    "specs": [
@@ -627,6 +722,185 @@
    "checks": [
     "Your identifications match the reference set.",
     "You can name which test told you what."
+   ],
+   "figs": [
+    {
+     "cap": "Refractive index separates many lookalike stones. Measure it on a refractometer and compare with typical ranges.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        30,
+        140,
+        300,
+        140
+       ],
+       "s": "line"
+      },
+      {
+       "l": [
+        80.00000000000004,
+        136,
+        80.00000000000004,
+        144
+       ],
+       "s": "muted"
+      },
+      {
+       "t": "1.5",
+       "x": 80.00000000000004,
+       "y": 158,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        130.00000000000009,
+        136,
+        130.00000000000009,
+        144
+       ],
+       "s": "muted"
+      },
+      {
+       "t": "1.6",
+       "x": 130.00000000000009,
+       "y": 158,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        180.00000000000003,
+        136,
+        180.00000000000003,
+        144
+       ],
+       "s": "muted"
+      },
+      {
+       "t": "1.7",
+       "x": 180.00000000000003,
+       "y": 158,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        230.00000000000006,
+        136,
+        230.00000000000006,
+        144
+       ],
+       "s": "muted"
+      },
+      {
+       "t": "1.8",
+       "x": 230.00000000000006,
+       "y": 158,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        102.00000000000006,
+        30,
+        4.4999999999999485,
+        12
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "quartz",
+       "x": 110.50000000000001,
+       "y": 40,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        112.50000000000001,
+        50,
+        18.50000000000007,
+        12
+       ],
+       "f": "green"
+      },
+      {
+       "t": "emerald",
+       "x": 135.00000000000009,
+       "y": 60,
+       "c": "green",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        140.0000000000001,
+        70,
+        9.999999999999897,
+        12
+       ],
+       "f": "rose"
+      },
+      {
+       "t": "tourmaline",
+       "x": 154.0,
+       "y": 80,
+       "c": "rose",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        186.00000000000003,
+        90,
+        4.0000000000000036,
+        12
+       ],
+       "f": "red"
+      },
+      {
+       "t": "spinel",
+       "x": 194.00000000000003,
+       "y": 100,
+       "c": "red",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        210.00000000000006,
+        110,
+        5.000000000000004,
+        12
+       ],
+       "f": "blue"
+      },
+      {
+       "t": "sapphire",
+       "x": 219.00000000000006,
+       "y": 120,
+       "c": "blue",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "RI (refractive index)",
+       "x": 160,
+       "y": 176,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -1068,28 +1342,38 @@
    ],
    "steps": [
     {
-     "t": "Choose the finding",
-     "d": "Measure the cord diameter and choose end caps or crimp ends that fit it snugly."
+     "t": "Choose the ending",
+     "d": "Cord, leather and beading wire need different endings: crimp beads for beading wire, glue-in or fold-over cord ends for leather and cord, and bead tips or calottes for knotted silk.",
+     "f": 0
     },
     {
-     "t": "Beading wire",
-     "d": "Thread a crimp bead and the clasp loop, pass the wire back through the crimp, snug it up, and press the crimp with the crimping pliers in two stages. Cover it with a crimp cover."
+     "t": "Measure",
+     "d": "Measure the finished length including clasp and ends, and add extra for finishing."
     },
     {
-     "t": "Leather and rubber",
-     "d": "Cut the cord square, put a little glue in the end cap, push the cord fully in and let it cure. For crimp ends, squeeze the crimp section evenly."
+     "t": "Crimp beading wire",
+     "d": "Thread a crimp bead and the clasp loop, pass the wire back through the crimp, and close it with crimping pliers: first the inner notch to fold it, then the outer notch to round it.",
+     "f": 0
     },
     {
-     "t": "Silk",
-     "d": "Finish silk with bead tips or gimp (French wire) to protect the thread at the clasp."
+     "t": "Glue-in ends",
+     "d": "Cut the cord cleanly, dip it in a little two-part epoxy and push it fully into the cord end. Wipe off excess and leave it to cure."
+    },
+    {
+     "t": "Fold-over ends",
+     "d": "Place the cord in the fold-over end and close each side with flat pliers, one side at a time, pressing hard so it grips."
+    },
+    {
+     "t": "Calottes for silk",
+     "d": "Tie a knot at the end of the silk, put a drop of glue on it, and close a calotte (clamshell) over the knot. Attach the clasp to the calotte's loop."
     },
     {
      "t": "Add the clasp",
-     "d": "Join the clasp with closed or soldered jump rings so it can't pull open."
+     "d": "Attach the clasp with a jump ring, closed carefully so the ends meet with no gap."
     },
     {
      "t": "Test",
-     "d": "Pull firmly on each end to check it holds."
+     "d": "Pull firmly on each end. A good end won't move at all."
     }
    ],
    "specs": [
@@ -1133,6 +1417,87 @@
     "Each end holds when pulled firmly.",
     "No glue shows.",
     "The clasp opens and closes freely."
+   ],
+   "figs": [
+    {
+     "cap": "Crimping beading wire: pass the wire through the crimp, round the clasp loop and back, then fold the crimp and round it with crimping pliers.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        20,
+        90,
+        180,
+        90
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "l": [
+        120,
+        96,
+        180,
+        96
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M180,90 C210,90 210,96 180,96",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "r": [
+        130,
+        84,
+        24,
+        18
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        214,
+        93,
+        10
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "crimp",
+       "x": 142,
+       "y": 76,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "clasp loop",
+       "x": 240,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M60,140 l10,-10 l10,10 l10,-10",
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "t": "1 fold, 2 round",
+       "x": 140,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

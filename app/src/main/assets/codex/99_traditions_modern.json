@@ -21,28 +21,38 @@
    ],
    "steps": [
     {
-     "t": "Prepare the frame",
-     "d": "Make a gold frame with open cells for each stone, filled with lac (a natural resin) that supports the stone from below."
+     "t": "What it is",
+     "d": "Kundan is a traditional Indian setting method. Stones are set in a bed of pure, soft gold foil (kundan) pressed around them, rather than in claws or bezels. It's associated with Mughal and Rajasthani jewellery and often paired with meenakari enamel on the back.",
+     "f": 0
     },
     {
-     "t": "Back the stone",
-     "d": "Place a piece of bright foil behind transparent stones if wanted, to reflect light through them."
+     "t": "The base",
+     "d": "The piece is made as a hollow gold frame with cells for each stone. The cells are filled with lac, a natural resin, which supports the stones from behind."
     },
     {
-     "t": "Bed the stone",
-     "d": "Warm the lac slightly and press the stone into its cell so it sits level."
+     "t": "Foil the stones",
+     "d": "Traditionally, a piece of silver foil is placed behind each stone to reflect light and brighten it, since many kundan stones are flat-backed or uncut (polki)."
     },
     {
-     "t": "Press in the kundan",
-     "d": "Lay thin strips of pure gold foil round the stone and press them down into the gap with a pusher, layer on layer, until the stone is gripped."
+     "t": "Place the stones",
+     "d": "Each stone is set into its cell on the warm lac, levelled and pressed down."
     },
     {
-     "t": "Burnish",
-     "d": "Burnish the gold smooth and shape it into a neat rim round the stone."
+     "t": "Prepare the kundan",
+     "d": "Pure 24 ct gold is beaten into very thin strips. Only pure gold is soft enough to be pressed cold and stick to itself."
+    },
+    {
+     "t": "Press the gold in",
+     "d": "With a pointed steel tool, the setter presses layer after layer of kundan between the stone and the frame, building up a gold rim that grips the stone's edge.",
+     "f": 0
+    },
+    {
+     "t": "Shape the rim",
+     "d": "The built-up gold is burnished and shaped into a neat, raised rim around each stone."
     },
     {
      "t": "Finish",
-     "d": "Clean away excess and polish the gold rim. The pure gold stays bright and doesn't need firing."
+     "d": "The front is cleaned and burnished. The back is often enamelled (meenakari) before the stones are set, because heat can't be used afterwards."
     }
    ],
    "specs": [
@@ -92,6 +102,75 @@
     "The stone is firm with no movement.",
     "The gold rim is smooth and even.",
     "No lac shows round the stone."
+   ],
+   "figs": [
+    {
+     "cap": "Kundan: the stone sits on lac in a gold cell, backed with foil, and is held by layers of pure gold foil pressed in around its edge.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,140 L60,70 L260,70 L260,140 Z",
+       "f": "gold",
+       "o": 0.4,
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "r": [
+        64,
+        100,
+        192,
+        38
+       ],
+       "f": "red",
+       "o": 0.4
+      },
+      {
+       "t": "lac",
+       "x": 160,
+       "y": 130,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        90,
+        92,
+        140,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M90,92 L230,92 L210,72 L110,72 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M64,70 L90,70 L104,78 L90,92 L64,92 Z M256,70 L230,70 L216,78 L230,92 L256,92 Z",
+       "f": "gold"
+      },
+      {
+       "t": "pressed kundan",
+       "x": 160,
+       "y": 52,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "foil",
+       "x": 240,
+       "y": 106,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -940,28 +1019,38 @@
    ],
    "steps": [
     {
-     "t": "Clean thoroughly",
-     "d": "Degrease and clean the metal; fingerprints stop the colour forming evenly."
+     "t": "How it works",
+     "d": "Anodising titanium or niobium grows a thin, clear oxide layer on the surface with electricity. Light interfering in that layer shows as colour; no dye is used. The colour depends on the voltage.",
+     "f": 0
+    },
+    {
+     "t": "Get a suitable supply",
+     "d": "Use a DC power supply made for anodising, adjustable up to about 100 V. These voltages can be dangerous; use a supply with proper safety features and never touch the leads or solution while it's on."
+    },
+    {
+     "t": "Clean the metal",
+     "d": "Sand or bead-blast to the finish you want, then degrease thoroughly. Fingerprints show as blotches."
+    },
+    {
+     "t": "Mix the electrolyte",
+     "d": "Use a mild electrolyte such as trisodium phosphate (TSP) or sodium bicarbonate in distilled water, in a plastic or glass container."
     },
     {
      "t": "Connect",
-     "d": "Connect the part to the positive terminal with a titanium clip, and the stainless cathode to the negative."
+     "d": "Connect the piece to the positive (anode) lead with titanium wire, and a stainless steel or titanium sheet to the negative (cathode) lead. Keep them from touching."
     },
     {
      "t": "Set the voltage",
-     "d": "Each voltage gives a colour; for example, around 15–20 V gives bronze and blues appear in the 20s, but check a voltage chart for your metal."
+     "d": "Set the voltage for the colour, dip the piece in, and the colour appears within seconds. Roughly: 15 V bronze, 20 V purple, 25 V blue, 35 V light blue, 55 V gold, 70 V magenta, 85 V teal.",
+     "f": 0
     },
     {
-     "t": "Dip and hold",
-     "d": "Lower the part into the electrolyte for a few seconds. The colour forms almost at once."
-    },
-    {
-     "t": "Rinse and check",
-     "d": "Rinse and look at the colour. Go to a higher voltage for the next colour; you can't go back down without stripping."
+     "t": "Rinse",
+     "d": "Remove the piece, rinse in clean water, and dry. Each higher voltage colour can be added over a lower one, but not the other way round."
     },
     {
      "t": "Mask for patterns",
-     "d": "Mask areas with tape or resist, or paint electrolyte on with a brush connected to the cathode, for several colours on one piece."
+     "d": "Mask areas with tape or resist, anodise one colour, remove some masking and anodise the next at a higher voltage."
     }
    ],
    "specs": [
@@ -988,7 +1077,8 @@
     "Anodised colour wears on rubbing surfaces; use it where it won't be scratched."
    ],
    "safety": [
-    "High voltages can give shocks; turn off the power before handling, and never touch both leads."
+    "Anodising voltages up to 100 V DC can give a dangerous shock; never touch the leads or solution while powered.",
+    "Wear gloves and eye protection; TSP irritates skin and eyes."
    ],
    "eras": [
     "modern"
@@ -1009,6 +1099,142 @@
     "The colour is even.",
     "Matching pieces are the same colour.",
     "Masked edges are crisp."
+   ],
+   "figs": [
+    {
+     "cap": "Anodised titanium colours depend on voltage. Approximate colours; exact results vary with the alloy, surface and electrolyte.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        40,
+        34,
+        70
+       ],
+       "f": "#B08040"
+      },
+      {
+       "t": "15 V",
+       "x": 37,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        60,
+        40,
+        34,
+        70
+       ],
+       "f": "#7A3FA0"
+      },
+      {
+       "t": "20 V",
+       "x": 77,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        40,
+        34,
+        70
+       ],
+       "f": "#2F4FC0"
+      },
+      {
+       "t": "25 V",
+       "x": 117,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        140,
+        40,
+        34,
+        70
+       ],
+       "f": "#6FB0E0"
+      },
+      {
+       "t": "35 V",
+       "x": 157,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        180,
+        40,
+        34,
+        70
+       ],
+       "f": "#D8B840"
+      },
+      {
+       "t": "55 V",
+       "x": 197,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        220,
+        40,
+        34,
+        70
+       ],
+       "f": "#C0407A"
+      },
+      {
+       "t": "70 V",
+       "x": 237,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        260,
+        40,
+        34,
+        70
+       ],
+       "f": "#2FA090"
+      },
+      {
+       "t": "85 V",
+       "x": 277,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "higher voltage → thicker oxide → different colour",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

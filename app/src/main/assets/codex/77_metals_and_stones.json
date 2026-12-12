@@ -507,28 +507,38 @@
    ],
    "steps": [
     {
+     "t": "What it is",
+     "d": "Wire wrapping holds a stone in a cage of wire, without solder. It suits cabochons, crystals and tumbled stones, and needs only pliers and cutters.",
+     "f": 0
+    },
+    {
+     "t": "Choose the wire",
+     "d": "Use half-hard square wire, about 0.8 mm (20 to 21 gauge), for the frame and soft round or half-round wire, about 0.4 to 0.5 mm, for binding. Copper is good for practice."
+    },
+    {
      "t": "Measure",
-     "d": "Measure round the stone and add about 10 cm for the bail and finishing. Cut three or four square wires to that length."
+     "d": "Measure round the stone and add about 50 mm for the bail. Cut three to five frame wires to that length."
     },
     {
-     "t": "Bundle and bind",
-     "d": "Lay the square wires side by side and bind them in three places with a few tight turns of half-round wire."
+     "t": "Bundle the wires",
+     "d": "Straighten the frame wires, lay them side by side and bind them together with a few turns of the fine wire at the centre and at two points either side."
     },
     {
-     "t": "Form the frame",
-     "d": "Bend the bundle round the stone's outline, with the binding at the bottom and sides, and cross the ends at the top."
+     "t": "Form round the stone",
+     "d": "Bend the bundle round the stone's edge so it fits snugly, with the binding at the bottom."
+    },
+    {
+     "t": "Make the prongs",
+     "d": "Pull the inner wire of the bundle over the front of the stone and the outer wire over the back at a few points, so the stone is trapped between them.",
+     "f": 0
     },
     {
      "t": "Make the bail",
-     "d": "Bend the top wires up into a loop for the bail and bind them together."
+     "d": "At the top, bring the ends together, bind them, and bend them round round-nose pliers into a bail. Spiral or tuck the remaining ends neatly."
     },
     {
-     "t": "Grip the stone",
-     "d": "Separate the outer wires of the bundle and fold the front and back ones over the stone's edge to hold it."
-    },
-    {
-     "t": "Finish the ends",
-     "d": "Coil or tuck the remaining ends neatly so nothing sharp sticks out."
+     "t": "Tidy and finish",
+     "d": "Tuck in all cut ends so nothing scratches. Oxidise and polish, or tumble to harden the wire."
     }
    ],
    "specs": [
@@ -579,6 +589,105 @@
     "Wraps are tight and even with no gaps.",
     "The stone is held firmly and doesn't move.",
     "No wire ends stick out."
+   ],
+   "figs": [
+    {
+     "cap": "Wire wrapping: a bundle of square wires bound together, bent round the stone, with wires pulled over front and back to trap it, and a bail at the top.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,40 C220,40 230,100 200,140 C180,166 140,166 120,140 C90,100 100,40 160,40 Z",
+       "f": "blue",
+       "o": 0.4,
+       "s": "blue"
+      },
+      {
+       "p": "M160,34 C226,34 238,100 206,144 C184,172 136,172 114,144 C82,100 94,34 160,34",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M150,34 C150,16 170,16 170,34",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M110,100 Q160,84 210,100",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        156,
+        164,
+        2,
+        10
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        158,
+        164,
+        2,
+        10
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        160,
+        164,
+        2,
+        10
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        162,
+        164,
+        2,
+        10
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        164,
+        164,
+        2,
+        10
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "bail",
+       "x": 190,
+       "y": 20,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "binding",
+       "x": 200,
+       "y": 176,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "front prong",
+       "x": 300,
+       "y": 80,
+       "c": "silver",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

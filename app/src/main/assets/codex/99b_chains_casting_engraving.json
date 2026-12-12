@@ -19,28 +19,38 @@
    ],
    "steps": [
     {
+     "t": "How it's built",
+     "d": "Rope chain, or Prince of Wales chain, is made of soldered round links. Each new link passes through the two or three links before it, all twisted the same way, so the chain spirals like a rope.",
+     "f": 0
+    },
+    {
      "t": "Make the links",
-     "d": "Coil and saw many identical jump rings. Their inside diameter should be about 4–5 times the wire thickness."
+     "d": "Wind wire of about 0.8 to 1.0 mm on a mandrel about 4 to 5 mm across, saw the rings apart, and close them. Solder every link closed; a rope chain is only as strong as its joints."
+    },
+    {
+     "t": "Anneal and sort",
+     "d": "Anneal the links and check they're all the same size. Uneven links make a lumpy rope."
     },
     {
      "t": "Start the chain",
-     "d": "Close one ring. Pass a second ring through it and close it. Pass a third through both and close it."
+     "d": "Lay two links on top of each other and tie a scrap wire through them as a handle."
     },
     {
-     "t": "Add each link through two",
-     "d": "Each new ring passes through the previous two rings, entering from the same side every time, so the chain spirals one way."
+     "t": "Add links in a spiral",
+     "d": "Open the next ring sideways, thread it through the previous two links (or three for a denser rope), always entering from the same side, and close it. Each new link sits at a slight angle on top of the last, and together they stack into a spiral.",
+     "f": 0
     },
     {
-     "t": "Keep the twist consistent",
-     "d": "Fold each new ring down in the same direction so the rope pattern stays even."
+     "t": "Keep the twist",
+     "d": "Always add links from the same side and in the same direction, so the spiral stays even. Push each new link down snugly against the last."
     },
     {
-     "t": "Close carefully",
-     "d": "Close each ring so the ends meet perfectly; solder them for a stronger chain if you like."
+     "t": "Solder",
+     "d": "If you worked with open links, solder each closed with powder or pallion solder as you go, or in groups, keeping the joints hidden inside the rope."
     },
     {
-     "t": "Finish",
-     "d": "Add end caps or a soldered ring and clasp at each end, then tumble polish."
+     "t": "Even it out",
+     "d": "Roll the chain between two boards, or pull it through a draw plate gently, to settle the spiral. Add end caps and a clasp."
     }
    ],
    "specs": [
@@ -86,6 +96,91 @@
     "The spiral runs evenly in one direction.",
     "All links are closed tight.",
     "The chain is supple."
+   ],
+   "figs": [
+    {
+     "cap": "Rope chain: each new link passes through the previous two or three, always from the same side, so the links stack into a spiral.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M52,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M74,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M96,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M118,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M140,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M162,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M184,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M206,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M228,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M250,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M272,120 a14,34 -35 1 1 16,-40 a14,34 -35 1 1 -16,40",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "each link through the previous two",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "spiral",
+       "x": 160,
+       "y": 30,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

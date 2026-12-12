@@ -19,32 +19,38 @@
    ],
    "steps": [
     {
-     "t": "Mark the rim",
-     "d": "Scribe circles with dividers: one for the flat rim if the dish has one, and guide circles inside it for each course of blows."
+     "t": "What it is",
+     "d": "Sinking hammers a disc into a hollow from the inside, stretching and thinning the metal into a shallow dish. It's quicker than raising and suits shallow bowls, spoons and dishes up to a moderate depth.",
+     "f": 0
     },
     {
-     "t": "Anneal",
-     "d": "Anneal the disc fully."
+     "t": "Prepare the disc",
+     "d": "Cut a disc of 1 to 1.2 mm copper or silver. Anneal it and draw a few concentric circles as guides for your blows."
     },
     {
-     "t": "Sink in courses",
-     "d": "Hold the disc over the hollow at an angle and strike just inside the rim line, turning the disc so each blow overlaps the last. Work in rings towards the centre."
+     "t": "Choose the form",
+     "d": "Use a wooden stump or block with a shallow hollow carved in it, or a sandbag."
     },
     {
-     "t": "Anneal between courses",
-     "d": "Anneal when the metal stiffens, usually after each full course."
+     "t": "Hammer the edge first",
+     "d": "Hold the disc tilted over the hollow and strike with a round-faced sinking or doming hammer, just inside the outer edge. Turn the disc a little after each blow, working round in a ring."
     },
     {
-     "t": "Keep the rim true",
-     "d": "Flatten the rim on a flat stake with a mallet between courses so it doesn't ripple."
+     "t": "Work inward",
+     "d": "When you finish a ring, move in one guide circle and go round again, overlapping blows. The metal stretches downward and the dish deepens.",
+     "f": 0
+    },
+    {
+     "t": "Anneal often",
+     "d": "Anneal when the metal stiffens, usually after each full course from edge to centre."
+    },
+    {
+     "t": "True the rim",
+     "d": "Flatten the rim on a flat stake and file it level so the dish sits flat on the bench."
     },
     {
      "t": "Planish",
-     "d": "When the depth is right, planish the dish on a domed stake with overlapping light blows to smooth and harden it."
-    },
-    {
-     "t": "Finish the edge",
-     "d": "Level the rim, file and finish."
+     "d": "Planish over a matching domed stake with a polished planishing hammer to smooth the surface and harden it."
     }
    ],
    "specs": [
@@ -96,6 +102,106 @@
     "The dish is even in depth all round.",
     "The rim is flat and level.",
     "The surface is smooth with even planishing marks."
+   ],
+   "figs": [
+    {
+     "cap": "Sinking: hammer from the inside in rings, starting just inside the edge and working toward the centre, so the metal stretches into a dish.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        110,
+        240,
+        60
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M90,110 Q160,170 230,110",
+       "f": "void"
+      },
+      {
+       "p": "M80,104 Q160,160 240,104",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        186,
+        30,
+        40,
+        22
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        206,
+        30,
+        270,
+        10
+       ],
+       "s": "wood",
+       "w": 4
+      },
+      {
+       "l": [
+        206,
+        56,
+        206,
+        100
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M206,100 l-4,-7 l8,0 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "c": [
+        160,
+        50,
+        10
+       ],
+       "s": "muted",
+       "d": true,
+       "w": 0.8
+      },
+      {
+       "c": [
+        160,
+        50,
+        20
+       ],
+       "s": "muted",
+       "d": true,
+       "w": 0.8
+      },
+      {
+       "c": [
+        160,
+        50,
+        30
+       ],
+       "s": "muted",
+       "d": true,
+       "w": 0.8
+      },
+      {
+       "t": "rings, edge → centre",
+       "x": 80,
+       "y": 40,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -18,28 +18,38 @@
    ],
    "steps": [
     {
-     "t": "Open and close rings",
-     "d": "Close half the rings and open the rest. Open and close by twisting the ends sideways, never by pulling them apart."
+     "t": "What it is",
+     "d": "Byzantine is a classic chainmaille weave of jump rings in pairs, folded back on themselves to make a dense, round, flexible chain. It needs no soldering if the rings are closed tightly.",
+     "f": 0
     },
     {
-     "t": "Start the chain",
-     "d": "Put two closed rings on a scrap wire, then add two pairs of rings through them in a simple 2-2-2 chain."
+     "t": "Get the ring size right",
+     "d": "Byzantine needs a specific ring proportion: inside diameter about 3.5 times the wire thickness. For 1.0 mm wire, use rings of about 3.5 mm inside diameter."
     },
     {
-     "t": "Fold the pair back",
-     "d": "Flip the last pair of rings back on either side so they fall against the chain, then spread the pair beneath them."
+     "t": "Make the rings",
+     "d": "Wind wire on a mandrel, saw the rings apart, and close half of them. Open the other half sideways (twisting, not pulling apart)."
     },
     {
-     "t": "Lock the unit",
-     "d": "Thread a ring through the space between the spread rings, catching the folded pair, and close it. Add its partner beside it."
+     "t": "Start",
+     "d": "Hang two closed rings on a scrap wire. Add two open rings through them, closing each, then two more through those."
+    },
+    {
+     "t": "Fold back",
+     "d": "Fold the last pair of rings back, one to each side, so they lie against the pair before. Spread the middle pair apart to show a gap.",
+     "f": 0
+    },
+    {
+     "t": "Thread through the gap",
+     "d": "Put two new rings through the gap between the folded-back rings, catching both, and close them. That's one unit."
     },
     {
      "t": "Repeat",
-     "d": "Add two pairs, fold, spread and lock again. Each repeat forms one Byzantine unit."
+     "d": "Add two rings to the end pair, two more, fold back, thread through. Each unit repeats this pattern."
     },
     {
      "t": "Finish",
-     "d": "Attach a clasp to the end rings, checking every ring is closed tightly with no gap."
+     "d": "Close every ring so the ends meet with no gap, and attach a clasp with a soldered jump ring at each end."
     }
    ],
    "specs": [
@@ -89,6 +99,115 @@
     "Each unit of the pattern looks the same, and the chain doesn't twist when you hold it up.",
     "All rings are closed tightly with no gaps.",
     "The chain is flexible and lies flat."
+   ],
+   "figs": [
+    {
+     "cap": "Byzantine weave: pairs of rings, with the end pair folded back to either side and the next pair threaded through the gap between them.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        50,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        56,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M80,70 a10,20 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M80,110 a10,20 0 1 0 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        140,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        146,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M170,70 a10,20 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M170,110 a10,20 0 1 0 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        230,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        236,
+        90,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M260,70 a10,20 0 1 1 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M260,110 a10,20 0 1 0 0.1,0",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "rings ID ≈ 3.5 × wire",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "folded back",
+       "x": 80,
+       "y": 30,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

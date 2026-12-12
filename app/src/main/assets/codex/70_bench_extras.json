@@ -514,28 +514,37 @@
    ],
    "steps": [
     {
-     "t": "Choose the wire",
-     "d": "Use 1.0–1.5 mm for clasps that take load and 0.8 mm (20 ga) for ear wires. Half-hard wire keeps its shape better than dead soft."
+     "t": "Know the clasps",
+     "d": "Common clasps are the lobster claw, bolt ring (spring ring), box clasp, toggle, hook-and-eye, and magnetic. Choose by the chain's weight, the wearer's dexterity and the style.",
+     "f": 0
     },
     {
-     "t": "Form the shape",
-     "d": "Bend hooks and loops round pliers jaws or dowels, keeping curves smooth and symmetrical."
+     "t": "Match the strength",
+     "d": "The clasp must be at least as strong as the chain. A tiny bolt ring on a heavy chain will fail first."
     },
     {
-     "t": "Work-harden",
-     "d": "Planish the curves lightly on a bench block. This stiffens the wire so it holds its shape without heat."
+     "t": "Use soldered jump rings",
+     "d": "Attach clasps with soldered jump rings so they can't open. Solder the jump ring closed through the chain end with easy solder."
     },
     {
-     "t": "Close and solder loops",
-     "d": "Solder closed any loop that carries load, such as the eye of a clasp and the jump ring it attaches to."
+     "t": "Protect springs",
+     "d": "Never heat a clasp that has a spring inside, such as a lobster or bolt ring. Attach it with a soldered jump ring that you solder before the clasp goes on, or keep heat well away."
     },
     {
-     "t": "Finish the ends",
-     "d": "Round every wire end with a cup bur or file so nothing scratches skin or snags fabric."
+     "t": "Make a hook clasp",
+     "d": "A simple S-hook or hook-and-eye can be made from 1.0 to 1.2 mm wire, bent with round-nose pliers, hammered flat at the curves to harden, and filed smooth."
     },
     {
-     "t": "Toggle bars",
-     "d": "Make the bar at least 4–5 mm longer than the ring's inside diameter so it can't slip back through."
+     "t": "Make a toggle",
+     "d": "Make a ring and a bar. The bar must be longer than the ring's inside diameter, and the chain next to the bar needs a few small links so the bar can pass through."
+    },
+    {
+     "t": "Box clasps",
+     "d": "Box clasps are a tongue that clicks into a box. They're more complex and usually made or bought for good necklaces and bracelets."
+    },
+    {
+     "t": "Test it",
+     "d": "Open and close the clasp many times, pull on it hard, and check it can't open by itself."
     }
    ],
    "specs": [
@@ -587,6 +596,92 @@
     "The clasp opens and closes easily with one hand but doesn't come undone when worn.",
     "Springy parts are work-hardened and keep their shape.",
     "No sharp ends or edges remain."
+   ],
+   "figs": [
+    {
+     "cap": "Common clasps: lobster claw, bolt ring, toggle and hook. Attach with soldered jump rings, and never heat spring clasps.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,50 C40,30 80,30 80,60 L80,90 C80,110 40,110 40,90 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "lobster",
+       "x": 60,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        130,
+        70,
+        20
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "bolt ring",
+       "x": 130,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        200,
+        70,
+        18
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        220,
+        66,
+        40,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "toggle",
+       "x": 220,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M280,40 C300,40 300,70 280,70 C260,70 260,100 280,100",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "hook",
+       "x": 285,
+       "y": 130,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "springs: no heat",
+       "x": 160,
+       "y": 164,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
