@@ -616,28 +616,38 @@
    ],
    "steps": [
     {
-     "t": "Fire a base",
-     "d": "Clean the metal, counter-enamel the back and fire a light-coloured base coat on the front. The lines you scratch will show this colour."
+     "t": "What it is",
+     "d": "Sgraffito means 'scratched'. A layer of unfired enamel is laid over a fired base colour, and a design is scratched through it to reveal the colour beneath before firing.",
+     "f": 0
     },
     {
-     "t": "Sift the top layer",
-     "d": "Mist with holding agent and sift an even layer of a strongly contrasting colour over the base, just thick enough to hide it."
+     "t": "Fire the base coat",
+     "d": "Counter-enamel the back and fire a smooth base coat in the colour that will show through the lines."
     },
     {
-     "t": "Let it dry completely",
-     "d": "Leave it until the powder is completely dry and firm. Damp powder smears; dry powder holds a crisp line."
+     "t": "Apply the top coat",
+     "d": "Sift or brush a contrasting enamel over the base, mixed with a little binder so it holds together when dry. Opaque colours over each other give the crispest lines."
+    },
+    {
+     "t": "Let it dry",
+     "d": "Let it dry completely; damp enamel smears instead of scratching cleanly."
     },
     {
      "t": "Scratch the design",
-     "d": "Draw through the dry powder with a scribe, toothpick or sharpened wooden point, steadying your hand on a block beside the piece. Each line reveals the base colour. Work from one side to the other so your hand doesn't smudge finished lines."
-    },
-    {
-     "t": "Clear the lines",
-     "d": "Gently brush stray grains out of the lines with a soft, dry brush, or blow them away lightly."
+     "d": "Draw through the dry top coat with a needle, a pencil-thin stick or a fine brush handle. Blow away the loose grains gently.",
+     "f": 0
     },
     {
      "t": "Fire",
-     "d": "Fire until the surface is smooth and glossy. The lines soften slightly as the enamel flows; thicker lines survive better."
+     "d": "Fire carefully. The scratched lines stay as the base colour."
+    },
+    {
+     "t": "Add layers",
+     "d": "Repeat with more colours and scratching to build complex designs."
+    },
+    {
+     "t": "Finish",
+     "d": "Clean the edges of the copper, or stone and refire for a smooth surface."
     }
    ],
    "specs": [
@@ -684,6 +694,45 @@
    "checks": [
     "Lines are clean and sharp, with no ragged edges.",
     "The fired surface is glossy and smooth."
+   ],
+   "figs": [
+    {
+     "cap": "Sgraffito: a dry, unfired top coat is scratched through to reveal the fired base colour, then fired.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        50,
+        260,
+        80
+       ],
+       "f": "#2A1E1A"
+      },
+      {
+       "p": "M60,110 C90,60 130,60 160,100 C190,140 230,140 260,70",
+       "s": "blue",
+       "w": 4
+      },
+      {
+       "t": "lines show the base colour",
+       "x": 160,
+       "y": 156,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "dry top coat",
+       "x": 160,
+       "y": 40,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

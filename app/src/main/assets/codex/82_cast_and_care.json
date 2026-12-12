@@ -404,32 +404,38 @@
    ],
    "steps": [
     {
-     "t": "Choose and dry",
-     "d": "Pick a thin, fully dry object, such as a twig, seed pod, leaf or insect wing. Thick or wet material leaves ash and gas behind and causes porous castings."
+     "t": "What works",
+     "d": "Many natural objects can be cast directly: twigs, seed pods, insects, shells, flowers and leaves. The object burns out in the kiln like wax, leaving its shape in the investment.",
+     "f": 0
     },
     {
-     "t": "Seal it",
-     "d": "Brush on a thin coat of wax or lacquer to strengthen fragile parts and fill tiny holes."
+     "t": "Choose and dry",
+     "d": "Pick objects that burn out cleanly and are not too thin. Dry them thoroughly. Very fine parts like petals may need a thin coat of wax to give them enough thickness to cast."
+    },
+    {
+     "t": "Strengthen and seal",
+     "d": "Paint the object with a thin layer of wax or shellac to seal it and make the surface smoother. Don't fill fine detail."
     },
     {
      "t": "Sprue it",
-     "d": "Attach wax sprues to the thickest part, and add small wax vents at thin tips so air can escape."
+     "d": "Attach wax sprues to the thickest parts, with extra sprues and vents for branching shapes like twigs."
     },
     {
      "t": "Invest",
-     "d": "Invest carefully, vacuuming the investment and painting it into fine texture first so bubbles don't cling to the surface."
+     "d": "Invest under vacuum. Debubbliser helps investment flow into textures."
     },
     {
-     "t": "Long burnout",
-     "d": "Burn out with a longer hold at the top temperature than for wax, as the investment maker's schedule for organics advises, so all the carbon and ash burns away."
+     "t": "Burn out longer",
+     "d": "Organic material leaves ash. Use a longer burnout at the top temperature, with good air flow, so all the material burns away.",
+     "f": 0
     },
     {
-     "t": "Cast",
-     "d": "Cast as usual by centrifugal, vacuum or steam."
+     "t": "Clear the ash",
+     "d": "Some casters blow out ash with compressed air after burnout, while the flask is still hot, from the sprue end."
     },
     {
-     "t": "Clean out ash",
-     "d": "Devest, then clean out any ash left in fine details with a soft brush and water before pickling and finishing."
+     "t": "Cast and clean",
+     "d": "Cast as normal. Pickle and brush to reveal the texture; organic castings often need a lot of careful cleanup."
     }
    ],
    "specs": [
@@ -476,6 +482,64 @@
    "checks": [
     "Fine natural detail is visible in the metal.",
     "The piece filled completely."
+   ],
+   "figs": [
+    {
+     "cap": "Casting natural objects: seal and sprue the object, invest it, then burn out longer so all the organic material and ash leave the mould.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        90,
+        30,
+        140,
+        130
+       ],
+       "f": "silver",
+       "o": 0.25,
+       "s": "line"
+      },
+      {
+       "p": "M160,40 L160,90 M160,70 L130,110 M160,80 L190,120 M130,110 L120,140 M130,110 L145,145",
+       "s": "wood",
+       "w": 4
+      },
+      {
+       "r": [
+        155,
+        30,
+        10,
+        14
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "twig, sealed + sprued",
+       "x": 160,
+       "y": 176,
+       "c": "wood",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "long burnout",
+       "x": 280,
+       "y": 80,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "ash out",
+       "x": 280,
+       "y": 96,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

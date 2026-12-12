@@ -315,28 +315,38 @@
    ],
    "steps": [
     {
-     "t": "Use fine silver if you can",
-     "d": "Fine silver balls cleanly with no firescale. Sterling works, but the ball may be pitted and needs pickling."
+     "t": "What it's for",
+     "d": "Balling the end of a wire makes head pins for beads, decorative ends, rivets and granules. Melted pieces of scrap make shot for casting or decoration.",
+     "f": 0
     },
     {
-     "t": "Hold the wire vertically",
-     "d": "Hold the wire in cross-locking tweezers, end pointing down, and bring the tip of a hot, small flame to the very end."
+     "t": "Choose the metal",
+     "d": "Fine silver and Argentium ball cleanly. Sterling balls but leaves a pitted, dark surface from firescale; pickle it after."
     },
     {
-     "t": "Let the ball form and climb",
-     "d": "The end melts into a ball that climbs up the wire as you heat. Move the flame slowly up with it until it's the size you want."
+     "t": "Hold it vertical",
+     "d": "Hold the wire straight down with cross-lock tweezers, so gravity helps the ball form at the tip."
     },
     {
-     "t": "Stop and quench",
-     "d": "Pull the flame away while the ball is still round, let it freeze, then quench and pickle."
+     "t": "Use the hottest part",
+     "d": "Put the tip of the wire in the hottest part of the flame, just beyond the inner blue cone."
+    },
+    {
+     "t": "Watch it ball up",
+     "d": "The tip melts and draws up into a ball that climbs the wire. Pull away when it's the size you want.",
+     "f": 0
+    },
+    {
+     "t": "Size it",
+     "d": "Ball size depends on wire length melted. A rough rule: the ball is about three times the wire's diameter when you melt about 3 to 4 times that length."
     },
     {
      "t": "Make shot",
-     "d": "Cut scraps or wire into equal lengths, put each in a dimple in the charcoal block and melt each until it pulls into a ball. Equal lengths give equal balls."
+     "d": "Cut scrap into small pieces, put them on a charcoal block in small hollows, and heat until each draws into a sphere."
     },
     {
-     "t": "Sort and clean",
-     "d": "Pickle the balls and sort them by size with a sieve or by eye. Store them by size for granulation or decoration."
+     "t": "Clean",
+     "d": "Pickle and polish. For decorative ends, hammer the ball flat on a steel block to make a paddle."
     }
    ],
    "specs": [
@@ -386,6 +396,78 @@
     "Each ball is round and centred on the wire.",
     "Balls made from equal lengths are the same size.",
     "No ball has a pitted or burnt surface."
+   ],
+   "figs": [
+    {
+     "cap": "Balling wire: hold it vertically in the hottest part of the flame. The tip melts and climbs up as a ball.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        120,
+        20,
+        120,
+        110
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        120,
+        116,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M40,160 C80,150 100,130 110,120",
+       "s": "blue",
+       "w": 12,
+       "o": 0.4
+      },
+      {
+       "p": "M40,160 C80,150 100,132 108,124",
+       "s": "ember",
+       "w": 4
+      },
+      {
+       "t": "hottest part",
+       "x": 40,
+       "y": 120,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        220,
+        20,
+        220,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        220,
+        98,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "ball ≈ 3 × wire",
+       "x": 220,
+       "y": 130,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

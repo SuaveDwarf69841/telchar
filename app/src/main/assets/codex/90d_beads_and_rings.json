@@ -663,28 +663,38 @@
    ],
    "steps": [
     {
-     "t": "Make the ring",
-     "d": "Form a ring of 1.5–2 mm round wire round a mandrel, saw the ends flush, and solder it closed with hard solder. File the joint smooth."
+     "t": "How it works",
+     "d": "A toggle is a ring on one end of the chain and a bar on the other. The bar passes through the ring and turns sideways, so it can't slip back out.",
+     "f": 0
     },
     {
-     "t": "Make the bar",
-     "d": "Cut a bar comfortably longer than the ring's inside diameter, at least a third longer, so it can't slip through when turned sideways. Round the ends."
+     "t": "Size the ring",
+     "d": "Make the ring from wire or sheet, with an inside diameter comfortable to thread, often 8 to 12 mm."
     },
     {
-     "t": "Add jump rings",
-     "d": "Solder a jump ring to the outside of the ring, and one to the middle of the bar, using medium solder so the first joints don't open."
+     "t": "Size the bar",
+     "d": "Make the bar longer than the ring's inside diameter by at least 4 to 6 mm, so it can't slip through when turned."
     },
     {
-     "t": "Allow length",
-     "d": "Add two or three extra jump rings or a short chain to the bar's end, so the bar can fold and pass through the ring easily."
+     "t": "Add the attachment",
+     "d": "Solder a small loop at the middle of the bar and on the edge of the ring."
     },
     {
-     "t": "Harden and finish",
-     "d": "Pickle, then tumble or burnish to harden the parts, and polish."
+     "t": "Allow room to turn",
+     "d": "The chain next to the bar needs a few small links or a short extension so the bar can be tipped and pushed through the ring.",
+     "f": 0
     },
     {
-     "t": "Test it",
-     "d": "Fit the clasp to the piece, put it on, and move about. The bar should stay put when worn but pass through easily when you mean it to."
+     "t": "Solder and finish",
+     "d": "Solder all joins with hard or medium solder, then pickle and polish."
+    },
+    {
+     "t": "Harden",
+     "d": "Tumble or hammer the ring and bar so they keep their shape."
+    },
+    {
+     "t": "Test",
+     "d": "Fasten and unfasten it several times and pull on it; the bar mustn't slip out of the ring."
     }
    ],
    "specs": [
@@ -733,6 +743,103 @@
     "The bar doesn't slip out of the ring when the bracelet is worn.",
     "The bar passes through easily when you mean it to.",
     "No sharp edges."
+   ],
+   "figs": [
+    {
+     "cap": "A toggle clasp: the bar must be longer than the ring's inside diameter, with small links next to it so it can tip through.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        90,
+        90,
+        30
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "l": [
+        60,
+        140,
+        120,
+        140
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "ID 8–12 mm",
+       "x": 90,
+       "y": 160,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        180,
+        86,
+        100,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        230,
+        104,
+        5
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        230,
+        116,
+        4
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "c": [
+        230,
+        126,
+        4
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "c": [
+        230,
+        136,
+        4
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "t": "bar ≥ ID + 4–6 mm",
+       "x": 230,
+       "y": 70,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "small links",
+       "x": 270,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

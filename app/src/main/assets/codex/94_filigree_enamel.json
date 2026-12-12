@@ -726,28 +726,38 @@
    ],
    "steps": [
     {
-     "t": "Sort granules",
-     "d": "Sort granules into exact sizes with sieves; mixed sizes ruin a pattern. Keep each size in its own dish."
+     "t": "What granulation is",
+     "d": "Granulation fuses tiny spheres of gold or silver onto a surface in patterns, without visible solder. It's one of the oldest and most demanding techniques, perfected by the Etruscans.",
+     "f": 0
     },
     {
-     "t": "Draw the pattern",
-     "d": "Scribe the pattern lightly on the base, or press a guide line with a liner, so each granule has a place."
+     "t": "Make the granules",
+     "d": "Cut short, equal lengths of fine wire, or punch small discs, and melt them in charcoal powder in a crucible, so each balls up into a sphere. Sieve them to sort by size."
     },
     {
-     "t": "Place one by one",
-     "d": "Dip a damp brush in glue, pick up a granule and place it. Work from one end of a line or from the centre of a rosette outward, touching each granule to its neighbour."
+     "t": "Choose the method",
+     "d": "Fuse fine silver or high-karat gold granules directly with careful heat, or use copper-salt (colloidal) bonding, where a copper compound reduces to copper that alloys the joint."
     },
     {
-     "t": "Fill triangles in rows",
-     "d": "For triangles, lay the bottom row first and stack each row in the hollows of the one below, as the Etruscans did."
+     "t": "Prepare the base",
+     "d": "The base must be the same metal or a compatible one, clean and slightly roughened. Draw the pattern lightly on it."
     },
     {
-     "t": "Dry and fuse",
-     "d": "Let the glue dry completely, then heat evenly until the granules fuse or the bonding agent flows. Watch for the flash that shows they've joined."
+     "t": "Set the granules",
+     "d": "Pick up each granule with a moistened brush dipped in a binder such as gum tragacanth with a copper salt, and place it on the pattern. Rows, triangles, rosettes and diamonds are classic.",
+     "f": 0
     },
     {
-     "t": "Check under magnification",
-     "d": "Every granule should stand proud and round, joined at a tiny neck, not sunk into a puddle."
+     "t": "Dry",
+     "d": "Let the binder dry fully so the granules stay put."
+    },
+    {
+     "t": "Heat evenly",
+     "d": "Heat the whole piece slowly and evenly from below. At the moment of fusing, the surface shimmers; pull the flame away immediately."
+    },
+    {
+     "t": "Check",
+     "d": "Each granule should be attached by a tiny neck, still round, not slumped. Re-fuse loose granules."
     }
    ],
    "specs": [
@@ -798,6 +808,249 @@
     "The line is straight with no gaps.",
     "Every granule is round and attached.",
     "The base shows no melted areas."
+   ],
+   "figs": [
+    {
+     "cap": "Granulation patterns: rows, triangles and rosettes of tiny granules fused onto a matching base without visible solder.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        30,
+        280,
+        120
+       ],
+       "f": "gold",
+       "o": 0.3
+      },
+      {
+       "c": [
+        40,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        52,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        64,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        76,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        88,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        100,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        112,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        124,
+        50,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        180,
+        120,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        190,
+        120,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        200,
+        120,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        210,
+        120,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        185,
+        111,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        195,
+        111,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        205,
+        111,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        190,
+        102,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        200,
+        102,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        195,
+        93,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        90,
+        110,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        101.0,
+        110.0,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        95.499976671998,
+        119.52629291001898,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        84.49995334409495,
+        119.52625250467715,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        79.00000000029684,
+        109.99991918948773,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        84.50009331220588,
+        100.47366668515333,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        95.50011663951527,
+        100.47378790117881,
+        4.5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "row",
+       "x": 80,
+       "y": 70,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "triangle",
+       "x": 200,
+       "y": 145,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "rosette",
+       "x": 90,
+       "y": 142,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

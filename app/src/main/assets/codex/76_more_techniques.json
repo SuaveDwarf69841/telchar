@@ -21,28 +21,39 @@
    ],
    "steps": [
     {
-     "t": "Mark and drill",
-     "d": "Mark the stone centres, then drill a pilot hole a little smaller than the stone for light to come through."
+     "t": "What it is",
+     "d": "Bead setting holds a stone with small beads of metal raised from the surrounding surface with a graver, then rounded with a beading tool. Bright-cutting the surrounding metal frames each stone.",
+     "f": 0
+    },
+    {
+     "t": "Lay out",
+     "d": "Mark the stone's centre and drill a pilot hole about half its diameter."
     },
     {
      "t": "Cut the seat",
-     "d": "Open the hole with a setting bur the stone's size until the girdle sits just below the surface and the table is level."
+     "d": "Open the hole with a setting bur the stone's diameter, to a depth where the table sits just below the surface."
+    },
+    {
+     "t": "Place the stone",
+     "d": "Drop the stone in and check it sits level with its girdle just below the surface."
     },
     {
      "t": "Raise the beads",
-     "d": "With an onglette graver, push into the metal beside the seat and lift a chip of metal towards the stone. Raise four beads for a single stone, or share beads between neighbours in a row."
-    },
-    {
-     "t": "Push the beads over",
-     "d": "Push each raised chip over the girdle so it holds the stone, checking the stone stays level."
+     "d": "With a sharp onglette graver, cut into the metal a short way from the stone and push forward and up, raising a curl of metal that leans onto the girdle. Usually four beads per stone.",
+     "f": 0
     },
     {
      "t": "Round the beads",
-     "d": "Seat a beading tool over each chip and rock it to form a round bead that grips the stone."
+     "d": "Press a beading tool of the right size over each bead and rock it in small circles to form a neat dome."
     },
     {
      "t": "Bright-cut",
-     "d": "With a flat graver, cut clean bright facets around the beads to frame the stone and remove the rough metal left by the raising."
+     "d": "With a flat graver, cut away the metal around the beads in clean, bright planes, often in a square or star shape, so the stone and beads stand out.",
+     "f": 0
+    },
+    {
+     "t": "Check",
+     "d": "Push on the stone with a pin to check it's tight. Look under magnification for cracked beads."
     }
    ],
    "specs": [
@@ -95,6 +106,121 @@
     "Each stone is level and the same height as its neighbours.",
     "Beads are round, polished and the same size.",
     "Bright-cut walls are clean and mirror-bright."
+   ],
+   "figs": [
+    {
+     "cap": "Bead setting: raise four beads from the metal onto the girdle with a graver, round them with a beading tool, and bright-cut around them.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        30,
+        120,
+        120
+       ],
+       "f": "silver",
+       "o": 0.5
+      },
+      {
+       "r": [
+        70,
+        40,
+        100,
+        100
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        120,
+        90,
+        30
+       ],
+       "f": "mith",
+       "o": 0.6,
+       "s": "mith"
+      },
+      {
+       "c": [
+        142.63642461335039,
+        112.61840579537171,
+        6
+       ],
+       "f": "silver",
+       "s": "ink",
+       "w": 0.8
+      },
+      {
+       "c": [
+        97.37698424064419,
+        112.63181738066872,
+        6
+       ],
+       "f": "silver",
+       "s": "ink",
+       "w": 0.8
+      },
+      {
+       "c": [
+        97.37279079084352,
+        67.37237521512556,
+        6
+       ],
+       "f": "silver",
+       "s": "ink",
+       "w": 0.8
+      },
+      {
+       "c": [
+        142.63223287173642,
+        67.37739990099519,
+        6
+       ],
+       "f": "silver",
+       "s": "ink",
+       "w": 0.8
+      },
+      {
+       "t": "bead",
+       "x": 220,
+       "y": 60,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        148,
+        66,
+        216,
+        58
+       ],
+       "s": "ink",
+       "w": 0.6
+      },
+      {
+       "t": "bright-cut",
+       "x": 220,
+       "y": 140,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        172,
+        140,
+        216,
+        138
+       ],
+       "s": "mith",
+       "w": 0.6
+      }
+     ]
+    }
    ]
   },
   {

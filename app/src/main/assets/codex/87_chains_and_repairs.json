@@ -440,32 +440,38 @@
    ],
    "steps": [
     {
-     "t": "Mark and drill",
-     "d": "Mark the stone's position, centre punch it and drill a pilot hole smaller than the stone."
-    },
-    {
-     "t": "Cut the seat",
-     "d": "Cut a seat with a setting bur the same size as the stone, deep enough that the girdle sits just below the surface."
+     "t": "What it is",
+     "d": "Star setting, also called gypsy star or star-cut, sets a stone flush into the metal and cuts a star of bright lines radiating from it. Beads raised at the star's inner points hold the stone.",
+     "f": 0
     },
     {
      "t": "Seat the stone",
-     "d": "Press the stone into the seat. Check under magnification that the table is level."
+     "d": "Drill and bur a seat so the stone's table sits just below the surface."
     },
     {
-     "t": "Cut the star",
-     "d": "With a flat graver, cut 4 to 6 bright lines radiating from the stone's edge, tapering to points. Keep them evenly spaced like the points of a star."
+     "t": "Mark the star",
+     "d": "Mark the star's points around the stone, usually four, five or six points, evenly spaced."
+    },
+    {
+     "t": "Cut the lines",
+     "d": "With a flat or onglette graver, cut V-shaped lines from each point toward the stone, deepening as they approach. Each line ends at the stone's edge.",
+     "f": 0
     },
     {
      "t": "Raise the beads",
-     "d": "At the inner end of each line, push a small amount of metal over the girdle with a graver, forming a bead that holds the stone."
+     "d": "At the inner end of each line, the graver pushes a small bead of metal onto the girdle. These beads hold the stone."
     },
     {
      "t": "Round the beads",
-     "d": "Round each bead with a beading tool, rocking it in a small circle."
+     "d": "Round each bead with a beading tool, or leave them as small bright cuts."
     },
     {
-     "t": "Clean the cuts",
-     "d": "Go over each star line with a polished graver to leave it bright and crisp, then check the stone doesn't move."
+     "t": "Bright-cut the star",
+     "d": "Recut each line with a polished flat graver so the walls are bright and catch the light."
+    },
+    {
+     "t": "Check",
+     "d": "Test the stone with a pin and inspect under magnification."
     }
    ],
    "specs": [
@@ -513,6 +519,108 @@
    "checks": [
     "Star lines are straight and even.",
     "The stone is secure."
+   ],
+   "figs": [
+    {
+     "cap": "Star setting: bright-cut lines radiate from the stone; each one ends in a small bead pushed onto the girdle.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        20,
+        200,
+        140
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "c": [
+        160,
+        90,
+        18
+       ],
+       "f": "mith",
+       "o": 0.7,
+       "s": "mith"
+      },
+      {
+       "p": "M159.99974287564277,20.00000000047224 L163.28755901129966,68.24702420938178 L156.71228118250568,68.24704836172586 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "p": "M226.57307494668407,68.36609854549614 L181.70408771395188,86.40381083574803 L179.67196039130798,80.15043278296908 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "p": "M201.14937322034297,146.62798851780735 L170.12783491205624,109.53015514516295 L175.44704573195412,105.66488998221557 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "p": "M118.86153712849811,146.63591504134158 L144.55597245197768,105.66786562030475 L149.87592783036777,109.5321059464687 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "p": "M93.42275844000858,68.3789244887644 L140.3261424192879,80.15422283951864 L138.29521987007834,86.40799227287046 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        159.99992286269284,
+        69.00000000014167,
+        3.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        179.97192248400523,
+        83.50982956364885,
+        3.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        172.3448119661029,
+        106.9883965553422,
+        3.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        147.65846113854943,
+        106.99077451240247,
+        3.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        140.02682753200259,
+        83.51367734662932,
+        3.5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "bead at each point",
+       "x": 290,
+       "y": 170,
+       "c": "gold",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

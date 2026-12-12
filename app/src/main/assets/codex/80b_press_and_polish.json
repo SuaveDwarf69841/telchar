@@ -19,28 +19,38 @@
    ],
    "steps": [
     {
-     "t": "Know what's involved",
-     "d": "Invisible setting holds square stones on hidden metal rails, so no metal shows from above. It's very precise work, usually done under a microscope by specialist setters."
+     "t": "What it is",
+     "d": "Invisible setting holds square or rectangular stones, usually princess-cut, edge to edge with no metal visible from above. Grooves cut in each stone's pavilion slide onto thin metal rails beneath.",
+     "f": 0
     },
     {
-     "t": "Get grooved stones",
-     "d": "Each stone needs a fine groove cut into its pavilion just below the girdle. This is lapidary work, usually ordered from a specialist cutter with the stones matched in size."
+     "t": "Special stones",
+     "d": "Each stone must be specially cut with a groove (keel) around its pavilion, just below the girdle. Ordinary stones won't work."
     },
     {
-     "t": "Make the grid",
-     "d": "Build or cast a fine metal lattice of rails under the stone area, spaced exactly to the stones' size. The grid must be square and flat."
+     "t": "Make the framework",
+     "d": "The setting is a grid of fine rails, usually cast from a precise model, with an outer frame. Rail size and spacing must match the stones exactly."
     },
     {
-     "t": "Fit stone by stone",
-     "d": "Slide each stone so its grooves run onto the rails, with its girdle touching its neighbours. Work row by row."
+     "t": "Fit the stones",
+     "d": "Slide each stone onto the rails so the grooves engage. Work along each row, fitting stones tightly edge to edge.",
+     "f": 0
     },
     {
-     "t": "Close the last row",
-     "d": "Close the rails at the ends, or push over the frame's edge, to lock the rows in place."
+     "t": "Lock the rows",
+     "d": "The last stone in each row is held by closing the outer frame slightly with a pusher, or by a small tab of metal."
     },
     {
-     "t": "Inspect",
-     "d": "Check from above that no metal is visible and no stone can move. Check from below that every stone sits on its rails."
+     "t": "Check the surface",
+     "d": "From above, all tables should be at the same height and no metal should show between stones."
+    },
+    {
+     "t": "Check security",
+     "d": "Push on each stone with a pin. Invisible settings can lose stones if knocked; check them carefully."
+    },
+    {
+     "t": "Advise care",
+     "d": "Invisible-set pieces should be checked by a jeweller regularly and protected from hard knocks."
     }
    ],
    "specs": [
@@ -89,6 +99,116 @@
    "checks": [
     "No metal shows between the stones from the top.",
     "All stones are level and secure."
+   ],
+   "figs": [
+    {
+     "cap": "Invisible setting: grooves cut in each stone's pavilion slide onto hidden rails, so stones sit edge to edge with no metal visible from above.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,60 l60,0 l-8,20 l-44,0 z",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "p": "M100,60 l60,0 l-8,20 l-44,0 z",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "p": "M160,60 l60,0 l-8,20 l-44,0 z",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "p": "M220,60 l60,0 l-8,20 l-44,0 z",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "p": "M48,80 l44,0 l-22,40 z",
+       "f": "mith",
+       "o": 0.35,
+       "s": "mith"
+      },
+      {
+       "p": "M108,80 l44,0 l-22,40 z",
+       "f": "mith",
+       "o": 0.35,
+       "s": "mith"
+      },
+      {
+       "p": "M168,80 l44,0 l-22,40 z",
+       "f": "mith",
+       "o": 0.35,
+       "s": "mith"
+      },
+      {
+       "p": "M228,80 l44,0 l-22,40 z",
+       "f": "mith",
+       "o": 0.35,
+       "s": "mith"
+      },
+      {
+       "r": [
+        96,
+        80,
+        8,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        156,
+        80,
+        8,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        216,
+        80,
+        8,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        40,
+        83,
+        280,
+        83
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "hidden rail in pavilion grooves",
+       "x": 160,
+       "y": 140,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "no metal between stones",
+       "x": 160,
+       "y": 46,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -819,32 +819,38 @@
    ],
    "steps": [
     {
-     "t": "Weigh the alloy",
-     "d": "For shakudo, use about 3–5% gold in copper. For shibuichi, use about 25% silver in copper, or other proportions for lighter or darker greys. Weigh carefully and record the recipe."
+     "t": "What they are",
+     "d": "Shakudo and shibuichi are traditional Japanese alloys made to be coloured with patinas. Shakudo is copper with a few percent gold, which patinates blue-black. Shibuichi is copper with silver, usually about 25%, which patinates silvery grey to olive.",
+     "f": 0
     },
     {
-     "t": "Melt and pour",
-     "d": "Melt under borax flux in a clean crucible, stir with a carbon rod and pour into a warmed ingot mould."
+     "t": "Alloy them",
+     "d": "Melt and alloy carefully by weight, pour ingots, and roll them out, annealing often. Shakudo is about 95 to 97% copper with 3 to 5% gold; shibuichi typically 75% copper, 25% silver."
     },
     {
-     "t": "Work the ingot",
-     "d": "Forge the ingot gently, then roll and anneal in small steps. Both alloys work much like copper, but crack if rolled too far between anneals."
+     "t": "Work them like copper",
+     "d": "Both forge, raise, chase and roll well, much like copper. Use them for inlay, mokume-gane and chased plaques."
     },
     {
-     "t": "Make the piece",
-     "d": "Fabricate the piece. Avoid solder joints where possible, or use solder that won't stain in the patina."
+     "t": "Prepare for colouring",
+     "d": "Polish or finish the surface, then degrease carefully with a paste of pumice or by boiling in a weak alkali. Any grease spoils the colour."
     },
     {
-     "t": "Finish finely",
-     "d": "Sand to a fine, even finish. The patina shows every scratch and change in texture."
+     "t": "Colour with niiro",
+     "d": "The traditional patina, niiro, is a hot solution of copper sulphate and other salts, often with daikon radish to clean. Simmer the piece in it until the colour develops.",
+     "f": 0
     },
     {
-     "t": "Degrease",
-     "d": "Clean scrupulously, for example with pumice and a mild alkaline solution. Grease and fingerprints stay uncoloured."
+     "t": "Check the colour",
+     "d": "Shakudo turns deep purple-black; shibuichi turns soft grey. Colour develops over minutes; lift and check."
     },
     {
-     "t": "Patinate",
-     "d": "Simmer in a traditional rokushō patina solution until the colour develops: blue-black for shakudo, soft greys for shibuichi. Rinse well, dry and wax."
+     "t": "Rinse and wax",
+     "d": "Rinse well and dry, then protect with wax."
+    },
+    {
+     "t": "Combine",
+     "d": "These alloys shine when combined with gold, silver and copper inlays, which colour differently in the same patina bath."
     }
    ],
    "specs": [
@@ -892,6 +898,108 @@
    ],
    "checks": [
     "The colour is even after patination."
+   ],
+   "figs": [
+    {
+     "cap": "Japanese patina alloys: after the same patina bath, copper turns red-brown, shibuichi grey, shakudo blue-black, while gold and silver stay bright.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        50,
+        50,
+        70
+       ],
+       "f": "#8A4A30"
+      },
+      {
+       "t": "copper",
+       "x": 45,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        78,
+        50,
+        50,
+        70
+       ],
+       "f": "#7A7F78"
+      },
+      {
+       "t": "shibuichi",
+       "x": 103,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        136,
+        50,
+        50,
+        70
+       ],
+       "f": "#1E2030"
+      },
+      {
+       "t": "shakudo",
+       "x": 161,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        194,
+        50,
+        50,
+        70
+       ],
+       "f": "#E8C46A"
+      },
+      {
+       "t": "gold",
+       "x": 219,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        252,
+        50,
+        50,
+        70
+       ],
+       "f": "#D9E2EA"
+      },
+      {
+       "t": "silver",
+       "x": 277,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "after niiro patina",
+       "x": 160,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]
