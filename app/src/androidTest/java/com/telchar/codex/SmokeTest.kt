@@ -4,7 +4,9 @@ import android.graphics.Bitmap
 import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.captureToImage
+import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -14,7 +16,6 @@ import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
-import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.hasScrollAction
@@ -48,6 +49,12 @@ class SmokeTest {
         }
     }
 
+    /** Scrolls the screen's list until a row with this text is composed. */
+    private fun scrollTo(text: String) {
+        rule.onAllNodes(hasScrollToNodeAction()).onFirst().performScrollToNode(hasText(text, substring = true, ignoreCase = true))
+        rule.waitForIdle()
+    }
+
     private fun tap(text: String) {
         sees(text)
         rule.onAllNodesWithText(text, ignoreCase = true).onFirst().performClick()
@@ -76,8 +83,10 @@ class SmokeTest {
     @Test fun skillTree() {
         tap("Tree"); sees("Skill tree"); sees("STATUS")
         rule.waitForIdle(); shot("07-skill-tree")
+        // the quest board sits below the status and daily quest windows: scroll it into view first
+        scrollTo("Choose a quest")
         tap("Wedding band"); sees("Objectives", substring = true); shot("08-goal-route")
-        tap("Next skills"); sees("Your route"); tap("Abandon"); sees("Core skills"); shot("09-next-skills")
+        scrollTo("Next skills"); tap("Next skills"); sees("Your route"); tap("Abandon"); sees("Core skills"); shot("09-next-skills")
     }
 
     @Test fun agesAndSearch() {
