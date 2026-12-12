@@ -804,24 +804,38 @@
    ],
    "steps": [
     {
-     "t": "Lay out the strand",
-     "d": "Arrange the pearls on a bead board, grading them so the largest sit at the centre."
+     "t": "Why knot pearls",
+     "d": "A knot between each pearl stops them rubbing together and wearing their nacre, and if the strand breaks you lose only one pearl. It's the traditional way to string any good pearls."
     },
     {
-     "t": "Choose the thread",
-     "d": "Pick the thickest thread that passes twice through a pearl's hole. Pre-stretch silk so the strand won't sag later."
+     "t": "Choose silk",
+     "d": "Use silk or nylon thread sized to the pearls' drill holes, usually size 4 to 8 for 6 to 8 mm pearls. Use a carded thread with an attached needle, about four times the finished length."
     },
     {
-     "t": "Attach the clasp",
-     "d": "Thread on French wire and one side of the clasp, then pass back through the first pearls to secure it."
+     "t": "Stretch the thread",
+     "d": "Stretch the silk well by pulling it hard, or hang it with a weight. Unstretched silk lengthens with wear and leaves gaps."
     },
     {
-     "t": "Knot between each pearl",
-     "d": "Tie an overhand knot, put the awl in the loop and slide the knot tight against the pearl before pulling the awl out."
+     "t": "Start with the clasp",
+     "d": "Thread three pearls, slide them to the far end, then attach one side of the clasp with French wire (gimp) to protect the silk, and knot it securely.",
+     "f": 0
     },
     {
-     "t": "Finish",
-     "d": "Attach the other clasp end with French wire, knot back through the last pearls, cement the final knots and trim."
+     "t": "Knot between each",
+     "d": "After each pearl, tie an overhand knot loosely, put an awl or knotting tool in the loop, and slide it down tight against the pearl before pulling the knot closed.",
+     "f": 0
+    },
+    {
+     "t": "Keep it even",
+     "d": "Each knot should sit snug against the pearl, with no gap and no crowding. Consistent knots make the strand hang smoothly."
+    },
+    {
+     "t": "Finish the end",
+     "d": "After the last pearl, attach the other half of the clasp with French wire, pass the thread back through two or three pearls, knot between them and dab a tiny spot of glue before trimming."
+    },
+    {
+     "t": "Advise the customer",
+     "d": "Tell customers to put pearls on last, wipe them after wearing, and have them restrung every few years if worn often."
     }
    ],
    "specs": [
@@ -867,6 +881,123 @@
     "Knots are tight against each pearl with no gaps.",
     "The strand hangs smoothly with no kinks.",
     "The ends are secure and the thread is protected by gimp."
+   ],
+   "figs": [
+    {
+     "cap": "Knotting pearls: tie a loose knot, guide it down against the pearl with an awl, then pull it tight. One knot between every pearl.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        40,
+        90,
+        20
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        100,
+        90,
+        20
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        160,
+        90,
+        20
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        220,
+        90,
+        20
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        280,
+        90,
+        20
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        70,
+        90,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        130,
+        90,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        190,
+        90,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        250,
+        90,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        20,
+        90,
+        300,
+        90
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "p": "M230,40 L248,82",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "t": "awl guides the knot",
+       "x": 240,
+       "y": 30,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "knot",
+       "x": 70,
+       "y": 130,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ],

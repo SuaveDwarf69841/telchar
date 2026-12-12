@@ -111,24 +111,38 @@
    ],
    "steps": [
     {
-     "t": "Finish the form first",
-     "d": "File and sand out all deep marks first; a satin finish hides fine scratches but not dents or file marks."
+     "t": "Know the finishes",
+     "d": "Satin, brushed and matte finishes scatter light instead of reflecting it. They hide fingerprints and small scratches, and contrast well with polished areas.",
+     "f": 0
     },
     {
-     "t": "Choose the finish",
-     "d": "Abrasive pads give a fine satin, a brass brush with soapy water a soft glow, a steel brush or coarse pad a brushed line, bead-blasting an even matte."
+     "t": "Prepare first",
+     "d": "Remove deep scratches and fire scale before texturing. A satin finish shows deep defects as clearly as a polish does."
     },
     {
-     "t": "Work in one direction",
-     "d": "For a brushed finish, pass the pad or brush the same way every time, along the length of the piece."
+     "t": "Brushed lines",
+     "d": "For straight brushed lines, draw the piece in one direction along a sanding stick, Scotch-Brite pad or a fine wire brush. Keep every stroke parallel."
     },
     {
-     "t": "Mask polished areas",
-     "d": "If you want polished edges against satin faces, polish everything first, then tape over the parts to keep shiny."
+     "t": "Satin with wheels",
+     "d": "On a flex shaft or motor, use a radial bristle disc, a satin wheel or a brass brush at moderate speed. Move steadily so the texture is even."
     },
     {
-     "t": "Clean",
-     "d": "Wash in warm soapy water to remove abrasive and residue."
+     "t": "Matte with glass bead or sand",
+     "d": "Glass-bead blasting gives a soft, frosty matte. Sandblasting with aluminium oxide gives a coarser, grittier one. Mask areas you want to stay polished."
+    },
+    {
+     "t": "Steel wool",
+     "d": "Fine steel wool (0000) gives a soft, slightly lustrous satin, especially on silver."
+    },
+    {
+     "t": "Combine with polish",
+     "d": "Polish the areas you want bright first, then mask them with tape or nail varnish while you satin the rest, for crisp edges between finishes.",
+     "f": 0
+    },
+    {
+     "t": "Maintain",
+     "d": "Satin finishes polish up with wear on high points. Customers can refresh them with a fine Scotch-Brite pad, or bring them back for re-finishing."
     }
    ],
    "specs": [
@@ -178,6 +192,1587 @@
     "The lines all run in one direction and are evenly spaced.",
     "The boundary between polished and satin areas is crisp.",
     "There are no stray deep scratches."
+   ],
+   "figs": [
+    {
+     "cap": "From mirror polish to coarse matte: each finish scatters light more. Polished areas next to satin ones give strong contrast.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        40,
+        60,
+        90
+       ],
+       "f": "silver",
+       "o": 0.95
+      },
+      {
+       "t": "mirror",
+       "x": 50,
+       "y": 150,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        95,
+        40,
+        60,
+        90
+       ],
+       "f": "silver",
+       "o": 0.7999999999999999
+      },
+      {
+       "l": [
+        95,
+        44,
+        155,
+        44
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        48,
+        155,
+        48
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        52,
+        155,
+        52
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        56,
+        155,
+        56
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        60,
+        155,
+        60
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        64,
+        155,
+        64
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        68,
+        155,
+        68
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        72,
+        155,
+        72
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        76,
+        155,
+        76
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        80,
+        155,
+        80
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        84,
+        155,
+        84
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        88,
+        155,
+        88
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        92,
+        155,
+        92
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        96,
+        155,
+        96
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        100,
+        155,
+        100
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        104,
+        155,
+        104
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        108,
+        155,
+        108
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        112,
+        155,
+        112
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        116,
+        155,
+        116
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        120,
+        155,
+        120
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        124,
+        155,
+        124
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "l": [
+        95,
+        128,
+        155,
+        128
+       ],
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "t": "brushed",
+       "x": 125,
+       "y": 150,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        40,
+        60,
+        90
+       ],
+       "f": "silver",
+       "o": 0.6499999999999999
+      },
+      {
+       "c": [
+        174,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        187,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        200,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        213,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        226,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        183,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        196,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        209,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        222,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        179,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        192,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        205,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        218,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        175,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        188,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        201,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        214,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        227,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        184,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        197,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        210,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        223,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        180,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        193,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        206,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        219,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        176,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        189,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        202,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        215,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        228,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        185,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        198,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        211,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        224,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        181,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        194,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        207,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        220,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        177,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        190,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        203,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        216,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        229,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        186,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        199,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        212,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        225,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        182,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        195,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        208,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        221,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        178,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        191,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        204,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        217,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        174,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        187,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        200,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        213,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        226,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        183,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        196,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        209,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        222,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        179,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        192,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        205,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        218,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        175,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        188,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        201,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        214,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        227,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        184,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        197,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        210,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        223,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        180,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        193,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "t": "satin",
+       "x": 200,
+       "y": 150,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        245,
+        40,
+        60,
+        90
+       ],
+       "f": "silver",
+       "o": 0.5
+      },
+      {
+       "c": [
+        249,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        262,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        275,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        288,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        301,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        258,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        271,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        284,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        297,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        254,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        267,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        280,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        293,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        250,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        263,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        276,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        289,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        302,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        259,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        272,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        285,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        298,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        255,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        268,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        281,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        294,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        251,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        264,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        277,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        290,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        303,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        260,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        273,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        286,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        299,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        256,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        269,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        282,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        295,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        252,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        265,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        278,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        291,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        304,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        261,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        274,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        287,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        300,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        257,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        270,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        283,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        296,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        253,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        266,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        279,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        292,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        249,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        262,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        275,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        288,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        301,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        258,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        271,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        284,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        297,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        254,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        267,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        280,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        293,
+        100,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        250,
+        107,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        263,
+        114,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        276,
+        121,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        289,
+        44,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        302,
+        51,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        259,
+        58,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        272,
+        65,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        285,
+        72,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        298,
+        79,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        255,
+        86,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        268,
+        93,
+        1
+       ],
+       "f": "muted"
+      },
+      {
+       "t": "bead-blast",
+       "x": 275,
+       "y": 150,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

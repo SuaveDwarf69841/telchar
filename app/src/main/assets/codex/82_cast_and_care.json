@@ -21,24 +21,38 @@
    ],
    "steps": [
     {
-     "t": "Sprue for steam",
-     "d": "Fix the wax on a short, thick sprue to a cone that leaves a wide pouring cup in the top of the flask."
+     "t": "How it works",
+     "d": "Steam casting is a simple, old way to cast small pieces without a caster. Molten metal is poured into the hot flask, then a damp pad is pressed over it; the steam pressure pushes the metal into the mould.",
+     "f": 0
     },
     {
-     "t": "Invest and burn out",
-     "d": "Invest the wax and burn it out in the kiln on the investment maker's schedule."
+     "t": "Make the steam pad",
+     "d": "Make a handle with a shallow metal cup on the end, like a jar lid on a stick, packed with wet, folded newspaper or cloth. It must be wet but not dripping."
     },
     {
-     "t": "Melt in the cup",
-     "d": "With the flask hot, melt the metal directly in the pouring cup with the torch until it rolls freely."
+     "t": "Prepare the flask",
+     "d": "Invest and burn out the flask as usual, with a deep, wide sprue funnel. Have the flask at casting temperature on a heatproof surface."
     },
     {
-     "t": "Press the steam cap",
-     "d": "Pull the flame away and at once press the wet cap firmly over the cup. The steam forces the metal down into the mould."
+     "t": "Melt in the funnel",
+     "d": "Put the metal directly in the funnel of the flask and melt it there with a torch, adding a pinch of flux. Heat until it spins and is bright."
     },
     {
-     "t": "Hold and quench",
-     "d": "Hold for a few seconds, let the button lose its glow, then quench to break out the casting."
+     "t": "Press quickly",
+     "d": "In one move, take the torch away and press the steam pad firmly onto the flask top for a few seconds. The steam drives the metal down into the mould.",
+     "f": 0
+    },
+    {
+     "t": "Cool and quench",
+     "d": "Wait until the button darkens, then quench in water to break out the investment."
+    },
+    {
+     "t": "Limits",
+     "d": "Steam casting suits small, chunky pieces. For fine detail or larger trees, vacuum or centrifugal casting are more reliable."
+    },
+    {
+     "t": "Check results",
+     "d": "Look for misruns and porosity. Incomplete pieces usually mean the metal was too cool or the pad wasn't pressed straight away."
     }
    ],
    "specs": [
@@ -65,8 +79,8 @@
     "Add a little extra metal to the button so there is enough pressure head."
    ],
    "safety": [
-    "Wear a face shield, leather gloves and closed shoes; steam and metal can spray.",
-    "Work over a sand tray."
+    "Face shield, leather gloves and apron.",
+    "Keep the pad damp, not dripping; loose water on molten metal spits violently."
    ],
    "eras": [
     "modern"
@@ -85,6 +99,109 @@
    "checks": [
     "The ring filled completely.",
     "The surface is smooth."
+   ],
+   "figs": [
+    {
+     "cap": "Steam casting: melt the metal in the flask's funnel, then press a wet pad over it; the steam forces the metal into the mould.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        110,
+        70,
+        100,
+        90
+       ],
+       "f": "silver",
+       "o": 0.25,
+       "s": "line"
+      },
+      {
+       "p": "M140,70 l40,0 l-12,22 l-16,0 z",
+       "f": "ember"
+      },
+      {
+       "r": [
+        152,
+        92,
+        16,
+        30
+       ],
+       "f": "ember",
+       "o": 0.5
+      },
+      {
+       "r": [
+        120,
+        50,
+        80,
+        16
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        124,
+        42,
+        72,
+        8
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "l": [
+        200,
+        56,
+        290,
+        30
+       ],
+       "s": "wood",
+       "w": 5
+      },
+      {
+       "t": "wet pad",
+       "x": 160,
+       "y": 36,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        98,
+        160,
+        120
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "p": "M160,120 l-4,-7 l8,0 z",
+       "f": "blue",
+       "s": "blue",
+       "w": 1
+      },
+      {
+       "t": "steam pushes",
+       "x": 260,
+       "y": 110,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "metal in",
+       "x": 260,
+       "y": 124,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

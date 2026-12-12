@@ -1719,28 +1719,37 @@
    ],
    "steps": [
     {
-     "t": "Clean the piece",
-     "d": "Clean and polish the piece and remove fingerprints and dust; the camera shows everything."
+     "t": "Why it matters",
+     "d": "Online, the photo is the piece. A clear, true-coloured, sharp photo sells more and makes your portfolio and commissions easier."
     },
     {
-     "t": "Soften the light",
-     "d": "Use soft, even daylight-balanced light from both sides, through a light tent or diffusers, to avoid harsh reflections."
+     "t": "Diffuse the light",
+     "d": "Jewellery is shiny, so direct light gives hot spots and black reflections. Shoot inside a light tent or behind diffusion fabric, with two soft lights from the sides and one from above, or by a bright window out of direct sun.",
+     "f": 0
     },
     {
-     "t": "Steady the camera",
-     "d": "Put the camera on a tripod, use a timer and focus carefully on the most important part."
+     "t": "Control reflections",
+     "d": "Metal reflects what's around it. Surround the piece with white or grey cards so polished surfaces show smooth gradients, and add a black card to give shape to flat, mirror-polished areas."
     },
     {
-     "t": "Use reflectors",
-     "d": "Hold white or black card near shiny surfaces to control reflections; black card makes polished metal look crisp."
+     "t": "Set white balance",
+     "d": "Set the camera's white balance using a grey card under your lights, or shoot RAW and correct later. Wrong white balance makes silver look blue and gold look green."
     },
     {
-     "t": "Take the standard views",
-     "d": "Take a front view, a side view, a view showing scale, and one being worn."
+     "t": "Use a tripod and macro",
+     "d": "Use a tripod, a macro lens or your phone's macro mode, and a timer or remote so nothing shakes. Fill most of the frame with the piece."
+    },
+    {
+     "t": "Get depth of field",
+     "d": "Use a small aperture, around f/11 to f/16, for more of the piece in focus. For very small pieces, take several shots at different focus distances and stack them in software."
+    },
+    {
+     "t": "Shoot a set",
+     "d": "Take a front view on white, an angled view, a detail and a scale shot on a hand or model. Keep the same setup for a whole collection so photos match."
     },
     {
      "t": "Edit lightly",
-     "d": "Correct white balance and crop. Don't change the colours of stones or metals."
+     "d": "Clean dust spots, straighten and crop, and adjust exposure. Never change the colour of stones or metal; the customer must get what they saw."
     }
    ],
    "specs": [
@@ -1784,6 +1793,100 @@
     "Colours look true.",
     "The piece is sharp and free of dust.",
     "Reflections are controlled."
+   ],
+   "figs": [
+    {
+     "cap": "A simple jewellery setup: piece in a light tent, two diffused lights from the sides, one overhead, and a camera on a tripod.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,40 L220,40 L240,140 L80,140 Z",
+       "f": "panel",
+       "s": "silver"
+      },
+      {
+       "c": [
+        160,
+        120,
+        10
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "light tent",
+       "x": 160,
+       "y": 34,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        30,
+        70,
+        30,
+        40
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "r": [
+        260,
+        70,
+        30,
+        40
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "r": [
+        145,
+        6,
+        30,
+        16
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "t": "soft light",
+       "x": 45,
+       "y": 126,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "soft light",
+       "x": 275,
+       "y": 126,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        145,
+        156,
+        30,
+        14
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "camera",
+       "x": 160,
+       "y": 178,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
    ]
   }
  ]

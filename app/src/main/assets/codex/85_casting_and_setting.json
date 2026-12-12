@@ -493,28 +493,38 @@
    ],
    "steps": [
     {
-     "t": "Make the gallery rings",
-     "d": "Make a top gallery ring slightly smaller than the stone, and a lower ring smaller again so the basket tapers."
+     "t": "What it is",
+     "d": "A claw basket, or head, is a set of claws held by one or two wire rings (galleries) under the stone. Making one by hand lets you fit any stone size and design."
     },
     {
-     "t": "Mark the claws",
-     "d": "Mark the claw positions evenly round both rings with dividers."
+     "t": "Measure the stone",
+     "d": "Measure the stone's diameter and depth. The upper ring sits just under the girdle and is slightly smaller than the stone; the lower ring is smaller again near the culet.",
+     "f": 0
     },
     {
-     "t": "Solder the claws",
-     "d": "Solder the claw wires to the outside of the rings with hard solder, keeping every claw straight and the rings level."
+     "t": "Make the rings",
+     "d": "Make two rings from round or square wire, about 0.8 to 1.0 mm, solder them closed with hard solder and true them round on a mandrel."
+    },
+    {
+     "t": "Mark the claw positions",
+     "d": "Mark four or six equally spaced positions on each ring. A division plate or a paper template helps."
+    },
+    {
+     "t": "Notch and solder claws",
+     "d": "File small notches at each mark, then hold the claw wires (about 1.0 mm, longer than needed) in the notches with binding wire or a jig, and solder them to both rings with hard solder.",
+     "f": 0
     },
     {
      "t": "Shape the basket",
-     "d": "Taper the basket evenly so it narrows towards the base and the stone sits centred."
+     "d": "Bend the claws so they flare out evenly. Check from above that it's symmetrical and from the side that both rings are level."
     },
     {
-     "t": "Cut seats",
-     "d": "Seat the stone, mark the girdle height on each claw and cut the seats with a bur."
+     "t": "Fit the stone",
+     "d": "Cut seats into each claw just above the top ring with a setting bur, so the stone sits level with the girdle in all the seats."
     },
     {
-     "t": "Fit and set",
-     "d": "Solder the basket to the shank, then set the stone and finish the claw tips."
+     "t": "Solder to the ring",
+     "d": "Trim the claw ends below the lower ring, then solder the basket to the ring shank with medium solder."
     }
    ],
    "specs": [
@@ -563,6 +573,103 @@
    "checks": [
     "The basket is symmetrical when viewed from above.",
     "The stone sits level in the seats."
+   ],
+   "figs": [
+    {
+     "cap": "A hand-made claw basket: claws soldered to an upper ring just under the girdle and a smaller lower ring near the culet.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        100,
+        60,
+        220,
+        60
+       ],
+       "s": "mith",
+       "w": 1,
+       "d": true
+      },
+      {
+       "p": "M110,70 L210,70 L200,60 L120,60 Z",
+       "f": "mith",
+       "o": 0.4
+      },
+      {
+       "p": "M110,70 L160,130 L210,70",
+       "f": "mith",
+       "o": 0.25,
+       "s": "mith"
+      },
+      {
+       "p": "M120,80 L200,80",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M138,120 L182,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M140,140 L104,50",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M180,140 L216,50",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M152,140 L128,50",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M168,140 L192,50",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "upper ring",
+       "x": 250,
+       "y": 84,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "lower ring",
+       "x": 250,
+       "y": 124,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        204,
+        80,
+        246,
+        80
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        184,
+        120,
+        246,
+        120
+       ],
+       "s": "silver",
+       "w": 0.6
+      }
+     ]
+    }
    ]
   },
   {

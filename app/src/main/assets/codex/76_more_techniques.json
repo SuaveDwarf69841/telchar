@@ -289,28 +289,38 @@
    ],
    "steps": [
     {
-     "t": "Make the solder powder",
-     "d": "File a strip of solder into fine filings and mix them with a little powdered borax."
+     "t": "Why powder solder",
+     "d": "Filigree has hundreds of tiny joints where wires touch. Powder solder settles into every contact point at once, which would be impossible with snipped pallions."
     },
     {
-     "t": "Flux the work",
-     "d": "Brush liquid flux over the whole filigree panel so it wets every contact."
+     "t": "Make or buy powder",
+     "d": "Buy filigree solder powder, or file a stick of solder into fine filings and mix them with a little powdered flux.",
+     "f": 0
+    },
+    {
+     "t": "Assemble tightly",
+     "d": "Pack the frame and fill so every wire touches its neighbours. Solder can't bridge gaps; loose pieces fall out later."
+    },
+    {
+     "t": "Flux",
+     "d": "Brush or spray liquid flux over the whole piece, or dip it, and let it dry a little."
     },
     {
      "t": "Sprinkle the solder",
-     "d": "Sieve a light, even dusting of solder powder over the work. Too much fills the spaces between wires."
+     "d": "Sprinkle the powder lightly and evenly over the surface from a salt shaker or folded paper. A little goes a long way; too much blobs and fills the openings.",
+     "f": 0
     },
     {
-     "t": "Dry out",
-     "d": "Warm the piece gently so the flux dries without bubbling and lifting the wires."
+     "t": "Heat from below",
+     "d": "Put the piece on a mesh tripod and heat evenly from underneath with a soft, bushy flame, so the whole piece comes up to temperature together."
     },
     {
-     "t": "Heat evenly",
-     "d": "Bring the whole panel up to temperature together with a soft flame. The solder flashes along the joints in one go."
+     "t": "Watch for the flash",
+     "d": "The solder flows in a quick bright flash across the piece. Remove the heat immediately; fine wires melt seconds later."
     },
     {
-     "t": "Pickle and check",
-     "d": "Pickle and look for joints that didn't take. Re-flux and add a little powder only where needed."
+     "t": "Clean and check",
+     "d": "Pickle, rinse, and check every wire is attached by tapping gently. Resolder loose areas with a touch more powder."
     }
    ],
    "specs": [
@@ -359,6 +369,400 @@
    "checks": [
     "Every contact point is joined.",
     "No solder floods between the wires."
+   ],
+   "figs": [
+    {
+     "cap": "Filigree soldering: sprinkle fine powder solder lightly over the fluxed piece, then heat evenly from below until the solder flashes.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        80,
+        70,
+        160,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M90,90 c0,-14 20,-14 20,0 c0,14 -20,14 -20,0",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M120,90 c0,-14 20,-14 20,0 c0,14 -20,14 -20,0",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M150,90 c0,-14 20,-14 20,0 c0,14 -20,14 -20,0",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M180,90 c0,-14 20,-14 20,0 c0,14 -20,14 -20,0",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M210,90 c0,-14 20,-14 20,0 c0,14 -20,14 -20,0",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "c": [
+        90,
+        60,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        113,
+        71,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        136,
+        62,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        159,
+        73,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        182,
+        64,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        205,
+        75,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        228,
+        66,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        101,
+        77,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        124,
+        68,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        147,
+        79,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        170,
+        70,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        193,
+        61,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        216,
+        72,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        239,
+        63,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        112,
+        74,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        135,
+        65,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        158,
+        76,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        181,
+        67,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        204,
+        78,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        227,
+        69,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        100,
+        60,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        123,
+        71,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        146,
+        62,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        169,
+        73,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        192,
+        64,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        215,
+        75,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        238,
+        66,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        111,
+        77,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        134,
+        68,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        157,
+        79,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        180,
+        70,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        203,
+        61,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        226,
+        72,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        99,
+        63,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        122,
+        74,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        145,
+        65,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        168,
+        76,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        191,
+        67,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        214,
+        78,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        237,
+        69,
+        1.2
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "sprinkle lightly",
+       "x": 160,
+       "y": 46,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        60,
+        118,
+        260,
+        118
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "p": "M160,170 C150,150 170,140 160,124 C175,140 170,150 160,170 Z",
+       "f": "ember"
+      },
+      {
+       "t": "even heat below",
+       "x": 240,
+       "y": 150,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -532,28 +936,37 @@
    ],
    "steps": [
     {
+     "t": "What it is",
+     "d": "Sand casting presses a model into fine, oil-bound casting sand (often called Delft clay) in a two-part frame, then pours metal into the impression. It needs no wax, kiln or investment, and the model can be reused.",
+     "f": 0
+    },
+    {
+     "t": "Prepare the model",
+     "d": "Use a solid, smooth model with no undercuts: a carved piece, an existing object or a metal original. Dust it with talc so it releases cleanly."
+    },
+    {
      "t": "Pack the first half",
-     "d": "Fill the first flask half with sand and press it down firmly and evenly."
+     "d": "Place the lower frame on a flat board, fill it with sand and pack it hard with a mallet. Scrape it level."
     },
     {
      "t": "Press the model",
-     "d": "Press the model halfway into the sand, dust with parting powder, fit the second half and pack it too."
+     "d": "Press the model halfway into the sand. Dust the surface with parting powder."
     },
     {
-     "t": "Open and remove",
-     "d": "Separate the halves carefully and lift the model out, leaving a clean impression in both."
+     "t": "Pack the second half",
+     "d": "Put the upper frame on, aligned with its pins, and pack sand over the model. Pack firmly so the sand holds its shape."
     },
     {
-     "t": "Cut sprue and vents",
-     "d": "Cut a funnel-shaped sprue from the top of the flask to the impression, and thin vents so air can escape."
+     "t": "Open and cut the sprue",
+     "d": "Separate the halves carefully, lift out the model, and cut a funnel and sprue from the top edge down to the cavity. Add thin vents from the far side."
     },
     {
-     "t": "Melt and pour",
-     "d": "Close the flask, melt the metal with a little flux, and pour in one steady, quick stream."
+     "t": "Pour",
+     "d": "Close the frames, stand them upright, and pour the molten metal smoothly into the funnel in one stream."
     },
     {
-     "t": "Break out",
-     "d": "Let it cool, open the flask, cut off the sprue and finish the casting."
+     "t": "Remove and clean",
+     "d": "Let it cool a few minutes, open the frames and lift out the casting. Quench, pickle and saw off the sprue. The sand can be reused after sieving."
     }
    ],
    "specs": [
@@ -580,8 +993,8 @@
     "Reuse the sand, but scrape off the burnt layer that touched the metal."
    ],
    "safety": [
-    "Pour over a tray of sand, never over concrete, which can spall when hot metal hits it.",
-    "Wear leather boots, a face shield and cotton or wool clothing when pouring."
+    "Face shield, leather gloves and apron.",
+    "Oil-bound sand smokes when metal is poured; ventilate well."
    ],
    "eras": [
     "bronze-age",
@@ -601,6 +1014,103 @@
    ],
    "checks": [
     "The casting is complete with clean edges."
+   ],
+   "figs": [
+    {
+     "cap": "Sand casting: the model is pressed into packed sand in a two-part frame, lifted out, then a sprue is cut and metal poured in.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        20,
+        200,
+        70
+       ],
+       "f": "ember",
+       "o": 0.25,
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "r": [
+        60,
+        90,
+        200,
+        70
+       ],
+       "f": "ember",
+       "o": 0.25,
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "c": [
+        160,
+        90,
+        28
+       ],
+       "f": "void",
+       "s": "silver"
+      },
+      {
+       "p": "M150,20 l20,0 l-6,30 l-8,0 z",
+       "f": "void",
+       "s": "silver"
+      },
+      {
+       "l": [
+        186,
+        96,
+        240,
+        110
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "upper half",
+       "x": 70,
+       "y": 34,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "lower half",
+       "x": 70,
+       "y": 154,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "sprue",
+       "x": 180,
+       "y": 36,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "cavity",
+       "x": 160,
+       "y": 94,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "vent",
+       "x": 240,
+       "y": 122,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

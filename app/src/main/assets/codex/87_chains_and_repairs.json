@@ -118,28 +118,38 @@
    ],
    "steps": [
     {
-     "t": "Make the starter",
-     "d": "Make a flower of wire loops and fix it over the end of the dowel."
+     "t": "What it is",
+     "d": "Viking knit, or trichinopoly, is a hollow chain looped from a single wire around a dowel, then pulled through a draw plate. It was used for chains in Viking and earlier cultures, and needs no soldering."
     },
     {
-     "t": "First row",
-     "d": "Pass the wire behind the crossing of each loop and back, forming a new loop between each petal."
+     "t": "Gather tools",
+     "d": "You need a wooden dowel about 10 to 12 mm, fine wire (0.4 to 0.5 mm, 26 to 24 gauge, fine silver or copper), and a wooden draw plate.",
+     "f": 0
     },
     {
-     "t": "Keep knitting",
-     "d": "Carry on round and round, each new loop going behind the crossing of the loop below."
+     "t": "Make the start",
+     "d": "Make a flower of 5 to 7 loops from a length of wire, and twist the ends to the dowel, so the loops stand up around the top."
+    },
+    {
+     "t": "Loop the first row",
+     "d": "Take the working wire behind the cross of two loops, from right to left, and pull it round to form a new loop. Move round the dowel doing the same into each loop.",
+     "f": 0
+    },
+    {
+     "t": "Continue",
+     "d": "From the second row on, pass the wire behind the X where the two previous loops cross, not through the loop itself. Keep loops the same size and pull them down snugly."
     },
     {
      "t": "Add wire",
-     "d": "When the wire runs short, tuck the end in and start a new piece in the same loop."
+     "d": "When the wire runs out, leave a short tail inside the knit, and start the new wire tucked behind a few loops."
     },
     {
-     "t": "Draw it down",
-     "d": "Slide the knit off the dowel and pull it through the draw plate, hole by hole, to lengthen and tighten it."
+     "t": "Draw it",
+     "d": "Slide the knit off the dowel and pull it through the draw plate, one hole at a time, from larger to smaller. It lengthens and becomes smooth and even."
     },
     {
      "t": "Finish the ends",
-     "d": "Trim the ends, glue or solder on end caps, and add a clasp."
+     "d": "Cut the start off, and glue or crimp end caps over each end, or solder caps if you used fine silver."
     }
    ],
    "specs": [
@@ -186,6 +196,228 @@
    "checks": [
     "The stitches are even and the chain is the same thickness along its length.",
     "There are no gaps or loose loops."
+   ],
+   "figs": [
+    {
+     "cap": "Viking knit: loops are worked round a dowel, each passing behind the X of the two loops above, then the tube is drawn through a draw plate.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        30,
+        40,
+        130
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M40,40 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,40 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,40 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,56 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,56 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,56 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,72 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,72 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,72 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,88 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,88 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,88 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,104 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,104 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,104 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,120 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,120 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,120 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M40,136 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M54,136 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "p": "M68,136 q7,14 14,0",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "t": "dowel",
+       "x": 60,
+       "y": 176,
+       "c": "wood",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        60,
+        20,
+        90
+       ],
+       "f": "wood"
+      },
+      {
+       "c": [
+        180,
+        70,
+        6
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        180,
+        86,
+        5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        180,
+        102,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        180,
+        118,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        180,
+        134,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "t": "draw plate",
+       "x": 180,
+       "y": 166,
+       "c": "wood",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        190,
+        102,
+        300,
+        102
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        240,
+        120,
+        290,
+        120
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M290,120 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "pull",
+       "x": 265,
+       "y": 136,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

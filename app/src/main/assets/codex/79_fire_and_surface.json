@@ -115,28 +115,38 @@
    ],
    "steps": [
     {
-     "t": "Clean the metal",
-     "d": "Scrub the blank with fine abrasive and water until water sheets off without beading."
+     "t": "What it is",
+     "d": "Torch-firing enamel means heating the enamelled piece with a torch instead of a kiln. It's cheap and quick to start, and suits small copper or fine silver pieces like charms and earrings."
     },
     {
-     "t": "Counter-enamel",
-     "d": "Sift enamel on the back and fire it first if the piece is thin, so it won't warp."
+     "t": "Set up",
+     "d": "Use a tripod with steel mesh, and a propane or MAPP torch. Work on a heatproof surface with good ventilation.",
+     "f": 0
     },
     {
-     "t": "Sift the front",
-     "d": "Spray a little holding agent on the front and sift an even, thin layer of enamel over it."
+     "t": "Prepare the metal",
+     "d": "Use copper or fine silver, about 0.5 to 0.8 mm. Clean it bright and degrease it; any oil shows as pits."
     },
     {
-     "t": "Fire from below",
-     "d": "Set the piece on the mesh and heat from underneath. The enamel goes grainy, then sugary, then smooth and glossy."
+     "t": "Counter-enamel or not",
+     "d": "Small domed pieces can skip counter-enamel. Flat pieces should be counter-enamelled on the back so they don't crack as they cool."
     },
     {
-     "t": "Stop at gloss",
-     "d": "Pull the flame away as soon as the surface is smooth and shiny."
+     "t": "Sift the enamel",
+     "d": "Sift a thin, even coat of 80-mesh enamel over the top surface, with a little enamel binder underneath on steep areas."
     },
     {
-     "t": "Build layers",
-     "d": "Add and fire more thin layers for depth, letting each cool before the next."
+     "t": "Heat from below",
+     "d": "Place the piece on the mesh and heat from underneath, never straight onto the enamel. The enamel goes through stages: grainy (sugar), orange peel, then smooth and glossy.",
+     "f": 0
+    },
+    {
+     "t": "Stop at glossy",
+     "d": "Remove the heat when the surface is smooth and glossy. Overheating burns colours and copper oxide bleeds through at the edges."
+    },
+    {
+     "t": "Cool and repeat",
+     "d": "Let it cool slowly on the mesh. Add more coats or colours and fire again. Clean the copper edges with a file or pickle."
     }
    ],
    "specs": [
@@ -163,8 +173,8 @@
     "Copper blanks are ideal to learn on: cheap and forgiving."
    ],
    "safety": [
-    "Never breathe enamel dust; sift over paper and collect the excess.",
-    "The mesh and piece stay hot for minutes after the flame goes off."
+    "Ventilate; enamel fumes and burning binder should not be breathed.",
+    "The mesh and piece stay hot long after they stop glowing."
    ],
    "eras": [
     "arts-crafts",
@@ -185,6 +195,200 @@
    "checks": [
     "The enamel is smooth and glossy.",
     "There's no burnt colour or black spots."
+   ],
+   "figs": [
+    {
+     "cap": "Torch-firing: heat from underneath through a mesh on a tripod. Enamel goes from grainy to orange peel to glossy; stop at glossy.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        80,
+        90,
+        240,
+        90
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "l": [
+        90,
+        86,
+        90,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        102,
+        86,
+        102,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        114,
+        86,
+        114,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        126,
+        86,
+        126,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        138,
+        86,
+        138,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        150,
+        86,
+        150,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        162,
+        86,
+        162,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        174,
+        86,
+        174,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        186,
+        86,
+        186,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        198,
+        86,
+        198,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        210,
+        86,
+        210,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        222,
+        86,
+        222,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        234,
+        86,
+        234,
+        94
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        100,
+        90,
+        80,
+        160
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "l": [
+        220,
+        90,
+        240,
+        160
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "p": "M130,80 Q160,66 190,80 Z",
+       "f": "blue",
+       "o": 0.8
+      },
+      {
+       "p": "M160,150 C150,130 170,120 160,100 C175,120 170,130 160,150 Z",
+       "f": "ember"
+      },
+      {
+       "t": "heat from below",
+       "x": 300,
+       "y": 150,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "sugar → orange peel → glossy",
+       "x": 160,
+       "y": 40,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

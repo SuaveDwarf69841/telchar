@@ -21,28 +21,38 @@
    ],
    "steps": [
     {
-     "t": "Cut the overlay",
-     "d": "Saw the design out of the thinner sheet and file the edges clean."
+     "t": "What it is",
+     "d": "Sweat soldering joins two flat pieces face to face, such as a cut-out on a backing sheet. Solder is melted onto one piece first, then the pieces are heated together so the solder flows between them invisibly."
     },
     {
-     "t": "Tin the back",
-     "d": "Flux the back of the overlay, place small solder chips spread across it, and heat until they melt into a thin, even coat."
+     "t": "Prepare the top piece",
+     "d": "Saw and file the top piece, sand its back flat and clean, and flux it."
     },
     {
-     "t": "Clean and place",
-     "d": "Pickle, rinse and file the solder smooth. Flux both pieces and place the overlay on the base."
+     "t": "Melt solder onto it",
+     "d": "Put small pallions of solder spread across the back of the top piece, and heat until they melt into flat puddles. Don't let them ball up.",
+     "f": 0
     },
     {
-     "t": "Heat from below",
-     "d": "Heat the base from underneath until the solder melts and a thin bright line appears all round the overlay edge."
+     "t": "Flatten and clean",
+     "d": "Pickle, rinse, and sand the soldered side lightly so it's flat again."
     },
     {
-     "t": "Press down",
-     "d": "If an edge lifts, press it gently with a soldering pick while the solder is molten."
+     "t": "Flux and place",
+     "d": "Flux the base sheet and the soldered back, then put the top piece in place, solder side down."
     },
     {
-     "t": "Pickle and finish",
-     "d": "Pickle, then finish or oxidise the base so the overlay stands out."
+     "t": "Heat the base",
+     "d": "Heat the base sheet, not the top piece, until the heat soaks up through it. Watch for a thin, bright line of solder appearing all round the edge of the top piece.",
+     "f": 0
+    },
+    {
+     "t": "Press if needed",
+     "d": "If the top piece lifts on one side, press it gently with a steel tool while the solder is still molten."
+    },
+    {
+     "t": "Clean",
+     "d": "Pickle and remove any visible solder at the edges with a graver or file. Good sweat soldering shows only a hairline seam."
     }
    ],
    "specs": [
@@ -91,6 +101,113 @@
    "checks": [
     "The top piece is fully bonded with no gaps visible from the side.",
     "No excess solder runs out round the edges."
+   ],
+   "figs": [
+    {
+     "cap": "Sweat soldering: melt solder onto the back of the top piece, place it on the base, and heat from below until a fine silver line appears at the edge.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        50,
+        100,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        60,
+        66,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        80,
+        66,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        100,
+        66,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        120,
+        66,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "1 solder on the back",
+       "x": 90,
+       "y": 36,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        180,
+        100,
+        120,
+        14
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        200,
+        86,
+        80,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        200,
+        100,
+        280,
+        100
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "2 heat the base",
+       "x": 240,
+       "y": 70,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M240,170 C230,150 250,140 240,120 C255,140 250,150 240,170 Z",
+       "f": "ember"
+      },
+      {
+       "t": "solder line shows at the edge",
+       "x": 160,
+       "y": 172,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
    ]
   },
   {
