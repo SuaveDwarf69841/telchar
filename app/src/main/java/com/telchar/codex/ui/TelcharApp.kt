@@ -64,6 +64,7 @@ class Nav(private val c: NavHostController) {
     fun path(id: String) = c.navigate("path/$id")
     fun bench(id: String) = c.navigate("bench/$id")
     fun level(n: Int) = c.navigate("level/$n")
+    fun achievements() = c.navigate("achievements")
     fun tab(route: String) = c.navigate(route) {
         popUpTo(c.graph.findStartDestination().id) { saveState = true }
         launchSingleTop = true
@@ -108,6 +109,7 @@ fun TelcharApp() {
             NavHost(controller, startDestination = "hall", modifier = Modifier.padding(padding)) {
                 composable("hall") { HallScreen(nav) }
                 composable("tree") { com.telchar.codex.ui.screens.SkillTreeScreen(nav) }
+                composable("achievements") { com.telchar.codex.ui.screens.AchievementsScreen(nav) }
                 composable("codex") { CodexScreen(nav) }
                 composable("ages") { AgesScreen(nav) }
                 composable("search") { SearchScreen(nav) }

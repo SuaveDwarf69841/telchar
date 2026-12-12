@@ -127,6 +127,8 @@ const views = {
         <button class="icon" style="color:${P.mastered.has(t.id) ? 'var(--mith)' : 'var(--muted)'}" data-master="${t.id}" aria-label="Mastered">${ICON.ok}</button></span>`) +
       `<div class="pad" style="--accent:${a}"><div>${pips(t.level)} <span class="lab" style="color:var(--ember);margin-left:8px">${LEVELS[t.level]}</span> <span class="lab" style="margin-left:10px">⏱ ${esc(t.time)}</span></div>
       <p style="margin:12px 0 0">${esc(t.summary)}</p></div>` +
+      (CHALLENGE && CHALLENGE.id === t.id && CHALLENGE.until > Date.now() ? `<div class="syswin daily"><div class="sys-h"><span>20-minute challenge</span></div><div>${esc(CHALLENGE.text)}</div>${timerBtns()}</div>` : '') +
+      `<div class="firststep"><b>Just do this:</b> ${esc(firstStep(t))}${CHALLENGE && CHALLENGE.id === t.id && CHALLENGE.until > Date.now() ? '' : timerBtns()}</div>` +
       (freeFigs.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Visual guide</div></div><div class="figs">${freeFigs.map(figSvg).join('')}</div>` : '') +
       (t.heat?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Heat map</div></div><div class="figs">${heatSvg(t.heat)}</div>` : '') +
       (t.specs?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Specifications</div></div><div class="specs" style="--accent:${a}">${t.specs.map(([k, v]) => `<div class="spec"><div class="lab">${esc(k)}</div><b>${esc(v)}</b></div>`).join('')}</div>` : '') +
@@ -340,9 +342,10 @@ views.tree = function () {
   const stats = C.disciplines.map(d => `<div class="stat"><span style="color:${d.accent}">${ABBR[d.id] || d.glyph}</span><b>${T.nodes.filter(n => !T.core.includes(n.id) && tech(n.id)?.discipline === d.id && P.mastered.has(n.id)).length}</b></div>`).join('');
   const rankBox = `<div class="syswin"><div class="sys-h"><span>Status</span></div>
     <div class="row" style="gap:14px"><div class="rankhex"><b>${esc(R.rank.letter || '')}</b><i>rank</i></div>
-      <div class="grow"><div class="lab">Smith · Lv. ${R.got}</div><h3 class="sys-name">${esc(R.rank.name)}</h3>
+      <div class="grow"><div class="lab">Smith · Lv. ${R.got}</div><h3 class="sys-name">${esc(R.rank.name)}</h3>${TITLE ? `<div class="titletag">“${esc(TITLE)}”</div>` : ''}
       <div class="lab" style="color:var(--muted)">${R.got} / ${R.all} skills · core ${R.core}/${T.core.length} · masterworks ${R.caps}/${T.capstones.length}</div></div></div>
     <div class="stats">${stats}</div>
+    <div class="forgerow"><span>EXP <b>${exp().toLocaleString()}</b></span><span>🔥 <b>${streak()}</b> day streak</span><a href="#ach">Achievements <b>${ACHV.size}/${ACH.length}</b></a></div>
     ${R.next ? `<div class="exp"><span>EXP to Rank ${esc(R.next.letter || '')} · ${esc(R.next.name)}</span><span>${Math.round(R.nextProg * 100)}%</span></div><div class="bar sysbar"><i style="width:${R.nextProg * 100}%"></i></div><div class="muted small" style="margin-top:6px">${esc(R.next.blurb)}</div>` : '<div class="muted small" style="margin-top:10px">Every skill on the grid is mastered. There is nothing left to forge but your own masterpieces.</div>'}</div>`;
   const toggleBar = `<div class="seg"><button data-treeview="map" class="${TREE.view === 'map' ? 'on' : ''}">Map</button><button data-treeview="list" class="${TREE.view === 'list' ? 'on' : ''}">Next skills</button></div>`;
   let body;
@@ -360,7 +363,7 @@ views.tree = function () {
         <div class="bar" style="margin:0 16px 8px"><i style="width:${done / g.ids.length * 100}%;background:${g.accent}"></i></div>
         ${ready.slice(0, 4).map(techRow).join('') || `<p class="muted small" style="margin:0 16px 8px">${done === g.ids.length ? 'Every skill here is mastered.' : 'Master the core skills first to open this.'}</p>`}`; }).join('');
   }
-  return header('Skill tree', 'From novice to master artisan', '#FF9A3D', false) + rankBox + toggleBar + goalBanner() + body;
+  return header('Skill tree', 'From novice to master artisan', '#FF9A3D', false) + rankBox + dailyBox() + toggleBar + goalBanner() + body;
 };
 function treeHits() {
   const out = document.getElementById('treehits'); if (!out) return;
@@ -406,6 +409,7 @@ function sysAlert(id, before) {
   document.getElementById('phone').appendChild(toast);
   setTimeout(() => toast.classList.add('out'), 2600); setTimeout(() => toast.remove(), 3200);
   const questDone = TREE.goal && goalRoute(TREE.goal).every(x => P.mastered.has(x));
+  if (questDone && TREE.goal.includes(id)) { QUESTS_DONE++; store.set('questsDone', QUESTS_DONE); }
   if (after.level > before.level || (questDone && TREE.goal.includes(id))) {
     const o = document.createElement('div');
     o.className = 'rankup';
@@ -416,12 +420,188 @@ function sysAlert(id, before) {
     document.getElementById('phone').appendChild(o);
   }
 }
+
+
+/* ---------- Loot, challenges, the forge timer, first steps and welcome-back ---------- */
+const TITLES = ['Spark-touched', 'Ember Novice', 'Flamebearer', 'Wire-whisperer', 'Saw-singer', 'Solder Seer', 'Keeper of the Pickle', 'Anvil-born',
+  'Gem-warden', 'Hammer of Dawn', 'Bezel Knight', 'Filigree Weaver', 'Enamel Alchemist', 'Grain-caller', 'Lord of the Crucible', 'Burnisher of Stars',
+  'Mithril Hand', 'Forge-sworn', 'The Unquenched', 'Master of the Hidden Seat'];
+const LOOT = store.get('loot', []);           // titles won, in order
+let TITLE = store.get('title', null);         // equipped title
+/** Mastering a skill sometimes drops a title: always for a masterwork, otherwise about one skill in four. */
+function rollLoot(id) {
+  let h = 11; for (const c of id) h = (h * 33 + c.charCodeAt(0)) >>> 0;
+  const isCap = C.tree.capstones.includes(id);
+  if (!isCap && h % 4) return;
+  const left = TITLES.filter(t => !LOOT.includes(t)); if (!left.length) return;
+  const title = left[h % left.length]; LOOT.push(title); TITLE = title;
+  store.set('loot', LOOT); store.set('title', TITLE);
+  sysToast(`Loot drop · ${isCap ? 'Legendary' : 'Rare'} title`, `“${title}” · equipped`);
+}
+let CHALLENGE = store.get('challenge', null);   // { id, text, until }
+function rollForge() {
+  const ready = C.tree.nodes.map(n => n.id).filter(id => skillState(id) === 'ready');
+  const id = ready[Math.floor(Math.random() * ready.length)] || C.tree.core[0], t = tech(id);
+  const text = t.practice?.length ? t.practice[Math.floor(Math.random() * t.practice.length)] : `Work through the first three steps of ${t.title}.`;
+  CHALLENGE = { id, text, until: Date.now() + 20 * 60000 }; store.set('challenge', CHALLENGE);
+  location.hash = 't-' + id;
+}
+const SESSIONS = store.get('sessions', []);    // finished forge-timer sessions (minutes)
+let TIMER = null;                               // { end, mins, iv }
+function startTimer(mins) {
+  if (TIMER) clearInterval(TIMER.iv);
+  TIMER = { end: Date.now() + mins * 60000, mins, start: Date.now() };
+  TIMER.iv = setInterval(tickTimer, 1000); tickTimer();
+}
+function stopTimer(done) {
+  if (!TIMER) return; clearInterval(TIMER.iv);
+  if (done) { SESSIONS.push(TIMER.mins); store.set('sessions', SESSIONS); sysToast(`Forge session complete · ${TIMER.mins} min`, `+${TIMER.mins} EXP. Rest your hands and eyes for a minute.`); logEvent('t'); }
+  TIMER = null; document.getElementById('forgetimer')?.remove();
+}
+function tickTimer() {
+  let el = document.getElementById('forgetimer');
+  if (!el) { el = document.createElement('div'); el.id = 'forgetimer'; document.getElementById('phone').appendChild(el); }
+  const left = Math.max(0, TIMER.end - Date.now()), frac = 1 - left / (TIMER.mins * 60000);
+  const mm = Math.floor(left / 60000), ss = Math.floor(left / 1000) % 60;
+  el.innerHTML = `<div class="ft-embers" style="--heat:${frac.toFixed(3)}">${Array.from({ length: 5 + Math.floor(frac * 20) }, (_, i) => `<i style="left:${(i * 41) % 100}%;animation-delay:${(i * 0.37) % 3}s"></i>`).join('')}</div>
+    <span class="ft-l">Forge lit</span><b>${mm}:${String(ss).padStart(2, '0')}</b><button data-timerstop aria-label="Stop timer">✕</button>`;
+  if (!left) stopTimer(true);
+}
+const timerBtns = () => `<div class="timerbtns"><span class="lab">Forge timer</span>${[10, 20, 25].map(m => `<button class="chip" data-timer="${m}">${m} min</button>`).join('')}</div>`;
+/** One tiny action that gets you to the bench, built from the guide's own tool and material lists. */
+function firstStep(t) {
+  const tool = (t.tools || [])[0], mat = (t.materials || [])[0];
+  const lc = x => x ? x.charAt(0).toLowerCase() + x.slice(1) : '';
+  return tool || mat ? `Put ${[tool, mat].filter(Boolean).map(lc).join(' and ')} on the bench, then read step 1. That's all.` : 'Read step 1. That’s all.';
+}
+/** Days since the smith last did anything, ignoring today. */
+function daysAway() {
+  const days = Object.keys(LOG).filter(k => (LOG[k].s || LOG[k].m || LOG[k].t) && k !== dayKey()).sort();
+  if (!days.length) return 0;
+  const last = new Date(days[days.length - 1] + 'T12:00:00');
+  return Math.floor((Date.now() - last) / 86400000);
+}
+function lastStepped() {
+  const days = Object.keys(LOG).filter(k => LOG[k].ids?.length && k !== dayKey()).sort();
+  return days.length ? LOG[days[days.length - 1]].ids.slice(-1)[0] : null;
+}
+
+/* ---------- The forge: EXP, daily quests, streaks and achievements ---------- */
+const LOG = store.get('log', {});          // per day: s = steps checked, m = skills mastered, d = disciplines opened, ids = skills stepped, q = today's skill quest
+const DAILY = new Set(store.get('daily', []));   // days on which all three daily quests were cleared
+const ACHV = new Set(store.get('ach', []));      // unlocked achievements
+let QUESTS_DONE = store.get('questsDone', 0);
+const dayKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const dayEntry = () => LOG[dayKey()] || (LOG[dayKey()] = { s: 0, m: 0, d: [], ids: [] });
+const seedPick = (arr, seed) => { let h = 7; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0; return arr.length ? arr[h % arr.length] : null; };
+function logEvent(kind, id) {
+  const e = dayEntry(), h = new Date().getHours();
+  if (kind === 's') { e.s++; if (!e.ids.includes(id)) e.ids.push(id); }
+  if (kind === 'm') e.m++;
+  if (kind === 't') e.t = (e.t || 0) + 1;
+  if (kind === 'o') { const d = tech(id)?.discipline; if (d && !e.d.includes(d)) e.d.push(d); }
+  if (kind !== 'o') { if (h >= 22 || h < 4) e.night = 1; if (h >= 4 && h < 7) e.early = 1; }
+  store.set('log', LOG);
+  forgeCheck();
+}
+const exp = () => P.steps.size * 10 + P.mastered.size * 100 + DAILY.size * 50 + SESSIONS.reduce((a, b) => a + b, 0);
+/** Days in a row with some work, where one missed day in between doesn't break it: the forge stays warm for 48 hours. */
+function streak() {
+  const active = new Set(Object.keys(LOG).filter(k => LOG[k].s || LOG[k].m || LOG[k].t));
+  let n = 0, miss = 0;
+  for (let d = new Date(), i = 0; i < 400; i++, d.setDate(d.getDate() - 1)) {
+    if (active.has(dayKey(d))) { n++; miss = 0; } else if (i === 0) continue; else if (++miss > 1) break;
+  }
+  return n;
+}
+function dailyQuests() {
+  const k = dayKey(), e = LOG[k] || { s: 0, m: 0, d: [], ids: [] };
+  const disc = seedPick(C.disciplines, k + 'disc');
+  let skill = e.q;
+  if (!skill || !tech(skill)) {
+    const ready = C.tree.nodes.map(n => n.id).filter(id => skillState(id) === 'ready');
+    skill = seedPick(ready.length ? ready : C.tree.core, k + 'skill');
+    if (LOG[k]) { LOG[k].q = skill; store.set('log', LOG); }
+  }
+  const away = daysAway(), back = away >= 3 ? lastStepped() : null;
+  if (back && tech(back)) skill = back;
+  return [
+    { text: 'Check off 5 steps in any guide', prog: Math.min(e.s, 5), need: 5, go: '' },
+    { text: `Open a ${disc.name} guide`, prog: e.d.includes(disc.id) ? 1 : 0, need: 1, go: `d-${disc.id}` },
+    { text: back ? `Welcome back! Pick up ${tech(skill)?.title} where you left off` : `Practise ${tech(skill)?.title}: check one of its steps`, prog: e.ids.includes(skill) ? 1 : 0, need: 1, go: `t-${skill}` },
+  ];
+}
+const ACH = [
+  ['First spark', 'Check off your first step', '✦', st => st.steps >= 1],
+  ['Hammer rhythm', 'Check off 50 steps', '⚒', st => st.steps >= 50],
+  ['A thousand blows', 'Check off 500 steps', '⚒', st => st.steps >= 500],
+  ['Tempered', 'Master your first skill', '◆', st => st.mastered >= 1],
+  ['Foundation stone', 'Master every core skill', '⬢', st => st.core],
+  ['Ten in the fire', 'Master 10 skills', '◆', st => st.mastered >= 10],
+  ['Fifty forged', 'Master 50 skills', '◆', st => st.mastered >= 50],
+  ['All-rounder', 'Master a skill in every discipline', '✺', st => st.allDisc],
+  ['Masterwork', 'Master a masterwork skill', '★', st => st.caps >= 1],
+  ['Daily clear', 'Clear all three daily quests', '☀', st => st.daily >= 1],
+  ['Seven fires', 'Clear the daily quests on 7 days', '☀', st => st.daily >= 7],
+  ['Keeping it warm', 'Reach a 3-day streak', '🔥', st => st.streak >= 3],
+  ['Eternal flame', 'Reach a 14-day streak', '🔥', st => st.streak >= 14],
+  ['Night smith', 'Work after 10 PM', '☾', st => st.night],
+  ['Dawn hammer', 'Work before 7 AM', '☼', st => st.early],
+  ['Quest complete', 'Finish a quest route', '⚑', st => st.quests >= 1],
+  ['Stoked', 'Finish a forge timer session', '⏱', st => st.sessions >= 1],
+  ['Deep work', 'Finish 10 forge timer sessions', '⏱', st => st.sessions >= 10],
+];
+function forgeStats() {
+  const T = C.tree, days = Object.values(LOG);
+  return { steps: P.steps.size, mastered: P.mastered.size, core: T.core.every(id => P.mastered.has(id)), caps: T.capstones.filter(id => P.mastered.has(id)).length,
+    allDisc: C.disciplines.every(d => [...P.mastered].some(id => tech(id)?.discipline === d.id)), daily: DAILY.size, streak: streak(),
+    night: days.some(e => e.night), early: days.some(e => e.early), quests: QUESTS_DONE, sessions: SESSIONS.length };
+}
+/** After any change: award the daily bonus and any new achievements, with a system message for each. */
+function forgeCheck() {
+  if (!C?.tree) return;
+  const k = dayKey();
+  if (!DAILY.has(k) && dailyQuests().every(q => q.prog >= q.need)) { DAILY.add(k); store.set('daily', [...DAILY]); sysToast('Daily quests cleared', '+50 EXP bonus'); }
+  const st = forgeStats();
+  ACH.forEach(([name, , glyph, test]) => { if (!ACHV.has(name) && test(st)) { ACHV.add(name); store.set('ach', [...ACHV]); sysToast(`Achievement unlocked · ${glyph} ${name}`, ACH.find(a => a[0] === name)[1]); } });
+}
+let toastY = 0;
+function sysToast(title, sub) {
+  const t = document.createElement('div');
+  t.className = 'systoast'; t.style.top = `${64 + toastY * 84}px`; toastY++;
+  t.innerHTML = `<div class="sys-h"><span>System</span></div><div><b>${esc(title)}</b></div><div class="lab">${esc(sub)}</div>`;
+  document.getElementById('phone').appendChild(t);
+  setTimeout(() => t.classList.add('out'), 3000); setTimeout(() => { t.remove(); toastY = Math.max(0, toastY - 1); }, 3600);
+}
+function expPop(x, y, text) {
+  const ph = document.getElementById('phone').getBoundingClientRect();
+  const p = document.createElement('div'); p.className = 'exppop'; p.textContent = text;
+  p.style.left = `${x - ph.left}px`; p.style.top = `${y - ph.top}px`;
+  document.getElementById('phone').appendChild(p); setTimeout(() => p.remove(), 1100);
+}
+function dailyBox() {
+  const qs = dailyQuests(), cleared = DAILY.has(dayKey());
+  return `<div class="syswin daily"><div class="sys-h"><span>Daily quests</span></div>
+    ${qs.map(q => `<a class="dq ${q.prog >= q.need ? 'done' : ''}" href="${q.go ? '#' + q.go : '#'}"><i>${q.prog >= q.need ? '✓' : ''}</i><span class="grow">${esc(q.text)}</span><b>${q.prog}/${q.need}</b></a>`).join('')}
+    <div class="lab" style="margin-top:8px;color:${cleared ? 'var(--mith)' : 'var(--muted)'}">${cleared ? 'All cleared today · +50 EXP earned' : 'Clear all three for +50 EXP. New quests every day.'}</div>
+    <div class="dailyacts"><button class="btn" style="--accent:var(--ember)" data-roll>🎲 Roll the forge</button>${timerBtns()}</div></div>`;
+}
+views.ach = function () {
+  const st = forgeStats();
+  return header('Achievements', `${ACHV.size} of ${ACH.length} unlocked`, '#E8C46A', true) + `<div class="achgrid">${ACH.map(([name, desc, glyph]) => {
+    const on = ACHV.has(name);
+    return `<div class="ach ${on ? 'on' : ''}"><div class="achhex">${on ? glyph : '?'}</div><b>${on ? esc(name) : 'Locked'}</b><span>${esc(desc)}</span></div>`; }).join('')}</div>
+    <div class="sec" style="--accent:var(--gold)"><div class="eb">Titles won</div></div>
+    <div class="projrow" style="margin:0 16px;flex-wrap:wrap">${LOOT.length ? LOOT.map(tl => `<button class="chip ${tl === TITLE ? 'on' : ''}" data-title="${esc(tl)}">${esc(tl)}</button>`).join('') : '<span class="muted small">Master skills to win titles. Masterworks always drop one.</span>'}</div>
+    <div class="muted small" style="margin:14px 18px">Streak: ${st.streak} day${st.streak === 1 ? '' : 's'}. Missing a single day won't break it; the forge stays warm for 48 hours.</div>`;
+};
 const hist = [];
 function route(keepScroll) {
   if (!C) return;
   const h = location.hash.slice(1) || 'hall';
   const m = h.match(/^([dtep])-(.+)$/);
   const tab = m ? { d: 'codex', t: 'codex', e: 'ages', p: 'hall' }[m[1]] : h;
+  if (m && m[1] === 't') logEvent('o', m[2]);
   const html = m ? views[m[1]](m[2]) : (views[h] || views.hall)();
   const top = S.scrollTop;
   S.innerHTML = html;
@@ -432,7 +612,7 @@ function route(keepScroll) {
 }
 window.addEventListener('hashchange', () => { hist.push(location.hash); route(false); });
 S.addEventListener('click', ev => {
-  const b = ev.target.closest('[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel],[data-goal],[data-project],[data-gototree]');
+  const b = ev.target.closest('[data-roll],[data-timer],[data-timerstop],[data-title],[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel],[data-goal],[data-project],[data-gototree]');
   if (!b) return;
   if (b.dataset.treeview) { TREE.view = b.dataset.treeview; store.set('treeView', TREE.view); route(true); return; }
   if (b.dataset.goal !== undefined) { setGoal(b.dataset.goal ? [b.dataset.goal] : null); if (b.dataset.goal) { TREE.sel = b.dataset.goal; Object.assign(TREE.vb || {}, TREE.full || {}); } route(true); return; }
@@ -441,8 +621,12 @@ S.addEventListener('click', ev => {
   if (b.dataset.treesel) { ev.preventDefault(); TREE.sel = b.dataset.treesel; const n = nodeOf(TREE.sel); if (n && TREE.vb) { const [x, y] = hxy(n); TREE.vb.x = x - TREE.vb.w / 2; TREE.vb.y = y - TREE.vb.h / 2; } route(true); return; }
   if (b.dataset.back !== undefined) { history.length > 1 ? history.back() : (location.hash = 'hall'); return; }
   if (b.dataset.mark) toggle(P.marked, b.dataset.mark);
-  if (b.dataset.master) { const before = C.tree ? rankInfo() : null, adding = !P.mastered.has(b.dataset.master); toggle(P.mastered, b.dataset.master); if (adding && before) sysAlert(b.dataset.master, before); }
-  if (b.dataset.step) toggle(P.steps, b.dataset.step);
+  if (b.dataset.master) { const before = C.tree ? rankInfo() : null, adding = !P.mastered.has(b.dataset.master); toggle(P.mastered, b.dataset.master); if (adding && before) { sysAlert(b.dataset.master, before); logEvent('m', b.dataset.master); rollLoot(b.dataset.master); } }
+  if (b.dataset.roll !== undefined) { rollForge(); return; }
+  if (b.dataset.timer) { startTimer(+b.dataset.timer); return; }
+  if (b.dataset.timerstop !== undefined) { stopTimer(false); return; }
+  if (b.dataset.title) { TITLE = b.dataset.title; store.set('title', TITLE); route(true); return; }
+  if (b.dataset.step) { const adding = !P.steps.has(b.dataset.step); toggle(P.steps, b.dataset.step); if (adding) { expPop(ev.clientX, ev.clientY, '+10 EXP'); logEvent('s', b.dataset.step.split('#')[0]); } }
   if (b.dataset.reset) { [...P.steps].filter(s => s.startsWith(b.dataset.reset + '#')).forEach(s => P.steps.delete(s)); save(); }
   route(true);
 });

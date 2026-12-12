@@ -538,6 +538,87 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad bezels: a good bezel hugs the stone evenly all round with no gaps. Pushing one side too far first leaves pleats and a tilted stone.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ tilted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,100 Q82,60 124,100 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M34,120 L34,96 L46,90 M130,120 L130,96 L118,90",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "even, tight",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,104 Q238,56 280,96 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M190,120 L190,90 L204,84 M286,120 L286,100",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "tilted, gap one side",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -751,6 +832,87 @@
        "y": 70,
        "c": "gold",
        "a": "s",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad claws: each tip folds snugly onto the crown and is rounded smooth. A gap under the tip lets the stone rattle and catches on fabric.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ snug",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,100 L124,100 L110,84 L54,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M36,130 L36,88 Q40,80 52,80 M128,130 L128,88 Q124,80 112,80",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "tips on the crown",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,100 L280,100 L266,84 L210,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M192,130 L192,80 M284,130 L284,80",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "gap: stone can move",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
        "z": 9
       }
      ]
