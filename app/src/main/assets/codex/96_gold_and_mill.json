@@ -7,26 +7,184 @@
    "level": 1,
    "time": "30 min",
    "summary": "Reducing sheet and wire to an exact thickness by passing it between hardened steel rolls, a little at a time. The rolling mill is one of the most used machines in a workshop, and learning to use and care for it protects an expensive tool.",
-   "tools": ["Rolling mill with flat and wire rolls", "Calliper or micrometer", "Torch for annealing"],
-   "materials": ["Annealed ingot, sheet or wire", "Light oil and soft cloth for the rolls"],
-   "steps": [
-    {"t": "Check the rolls", "d": "Wipe the rolls clean. Never put steel, binding wire, pickle-wet or dirty metal through them; one scratch prints on every sheet after."},
-    {"t": "Anneal and dry", "d": "Anneal the metal, pickle, rinse and dry it fully."},
-    {"t": "Set the gap", "d": "Close the rolls until they just grip the metal, then open slightly. Each pass should reduce it only a little, about 0.1–0.2 mm for sheet."},
-    {"t": "Roll in one direction", "d": "Feed the metal straight in and roll it through. Tighten a little and repeat, always feeding the same end first for flat sheet."},
-    {"t": "Anneal regularly", "d": "Anneal when the metal gets hard and springy, usually after it has been reduced by about a third to a half, or edges will crack."},
-    {"t": "Measure", "d": "Measure with a calliper as you approach the size you want and finish with light passes."},
-    {"t": "Care for the mill", "d": "Wipe the rolls and oil them lightly before storing, and keep the mill covered."}
+   "tools": [
+    "Rolling mill with flat and wire rolls",
+    "Calliper or micrometer",
+    "Torch for annealing"
    ],
-   "specs": [["Each pass", "About 0.1–0.2 mm for sheet"], ["Anneal", "After about a third to a half reduction"], ["Metal", "Clean, dry, non-ferrous only"]],
-   "pitfalls": ["Rolling steel or binding wire and damaging the rolls.", "Taking too much in one pass, which strains the mill.", "Rolling hard metal until the edges crack."],
-   "tips": ["Mark the roller gauge settings that give your common thicknesses.", "Sandwich textures like paper or leaf between sheets for roll printing."],
-   "safety": ["Keep fingers and loose clothing well clear of the rolls."],
-   "eras": ["modern"],
-   "related": ["ingot-making", "roll-printing", "wire-drawing"],
-   "prereqs": ["annealing", "pickling"],
-   "practice": ["Roll a silver ingot to 1 mm sheet, measuring at each anneal.", "Roll square wire from a round ingot using the wire rolls."],
-   "checks": ["The sheet is the same thickness everywhere.", "Edges are free of cracks.", "The rolls are clean and unmarked afterwards."]
+   "materials": [
+    "Annealed ingot, sheet or wire",
+    "Light oil and soft cloth for the rolls"
+   ],
+   "steps": [
+    {
+     "t": "Check the rolls",
+     "d": "Wipe the rolls clean. Never put steel, binding wire, pickle-wet or dirty metal through them; one scratch prints on every sheet after."
+    },
+    {
+     "t": "Anneal and dry",
+     "d": "Anneal the metal, pickle, rinse and dry it fully."
+    },
+    {
+     "t": "Set the gap",
+     "d": "Close the rolls until they just grip the metal, then open slightly. Each pass should reduce it only a little, about 0.1–0.2 mm for sheet.",
+     "f": 0
+    },
+    {
+     "t": "Roll in one direction",
+     "d": "Feed the metal straight in and roll it through. Tighten a little and repeat, always feeding the same end first for flat sheet."
+    },
+    {
+     "t": "Anneal regularly",
+     "d": "Anneal when the metal gets hard and springy, usually after it has been reduced by about a third to a half, or edges will crack."
+    },
+    {
+     "t": "Measure",
+     "d": "Measure with a calliper as you approach the size you want and finish with light passes."
+    },
+    {
+     "t": "Care for the mill",
+     "d": "Wipe the rolls and oil them lightly before storing, and keep the mill covered."
+    }
+   ],
+   "specs": [
+    [
+     "Each pass",
+     "About 0.1–0.2 mm for sheet"
+    ],
+    [
+     "Anneal",
+     "After about a third to a half reduction"
+    ],
+    [
+     "Metal",
+     "Clean, dry, non-ferrous only"
+    ]
+   ],
+   "pitfalls": [
+    "Rolling steel or binding wire and damaging the rolls.",
+    "Taking too much in one pass, which strains the mill.",
+    "Rolling hard metal until the edges crack."
+   ],
+   "tips": [
+    "Mark the roller gauge settings that give your common thicknesses.",
+    "Sandwich textures like paper or leaf between sheets for roll printing."
+   ],
+   "safety": [
+    "Keep fingers and loose clothing well clear of the rolls."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "ingot-making",
+    "roll-printing",
+    "wire-drawing"
+   ],
+   "prereqs": [
+    "annealing",
+    "pickling"
+   ],
+   "practice": [
+    "Roll a silver ingot to 1 mm sheet, measuring at each anneal.",
+    "Roll square wire from a round ingot using the wire rolls."
+   ],
+   "checks": [
+    "The sheet is the same thickness everywhere.",
+    "Edges are free of cracks.",
+    "The rolls are clean and unmarked afterwards."
+   ],
+   "figs": [
+    {
+     "cap": "Small reductions each pass, and anneal when the metal turns springy, usually after cutting its thickness by a third to a half.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        50,
+        34
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        160,
+        130,
+        34
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        20,
+        84,
+        120,
+        12
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        180,
+        86,
+        120,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        60,
+        70,
+        120,
+        70
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M120,70 l-7,-4 l0,8 z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "feed",
+       "x": 60,
+       "y": 62,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "1.2 mm",
+       "x": 70,
+       "y": 112,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "1.0 mm",
+       "x": 250,
+       "y": 112,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "≈ 0.1–0.2 mm per pass",
+       "x": 160,
+       "y": 174,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "gold-stock",
@@ -35,25 +193,88 @@
    "level": 3,
    "time": "Half a day",
    "summary": "Turning an alloyed gold ingot into sheet, wire and tube of the exact sizes you need. Making stock from your own scrap and alloys is economical and teaches how gold behaves as it's worked.",
-   "tools": ["Ingot mould", "Rolling mill", "Draw plate and draw bench", "Calliper", "Torch and quench bowl"],
-   "materials": ["Gold ingot of a known karat", "Borax flux", "Pickle"],
-   "steps": [
-    {"t": "Start with a sound ingot", "d": "Pour a clean ingot from a well-fluxed melt. Check for pits and cracks; file off any small defects before rolling."},
-    {"t": "Forge the ingot first", "d": "Tap the ingot lightly along its length to close the cast structure, then anneal."},
-    {"t": "Roll to size", "d": "Roll gradually, annealing often. Gold work-hardens quickly, and some alloys crack if worked too hard."},
-    {"t": "Anneal correctly for the alloy", "d": "Anneal yellow golds to a dull red and quench. Quench rose and red golds straight after annealing too, to keep them soft; let some white golds cool as their maker advises."},
-    {"t": "Draw wire", "d": "For wire, roll a square rod, then draw it down through the plate to the size and shape you need."},
-    {"t": "Label and store", "d": "Label each piece with its karat and colour and store alloys separately."}
+   "tools": [
+    "Ingot mould",
+    "Rolling mill",
+    "Draw plate and draw bench",
+    "Calliper",
+    "Torch and quench bowl"
    ],
-   "specs": [["Annealing", "Dull red, then quench (alloy-dependent)"], ["Rolling", "Small passes, anneal often"]],
-   "pitfalls": ["Porous ingots that split when rolled.", "Letting rose gold cool slowly, which makes it hard and brittle.", "Mixing up alloys."],
-   "tips": ["Weigh before and after to track losses.", "Keep filings and offcuts of each alloy separate for re-melting."],
-   "safety": ["Wear a face shield when pouring ingots."],
-   "eras": ["modern"],
-   "related": ["karat-alloying", "ingot-making", "rolling-mill"],
-   "prereqs": ["karat-alloying", "rolling-mill", "wire-drawing"],
-   "practice": ["Make 1 mm sheet and 1 mm round wire from a 9 ct ingot.", "Make a short length of tube from your own sheet."],
-   "checks": ["The sheet has no cracks or splits.", "The wire is round and the right size.", "Each piece is labelled."]
+   "materials": [
+    "Gold ingot of a known karat",
+    "Borax flux",
+    "Pickle"
+   ],
+   "steps": [
+    {
+     "t": "Start with a sound ingot",
+     "d": "Pour a clean ingot from a well-fluxed melt. Check for pits and cracks; file off any small defects before rolling."
+    },
+    {
+     "t": "Forge the ingot first",
+     "d": "Tap the ingot lightly along its length to close the cast structure, then anneal."
+    },
+    {
+     "t": "Roll to size",
+     "d": "Roll gradually, annealing often. Gold work-hardens quickly, and some alloys crack if worked too hard."
+    },
+    {
+     "t": "Anneal correctly for the alloy",
+     "d": "Anneal yellow golds to a dull red and quench. Quench rose and red golds straight after annealing too, to keep them soft; let some white golds cool as their maker advises."
+    },
+    {
+     "t": "Draw wire",
+     "d": "For wire, roll a square rod, then draw it down through the plate to the size and shape you need."
+    },
+    {
+     "t": "Label and store",
+     "d": "Label each piece with its karat and colour and store alloys separately."
+    }
+   ],
+   "specs": [
+    [
+     "Annealing",
+     "Dull red, then quench (alloy-dependent)"
+    ],
+    [
+     "Rolling",
+     "Small passes, anneal often"
+    ]
+   ],
+   "pitfalls": [
+    "Porous ingots that split when rolled.",
+    "Letting rose gold cool slowly, which makes it hard and brittle.",
+    "Mixing up alloys."
+   ],
+   "tips": [
+    "Weigh before and after to track losses.",
+    "Keep filings and offcuts of each alloy separate for re-melting."
+   ],
+   "safety": [
+    "Wear a face shield when pouring ingots."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "karat-alloying",
+    "ingot-making",
+    "rolling-mill"
+   ],
+   "prereqs": [
+    "karat-alloying",
+    "rolling-mill",
+    "wire-drawing"
+   ],
+   "practice": [
+    "Make 1 mm sheet and 1 mm round wire from a 9 ct ingot.",
+    "Make a short length of tube from your own sheet."
+   ],
+   "checks": [
+    "The sheet has no cracks or splits.",
+    "The wire is round and the right size.",
+    "Each piece is labelled."
+   ]
   },
   {
    "id": "gold-testing",
@@ -62,25 +283,84 @@
    "level": 2,
    "time": "10–20 min",
    "summary": "Finding out what a piece is made of using hallmarks, a touchstone and testing acids, or an electronic tester. Jewellers test every piece of scrap they buy and every repair they take in, so they use the right solder and know its value.",
-   "tools": ["Touchstone (black stone)", "Testing acids for different karats and silver", "Electronic tester (optional)", "Loupe", "File"],
-   "materials": ["Reference needles of known karat"],
-   "steps": [
-    {"t": "Look for marks", "d": "Look for hallmarks or stamps with a loupe. Remember stamps can be false, so test anyway."},
-    {"t": "File a small notch", "d": "File a tiny notch in a hidden spot to see if the colour goes all the way through or if it's plated."},
-    {"t": "Rub on the stone", "d": "Rub the piece firmly on the touchstone to leave a streak, and rub reference needles beside it."},
-    {"t": "Apply acids", "d": "Put a drop of the acid for the expected karat on the streaks. If the streak stays, it's at least that karat; if it dissolves, it's lower. Compare with the needle streaks."},
-    {"t": "Test silver and platinum", "d": "Use silver acid for silver (it turns red on sterling) and platinum acid for platinum."},
-    {"t": "Record the result", "d": "Write the result on the job ticket or scrap bag, and clean the stone with fine abrasive or oil."}
+   "tools": [
+    "Touchstone (black stone)",
+    "Testing acids for different karats and silver",
+    "Electronic tester (optional)",
+    "Loupe",
+    "File"
    ],
-   "specs": [["Streaks", "Piece beside known needles"], ["Notch", "Hidden spot, to check for plating"]],
-   "pitfalls": ["Trusting a stamp without testing.", "Testing only the surface of a plated or gold-filled piece.", "Contaminated or old acids that give wrong results."],
-   "tips": ["Replace acids regularly and keep them capped.", "An electronic tester is quick, but confirm surprising results with acid."],
-   "safety": ["Testing acids are strong; wear gloves and glasses and keep baking soda solution nearby."],
-   "eras": ["modern"],
-   "related": ["hallmarking-prep", "repair-intake", "metals-and-alloys"],
-   "prereqs": ["metals-and-alloys"],
-   "practice": ["Test five unknown pieces and check against their hallmarks.", "Identify a gold-plated piece by filing a notch."],
-   "checks": ["Your results match the known needles.", "Plated pieces are correctly identified.", "Results are recorded."]
+   "materials": [
+    "Reference needles of known karat"
+   ],
+   "steps": [
+    {
+     "t": "Look for marks",
+     "d": "Look for hallmarks or stamps with a loupe. Remember stamps can be false, so test anyway."
+    },
+    {
+     "t": "File a small notch",
+     "d": "File a tiny notch in a hidden spot to see if the colour goes all the way through or if it's plated."
+    },
+    {
+     "t": "Rub on the stone",
+     "d": "Rub the piece firmly on the touchstone to leave a streak, and rub reference needles beside it."
+    },
+    {
+     "t": "Apply acids",
+     "d": "Put a drop of the acid for the expected karat on the streaks. If the streak stays, it's at least that karat; if it dissolves, it's lower. Compare with the needle streaks."
+    },
+    {
+     "t": "Test silver and platinum",
+     "d": "Use silver acid for silver (it turns red on sterling) and platinum acid for platinum."
+    },
+    {
+     "t": "Record the result",
+     "d": "Write the result on the job ticket or scrap bag, and clean the stone with fine abrasive or oil."
+    }
+   ],
+   "specs": [
+    [
+     "Streaks",
+     "Piece beside known needles"
+    ],
+    [
+     "Notch",
+     "Hidden spot, to check for plating"
+    ]
+   ],
+   "pitfalls": [
+    "Trusting a stamp without testing.",
+    "Testing only the surface of a plated or gold-filled piece.",
+    "Contaminated or old acids that give wrong results."
+   ],
+   "tips": [
+    "Replace acids regularly and keep them capped.",
+    "An electronic tester is quick, but confirm surprising results with acid."
+   ],
+   "safety": [
+    "Testing acids are strong; wear gloves and glasses and keep baking soda solution nearby."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "hallmarking-prep",
+    "repair-intake",
+    "metals-and-alloys"
+   ],
+   "prereqs": [
+    "metals-and-alloys"
+   ],
+   "practice": [
+    "Test five unknown pieces and check against their hallmarks.",
+    "Identify a gold-plated piece by filing a notch."
+   ],
+   "checks": [
+    "Your results match the known needles.",
+    "Plated pieces are correctly identified.",
+    "Results are recorded."
+   ]
   },
   {
    "id": "rose-gold",
@@ -89,24 +369,84 @@
    "level": 3,
    "time": "Varies",
    "summary": "Handling copper-rich gold alloys, which crack easily, harden in the wrong way if cooled slowly, and need matching solder. Rose gold is very popular, so jewellers need to know its quirks.",
-   "tools": ["Torch", "Quench bowl", "Rolling mill and draw plate", "Files"],
-   "materials": ["Rose or red gold", "Rose-coloured gold solder", "Flux"],
-   "steps": [
-    {"t": "Anneal and quench straight away", "d": "Heat to a dull red and quench immediately. Slow cooling lets rose gold harden and become brittle."},
-    {"t": "Work it gently", "d": "Roll and draw in small steps and anneal often. Watch for fine cracks at the edges and stop to anneal if you see any."},
-    {"t": "Use matching solder", "d": "Use rose-coloured gold solder of the same karat so the joints don't show."},
-    {"t": "Watch for firescale", "d": "The high copper content gives firescale easily. Flux the whole piece before heating."},
-    {"t": "Finish carefully", "d": "Some rose golds tarnish slightly over time; polish well and tell customers it may need re-polishing."}
+   "tools": [
+    "Torch",
+    "Quench bowl",
+    "Rolling mill and draw plate",
+    "Files"
    ],
-   "specs": [["Anneal", "Dull red, quench immediately"], ["Solder", "Rose gold solder, same karat"]],
-   "pitfalls": ["Air-cooling after annealing, which makes it brittle.", "Yellow solder lines on rose work.", "Cracks from working too hard between anneals."],
-   "tips": ["Mark rose gold scrap clearly; it looks like copper when dirty.", "Rose gold in low karats is harder and harder to set stones in."],
-   "safety": ["Ventilate when soldering; fluxes give off fumes."],
-   "eras": ["victorian", "retro", "modern"],
-   "related": ["coloured-gold", "karat-alloying", "gold-soldering"],
-   "prereqs": ["gold-soldering", "coloured-gold"],
-   "practice": ["Make a rose gold band with an invisible seam.", "Anneal two strips, quench one and air-cool the other, and compare how they bend."],
-   "checks": ["The seam is invisible.", "There are no cracks at edges or bends.", "The colour is even."]
+   "materials": [
+    "Rose or red gold",
+    "Rose-coloured gold solder",
+    "Flux"
+   ],
+   "steps": [
+    {
+     "t": "Anneal and quench straight away",
+     "d": "Heat to a dull red and quench immediately. Slow cooling lets rose gold harden and become brittle."
+    },
+    {
+     "t": "Work it gently",
+     "d": "Roll and draw in small steps and anneal often. Watch for fine cracks at the edges and stop to anneal if you see any."
+    },
+    {
+     "t": "Use matching solder",
+     "d": "Use rose-coloured gold solder of the same karat so the joints don't show."
+    },
+    {
+     "t": "Watch for firescale",
+     "d": "The high copper content gives firescale easily. Flux the whole piece before heating."
+    },
+    {
+     "t": "Finish carefully",
+     "d": "Some rose golds tarnish slightly over time; polish well and tell customers it may need re-polishing."
+    }
+   ],
+   "specs": [
+    [
+     "Anneal",
+     "Dull red, quench immediately"
+    ],
+    [
+     "Solder",
+     "Rose gold solder, same karat"
+    ]
+   ],
+   "pitfalls": [
+    "Air-cooling after annealing, which makes it brittle.",
+    "Yellow solder lines on rose work.",
+    "Cracks from working too hard between anneals."
+   ],
+   "tips": [
+    "Mark rose gold scrap clearly; it looks like copper when dirty.",
+    "Rose gold in low karats is harder and harder to set stones in."
+   ],
+   "safety": [
+    "Ventilate when soldering; fluxes give off fumes."
+   ],
+   "eras": [
+    "victorian",
+    "retro",
+    "modern"
+   ],
+   "related": [
+    "coloured-gold",
+    "karat-alloying",
+    "gold-soldering"
+   ],
+   "prereqs": [
+    "gold-soldering",
+    "coloured-gold"
+   ],
+   "practice": [
+    "Make a rose gold band with an invisible seam.",
+    "Anneal two strips, quench one and air-cool the other, and compare how they bend."
+   ],
+   "checks": [
+    "The seam is invisible.",
+    "There are no cracks at edges or bends.",
+    "The colour is even."
+   ]
   },
   {
    "id": "solder-colour-matching",
@@ -115,24 +455,83 @@
    "level": 2,
    "time": "Ongoing",
    "summary": "Choosing a solder whose colour, karat and flow temperature suit the metal and the stage of the job, so joints are invisible and hallmarking rules are met. It's a daily decision at the bench and a common reason repairs look poor.",
-   "tools": ["Solder chart", "Labelled solder storage", "Torch"],
-   "materials": ["Gold solders in each karat and colour, in hard, medium and easy", "Silver solders in hard, medium and easy"],
-   "steps": [
-    {"t": "Know the metal", "d": "Test or confirm the karat and colour of the piece before you choose solder."},
-    {"t": "Match the karat", "d": "Use solder of the same karat as the piece; lower-karat solder may not meet hallmarking rules and can show."},
-    {"t": "Match the colour", "d": "Use yellow, white or rose solder to match the alloy. White gold solder is needed on white gold."},
-    {"t": "Plan the order", "d": "Plan which joints come first and use hard, then medium, then easy solder so earlier joints don't reflow."},
-    {"t": "Store and label", "d": "Keep each solder in its own labelled container; mixed-up solder is a common source of failed joints."}
+   "tools": [
+    "Solder chart",
+    "Labelled solder storage",
+    "Torch"
    ],
-   "specs": [["Karat", "Same as the piece"], ["Order", "Hard, medium, easy"], ["Colour", "Matched to the alloy"]],
-   "pitfalls": ["Using silver solder on gold.", "Low-karat solder on a high-karat piece.", "Using easy solder first and having nothing lower left."],
-   "tips": ["Cut solder into labelled pallions in advance.", "Paint a colour dot on solder strips to tell them apart."],
-   "safety": ["Avoid cadmium-bearing solders; choose cadmium-free."],
-   "eras": ["modern"],
-   "related": ["gold-soldering", "silver-soldering", "hallmarking-prep"],
-   "prereqs": ["gold-soldering"],
-   "practice": ["Make a chart showing each of your solders on a matching strip.", "Plan the solder order for a ring with a soldered head and shank."],
-   "checks": ["Joints can't be seen.", "No earlier joint reflowed.", "Every solder is labelled."]
+   "materials": [
+    "Gold solders in each karat and colour, in hard, medium and easy",
+    "Silver solders in hard, medium and easy"
+   ],
+   "steps": [
+    {
+     "t": "Know the metal",
+     "d": "Test or confirm the karat and colour of the piece before you choose solder."
+    },
+    {
+     "t": "Match the karat",
+     "d": "Use solder of the same karat as the piece; lower-karat solder may not meet hallmarking rules and can show."
+    },
+    {
+     "t": "Match the colour",
+     "d": "Use yellow, white or rose solder to match the alloy. White gold solder is needed on white gold."
+    },
+    {
+     "t": "Plan the order",
+     "d": "Plan which joints come first and use hard, then medium, then easy solder so earlier joints don't reflow."
+    },
+    {
+     "t": "Store and label",
+     "d": "Keep each solder in its own labelled container; mixed-up solder is a common source of failed joints."
+    }
+   ],
+   "specs": [
+    [
+     "Karat",
+     "Same as the piece"
+    ],
+    [
+     "Order",
+     "Hard, medium, easy"
+    ],
+    [
+     "Colour",
+     "Matched to the alloy"
+    ]
+   ],
+   "pitfalls": [
+    "Using silver solder on gold.",
+    "Low-karat solder on a high-karat piece.",
+    "Using easy solder first and having nothing lower left."
+   ],
+   "tips": [
+    "Cut solder into labelled pallions in advance.",
+    "Paint a colour dot on solder strips to tell them apart."
+   ],
+   "safety": [
+    "Avoid cadmium-bearing solders; choose cadmium-free."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "gold-soldering",
+    "silver-soldering",
+    "hallmarking-prep"
+   ],
+   "prereqs": [
+    "gold-soldering"
+   ],
+   "practice": [
+    "Make a chart showing each of your solders on a matching strip.",
+    "Plan the solder order for a ring with a soldered head and shank."
+   ],
+   "checks": [
+    "Joints can't be seen.",
+    "No earlier joint reflowed.",
+    "Every solder is labelled."
+   ]
   }
  ]
 }

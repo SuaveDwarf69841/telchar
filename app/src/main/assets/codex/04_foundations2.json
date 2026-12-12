@@ -427,6 +427,97 @@
    "checks": [
     "You can tell by feel when a piece needs annealing.",
     "Finished ear wires and clasps are springy, not soft."
+   ],
+   "figs": [
+    {
+     "cap": "Working metal makes it harder and springier; annealing makes it soft again. Work, anneal, work, anneal.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        30,
+        150,
+        300,
+        150
+       ],
+       "s": "line"
+      },
+      {
+       "l": [
+        30,
+        150,
+        30,
+        20
+       ],
+       "s": "line"
+      },
+      {
+       "t": "hardness",
+       "x": 34,
+       "y": 18,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "working →",
+       "x": 300,
+       "y": 166,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "p": "M30,140 L100,60 L100,140 L170,60 L170,140 L240,60 L240,140 L300,80",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "anneal",
+       "x": 100,
+       "y": 156,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "anneal",
+       "x": 170,
+       "y": 156,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "anneal",
+       "x": 240,
+       "y": 156,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        30,
+        70,
+        300,
+        70
+       ],
+       "s": "red",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "cracks if pushed past here",
+       "x": 200,
+       "y": 64,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -518,6 +609,87 @@
    "checks": [
     "You can name the cause of a failed joint by looking at it.",
     "Your fixes work first time."
+   ],
+   "figs": [
+    {
+     "cap": "Solder flows into a tight, clean joint and toward the hottest metal. Gaps, dirt and uneven heat are the usual reasons it won't flow.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        70,
+        110,
+        30
+       ],
+       "f": "metal",
+       "o": 0.7
+      },
+      {
+       "r": [
+        142,
+        70,
+        110,
+        30
+       ],
+       "f": "metal",
+       "o": 0.7
+      },
+      {
+       "t": "tight joint ✓",
+       "x": 140,
+       "y": 60,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        130,
+        100,
+        30
+       ],
+       "f": "metal",
+       "o": 0.7
+      },
+      {
+       "r": [
+        150,
+        130,
+        100,
+        30
+       ],
+       "f": "metal",
+       "o": 0.7
+      },
+      {
+       "t": "gap ✗ — solder won't bridge",
+       "x": 140,
+       "y": 122,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        141,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "solder",
+       "x": 160,
+       "y": 112,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

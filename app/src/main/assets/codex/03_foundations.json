@@ -978,6 +978,76 @@
    "checks": [
     "Under bright light, the polished surface is an even white silver, with no grey or purple clouds.",
     "Turn the piece in the light: firescale shows best at a slight angle."
+   ],
+   "figs": [
+    {
+     "cap": "Firescale is copper oxide just under the surface of sterling. Flux everything before heating to prevent it, or remove it by sanding below it or by depletion.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        60,
+        170,
+        16
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        30,
+        76,
+        170,
+        14
+       ],
+       "f": "rose",
+       "o": 0.6
+      },
+      {
+       "r": [
+        30,
+        90,
+        170,
+        50
+       ],
+       "f": "metal",
+       "o": 0.6
+      },
+      {
+       "t": "fine silver skin",
+       "x": 208,
+       "y": 72,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "firescale",
+       "x": 208,
+       "y": 87,
+       "c": "rose",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "sterling",
+       "x": 208,
+       "y": 120,
+       "c": "metal",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "shows as grey-purple shadows after polishing",
+       "x": 160,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]
