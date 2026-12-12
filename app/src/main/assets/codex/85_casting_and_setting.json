@@ -694,28 +694,38 @@
    ],
    "steps": [
     {
-     "t": "Wrap the outline",
-     "d": "Wrap bezel wire tightly round the stone, following every curve and pushing it into the corners."
+     "t": "The challenge",
+     "d": "Freeform cabochons, beach stones and raw crystals don't have regular outlines or flat backs. The bezel must follow the stone's outline closely, and the stone needs support to sit level.",
+     "f": 0
     },
     {
-     "t": "Mark and cut",
-     "d": "Mark where the ends meet, cut, and solder the joint on a straight section if there is one."
+     "t": "Trace the stone",
+     "d": "Stand the stone on paper and trace round it, then check the height of the wall needed at several points, since an irregular stone's sides vary."
     },
     {
-     "t": "Check the fit",
-     "d": "The stone should drop in snugly with no rocking. Stretch or reshape gently if it's tight."
+     "t": "Form the bezel",
+     "d": "Wrap fine silver bezel strip around the stone, pressing it in with your fingers so it follows every curve. Mark the overlap and cut it."
+    },
+    {
+     "t": "Solder and true it",
+     "d": "Solder the join, re-fit it on the stone and shape it with pliers until it hugs the stone with no gaps."
+    },
+    {
+     "t": "Vary the height",
+     "d": "Trim the bezel height to follow the stone: taller where the stone's sides are steep, lower where they slope gently. Leave enough wall to fold over evenly everywhere.",
+     "f": 0
+    },
+    {
+     "t": "Support the stone",
+     "d": "For uneven backs, add a bearer wire inside, or pack the bezel with a sheet of card or a shim so the stone sits level and doesn't rock."
     },
     {
      "t": "Solder to the back",
-     "d": "Solder the bezel to the backing sheet, then saw away the excess."
+     "d": "Solder the bezel to a backplate, and pierce a window behind translucent stones to let light through."
     },
     {
-     "t": "Trim the height",
-     "d": "Trim the bezel height so it reaches just over the stone's edge; a tall uneven stone may need the height varied round the edge."
-    },
-    {
-     "t": "Push and burnish",
-     "d": "Push the bezel at opposite points first, then work round every curve and into the corners, and burnish smooth."
+     "t": "Push over",
+     "d": "Push the bezel over gradually, starting where the bezel is most supported, then working round. Burnish to finish."
     }
    ],
    "specs": [
@@ -763,6 +773,60 @@
    "checks": [
     "The bezel follows the stone's outline with no gaps.",
     "The stone doesn't move."
+   ],
+   "figs": [
+    {
+     "cap": "An irregular stone: the bezel follows its outline and varies in height, taller where the stone's sides are steep.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,120 C50,60 120,40 170,50 C240,60 270,90 250,120 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M56,140 L56,98 M254,140 L254,110",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "r": [
+        56,
+        120,
+        198,
+        20
+       ],
+       "f": "silver",
+       "o": 0.4
+      },
+      {
+       "t": "taller here",
+       "x": 40,
+       "y": 90,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "lower here",
+       "x": 280,
+       "y": 104,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "bearer / shim keeps it level",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

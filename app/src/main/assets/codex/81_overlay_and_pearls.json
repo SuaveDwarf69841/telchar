@@ -508,28 +508,38 @@
    ],
    "steps": [
     {
+     "t": "How it differs",
+     "d": "A bezel for a faceted stone needs a seat cut inside the bezel wall for the girdle, so the stone sits level with its pavilion below and enough wall above to fold over the crown.",
+     "f": 0
+    },
+    {
      "t": "Make the bezel",
-     "d": "Make a bezel from thick wire or tube a little smaller than the stone, tall enough to hold the pavilion clear of the base."
+     "d": "Make a bezel or tube with an inside diameter a little smaller than the stone, so the girdle rests on the inner edge before you cut the seat."
+    },
+    {
+     "t": "Mark the height",
+     "d": "Mark where the girdle will sit: leave enough wall above it to cover the crown's edge, usually about 0.5 to 1 mm, depending on the stone's size."
     },
     {
      "t": "Cut the seat",
-     "d": "Cut a seat inside the top with a setting bur the stone's size, so the girdle drops in level just below the rim."
+     "d": "Use a setting bur the size of the stone's girdle to cut a seat inside the bezel at the marked height. Cut slowly and check often."
     },
     {
-     "t": "Check the depth",
-     "d": "Make sure the culet (point) clears the bottom, or open the bottom with a drill so it doesn't touch."
+     "t": "Check the fit",
+     "d": "The stone should drop in level, girdle fully in the seat, and the culet clear of anything below."
     },
     {
-     "t": "Thin the rim",
-     "d": "File the top outside edge to a slight taper so the wall will close evenly."
+     "t": "Thin the top",
+     "d": "File the outside of the top edge slightly thinner so it bends easily over the crown."
     },
     {
-     "t": "Close the wall",
-     "d": "Push the wall down in opposite points, then all round, until it grips the crown evenly."
+     "t": "Push it over",
+     "d": "Push the bezel over at opposite points, then work round, keeping the stone level. Finish with a burnisher or hammer handpiece.",
+     "f": 0
     },
     {
-     "t": "Burnish and finish",
-     "d": "Burnish and file the rim clean, then polish."
+     "t": "Clean the edge",
+     "d": "Cut a clean, bright edge with a flat graver round the inside of the bezel so it lies neatly on the stone."
     }
    ],
    "specs": [
@@ -579,6 +589,79 @@
     "The stone is level and the table centred.",
     "The bezel is evenly pushed over the crown all round.",
     "The stone doesn't move."
+   ],
+   "figs": [
+    {
+     "cap": "A faceted stone in a bezel: the girdle sits in a seat cut inside the wall, with a little wall above to fold over the crown.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        70,
+        50,
+        22,
+        110
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        228,
+        50,
+        22,
+        110
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M92,80 l-6,6 l6,6 z",
+       "f": "void"
+      },
+      {
+       "p": "M228,80 l6,6 l-6,6 z",
+       "f": "void"
+      },
+      {
+       "p": "M92,86 L228,86 L206,64 L114,64 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M92,86 L160,150 L228,86 Z",
+       "f": "mith",
+       "o": 0.3,
+       "s": "mith"
+      },
+      {
+       "l": [
+        250,
+        50,
+        250,
+        80
+       ],
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "0.5–1 mm",
+       "x": 256,
+       "y": 66,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "seat",
+       "x": 54,
+       "y": 90,
+       "c": "mith",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

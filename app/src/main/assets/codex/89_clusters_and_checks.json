@@ -304,28 +304,37 @@
    ],
    "steps": [
     {
-     "t": "Check the rules",
-     "d": "Find out whether your country requires hallmarking and the weight thresholds; in the UK they are 7.78 g for silver, 1 g for gold, 0.5 g for platinum and 1 g for palladium."
+     "t": "Know your rules",
+     "d": "Hallmarking laws differ by country. In the UK and Ireland, items above set weights must be hallmarked by an assay office before sale; in many other countries, including Australia and the USA, marking is voluntary but must be accurate if used.",
+     "f": 0
+    },
+    {
+     "t": "Use the right alloys",
+     "d": "Every part, including solder, must meet the standard: for example 925 for sterling, 750 for 18 ct. Use solders made for that standard, and avoid low-grade findings."
+    },
+    {
+     "t": "Finish to pre-polish",
+     "d": "Send work at the pre-polish stage. Marking dents the surface slightly, and you'll polish afterwards."
+    },
+    {
+     "t": "Leave a place for the mark",
+     "d": "Plan a flat area big enough for the marks, usually inside a ring shank or on a clasp. The assay office may laser-mark delicate pieces."
+    },
+    {
+     "t": "Don't set stones first",
+     "d": "Send pieces before setting stones, especially fragile ones. Striking marks can crack stones."
     },
     {
      "t": "Register a sponsor's mark",
-     "d": "In the UK, register a sponsor's (maker's) mark with an assay office before sending work."
+     "d": "In compulsory countries, register your maker's (sponsor's) mark with the assay office before you send anything."
     },
     {
-     "t": "Use standard materials",
-     "d": "Make the whole piece in the declared fineness, with solders that keep it above standard."
+     "t": "Pack and label",
+     "d": "Bag each item separately with its standard, count and weight written on the paperwork."
     },
     {
-     "t": "Leave a space",
-     "d": "Leave a flat, accessible area for the mark, often inside a ring shank or on a clasp."
-    },
-    {
-     "t": "Send before final polish",
-     "d": "Send pieces before the final polish, because marking can distort the surface around it."
-    },
-    {
-     "t": "Finish",
-     "d": "Re-polish and set stones after the pieces return, if needed."
+     "t": "After marking",
+     "d": "Polish and finish. Don't remove or alter the marks; that's an offence in hallmarking countries."
     }
    ],
    "specs": [
@@ -375,6 +384,127 @@
     "The piece contains no base-metal parts or low-grade solder that would fail an assay.",
     "There's a smooth, flat space for the mark where it won't show from the front.",
     "You know which assay office or standard applies to you."
+   ],
+   "figs": [
+    {
+     "cap": "A typical UK-style hallmark set: sponsor's mark, fineness, assay office mark and, optionally, a date letter.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        60,
+        50,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "ABC",
+       "x": 55,
+       "y": 86,
+       "c": "silver",
+       "a": "m",
+       "z": 14
+      },
+      {
+       "t": "sponsor",
+       "x": 55,
+       "y": 124,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        60,
+        50,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "925",
+       "x": 125,
+       "y": 86,
+       "c": "silver",
+       "a": "m",
+       "z": 14
+      },
+      {
+       "t": "fineness",
+       "x": 125,
+       "y": 124,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        60,
+        50,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "⚓",
+       "x": 195,
+       "y": 86,
+       "c": "silver",
+       "a": "m",
+       "z": 14
+      },
+      {
+       "t": "office",
+       "x": 195,
+       "y": 124,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        240,
+        60,
+        50,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "y",
+       "x": 265,
+       "y": 86,
+       "c": "silver",
+       "a": "m",
+       "z": 14
+      },
+      {
+       "t": "date",
+       "x": 265,
+       "y": 124,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "struck after pre-polish, before stone setting",
+       "x": 160,
+       "y": 160,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

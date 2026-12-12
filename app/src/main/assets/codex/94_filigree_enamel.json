@@ -459,28 +459,38 @@
    ],
    "steps": [
     {
-     "t": "Assess the piece",
-     "d": "Clean it gently and look under magnification. Note which joints are broken, which wires are bent and whether any parts are missing. Check the metal; old filigree may be low-grade silver or gold."
+     "t": "Assess the damage",
+     "d": "Look under magnification. Common problems are broken joints, missing wires, crushed areas and old solder blobs. Old filigree may be low-carat gold or silver; test the metal first.",
+     "f": 0
     },
     {
-     "t": "Straighten carefully",
-     "d": "Ease bent wires back with fine tweezers. Anneal first if needed, with a very small, soft flame."
+     "t": "Clean",
+     "d": "Clean the piece in an ultrasonic or with soapy water and a soft brush. Dirt stops solder flowing."
     },
     {
-     "t": "Make replacements",
-     "d": "Make missing scrolls from matching ribbon wire, copying the shapes nearby."
+     "t": "Remove stones",
+     "d": "Take out stones, pearls and any enamel-sensitive parts before heating."
     },
     {
-     "t": "Protect the rest",
-     "d": "Cover nearby joints with heat-shield paste or clamp heat-sink tweezers between the repair and the rest of the piece."
+     "t": "Reshape gently",
+     "d": "Anneal the area with a soft flame, then gently push crushed wires back into shape with a wooden tool or burnisher."
     },
     {
-     "t": "Solder locally",
-     "d": "Use the lowest-melting solder that matches, a tiny pallion, and a small, pointed flame aimed at the repair only."
+     "t": "Make replacement wire",
+     "d": "Make new twisted and flattened wire to match the original's thickness and twist."
+    },
+    {
+     "t": "Fit and solder",
+     "d": "Fit new wires tightly, flux the area and apply a little filigree solder powder only where needed. Use a lower-temperature solder than the original joints so they don't reflow.",
+     "f": 0
+    },
+    {
+     "t": "Protect other areas",
+     "d": "Paint heat-protective paste or wet tissue over areas you don't want to heat."
     },
     {
      "t": "Finish to match",
-     "d": "Pickle, then re-oxidise and brush to match the original surface."
+     "d": "Pickle and brush the repair to match the original finish, which on old pieces may be soft and worn rather than bright."
     }
    ],
    "specs": [
@@ -530,6 +540,81 @@
     "The repaired joints hold and nearby joints are untouched.",
     "The new wire matches the old in size and shape.",
     "The finish matches the rest of the piece."
+   ],
+   "figs": [
+    {
+     "cap": "Repairing filigree: replace broken or missing wires with matching twisted wire, and solder with a lower-melting solder so old joints stay put.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        40,
+        240,
+        100
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M60,90 c0,-24 30,-24 30,0 c0,24 -30,24 -30,0",
+       "s": "gold",
+       "w": 1.5,
+       "o": 1
+      },
+      {
+       "p": "M110,90 c0,-24 30,-24 30,0 c0,24 -30,24 -30,0",
+       "s": "gold",
+       "w": 1.5,
+       "o": 1
+      },
+      {
+       "p": "M160,90 c0,-24 30,-24 30,0 c0,24 -30,24 -30,0",
+       "s": "gold",
+       "w": 1.5,
+       "o": 0.5
+      },
+      {
+       "p": "M210,90 c0,-24 30,-24 30,0 c0,24 -30,24 -30,0",
+       "s": "gold",
+       "w": 1.5,
+       "o": 1
+      },
+      {
+       "p": "M260,90 c0,-24 30,-24 30,0 c0,24 -30,24 -30,0",
+       "s": "gold",
+       "w": 1.5,
+       "o": 1
+      },
+      {
+       "c": [
+        175,
+        90,
+        26
+       ],
+       "s": "ember",
+       "d": true,
+       "w": 1.5
+      },
+      {
+       "t": "new wire",
+       "x": 175,
+       "y": 156,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "easy solder only",
+       "x": 175,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -647,28 +732,37 @@
    ],
    "steps": [
     {
-     "t": "Overfill first",
-     "d": "Fire enough coats that the enamel stands slightly above the wires or metal edges."
+     "t": "Why stone enamel",
+     "d": "Fired enamel is rarely perfectly level. Stoning grinds it flat with the surrounding metal, removes bumps and bubbles, and makes cloisonné wires show cleanly.",
+     "f": 0
     },
     {
-     "t": "Stone under water",
-     "d": "Grind the surface flat with a coarse stone under running water or in a bowl, moving in circles or figure-eights, until the metal lines appear everywhere."
+     "t": "Choose stones",
+     "d": "Use alundum or carborundum stones, or diamond files and pads, from coarse to fine. Always use them wet."
     },
     {
-     "t": "Fill any pits",
-     "d": "Grinding opens bubbles. Fill pits with fresh enamel, fire, and stone again."
+     "t": "Keep it under water",
+     "d": "Work under running water or in a bowl. Water carries away grit and glass dust and keeps the stone cutting."
     },
     {
-     "t": "Refine",
-     "d": "Work through finer stones or diamond pads until the surface is evenly matte with no scratches."
+     "t": "Stone flat",
+     "d": "Rub the stone in small circles or figure-eights over the whole surface, keeping it flat so you don't dish soft areas. Low spots show as shiny patches."
+    },
+    {
+     "t": "Fill low spots",
+     "d": "If shiny low spots remain after stoning, clean the piece, fill them with more enamel and fire again. Then stone again."
     },
     {
      "t": "Clean thoroughly",
-     "d": "Scrub with a glass brush under water to remove all grit. Any grit left behind fires into the surface."
+     "d": "Scrub with a glass brush under water and rinse well so no grit is trapped in the surface. Dry completely."
     },
     {
-     "t": "Gloss fire or polish",
-     "d": "Fire once more briefly to restore the gloss, or leave matte, or polish the stoned surface for a satin gloss."
+     "t": "Fire to glaze",
+     "d": "Fire once more briefly to bring back the gloss. Or leave a matte finish by finishing with a fine stone and skipping the last firing."
+    },
+    {
+     "t": "Finish the metal",
+     "d": "Polish exposed metal with the enamel protected. Pickle copper carefully, as pickle can dull some enamels."
     }
    ],
    "specs": [
@@ -718,6 +812,102 @@
     "The enamel is level with the metal everywhere.",
     "There are no pits, scratches or dark specks.",
     "The wire lines are clean and bright."
+   ],
+   "figs": [
+    {
+     "cap": "Stoning enamel: grind under water until the enamel is level with the wires or rim. Shiny spots are low and need more enamel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        100,
+        260,
+        30
+       ],
+       "f": "rose",
+       "o": 0.6
+      },
+      {
+       "r": [
+        30,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        95,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        160,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        225,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        290,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M34,100 Q60,76 95,96 L95,100 Z M99,100 Q130,90 160,100 Z M164,100 Q190,80 225,96 L225,100 Z M229,100 Q260,92 290,100 Z",
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "l": [
+        30,
+        80,
+        290,
+        80
+       ],
+       "s": "ember",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "stone down to here",
+       "x": 160,
+       "y": 70,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "low spot: refill",
+       "x": 130,
+       "y": 150,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

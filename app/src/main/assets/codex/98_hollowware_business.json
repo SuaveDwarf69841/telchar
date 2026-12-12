@@ -467,28 +467,38 @@
    ],
    "steps": [
     {
-     "t": "Choose the back",
-     "d": "Use clip backs for unpierced ears, or a post with an omega back for heavy earrings that need extra support."
+     "t": "Know the types",
+     "d": "Clip backs hinge to grip the earlobe for unpierced ears. Omega backs combine a post with a hinged omega-shaped clip that presses against the back of the lobe, for heavier earrings.",
+     "f": 0
     },
     {
-     "t": "Place the joint",
-     "d": "Solder the hinge joint to the back of the earring, a little above centre so the earring hangs facing forward."
+     "t": "Buy or make the mechanism",
+     "d": "Most jewellers buy ready-made clip and omega mechanisms, matched to the metal and carat. Making them by hand needs a spring-tempered wire and a tiny hinge."
     },
     {
-     "t": "Fit the post",
-     "d": "For omega backs, solder the post below the joint, so the omega closes over the post's groove."
+     "t": "Position it",
+     "d": "Hold the earring against your own ear or a model to find where the clip should sit. It should be above the centre of gravity so the earring doesn't tip forward."
     },
     {
-     "t": "Rivet the back",
-     "d": "Fit the clip or omega into the joint and rivet it with work-hardened wire."
+     "t": "Solder the base",
+     "d": "Solder the hinge base or post onto the back of the earring with easy solder, keeping the heat away from the spring parts."
     },
     {
-     "t": "Adjust the grip",
-     "d": "Bend the clip or omega slightly to adjust how firmly it holds; it should be secure but comfortable."
+     "t": "Protect the temper",
+     "d": "Never heat the spring or omega clip itself; it loses its spring. Fit it after soldering, by pushing it onto its hinge pin or riveting.",
+     "f": 0
     },
     {
-     "t": "Test",
-     "d": "Open and close it many times and check it holds on an earlobe or a rubber test pad."
+     "t": "Fit the clip",
+     "d": "Fit the clip into the hinge and close the pin. Check that it snaps open and closed firmly."
+    },
+    {
+     "t": "Adjust the tension",
+     "d": "Bend the clip slightly to adjust its grip. Too tight is painful; too loose loses the earring."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish carefully around the mechanism and check that it's comfortable and holds the earring at the right angle."
     }
    ],
    "specs": [
@@ -534,6 +544,85 @@
     "Both earrings hang facing forward.",
     "The backs hold firmly and comfortably.",
     "The pair matches."
+   ],
+   "figs": [
+    {
+     "cap": "An omega back: a post through the ear and a hinged omega-shaped clip that presses against the back of the lobe.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        40,
+        30,
+        90
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "p": "M100,40 C130,40 140,70 140,100 C140,140 120,150 100,150 C88,150 84,120 84,95 C84,60 88,40 100,40 Z",
+       "f": "rose",
+       "o": 0.35
+      },
+      {
+       "t": "ear lobe",
+       "x": 112,
+       "y": 30,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        70,
+        90,
+        170,
+        90
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "post",
+       "x": 190,
+       "y": 94,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "c": [
+        74,
+        128,
+        4
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M74,128 C100,175 175,160 170,110 C168,100 160,96 150,98",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "omega clip",
+       "x": 190,
+       "y": 130,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "hinge: don't heat",
+       "x": 74,
+       "y": 176,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

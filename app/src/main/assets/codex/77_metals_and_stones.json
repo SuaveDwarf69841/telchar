@@ -340,28 +340,38 @@
    ],
    "steps": [
     {
-     "t": "Mark the outline",
-     "d": "Lay a template on the slab and draw the outline with an aluminium pencil, which doesn't wash off."
+     "t": "Choose the rough",
+     "d": "Pick a stone of hardness about 5 to 7 with no big cracks: agate, jasper, chrysoprase and quartz are ideal to learn on. Wet it to see the pattern and cracks clearly."
+    },
+    {
+     "t": "Slab and mark",
+     "d": "Saw a slab about 4 to 6 mm thick on a trim saw. Draw the outline on the best part with an aluminium or brass pencil and a template.",
+     "f": 0
     },
     {
      "t": "Trim",
-     "d": "Saw away the waste close to the line on the trim saw."
+     "d": "Trim off the waste close to the line with the saw, making straight cuts at angles to the outline."
     },
     {
      "t": "Grind the outline",
-     "d": "On the coarse wheel, grind to the line with the stone flat, keeping the edge square."
+     "d": "On a coarse wheel (80 to 220 grit) with plenty of water, grind to the line, keeping the sides square. Then grind a small bevel, about 10 to 15 degrees, round the bottom edge to protect it from chipping."
     },
     {
-     "t": "Dop the stone",
-     "d": "Warm the stone and fix it to a dop stick with dop wax so you can turn it easily."
+     "t": "Dop it",
+     "d": "Warm the stone and attach it to a wooden dop stick with dop wax, centred and upright."
     },
     {
      "t": "Shape the dome",
-     "d": "Grind a bevel round the edge, then roll the stone across the wheel to form an even dome, keeping a small vertical edge at the girdle."
+     "d": "Grind the dome on the coarse wheel, rolling the dop as you go. Start at the edge and work up toward the top, keeping it symmetrical from every side.",
+     "f": 0
     },
     {
-     "t": "Sand and polish",
-     "d": "Work through the finer wheels, removing all scratches from each, then polish on the pad."
+     "t": "Sand through the grits",
+     "d": "Move through finer wheels or belts, typically 280, 600, 1200 and 3000, removing all scratches from the previous grit before moving on. Check under a loupe with the stone dry."
+    },
+    {
+     "t": "Polish",
+     "d": "Polish on a leather or felt pad with cerium oxide or diamond paste until it's glassy. Remove it from the dop by chilling it in the freezer."
     }
    ],
    "specs": [
@@ -411,6 +421,70 @@
     "The dome is smooth and symmetrical, with no flat spots.",
     "The girdle edge is even all round and slightly bevelled.",
     "The polish shows a sharp reflection with no scratches."
+   ],
+   "figs": [
+    {
+     "cap": "A cabochon: a smooth dome over a flat back, with a small bevel at the bottom edge. Grind the dome from the edge up, rolling the stone.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,130 C60,50 260,50 260,130 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M60,130 L66,138 L254,138 L260,130",
+       "f": "mith",
+       "o": 0.3,
+       "s": "mith"
+      },
+      {
+       "t": "dome",
+       "x": 160,
+       "y": 90,
+       "c": "ink",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "small bevel",
+       "x": 280,
+       "y": 146,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "l": [
+        254,
+        136,
+        270,
+        140
+       ],
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "r": [
+        150,
+        138,
+        20,
+        36
+       ],
+       "f": "wood"
+      },
+      {
+       "t": "dop",
+       "x": 186,
+       "y": 166,
+       "c": "wood",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

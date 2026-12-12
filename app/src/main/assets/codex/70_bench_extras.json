@@ -711,28 +711,38 @@
    ],
    "steps": [
     {
-     "t": "Cut a slice",
-     "d": "Saw a slice from a ring tube a little wider than the finished ring."
+     "t": "Pick the wax",
+     "d": "Use a carving wax tube for rings: green is hard and holds detail, blue is medium, purple is softer and more flexible. Choose a tube with the right profile: flat-sided, half-round or round."
     },
     {
-     "t": "Ream to size",
-     "d": "Ream the hole with the wax sizer to about half a size under the target, to allow for cleanup and casting shrinkage."
+     "t": "Size the hole",
+     "d": "Slice off a section with a spiral saw blade, then open the hole with a ring-sizing reamer or a heated knife to about two sizes below the finished size. Wax shrinks a little in casting, and the inside will be cleaned up."
     },
     {
-     "t": "Rough the outside",
-     "d": "Mark the shape with a scribe and file away the bulk, checking thickness with calipers as you go."
+     "t": "Mark out",
+     "d": "Draw centre lines round the ring and the design on the top with a fine marker or scribe. Use dividers to scribe even widths.",
+     "f": 0
     },
     {
-     "t": "Carve the detail",
-     "d": "Refine with carving tools and small files. Add wax with a wax pen where you need more."
+     "t": "Rough out",
+     "d": "Remove large areas with a coarse wax file or a spiral saw blade. Keep turning the ring so both sides stay symmetrical."
+    },
+    {
+     "t": "Shape the shank",
+     "d": "Thin the shank toward the bottom, typically to about 1.5 to 2 mm, and shape the profile you want.",
+     "f": 0
+    },
+    {
+     "t": "Carve details",
+     "d": "Use small wax carvers, scalpels and dental tools for details. Hollow the underside of the head to save metal, leaving walls about 1 mm thick."
     },
     {
      "t": "Smooth",
-     "d": "Smooth with fine files, then nylon stocking or a little solvent on a cloth for a clean surface."
+     "d": "Smooth with fine files, then nylon stocking or a cloth with a little solvent. Any mark left in the wax appears in the metal."
     },
     {
      "t": "Weigh it",
-     "d": "Weigh the finished wax: multiply by the metal's density to know how much metal to melt, plus sprues."
+     "d": "Weigh the wax and multiply by the metal's factor (about 10.5 for sterling, about 15 to 16 for 18 ct) to estimate the metal weight before casting."
     }
    ],
    "specs": [
@@ -781,6 +791,88 @@
     "The wax ring is round and the right size on the mandrel.",
     "The surface is smooth with no tool marks.",
     "Walls are an even thickness, checked with wax callipers."
+   ],
+   "figs": [
+    {
+     "cap": "Carving a wax ring: slice from the tube, open the hole two sizes under, mark centre lines, rough out, then thin the shank and hollow the head.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        90,
+        95,
+        60
+       ],
+       "f": "green",
+       "o": 0.7
+      },
+      {
+       "c": [
+        90,
+        95,
+        34
+       ],
+       "f": "void"
+      },
+      {
+       "l": [
+        90,
+        30,
+        90,
+        160
+       ],
+       "s": "ink",
+       "w": 1,
+       "d": true
+      },
+      {
+       "l": [
+        25,
+        95,
+        155,
+        95
+       ],
+       "s": "ink",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "centre lines",
+       "x": 90,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M230,40 C270,40 280,60 280,95 C280,140 260,160 230,160 C200,160 180,140 180,95 C180,60 190,40 230,40 Z",
+       "s": "green",
+       "w": 3
+      },
+      {
+       "p": "M200,50 L260,50 L254,80 L206,80 Z",
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "t": "head",
+       "x": 230,
+       "y": 68,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "shank ~1.5–2 mm",
+       "x": 230,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

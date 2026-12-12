@@ -843,24 +843,37 @@
    ],
    "steps": [
     {
-     "t": "Keep it clean",
-     "d": "Iron filings, silver or gold contamination cause weak, discoloured welds. Use separate files and sanding sticks, and clean the bench."
+     "t": "Know the metal",
+     "d": "Platinum is dense (about 21.4 g/cm³), very white, doesn't tarnish, and melts at about 1768 °C. Bench alloys are usually Pt950 with ruthenium, iridium or cobalt. It is tough and gummy rather than hard.",
+     "f": 0
     },
     {
      "t": "Protect your eyes",
-     "d": "Platinum at welding heat emits intense visible and UV light. Wear shade 4–5 welding glasses, not standard didymium glasses."
+     "d": "Platinum soldering and melting glow white-hot. Wear welding-grade eye protection, typically shade 5, or use special platinum glasses."
     },
     {
-     "t": "No flux, no pickle",
-     "d": "Platinum does not oxidise when heated, so flux and pickle are not needed."
+     "t": "Use the right torch",
+     "d": "Use oxygen with propane, natural gas or hydrogen, and a hot, sharp flame. Air-fuel torches won't reach working heat."
     },
     {
-     "t": "Join by welding or high solder",
-     "d": "Tightly fit the joint. Either fuse it with a small, very hot flame or laser, or use 1500 °C platinum solder for the first join and step down for later ones."
+     "t": "Keep it clean",
+     "d": "Platinum picks up contamination easily. Use a clean ceramic or zirconia block, separate tweezers and tools, and never touch it with steel or lead tools when hot."
+    },
+    {
+     "t": "Solder or weld",
+     "d": "Platinum solders flow at very high temperatures (about 1200 to 1700 °C). No flux is used. Many joints are welded with platinum filler, by torch or laser."
+    },
+    {
+     "t": "No pickle needed",
+     "d": "Platinum doesn't oxidise, so it doesn't need pickling, but solder joints may."
     },
     {
      "t": "Polish with care",
-     "d": "Platinum smears rather than cuts. Use a sequence of fine abrasives and platinum-specific polishing compounds; finishes take longer than gold."
+     "d": "Platinum takes longer to polish. Use separate mops and compounds made for platinum, through several grades."
+    },
+    {
+     "t": "Collect every bit",
+     "d": "Keep filings, sweeps and scrap separate; platinum is valuable and is refined separately from gold."
     }
    ],
    "specs": [
@@ -921,8 +934,8 @@
     "Platinum holds prongs extremely well: metal moves rather than snapping."
    ],
    "safety": [
-    "Shade 4–5 eye protection is mandatory.",
-    "Ventilate when using hydrogen generators."
+    "Wear shade 5 (or platinum-rated) eye protection; the white glow damages eyes.",
+    "Oxygen torches need flashback arrestors and careful handling."
    ],
    "eras": [
     "edwardian",
@@ -940,6 +953,127 @@
    ],
    "checks": [
     "The joint is invisible and the band is round."
+   ],
+   "figs": [
+    {
+     "cap": "Platinum melts far higher than gold or silver, so it needs an oxygen torch and dark eye protection when soldering.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        120,
+        30,
+        84.33888888888889,
+        18
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "sterling",
+       "x": 114,
+       "y": 43,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "893°C",
+       "x": 208.3388888888889,
+       "y": 43,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        60,
+        85.47222222222221,
+        18
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "t": "18 ct yellow",
+       "x": 114,
+       "y": 73,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "905°C",
+       "x": 209.47222222222223,
+       "y": 73,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        90,
+        122.77777777777777,
+        18
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "t": "platinum solder",
+       "x": 114,
+       "y": 103,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "1300°C",
+       "x": 246.77777777777777,
+       "y": 103,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        120,
+        166.9777777777778,
+        18
+       ],
+       "f": "metal",
+       "o": 0.85
+      },
+      {
+       "t": "Pt950",
+       "x": 114,
+       "y": 133,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "1768°C",
+       "x": 290.97777777777776,
+       "y": 133,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "shade 5 glasses for platinum heat",
+       "x": 160,
+       "y": 170,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
