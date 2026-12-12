@@ -2,11 +2,10 @@ package com.telchar.codex.ui
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.AccountTree
 import androidx.compose.material.icons.outlined.AutoStories
-import androidx.compose.material.icons.outlined.Architecture
 import androidx.compose.material.icons.outlined.Hexagon
 import androidx.compose.material.icons.outlined.HistoryEdu
-import androidx.compose.material.icons.outlined.TableChart
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -30,31 +29,27 @@ import androidx.navigation.compose.rememberNavController
 import com.telchar.codex.data.Codex
 import com.telchar.codex.data.CodexRepository
 import com.telchar.codex.data.ProgressStore
-import com.telchar.codex.ui.forge.ForgeScreen
 import com.telchar.codex.ui.screens.AgesScreen
 import com.telchar.codex.ui.screens.CodexScreen
 import com.telchar.codex.ui.screens.DisciplineScreen
 import com.telchar.codex.ui.screens.EraScreen
 import com.telchar.codex.ui.screens.HallScreen
-import com.telchar.codex.ui.screens.CalcScreen
 import com.telchar.codex.ui.screens.PathScreen
 import com.telchar.codex.ui.screens.SearchScreen
-import com.telchar.codex.ui.screens.TableScreen
-import com.telchar.codex.ui.screens.TablesScreen
 import com.telchar.codex.ui.screens.TechniqueScreen
 import com.telchar.codex.ui.theme.Forge
 
 val LocalCodex = staticCompositionLocalOf<Codex> { error("Codex not loaded") }
 val LocalProgress = staticCompositionLocalOf<ProgressStore> { error("Progress not loaded") }
+val LocalJournal = staticCompositionLocalOf<com.telchar.codex.data.JournalStore> { error("Journal not loaded") }
 
 private data class Tab(val route: String, val label: String, val icon: ImageVector)
 
 private val tabs = listOf(
     Tab("hall", "Hall", Icons.Outlined.Hexagon),
+    Tab("tree", "Tree", Icons.Outlined.AccountTree),
     Tab("codex", "Codex", Icons.Outlined.AutoStories),
     Tab("ages", "Ages", Icons.Outlined.HistoryEdu),
-    Tab("forge", "Forge", Icons.Outlined.Architecture),
-    Tab("tables", "Tables", Icons.Outlined.TableChart),
 )
 
 /** Navigation actions shared by every screen. */
@@ -63,10 +58,10 @@ class Nav(private val c: NavHostController) {
     fun discipline(id: String) = c.navigate("discipline/$id")
     fun technique(id: String) = c.navigate("technique/$id")
     fun era(id: String) = c.navigate("era/$id")
-    fun table(id: String) = c.navigate("table/$id")
     fun search() = c.navigate("search")
     fun path(id: String) = c.navigate("path/$id")
-    fun calc(id: String) = c.navigate("calc/$id")
+    fun bench(id: String) = c.navigate("bench/$id")
+    fun level(n: Int) = c.navigate("level/$n")
     fun tab(route: String) = c.navigate(route) {
         popUpTo(c.graph.findStartDestination().id) { saveState = true }
         launchSingleTop = true
@@ -79,12 +74,13 @@ fun TelcharApp() {
     val context = LocalContext.current
     val codex = remember { CodexRepository.load(context.applicationContext) }
     val progress = remember { ProgressStore(context.applicationContext) }
+    val journal = remember { com.telchar.codex.data.JournalStore(context.applicationContext) }
     val controller = rememberNavController()
     val nav = remember(controller) { Nav(controller) }
     val backStack by controller.currentBackStackEntryAsState()
     val current = backStack?.destination?.route
 
-    CompositionLocalProvider(LocalCodex provides codex, LocalProgress provides progress) {
+    CompositionLocalProvider(LocalCodex provides codex, LocalProgress provides progress, LocalJournal provides journal) {
         Scaffold(
             containerColor = Forge.Void,
             bottomBar = {
@@ -109,19 +105,19 @@ fun TelcharApp() {
         ) { padding ->
             NavHost(controller, startDestination = "hall", modifier = Modifier.padding(padding)) {
                 composable("hall") { HallScreen(nav) }
+                composable("tree") { com.telchar.codex.ui.screens.SkillTreeScreen(nav) }
                 composable("codex") { CodexScreen(nav) }
                 composable("ages") { AgesScreen(nav) }
-                composable("forge") { ForgeScreen() }
-                composable("tables") { TablesScreen(nav) }
                 composable("search") { SearchScreen(nav) }
                 composable("discipline/{id}") { DisciplineScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("technique/{id}") { TechniqueScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("era/{id}") { EraScreen(nav, it.arguments?.getString("id").orEmpty()) }
-                composable("table/{id}") { TableScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("path/{id}") { PathScreen(nav, it.arguments?.getString("id").orEmpty()) }
-                composable("calc/{id}") { CalcScreen(nav, it.arguments?.getString("id").orEmpty()) }
+                composable("level/{n}") { com.telchar.codex.ui.screens.LevelScreen(nav, it.arguments?.getString("n")?.toIntOrNull() ?: 1) }
+                composable("bench/{id}") { com.telchar.codex.ui.screens.BenchModeScreen(nav, it.arguments?.getString("id").orEmpty()) }
             }
         }
+        com.telchar.codex.ui.components.UpdatePrompt()
     }
 }
 

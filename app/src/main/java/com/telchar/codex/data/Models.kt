@@ -48,6 +48,12 @@ data class Technique(
     val related: List<String>,
     val figures: List<Figure> = emptyList(),
     val heat: List<HeatMark> = emptyList(),
+    /** Techniques to learn before this one. */
+    val prereqs: List<String> = emptyList(),
+    /** Graded practice exercises, as a teacher would set them. */
+    val practice: List<String> = emptyList(),
+    /** How to judge your own work without a teacher. */
+    val checks: List<String> = emptyList(),
 )
 
 data class Era(
@@ -82,12 +88,17 @@ data class LearningPath(
     val steps: List<String>,
 )
 
+/** A word from the bench, with the techniques that explain it. */
+data class Term(val term: String, val definition: String, val see: List<String>)
+
 data class Codex(
     val disciplines: List<Discipline>,
     val paths: List<LearningPath>,
     val techniques: List<Technique>,
     val eras: List<Era>,
     val tables: List<RefTable>,
+    val glossary: List<Term> = emptyList(),
+    val tree: SkillTree? = null,
 ) {
     private val techById = techniques.associateBy { it.id }
     private val eraById = eras.associateBy { it.id }

@@ -1,7 +1,7 @@
 /*
 VOICE: a precise, quiet instrument panel in a dwarven workshop; expert, never cute.
 IDEA: the app behaves like a smith's engraved steel codex lit by a holographic display.
-PICTURE: the running app itself in a phone frame; hex glyphs, blueprint grid, mastery ring, CAD canvas.
+PICTURE: the running app itself in a phone frame; hex glyphs, blueprint grid, mastery ring.
 COLOUR and TYPE: forge-black ground, mithril teal lead, ember for heat and warnings, gold for history; Chakra Petch titles, Plex Sans body, Plex Mono numbers.
 LAYOUT: brand column left on wide screens, the phone centred; under 900px the app fills the screen.
 */
@@ -124,8 +124,6 @@ ul.pts li::before{content:attr(data-m);position:absolute;left:0;color:var(--c)}
 .field:focus{border-color:var(--mith);outline:none}
 
 /* forge */
-.cad{margin:6px 16px;background:#060a0e;border:1px solid var(--line);position:relative}
-.cad svg{display:block;width:100%;height:auto}
 .ctl{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:6px 16px}
 .ctl label{display:grid;gap:4px;font:12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.5px}
 .ctl label span{display:flex;justify-content:space-between}
@@ -146,3 +144,25 @@ select{font:16px var(--body);color:var(--ink);background:var(--panel);border:1px
 .fig svg{display:block;width:100%;height:auto;background:#060a0e;border:1px solid var(--line);clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px))}
 .fig figcaption{font:12px/1.45 var(--mono);color:var(--muted);margin-top:6px}
 .step .fig{margin-top:10px}
+/* Skill tree */
+.screen>.seg{margin:4px 16px 8px}
+.treemap{position:relative;margin:0 12px;height:430px;border:1px solid var(--linehi);background:radial-gradient(circle at 50% 50%,#0E1A22 0,#06080C 75%);overflow:hidden;box-shadow:inset 0 0 40px rgba(0,0,0,.6),0 0 0 1px rgba(95,227,214,.05)}
+.treemap svg{width:100%;height:100%;touch-action:none;cursor:grab;display:block}
+.treemap svg:active{cursor:grabbing}
+.tn{cursor:pointer}
+.tn .halo{animation:tglow 2.6s ease-in-out infinite}
+@keyframes tglow{0%,100%{stroke-opacity:.15}50%{stroke-opacity:.7}}
+.tn .dot{display:none}
+#treesvg.far .tn .tt{display:none}
+#treesvg.far .tn .dot{display:block}
+.tn:hover polygon{filter:brightness(1.25)}
+.treectl{position:absolute;right:8px;top:8px;display:flex;flex-direction:column;gap:6px}
+.treectl button{width:36px;height:36px;border:1px solid var(--linehi);background:rgba(11,16,22,.85);backdrop-filter:blur(4px);color:var(--mith);font:16px var(--mono);cursor:pointer;clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--accent,var(--mith));background:var(--accent,var(--mith));color:#07090D;font:600 13px var(--mono);text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent,var(--mith))}
+.chip{display:inline-block;margin:6px 6px 0 0;padding:4px 8px;border:1px solid var(--line);color:var(--ink);font:12px var(--mono);text-decoration:none}
+.routestep{position:relative}
+.routestep .no{position:absolute;left:4px;top:50%;transform:translateY(-50%);z-index:2;width:22px;height:22px;border-radius:50%;background:var(--gold);color:#07090D;font:700 11px/22px var(--mono);text-align:center}
+.plate.goal{border-color:color-mix(in srgb,var(--gold) 55%,transparent)}
+.projrow{display:flex;gap:6px;overflow-x:auto;margin-top:8px;padding-bottom:4px;scrollbar-width:none}
+.projrow .chip{flex:none;margin:0;border-color:color-mix(in srgb,var(--gold) 45%,var(--line));color:var(--gold)}

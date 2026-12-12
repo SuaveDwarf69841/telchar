@@ -18,36 +18,38 @@ object CodexRepository {
         cached?.let { return it }
         synchronized(this) {
             cached?.let { return it }
-            val disciplines = mutableListOf<Discipline>()
-            val paths = mutableListOf<LearningPath>()
-            val techniques = mutableListOf<Technique>()
-            val eras = mutableListOf<Era>()
-            val tables = mutableListOf<RefTable>()
             val assets = context.assets
             val files = assets.list("codex").orEmpty().filter { it.endsWith(".json") }.sorted()
-            for (file in files) {
-                val text = assets.open("codex/$file").bufferedReader().use { it.readText() }
-                val root = JSONObject(text)
-                root.optJSONArray("disciplines")?.forEachObject { disciplines += it.toDiscipline() }
-                root.optJSONArray("paths")?.forEachObject {
-                    paths += LearningPath(
-                        it.getString("id"), it.getString("name"), it.optString("glyph", "I"),
-                        java.lang.Long.parseLong(it.optString("accent", "5FE3D6").removePrefix("#"), 16) or 0xFF000000,
-                        it.optString("blurb"), it.optJSONArray("steps").strings(),
-                    )
-                }
-                root.optJSONArray("techniques")?.forEachObject { techniques += it.toTechnique() }
-                root.optJSONArray("eras")?.forEachObject { eras += it.toEra() }
-                root.optJSONArray("tables")?.forEachObject { tables += it.toTable() }
-            }
-            return Codex(
-                disciplines = disciplines,
-                paths = paths,
-                techniques = techniques,
-                eras = eras.sortedBy { it.startYear },
-                tables = tables,
-            ).also { cached = it }
+            return parse(files.map { f -> assets.open("codex/$f").bufferedReader().use { it.readText() } }).also { cached = it }
         }
+    }
+
+    /** Merges the content files, in order, into one Codex. Kept free of Android so tests can read the real content. */
+    fun parse(texts: List<String>): Codex {
+        val disciplines = mutableListOf<Discipline>()
+        val paths = mutableListOf<LearningPath>()
+        val techniques = mutableListOf<Technique>()
+        val eras = mutableListOf<Era>()
+        val tables = mutableListOf<RefTable>()
+        val glossary = mutableListOf<Term>()
+        var tree: SkillTree? = null
+        for (text in texts) {
+            val root = JSONObject(text)
+            root.optJSONArray("disciplines")?.forEachObject { disciplines += it.toDiscipline() }
+            root.optJSONArray("paths")?.forEachObject {
+                paths += LearningPath(
+                    it.getString("id"), it.getString("name"), it.optString("glyph", "I"),
+                    java.lang.Long.parseLong(it.optString("accent", "5FE3D6").removePrefix("#"), 16) or 0xFF000000,
+                    it.optString("blurb"), it.optJSONArray("steps").strings(),
+                )
+            }
+            root.optJSONArray("techniques")?.forEachObject { techniques += it.toTechnique() }
+            root.optJSONArray("eras")?.forEachObject { eras += it.toEra() }
+            root.optJSONArray("tables")?.forEachObject { tables += it.toTable() }
+            root.optJSONObject("tree")?.let { tree = it.toTree() }
+            root.optJSONArray("glossary")?.forEachObject { glossary += Term(it.getString("term"), it.getString("def"), it.optJSONArray("see").strings()) }
+        }
+        return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables, glossary = glossary.sortedBy { it.term.lowercase() }, tree = tree)
     }
 
     private inline fun JSONArray.forEachObject(block: (JSONObject) -> Unit) {
@@ -56,6 +58,20 @@ object CodexRepository {
 
     private fun JSONArray?.strings(): List<String> =
         if (this == null) emptyList() else List(length()) { getString(it) }
+
+    private fun JSONObject.toTree(): SkillTree {
+        val ranks = mutableListOf<Rank>()
+        optJSONArray("ranks")?.forEachObject { ranks += Rank(it.getString("name"), it.getString("rule"), it.optString("blurb")) }
+        val modules = mutableListOf<TreeModule>()
+        optJSONArray("modules")?.forEachObject { modules += TreeModule(it.getString("discipline"), it.getDouble("x").toFloat(), it.getDouble("y").toFloat(), it.optDouble("a0", 0.0).toFloat(), it.optDouble("span", 0.0).toFloat(), it.optDouble("reach", 0.0).toFloat()) }
+        val nodes = mutableListOf<TreeNode>()
+        optJSONArray("nodes")?.forEachObject {
+            nodes += TreeNode(it.getString("id"), it.getInt("q"), it.getInt("r"), it.optJSONArray("req").strings(), it.optString("up").ifEmpty { null })
+        }
+        val projects = mutableListOf<Project>()
+        optJSONArray("projects")?.forEachObject { projects += Project(it.getString("name"), it.optJSONArray("goal").strings()) }
+        return SkillTree(optJSONArray("core").strings(), optJSONArray("capstones").strings(), ranks, modules, nodes, projects)
+    }
 
     private fun JSONObject.toDiscipline() = Discipline(
         id = getString("id"),
@@ -94,6 +110,9 @@ object CodexRepository {
             related = optJSONArray("related").strings(),
             figures = parseFigures(optJSONArray("figs")),
             heat = parseHeat(optJSONArray("heat")),
+            prereqs = optJSONArray("prereqs").strings(),
+            practice = optJSONArray("practice").strings(),
+            checks = optJSONArray("checks").strings(),
         )
     }
 

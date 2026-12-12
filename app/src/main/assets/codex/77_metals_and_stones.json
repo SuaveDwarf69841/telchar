@@ -1,0 +1,504 @@
+{
+ "techniques": [
+  {
+   "id": "mokume-gane",
+   "discipline": "surface",
+   "title": "Mokume-gane",
+   "level": 5,
+   "time": "1–2 days",
+   "summary": "Bonding a stack of different-coloured metals into one billet by heat and pressure, then carving and forging it to bring out a wood-grain pattern. Developed by Japanese sword-fitting makers in the 17th century, its name means 'wood-grain metal'.",
+   "tools": [
+    "Steel clamping plates with bolts, or a torque plate",
+    "Kiln or forge",
+    "Rolling mill",
+    "Forging hammers and anvil",
+    "Ball burs, files or a drill for patterning"
+   ],
+   "materials": [
+    "Alternating sheets such as copper, silver and shakudo, or golds of different colours",
+    "Abrasive pads for cleaning",
+    "Charcoal or a reducing atmosphere"
+   ],
+   "steps": [
+    {
+     "t": "Clean the sheets",
+     "d": "Cut sheets the same size and scour every face completely clean and flat. Any grease or oxide stops the layers bonding."
+    },
+    {
+     "t": "Stack and clamp",
+     "d": "Stack the sheets in alternating colours and clamp them tightly between steel plates."
+    },
+    {
+     "t": "Bond in the kiln",
+     "d": "Heat the clamped stack in a reducing atmosphere just below the melting point of the lowest-melting metal, until the layers fuse by diffusion."
+    },
+    {
+     "t": "Forge the billet",
+     "d": "Forge the hot billet gently at first to confirm the bond, then roll or forge it thinner, annealing often."
+    },
+    {
+     "t": "Pattern it",
+     "d": "Cut, drill or carve into the billet to expose the layers below, then forge or roll it flat again so the cuts spread into the grain pattern."
+    },
+    {
+     "t": "Finish and colour",
+     "d": "Sand smooth and patinate; copper-based layers darken while silver and gold stay light."
+    }
+   ],
+   "specs": [
+    [
+     "Bonding",
+     "Below the lowest melting point, reducing atmosphere"
+    ],
+    [
+     "Layers",
+     "Often 10–30"
+    ],
+    [
+     "Classic metals",
+     "Copper, silver, shibuichi, shakudo"
+    ]
+   ],
+   "pitfalls": [
+    "A single dirty face leaves a delamination that opens up when the billet is rolled.",
+    "Overheating melts the lower-melting layers and the pattern smears.",
+    "Rolling cold layers too far without annealing splits the billet."
+   ],
+   "tips": [
+    "Start with copper and silver: they are cheap and show the pattern clearly.",
+    "Twisting a square billet before flattening gives a ladder or star pattern."
+   ],
+   "safety": [
+    "Wear heat-proof gloves and a face shield when forging hot billets.",
+    "Clamping plates under heat can bend violently; let them cool before loosening the bolts."
+   ],
+   "eras": [
+    "japan-edo",
+    "modern"
+   ],
+   "related": [
+    "coloured-gold",
+    "forging-silver",
+    "patina"
+   ],
+   "prereqs": [
+    "forging-silver",
+    "annealing"
+   ],
+   "practice": [
+    "Make a small copper and silver billet and forge it out."
+   ],
+   "checks": [
+    "The layers are fully bonded with no splitting.",
+    "The pattern is even."
+   ]
+  },
+  {
+   "id": "box-construction",
+   "discipline": "silver",
+   "title": "Hollow forms and box construction",
+   "level": 3,
+   "time": "2–4 hours",
+   "summary": "Building lightweight hollow pieces from sheet: a strip bent into a wall, soldered to a back and front. Hollow construction gives big, bold lockets, pendants and rings without the weight or cost of solid metal.",
+   "tools": [
+    "Jeweller's saw",
+    "Files and a flat sanding plate",
+    "Square or bending pliers",
+    "Soldering kit",
+    "Drill"
+   ],
+   "materials": [
+    "Sheet for the back and front, 0.6–0.8 mm",
+    "Strip for the wall, 0.5–0.8 mm",
+    "Hard, medium and easy solder"
+   ],
+   "steps": [
+    {
+     "t": "Make the wall",
+     "d": "Bend the strip to the outline, file the ends to meet perfectly and solder the joint with hard solder."
+    },
+    {
+     "t": "Level the wall",
+     "d": "Rub both edges of the wall flat on sandpaper on a flat plate so it sits without gaps."
+    },
+    {
+     "t": "Solder the back",
+     "d": "Place the wall on an oversize back sheet and solder all round with medium solder, heating from underneath."
+    },
+    {
+     "t": "Drill an air hole",
+     "d": "Drill a small hole somewhere hidden. A sealed hollow form traps air that expands and bursts the joints when heated."
+    },
+    {
+     "t": "Solder the front",
+     "d": "Level the open edge again and solder the front on with easy solder."
+    },
+    {
+     "t": "Trim and finish",
+     "d": "Saw off the overhanging sheet, file the edges flush with the wall and finish."
+    }
+   ],
+   "specs": [
+    [
+     "Wall",
+     "0.5–0.8 mm strip"
+    ],
+    [
+     "Solder order",
+     "Hard, medium, easy"
+    ],
+    [
+     "Air hole",
+     "Always, about 0.8–1 mm"
+    ]
+   ],
+   "pitfalls": [
+    "No air hole: expanding air blows the work apart or leaves pin holes.",
+    "A wall that isn't flat leaves gaps that solder won't fill.",
+    "Pickle trapped inside keeps weeping out: rinse well and boil in water with baking soda."
+   ],
+   "tips": [
+    "Use the air hole as part of the design, or hide it behind a bail.",
+    "Cut the back and front oversize; trimming after soldering is easier than matching exactly first."
+   ],
+   "safety": [
+    "Never heat a sealed hollow form."
+   ],
+   "eras": [
+    "georgian",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "silver-soldering",
+    "piercing-saw",
+    "filing-finishing"
+   ],
+   "prereqs": [
+    "silver-soldering",
+    "measuring-marking",
+    "filing-finishing"
+   ],
+   "practice": [
+    "Build a 20 mm square copper box with a soldered base.",
+    "Build a box with a fitted lid that slides on snugly."
+   ],
+   "checks": [
+    "Corners are square: check with a try square.",
+    "Seams are invisible and fully soldered all along.",
+    "The lid fits without rocking or gaps."
+   ]
+  },
+  {
+   "id": "cabochon-cutting",
+   "discipline": "setting",
+   "title": "Cutting a cabochon",
+   "level": 3,
+   "time": "1–3 hours",
+   "summary": "Shaping rough stone into a smooth domed cabochon on grinding and polishing wheels. Cutting your own stones lets you match them to your settings and use stones you can't buy ready-cut.",
+   "tools": [
+    "Cabbing machine with diamond wheels (80 to 3000 grit or finer)",
+    "Trim saw",
+    "Dop sticks and dop wax",
+    "Template and aluminium pencil",
+    "Polishing pad with oxide or diamond paste"
+   ],
+   "materials": [
+    "Rough slab, 4–8 mm thick",
+    "Water for cooling"
+   ],
+   "steps": [
+    {
+     "t": "Mark the outline",
+     "d": "Lay a template on the slab and draw the outline with an aluminium pencil, which doesn't wash off."
+    },
+    {
+     "t": "Trim",
+     "d": "Saw away the waste close to the line on the trim saw."
+    },
+    {
+     "t": "Grind the outline",
+     "d": "On the coarse wheel, grind to the line with the stone flat, keeping the edge square."
+    },
+    {
+     "t": "Dop the stone",
+     "d": "Warm the stone and fix it to a dop stick with dop wax so you can turn it easily."
+    },
+    {
+     "t": "Shape the dome",
+     "d": "Grind a bevel round the edge, then roll the stone across the wheel to form an even dome, keeping a small vertical edge at the girdle."
+    },
+    {
+     "t": "Sand and polish",
+     "d": "Work through the finer wheels, removing all scratches from each, then polish on the pad."
+    }
+   ],
+   "specs": [
+    [
+     "Slab",
+     "4–8 mm"
+    ],
+    [
+     "Girdle edge",
+     "About 1 mm vertical, for the bezel to grip"
+    ],
+    [
+     "Grits",
+     "80 → 220 → 600 → 1200 → 3000 → polish"
+    ]
+   ],
+   "pitfalls": [
+    "Grinding dry overheats the stone and cracks it.",
+    "Skipping a grit leaves scratches that show after polishing.",
+    "No vertical girdle edge means the bezel has nothing to hold."
+   ],
+   "tips": [
+    "Use calibrated templates (such as 18 × 13 mm ovals) so ready-made bezel cups fit.",
+    "Look through the slab against the light to place the best pattern in the dome."
+   ],
+   "safety": [
+    "Always grind wet; stone dust, especially silica, is harmful to breathe.",
+    "Keep fingers clear of the trim saw blade and wear eye protection."
+   ],
+   "eras": [
+    "roman",
+    "arts-crafts",
+    "modern"
+   ],
+   "related": [
+    "bezel-setting",
+    "filing-finishing"
+   ],
+   "prereqs": [
+    "bench-setup"
+   ],
+   "practice": [
+    "Cut three cabochons from cheap agate: round, oval and freeform.",
+    "Cut a pair of matching cabochons for earrings."
+   ],
+   "checks": [
+    "The dome is smooth and symmetrical, with no flat spots.",
+    "The girdle edge is even all round and slightly bevelled.",
+    "The polish shows a sharp reflection with no scratches."
+   ]
+  },
+  {
+   "id": "wire-wrapping",
+   "discipline": "filigree",
+   "title": "Wire wrapping a stone",
+   "level": 2,
+   "time": "1–2 hours",
+   "summary": "Holding a stone in a cage of bound wires with no solder at all. Square and half-round wire are bundled, bound and bent to frame the stone, then folded over to grip it.",
+   "tools": [
+    "Flat, chain-nose and round-nose pliers",
+    "Flush cutters",
+    "Ruler and marker",
+    "Nylon-jaw pliers for straightening"
+   ],
+   "materials": [
+    "Square wire, 0.8–1 mm (21 gauge)",
+    "Half-round wire, 0.8 mm, for binding",
+    "A cabochon or stone with a clear girdle"
+   ],
+   "steps": [
+    {
+     "t": "Measure",
+     "d": "Measure round the stone and add about 10 cm for the bail and finishing. Cut three or four square wires to that length."
+    },
+    {
+     "t": "Bundle and bind",
+     "d": "Lay the square wires side by side and bind them in three places with a few tight turns of half-round wire."
+    },
+    {
+     "t": "Form the frame",
+     "d": "Bend the bundle round the stone's outline, with the binding at the bottom and sides, and cross the ends at the top."
+    },
+    {
+     "t": "Make the bail",
+     "d": "Bend the top wires up into a loop for the bail and bind them together."
+    },
+    {
+     "t": "Grip the stone",
+     "d": "Separate the outer wires of the bundle and fold the front and back ones over the stone's edge to hold it."
+    },
+    {
+     "t": "Finish the ends",
+     "d": "Coil or tuck the remaining ends neatly so nothing sharp sticks out."
+    }
+   ],
+   "specs": [
+    [
+     "Frame wire",
+     "Square, 0.8–1 mm"
+    ],
+    [
+     "Binding",
+     "Half-round, 0.8 mm"
+    ],
+    [
+     "Extra length",
+     "About 10 cm for bail and ends"
+    ]
+   ],
+   "pitfalls": [
+    "Loose binding lets the wires slide apart and the stone falls out.",
+    "Twisted bundle wires look messy; keep them flat and parallel.",
+    "Plier marks on soft wire: use nylon or wrapped jaws."
+   ],
+   "tips": [
+    "Work-harden the wire a little by pulling it through nylon pliers before you start.",
+    "Practise with copper before using silver or gold-filled wire."
+   ],
+   "safety": [
+    "Hold cut wire ends as you snip; they fly off."
+   ],
+   "eras": [
+    "celtic",
+    "arts-crafts",
+    "modern"
+   ],
+   "related": [
+    "twisted-wire",
+    "cold-connections",
+    "bezel-setting"
+   ],
+   "prereqs": [
+    "jump-rings"
+   ],
+   "practice": [
+    "Wrap a simple loop and a wrapped loop on a bead pin.",
+    "Wrap a cabochon with a basic cage.",
+    "Make a wrapped ring."
+   ],
+   "checks": [
+    "Wraps are tight and even with no gaps.",
+    "The stone is held firmly and doesn't move.",
+    "No wire ends stick out."
+   ]
+  },
+  {
+   "id": "inlay",
+   "discipline": "surface",
+   "title": "Metal and stone inlay",
+   "level": 4,
+   "time": "Half a day",
+   "summary": "Setting shapes of one material flush into recesses cut in another, from silver wire hammered into steel to crushed stone set in resin in a ring channel. The surface ends up smooth, with the design level with the base.",
+   "tools": [
+    "Gravers or burs to cut the recess",
+    "Undercutting graver",
+    "Chasing hammer and punches",
+    "Files and sanding sticks",
+    "Mixing cups and tools for resin inlay"
+   ],
+   "materials": [
+    "Base metal with enough thickness for a recess",
+    "Fine silver or fine gold wire, or crushed stone and clear epoxy"
+   ],
+   "steps": [
+    {
+     "t": "Cut the recess",
+     "d": "Cut the design into the base to an even depth with gravers or burs."
+    },
+    {
+     "t": "Undercut the walls",
+     "d": "For metal inlay, lean the graver to undercut both sides of each channel slightly so it is wider at the bottom than the top."
+    },
+    {
+     "t": "Hammer in the wire",
+     "d": "Lay soft fine silver or gold wire along the channel and hammer it down so it spreads into the undercuts and locks."
+    },
+    {
+     "t": "Or pack stone and resin",
+     "d": "For stone inlay, pack crushed stone into the recess and flood it with clear epoxy, then let it cure fully."
+    },
+    {
+     "t": "Level",
+     "d": "File and sand the surface flush, so inlay and base are one level surface."
+    },
+    {
+     "t": "Finish",
+     "d": "Polish, or patinate the base so the inlay stands out."
+    }
+   ],
+   "specs": [
+    [
+     "Inlay wire",
+     "Fine silver or fine gold (soft)"
+    ],
+    [
+     "Channel",
+     "Undercut, wider at the bottom"
+    ],
+    [
+     "Resin",
+     "Clear epoxy, fully cured before sanding"
+    ]
+   ],
+   "pitfalls": [
+    "A channel without undercuts lets hammered wire pop out later.",
+    "Sanding resin before it fully cures smears and pulls stone out.",
+    "Uneven recess depth gives patchy inlay after levelling."
+   ],
+   "tips": [
+    "Fine metals inlay best because they are soft and spread easily.",
+    "A dark patina on steel or copper makes silver inlay stand out."
+   ],
+   "safety": [
+    "Wear a dust mask and gloves when sanding stone and epoxy.",
+    "Mix epoxy with ventilation and keep it off skin."
+   ],
+   "eras": [
+    "ancient-egypt",
+    "korea-joseon",
+    "modern"
+   ],
+   "related": [
+    "hand-engraving",
+    "chasing",
+    "patina"
+   ],
+   "prereqs": [
+    "piercing-saw",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Inlay a silver shape into copper.",
+    "Make a stone inlay in a ring channel."
+   ],
+   "checks": [
+    "The inlay is flush with no gaps.",
+    "The surface is smooth."
+   ]
+  }
+ ],
+ "paths": [
+  {
+   "id": "forms",
+   "name": "Hollow and forged forms",
+   "glyph": "H",
+   "accent": "#B8C4CF",
+   "blurb": "Turning flat sheet into volume: domes, folds, boxes, forged and raised forms.",
+   "steps": [
+    "doming-dapping",
+    "fold-forming",
+    "box-construction",
+    "forging-silver",
+    "raising"
+   ]
+  },
+  {
+   "id": "stone-work",
+   "name": "From rough stone to setting",
+   "glyph": "S",
+   "accent": "#7FD1C7",
+   "blurb": "Cut your own cabochon, then hold it every way a setter can: wrapped, bezel, bead and tension.",
+   "steps": [
+    "cabochon-cutting",
+    "wire-wrapping",
+    "bezel-setting",
+    "bead-setting",
+    "tension-setting"
+   ]
+  }
+ ]
+}

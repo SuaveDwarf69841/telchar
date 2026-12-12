@@ -1,0 +1,471 @@
+{
+ "techniques": [
+  {
+   "id": "filigree-frames",
+   "discipline": "filigree",
+   "title": "Filigree frames and dividers",
+   "level": 3,
+   "time": "1–2 hours",
+   "summary": "Building the heavier outer frame and inner dividing walls that hold filigree infill. The frame carries the strength of the piece, so it is made first, soldered solid, and then packed tightly with the fine scrolls.",
+   "tools": [
+    "Round, flat and half-round pliers",
+    "Tweezers",
+    "Jeweller's saw",
+    "Soldering kit",
+    "Flat steel block"
+   ],
+   "materials": [
+    "Frame wire, flattened or square, about 0.6–0.8 mm thick",
+    "Fine and twisted wire for infill",
+    "Hard and powder solder"
+   ],
+   "steps": [
+    {
+     "t": "Draw the design",
+     "d": "Draw the outline and the cells it will be divided into, full size."
+    },
+    {
+     "t": "Bend the frame",
+     "d": "Bend the frame wire to the outline and solder the joint with hard solder."
+    },
+    {
+     "t": "Add the dividers",
+     "d": "Bend inner walls to split the frame into cells and solder them in, so each cell is small enough to fill."
+    },
+    {
+     "t": "Flatten",
+     "d": "Check the frame sits flat on the block and true it if needed."
+    },
+    {
+     "t": "Fill the cells",
+     "d": "Pack each cell tightly with coils and scrolls so every piece touches its neighbours and the walls."
+    },
+    {
+     "t": "Solder the infill",
+     "d": "Solder the filled frame with powder solder in one even firing."
+    }
+   ],
+   "specs": [
+    [
+     "Frame",
+     "Heavier than the infill, 0.6–0.8 mm"
+    ],
+    [
+     "Frame joints",
+     "Hard solder"
+    ],
+    [
+     "Infill",
+     "Tight, every piece touching"
+    ]
+   ],
+   "pitfalls": [
+    "A thin frame bends and the infill falls out.",
+    "Loose infill can't be soldered: gaps stay gaps.",
+    "Cells too large make the filigree sag."
+   ],
+   "tips": [
+    "Make the frame slightly concave by doming it after soldering for a lively surface.",
+    "Keep scraps of each scroll shape as a pattern library."
+   ],
+   "safety": [
+    "Wear eye protection when bending springy wire."
+   ],
+   "eras": [
+    "byzantine",
+    "mughal",
+    "georgian"
+   ],
+   "related": [
+    "filigree-basics",
+    "filigree-soldering",
+    "twisted-wire"
+   ],
+   "prereqs": [
+    "filigree-scrolls",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make three frames: a circle, a drop and a square.",
+    "Fill a frame with tightly fitted scrolls."
+   ],
+   "checks": [
+    "Frames are symmetrical and joints invisible.",
+    "Scrolls fill the frame with even spacing."
+   ]
+  },
+  {
+   "id": "filigree-scrolls",
+   "discipline": "filigree",
+   "title": "Coils, scrolls and S-shapes",
+   "level": 2,
+   "time": "Practice skill",
+   "summary": "Forming the small motifs that make up filigree infill: tight coils, open scrolls, S and C shapes and teardrops, all from flattened twisted wire. Even, repeatable motifs are what make filigree look like lace.",
+   "tools": [
+    "Fine round-nose pliers",
+    "Tweezers",
+    "Flat pliers",
+    "Rolling mill or planishing hammer"
+   ],
+   "materials": [
+    "Fine silver wire, about 0.3–0.4 mm, twisted in pairs and lightly flattened"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the wire",
+     "d": "Twist two fine wires (about 0.3 mm) tightly together, anneal them, then flatten them lightly in the rolling mill or with a planishing hammer. The flattened twist looks like a row of beads."
+    },
+    {
+     "t": "Start a coil",
+     "d": "Grip one end in fine tweezers and wind the wire round itself into a tight spiral, turning the tweezers rather than pulling the wire."
+    },
+    {
+     "t": "Make scrolls",
+     "d": "Coil both ends towards each other for a C-scroll, or in opposite directions for an S-scroll. Keep the coils tight and the curves smooth."
+    },
+    {
+     "t": "Make teardrops and loops",
+     "d": "Wrap the wire round a fine mandrel and pinch one end to a point for a teardrop, or leave it round for a loop."
+    },
+    {
+     "t": "Make sets",
+     "d": "Make each shape many times, laying them side by side to check that they match in size and shape before you fill a frame."
+    },
+    {
+     "t": "Fit them tightly",
+     "d": "Fit scrolls into the frame so they press against each other and the frame. Tension holds them in place for soldering; loose ones fall out."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "Fine silver, 0.3–0.4 mm, twisted and flattened"
+    ],
+    [
+     "Motifs",
+     "Coils, C, S, teardrops"
+    ],
+    [
+     "Key",
+     "Even, repeatable size"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven motifs leave gaps and look untidy.",
+    "Work-hardened wire springs open: anneal often.",
+    "Over-flattened wire loses the twisted texture."
+   ],
+   "tips": [
+    "Make a small gauge from card with notches for each motif size.",
+    "Fine silver is softer and fuses more readily than sterling."
+   ],
+   "safety": [
+    "Keep fine wire ends away from eyes."
+   ],
+   "eras": [
+    "etruscan",
+    "byzantine",
+    "georgian"
+   ],
+   "related": [
+    "filigree-basics",
+    "filigree-frames",
+    "twisted-wire"
+   ],
+   "prereqs": [
+    "twisted-wire",
+    "wire-drawing"
+   ],
+   "practice": [
+    "Bend 20 scrolls of the same size and shape.",
+    "Make a set of S-scrolls and C-scrolls and fit them into a frame."
+   ],
+   "checks": [
+    "The scrolls are evenly curved and the same size when laid side by side.",
+    "The wire's twist is intact, with no kinks or flat spots."
+   ]
+  },
+  {
+   "id": "ingot-making",
+   "discipline": "gold",
+   "title": "Pouring an ingot and milling stock",
+   "level": 3,
+   "time": "1–2 hours",
+   "summary": "Melting scrap or casting grain into an ingot and rolling it into your own sheet and wire. It's how a workshop recycles its gold and silver and makes alloys and sizes it can't buy.",
+   "tools": [
+    "Ingot mould (open or adjustable)",
+    "Crucible and stirring rod",
+    "Torch or melting furnace",
+    "Rolling mill",
+    "Draw plate"
+   ],
+   "materials": [
+    "Clean scrap or casting grain",
+    "Borax or melting flux",
+    "Oil or soot for the mould"
+   ],
+   "steps": [
+    {
+     "t": "Sort the metal",
+     "d": "Use only clean scrap of one metal and alloy: offcuts, sprues and cleaned wire. Remove solder joints, steel and dirt. Dirty or mixed scrap gives porous, brittle ingots."
+    },
+    {
+     "t": "Prepare the mould",
+     "d": "Coat the ingot mould with oil or candle soot, and warm it with the torch so the metal doesn't chill and crack when it hits the mould."
+    },
+    {
+     "t": "Melt",
+     "d": "Melt the metal in a crucible kept for that metal, with a pinch of borax flux. Heat until it forms one bright, spinning pool, and stir with a carbon rod to bring it together."
+    },
+    {
+     "t": "Pour",
+     "d": "Keep the flame on the metal as you tip the crucible and pour in one smooth, steady stream into the mould. Stopping halfway leaves a cold seam in the ingot."
+    },
+    {
+     "t": "Cool and clean",
+     "d": "Let the ingot set, then quench it and pickle it clean. Check the surface: holes or cracks mean dirty metal or a cold mould."
+    },
+    {
+     "t": "Forge the ingot",
+     "d": "Anneal and hammer the ingot on a steel block before rolling. Forging closes small internal holes and makes rolling less likely to split it."
+    },
+    {
+     "t": "Roll and anneal",
+     "d": "Roll in small steps, annealing whenever the metal stiffens, until you reach the sheet or wire size you need. Cracks at the edges mean you need to anneal more often."
+    }
+   ],
+   "specs": [
+    [
+     "Mould",
+     "Warmed and coated"
+    ],
+    [
+     "Flux",
+     "Borax"
+    ],
+    [
+     "Reductions",
+     "Small, annealing often"
+    ]
+   ],
+   "pitfalls": [
+    "Dirty scrap (solder, steel, filings with emery) makes brittle, cracking ingots.",
+    "A cold mould gives cold shuts and cracks.",
+    "Rolling an unforged ingot can split along hidden porosity."
+   ],
+   "tips": [
+    "Keep each alloy's scrap separate and labelled.",
+    "Add a little fresh grain to recycled scrap to keep the alloy healthy."
+   ],
+   "safety": [
+    "Molten metal and a damp mould cause violent spatter: always warm and dry the mould.",
+    "Wear a face shield, leather apron and gloves when pouring."
+   ],
+   "eras": [
+    "bronze-age",
+    "modern"
+   ],
+   "related": [
+    "karat-alloying",
+    "wire-drawing",
+    "annealing"
+   ],
+   "prereqs": [
+    "annealing",
+    "lemel-and-refining"
+   ],
+   "practice": [
+    "Melt clean silver scrap into a wire ingot and roll it down to wire.",
+    "Melt and pour a sheet ingot and roll it."
+   ],
+   "checks": [
+    "The ingot is solid, with no holes on the surface.",
+    "It rolls out without cracking."
+   ]
+  },
+  {
+   "id": "high-karat-gold",
+   "discipline": "gold",
+   "title": "Working 22k and 24k gold",
+   "level": 3,
+   "time": "Varies",
+   "summary": "High-karat gold is soft, rich in colour and forgiving to form, but it scratches easily and needs gentle finishing. Fine gold can be fused without solder, and 22k is the traditional gold of India, the Middle East and ancient jewellery.",
+   "tools": [
+    "Brass or wooden mallets",
+    "Burnishers",
+    "Soft brushes and fine abrasives",
+    "Torch"
+   ],
+   "materials": [
+    "22k or fine (24k) gold",
+    "22k solder",
+    "Flux"
+   ],
+   "steps": [
+    {
+     "t": "Keep it clean",
+     "d": "Use clean files, sandpaper and tools kept only for gold, and collect every filing. High-karat gold is soft and valuable."
+    },
+    {
+     "t": "Form gently",
+     "d": "Use brass, wooden or rawhide mallets and polished stakes and punches. High-karat gold takes every mark, so a scratched tool scratches the work."
+    },
+    {
+     "t": "Join by fusing or matching solder",
+     "d": "Fine gold (24k) can be fused to itself without solder. For 22k, use 22k solder so the join doesn't change colour. Heat gently; high-karat gold melts lower than you might expect."
+    },
+    {
+     "t": "Avoid over-polishing",
+     "d": "Soft gold polishes quickly and wears away. Burnish instead of heavy buffing where you can."
+    },
+    {
+     "t": "Harden where needed",
+     "d": "Work-harden thin parts like bezels, ear wires and pins by hammering, twisting, burnishing or tumbling so they keep their shape."
+    },
+    {
+     "t": "Finish",
+     "d": "Give a soft burnished or satin finish, which suits the rich colour and wears well."
+    }
+   ],
+   "specs": [
+    [
+     "22k",
+     "916 fine"
+    ],
+    [
+     "24k",
+     "999 fine"
+    ],
+    [
+     "Joining",
+     "Fusing (24k) or 22k solder"
+    ]
+   ],
+   "pitfalls": [
+    "Steel tools leave dents and scratches at the lightest touch.",
+    "Heavy buffing removes precious metal quickly.",
+    "Thin, soft parts like claws bend in wear: keep them heavier."
+   ],
+   "tips": [
+    "Hold high-karat work on leather or a wooden bench pin to avoid marks.",
+    "Collect polishing dust; at these karats it's worth refining."
+   ],
+   "safety": [
+    "Use extraction when polishing to catch dust."
+   ],
+   "eras": [
+    "ancient-egypt",
+    "etruscan",
+    "mughal"
+   ],
+   "related": [
+    "karat-alloying",
+    "granulation",
+    "fusing-silver"
+   ],
+   "prereqs": [
+    "gold-soldering",
+    "fusing-silver"
+   ],
+   "practice": [
+    "Fuse a 22k ring closed without solder.",
+    "Make a 22k bezel and set a cabochon."
+   ],
+   "checks": [
+    "The colour is rich and even.",
+    "The joint is invisible.",
+    "Soft high-karat parts have been work-hardened where they need to hold shape."
+   ]
+  },
+  {
+   "id": "sgraffito-enamel",
+   "discipline": "enamel",
+   "title": "Sgraffito enamel",
+   "level": 2,
+   "time": "1–2 hours",
+   "summary": "Scratching a design through an unfired layer of enamel to reveal the colour or metal underneath, then firing. It is quick and painterly, good for line drawings, lettering and pattern on copper or silver.",
+   "tools": [
+    "Sifter",
+    "Scribe, toothpick or sharpened wooden tool",
+    "Kiln or torch-firing set-up",
+    "Soft brush"
+   ],
+   "materials": [
+    "Base coat of fired enamel (light colour)",
+    "Contrasting enamel for the top layer",
+    "Holding agent"
+   ],
+   "steps": [
+    {
+     "t": "Fire a base",
+     "d": "Clean the metal, counter-enamel the back and fire a light-coloured base coat on the front. The lines you scratch will show this colour."
+    },
+    {
+     "t": "Sift the top layer",
+     "d": "Mist with holding agent and sift an even layer of a strongly contrasting colour over the base, just thick enough to hide it."
+    },
+    {
+     "t": "Let it dry completely",
+     "d": "Leave it until the powder is completely dry and firm. Damp powder smears; dry powder holds a crisp line."
+    },
+    {
+     "t": "Scratch the design",
+     "d": "Draw through the dry powder with a scribe, toothpick or sharpened wooden point, steadying your hand on a block beside the piece. Each line reveals the base colour. Work from one side to the other so your hand doesn't smudge finished lines."
+    },
+    {
+     "t": "Clear the lines",
+     "d": "Gently brush stray grains out of the lines with a soft, dry brush, or blow them away lightly."
+    },
+    {
+     "t": "Fire",
+     "d": "Fire until the surface is smooth and glossy. The lines soften slightly as the enamel flows; thicker lines survive better."
+    }
+   ],
+   "specs": [
+    [
+     "Base",
+     "Light, fired"
+    ],
+    [
+     "Top",
+     "Contrasting, dry before drawing"
+    ],
+    [
+     "Tool",
+     "Scribe or wooden point"
+    ]
+   ],
+   "pitfalls": [
+    "Drawing into damp powder smudges the lines.",
+    "Too thick a top layer gives ragged lines.",
+    "Stray grains in the lines fire as dots."
+   ],
+   "tips": [
+    "Draw in reverse with dark base and light top for a 'chalkboard' look.",
+    "Stencils and sgraffito together make crisp shapes with detail."
+   ],
+   "safety": [
+    "Sift over paper and collect the excess; don't breathe enamel dust."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "enamel-basics",
+    "torch-fired-enamel",
+    "painted-enamel"
+   ],
+   "prereqs": [
+    "enamel-basics"
+   ],
+   "practice": [
+    "Draw a pattern through dried enamel and fire it.",
+    "Make a two-layer sgraffito with a different colour below."
+   ],
+   "checks": [
+    "Lines are clean and sharp, with no ragged edges.",
+    "The fired surface is glossy and smooth."
+   ]
+  }
+ ]
+}

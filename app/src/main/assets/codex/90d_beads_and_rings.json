@@ -1,0 +1,473 @@
+{
+ "techniques": [
+  {
+   "id": "filigree-ring",
+   "discipline": "filigree",
+   "title": "Filigree rings",
+   "level": 4,
+   "time": "1 day",
+   "summary": "A ring band built from a frame of heavier wire filled with fine filigree scrolls. The frame carries the strength; the filigree gives the lace. It is a good first wearable filigree piece because the frame holds the work in shape.",
+   "tools": [
+    "Ring mandrel",
+    "Round and flat pliers",
+    "Tweezers",
+    "Soldering kit with a fine flame",
+    "Rawhide mallet"
+   ],
+   "materials": [
+    "Square or round frame wire, about 1–1.2 mm",
+    "Twisted and flattened filigree wire",
+    "Powdered or fine paillon solder",
+    "Flux"
+   ],
+   "steps": [
+    {
+     "t": "Make the frame flat",
+     "d": "Make the frame as a flat ladder: two long rails joined at intervals, at the ring's length."
+    },
+    {
+     "t": "Fill the cells",
+     "d": "Bend scrolls and coils to fit each cell tightly, so they hold by tension."
+    },
+    {
+     "t": "Solder flat",
+     "d": "Flux, dust with fine solder and solder the whole strip flat on a soldering block."
+    },
+    {
+     "t": "Form the band",
+     "d": "Anneal and bend the strip round a mandrel with a mallet, working gently."
+    },
+    {
+     "t": "Close the band",
+     "d": "Solder the band closed with the joint on a frame bar, using easy solder."
+    },
+    {
+     "t": "Finish",
+     "d": "Round on the mandrel, pickle and brighten with a brass brush."
+    }
+   ],
+   "specs": [
+    [
+     "Frame",
+     "~1–1.2 mm wire"
+    ],
+    [
+     "Filling",
+     "Twisted, flattened fine wire"
+    ],
+    [
+     "Close",
+     "Easy solder on a frame bar"
+    ]
+   ],
+   "pitfalls": [
+    "Loose filling drops out when heated.",
+    "Bending without annealing cracks solder joints.",
+    "Too much solder fills the lace and looks heavy."
+   ],
+   "tips": [
+    "Keep the filling slightly below the frame's top so the edges take the wear.",
+    "A plain inner liner makes it more comfortable to wear."
+   ],
+   "safety": [
+    "Ventilate when soldering."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "filigree-frames",
+    "filigree-soldering",
+    "ring-shank"
+   ],
+   "prereqs": [
+    "filigree-frames",
+    "ring-shank"
+   ],
+   "practice": [
+    "Make a filigree ring in copper, then in silver."
+   ],
+   "checks": [
+    "The ring is round and the filling is secure.",
+    "It is the right size."
+   ]
+  },
+  {
+   "id": "sifted-enamel",
+   "discipline": "enamel",
+   "title": "Sifted enamel and stencils",
+   "level": 1,
+   "time": "1–2 hours",
+   "summary": "Shaking dry enamel powder through a fine sieve onto copper, using paper stencils to mask shapes. It is the quickest way to get colour and pattern without cells, and a good place to start learning how enamel fires.",
+   "tools": [
+    "Small enamel sifters (80 mesh is common)",
+    "Kiln or torch-firing stand",
+    "Firing trivet and mesh",
+    "Paper and scissors for stencils",
+    "Tweezers"
+   ],
+   "materials": [
+    "Copper blanks",
+    "Opaque and transparent enamel powders",
+    "Holding agent such as a gum or commercial spray",
+    "Counter enamel"
+   ],
+   "steps": [
+    {
+     "t": "Clean the copper",
+     "d": "Anneal, pickle and scrub the copper with a glass brush or pumice under running water until water sheets off without beading."
+    },
+    {
+     "t": "Counter-enamel the back",
+     "d": "Mist the back with holding agent, sift an even coat of counter enamel, and fire it face up on a trivet. Without it, the piece can warp and the enamel can crack."
+    },
+    {
+     "t": "Sift the base coat",
+     "d": "Turn the piece over. Mist with holding agent, then hold the sifter about 10 cm above and tap it gently while moving across the piece, so the powder falls evenly. Aim for a coat about as thick as a postcard, just hiding the metal."
+    },
+    {
+     "t": "Fire the base",
+     "d": "Let the holding agent dry, then fire until glossy. Watch it go from sugary to orange peel to smooth."
+    },
+    {
+     "t": "Add the stencil",
+     "d": "Lay a paper stencil on the fired base. Mist, sift the second colour over the open areas, then lift the stencil straight up by a tab, slowly, so you don't scatter powder into the shape."
+    },
+    {
+     "t": "Fire again",
+     "d": "Dry and fire until the new colour is smooth and glossy."
+    },
+    {
+     "t": "Layer",
+     "d": "Repeat with more stencils and colours, firing between each. Plan from light colours to dark; transparent colours over opaque ones give depth."
+    }
+   ],
+   "specs": [
+    [
+     "Sifter",
+     "Fine mesh, often 80"
+    ],
+    [
+     "Coat",
+     "Thin and even"
+    ],
+    [
+     "Back",
+     "Counter-enamel first"
+    ]
+   ],
+   "pitfalls": [
+    "Thick coats crack and pop off.",
+    "Dirty copper makes the enamel crawl.",
+    "Lifting a stencil carelessly scatters powder into the shape."
+   ],
+   "tips": [
+    "Sift over clean paper and pour the excess back into the jar.",
+    "Leaves and lace make good natural stencils."
+   ],
+   "safety": [
+    "Wear a dust mask when sifting; enamel dust is glass.",
+    "Use tongs and gloves at the kiln."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "enamel-basics",
+    "torch-fired-enamel",
+    "sgraffito-enamel"
+   ],
+   "prereqs": [
+    "enamel-basics",
+    "pickling"
+   ],
+   "practice": [
+    "Sift and fire a single colour on five copper discs, from thin to thick, and see which works best.",
+    "Make a two-colour stencil design with a lifted stencil and a sharp edge."
+   ],
+   "checks": [
+    "The enamel is glossy and smooth with no bare spots or pits.",
+    "The edge of a stencilled shape is clean.",
+    "The piece is flat, with no cracks, thanks to the counter enamel."
+   ]
+  },
+  {
+   "id": "hollow-gold-beads",
+   "discipline": "gold",
+   "title": "Hollow gold beads",
+   "level": 3,
+   "time": "1–2 hours",
+   "summary": "Making light, full-looking beads from two domed halves soldered together. Goldsmiths have made beads this way since the ancient world, because it gives a large bead from very little gold.",
+   "tools": [
+    "Disc cutter",
+    "Dapping block and punches",
+    "Files and flat sandpaper on glass",
+    "Soldering kit",
+    "Fine drill"
+   ],
+   "materials": [
+    "Thin gold sheet, about 0.4–0.5 mm",
+    "Gold solder to match",
+    "Flux"
+   ],
+   "steps": [
+    {
+     "t": "Cut the discs",
+     "d": "Cut two discs for each bead with a disc cutter, or saw and file them round. The bead's diameter is a little less than the disc's."
+    },
+    {
+     "t": "Anneal and dome",
+     "d": "Anneal the discs and dome them into half spheres, stepping down through the dapping block with light blows until they are hemispheres."
+    },
+    {
+     "t": "True the edges",
+     "d": "Rub each edge flat on fine sandpaper laid on glass, in a figure-of-eight, until each half sits flat with no light showing under it. The two halves must meet all round."
+    },
+    {
+     "t": "Drill the holes",
+     "d": "Drill the stringing holes in the top of each half before soldering. They also act as vents: air trapped in a closed bead expands when heated and can blow the joint apart."
+    },
+    {
+     "t": "Solder",
+     "d": "Flux the edges, put small pallions of matching solder on the seam, and set the halves together on the block. Heat the whole bead evenly until the solder runs round the seam."
+    },
+    {
+     "t": "Clean inside",
+     "d": "Pickle, then soak the bead in water with baking soda and rinse well, because pickle trapped inside can leak out later."
+    },
+    {
+     "t": "Finish",
+     "d": "Clean up the seam with fine sandpaper, being careful not to flatten the curve, and polish."
+    }
+   ],
+   "specs": [
+    [
+     "Sheet",
+     "~0.4–0.5 mm"
+    ],
+    [
+     "Halves",
+     "Edges sanded flat"
+    ],
+    [
+     "Vent",
+     "Drill before soldering"
+    ]
+   ],
+   "pitfalls": [
+    "No vent hole: the bead can split open in the flame.",
+    "Pickle trapped inside if the bead isn't rinsed well.",
+    "Thin sheet dents easily in wear."
+   ],
+   "tips": [
+    "Add granules or wire at the seam to hide it and add decoration.",
+    "Rinse beads in water with baking soda after pickling to neutralise trapped pickle."
+   ],
+   "safety": [
+    "Ventilate when soldering."
+   ],
+   "eras": [
+    "etruscan",
+    "greek-hellenistic",
+    "modern"
+   ],
+   "related": [
+    "doming-dapping",
+    "granulation",
+    "high-karat-gold"
+   ],
+   "prereqs": [
+    "doming-dapping",
+    "gold-soldering"
+   ],
+   "practice": [
+    "Make a pair of matching hollow beads in copper, then in gold."
+   ],
+   "checks": [
+    "Beads are round with an invisible seam.",
+    "The vent hole is clean and the bead is undented."
+   ]
+  },
+  {
+   "id": "lemel-and-refining",
+   "discipline": "gold",
+   "title": "Saving scrap and filings",
+   "level": 1,
+   "time": "Ongoing",
+   "summary": "Keeping every offcut, filing and polishing sweep so the precious metal can go back to a refiner. With gold, the filings swept up from a bench over a year can be worth a great deal, and each metal must be kept separate.",
+   "tools": [
+    "Bench sweep tray or leather skin under the bench pin",
+    "Labelled jars",
+    "Strong magnet",
+    "Small brush"
+   ],
+   "materials": [
+    "Separate containers for each metal and karat"
+   ],
+   "steps": [
+    {
+     "t": "Catch it",
+     "d": "Use a bench tray or skin under the pin to catch filings and offcuts."
+    },
+    {
+     "t": "Keep metals apart",
+     "d": "Empty the tray into a jar for that metal and karat before switching to another metal."
+    },
+    {
+     "t": "Clean scrap",
+     "d": "Keep clean solid offcuts separately; they can often be melted and reused directly."
+    },
+    {
+     "t": "Remove steel",
+     "d": "Pass a magnet through filings to pull out broken saw blades and steel bits."
+    },
+    {
+     "t": "Collect polishing dust",
+     "d": "Keep used polishing mops and dust from the polishing motor; they contain metal too."
+    },
+    {
+     "t": "Send to a refiner",
+     "d": "Send filings and sweeps to a refiner when there is enough to be worth it."
+    }
+   ],
+   "specs": [
+    [
+     "Separate",
+     "By metal and karat"
+    ],
+    [
+     "Steel",
+     "Remove with a magnet"
+    ],
+    [
+     "Clean scrap",
+     "Can often be reused"
+    ]
+   ],
+   "pitfalls": [
+    "Mixing silver into gold filings lowers the value and complicates refining.",
+    "Solder scraps mixed into clean scrap make poor castings.",
+    "Sweeping the floor into the bin throws metal away."
+   ],
+   "tips": [
+    "Some jewellers keep their bench sweepings and floor mats for years before refining.",
+    "Don't reuse very dirty filings in castings; send them to the refiner instead."
+   ],
+   "safety": [
+    "Polishing dust is fine; wear a dust mask when emptying the motor's dust collector."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "ingot-making",
+    "karat-alloying",
+    "casting-defects"
+   ],
+   "prereqs": [
+    "bench-setup"
+   ],
+   "practice": [
+    "Set up labelled jars for each metal you use and empty your bench tray into them at the end of each day for a week.",
+    "Run a magnet through a jar of filings and see how much steel comes out."
+   ],
+   "checks": [
+    "No metal is mixed between jars.",
+    "Your floor and lap stay clear of filings at the end of a session."
+   ]
+  },
+  {
+   "id": "toggle-clasp",
+   "discipline": "silver",
+   "title": "Toggle clasps",
+   "level": 2,
+   "time": "1–2 hours",
+   "summary": "A ring and a bar that slips through it and turns sideways to lock. Toggles are easy to use with one hand and a nice place to make the clasp part of the design.",
+   "tools": [
+    "Ring mandrel or dowel",
+    "Pliers",
+    "Files",
+    "Soldering kit"
+   ],
+   "materials": [
+    "Round wire, about 1.5–2 mm for the ring",
+    "Wire or tube for the bar",
+    "Jump rings",
+    "Hard and medium solder"
+   ],
+   "steps": [
+    {
+     "t": "Make the ring",
+     "d": "Form a ring of 1.5–2 mm round wire round a mandrel, saw the ends flush, and solder it closed with hard solder. File the joint smooth."
+    },
+    {
+     "t": "Make the bar",
+     "d": "Cut a bar comfortably longer than the ring's inside diameter, at least a third longer, so it can't slip through when turned sideways. Round the ends."
+    },
+    {
+     "t": "Add jump rings",
+     "d": "Solder a jump ring to the outside of the ring, and one to the middle of the bar, using medium solder so the first joints don't open."
+    },
+    {
+     "t": "Allow length",
+     "d": "Add two or three extra jump rings or a short chain to the bar's end, so the bar can fold and pass through the ring easily."
+    },
+    {
+     "t": "Harden and finish",
+     "d": "Pickle, then tumble or burnish to harden the parts, and polish."
+    },
+    {
+     "t": "Test it",
+     "d": "Fit the clasp to the piece, put it on, and move about. The bar should stay put when worn but pass through easily when you mean it to."
+    }
+   ],
+   "specs": [
+    [
+     "Ring wire",
+     "~1.5–2 mm"
+    ],
+    [
+     "Bar",
+     "Longer than the ring's inner diameter"
+    ],
+    [
+     "Bar link",
+     "Short extra length to pass through"
+    ]
+   ],
+   "pitfalls": [
+    "A bar that is too short slips out when worn.",
+    "Without slack at the bar end, the bar can't be threaded through.",
+    "Sharp bar ends catch on clothes."
+   ],
+   "tips": [
+    "Texture or shape the ring as part of the design.",
+    "Test it on the finished piece before closing the last jump ring."
+   ],
+   "safety": [
+    "Ventilate when soldering."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "clasps-findings",
+    "cable-chain",
+    "tube-making"
+   ],
+   "prereqs": [
+    "jump-rings",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make a toggle clasp for a bracelet and test it.",
+    "Make a decorative toggle with a textured ring."
+   ],
+   "checks": [
+    "The bar doesn't slip out of the ring when the bracelet is worn.",
+    "The bar passes through easily when you mean it to.",
+    "No sharp edges."
+   ]
+  }
+ ]
+}

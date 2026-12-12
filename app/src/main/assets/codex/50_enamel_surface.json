@@ -23,29 +23,37 @@
    ],
    "steps": [
     {
-     "t": "Clean the metal",
-     "d": "Anneal to burn off oil, pickle, then scrub with a glass brush or pumice under running water until water sheets without beading (water-break free)."
+     "t": "Choose metal and enamel",
+     "d": "Start with copper or fine silver, which enamel well. Sterling needs special preparation (depletion) and gold must be a suitable alloy. Use lead-free enamels, and test each colour on a small tile before using it on a piece."
     },
     {
-     "t": "Counter-enamel",
-     "d": "Sift a coat on the back first and fire it. This balances the stress of the front coats so the piece does not warp or crack.",
+     "t": "Wash the enamel",
+     "d": "For wet packing, wash enamel powder in water: stir, let it settle for a few seconds and pour off the cloudy water. Repeat until the water runs clear. Fine dust left in makes transparent colours cloudy."
+    },
+    {
+     "t": "Clean the metal",
+     "d": "Anneal the metal to burn off oil, pickle it, then scrub it with a glass brush or pumice under running water until water spreads in a sheet without beading. This is called water-break free, and enamel won't stick properly otherwise."
+    },
+    {
+     "t": "Counter-enamel the back",
+     "d": "Sift a coat on the back first and fire it. Enamel and metal shrink by different amounts as they cool; a coat on the back balances the front so the piece doesn't warp or crack.",
      "f": 0
     },
     {
-     "t": "Sift or wet-pack thin coats",
-     "d": "Apply thin even coats on the front. Several thin firings beat one thick one."
+     "t": "Apply thin coats",
+     "d": "Sift or wet-pack thin, even coats on the front. Several thin firings give a better result than one thick one, which can crack or pull away from the edges."
     },
     {
      "t": "Dry completely",
-     "d": "Dry on top of the kiln until no steam rises. Wet enamel boils and pits."
+     "d": "Dry the piece on top of the kiln until no steam rises. Wet enamel boils in the kiln and leaves pits."
     },
     {
      "t": "Fire",
-     "d": "Fire at 760–850 °C for 1–3 minutes, through the stages: sugary, orange-peel, then smooth gloss. Remove at full gloss."
+     "d": "Fire at about 760–850 °C, usually for 1–3 minutes. Watch through the door: the enamel goes from a dry sugary look to orange peel and then to a smooth gloss. Remove it as soon as it's glossy all over."
     },
     {
      "t": "Clean between firings",
-     "d": "Pickle or brush away firescale on copper edges. Stone flat with an alundum stone under water for a level surface, then refire to gloss."
+     "d": "Pickle or brush away firescale from copper edges. To level the surface, grind it under running water with an alundum stone or diamond pad, then refire to bring back the gloss."
     }
    ],
    "specs": [
@@ -199,6 +207,20 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "pickling",
+    "bench-setup"
+   ],
+   "practice": [
+    "Wash and fire test tiles of each of your colours on copper.",
+    "Fire one colour on copper and on fine silver, and compare.",
+    "Fire a transparent over an opaque and see how the colours change."
+   ],
+   "checks": [
+    "Fired enamel is smooth and glossy, like glass.",
+    "No dark spots or bare patches show.",
+    "The piece is flat, with no cracks thanks to the counter enamel."
    ]
   },
   {
@@ -223,25 +245,37 @@
    ],
    "steps": [
     {
-     "t": "Base coat",
-     "d": "Counter-enamel the back and fire a clear flux or colour base on the front."
+     "t": "Draw the design",
+     "d": "Draw the design full size with simple, connected lines. Every line will be a wire wall, and every enclosed shape a cell of colour."
+    },
+    {
+     "t": "Fire a base coat",
+     "d": "Counter-enamel the back and fire a clear flux or colour base on the front, so the wires have something to sink into."
     },
     {
      "t": "Bend the cloisons",
-     "d": "Bend flat wire with tweezers to follow the drawing. Make shapes that stand on their own (curves, loops) so they will not fall over."
+     "d": "Bend fine silver or gold cloisonné wire (usually about 1 mm tall and very thin) with fine tweezers to follow your drawing. Make shapes that stand up by themselves, like curves, loops and zigzags; a single straight wire will fall over."
     },
     {
      "t": "Set the wires",
-     "d": "Stand the wires on the base with a little binder and fire until they sink slightly into the base coat.",
+     "d": "Stand the wires on the base with a little enamel binder or gum and fire until they sink slightly into the base coat. Check from the side that every wire is upright and touching the base all along.",
      "f": 0
     },
     {
      "t": "Wet-pack each cell",
-     "d": "Fill cells with wet enamel, a little above the wires to allow for shrinkage. Fire. Repeat 3–5 times."
+     "d": "Fill each cell with washed, wet enamel using a quill or fine brush, slightly above the wire tops to allow for shrinkage. Draw out excess water with tissue at the edge. Dry and fire."
+    },
+    {
+     "t": "Repeat until full",
+     "d": "Enamel shrinks as it fires, so repeat packing and firing 3–5 times until every cell is slightly above the wires."
     },
     {
      "t": "Stone level",
-     "d": "Grind the whole surface flat under water so wires and enamel are flush. Refire for gloss or leave matte."
+     "d": "Grind the whole surface flat under running water with alundum stones, then finer diamond pads, until the wires and enamel are flush. Scrub clean."
+    },
+    {
+     "t": "Final firing",
+     "d": "Fire once more to bring back the gloss, or leave the surface matt and polish the wires by hand."
     }
    ],
    "specs": [
@@ -426,6 +460,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "enamel-basics",
+    "filigree-basics"
+   ],
+   "practice": [
+    "Bend fine silver cloison wire into a simple flower and fire it into a base coat.",
+    "Fill the cells with three colours and stone them flat."
+   ],
+   "checks": [
+    "Wires stand upright and are fully held in the enamel.",
+    "Each cell is filled flush with the wire tops.",
+    "No enamel colour runs into the next cell."
    ]
   },
   {
@@ -448,25 +495,37 @@
    ],
    "steps": [
     {
+     "t": "Plan the depth",
+     "d": "Recesses for enamel need to be about 0.3–0.5 mm deep in metal at least 1 mm thick, so the metal is still strong under the enamel."
+    },
+    {
      "t": "Make the recesses",
-     "d": "Etch 0.3–0.5 mm deep, engrave, or cast the recesses. Keep walls clean and floors level.",
+     "d": "Etch, engrave or cast the recesses. Keep the walls clean and vertical and the floors level. Rough or sloping walls show through as dark lines in the finished enamel.",
      "f": 0
     },
     {
-     "t": "Texture the floors (basse-taille)",
-     "d": "For basse-taille, engrave or chase the floors with patterns that will glow under transparent enamel."
+     "t": "Texture the floors (optional)",
+     "d": "For basse-taille, engrave or chase patterns into the floors. Under transparent enamel, deeper areas look darker and the pattern glows."
     },
     {
-     "t": "Clean and counter",
-     "d": "Clean water-break free and counter-enamel the back."
+     "t": "Clean the metal",
+     "d": "Clean the piece until water-break free and counter-enamel the back."
     },
     {
-     "t": "Fill and fire",
-     "d": "Wet-pack each recess slightly overfull, fire, repeat until level."
+     "t": "Fill the recesses",
+     "d": "Wet-pack each recess with washed enamel, slightly overfull. Draw off excess water at the edge with tissue."
     },
     {
-     "t": "Stone and finish",
-     "d": "Stone flush, refire for gloss, then polish the metal carefully."
+     "t": "Fire and repeat",
+     "d": "Dry fully and fire. Enamel shrinks, so refill and refire until every recess is slightly overfull."
+    },
+    {
+     "t": "Stone flush",
+     "d": "Grind the surface under running water with alundum stones and diamond pads until the enamel is level with the metal."
+    },
+    {
+     "t": "Finish",
+     "d": "Refire for gloss. Polish the exposed metal by hand or very carefully on a soft mop, keeping it away from the enamel edges."
     }
    ],
    "specs": [
@@ -553,6 +612,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "enamel-basics",
+    "etching"
+   ],
+   "practice": [
+    "Etch or engrave recesses in a copper square and fill them with three colours.",
+    "Make a silver champlevé pendant with transparent enamel."
+   ],
+   "checks": [
+    "Enamel fills each recess flush with the metal after stoning.",
+    "There are no bubbles, pits or low spots.",
+    "Metal surfaces between the cells are clean and bright."
    ]
   },
   {
@@ -575,24 +647,32 @@
    "steps": [
     {
      "t": "Make the frame",
-     "d": "Pierce a sheet or build a filigree frame with cells no wider than about 5–6 mm."
+     "d": "Pierce a sheet of fine silver or gold, or build a filigree frame, with cells no wider than about 5–6 mm. Larger cells sag or crack, because the enamel has nothing behind it."
+    },
+    {
+     "t": "Clean it",
+     "d": "Anneal, pickle and scrub the frame until water sheets off it without beading."
     },
     {
      "t": "Choose a method",
-     "d": "Either wet-pack directly into the open cells (surface tension method) or place the frame on mica or a copper foil backing that is removed after firing."
+     "d": "Either pack wet enamel straight into the open cells and let surface tension hold it, or lay the frame on mica or copper foil that you remove after firing. Beginners usually find the backing method easier."
     },
     {
      "t": "Pack thin, fire often",
-     "d": "Pack each cell thinly; fire briefly; repeat, filling gradually to avoid sagging and holes.",
+     "d": "Pack each cell with a thin layer of washed transparent enamel, working it against the walls first. Fire briefly, just to gloss. Repeat many times, building the enamel up gradually, so it doesn't sag or leave holes.",
      "f": 0
     },
     {
+     "t": "Fill the holes",
+     "d": "Small holes often open up during early firings. Fill them in the next packing and keep going until every cell is full and level."
+    },
+    {
      "t": "Remove the backing",
-     "d": "Peel off mica, or etch away copper backing in ferric chloride."
+     "d": "Peel off mica, or etch away a copper backing in ferric chloride, then rinse well."
     },
     {
      "t": "Finish both sides",
-     "d": "Stone both faces carefully and refire to gloss."
+     "d": "Stone both faces level under running water, then refire to bring back the gloss. Hold it up to the light: it should glow like a small stained-glass window."
     }
    ],
    "specs": [
@@ -797,6 +877,16 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "cloisonne",
+    "filigree-soldering"
+   ],
+   "practice": [
+    "Pierce a small frame and fill the openings with transparent enamel."
+   ],
+   "checks": [
+    "Each cell is fully filled and the enamel is clear like stained glass."
    ]
   },
   {
@@ -818,25 +908,33 @@
    ],
    "steps": [
     {
-     "t": "Transfer the design",
-     "d": "Scribe or draw the design on the sheet and outline it lightly with a liner from the front."
+     "t": "Prepare the metal",
+     "d": "Use annealed copper or silver about 0.6–1 mm thick, with a margin of at least 10 mm round the design so the edges grip the pitch."
     },
     {
-     "t": "Set in pitch",
-     "d": "Warm the pitch, press the sheet in back-side up, and let it cool until firm."
+     "t": "Transfer the design",
+     "d": "Scribe or draw the design on the front, then outline it lightly with a liner so the line shows on the back."
+    },
+    {
+     "t": "Set it in pitch",
+     "d": "Warm the surface of the pitch until tacky, press the sheet in back side up, and push pitch up over the edges so it can't lift. Let the pitch cool until firm."
     },
     {
      "t": "Push out the forms",
-     "d": "Use doming and modelling tools from the back to raise the forms gradually, working the whole area evenly.",
+     "d": "From the back, use rounded doming and modelling tools with light hammer blows to push the forms out gradually. Work over the whole area evenly rather than driving one spot deep.",
      "f": 0
     },
     {
      "t": "Anneal often",
-     "d": "Remove from pitch (warm it), burn off residue, anneal, pickle and reset whenever the metal stiffens."
+     "d": "When the metal stiffens or starts to ring, warm the pitch, lift the sheet out, burn off the pitch residue, anneal, pickle and reset it."
     },
     {
-     "t": "Flip and chase",
-     "d": "Turn the piece front-up in pitch (fill the hollows first) and chase the background down and details crisp."
+     "t": "Fill the hollows and flip",
+     "d": "Turn the piece front up. Fill the raised hollows on the back with warm pitch first so they're supported, then set it back in the bowl."
+    },
+    {
+     "t": "Chase from the front",
+     "d": "Chase the background down around the forms, define the edges with liners, and add texture and detail. Repeat back and front in turns until the relief is as deep as you want."
     }
    ],
    "specs": [
@@ -963,6 +1061,18 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "making-punches"
+   ],
+   "practice": [
+    "Raise a simple dome from the back of a copper square set in pitch.",
+    "Make a leaf in repoussé and chase the details from the front."
+   ],
+   "checks": [
+    "The relief is smooth and even, without cracks or thin spots.",
+    "The outline is crisp."
    ]
   },
   {
@@ -983,21 +1093,33 @@
    ],
    "steps": [
     {
+     "t": "Set the metal in pitch",
+     "d": "Warm the pitch bowl's surface with a soft flame until it's tacky. Anneal the metal, oil the back lightly, and press it into the pitch so it is fully supported with no air underneath. Let the pitch cool until firm."
+    },
+    {
+     "t": "Transfer the design",
+     "d": "Draw or scribe the design onto the metal. Thin lines can be scratched in lightly with a scribe so they survive handling."
+    },
+    {
      "t": "Hold the tool correctly",
-     "d": "Hold the tool between thumb and fingers, tilted slightly back so it walks toward you along the line as you strike."
+     "d": "Hold the tool between thumb and first two fingers, with your little finger resting on the metal for steadiness. Tilt it slightly back so the tool walks towards you along the line as you strike."
     },
     {
      "t": "Strike lightly and rhythmically",
-     "d": "Use rapid, even, light blows. Let the tool glide; do not lift it between blows."
+     "d": "Use rapid, even, light blows with the chasing hammer, watching the tool's tip, not the hammer. Let the tool glide along the line without lifting it between blows. Even rhythm gives a smooth line; stopping and starting leaves steps."
     },
     {
      "t": "Line, then model",
-     "d": "Outline with liners, then refine forms with planishers and modelling tools.",
+     "d": "Outline the design with liners first. Then shape the forms with planishers and modelling tools, pushing the metal down around raised areas.",
      "f": 0
     },
     {
      "t": "Texture the ground",
-     "d": "Matting tools give a textured background that makes polished forms stand out."
+     "d": "Use matting tools to texture the background. The texture contrasts with smooth surfaces and makes forms stand out."
+    },
+    {
+     "t": "Anneal when needed",
+     "d": "When the metal stiffens, warm the pitch and lift the metal out, clean the pitch off with a gentle flame or solvent, anneal, and reset it. Work from the back (repoussé) and front (chasing) in turns for deeper forms."
     }
    ],
    "specs": [
@@ -1141,6 +1263,20 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "repousse",
+    "annealing"
+   ],
+   "practice": [
+    "Chase straight and curved lines on copper set in pitch.",
+    "Chase a leaf with a midrib and veins.",
+    "Make a matting texture behind a raised shape."
+   ],
+   "checks": [
+    "Lines are smooth and continuous, with no stepping or bounce marks.",
+    "The depth is even along each line.",
+    "The background texture is even."
    ]
   },
   {
@@ -1162,25 +1298,33 @@
    ],
    "steps": [
     {
-     "t": "Sharpen the face and heel",
-     "d": "Grind the face at ≈ 45° and put a tiny heel of ≈ 1° on the underside. A sharp graver catches on your thumbnail."
+     "t": "Sharpen the graver",
+     "d": "Sharpen the face at about 45° and put a small polished heel of about 15° on the underside of the tip. A sharp graver catches on your thumbnail rather than sliding. See Shaping and sharpening gravers."
     },
     {
-     "t": "Hold and enter",
-     "d": "Rest the handle in your palm and guide with your thumb. Enter at ≈ 45° to bite, then lower to ≈ 10–15° to travel.",
+     "t": "Hold the work firmly",
+     "d": "Hold the work in an engraver's ball vice or on a block, at a comfortable height and in good light, with magnification."
+    },
+    {
+     "t": "Hold the graver",
+     "d": "Rest the handle in your palm, with your thumb along the side of the graver near the tip to guide it and brace against the work. The thumb is a brake: it stops the graver slipping if it breaks free."
+    },
+    {
+     "t": "Enter the cut",
+     "d": "Hold the graver at about 45° to the surface so the point bites into the metal, then lower your hand to about 10–15° to travel along the line.",
      "f": 0
     },
     {
-     "t": "Push, rotate the work",
-     "d": "Push the graver straight and turn the work, not the graver, for curves."
+     "t": "Push and turn the work",
+     "d": "Push the graver steadily forward in a straight line. For curves, turn the work into the graver with your other hand, rather than steering the graver."
     },
     {
      "t": "Lift out cleanly",
-     "d": "Lower the hand angle and flick the chip out at the end of the cut."
+     "d": "At the end of the line, lower your hand further and flick the point up, so the chip breaks off cleanly."
     },
     {
-     "t": "Practise straight lines and circles",
-     "d": "Fill copper plates with lines, curves and shading before engraving a piece."
+     "t": "Practise before real pieces",
+     "d": "Fill copper plates with straight lines, curves, circles and shading before engraving a finished piece. Re-polish the graver whenever the cut stops being bright."
     }
    ],
    "specs": [
@@ -1190,7 +1334,7 @@
     ],
     [
      "Heel",
-     "≈ 1° × 0.5 mm"
+     "≈ 15°, very short"
     ],
     [
      "Travel angle",
@@ -1273,7 +1417,7 @@
        "z": 9
       },
       {
-       "t": "face 45°, heel 1°",
+       "t": "face 45°, heel ≈15°",
        "x": 14,
        "y": 20,
        "c": "muted",
@@ -1282,6 +1426,20 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "graver-sharpening",
+    "bench-setup"
+   ],
+   "practice": [
+    "Cut straight lines on a copper plate until they are even and clean.",
+    "Cut curves, then a simple scroll.",
+    "Engrave your initials."
+   ],
+   "checks": [
+    "Cuts are clean and bright with no ragged edges.",
+    "Line depth is even along the cut.",
+    "Curves are smooth, with no stepping."
    ]
   },
   {
@@ -1305,25 +1463,33 @@
    ],
    "steps": [
     {
+     "t": "Choose the etchant",
+     "d": "Use ferric chloride for copper and brass, or ferric nitrate for silver. These are much safer at the bench than strong acids, but still corrosive and toxic to waterways. Never use the same solution for different metals."
+    },
+    {
      "t": "Clean the metal",
-     "d": "Scrub with pumice and soap until water-break free."
+     "d": "Scrub the metal with pumice and soap until water spreads in a sheet without beading. Resist won't stick to grease."
     },
     {
-     "t": "Apply resist",
-     "d": "Transfer toner, paint, stamp or apply vinyl resist. Cover the back and edges with tape."
+     "t": "Apply the resist",
+     "d": "Transfer a laser-printed design with a hot iron, draw with a paint pen, stamp with resist ink or apply cut vinyl. Everything covered stays raised; bare metal etches. Cover the back and edges with packing tape."
     },
     {
-     "t": "Float face down",
-     "d": "Float the piece face down in the mordant, supported by tape or foam, so debris falls away.",
+     "t": "Float the piece face down",
+     "d": "Fix tape or foam on the back so the piece floats face down in a plastic tub of etchant. Debris then falls away instead of settling on the work, giving cleaner lines.",
      "f": 0
     },
     {
-     "t": "Check depth",
-     "d": "Check every 15 minutes with a needle. 0.2–0.4 mm is typical."
+     "t": "Check the depth",
+     "d": "Check every 15–20 minutes by lifting it out with plastic tongs, rinsing and feeling the edge with a needle. 0.2–0.4 mm is typical for patterns, more for enamel recesses. Warm etchant works faster."
     },
     {
      "t": "Neutralise and clean",
-     "d": "Rinse, neutralise in baking soda solution, and remove resist with acetone or steel wool."
+     "d": "Rinse the piece, neutralise it in baking soda solution, and remove the resist with acetone or fine steel wool."
+    },
+    {
+     "t": "Dispose of etchant safely",
+     "d": "Keep spent etchant in a labelled container and take it to a hazardous waste collection point. Never pour it down the drain."
     }
    ],
    "specs": [
@@ -1465,6 +1631,18 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "filing-finishing"
+   ],
+   "practice": [
+    "Etch a simple line design on a copper square.",
+    "Etch the same design at three depths by timing the etch, and compare."
+   ],
+   "checks": [
+    "The etched lines are clean and sharp at the edges.",
+    "The depth is even across the piece.",
+    "No unwanted pitting shows where the resist should have protected the metal."
    ]
   },
   {
@@ -1485,21 +1663,33 @@
    ],
    "steps": [
     {
+     "t": "Choose the metal",
+     "d": "Reticulation works best with a special reticulation silver (about 80% silver, 20% copper). Sterling can reticulate but is less predictable. Use sheet about 0.6–1 mm thick."
+    },
+    {
      "t": "Build a fine-silver skin",
-     "d": "Heat and pickle the sheet 5–7 times. Each cycle removes copper from the surface, leaving a fine-silver skin.",
+     "d": "Heat the sheet to dull red and pickle it, 5–7 times. Each cycle removes copper from the surface, leaving a skin of fine silver that melts at a higher temperature than the core.",
      "f": 0
     },
     {
-     "t": "Heat to the edge",
-     "d": "Heat the whole sheet evenly until it glows, then focus on one area until the surface flashes and starts to move."
+     "t": "Set up",
+     "d": "Lay the sheet flat on a charcoal block or soldering block, with plenty of room, and dim the light."
+    },
+    {
+     "t": "Heat the whole sheet",
+     "d": "Heat the whole sheet evenly with a large bushy flame until it glows red all over. A cold area won't move."
+    },
+    {
+     "t": "Find the flash point",
+     "d": "Concentrate the flame on one end until the surface flashes bright and starts to ripple. The core is melting under the skin."
     },
     {
      "t": "Drive the melt",
-     "d": "Move the flame slowly across the sheet so the molten core ripples the skin. Control flame distance to control texture."
+     "d": "Move the flame slowly across the sheet so the ripples follow it. Moving faster or holding the flame further away gives a finer texture; slower and closer gives deeper ridges. Too long in one spot makes a hole."
     },
     {
      "t": "Cool and use",
-     "d": "Let it cool, pickle, then saw and form the sheet. It is brittle in places; anneal and form gently."
+     "d": "Let it cool, pickle, then saw and form it. Reticulated sheet can be brittle in places; anneal it and form it gently, and solder it with care."
     }
    ],
    "specs": [
@@ -1597,6 +1787,17 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "annealing",
+    "depletion-gilding"
+   ],
+   "practice": [
+    "Reticulate three squares of reticulation silver with different flame patterns."
+   ],
+   "checks": [
+    "The texture is even and doesn't have holes.",
+    "The piece hasn't melted through anywhere."
    ]
   }
  ]

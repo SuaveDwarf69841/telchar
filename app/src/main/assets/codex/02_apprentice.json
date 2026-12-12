@@ -1,0 +1,66 @@
+{
+ "paths": [
+  {
+   "id": "apprentice",
+   "name": "Start here: the apprentice year",
+   "glyph": "A",
+   "accent": "#5FE3D6",
+   "blurb": "The order a workshop teaches a new apprentice, based on UK, Australian and US apprenticeship standards. Start with safety and your bench, learn to measure, draw and calculate, understand your metals, then saw, file, solder and finish. End by making and setting your first ring and checking it to a professional standard. Do the practice exercises and self-checks on each step before moving on.",
+   "steps": [
+    "workshop-safety",
+    "bench-setup",
+    "measuring-marking",
+    "jewellery-drawing",
+    "jewellery-math",
+    "metals-and-alloys",
+    "work-hardening",
+    "annealing",
+    "rolling-mill",
+    "pickling",
+    "piercing-saw",
+    "drilling",
+    "filing-finishing",
+    "polishing-motor",
+    "tool-maintenance",
+    "flex-shaft",
+    "silver-soldering",
+    "solder-troubleshooting",
+    "firescale",
+    "jump-rings",
+    "wire-drawing",
+    "ring-shank",
+    "stamping-texturing",
+    "doming-dapping",
+    "cold-connections",
+    "sister-hook",
+    "bezel-setting",
+    "gem-durability",
+    "stone-gauging",
+    "burnishing",
+    "patina",
+    "quality-control"
+   ]
+  },
+  {
+   "id": "bench-jeweller",
+   "name": "The bench jeweller's tests",
+   "glyph": "B",
+   "accent": "#E8C46A",
+   "blurb": "The kind of jobs bench certification tests set, such as the Jewelers of America bench tests: chain and clasp repair, sizing, re-tipping, setting fancy shapes, channel and bar settings, and taking in repairs properly. Work through these once the apprentice year is done.",
+   "steps": [
+    "repair-intake",
+    "chain-repair",
+    "box-clasp",
+    "ring-sizing",
+    "retipping-claws",
+    "ring-head-assembly",
+    "v-prong-setting",
+    "channel-setting",
+    "bar-setting",
+    "flush-setting",
+    "bead-setting",
+    "quality-control"
+   ]
+  }
+ ]
+}

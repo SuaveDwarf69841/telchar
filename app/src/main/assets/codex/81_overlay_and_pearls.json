@@ -1,0 +1,474 @@
+{
+ "techniques": [
+  {
+   "id": "sweat-soldering",
+   "discipline": "silver",
+   "title": "Sweat soldering and overlay",
+   "level": 2,
+   "time": "30–60 min",
+   "summary": "Joining one flat piece on top of another by flowing solder onto the back of the top piece first, then reheating the two together so the solder 'sweats' through. It gives clean overlay designs with no solder showing around the edges.",
+   "tools": [
+    "Jeweller's saw",
+    "Soldering kit with a mesh or tripod for heating from below",
+    "Tweezers or a soldering pick",
+    "Files"
+   ],
+   "materials": [
+    "Base sheet",
+    "Thinner overlay sheet with the design cut out",
+    "Medium or hard solder chips",
+    "Flux"
+   ],
+   "steps": [
+    {
+     "t": "Cut the overlay",
+     "d": "Saw the design out of the thinner sheet and file the edges clean."
+    },
+    {
+     "t": "Tin the back",
+     "d": "Flux the back of the overlay, place small solder chips spread across it, and heat until they melt into a thin, even coat."
+    },
+    {
+     "t": "Clean and place",
+     "d": "Pickle, rinse and file the solder smooth. Flux both pieces and place the overlay on the base."
+    },
+    {
+     "t": "Heat from below",
+     "d": "Heat the base from underneath until the solder melts and a thin bright line appears all round the overlay edge."
+    },
+    {
+     "t": "Press down",
+     "d": "If an edge lifts, press it gently with a soldering pick while the solder is molten."
+    },
+    {
+     "t": "Pickle and finish",
+     "d": "Pickle, then finish or oxidise the base so the overlay stands out."
+    }
+   ],
+   "specs": [
+    [
+     "Overlay",
+     "Thinner than the base"
+    ],
+    [
+     "Solder",
+     "Small chips spread over the back"
+    ],
+    [
+     "Heat",
+     "From below the base"
+    ]
+   ],
+   "pitfalls": [
+    "Too much solder runs out round the edges and has to be filed away.",
+    "Heating from above melts the thin overlay before the base is hot.",
+    "A warped overlay leaves gaps where it doesn't touch the base."
+   ],
+   "tips": [
+    "Flatten both pieces with a mallet before soldering so they touch everywhere.",
+    "Oxidise and then polish the top: the recessed base stays dark and the overlay shines."
+   ],
+   "safety": [
+    "Use tweezers or a pick, never fingers, to steady hot work."
+   ],
+   "eras": [
+    "arts-crafts",
+    "modernist",
+    "modern"
+   ],
+   "related": [
+    "silver-soldering",
+    "piercing-saw",
+    "patina"
+   ],
+   "prereqs": [
+    "silver-soldering"
+   ],
+   "practice": [
+    "Sweat-solder a pierced shape onto a base plate.",
+    "Sweat-solder a raised letter onto a disc."
+   ],
+   "checks": [
+    "The top piece is fully bonded with no gaps visible from the side.",
+    "No excess solder runs out round the edges."
+   ]
+  },
+  {
+   "id": "bangle-making",
+   "discipline": "silver",
+   "title": "Making cuffs and bangles",
+   "level": 2,
+   "time": "1–3 hours",
+   "summary": "Forming wire or strip into a round bangle or an open cuff that fits the hand and wrist. Sizing is the key step: a closed bangle must pass over the knuckles, while a cuff sits on the narrower wrist and opens to go on.",
+   "tools": [
+    "Bangle mandrel (round or oval)",
+    "Rawhide or nylon mallet",
+    "Jeweller's saw",
+    "Files",
+    "Soldering kit (for closed bangles)",
+    "Tape measure"
+   ],
+   "materials": [
+    "Round, square or D-section wire, 3–6 mm, or sheet strip",
+    "Hard solder"
+   ],
+   "steps": [
+    {
+     "t": "Measure",
+     "d": "For a closed bangle, measure round the hand with the thumb tucked in to the little finger. For a cuff, measure round the wrist and subtract the opening, typically about 2.5 cm."
+    },
+    {
+     "t": "Cut the blank",
+     "d": "Cut the length using the inner measurement plus the metal's thickness (blank length ≈ π × (inner diameter + thickness))."
+    },
+    {
+     "t": "Anneal and form",
+     "d": "Anneal, then bend the blank round the mandrel with the mallet."
+    },
+    {
+     "t": "Close or finish ends",
+     "d": "For a bangle, file the ends to meet perfectly and solder with hard solder. For a cuff, file and round the ends smooth."
+    },
+    {
+     "t": "True up",
+     "d": "Put it back on the mandrel and mallet it round and work-harden it."
+    },
+    {
+     "t": "Finish",
+     "d": "File, sand and polish or texture."
+    }
+   ],
+   "specs": [
+    [
+     "Common bangle ID",
+     "60–70 mm"
+    ],
+    [
+     "Cuff opening",
+     "About 2.5 cm"
+    ],
+    [
+     "Blank",
+     "π × (ID + thickness)"
+    ]
+   ],
+   "pitfalls": [
+    "Sizing a closed bangle on the wrist means it won't go over the hand.",
+    "Soft, unhardened cuffs bend out of shape in wear.",
+    "Sharp cuff ends catch on clothes and skin."
+   ],
+   "tips": [
+    "An oval mandrel makes a bangle that sits better on the wrist.",
+    "Tumbling a finished bangle work-hardens it evenly."
+   ],
+   "safety": [
+    "Keep fingers clear of the mallet when forming on the mandrel."
+   ],
+   "eras": [
+    "ancient-egypt",
+    "mughal",
+    "modern"
+   ],
+   "related": [
+    "forging-silver",
+    "planishing",
+    "silver-soldering"
+   ],
+   "prereqs": [
+    "ring-shank",
+    "annealing",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make a copper bangle to fit your own hand, measuring round the widest part of the closed hand.",
+    "Make an open cuff from flat strip and shape it on a bracelet mandrel."
+   ],
+   "checks": [
+    "The bangle slides over your hand with a little effort and doesn't fall off.",
+    "It is round or evenly oval when viewed from above.",
+    "The seam is invisible and the edges are smooth all round."
+   ]
+  },
+  {
+   "id": "painted-enamel",
+   "discipline": "enamel",
+   "title": "Painted enamel and grisaille",
+   "level": 4,
+   "time": "1–3 days",
+   "summary": "Painting images with very fine enamel over a fired ground, building the picture in many thin firings. Grisaille is the version in white over a dark ground, made famous by the Limoges enamellers of the 16th century.",
+   "tools": [
+    "Fine sable brushes",
+    "Glass muller and palette",
+    "Kiln",
+    "Firing trivet",
+    "Magnifier"
+   ],
+   "materials": [
+    "Copper or fine silver base",
+    "Ground enamel",
+    "Painting enamels ground very fine",
+    "Painting medium (oil or water based)"
+   ],
+   "steps": [
+    {
+     "t": "Fire a ground",
+     "d": "Counter-enamel the back and fire one or two smooth, even coats of a ground colour on the front, usually white for colour painting."
+    },
+    {
+     "t": "Mix the paint",
+     "d": "Put a little painting enamel on a glass palette with a drop of medium (oil or water-based) and grind it with a glass muller or palette knife until completely smooth."
+    },
+    {
+     "t": "Plan the layers",
+     "d": "Painted enamel is built up in thin layers, each fired. Plan the order: light, transparent colours first; darks and fine details last."
+    },
+    {
+     "t": "Paint the first layer",
+     "d": "Paint thinly with a fine sable brush, keeping each layer translucent. Thick paint cracks or blisters in the kiln."
+    },
+    {
+     "t": "Dry and fire",
+     "d": "Let water dry, or burn off oil-based medium slowly at the kiln mouth until it stops smoking. Then fire briefly, just until the paint turns glossy."
+    },
+    {
+     "t": "Build up",
+     "d": "Add more thin layers to strengthen colours and add detail, firing after each. Fine work may need five to ten firings."
+    },
+    {
+     "t": "Final firing",
+     "d": "Finish with a thin coat of clear flux if you want a protective gloss over the painting."
+    }
+   ],
+   "specs": [
+    [
+     "Layers",
+     "Many thin ones"
+    ],
+    [
+     "Grisaille",
+     "White on a dark ground"
+    ],
+    [
+     "Origin",
+     "Limoges, 16th century"
+    ]
+   ],
+   "pitfalls": [
+    "Thick paint crawls or bubbles in the kiln.",
+    "Medium that isn't fully dry boils and lifts the paint.",
+    "Over-firing sinks the painting into the ground and blurs it."
+   ],
+   "tips": [
+    "Fire at the lower end of the range for painting layers to keep detail crisp.",
+    "Test each colour on a sample: some change in the kiln."
+   ],
+   "safety": [
+    "Oil mediums give off fumes as they burn off; ventilate the kiln.",
+    "Do not eat or drink while handling enamel."
+   ],
+   "eras": [
+    "renaissance",
+    "georgian"
+   ],
+   "related": [
+    "enamel-basics",
+    "basse-taille",
+    "torch-fired-enamel"
+   ],
+   "prereqs": [
+    "enamel-basics"
+   ],
+   "practice": [
+    "Paint a simple flower in overglaze enamels over a white ground, firing between layers."
+   ],
+   "checks": [
+    "Colours are bright and clear.",
+    "No cracks or dull areas."
+   ]
+  },
+  {
+   "id": "faceted-bezel",
+   "discipline": "setting",
+   "title": "Bezel setting a faceted stone",
+   "level": 3,
+   "time": "1–3 hours",
+   "summary": "Making a bezel with an inner seat for a faceted stone, so the pointed pavilion sits safely inside and the wall closes over the crown. It protects the girdle better than claws and suits rings worn every day.",
+   "tools": [
+    "Jeweller's saw",
+    "Setting burs or a bearing bur",
+    "Bezel pusher and burnisher",
+    "Ring clamp or setter's shellac",
+    "Loupe"
+   ],
+   "materials": [
+    "Thick bezel wire or tube, about 1 mm wall",
+    "Hard solder",
+    "Faceted stone"
+   ],
+   "steps": [
+    {
+     "t": "Make the bezel",
+     "d": "Make a bezel from thick wire or tube a little smaller than the stone, tall enough to hold the pavilion clear of the base."
+    },
+    {
+     "t": "Cut the seat",
+     "d": "Cut a seat inside the top with a setting bur the stone's size, so the girdle drops in level just below the rim."
+    },
+    {
+     "t": "Check the depth",
+     "d": "Make sure the culet (point) clears the bottom, or open the bottom with a drill so it doesn't touch."
+    },
+    {
+     "t": "Thin the rim",
+     "d": "File the top outside edge to a slight taper so the wall will close evenly."
+    },
+    {
+     "t": "Close the wall",
+     "d": "Push the wall down in opposite points, then all round, until it grips the crown evenly."
+    },
+    {
+     "t": "Burnish and finish",
+     "d": "Burnish and file the rim clean, then polish."
+    }
+   ],
+   "specs": [
+    [
+     "Wall",
+     "About 1 mm"
+    ],
+    [
+     "Seat",
+     "Girdle just below the rim"
+    ],
+    [
+     "Culet",
+     "Must clear the bottom"
+    ]
+   ],
+   "pitfalls": [
+    "A seat cut unevenly leaves the stone tilted.",
+    "A culet resting on metal is under pressure and can chip.",
+    "Too thick a rim won't close and the pusher slips onto the stone."
+   ],
+   "tips": [
+    "Tube makes a fast, neat bezel for small rounds; see tube setting.",
+    "Leave windows at the base so light reaches the pavilion."
+   ],
+   "safety": [
+    "A slipping pusher can scratch a soft stone: tape the stone's table while you work."
+   ],
+   "eras": [
+    "georgian",
+    "modernist",
+    "modern"
+   ],
+   "related": [
+    "bezel-setting",
+    "tube-setting",
+    "ring-head-assembly"
+   ],
+   "prereqs": [
+    "bezel-setting"
+   ],
+   "practice": [
+    "Set a round faceted cubic zirconia in a bezel with a seat cut by a bur.",
+    "Set an oval faceted stone in a bezel."
+   ],
+   "checks": [
+    "The stone is level and the table centred.",
+    "The bezel is evenly pushed over the crown all round.",
+    "The stone doesn't move."
+   ]
+  },
+  {
+   "id": "pearl-cup-setting",
+   "discipline": "setting",
+   "title": "Setting pearls on cups and pegs",
+   "level": 2,
+   "time": "30–60 min",
+   "summary": "Fixing half-drilled pearls onto a metal peg in a cup or on a bar with epoxy, the usual way pearls are set in rings, earrings and pendants. Pearls are too soft for heat or metal-to-pearl pressure, so the glue joint is everything.",
+   "tools": [
+    "Pin vise with fine drills",
+    "Flush cutters and a fine file",
+    "Toothpicks",
+    "Pearl holder or clay"
+   ],
+   "materials": [
+    "Half-drilled pearls",
+    "Cup and peg findings or a soldered wire peg",
+    "Two-part epoxy suitable for jewellery"
+   ],
+   "steps": [
+    {
+     "t": "Fit the peg",
+     "d": "Cut the peg so it reaches about two-thirds into the pearl's drill hole without bottoming out."
+    },
+    {
+     "t": "Roughen the peg",
+     "d": "Nick or twist the peg lightly so the glue has something to grip."
+    },
+    {
+     "t": "Check the fit",
+     "d": "Push the pearl on dry; it should sit down into the cup with no gap."
+    },
+    {
+     "t": "Glue",
+     "d": "Mix a small amount of epoxy, put a little into the hole and a trace on the peg, then press the pearl on and turn it to line it up."
+    },
+    {
+     "t": "Clean and cure",
+     "d": "Wipe away any glue that squeezes out, and leave it to cure fully before wear."
+    }
+   ],
+   "specs": [
+    [
+     "Peg length",
+     "About two-thirds of the drill depth"
+    ],
+    [
+     "Adhesive",
+     "Two-part epoxy"
+    ],
+    [
+     "Cure",
+     "As the epoxy maker states, often 24 h"
+    ]
+   ],
+   "pitfalls": [
+    "Glue on the nacre leaves a dull patch that can't be polished off.",
+    "A smooth peg lets the pearl twist off.",
+    "Soldering near a set pearl ruins it: do all heat work first."
+   ],
+   "tips": [
+    "Set pearls last, after all soldering, pickling and polishing.",
+    "Tell customers to put pearls on last and avoid perfume, which eats the nacre."
+   ],
+   "safety": [
+    "Mix epoxy with ventilation and keep it off skin."
+   ],
+   "eras": [
+    "victorian",
+    "edwardian",
+    "modern"
+   ],
+   "related": [
+    "pearl-knotting",
+    "clasps-findings",
+    "cold-connections"
+   ],
+   "prereqs": [
+    "drilling",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Glue a half-drilled pearl onto a peg in a cup.",
+    "Make a cup and peg findings yourself."
+   ],
+   "checks": [
+    "The pearl sits straight and fully down in the cup.",
+    "There's no glue showing round the edge.",
+    "The pearl doesn't turn when you twist it gently."
+   ]
+  }
+ ]
+}

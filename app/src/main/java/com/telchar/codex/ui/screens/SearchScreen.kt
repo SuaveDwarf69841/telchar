@@ -47,16 +47,15 @@ fun SearchScreen(nav: Nav) {
         hit(it.title, it.summary, it.tools.joinToString(), it.materials.joinToString(), it.steps.joinToString { s -> s.title + " " + s.detail }, it.specs.joinToString { s -> s.key + " " + s.value })
     }.sortedByDescending { if (hit(it.title)) 1 else 0 }
     val eras = codex.eras.filter { hit(it.name, it.summary, it.region, it.hallmarks.joinToString(), it.iconic.joinToString()) }
-    val tables = codex.tables.filter { hit(it.title, it.note, it.rows.flatten().joinToString()) }
 
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
-            item { Header("Search the Codex", "Techniques · ages · tables", onBack = { nav.back() }) }
+            item { Header("Search the Codex", "Techniques and ages", onBack = { nav.back() }) }
             item {
                 OutlinedTextField(
                     value = q,
                     onValueChange = { q = it },
-                    placeholder = { Text("e.g. bezel, granulation, 18k solder") },
+                    placeholder = { Text("e.g. bezel, granulation, solder") },
                     singleLine = true,
                     modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp).focusRequester(focus),
                     colors = OutlinedTextFieldDefaults.colors(
@@ -66,7 +65,7 @@ fun SearchScreen(nav: Nav) {
                     ),
                 )
             }
-            if (terms.isNotEmpty() && techs.isEmpty() && eras.isEmpty() && tables.isEmpty()) {
+            if (terms.isNotEmpty() && techs.isEmpty() && eras.isEmpty()) {
                 item { Text("Nothing in the codex matches \"$q\".", color = Forge.Muted, modifier = Modifier.padding(20.dp)) }
             }
             if (techs.isNotEmpty()) item { Eyebrow("Techniques · ${techs.size}", Forge.Mithril, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
@@ -76,14 +75,6 @@ fun SearchScreen(nav: Nav) {
                 Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = Forge.Gold, onClick = { nav.era(e.id) }) {
                     Text(e.period, style = MaterialTheme.typography.labelSmall, color = Forge.Gold)
                     Text(e.name, style = MaterialTheme.typography.titleMedium, color = Forge.Text)
-                }
-            }
-            if (tables.isNotEmpty()) item { Eyebrow("Tables · ${tables.size}", Forge.Silver, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
-            items(tables, key = { "b" + it.id }) { t ->
-                Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = Forge.Silver, onClick = { nav.table(t.id) }) {
-                    Text(t.title, style = MaterialTheme.typography.titleMedium, color = Forge.Text)
-                    Spacer(Modifier.height(2.dp))
-                    Text(t.group, style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                 }
             }
         }

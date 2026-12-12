@@ -13,7 +13,22 @@ android {
         minSdk = 26
         targetSdk = 35
         versionCode = (System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1)
-        versionName = "1.0.0"
+        versionName = "1.0." + (System.getenv("GITHUB_RUN_NUMBER") ?: "0")
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        // screenshots from the smoke test are saved through the test storage service and pulled after the run
+        testInstrumentationRunnerArguments["useTestStorageService"] = "true"
+    }
+
+    // One fixed key signs every release, so each new build installs over the last one as an update.
+    // CI decodes it from the TELCHAR_KEYSTORE secret; without it (local builds) the debug key is used.
+    val ks = System.getenv("TELCHAR_KEYSTORE_FILE")?.let { file(it) }?.takeIf { it.exists() }
+    signingConfigs {
+        if (ks != null) create("release") {
+            storeFile = ks
+            storePassword = System.getenv("TELCHAR_KEY_PASS")
+            keyAlias = "telchar"
+            keyPassword = System.getenv("TELCHAR_KEY_PASS")
+        }
     }
 
     buildTypes {
@@ -21,8 +36,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            // Signed with the debug key so the CI-built APK installs directly.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = if (ks != null) signingConfigs.getByName("release") else signingConfigs.getByName("debug")
         }
     }
     compileOptions {
@@ -51,4 +65,15 @@ dependencies {
     implementation("androidx.compose.material:material-icons-extended")
     implementation("androidx.compose.ui:ui-tooling-preview")
     debugImplementation("androidx.compose.ui:ui-tooling")
+    testImplementation("junit:junit:4.13.2")
+    // the emulator smoke test taps through the app's screens
+    androidTestImplementation(composeBom)
+    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
+    androidTestImplementation("androidx.test.ext:junit:1.2.1")
+    androidTestImplementation("androidx.test:runner:1.6.2")
+    androidTestImplementation("androidx.test.services:storage:1.5.0")
+    androidTestUtil("androidx.test.services:test-services:1.5.0")
+    debugImplementation("androidx.compose.ui:ui-test-manifest")
+    // Android's org.json is a stub on the JVM: tests use the real library
+    testImplementation("org.json:json:20240303")
 }

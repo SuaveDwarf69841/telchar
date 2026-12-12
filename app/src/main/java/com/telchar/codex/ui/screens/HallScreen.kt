@@ -35,6 +35,7 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.telchar.codex.ui.LocalCodex
@@ -54,6 +55,8 @@ import java.time.LocalDate
 fun HallScreen(nav: Nav) {
     val codex = LocalCodex.current
     val progress = LocalProgress.current
+    val journal = com.telchar.codex.ui.LocalJournal.current
+    val recent by journal.recent
     val mastered by progress.mastered
     val marked by progress.marked
     val total = codex.techniques.size.coerceAtLeast(1)
@@ -87,7 +90,7 @@ fun HallScreen(nav: Nav) {
                     }
                     Spacer(Modifier.height(10.dp))
                     Text(
-                        "Every technique of metal and stone, from the first hammered gold to modern CAD. Learn it, log it, design it.",
+                        "Every technique of metal and stone, from the first hammered gold to today. Learn it at the bench.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = Forge.Muted,
                     )
@@ -107,13 +110,22 @@ fun HallScreen(nav: Nav) {
                                 color = Forge.Text,
                             )
                             Text(
-                                "${marked.size} marked to study · ${codex.eras.size} ages · ${codex.tables.size} tables",
+                                "${marked.size} marked to study · ${codex.eras.size} ages",
                                 style = MaterialTheme.typography.labelMedium,
                                 color = Forge.Muted,
                             )
                         }
                     }
                 }
+            }
+            val recentList = recent.mapNotNull { codex.technique(it) }.take(3)
+            if (recentList.isNotEmpty()) {
+                item {
+                    Column(Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) {
+                        SectionTitle("Pick up where you left off", "Recently read", accent = Forge.Silver)
+                    }
+                }
+                items(recentList, key = { "recent-" + it.id }) { t -> TechniqueRow(t, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
             }
             if (codex.paths.isNotEmpty()) {
                 item {
@@ -226,7 +238,7 @@ fun TechniqueRow(t: com.telchar.codex.data.Technique, nav: Nav, modifier: Modifi
 }
 
 @Composable
-private fun MasteryRing(ratio: Float, modifier: Modifier) {
+internal fun MasteryRing(ratio: Float, modifier: Modifier) {
     Box(modifier, contentAlignment = Alignment.Center) {
         Canvas(Modifier.fillMaxSize()) {
             val stroke = 7.dp.toPx()

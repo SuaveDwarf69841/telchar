@@ -6,7 +6,7 @@
    "title": "Lost-wax (investment) casting",
    "level": 3,
    "time": "1–2 days",
-   "summary": "A wax or printed model is sprued, invested in plaster-based investment, burnt out to leave a cavity, and filled with molten metal by gravity, vacuum or centrifugal force. It reproduces fine detail and is the backbone of modern production.",
+   "summary": "A wax model is sprued, invested in plaster-based investment, burnt out to leave a cavity, and filled with molten metal by gravity, vacuum or centrifugal force. It reproduces fine detail and is the backbone of modern production.",
    "tools": [
     "Rubber sprue base and steel flask",
     "Vacuum investing machine",
@@ -16,7 +16,7 @@
     "Flask tongs, quench bucket"
    ],
    "materials": [
-    "Carving or injection wax / castable resin",
+    "Carving or injection wax",
     "Gypsum-bonded investment",
     "Casting grain (fresh + ≤ 50% clean scrap)",
     "Borax"
@@ -37,7 +37,7 @@
     },
     {
      "t": "Burn out",
-     "d": "Run the burnout: dewax at ≈ 150 °C, hold at ≈ 370 °C, burn out at ≈ 730 °C (longer for resin), then cool to flask temperature.",
+     "d": "Run the burnout: dewax at ≈ 150 °C, hold at ≈ 370 °C, burn out at ≈ 730 °C, then cool to flask temperature.",
      "f": 1
     },
     {
@@ -108,7 +108,6 @@
     "Fins: investment cracked by a fast burnout."
    ],
    "tips": [
-    "Use the Forge designer's wax weight to estimate metal and cost before carving.",
     "Never reuse more than about half old metal."
    ],
    "safety": [
@@ -120,7 +119,6 @@
     "modern"
    ],
    "related": [
-    "cad-printing",
     "cuttlebone-casting",
     "karat-alloying"
    ],
@@ -416,6 +414,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "wax-carving",
+    "wax-trees"
+   ],
+   "practice": [
+    "Cast three wax rings in brass or silver.",
+    "Cast a carved signet ring."
+   ],
+   "checks": [
+    "All pieces fill completely with sharp detail.",
+    "Little porosity and smooth surfaces.",
+    "The cast size matches the wax size."
    ]
   },
   {
@@ -439,25 +450,33 @@
    ],
    "steps": [
     {
+     "t": "Prepare the bone",
+     "d": "Use a large, thick cuttlefish bone. Cut off the hard ends, then saw it in half along its length."
+    },
+    {
      "t": "Flatten two faces",
-     "d": "Saw the bone in half and rub both soft faces flat on sandpaper so they meet perfectly."
+     "d": "Rub the soft faces flat on sandpaper laid on a flat board until they meet perfectly with no gaps. Gaps let metal leak out as a thin fin."
     },
     {
      "t": "Carve the cavity",
-     "d": "Carve the design into one half. Keep forms at least 1.5 mm thick and avoid deep undercuts.",
+     "d": "Draw the design on one half and carve it with small tools. Keep forms at least 1.5 mm thick so the metal can fill them, and avoid undercuts, which trap the bone. Brush the dust out gently; the soft layers give the cuttlebone texture.",
      "f": 0
     },
     {
      "t": "Add funnel and vents",
-     "d": "Carve a wide pour funnel and fine air vents scratched up from the extremities."
+     "d": "Carve a wide funnel from the top edge down to the design. Scratch fine air vents upward from the lowest and furthest points, so trapped air can escape as metal flows in."
     },
     {
-     "t": "Bind and pour",
-     "d": "Dust with talc or charcoal, bind tightly, stand upright, melt the metal with borax and pour in one smooth motion."
+     "t": "Bind the mould",
+     "d": "Line up the halves, dust them with talc or charcoal, and bind them tightly with binding wire. Stand the mould upright in a tray of sand or against a brick, funnel up."
+    },
+    {
+     "t": "Melt and pour",
+     "d": "Melt the metal in a crucible with a pinch of borax until it spins as one bright pool. Keep the flame on it as you pour in one smooth, steady motion into the funnel."
     },
     {
      "t": "Clean up",
-     "d": "Cut off the sprue, pickle and finish, keeping the bone texture where you like it."
+     "d": "Let it cool for a minute, open the mould, quench and pickle. Saw off the sprue and finish the piece, keeping the bone's wavy texture where you like it."
     }
    ],
    "specs": [
@@ -613,210 +632,19 @@
       }
      ]
     }
-   ]
-  },
-  {
-   "id": "cad-printing",
-   "discipline": "casting",
-   "title": "CAD design and 3D printing for casting",
-   "level": 3,
-   "time": "Hours",
-   "summary": "Modern jewellers model pieces in CAD, print them in castable resin or wax, and cast them by lost-wax. CAD gives exact stone seats, repeatable sizes and photoreal previews for clients.",
-   "tools": [
-    "CAD software (e.g. Rhino with MatrixGold, or other jewellery CAD)",
-    "Resin printer with castable resin, or wax printer",
-    "UV cure station",
-    "Burnout kiln with resin schedule"
    ],
-   "materials": [
-    "Castable resin or printable wax",
-    "Resin-compatible investment"
+   "prereqs": [
+    "annealing",
+    "pickling"
    ],
-   "steps": [
-    {
-     "t": "Model to real tolerances",
-     "d": "Keep walls ≥ 0.6–0.8 mm for silver and gold, prongs ≥ 0.8 mm, and model stone seats from real stone dimensions.",
-     "f": 0
-    },
-    {
-     "t": "Shrinkage and finishing allowance",
-     "d": "Allow roughly 1–2% shrink for metal and about 0.1–0.2 mm extra for cleanup on visible surfaces."
-    },
-    {
-     "t": "Orient and support",
-     "d": "Orient so supports touch non-visible surfaces, and print at fine layer heights (25–50 µm)."
-    },
-    {
-     "t": "Wash and cure",
-     "d": "Wash and fully cure resin. Under-cured resin causes casting defects."
-    },
-    {
-     "t": "Burn out on a resin schedule",
-     "d": "Use a longer, slower resin burnout with higher holds; resin expands and must burn cleanly."
-    }
+   "practice": [
+    "Carve a simple shape in cuttlebone and cast it in silver or brass.",
+    "Cast the same design twice and compare the texture."
    ],
-   "specs": [
-    [
-     "Min wall",
-     "0.6–0.8 mm"
-    ],
-    [
-     "Min prong",
-     "≈ 0.8 mm"
-    ],
-    [
-     "Layer",
-     "25–50 µm"
-    ],
-    [
-     "Shrink",
-     "≈ 1–2%"
-    ]
-   ],
-   "pitfalls": [
-    "Paper-thin walls that look fine on screen fail to cast.",
-    "Resin ash and cracked investment from a fast burnout."
-   ],
-   "tips": [
-    "Use the Forge tab to rough out proportions and weights before modelling in full CAD."
-   ],
-   "safety": [
-    "Wear nitrile gloves; uncured resin sensitises skin."
-   ],
-   "eras": [
-    "modern"
-   ],
-   "related": [
-    "lost-wax-casting",
-    "pave-setting"
-   ],
-   "figs": [
-    {
-     "cap": "CAD to metal: model, print in castable resin or wax, then lost-wax cast.",
-     "w": 320,
-     "h": 180,
-     "items": [
-      {
-       "r": [
-        30,
-        40,
-        80,
-        90
-       ],
-       "s": "mith",
-       "w": 1.4
-      },
-      {
-       "p": "M50,110 L70,60 L90,110 Z",
-       "s": "mith",
-       "w": 1.2
-      },
-      {
-       "t": "CAD model",
-       "x": 70,
-       "y": 146,
-       "c": "mith",
-       "a": "m",
-       "z": 9
-      },
-      {
-       "r": [
-        130,
-        40,
-        70,
-        90
-       ],
-       "s": "blue",
-       "w": 1.4
-      },
-      {
-       "l": [
-        130,
-        110,
-        200,
-        110
-       ],
-       "s": "blue",
-       "w": 1
-      },
-      {
-       "r": [
-        150,
-        70,
-        30,
-        40
-       ],
-       "f": "blue",
-       "o": 0.35
-      },
-      {
-       "t": "resin / wax print",
-       "x": 165,
-       "y": 146,
-       "c": "blue",
-       "a": "m",
-       "z": 9
-      },
-      {
-       "r": [
-        220,
-        40,
-        70,
-        90
-       ],
-       "s": "ember",
-       "w": 1.4
-      },
-      {
-       "r": [
-        240,
-        70,
-        30,
-        40
-       ],
-       "f": "gold",
-       "o": 0.8
-      },
-      {
-       "t": "cast metal",
-       "x": 255,
-       "y": 146,
-       "c": "ember",
-       "a": "m",
-       "z": 9
-      },
-      {
-       "l": [
-        112,
-        85,
-        128,
-        85
-       ],
-       "s": "ember",
-       "w": 1.6
-      },
-      {
-       "p": "M122.6,87.6 L128,85 L122.6,82.4",
-       "s": "ember",
-       "w": 1.6
-      },
-      {
-       "l": [
-        202,
-        85,
-        218,
-        85
-       ],
-       "s": "ember",
-       "w": 1.6
-      },
-      {
-       "p": "M212.6,87.6 L218,85 L212.6,82.4",
-       "s": "ember",
-       "w": 1.6
-      }
-     ]
-    }
+   "checks": [
+    "The casting is complete, with no missing corners or short fills.",
+    "The cuttlebone's wavy texture shows clearly.",
+    "There are no holes or bubbles inside when you cut through a test casting."
    ]
   },
   {
@@ -841,25 +669,37 @@
    ],
    "steps": [
     {
-     "t": "File to form",
-     "d": "File in one direction on the push stroke. Use the right profile (flat, half-round, barrette) for each surface."
+     "t": "Hold the file correctly",
+     "d": "Hold the handle in your working hand and steady the tip with the fingers of the other hand. Rest the work against the bench pin. Files cut only on the push stroke, so press on the way forward and lift slightly on the way back. Dragging a file backwards blunts it."
     },
     {
-     "t": "Sand in sequence",
-     "d": "240 → 400 → 600 → 1200 grit, changing direction 90° at each grit so you can see when the previous scratches are gone.",
+     "t": "File to form",
+     "d": "Start with a coarse file (cut 0 or 2) to shape and remove saw marks, then a finer file to refine. Use a flat file on flat and convex surfaces, a half-round file inside curves, and needle files for small details. Keep the file flat on the surface so you don't round over edges you want crisp.",
      "f": 0
     },
     {
-     "t": "Pre-polish",
-     "d": "Tripoli on a stiff mop removes fine sanding marks. Work below the centre line of the wheel, with the piece's edges trailing."
+     "t": "Check with light",
+     "d": "Hold the piece up to a light or against a try square. Gaps of light show where an edge is not yet straight. File until the light disappears, and check often, because it is easy to file too far."
     },
     {
-     "t": "Clean between compounds",
-     "d": "Wash or ultrasonic clean thoroughly. Carrying tripoli onto the rouge mop ruins the final finish."
+     "t": "Sand in sequence",
+     "d": "Sand with sanding sticks or emery paper wrapped round a flat stick, working through 240, 400, 600 and then 1200 grit. Change direction by 90° at each grit, so the new scratches cross the old ones. When you can no longer see any scratches from the previous grit under a loupe, move on. Skipping a grit leaves deep scratches that the polish will show."
     },
     {
-     "t": "High polish",
-     "d": "Rouge on a soft mop for mirror shine, or stop at a satin finish with a fine scratch pad or glass brush."
+     "t": "Clean between grits",
+     "d": "Wipe or wash the piece between grits. A single loose particle of coarse grit carried onto fine paper will make a new deep scratch."
+    },
+    {
+     "t": "Pre-polish with tripoli",
+     "d": "On the polishing motor, load a stiff mop with tripoli compound and hold the piece below the centre of the wheel, so the mop turns away from you. Keep edges trailing, never leading, or the mop can snatch the piece. Move the piece constantly. Tripoli removes the fine sanding lines and leaves a soft shine."
+    },
+    {
+     "t": "Wash thoroughly",
+     "d": "Wash in warm soapy water or an ultrasonic cleaner, using a soft brush in crevices. Any tripoli carried onto the rouge mop will ruin the final polish."
+    },
+    {
+     "t": "Final polish",
+     "d": "Use a soft mop with rouge for a mirror finish, with light pressure and the same grip as before. Wash again. For a satin look instead, stop after the sanding stage and finish with a fine scratch pad or a glass brush in one direction."
     }
    ],
    "specs": [
@@ -1057,6 +897,20 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "bench-setup"
+   ],
+   "practice": [
+    "File the edges of a copper square perfectly straight and square, checking with a try square against the light.",
+    "Take one scratched copper square through every sanding grit to a mirror finish, cleaning between each.",
+    "Finish two pieces side by side, one satin and one high polish."
+   ],
+   "checks": [
+    "Under a loupe, no scratches remain from the previous grit before you move on.",
+    "Edges are crisp, not rounded, unless you meant them to be.",
+    "The polished surface reflects a straight line, such as a window frame, without waves.",
+    "No compound remains in corners or crevices after cleaning."
    ]
   },
   {
@@ -1080,25 +934,33 @@
    ],
    "steps": [
     {
+     "t": "Finish the piece first",
+     "d": "Do all filing, sanding and soldering first. Patina sits on the surface and won't take over firescale or flux, so pickle and clean the piece well."
+    },
+    {
      "t": "Degrease",
-     "d": "Clean the piece with soapy water. Fingerprints block patina."
+     "d": "Scrub the piece with warm water, washing-up liquid and a soft brush, or with a paste of pumice and water. Rinse and hold it only by the edges from now on, because fingerprints block the patina and leave pale marks."
     },
     {
      "t": "Mix a warm bath",
-     "d": "Dissolve a pea-sized lump in a cup of warm (not boiling) water. Warmer is faster and darker."
-    },
-    {
-     "t": "Dip and watch",
-     "d": "Dip, lift, rinse and check. Stop when you reach the colour you want.",
+     "d": "For liver of sulphur, dissolve a pea-sized lump in a cup of warm (not boiling) water in a glass bowl. Warm water darkens faster. Boiling water makes the colour flaky and smells strongly. Work by an open window.",
      "f": 0
     },
     {
-     "t": "Neutralise",
-     "d": "Rinse in baking soda water to stop the reaction."
+     "t": "Dip and watch",
+     "d": "Dip the piece for a few seconds, lift it out, rinse in clean water and look. The colour moves through gold, rose, blue and purple to grey and then black. Dip again for darker. Stopping early gives the rainbow colours; going on gives a deep black."
     },
     {
-     "t": "Highlight and seal",
-     "d": "Rub high points back with a cloth or steel wool, then seal with micro-crystalline wax."
+     "t": "Neutralise",
+     "d": "When you have the colour you want, rinse well and dip in a cup of water with a spoonful of baking soda to stop the reaction, then rinse again."
+    },
+    {
+     "t": "Highlight the high points",
+     "d": "Rub the raised areas back to bright metal with a polishing cloth, 0000 steel wool or a brass brush with soapy water. The patina stays in the recesses, which gives depth to texture and lettering."
+    },
+    {
+     "t": "Seal",
+     "d": "Dry the piece thoroughly and rub on a thin layer of microcrystalline wax with a soft cloth. Buff when dry. The wax slows wear and further tarnishing."
     }
    ],
    "specs": [
@@ -1284,6 +1146,18 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "filing-finishing"
+   ],
+   "practice": [
+    "Patinate three textured silver or copper squares to light, medium and dark grey, and keep them as a colour reference.",
+    "Patinate a stamped piece, then rub it back so only the recesses stay dark."
+   ],
+   "checks": [
+    "Colour is even, with no blotches from grease or fingerprints.",
+    "High points are bright and recesses dark, giving depth.",
+    "The patina doesn't rub off on a white cloth once sealed."
    ]
   },
   {
@@ -1414,6 +1288,19 @@
       }
      ]
     }
+   ],
+   "prereqs": [
+    "fusing-silver",
+    "jump-rings"
+   ],
+   "practice": [
+    "Make 10 cm of single loop-in-loop chain from fused fine silver loops.",
+    "Pull your chain through a draw plate to even it out."
+   ],
+   "checks": [
+    "Loops are of equal size and the pattern is even along the length.",
+    "The chain is supple.",
+    "After drawing, the chain is the same diameter along its length."
    ]
   }
  ]

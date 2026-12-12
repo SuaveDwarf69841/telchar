@@ -1,0 +1,463 @@
+{
+ "techniques": [
+  {
+   "id": "beaded-wire",
+   "discipline": "filigree",
+   "title": "Making beaded wire",
+   "level": 2,
+   "time": "30–60 min",
+   "summary": "Turning plain round wire into wire that looks like a row of tiny beads, by rolling it under a grooved beading file or a beading tool. Beaded wire edges bezels, frames filigree and was used on ancient gold work.",
+   "tools": [
+    "Beading file or a hand beading tool with a grooved edge",
+    "Flat steel block",
+    "Wooden board or leather pad",
+    "Torch for annealing"
+   ],
+   "materials": [
+    "Round wire, annealed, 0.6–1.2 mm"
+   ],
+   "steps": [
+    {
+     "t": "Anneal and straighten",
+     "d": "Anneal the wire and straighten it by rolling it under a flat board or pulling it gently. Kinks make uneven beads."
+    },
+    {
+     "t": "Choose the tool",
+     "d": "Use a beading file (a file with a grooved edge) or a hand beading tool whose groove spacing matches the wire diameter. The groove should be slightly smaller than the wire."
+    },
+    {
+     "t": "Hold it steady",
+     "d": "Lay the wire on a flat steel block or a hard board, holding one end firmly with your fingers or tape."
+    },
+    {
+     "t": "Roll the tool",
+     "d": "Press the grooved edge onto the wire at a right angle and roll it back and forth with firm, steady pressure, so the wire rolls under it. The grooves press a row of beads into the wire."
+    },
+    {
+     "t": "Move along",
+     "d": "Work along the wire a little at a time, overlapping the last few beads each time so the tool's grooves stay in the same pattern. Starting fresh without overlapping leaves a gap or a double bead."
+    },
+    {
+     "t": "Check and anneal",
+     "d": "Check that the beads are even and round under the loupe. Anneal before bending the wire into a frame or soldering it in place."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "Round, annealed"
+    ],
+    [
+     "Tool",
+     "Beading file or grooved beading tool"
+    ],
+    [
+     "Use",
+     "Edging, frames, bezel trim"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven pressure gives beads of different sizes.",
+    "Hard wire won't take a clean bead.",
+    "Rolling too fast skips beads."
+   ],
+   "tips": [
+    "Ready-made beaded wire is sold, but making your own lets you match any alloy.",
+    "Twisted and flattened wire gives a similar look with only pliers and a hammer."
+   ],
+   "safety": [
+    "Keep fingers clear of the tool edge."
+   ],
+   "eras": [
+    "etruscan",
+    "greek-hellenistic",
+    "byzantine"
+   ],
+   "related": [
+    "twisted-wire",
+    "filigree-frames",
+    "bezel-setting"
+   ],
+   "prereqs": [
+    "wire-drawing",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Bead a 10 cm length of round wire with a beading file or swage, keeping the beads even.",
+    "Solder a beaded wire round the base of a bezel."
+   ],
+   "checks": [
+    "Beads are the same size and evenly spaced along the length.",
+    "The wire hasn't twisted or flattened.",
+    "Soldered beaded wire keeps its texture, with no solder flooded between beads."
+   ]
+  },
+  {
+   "id": "filigree-beads",
+   "discipline": "filigree",
+   "title": "Hollow filigree beads",
+   "level": 4,
+   "time": "Half a day",
+   "summary": "Building two filigree domes and soldering them together into an open, lacy bead. Filigree beads are traditional across Europe, the Middle East and South Asia, and combine frame, scroll and doming skills.",
+   "tools": [
+    "Dapping block and punches (wooden or horn)",
+    "Filigree tools: fine tweezers and pliers",
+    "Soldering kit",
+    "Powder solder sieve"
+   ],
+   "materials": [
+    "Frame wire",
+    "Twisted and flattened fine wire for scrolls",
+    "Powder solder and flux"
+   ],
+   "steps": [
+    {
+     "t": "Make two panels",
+     "d": "Make two matching round filigree panels, each with a frame of heavier wire packed tightly with scrolls."
+    },
+    {
+     "t": "Solder flat",
+     "d": "Flux each panel, dust it with powdered solder and solder it while it's flat, heating from underneath so the solder is drawn into every contact point."
+    },
+    {
+     "t": "Anneal and dome",
+     "d": "Anneal the panels and dome them gently in a wooden or horn dapping block. Steel punches and blocks crush fine filigree."
+    },
+    {
+     "t": "Level the rims",
+     "d": "Rub the rims flat on sandpaper on glass so the two halves meet all round."
+    },
+    {
+     "t": "Join the halves",
+     "d": "Solder the halves together with easy solder, adding a ring of twisted wire round the seam to hide and strengthen it if you like."
+    },
+    {
+     "t": "Add stringing holes",
+     "d": "Solder a short tube or a small ring at each pole for stringing, with easy solder and a small flame."
+    }
+   ],
+   "specs": [
+    [
+     "Halves",
+     "Two matching domed panels"
+    ],
+    [
+     "Doming",
+     "Wooden or horn punches"
+    ],
+    [
+     "Seam",
+     "Often hidden with twisted wire"
+    ]
+   ],
+   "pitfalls": [
+    "Doming before soldering lets the scrolls spring out.",
+    "Steel punches crush the filigree.",
+    "Mismatched halves won't close."
+   ],
+   "tips": [
+    "Make several beads at once to keep the halves consistent.",
+    "A ring of granules at the seam is a traditional finish."
+   ],
+   "safety": [
+    "Use powder solder with a dust mask nearby."
+   ],
+   "eras": [
+    "mughal",
+    "byzantine",
+    "georgian"
+   ],
+   "related": [
+    "filigree-frames",
+    "filigree-soldering",
+    "doming-dapping"
+   ],
+   "prereqs": [
+    "filigree-frames",
+    "doming-dapping"
+   ],
+   "practice": [
+    "Make a pair of matching filigree beads."
+   ],
+   "checks": [
+    "The two halves match and close evenly.",
+    "All joints are soldered."
+   ]
+  },
+  {
+   "id": "damascene",
+   "discipline": "surface",
+   "title": "Damascene",
+   "level": 4,
+   "time": "Several hours",
+   "summary": "Inlaying fine gold or silver wire into a steel surface that has been cross-hatched with tiny cuts, then hammering it down so it locks in. Damascene is famous in Toledo, Spain and in Japanese nunome-zōgan, and gives bright gold lines on a dark steel ground.",
+   "tools": [
+    "Cross-hatching chisel or knife",
+    "Small hammer",
+    "Burnishers",
+    "Engraving block or vise",
+    "Torch for bluing (optional)"
+   ],
+   "materials": [
+    "Mild or tool steel ground",
+    "Fine gold or fine silver wire or foil"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the steel",
+     "d": "Use mild steel or iron, filed and sanded clean. Hold it firmly in an engraving block or vice."
+    },
+    {
+     "t": "Hatch the steel",
+     "d": "With a hatching knife or chisel, cut fine, close parallel lines across the design area, then a second set at an angle to the first. The surface becomes rough like a fine file, which gives the gold something to grip."
+    },
+    {
+     "t": "Lay the wire or foil",
+     "d": "Lay fine fine-gold or fine-silver wire, or foil, along the design. Pure metals are soft enough to be pressed into the hatching."
+    },
+    {
+     "t": "Hammer it in",
+     "d": "Tap the precious metal with a small flat punch or hammer, working along the line, so it is driven into the hatching and grips."
+    },
+    {
+     "t": "Burnish",
+     "d": "Burnish the inlay to smooth it and lock it into the surface."
+    },
+    {
+     "t": "Darken the steel",
+     "d": "Blue or blacken the steel by gentle heat or chemical oxidation, so the gold stands out against a dark ground, then oil or wax it to prevent rust."
+    }
+   ],
+   "specs": [
+    [
+     "Ground",
+     "Steel, cross-hatched"
+    ],
+    [
+     "Inlay",
+     "Fine gold or fine silver"
+    ],
+    [
+     "Known as",
+     "Toledo damascene; Japanese nunome-zōgan"
+    ]
+   ],
+   "pitfalls": [
+    "Hatching too shallow lets the inlay lift.",
+    "Hatching beyond the design shows as a rough edge.",
+    "Alloyed gold is too hard to grip."
+   ],
+   "tips": [
+    "Practise on a scrap of mild steel with fine silver first.",
+    "Seal the finished steel with wax or oil to stop rust."
+   ],
+   "safety": [
+    "Wear eye protection when hatching; steel chips fly."
+   ],
+   "eras": [
+    "japan-edo",
+    "renaissance",
+    "mughal"
+   ],
+   "related": [
+    "inlay",
+    "hand-engraving",
+    "making-punches"
+   ],
+   "prereqs": [
+    "hand-engraving",
+    "inlay"
+   ],
+   "practice": [
+    "Undercut lines in a mild steel plate and hammer in fine silver wire."
+   ],
+   "checks": [
+    "Wire is fully held in the groove and doesn't lift.",
+    "Lines are crisp after finishing."
+   ]
+  },
+  {
+   "id": "paillons",
+   "discipline": "enamel",
+   "title": "Gold and silver foil (paillons) under enamel",
+   "level": 3,
+   "time": "1–2 hours",
+   "summary": "Firing small cut shapes of fine gold or silver foil between layers of transparent enamel so they glow through the glass. Paillons add sparkle to enamel and were widely used in Georgian and Victorian guilloché enamel.",
+   "tools": [
+    "Fine scissors or punches",
+    "Fine brush",
+    "Kiln",
+    "Tracing paper"
+   ],
+   "materials": [
+    "Fine gold or fine silver foil",
+    "Transparent enamels",
+    "Holding agent"
+   ],
+   "steps": [
+    {
+     "t": "Fire a base",
+     "d": "Prepare and counter-enamel the piece, then fire a base layer of clear flux or transparent enamel on the front."
+    },
+    {
+     "t": "Cut the foil",
+     "d": "Cut or punch gold or silver foil shapes between sheets of tracing paper. The paper stops the foil crumpling or sticking to the scissors."
+    },
+    {
+     "t": "Pierce larger pieces",
+     "d": "Prick tiny holes all over larger foil pieces with a needle. Air trapped under the foil would make bubbles when fired."
+    },
+    {
+     "t": "Place the foil",
+     "d": "Put a touch of holding agent on the base with a fine brush, pick up the foil with a damp brush and lay it in place. Press it flat with a dry brush."
+    },
+    {
+     "t": "Fire",
+     "d": "Dry, then fire until the foil sinks into the base and the base is glossy again."
+    },
+    {
+     "t": "Cover",
+     "d": "Sift or wet-pack a thin layer of transparent enamel over the foil and fire. The foil sparkles through the transparent colour."
+    }
+   ],
+   "specs": [
+    [
+     "Foil",
+     "Fine gold or fine silver"
+    ],
+    [
+     "Over",
+     "A fired base"
+    ],
+    [
+     "Cover",
+     "Transparent enamel"
+    ]
+   ],
+   "pitfalls": [
+    "Unpierced foil traps air and bubbles.",
+    "Fingers leave grease on foil; handle it with a damp brush.",
+    "Silver foil under some reds turns muddy."
+   ],
+   "tips": [
+    "Gold foil under transparent blue or green glows especially strongly.",
+    "Foil can be embossed with a pattern before firing."
+   ],
+   "safety": [
+    "Don't breathe enamel dust while sifting."
+   ],
+   "eras": [
+    "georgian",
+    "victorian",
+    "edwardian"
+   ],
+   "related": [
+    "basse-taille",
+    "painted-enamel",
+    "enamel-basics"
+   ],
+   "prereqs": [
+    "enamel-basics"
+   ],
+   "practice": [
+    "Cut small foil shapes and fire them between enamel layers."
+   ],
+   "checks": [
+    "Foil lies flat with no bubbles.",
+    "The transparent enamel above it is clear."
+   ]
+  },
+  {
+   "id": "palladium",
+   "discipline": "gold",
+   "title": "Working palladium",
+   "level": 4,
+   "time": "Varies",
+   "summary": "A white platinum-group metal that is lighter and cheaper than platinum and naturally white without plating. It works much like platinum but has its own quirks: it absorbs gases when melted, and needs a very hot, clean flame.",
+   "tools": [
+    "Torch that reaches platinum-group temperatures (oxygen-gas)",
+    "Dark welding glasses (shade 4–6)",
+    "Separate files and abrasives",
+    "Laser or pulse-arc welder (ideal)"
+   ],
+   "materials": [
+    "Palladium 950 sheet and wire",
+    "Palladium solder"
+   ],
+   "steps": [
+    {
+     "t": "Know the metal",
+     "d": "Palladium is a white platinum-group metal, lighter than platinum (about 12 g/cm³ for 950 palladium against about 21 for platinum) and naturally white, so it needs no rhodium plating. It melts at about 1555 °C."
+    },
+    {
+     "t": "Keep it separate",
+     "d": "Use separate files, sandpaper, burs and polishing mops kept only for palladium. Particles of gold or silver ground into it contaminate it and can cause dark spots or cracks when heated."
+    },
+    {
+     "t": "Form it",
+     "d": "Palladium is soft when annealed and forms well. Anneal it with a hot, clean flame, and keep it on a clean block; it doesn't need pickling for oxide like silver does."
+    },
+    {
+     "t": "Join it",
+     "d": "The best joint is a laser or pulse-arc weld. Otherwise, use palladium solder made for the alloy, with a hot, clean, slightly oxidising flame from an oxygen-gas torch. A dirty or reducing flame makes palladium absorb gas and blister."
+    },
+    {
+     "t": "Protect your eyes",
+     "d": "Wear welding glasses (shade 4–6) when heating it. Like platinum, it glows white-hot and the light can damage your eyes."
+    },
+    {
+     "t": "Avoid melting it in air",
+     "d": "Molten palladium absorbs gases and turns porous. Casting it needs special equipment and investment, so leave casting to specialists."
+    },
+    {
+     "t": "Finish",
+     "d": "File and sand through the grits as usual, then polish with compounds made for platinum-group metals. It polishes bright and white."
+    }
+   ],
+   "specs": [
+    [
+     "Common alloy",
+     "Pd 950"
+    ],
+    [
+     "Melting point",
+     "About 1555 °C (pure)"
+    ],
+    [
+     "Plating",
+     "Not needed; naturally white"
+    ]
+   ],
+   "pitfalls": [
+    "Contamination from other metals' filings causes cracks when heated.",
+    "Heating at certain temperatures can leave a blue oxide film; it polishes off.",
+    "Ordinary gold solders don't suit it."
+   ],
+   "tips": [
+    "Palladium is a good choice for anyone allergic to nickel white gold.",
+    "It's lighter than platinum, which makes bigger pieces more comfortable."
+   ],
+   "safety": [
+    "Use dark eye protection when heating to platinum-group temperatures."
+   ],
+   "eras": [
+    "retro",
+    "modern"
+   ],
+   "related": [
+    "platinum",
+    "white-gold",
+    "karat-alloying"
+   ],
+   "prereqs": [
+    "gold-soldering"
+   ],
+   "practice": [
+    "Make a palladium band."
+   ],
+   "checks": [
+    "The band is solid and the joint invisible."
+   ]
+  }
+ ]
+}

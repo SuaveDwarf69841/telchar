@@ -1,0 +1,459 @@
+{
+ "techniques": [
+  {
+   "id": "invisible-setting",
+   "discipline": "setting",
+   "title": "Invisible setting",
+   "level": 5,
+   "time": "A day or more",
+   "summary": "Square stones grooved under the girdle and slid onto a hidden metal grid, so they sit edge to edge with no metal showing on top. It was patented by Van Cleef & Arpels in 1933 as the Mystery Set and remains one of the hardest settings to do well.",
+   "tools": [
+    "Microscope",
+    "Precision gravers and setting burs",
+    "Wire or a grid cast with the piece",
+    "Stone grooving equipment (lapidary)"
+   ],
+   "materials": [
+    "Calibrated square or princess-cut stones, specially grooved",
+    "A precise metal grid (often cast) with rails"
+   ],
+   "steps": [
+    {
+     "t": "Know what's involved",
+     "d": "Invisible setting holds square stones on hidden metal rails, so no metal shows from above. It's very precise work, usually done under a microscope by specialist setters."
+    },
+    {
+     "t": "Get grooved stones",
+     "d": "Each stone needs a fine groove cut into its pavilion just below the girdle. This is lapidary work, usually ordered from a specialist cutter with the stones matched in size."
+    },
+    {
+     "t": "Make the grid",
+     "d": "Build or cast a fine metal lattice of rails under the stone area, spaced exactly to the stones' size. The grid must be square and flat."
+    },
+    {
+     "t": "Fit stone by stone",
+     "d": "Slide each stone so its grooves run onto the rails, with its girdle touching its neighbours. Work row by row."
+    },
+    {
+     "t": "Close the last row",
+     "d": "Close the rails at the ends, or push over the frame's edge, to lock the rows in place."
+    },
+    {
+     "t": "Inspect",
+     "d": "Check from above that no metal is visible and no stone can move. Check from below that every stone sits on its rails."
+    }
+   ],
+   "specs": [
+    [
+     "Stones",
+     "Calibrated squares, grooved"
+    ],
+    [
+     "Grid",
+     "Precise rails, often cast"
+    ],
+    [
+     "Origin",
+     "Van Cleef & Arpels, 1933"
+    ]
+   ],
+   "pitfalls": [
+    "Stones of uneven size leave gaps that show at once.",
+    "One loose stone lets the whole row slide out.",
+    "Knocks can chip the touching girdles."
+   ],
+   "tips": [
+    "Most invisible-set pieces today are cast with the grid and set under a microscope.",
+    "Advise customers that a knock can loosen stones and to have it checked regularly."
+   ],
+   "safety": [
+    "Work over a tray: small calibrated stones are easy to lose and expensive to replace."
+   ],
+   "eras": [
+    "art-deco",
+    "retro",
+    "modern"
+   ],
+   "related": [
+    "channel-setting",
+    "pave-setting",
+    "cabochon-cutting"
+   ],
+   "prereqs": [
+    "channel-setting",
+    "pave-setting"
+   ],
+   "practice": [
+    "Set a small square panel of four princess-cut cubic zirconias in an invisible setting."
+   ],
+   "checks": [
+    "No metal shows between the stones from the top.",
+    "All stones are level and secure."
+   ]
+  },
+  {
+   "id": "cabochon-claw-setting",
+   "discipline": "setting",
+   "title": "Claw setting a cabochon",
+   "level": 2,
+   "time": "1–2 hours",
+   "summary": "Holding a domed cabochon with claws instead of a bezel, which shows more of the stone and suits irregular shapes. The claws rise from a base plate or gallery and fold over the curve of the dome.",
+   "tools": [
+    "Jeweller's saw",
+    "Files",
+    "Soldering kit",
+    "Prong pusher and flat pliers",
+    "Burnisher"
+   ],
+   "materials": [
+    "Base plate or wire gallery",
+    "Round or square wire for claws, 0.8–1.2 mm",
+    "Hard and medium solder",
+    "Cabochon"
+   ],
+   "steps": [
+    {
+     "t": "Make the base",
+     "d": "Saw a base plate a little smaller than the stone, or bend a wire gallery to its outline."
+    },
+    {
+     "t": "Mark the claws",
+     "d": "Mark claw positions evenly round the stone: four for most stones, five or six for large or irregular ones."
+    },
+    {
+     "t": "Solder the claws",
+     "d": "Solder each claw to the edge of the base with hard solder, all at the same height and angle."
+    },
+    {
+     "t": "Trim to length",
+     "d": "Seat the stone and cut each claw so it will reach about a third of the way up the dome when folded."
+    },
+    {
+     "t": "Fold the claws",
+     "d": "Push opposite claws in turn so the stone stays centred, then burnish them tight to the dome."
+    }
+   ],
+   "specs": [
+    [
+     "Claws",
+     "4 for most; 5–6 for big or irregular stones"
+    ],
+    [
+     "Claw wire",
+     "0.8–1.2 mm"
+    ],
+    [
+     "Height",
+     "About a third up the dome"
+    ]
+   ],
+   "pitfalls": [
+    "Claws too short slip off the curve of the dome.",
+    "Pushing claws in sequence round the stone pulls it off centre: work across.",
+    "Uneven claw spacing looks wrong at once."
+   ],
+   "tips": [
+    "A low cabochon needs claws closer to the base than a tall one.",
+    "File a small groove inside the claw tip to help it grip the dome."
+   ],
+   "safety": [
+    "Wear eye protection when pushing claws."
+   ],
+   "eras": [
+    "victorian",
+    "arts-crafts",
+    "modern"
+   ],
+   "related": [
+    "prong-setting",
+    "bezel-setting",
+    "cabochon-cutting"
+   ],
+   "prereqs": [
+    "prong-setting",
+    "bezel-setting"
+   ],
+   "practice": [
+    "Set an oval glass cabochon in four claws.",
+    "Make claws from wire soldered to a base and set a cabochon in them."
+   ],
+   "checks": [
+    "The stone is held firmly and centred, with an even gap round the base.",
+    "Claw tips are smooth, rounded and tight to the stone.",
+    "The stone's surface has no scratches or chips from the pusher."
+   ]
+  },
+  {
+   "id": "hydraulic-press",
+   "discipline": "silver",
+   "title": "Hydraulic press forming",
+   "level": 3,
+   "time": "1–3 hours",
+   "summary": "Pressing sheet into shapes with a hydraulic press and dies, using urethane as a soft punch. Silhouette dies, pancake dies and matrix dies make domes, pillows and blanks quickly and repeatably.",
+   "tools": [
+    "Hydraulic jewellery press (10–20 tonne)",
+    "Urethane pads",
+    "Silhouette die cut from acrylic or MDF, or a pancake die",
+    "Steel plates"
+   ],
+   "materials": [
+    "Annealed sheet, 0.4–0.8 mm",
+    "Tape to hold sheet on the die"
+   ],
+   "steps": [
+    {
+     "t": "Make the die",
+     "d": "Cut the shape out of acrylic or MDF about 10–12 mm thick to make a silhouette die. Make it slightly larger than the finished form, and smooth the inside edges, as sharp edges can cut through the metal."
+    },
+    {
+     "t": "Prepare the metal",
+     "d": "Cut sheet (about 0.5–0.8 mm) larger than the die opening by at least 10 mm all round. Anneal and pickle it; soft metal presses deeper and more evenly."
+    },
+    {
+     "t": "Stack the press",
+     "d": "Tape the sheet over the die. Put the die on a steel plate, stack urethane pads on top of the metal, and a second steel plate above, all centred in the press."
+    },
+    {
+     "t": "Press in stages",
+     "d": "Pump the press slowly until the urethane pushes the metal into the die. Release, take it out and check. Anneal before pressing deeper, as the metal tears if pushed too far in one go."
+    },
+    {
+     "t": "Check the shape",
+     "d": "Look for a smooth, even form with no wrinkles or tears. Wrinkles at the edges mean the sheet is too small or not taped flat."
+    },
+    {
+     "t": "Trim and finish",
+     "d": "Saw off the flange round the shape, or keep it to solder to a back plate to make a hollow form."
+    }
+   ],
+   "specs": [
+    [
+     "Sheet",
+     "0.4–0.8 mm, annealed"
+    ],
+    [
+     "Press",
+     "10–20 tonne"
+    ],
+    [
+     "Die",
+     "Acrylic, MDF or steel"
+    ]
+   ],
+   "pitfalls": [
+    "Pressing too deep in one go tears the metal at the corners.",
+    "An off-centre stack tilts and can spring out of the press.",
+    "Hard metal wrinkles instead of stretching."
+   ],
+   "tips": [
+    "Press two halves and solder them together for a hollow pillow form.",
+    "Urethane of different hardness gives sharper or softer detail."
+   ],
+   "safety": [
+    "Keep fingers out of the press when pumping.",
+    "Wear eye protection: a misaligned stack can eject parts."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "doming-dapping",
+    "box-construction",
+    "annealing"
+   ],
+   "prereqs": [
+    "annealing",
+    "piercing-saw"
+   ],
+   "practice": [
+    "Press three shapes in copper using a cut-out die.",
+    "Press a pair of matching earring shapes."
+   ],
+   "checks": [
+    "The pressed shape is smooth and even, without tears.",
+    "Pairs match."
+   ]
+  },
+  {
+   "id": "planishing",
+   "discipline": "silver",
+   "title": "Planishing and hammered textures",
+   "level": 2,
+   "time": "30–90 min",
+   "summary": "Smoothing a formed surface with overlapping blows of a polished hammer over a polished stake, leaving small, even facets. Planishing hardens and refines raised work, and on flat pieces it gives a classic hand-hammered sparkle.",
+   "tools": [
+    "Planishing hammer with polished faces",
+    "Polished stakes or a steel block",
+    "Bench vise",
+    "Marker"
+   ],
+   "materials": [
+    "Annealed sheet or a raised form"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the hammer and stake",
+     "d": "Use a planishing hammer with a polished, slightly domed face, and a stake or block whose surface matches the shape you're planishing. Polish both; any mark on them transfers to the work."
+    },
+    {
+     "t": "Anneal the piece",
+     "d": "Anneal and pickle the piece, then clean it. Planishing hardens the metal as you go."
+    },
+    {
+     "t": "Hold the work on the stake",
+     "d": "Hold the piece so the spot being hit is exactly over the stake. If there's a gap underneath, the blow dents the metal instead of smoothing it."
+    },
+    {
+     "t": "Strike lightly and evenly",
+     "d": "Use light, even blows from the wrist with the hammer face flat to the surface. Each blow should leave a small shallow facet."
+    },
+    {
+     "t": "Work in a pattern",
+     "d": "Overlap each blow by about half in rows or a spiral, moving the piece between blows. A steady pattern gives an even surface; random blows leave patches."
+    },
+    {
+     "t": "Check in the light",
+     "d": "Look at the surface in raking light. Even, overlapping facets mean you're done; flat or deep spots need another light pass."
+    }
+   ],
+   "specs": [
+    [
+     "Blows",
+     "Light, even, overlapping"
+    ],
+    [
+     "Tools",
+     "Polished hammer and stakes"
+    ],
+    [
+     "Result",
+     "Work-hardened, faceted surface"
+    ]
+   ],
+   "pitfalls": [
+    "Hitting where the metal isn't on the stake stretches and dents it.",
+    "Uneven blows leave a patchy, rough texture.",
+    "Marked tools print every scratch onto the work."
+   ],
+   "tips": [
+    "Use the flat face for a smooth finish and the domed face for a bold texture.",
+    "A ring of marker lines helps keep each round of blows even."
+   ],
+   "safety": [
+    "Wear ear protection for long hammering sessions."
+   ],
+   "eras": [
+    "arts-crafts",
+    "modernist",
+    "modern"
+   ],
+   "related": [
+    "raising",
+    "forging-silver",
+    "stamping-texturing"
+   ],
+   "prereqs": [
+    "forging-silver",
+    "doming-dapping"
+   ],
+   "practice": [
+    "Planish a flat copper square with even, overlapping blows.",
+    "Planish a domed bowl shape on a stake."
+   ],
+   "checks": [
+    "The surface has even facets with no flat patches or deep marks.",
+    "The shape has not changed while being planished.",
+    "There's no stretched or thinned area."
+   ]
+  },
+  {
+   "id": "tumble-finishing",
+   "discipline": "finishing",
+   "title": "Tumbling and barrel finishing",
+   "level": 1,
+   "time": "1–4 hours",
+   "summary": "Polishing and work-hardening pieces by rolling them in a barrel with steel shot and a burnishing compound. It brightens chains, wire work and textured pieces that are hard to polish by hand, and it hardens jump rings and ear wires.",
+   "tools": [
+    "Rotary or vibratory tumbler",
+    "Stainless steel shot (mixed shapes)",
+    "Strainer"
+   ],
+   "materials": [
+    "Burnishing compound or a few drops of washing-up liquid",
+    "Water"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the pieces",
+     "d": "Finish filing and sanding first, then pickle and rinse. Tumbling brightens and hardens the surface but won't remove firescale, deep scratches or file marks."
+    },
+    {
+     "t": "Check what can go in",
+     "d": "Most metal pieces can be tumbled. Take out soft or porous stones like pearls, opal, turquoise and amber, and glued parts. Hard stones like diamond and sapphire are usually fine."
+    },
+    {
+     "t": "Load the barrel",
+     "d": "Fill the barrel about half full with mixed-shape stainless steel shot, cover it with water by about 1 cm, and add a few drops of burnishing compound or washing-up liquid."
+    },
+    {
+     "t": "Add the work",
+     "d": "Add the pieces without crowding them. Too many pieces knock against each other and leave marks."
+    },
+    {
+     "t": "Run it",
+     "d": "Tumble for 30 minutes to a few hours. Check after the first 30 minutes; longer times give a brighter, harder finish."
+    },
+    {
+     "t": "Rinse and dry",
+     "d": "Strain the shot and pieces over a sink with a strainer, rinse, and dry everything. Store the shot dry, or in water with a little compound, so it doesn't rust."
+    }
+   ],
+   "specs": [
+    [
+     "Shot",
+     "Stainless steel, mixed shapes"
+    ],
+    [
+     "Fill",
+     "About half shot, then water to cover"
+    ],
+    [
+     "Time",
+     "30 min to a few hours"
+    ]
+   ],
+   "pitfalls": [
+    "Soft stones such as pearls, opal, turquoise and amber get damaged.",
+    "Plain tap water in some areas leaves the work dull; use compound.",
+    "Rusty or dirty shot leaves grey marks."
+   ],
+   "tips": [
+    "Tumble chains and ear wires to harden them so they keep their shape.",
+    "Ceramic or plastic media remove material; steel shot only burnishes."
+   ],
+   "safety": [
+    "Use a tumbler with a sealed lid and a rubber barrel to keep noise down."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "filing-finishing",
+    "satin-finishes",
+    "byzantine-chain"
+   ],
+   "prereqs": [
+    "filing-finishing"
+   ],
+   "practice": [
+    "Tumble a chain and a textured piece for one hour, then two, and compare.",
+    "Tumble a piece before and after doing the file finish, to see what tumbling cannot hide."
+   ],
+   "checks": [
+    "Pieces come out bright and evenly hardened.",
+    "Fine textures and edges are still crisp.",
+    "No shot is stuck inside hollow parts or chain links."
+   ]
+  }
+ ]
+}
