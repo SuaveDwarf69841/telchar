@@ -617,24 +617,37 @@
    ],
    "steps": [
     {
-     "t": "Know the metal",
-     "d": "Test or confirm the karat and colour of the piece before you choose solder."
+     "t": "Why it matters",
+     "d": "A solder seam that is a different colour shows up as a thin line, especially once the piece is polished. Matching solder colour to the metal makes joins disappear."
     },
     {
-     "t": "Match the karat",
-     "d": "Use solder of the same karat as the piece; lower-karat solder may not meet hallmarking rules and can show."
+     "t": "Know the grades",
+     "d": "Solders come in grades by melting point: hard, medium, easy and extra easy for silver, or by carat and grade for gold. Lower-melting solders usually contain more zinc or cadmium-free substitutes and are often slightly whiter or yellower.",
+     "f": 0
     },
     {
-     "t": "Match the colour",
-     "d": "Use yellow, white or rose solder to match the alloy. White gold solder is needed on white gold."
+     "t": "Match the carat",
+     "d": "For gold, use solder of the same carat as the piece so it is hallmarkable, and of the same colour: yellow, white, rose or red."
     },
     {
-     "t": "Plan the order",
-     "d": "Plan which joints come first and use hard, then medium, then easy solder so earlier joints don't reflow."
+     "t": "Use the hardest that works",
+     "d": "Harder solders match colour better and leave fainter seams. Use hard for the first joins and only go down a grade when you must protect earlier joins."
     },
     {
-     "t": "Store and label",
-     "d": "Keep each solder in its own labelled container; mixed-up solder is a common source of failed joints."
+     "t": "Make tight joints",
+     "d": "The thinner the solder line, the less colour shows. File joints until no light passes through, and use small pallions."
+    },
+    {
+     "t": "Clean up the seam",
+     "d": "File and sand away excess solder before polishing. A blob left on the surface always shows, however well its colour matches."
+    },
+    {
+     "t": "Check in daylight",
+     "d": "Look at the joint under daylight or a daylight lamp after polishing; warm bench lights hide colour differences."
+    },
+    {
+     "t": "Fix a mismatch",
+     "d": "If a seam still shows, you can plate the piece (rhodium on white gold, or gold plate), but on silver it's usually better to re-solder with a better-matched grade."
     }
    ],
    "specs": [
@@ -682,6 +695,153 @@
     "Joints can't be seen.",
     "No earlier joint reflowed.",
     "Every solder is labelled."
+   ],
+   "figs": [
+    {
+     "cap": "Solder grades melt at different temperatures; use the hardest you can, because harder solders match the metal's colour more closely.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        110,
+        24,
+        97.9,
+        18
+       ],
+       "f": "gold",
+       "o": 1.0
+      },
+      {
+       "t": "hard",
+       "x": 104,
+       "y": 37,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "≈778°C",
+       "x": 213.9,
+       "y": 37,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        110,
+        52,
+        82.5,
+        18
+       ],
+       "f": "gold",
+       "o": 0.88
+      },
+      {
+       "t": "medium",
+       "x": 104,
+       "y": 65,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "≈750°C",
+       "x": 198.5,
+       "y": 65,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        110,
+        80,
+        66.0,
+        18
+       ],
+       "f": "gold",
+       "o": 0.76
+      },
+      {
+       "t": "easy",
+       "x": 104,
+       "y": 93,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "≈720°C",
+       "x": 182.0,
+       "y": 93,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        110,
+        108,
+        44.0,
+        18
+       ],
+       "f": "gold",
+       "o": 0.64
+      },
+      {
+       "t": "extra easy",
+       "x": 104,
+       "y": 121,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "≈680°C",
+       "x": 160.0,
+       "y": 121,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        110,
+        136,
+        161.15,
+        18
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "t": "sterling",
+       "x": 104,
+       "y": 149,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "≈893°C",
+       "x": 277.15,
+       "y": 149,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "approximate flow points for silver solders",
+       "x": 160,
+       "y": 172,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

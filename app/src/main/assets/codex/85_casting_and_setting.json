@@ -111,24 +111,38 @@
    ],
    "steps": [
     {
-     "t": "Plan the order",
-     "d": "Put heavier pieces near the base of the tree and lighter ones higher up."
+     "t": "What a tree is",
+     "d": "A wax tree is several wax models joined by sprues to a central wax trunk so they cast in one flask. Good trees cast cleanly and save time and metal."
+    },
+    {
+     "t": "Plan the flask",
+     "d": "Know the flask's height and diameter. Leave at least 6 mm of investment between the waxes and the flask wall, and about 10 to 12 mm above the top waxes.",
+     "f": 0
+    },
+    {
+     "t": "Weigh the waxes",
+     "d": "Weigh the finished tree, including the rubber base. Multiply the wax weight by the metal's density ratio (about 10.5 for sterling, 15 to 16 for 18 ct) and add the button for the metal you'll need."
     },
     {
      "t": "Sprue each piece",
-     "d": "Attach a sprue to the thickest part of each wax, so metal flows from thick to thin."
+     "d": "Attach each wax at its thickest part with a sprue thick enough to feed it, angled up and away from the trunk at about 45 degrees. When the flask is turned over for casting, metal then runs downhill from the trunk into each piece."
     },
     {
-     "t": "Angle the sprues",
-     "d": "Fix sprues to the trunk angled upward at about 45°, so metal flows down and outward."
+     "t": "Build from the top down",
+     "d": "Start with the heaviest pieces near the base and finer pieces higher up, spiralling round the trunk so nothing touches its neighbour.",
+     "f": 0
     },
     {
-     "t": "Check clearances",
-     "d": "Keep pieces at least 5–10 mm from each other, from the flask wall and from the top of the investment."
+     "t": "Keep gaps",
+     "d": "Leave a few millimetres between pieces so investment fills between them. Touching waxes cast as one lump."
     },
     {
-     "t": "Weigh",
-     "d": "Weigh the finished tree, subtract the base, and multiply by the metal's density ratio to know how much metal to melt, plus extra for the button."
+     "t": "Seal the joins",
+     "d": "Smooth each join with a hot tool so it has no crease or gap, because sharp joins trap investment and cause flaws."
+    },
+    {
+     "t": "Clean and invest",
+     "d": "Dip the tree in debubbliser, let it dry, then invest under vacuum."
     }
    ],
    "specs": [
@@ -176,6 +190,181 @@
     "Sprues are attached at the thickest part of each piece.",
     "Pieces don't touch each other or the flask wall.",
     "Joins are smooth, with no gaps or sharp corners."
+   ],
+   "figs": [
+    {
+     "cap": "A wax tree: sprues angle up and out from the trunk at about 45°, heavy pieces low, fine pieces high, with space all round.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        150,
+        20,
+        10,
+        140
+       ],
+       "f": "ember",
+       "o": 0.7
+      },
+      {
+       "p": "M120,160 l70,0 l-10,10 l-50,0 z",
+       "f": "steel"
+      },
+      {
+       "t": "rubber base",
+       "x": 155,
+       "y": 178,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        155,
+        130,
+        125,
+        108
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        115,
+        100,
+        12
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        155,
+        115,
+        185,
+        93
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        195,
+        85,
+        11
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        155,
+        95,
+        125,
+        73
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        115,
+        65,
+        10
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        155,
+        80,
+        185,
+        58
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        195,
+        50,
+        9
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        155,
+        60,
+        125,
+        38
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        115,
+        30,
+        8
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        155,
+        45,
+        185,
+        23
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "c": [
+        195,
+        15,
+        7
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "≥ 6 mm to wall",
+       "x": 270,
+       "y": 60,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        250,
+        20,
+        250,
+        160
+       ],
+       "s": "mith",
+       "d": true,
+       "w": 1
+      },
+      {
+       "l": [
+        60,
+        20,
+        60,
+        160
+       ],
+       "s": "mith",
+       "d": true,
+       "w": 1
+      }
+     ]
+    }
    ]
   },
   {

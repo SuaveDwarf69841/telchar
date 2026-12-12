@@ -409,28 +409,38 @@
    ],
    "steps": [
     {
-     "t": "Catch it",
-     "d": "Use a bench tray or skin under the pin to catch filings and offcuts."
+     "t": "What lemel is",
+     "d": "Lemel is the filings, sawdust, sweepings and scrap from the bench. With precious metals, it adds up to real money over a year, so good shops collect everything."
     },
     {
-     "t": "Keep metals apart",
-     "d": "Empty the tray into a jar for that metal and karat before switching to another metal."
+     "t": "Separate by metal",
+     "d": "Keep a separate catch for silver, each gold colour and carat, and platinum. Mixed metals are worth less and cost more to refine.",
+     "f": 0
     },
     {
-     "t": "Clean scrap",
-     "d": "Keep clean solid offcuts separately; they can often be melted and reused directly."
+     "t": "Use a bench skin or tray",
+     "d": "Work over a bench skin or drawer that catches filings. Empty it into the right jar at the end of every day."
+    },
+    {
+     "t": "Keep clean scrap apart",
+     "d": "Clean offcuts of sheet and wire can be re-melted at the bench. Keep them apart from lemel, which has steel, emery and solder mixed in."
     },
     {
      "t": "Remove steel",
-     "d": "Pass a magnet through filings to pull out broken saw blades and steel bits."
+     "d": "Pass a magnet through lemel, wrapped in a plastic bag, to remove steel from broken saw blades and burs."
     },
     {
-     "t": "Collect polishing dust",
-     "d": "Keep used polishing mops and dust from the polishing motor; they contain metal too."
+     "t": "Collect the rest",
+     "d": "Floor sweeps, polishing dust, used sandpaper, and the water from hand washing can all go to a refiner. Big workshops filter their sink water."
     },
     {
      "t": "Send to a refiner",
-     "d": "Send filings and sweeps to a refiner when there is enough to be worth it."
+     "d": "When you have enough, send each type to a refiner. They assay it and pay or credit you for the metal, minus a fee. Ask for the assay report.",
+     "f": 0
+    },
+    {
+     "t": "Don't melt dirty lemel",
+     "d": "Melting lemel at the bench traps steel, emery and solder in the metal and makes brittle, porous ingots. It's better refined."
     }
    ],
    "specs": [
@@ -477,6 +487,159 @@
    "checks": [
     "No metal is mixed between jars.",
     "Your floor and lap stay clear of filings at the end of a session."
+   ],
+   "figs": [
+    {
+     "cap": "Separate catches for each metal mean better returns. Magnet out the steel, then send lemel to a refiner for assay.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        60,
+        50,
+        70
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        30,
+        100,
+        50,
+        30
+       ],
+       "f": "silver",
+       "o": 0.5
+      },
+      {
+       "t": "silver",
+       "x": 55,
+       "y": 150,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        60,
+        50,
+        70
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        100,
+        100,
+        50,
+        30
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "t": "9 ct",
+       "x": 125,
+       "y": 150,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        170,
+        60,
+        50,
+        70
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        170,
+        100,
+        50,
+        30
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "t": "18 ct",
+       "x": 195,
+       "y": 150,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        240,
+        60,
+        50,
+        70
+       ],
+       "s": "metal",
+       "w": 2
+      },
+      {
+       "r": [
+        240,
+        100,
+        50,
+        30
+       ],
+       "f": "metal",
+       "o": 0.5
+      },
+      {
+       "t": "platinum",
+       "x": 265,
+       "y": 150,
+       "c": "metal",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "one jar per metal",
+       "x": 160,
+       "y": 40,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        100,
+        166,
+        230,
+        166
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "p": "M230,166 l-7,-4 l0,8 z",
+       "f": "mith",
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "refiner",
+       "x": 238,
+       "y": 170,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

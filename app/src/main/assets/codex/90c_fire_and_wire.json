@@ -120,28 +120,38 @@
    ],
    "steps": [
     {
-     "t": "Prepare the blank",
-     "d": "Dome the blank slightly, clean it, and counter-enamel the back."
+     "t": "What it is",
+     "d": "Grisaille is painted enamel in shades of grey: white enamel built up in thin layers over a dark ground, so thin areas look grey and thick areas look white, like a drawing in light. It was developed in Limoges in the 16th century."
     },
     {
-     "t": "Lay the ground",
-     "d": "Fire a smooth, even coat of dark enamel on the front, in two coats if needed."
+     "t": "Prepare the ground",
+     "d": "Counter-enamel the back, then fire a smooth, even coat of dark blue or black enamel on the front. The darker the ground, the more range your greys will have."
     },
     {
-     "t": "Paint the first layer",
-     "d": "Mix the white with medium and paint the lightest areas very thinly, then fire."
+     "t": "Grind the white",
+     "d": "Grind a fine white painting enamel or Limoges white to a smooth paste with water, glycerine or an oil medium, so it can be painted in thin washes.",
+     "f": 0
     },
     {
-     "t": "Build the lights",
-     "d": "Add thin layers only where it should be lighter, firing between each one; the more layers, the whiter."
+     "t": "Lay in the light areas",
+     "d": "With a fine brush or needle, apply a thin layer of white over the areas that will be lightest. Dry it, then fire briefly at a slightly lower temperature than the ground."
     },
     {
-     "t": "Sharpen the details",
-     "d": "Scratch through unfired white with a needle for crisp lines and edges."
+     "t": "Build up layers",
+     "d": "Add more white only where you want it lighter, firing after each layer. Each firing makes those areas brighter; six to ten firings are common.",
+     "f": 0
     },
     {
-     "t": "Finish",
-     "d": "A final thin coat of clear flux can add depth and protect the surface."
+     "t": "Draw with a needle",
+     "d": "Scratch through unfired white with a needle or quill to draw fine dark lines, like an engraving in reverse."
+    },
+    {
+     "t": "Add touches",
+     "d": "Touch in gold or a little colour at the end if you want, fired last at the lowest temperature."
+    },
+    {
+     "t": "Protect it",
+     "d": "Finish with a clear flux layer if the design calls for it. Grisaille is a painting; handle and set it so the enamel isn't knocked or flexed."
     }
    ],
    "specs": [
@@ -188,6 +198,131 @@
    "checks": [
     "Smooth shading from white to dark.",
     "No cracks or chalky patches."
+   ],
+   "figs": [
+    {
+     "cap": "Grisaille: thin white over a dark ground reads as grey; more layers in one place make it lighter, giving a drawing in light and shade.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        30,
+        280,
+        90
+       ],
+       "f": "void",
+       "s": "line"
+      },
+      {
+       "r": [
+        30,
+        40,
+        44,
+        70
+       ],
+       "f": "silver",
+       "o": 0.15
+      },
+      {
+       "r": [
+        84,
+        40,
+        44,
+        70
+       ],
+       "f": "silver",
+       "o": 0.32999999999999996
+      },
+      {
+       "r": [
+        138,
+        40,
+        44,
+        70
+       ],
+       "f": "silver",
+       "o": 0.51
+      },
+      {
+       "r": [
+        192,
+        40,
+        44,
+        70
+       ],
+       "f": "silver",
+       "o": 0.6900000000000001
+      },
+      {
+       "r": [
+        246,
+        40,
+        44,
+        70
+       ],
+       "f": "silver",
+       "o": 0.87
+      },
+      {
+       "t": "1",
+       "x": 52,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "2",
+       "x": 106,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "3",
+       "x": 160,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "4",
+       "x": 214,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "5",
+       "x": 268,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "layers of white",
+       "x": 160,
+       "y": 148,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "dark ground",
+       "x": 160,
+       "y": 24,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -211,28 +346,37 @@
    ],
    "steps": [
     {
-     "t": "Make the gold part",
-     "d": "Make the gold bezel or detail and close any seams with gold solder first."
+     "t": "What it is",
+     "d": "Adding gold accents to silver: soldered gold elements, fused gold, or a sheet of gold laminated to silver. It's a classic way to add warmth and value without making the whole piece in gold."
     },
     {
-     "t": "Fit it",
-     "d": "File the base of the gold part to sit flat on the silver with no gaps."
+     "t": "Pick a method",
+     "d": "Solder small gold parts like bezels, granules or wire onto silver with silver solder. For bigger areas, fuse gold foil (keum-boo) or diffusion-bond gold sheet to silver.",
+     "f": 0
     },
     {
-     "t": "Place the solder",
-     "d": "Flux both and put hard silver solder pallions on the silver, touching the gold."
+     "t": "Watch melting points",
+     "d": "Silver melts below most golds, so heat both together. Point the flame at the silver base and let the heat reach the gold. Use hard silver solder; gold solder flows too close to sterling's melting point."
     },
     {
-     "t": "Heat the silver",
-     "d": "Heat the silver base from beneath or around; the larger silver mass takes longer to come up to heat."
+     "t": "Clean the contact",
+     "d": "Both metals must be clean and touching closely. Sand the gold part flat and check there's no gap."
     },
     {
-     "t": "Watch the flow",
-     "d": "Stop as soon as the solder runs along the joint."
+     "t": "Solder",
+     "d": "Flux, place small pallions of silver solder next to the gold, and heat the whole piece evenly until the solder flows under the gold."
     },
     {
-     "t": "Clean up",
-     "d": "Pickle, then clean the joint, keeping files away from the gold where you can."
+     "t": "Pickle with care",
+     "d": "Pickle normally. Gold is unaffected, but avoid steel tweezers in pickle, which copper-plate the silver."
+    },
+    {
+     "t": "Finish separately",
+     "d": "Polish with separate mops for gold and silver if you can, so silver compound doesn't dull the gold."
+    },
+    {
+     "t": "Oxidise last",
+     "d": "If you oxidise the silver with liver of sulphur, gold stays bright, giving strong contrast. Wipe gold areas afterwards."
     }
    ],
    "specs": [
@@ -281,6 +425,109 @@
     "The gold part sits flat with no gap.",
     "Solder doesn't show on the gold.",
     "The gold hasn't overheated or changed colour."
+   ],
+   "figs": [
+    {
+     "cap": "Ways to add gold to silver: solder small gold parts on, fuse gold foil (keum-boo), or bond a sheet for larger areas.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        90,
+        80,
+        40
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "soldered bezel",
+       "x": 60,
+       "y": 150,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        90,
+        80,
+        40
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "keum-boo foil",
+       "x": 160,
+       "y": 150,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        220,
+        90,
+        80,
+        40
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "bonded sheet",
+       "x": 260,
+       "y": 150,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        42,
+        74,
+        36,
+        16
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        60,
+        70,
+        10
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M140,90 l15,-10 l20,4 l10,6 z",
+       "f": "gold"
+      },
+      {
+       "r": [
+        220,
+        82,
+        80,
+        8
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "gold",
+       "x": 160,
+       "y": 40,
+       "c": "gold",
+       "a": "m",
+       "z": 12
+      }
+     ]
+    }
    ]
   },
   {
@@ -305,28 +552,37 @@
    ],
    "steps": [
     {
+     "t": "How it works",
+     "d": "In vacuum casting the flask sits on a perforated table connected to a vacuum pump. When you pour, the vacuum draws air out through the porous investment, pulling metal into fine detail. It is simpler and gentler than centrifugal casting.",
+     "f": 0
+    },
+    {
      "t": "Prepare the flask",
-     "d": "Wrap a perforated flask with tape, fit the wax tree and invest it, vacuuming the investment to remove bubbles."
+     "d": "Use perforated flasks or solid flasks with a rubber boot, and invest under vacuum. After burnout, the flask must be at the right casting temperature: cooler for heavy pieces, hotter for fine ones."
     },
     {
-     "t": "Burn out",
-     "d": "Burn out on the investment maker's schedule and hold at casting temperature."
+     "t": "Check the seal",
+     "d": "Put the flask on the silicone pad, start the pump and check the gauge reads near full vacuum, around 25 to 29 inHg. A poor reading means a leak at the pad or a cracked flask."
     },
     {
-     "t": "Melt",
-     "d": "Melt clean metal and bring it to pouring temperature."
+     "t": "Melt the metal",
+     "d": "Melt the metal in a crucible with a little flux, skimming any dross. Bring it slightly above its flow point so it stays liquid while you pour."
     },
     {
-     "t": "Seat the flask",
-     "d": "Remove the tape, place the hot flask on the vacuum table and switch on the vacuum."
+     "t": "Pour steadily",
+     "d": "With the vacuum on, pour in one steady stream into the sprue button. Don't stop and start; a break in the stream traps air."
     },
     {
-     "t": "Pour",
-     "d": "Pour steadily into the button; keep the vacuum on for a short time after."
+     "t": "Hold the vacuum",
+     "d": "Keep the vacuum on for 30 to 60 seconds while the metal solidifies."
     },
     {
      "t": "Cool and quench",
-     "d": "Let the flask rest until the button loses its red glow, then quench to break out the investment."
+     "d": "Wait for the button to lose its red glow, then quench the flask in water. The investment breaks up in the water."
+    },
+    {
+     "t": "Inspect",
+     "d": "Clean, then look for porosity, misruns and fins. Porosity at the thickest part usually means the sprue was too thin or the metal too hot."
     }
    ],
    "specs": [
@@ -353,8 +609,8 @@
     "Keep a log of flask and metal temperatures with each result."
    ],
    "safety": [
-    "Wear a face shield, leather gloves and an apron; molten metal can spit.",
-    "Clear the floor of trip hazards around the furnace."
+    "Full face shield, leather gloves and apron when pouring.",
+    "Check the floor around the caster is dry."
    ],
    "eras": [
     "modern"
@@ -373,6 +629,104 @@
    "checks": [
     "All pieces filled completely.",
     "The surface is smooth."
+   ],
+   "figs": [
+    {
+     "cap": "Vacuum casting: the pump pulls air out through the investment so molten metal fills the cavity when you pour.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        120,
+        40,
+        80,
+        100
+       ],
+       "f": "silver",
+       "o": 0.25,
+       "s": "line"
+      },
+      {
+       "p": "M150,40 l20,0 l-5,20 l-10,0 z",
+       "f": "ember"
+      },
+      {
+       "p": "M160,60 l0,15 M140,75 l40,0 l0,25 l-40,0 z",
+       "s": "ember",
+       "w": 2,
+       "f": "ember",
+       "o": 0.4
+      },
+      {
+       "r": [
+        90,
+        140,
+        140,
+        10
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "silicone pad",
+       "x": 160,
+       "y": 162,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        230,
+        145,
+        290,
+        145
+       ],
+       "s": "blue",
+       "w": 3
+      },
+      {
+       "t": "to pump",
+       "x": 290,
+       "y": 138,
+       "c": "blue",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        120,
+        160,
+        138
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "p": "M160,138 l-4,-7 l8,0 z",
+       "f": "blue",
+       "s": "blue",
+       "w": 1
+      },
+      {
+       "t": "air drawn out",
+       "x": 260,
+       "y": 100,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "pour",
+       "x": 160,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -395,32 +749,38 @@
    ],
    "steps": [
     {
-     "t": "Choose stones",
-     "d": "Use only stones known to survive casting; most coloured stones, pearls and organics do not."
+     "t": "What it is",
+     "d": "Stone-in-place casting means setting stones in the wax before investing, so the metal flows around them and the piece comes out of the flask already set. It saves setting time on pavé or channel work, but only some stones survive it."
     },
     {
-     "t": "Set in wax",
-     "d": "Set stones firmly in the wax with enough wax around the girdle to hold them."
+     "t": "Pick stones that survive",
+     "d": "Use stones that tolerate the burnout heat and thermal shock: diamond, lab corundum (ruby and sapphire), cubic zirconia and some spinels. Avoid emerald, opal, pearl, tanzanite, topaz and most included stones, which crack or change colour.",
+     "f": 0
     },
     {
-     "t": "Invest",
-     "d": "Invest with an investment made for stone-in-place casting."
+     "t": "Use the right investment",
+     "d": "Use a phosphate-bonded or a stone-in-place gypsum investment that is made for this. Ordinary gypsum investment can stain or etch stones at burnout temperatures."
     },
     {
-     "t": "Burn out lower",
-     "d": "Use a lower peak burnout temperature than usual, as the investment maker advises."
+     "t": "Set the stones in wax",
+     "d": "Cut seats in the wax with a heated tool or bur so each stone sits with its girdle held. The wax must grip slightly over the girdle, and every stone needs open space beneath its culet so investment can fill around it."
     },
     {
-     "t": "Cast",
-     "d": "Cast as normal."
+     "t": "Sprue and invest",
+     "d": "Sprue as usual, then invest under vacuum so no bubbles cling to the stones. The investment will hold the stones in position once the wax burns out.",
+     "f": 0
     },
     {
-     "t": "Cool slowly",
-     "d": "Let the flask cool in air before breaking out; never quench, or the stones may crack."
+     "t": "Burn out at a lower peak",
+     "d": "Run a burnout cycle with a lower maximum, often around 600 to 650 °C instead of 730 °C or more, and hold long enough to remove all wax. Too hot a peak clouds or cracks stones."
     },
     {
-     "t": "Check every stone",
-     "d": "Check each stone under the loupe for cracks, cloudiness or looseness, and tighten if needed."
+     "t": "Cast and cool slowly",
+     "d": "Cast at the lowest metal temperature that still fills. Let the flask cool on its own until the button is dark; quenching hot shocks the stones."
+    },
+    {
+     "t": "Clean and tighten",
+     "d": "Break out the investment gently, clean, then check every stone under magnification. Metal shrinks as it cools, so some stones may need a light push with a setting tool."
     }
    ],
    "specs": [
@@ -447,7 +807,8 @@
     "Lab-grown stones are often used to keep costs down."
    ],
    "safety": [
-    "Normal casting protection: face shield, gloves, apron."
+    "Hot flasks and molten metal: wear face protection, leather gloves and an apron.",
+    "Phosphate investments contain silica; mix under extraction or wearing a respirator."
    ],
    "eras": [
     "modern"
@@ -465,6 +826,92 @@
    ],
    "checks": [
     "All stones are clear and tight after casting."
+   ],
+   "figs": [
+    {
+     "cap": "Stone-in-place: stones are seated in the wax, the investment fills under and around them, and the metal replaces the wax, holding the stones as it cools.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        30,
+        280,
+        130
+       ],
+       "f": "silver",
+       "o": 0.25,
+       "s": "line"
+      },
+      {
+       "t": "investment",
+       "x": 290,
+       "y": 150,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "r": [
+        60,
+        74,
+        200,
+        18
+       ],
+       "f": "ember",
+       "o": 0.55
+      },
+      {
+       "t": "wax, then metal",
+       "x": 160,
+       "y": 122,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M88,80 l24,0 l-6,-8 l-12,0 z M88,80 l12,22 l12,-22",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "p": "M128,80 l24,0 l-6,-8 l-12,0 z M128,80 l12,22 l12,-22",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "p": "M168,80 l24,0 l-6,-8 l-12,0 z M168,80 l12,22 l12,-22",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "p": "M208,80 l24,0 l-6,-8 l-12,0 z M208,80 l12,22 l12,-22",
+       "f": "mith",
+       "o": 0.55,
+       "s": "mith"
+      },
+      {
+       "t": "stones gripped over the girdle",
+       "x": 160,
+       "y": 60,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "space under each culet",
+       "x": 160,
+       "y": 174,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

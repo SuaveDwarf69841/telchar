@@ -283,24 +283,38 @@
    ],
    "steps": [
     {
-     "t": "Choose the tip",
-     "d": "Use a polished flat or slightly cupped tip. Any mark on the tip transfers to the metal."
+     "t": "What it is",
+     "d": "Hammer setting uses a small hammer handpiece on a flex shaft, or a hand hammer and punch, to tap a bezel or prongs over a stone. It is fast and even, and good for thick bezels that are hard to push by hand."
     },
     {
-     "t": "Set the strength low",
-     "d": "Start with the lowest impact and raise it only if the metal won't move."
+     "t": "Choose stones carefully",
+     "d": "Only use stones that take vibration: diamond, sapphire, ruby and most hard quartz. Avoid emerald, opal and anything included or fragile."
     },
     {
-     "t": "Work opposite points",
-     "d": "As in hand setting, push north, south, east and west first to lock the stone, then work in between."
+     "t": "Prepare the setting",
+     "d": "Cut the seat so the stone sits level and snug. Thin the top of the bezel with a file so it bends easily, leaving it thicker at the base."
     },
     {
-     "t": "Angle the tip",
-     "d": "Hold the tip at about 45° to the bezel and move it along steadily so the bezel goes over evenly."
+     "t": "Shape the punch",
+     "d": "Polish the hammer tip or punch and shape it with a slight angle so it strikes the metal, not the stone. A rough tip leaves marks.",
+     "f": 0
     },
     {
-     "t": "Finish by hand",
-     "d": "Smooth the bezel with a burnisher or file and check the stone is tight and level."
+     "t": "Tap opposite points",
+     "d": "Hold the piece firmly in a ring clamp or setting block. Tap the bezel at 12, 6, 3 and 9 o'clock, then between, angling the tip about 45 degrees down onto the bezel.",
+     "f": 0
+    },
+    {
+     "t": "Work round in passes",
+     "d": "Go round several times, each pass at a steeper angle, until the bezel is tight against the stone all round. Low power and many light blows work better than a few hard ones."
+    },
+    {
+     "t": "Clean up",
+     "d": "File, then burnish the top edge of the bezel and polish. The hammer leaves tiny facets that a burnisher smooths out."
+    },
+    {
+     "t": "Check",
+     "d": "Push the stone with a pin and look under magnification for gaps or cracks."
     }
    ],
    "specs": [
@@ -345,6 +359,100 @@
     "The bezel is even and tight all round.",
     "No tool marks or dents.",
     "The stone is undamaged and level."
+   ],
+   "figs": [
+    {
+     "cap": "Hammer setting: the tip strikes the bezel at about 45° in opposite pairs, then round in passes, closing the metal evenly onto the stone.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        80,
+        90,
+        20,
+        60
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        220,
+        90,
+        20,
+        60
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M100,110 L220,110 L200,92 L120,92 Z",
+       "f": "mith",
+       "o": 0.5,
+       "s": "mith"
+      },
+      {
+       "p": "M100,110 L160,150 L220,110",
+       "f": "mith",
+       "o": 0.3,
+       "s": "mith"
+      },
+      {
+       "p": "M30,30 L82,86",
+       "s": "steel",
+       "w": 8
+      },
+      {
+       "t": "hammer tip ~45°",
+       "x": 40,
+       "y": 22,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "c": [
+        160,
+        50,
+        30
+       ],
+       "s": "muted",
+       "d": true,
+       "w": 1
+      },
+      {
+       "t": "1",
+       "x": 160,
+       "y": 16,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "2",
+       "x": 160,
+       "y": 92,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "3",
+       "x": 198,
+       "y": 54,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "4",
+       "x": 122,
+       "y": 54,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

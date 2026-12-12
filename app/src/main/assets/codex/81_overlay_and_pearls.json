@@ -400,24 +400,37 @@
    ],
    "steps": [
     {
-     "t": "Fit the peg",
-     "d": "Cut the peg so it reaches about two-thirds into the pearl's drill hole without bottoming out."
+     "t": "What it is",
+     "d": "A pearl cup is a small cup with a central peg. A half-drilled pearl is glued onto the peg so it sits in the cup. It is the standard way to mount pearls in earrings, pendants and rings."
     },
     {
-     "t": "Roughen the peg",
-     "d": "Nick or twist the peg lightly so the glue has something to grip."
+     "t": "Pick the cup",
+     "d": "Choose a cup slightly smaller than the pearl's diameter so the edge hides under the pearl. Peg wire is usually 0.7 to 1.0 mm.",
+     "f": 0
     },
     {
-     "t": "Check the fit",
-     "d": "Push the pearl on dry; it should sit down into the cup with no gap."
+     "t": "Check the drill hole",
+     "d": "The pearl should be half-drilled to about two-thirds of its depth with a hole that fits the peg snugly. Open it carefully with a fine drill if needed, by hand or at low speed, under water."
+    },
+    {
+     "t": "Rough the peg",
+     "d": "Score the peg with a file or twist it with pliers so the glue has something to grip. Some setters solder a tiny barb or twist the peg into a spiral."
+    },
+    {
+     "t": "Trim the peg",
+     "d": "Trim the peg so the pearl seats fully against the cup without the peg touching the bottom of the hole."
     },
     {
      "t": "Glue",
-     "d": "Mix a small amount of epoxy, put a little into the hole and a trace on the peg, then press the pearl on and turn it to line it up."
+     "d": "Use a two-part epoxy made for pearls. Put a small drop in the hole, not on the peg, so excess doesn't squeeze out over the nacre."
     },
     {
-     "t": "Clean and cure",
-     "d": "Wipe away any glue that squeezes out, and leave it to cure fully before wear."
+     "t": "Seat and cure",
+     "d": "Push the pearl on, turn it so its best side faces out, wipe any glue at once and leave it to cure fully, usually 24 hours."
+    },
+    {
+     "t": "Never heat afterwards",
+     "d": "Pearls are damaged by heat, acid and solvents. Do all soldering, polishing and pickling before the pearl goes on."
     }
    ],
    "specs": [
@@ -468,6 +481,126 @@
     "The pearl sits straight and fully down in the cup.",
     "There's no glue showing round the edge.",
     "The pearl doesn't turn when you twist it gently."
+   ],
+   "figs": [
+    {
+     "cap": "A pearl cup: the half-drilled pearl fits on a roughened peg, held with a little epoxy, its edge hiding the cup.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        70,
+        50
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "p": "M160,120 l0,-70",
+       "s": "void",
+       "w": 6,
+       "o": 0.5
+      },
+      {
+       "t": "drill hole ⅔ deep",
+       "x": 300,
+       "y": 30,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "p": "M118,108 Q160,150 202,108",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "r": [
+        157,
+        60,
+        6,
+        60
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        155,
+        70,
+        165,
+        74
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        155,
+        78,
+        165,
+        82
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        155,
+        86,
+        165,
+        90
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        155,
+        94,
+        165,
+        98
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        155,
+        102,
+        165,
+        106
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "roughened peg",
+       "x": 60,
+       "y": 90,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "cup",
+       "x": 230,
+       "y": 130,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "epoxy in the hole",
+       "x": 160,
+       "y": 168,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

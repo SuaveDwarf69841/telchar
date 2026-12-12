@@ -208,24 +208,38 @@
    ],
    "steps": [
     {
-     "t": "Seal the form",
-     "d": "Seal organic material with lacquer so it doesn't absorb solution or rot."
+     "t": "What it is",
+     "d": "Electroforming builds up a thick layer of metal, usually copper, on a form by electroplating for many hours. It makes light, hollow pieces with organic textures that would be hard to fabricate."
+    },
+    {
+     "t": "Make the form",
+     "d": "Use wax, a leaf, a seed pod, a carved shape or a piece with stones. Seal porous forms with lacquer so they don't soak up the solution."
     },
     {
      "t": "Make it conductive",
-     "d": "Paint every surface you want metal on with conductive paint, joining it to a copper wire that will carry the current."
+     "d": "Paint the form with conductive paint, usually copper or graphite, in an even coat. Every area you paint will grow metal; gaps stay bare.",
+     "f": 0
     },
     {
-     "t": "Plate slowly",
-     "d": "Hang the form in the bath on the negative lead with copper anodes on the positive. Start at a low current so the first layer is even."
+     "t": "Attach the wire",
+     "d": "Fix a copper wire to the form so it touches the conductive paint, then paint over the join. This is where the current goes in."
     },
     {
-     "t": "Build thickness",
-     "d": "Keep plating for many hours, with agitation, until the copper skin is thick enough to be strong."
+     "t": "Set up the bath",
+     "d": "Use an acid copper sulphate solution with brighteners, a copper anode on the positive lead, and the form on the negative lead. Keep the solution moving with a pump or stirrer.",
+     "f": 0
+    },
+    {
+     "t": "Use low current",
+     "d": "Run a low, steady current for many hours, often 8 to 24. Too much current gives rough, burnt, nodular growth; too little is slow. Lift and check regularly."
+    },
+    {
+     "t": "Remove the form",
+     "d": "Once thick enough, rinse and remove wax forms by heating, or leave organic forms inside if sealed. Drill a small vent first if you'll heat it."
     },
     {
      "t": "Finish",
-     "d": "Rinse, trim, then file, polish or patinate. It can then be silver or gold plated."
+     "d": "Copper can be left raw, patinated, or plated with silver or gold. Plating a thin layer of precious metal over the copper is common."
     }
    ],
    "specs": [
@@ -252,8 +266,8 @@
     "Turn the piece now and then so the thickness builds evenly."
    ],
    "safety": [
-    "Acid copper baths contain sulphuric acid: gloves and goggles.",
-    "Ventilate the work area."
+    "Acid copper baths are corrosive: gloves, goggles and ventilation.",
+    "Store and dispose of solutions as hazardous waste."
    ],
    "eras": [
     "victorian",
@@ -274,6 +288,87 @@
    "checks": [
     "The deposit is even, without nodules or burnt spots.",
     "The form is strong enough to handle."
+   ],
+   "figs": [
+    {
+     "cap": "Electroforming: the painted form is on the negative lead and a copper anode on the positive; copper grows over the form for many hours.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        60,
+        200,
+        100
+       ],
+       "f": "blue",
+       "o": 0.15,
+       "s": "line"
+      },
+      {
+       "c": [
+        170,
+        110,
+        24
+       ],
+       "f": "void",
+       "s": "rose",
+       "w": 4
+      },
+      {
+       "t": "form + copper layer",
+       "x": 170,
+       "y": 150,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        90,
+        70,
+        12,
+        70
+       ],
+       "f": "rose"
+      },
+      {
+       "t": "anode (+)",
+       "x": 96,
+       "y": 54,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        170,
+        86,
+        170,
+        40
+       ],
+       "s": "ink",
+       "w": 2
+      },
+      {
+       "t": "wire (−)",
+       "x": 176,
+       "y": 40,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "acid copper sulphate",
+       "x": 160,
+       "y": 174,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
