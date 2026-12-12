@@ -34,6 +34,11 @@ PROJECTS = [
     {"name": "Tufa-cast pendant", "goal": ["tufa-casting", "pendant-bails"]},
     {"name": "Rose gold stacking rings", "goal": ["rose-gold", "stacking-rings"]},
     {"name": "Filigree bead necklace", "goal": ["filigree-doming", "filigree-beads"]},
+    {"name": "Forged silver spoon", "goal": ["spoon-forging", "planishing"]},
+    {"name": "Sunk silver dish", "goal": ["sinking"]},
+    {"name": "Link bracelet", "goal": ["link-bracelet"]},
+    {"name": "Micro pavé halo ring", "goal": ["micro-pave", "halo-setting"]},
+    {"name": "Selling your own work", "goal": ["commissions", "pricing-work", "jewellery-photography"]},
     {"name": "Bench jeweller's repair kit", "goal": ["shank-repair", "retipping-claws", "chain-repair", "ring-sizing"]},
 ]
 RANKS = [

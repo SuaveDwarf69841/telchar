@@ -160,6 +160,26 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     item(key = "pre-${r.id}") { TechniqueRow(r, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
                 }
             }
+            codex.tree?.let { tree ->
+                val left = tree.route(listOf(t.id)).count { it !in mastered }
+                item(key = "goal") {
+                    Row(
+                        Modifier
+                            .padding(horizontal = 16.dp, vertical = 8.dp)
+                            .border(1.dp, Forge.Gold.copy(alpha = 0.6f), SmallPlate)
+                            .clickable { progress.setGoal(listOf(t.id)); nav.tab("tree") }
+                            .padding(horizontal = 14.dp, vertical = 10.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text("★", color = Forge.Gold, style = MaterialTheme.typography.titleMedium)
+                        Spacer(Modifier.width(10.dp))
+                        Text(
+                            if (left == 0) "Mastered, along with everything it builds on" else "Set as goal: $left skill${if (left > 1) "s" else ""} to get here",
+                            style = MaterialTheme.typography.labelLarge, color = Forge.Gold,
+                        )
+                    }
+                }
+            }
             if (t.tools.isNotEmpty()) {
                 item {
                     Section("Tools", color)

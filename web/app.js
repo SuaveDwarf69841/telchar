@@ -130,7 +130,8 @@ const views = {
       (freeFigs.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Visual guide</div></div><div class="figs">${freeFigs.map(figSvg).join('')}</div>` : '') +
       (t.heat?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Heat map</div></div><div class="figs">${heatSvg(t.heat)}</div>` : '') +
       (t.specs?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Specifications</div></div><div class="specs" style="--accent:${a}">${t.specs.map(([k, v]) => `<div class="spec"><div class="lab">${esc(k)}</div><b>${esc(v)}</b></div>`).join('')}</div>` : '') +
-      ((t.prereqs || []).map(tech).filter(Boolean).length ? `<div class="sec" style="--accent:${a}"><div class="eb">Learn these first</div></div>${t.prereqs.map(tech).filter(Boolean).map(techRow).join('')}` : '') +
+      ((t.prereqs || []).map(tech).filter(Boolean).length ? `<div class="sec" style="--accent:${a}"><div class="eb">Learn these first</div></div>${t.prereqs.map(tech).filter(Boolean).map(techRow).join('')}` : '') + (C.tree ? (() => { const left = goalRoute([t.id]).filter(id => !P.mastered.has(id)).length;
+        return `<button class="goalbtn" data-gototree="${t.id}">★ ${left ? `Set as goal: ${left} skill${left > 1 ? 's' : ''} to get here` : 'Mastered, along with everything it builds on'}</button>`; })() : '') +
       (t.tools?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Tools</div></div><div class="tags">${t.tools.map(x => `<span class="tag" style="--c:var(--silver)">${esc(x)}</span>`).join('')}</div>` : '') +
       (t.materials?.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Materials</div></div><div class="tags">${t.materials.map(x => `<span class="tag" style="--c:var(--gold)">${esc(x)}</span>`).join('')}</div>` : '') +
       (t.steps?.length ? `<div class="sec row" style="--accent:${a}"><div class="eb grow">Bench procedure</div><button class="lab" data-reset="${t.id}" style="background:none;border:0;cursor:pointer;min-height:32px">${done}/${t.steps.length}${done ? ' ↺' : ''}</button></div>` +
@@ -399,10 +400,11 @@ function route(keepScroll) {
 }
 window.addEventListener('hashchange', () => { hist.push(location.hash); route(false); });
 S.addEventListener('click', ev => {
-  const b = ev.target.closest('[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel],[data-goal],[data-project]');
+  const b = ev.target.closest('[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel],[data-goal],[data-project],[data-gototree]');
   if (!b) return;
   if (b.dataset.treeview) { TREE.view = b.dataset.treeview; store.set('treeView', TREE.view); route(true); return; }
   if (b.dataset.goal !== undefined) { setGoal(b.dataset.goal ? [b.dataset.goal] : null); if (b.dataset.goal) { TREE.sel = b.dataset.goal; Object.assign(TREE.vb || {}, TREE.full || {}); } route(true); return; }
+  if (b.dataset.gototree) { setGoal([b.dataset.gototree]); TREE.sel = b.dataset.gototree; TREE.view = 'map'; if (TREE.vb && TREE.full) Object.assign(TREE.vb, TREE.full); location.hash = 'tree'; return; }
   if (b.dataset.project !== undefined) { ev.preventDefault(); const pj = C.tree.projects[+b.dataset.project]; setGoal(pj.goal, pj.name); TREE.sel = pj.goal.at(-1); Object.assign(TREE.vb || {}, TREE.full || {}); route(true); return; }
   if (b.dataset.treesel) { ev.preventDefault(); TREE.sel = b.dataset.treesel; const n = nodeOf(TREE.sel); if (n && TREE.vb) { const [x, y] = hxy(n); TREE.vb.x = x - TREE.vb.w / 2; TREE.vb.y = y - TREE.vb.h / 2; } route(true); return; }
   if (b.dataset.back !== undefined) { history.length > 1 ? history.back() : (location.hash = 'hall'); return; }
