@@ -17,7 +17,7 @@ Both renders come straight out of `tools/hero.py`: a US 6.5 platinum band with a
 Needs Blender 4.2 or newer (tested on Blender 5.3).
 
 1. Build the zips: `python blender/tools/package.py` (or download them from a release).
-2. **Add-on:** Blender > Edit > Preferences > Get Extensions > ⌄ menu > *Install from Disk…* and pick `telchar_forge-1.0.0.zip`.
+2. **Add-on:** Blender > Edit > Preferences > Get Extensions > ⌄ menu > *Install from Disk…* and pick `telchar_forge-1.1.0.zip`.
 3. **Branded workspace (optional):** Blender > ☰ > *Install Application Template…* and pick `telchar_forge_app_template.zip`. Then *File > New > Telchar Forge* starts Blender with the Telchar splash, the forge skin, a millimetre scene and trimmed workspaces (Forge, Sculpt & Model, Materials, Renders, Geometry Nodes, Scripting).
 4. **Skin only:** Preferences > Themes > *Install…* and pick `blender/theme/telchar_forge.xml`, or press **Skin** in the Telchar sidebar.
 

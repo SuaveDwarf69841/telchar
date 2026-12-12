@@ -6,7 +6,7 @@ Android app: both work in millimetres and share the same metals, stones and STL.
 bl_info = {
     "name": "Telchar Forge",
     "author": "Telchar",
-    "version": (1, 0, 0),
+    "version": (1, 1, 0),
     "blender": (4, 2, 0),
     "location": "3D View > Sidebar > Telchar, and Add > Telchar",
     "description": "Parametric jewellery CAD, GemCAD-style facet design, light return and studio rendering",
