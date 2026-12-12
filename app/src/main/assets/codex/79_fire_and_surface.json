@@ -19,28 +19,38 @@
    ],
    "steps": [
     {
-     "t": "Make tight joins",
-     "d": "Close each joint so the ends meet with no gap at all; fusing cannot bridge a gap the way solder can."
+     "t": "What fusing is",
+     "d": "Fusing joins metal by melting the surfaces together without solder. Fine silver and Argentium sterling fuse well because they don't form firescale; ordinary sterling is hard to fuse cleanly.",
+     "f": 0
+    },
+    {
+     "t": "Make tight joints",
+     "d": "The parts must touch completely. File joints flat so no light passes through."
+    },
+    {
+     "t": "Set up on a clean block",
+     "d": "Use a charcoal or ceramic block. Charcoal helps by reducing oxygen around the metal."
     },
     {
      "t": "Heat the whole piece",
-     "d": "Warm the whole piece evenly first so the join and its surroundings reach temperature together."
+     "d": "Bring the whole piece up to temperature with a bushy flame, not just the joint. Fine silver must be evenly hot to fuse."
     },
     {
-     "t": "Watch the surface",
-     "d": "Bring the flame close to the joint. When the surface goes glassy and shimmers, the metal is just melting."
+     "t": "Watch for the flash",
+     "d": "The surface of the metal goes shiny and liquid-looking: this is the moment of fusing. Move the flame along the joint as soon as you see it.",
+     "f": 0
     },
     {
-     "t": "Pull the flame",
-     "d": "Hold that flash for a moment until the joint flows together, then take the flame away at once."
+     "t": "Pull away quickly",
+     "d": "Lift the flame as soon as the joint flashes. A second longer and the metal balls up or melts through."
     },
     {
-     "t": "Let Argentium rest",
-     "d": "Fine silver can be quenched straight away. Let Argentium cool until it loses its glow before moving it, because it is weak when hot."
+     "t": "Argentium tips",
+     "d": "Argentium is fragile when red hot. Don't move or quench it while it's still glowing; let it cool to black first, and support it well."
     },
     {
-     "t": "Check the join",
-     "d": "Look for a line or a notch. If you can see one, the joint did not fully fuse; reheat it."
+     "t": "Check",
+     "d": "Look at the joint with a loupe: a good fuse is a smooth line with no gaps or pits. Fused fine silver jump rings make strong, solder-free chains."
     }
    ],
    "specs": [
@@ -91,6 +101,60 @@
     "The fused joint is strong and doesn't break when bent.",
     "The metal around the joint hasn't melted or balled up.",
     "The joint line is barely visible."
+   ],
+   "figs": [
+    {
+     "cap": "Fusing: heat the whole piece evenly, watch the joint go shiny and liquid at the surface, then lift the flame straight away.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        40
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "c": [
+        160,
+        50,
+        8
+       ],
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "t": "joint flashes",
+       "x": 160,
+       "y": 30,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M60,150 C70,120 100,110 120,100",
+       "s": "blue",
+       "w": 10,
+       "o": 0.5
+      },
+      {
+       "p": "M60,150 C70,124 96,114 116,104",
+       "s": "ember",
+       "w": 4
+      },
+      {
+       "t": "bushy flame round the whole ring",
+       "x": 160,
+       "y": 166,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

@@ -2007,28 +2007,38 @@
    ],
    "steps": [
     {
-     "t": "Choose the pitch",
-     "d": "Use softer pitch for deep repoussé and in cold rooms, harder pitch for fine chasing and in warm rooms."
+     "t": "What pitch does",
+     "d": "Chaser's pitch is a mix of resin, a filler like plaster or brick dust, and a softener like oil or tallow. It holds the metal firmly while giving way under the punches, so metal can be pushed into shapes.",
+     "f": 0
     },
     {
-     "t": "Warm the surface",
-     "d": "Warm the pitch surface gently with a soft flame or heat gun until it's soft, without boiling or smoking."
+     "t": "Choose the hardness",
+     "d": "Harder pitch suits fine detail and thin metal; softer pitch suits deep repoussé. Warm rooms soften pitch; add filler for harder, oil for softer."
+    },
+    {
+     "t": "Warm the pitch",
+     "d": "Warm the pitch surface with a soft torch flame until it's soft and sticky, without boiling or burning it. Burnt pitch smokes and goes brittle."
+    },
+    {
+     "t": "Prepare the metal",
+     "d": "Anneal the metal. Oil the back lightly, or bend the corners down, so it releases from the pitch more easily."
     },
     {
      "t": "Set the metal",
-     "d": "Oil the back of the metal lightly, press it into the soft pitch and push pitch up over the edges so it's held all round."
+     "d": "Press the metal onto the warm pitch and push pitch up over the edges to hold it. There must be no air under the metal.",
+     "f": 0
     },
     {
-     "t": "Let it cool",
-     "d": "Let the pitch cool and firm before chasing; soft pitch lets the metal sink unevenly."
+     "t": "Let it set",
+     "d": "Let the pitch cool until it's firm before working. Working on pitch that's too soft makes the metal sink."
     },
     {
-     "t": "Turn the piece",
-     "d": "To work from the other side, warm the pitch, lift the piece out, anneal and reset it face down, filling any hollows with pitch."
+     "t": "Remove it",
+     "d": "Warm the metal gently and lift it off with tweezers. Remove remaining pitch with heat or solvent."
     },
     {
-     "t": "Clean off",
-     "d": "Warm the piece gently and lift it out, then remove remaining pitch with oil or solvent before annealing."
+     "t": "Clean up",
+     "d": "Burn off thin pitch residue with a torch and pickle, or dissolve it with mineral spirits or turpentine."
     }
    ],
    "specs": [
@@ -2051,7 +2061,8 @@
     "Keep the bowl covered when not in use."
    ],
    "safety": [
-    "Burning pitch gives off harmful fumes; never let it smoke, and ventilate."
+    "Heat pitch gently and ventilate; burnt pitch fumes are harmful.",
+    "Hot pitch sticks to skin and burns; keep water nearby."
    ],
    "eras": [
     "ancient-egypt",
@@ -2075,6 +2086,63 @@
     "The metal sits firmly with no air under it.",
     "The pitch surface is smooth, not burnt.",
     "Removed pieces are completely clean."
+   ],
+   "figs": [
+    {
+     "cap": "Working on pitch: the annealed metal is pressed into warm pitch with no air beneath, and pitch is pushed up round its edges to hold it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,96 Q160,220 280,96 Z",
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "p": "M52,96 Q160,200 268,96 Z",
+       "f": "red",
+       "o": 0.6
+      },
+      {
+       "t": "pitch bowl",
+       "x": 160,
+       "y": 172,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        100,
+        88,
+        120,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M94,96 l8,-10 l6,10 z M212,96 l6,-10 l8,10 z",
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "t": "metal set in warm pitch",
+       "x": 160,
+       "y": 60,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "pitch pushed over edges",
+       "x": 300,
+       "y": 80,
+       "c": "red",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    }
    ]
   },
   {
@@ -2684,28 +2752,38 @@
    ],
    "steps": [
     {
-     "t": "Draw the design to size",
-     "d": "Draw the design at the exact size of the piece, checking that it fits the space and leaves room at the edges."
+     "t": "Why layout matters",
+     "d": "Most poor engraving is poorly laid out, not poorly cut. A good layout fits the space, flows with the piece's shape and has balanced spacing.",
+     "f": 0
     },
     {
-     "t": "Coat the metal",
-     "d": "Paint a thin, even coat of layout white on the clean metal and let it dry."
+     "t": "Measure the space",
+     "d": "Measure the area to engrave and draw it at full size on paper, including curves and borders."
+    },
+    {
+     "t": "Draw the design",
+     "d": "Sketch the design on paper, refining it until it fits the space and reads well from a distance."
+    },
+    {
+     "t": "Find the centre lines",
+     "d": "Mark the centre lines of the area on the metal with a fine scribe or marker. Symmetrical designs must line up with them."
     },
     {
      "t": "Transfer",
-     "d": "Draw directly on the white with a pencil, or trace the design onto tape or film, press it onto the metal and burnish so it transfers."
+     "d": "Coat the metal with a thin layer of transfer wax or white paint. Draw or scribe the design through it, or transfer a print by burnishing a reversed toner copy."
     },
     {
-     "t": "Scribe the lines",
-     "d": "Scribe over the transferred lines lightly so they survive handling. Use dividers for borders and centre lines."
+     "t": "Use guidelines",
+     "d": "For lettering, scribe light baselines and slant lines. For scrolls, draw the main spines first, then the leaves."
     },
     {
-     "t": "Plan the cuts",
-     "d": "Decide which lines are cut first, which are deeper, and which direction each cut runs so you always push away from finished work."
+     "t": "Check it",
+     "d": "Step back and look at the layout from a distance, and upside down. Adjust before cutting; scribed lines can be polished out, cuts can't.",
+     "f": 0
     },
     {
-     "t": "Check before cutting",
-     "d": "Look at the layout from a distance and in a mirror to catch spacing and symmetry errors."
+     "t": "Fix it",
+     "d": "Secure the layout by scribing over it lightly, so it doesn't rub off while you work."
     }
    ],
    "specs": [
@@ -2750,6 +2828,73 @@
     "The design is centred and fits the space.",
     "Letters are evenly spaced.",
     "The layout lines are clear enough to cut to."
+   ],
+   "figs": [
+    {
+     "cap": "Layout first: mark centre lines, then lay out the main spines of the design, then add leaves and detail.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        30,
+        260,
+        120
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "l": [
+        160,
+        30,
+        160,
+        150
+       ],
+       "s": "mith",
+       "w": 0.8,
+       "d": true
+      },
+      {
+       "l": [
+        30,
+        90,
+        290,
+        90
+       ],
+       "s": "mith",
+       "w": 0.8,
+       "d": true
+      },
+      {
+       "p": "M160,90 C190,60 230,60 250,90 C260,110 240,120 230,105",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "p": "M160,90 C130,60 90,60 70,90 C60,110 80,120 90,105",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "centre lines",
+       "x": 230,
+       "y": 140,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "main spines first",
+       "x": 160,
+       "y": 22,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

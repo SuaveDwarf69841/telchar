@@ -638,28 +638,38 @@
    ],
    "steps": [
     {
+     "t": "What it is",
+     "d": "Wet-packing means applying enamel as a wet paste with a small tool, instead of sifting it dry. It gives control over where each colour goes, which is essential for cloisonné and champlevé.",
+     "f": 0
+    },
+    {
      "t": "Wash the enamel",
-     "d": "Cover the enamel with distilled water, stir, let it settle, and pour off the cloudy water. Repeat until the water is clear. Fine dust makes transparents cloudy."
+     "d": "Put a little enamel in a dish, cover it with distilled water, swirl and pour off the cloudy water. Repeat until the water is clear; cloudy fines make enamel muddy."
     },
     {
-     "t": "Keep it damp",
-     "d": "Keep each colour in its own dish, just covered with water."
+     "t": "Keep it wet",
+     "d": "Keep each colour in its own dish under a little water. Label the dishes."
     },
     {
-     "t": "Pick up and place",
-     "d": "Pick up a small amount on the tool and lay it into the cell or area. Push it into corners and against the wires."
+     "t": "Pick up a little",
+     "d": "With a quill, fine brush or dental tool, pick up a small amount of wet enamel, about the size of a grain of rice."
     },
     {
-     "t": "Pack it down",
-     "d": "Tap the edge of the piece gently with the tool to settle the grains, then touch a tissue to the edge to draw out water."
+     "t": "Pack it in",
+     "d": "Lay the enamel into the cell and spread it to the walls, packing it gently so there are no gaps. Keep the layer thin and even, about the thickness of a few grains.",
+     "f": 0
     },
     {
-     "t": "Fill evenly",
-     "d": "Fill each cell level, slightly mounded, in thin layers. Several thin coats fire better than one thick one."
+     "t": "Draw off the water",
+     "d": "Touch the edge of the cell with a tissue to wick away extra water. Packed enamel should look damp, not wet."
     },
     {
-     "t": "Dry and fire",
-     "d": "Let it dry completely on top of the kiln, then fire."
+     "t": "Dry",
+     "d": "Let the piece dry on top of the kiln, or near it, until no moisture remains. Wet enamel bubbles and pops in the kiln."
+    },
+    {
+     "t": "Fire and repeat",
+     "d": "Fire, then pack and fire further thin layers until the cells are full."
     }
    ],
    "specs": [
@@ -709,6 +719,129 @@
     "Each colour stays in its own area.",
     "The fired surface is smooth with no bubbles.",
     "Transparents are clear, not cloudy."
+   ],
+   "figs": [
+    {
+     "cap": "Wet-packing: washed enamel is laid into each cell with a fine tool in a thin, even layer, then the extra water is wicked away with tissue.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        100,
+        260,
+        30
+       ],
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "r": [
+        30,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        95,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        160,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        225,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        290,
+        80,
+        4,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        34,
+        88,
+        61,
+        12
+       ],
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "r": [
+        99,
+        92,
+        61,
+        8
+       ],
+       "f": "green",
+       "o": 0.7
+      },
+      {
+       "p": "M180,30 L206,84",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "t": "quill / fine tool",
+       "x": 180,
+       "y": 22,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        240,
+        60,
+        40,
+        20
+       ],
+       "f": "ink",
+       "o": 0.8
+      },
+      {
+       "t": "tissue",
+       "x": 260,
+       "y": 52,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "thin, even layers",
+       "x": 160,
+       "y": 156,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
@@ -1365,28 +1498,38 @@
    ],
    "steps": [
     {
-     "t": "Assess the piece",
-     "d": "Check for stones, soft solder, glue, pearls or plated areas. If any are present, or the piece is valuable and old, plan a cold repair; refiring could destroy it."
+     "t": "Assess it",
+     "d": "Identify the type of enamel and metal, and the damage: chips, cracks, or loss. Check whether the piece has solder joints, stones or pearls that won't survive firing.",
+     "f": 0
     },
     {
-     "t": "Clean the damage",
-     "d": "Clean out the chip with a fine bur so the edges are sound and there's no loose enamel or dirt."
+     "t": "Decide: fire or cold",
+     "d": "If the piece can be fired safely, a fired repair is permanent and matches best. If not, use a cold repair with a coloured epoxy or resin made for enamel restoration."
     },
     {
-     "t": "Refire repair",
-     "d": "For pieces that can take heat, pack matching enamel into the chip, fire, stone and gloss fire. Test the colour on a tile first."
+     "t": "Clean the area",
+     "d": "Clean out the damaged area with a diamond bur or graver, removing loose enamel and dirt to sound enamel. Degrease."
+    },
+    {
+     "t": "Match the colour",
+     "d": "Make test tiles to match the colour, mixing enamels if needed. Old enamel colours may be hard to match exactly."
+    },
+    {
+     "t": "Fired repair",
+     "d": "Wet-pack the new enamel into the damaged area, dry it, and fire at a slightly lower temperature than the original, for a short time, so the surrounding enamel isn't damaged."
     },
     {
      "t": "Cold repair",
-     "d": "For pieces that can't be fired, mix resin and pigments to match the colour, fill slightly proud and cure."
+     "d": "Mix the resin with pigment to match, fill the area slightly proud, let it cure, then sand flush and polish."
     },
     {
-     "t": "Level and polish",
-     "d": "Level the repair with fine abrasives and polish it to match the surrounding gloss."
+     "t": "Blend",
+     "d": "Stone or sand the repair flush with the surrounding enamel, then fire to glaze or polish the resin.",
+     "f": 0
     },
     {
      "t": "Tell the customer",
-     "d": "Explain which method was used; cold repairs are softer and can discolour over the years."
+     "d": "Explain what was done. Cold repairs are less durable and must be cleaned gently."
     }
    ],
    "specs": [
@@ -1432,6 +1575,60 @@
     "The repair is level and the colour matches.",
     "The rest of the piece is undamaged.",
     "The method suits the piece."
+   ],
+   "figs": [
+    {
+     "cap": "Enamel repair: clean out the damaged area back to sound enamel, fill it slightly proud, then stone or sand it flush.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        100,
+        260,
+        30
+       ],
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "r": [
+        30,
+        80,
+        260,
+        20
+       ],
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "p": "M130,80 L140,92 L170,94 L180,80 Z",
+       "f": "void"
+      },
+      {
+       "p": "M130,80 Q155,70 180,80",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "fill proud, then stone flush",
+       "x": 155,
+       "y": 60,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "cleaned-out chip",
+       "x": 155,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ]

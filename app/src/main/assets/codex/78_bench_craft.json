@@ -1915,28 +1915,38 @@
    ],
    "steps": [
     {
-     "t": "Shape the shank",
-     "d": "File a seat in the top of the shank that matches the curve and base of the head, so they touch all round."
+     "t": "Plan the order",
+     "d": "Make and size the shank first, then add the head. Do all sizing and soldering before setting the stone.",
+     "f": 0
     },
     {
      "t": "Fit the head",
-     "d": "Hold the head in the seat and check from the front and side that it is upright and centred. Adjust the seat until it is."
+     "d": "File a seat in the top of the shank, or a notch in the head's base, so the head sits upright and centred with full contact."
     },
     {
-     "t": "Hold it steady",
-     "d": "Clamp the head in a third hand, or bind it in place, so it can't move when the solder flows."
+     "t": "Check alignment",
+     "d": "Look from the front, side and top. The head must be centred on the shank, straight up and level."
     },
     {
-     "t": "Solder",
-     "d": "Flux, place hard solder at the joint, and heat the heavier shank first, letting heat travel into the lighter head."
+     "t": "Hold it",
+     "d": "Hold the shank in a third hand or on a soldering block with the head in place. Use a cross-lock tweezer or a binding wire to stop it moving."
     },
     {
-     "t": "Check and reinforce",
-     "d": "Pickle, check it is straight, and add a second, medium solder joint or a support wire if the head is tall."
+     "t": "Use the right solder",
+     "d": "If the shank's seam was soldered with hard solder, use medium or easy for the head. Protect the shank seam with heat paste."
+    },
+    {
+     "t": "Heat the heavier part",
+     "d": "Heat the shank, which is heavier, and let heat flow into the head. A thin head melts long before a heavy shank is hot.",
+     "f": 0
+    },
+    {
+     "t": "Check again",
+     "d": "After pickling, check the head is still straight. Adjust gently with pliers if needed before it hardens."
     },
     {
      "t": "Clean up",
-     "d": "File and finish the join so the head flows into the shank."
+     "d": "File away any extra solder and blend the joint into the shank so it looks like one piece."
     }
    ],
    "specs": [
@@ -1985,6 +1995,106 @@
    "checks": [
     "The head is upright and centred on the band.",
     "The joint is strong and invisible."
+   ],
+   "figs": [
+    {
+     "cap": "Fitting a head: file a seat so it sits fully on the shank, hold it upright, and heat the heavier shank so heat flows into the head.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,60 C90,60 80,160 160,160 C240,160 230,60 160,60",
+       "s": "silver",
+       "w": 10
+      },
+      {
+       "p": "M140,36 L180,36 L172,60 L148,60 Z",
+       "f": "gold",
+       "s": "gold"
+      },
+      {
+       "l": [
+        146,
+        36,
+        146,
+        22
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        154,
+        36,
+        154,
+        22
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        162,
+        36,
+        162,
+        22
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        170,
+        36,
+        170,
+        22
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        178,
+        36,
+        178,
+        22
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "seat filed in shank",
+       "x": 240,
+       "y": 64,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "l": [
+        176,
+        62,
+        236,
+        62
+       ],
+       "s": "mith",
+       "w": 0.6
+      },
+      {
+       "p": "M80,150 C90,130 100,120 110,118",
+       "s": "ember",
+       "w": 4
+      },
+      {
+       "t": "heat the shank",
+       "x": 60,
+       "y": 170,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

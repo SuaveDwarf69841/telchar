@@ -492,28 +492,38 @@
    ],
    "steps": [
     {
-     "t": "Match karat and colour",
-     "d": "Choose solder of the same karat as the work (e.g. 18k yellow hard for 18k yellow). Lower-karat solder can make the piece fail assay and leaves a visible line."
+     "t": "Use karat solders",
+     "d": "Gold is joined with gold solder of the same karat and colour, so the joint matches and the piece can be hallmarked. Solders come in hard, medium and easy grades for each karat.",
+     "f": 0
     },
     {
-     "t": "Fit and clean",
-     "d": "Fit as tightly as for silver. Gold oxidises less, but grease and polishing compound still block solder flow."
+     "t": "Know the temperatures",
+     "d": "Gold solders flow at higher temperatures than silver solders and closer to the gold's own melting point. 18 ct yellow solders flow at roughly 720 °C (easy) to 800 °C (hard), with the gold itself starting to melt at about 895 °C."
     },
     {
-     "t": "Flux lightly",
-     "d": "Use a thin coat of flux. Gold heats locally, so heavy flux bubbles and moves small paillons."
+     "t": "Fit tightly",
+     "d": "Gold solder doesn't fill gaps well. Make joints perfectly tight."
     },
     {
-     "t": "Heat with a smaller flame",
-     "d": "Gold conducts heat less than silver, so a smaller, more focused flame works. Still bring the whole joint area up together."
+     "t": "Flux well",
+     "d": "Flux the joint and the solder. Low-karat golds oxidise; good flux keeps the joint clean."
     },
     {
-     "t": "Watch for flow, then stop",
-     "d": "Gold solder flows with a quick bright flash. Stop heating immediately; overheating causes pitting and can melt fine details."
+     "t": "Heat evenly",
+     "d": "Gold conducts heat less than silver, so heat builds locally. Heat the whole area evenly with a softer flame, then concentrate on the joint."
     },
     {
-     "t": "Quench and pickle",
-     "d": "Quench (red golds while still hot to avoid brittleness), pickle, rinse and inspect."
+     "t": "Place small pallions",
+     "d": "Use small pallions and place them right at the joint. Gold solder that flows is easy to see as a bright line.",
+     "f": 0
+    },
+    {
+     "t": "Pickle and quench",
+     "d": "Quench and pickle as the alloy needs; red and rose golds should be quenched promptly."
+    },
+    {
+     "t": "Avoid contamination",
+     "d": "Keep gold away from silver solder, steel and lead. Contamination makes gold brittle."
     }
    ],
    "specs": [
@@ -603,6 +613,127 @@
    "checks": [
     "The joint is invisible and the colour matches.",
     "The joint is full and doesn't show a pit."
+   ],
+   "figs": [
+    {
+     "cap": "Approximate flow points of 18 ct yellow gold solders. Use the hardest grade first, and work down for later joins.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        130,
+        30,
+        100.0,
+        18
+       ],
+       "f": "gold",
+       "o": 0.95
+      },
+      {
+       "t": "18 ct hard",
+       "x": 124,
+       "y": 43,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "≈800°C",
+       "x": 236.0,
+       "y": 43,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        60,
+        80.0,
+        18
+       ],
+       "f": "gold",
+       "o": 0.83
+      },
+      {
+       "t": "18 ct medium",
+       "x": 124,
+       "y": 73,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "≈760°C",
+       "x": 216.0,
+       "y": 73,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        90,
+        60.0,
+        18
+       ],
+       "f": "gold",
+       "o": 0.71
+      },
+      {
+       "t": "18 ct easy",
+       "x": 124,
+       "y": 103,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "≈720°C",
+       "x": 196.0,
+       "y": 103,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        120,
+        147.5,
+        18
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "t": "18 ct yellow solidus",
+       "x": 124,
+       "y": 133,
+       "c": "ink",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "≈895°C",
+       "x": 283.5,
+       "y": 133,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "approximate; check your supplier's data",
+       "x": 160,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {

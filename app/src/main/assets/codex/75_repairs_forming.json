@@ -637,28 +637,38 @@
    ],
    "steps": [
     {
-     "t": "Polish completely",
-     "d": "Plating shows every scratch underneath it, so take the piece to a full polish first."
+     "t": "What it is",
+     "d": "Electroplating deposits a thin layer of metal, such as rhodium, gold or silver, onto a piece using a solution and a DC current. Rhodium is used on white gold for whiteness and on silver to stop tarnish.",
+     "f": 0
     },
     {
-     "t": "Degrease",
-     "d": "Clean in the ultrasonic, then steam or rinse, to get all compound out of corners."
+     "t": "Clean perfectly",
+     "d": "Polish the piece first; plating shows every flaw. Then clean in an ultrasonic, steam clean, and electro-clean, so no grease or polishing compound remains."
     },
     {
-     "t": "Electroclean",
-     "d": "Hang the piece on the negative lead in warm electroclean and run current until it is water-break free: water sheets off evenly rather than beading."
+     "t": "Activate",
+     "d": "Dip in an acid activator and rinse in distilled water. From now on, don't touch the piece with bare hands."
     },
     {
-     "t": "Rinse and activate",
-     "d": "Rinse in distilled water, dip in activator if your bath requires it, and rinse again."
+     "t": "Set up",
+     "d": "Hang the piece on a wire on the negative (cathode) lead. Use a platinised titanium anode on the positive (anode) lead in the plating solution."
+    },
+    {
+     "t": "Set the voltage",
+     "d": "Use the voltage the solution maker recommends, typically about 3 to 5 V for rhodium. Too much voltage gives a dark, burnt layer."
     },
     {
      "t": "Plate",
-     "d": "Lower the piece into the bath on the negative lead with the anode on the positive. Use the voltage, temperature and time from the solution's data sheet, usually a few volts for well under a minute for rhodium."
+     "d": "Dip the piece and move it gently for the recommended time, usually 15 to 60 seconds for rhodium.",
+     "f": 0
     },
     {
-     "t": "Rinse and dry",
-     "d": "Rinse in distilled water, saving the first rinse to return to the bath, and dry with warm air."
+     "t": "Rinse",
+     "d": "Rinse in distilled water, recovering the rinse water if possible since plating solutions are expensive, then dry with warm air."
+    },
+    {
+     "t": "Pen plating",
+     "d": "For selective plating of small areas, use a plating pen with a felt tip that holds solution, connected to the anode lead."
     }
    ],
    "specs": [
@@ -689,9 +699,8 @@
     "Mask parts you don't want plated with stop-off lacquer."
    ],
    "safety": [
-    "Rhodium solutions contain sulphuric acid and electrocleaners are caustic: wear gloves and goggles.",
-    "Never use cyanide-based baths at home or in a small workshop.",
-    "Plate with good ventilation; baths give off fumes when warm."
+    "Plating solutions are toxic and corrosive: gloves, goggles, ventilation.",
+    "Store and dispose of solutions and rinse water as hazardous waste."
    ],
    "eras": [
     "victorian",
@@ -713,6 +722,96 @@
     "The plating is even, with no patches or streaks.",
     "It doesn't rub off with a cloth.",
     "The surface underneath was polished before plating, as plating shows every flaw."
+   ],
+   "figs": [
+    {
+     "cap": "Rhodium plating: the cleaned piece is on the negative lead, a platinised titanium anode on the positive, at a few volts for under a minute.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        70,
+        60,
+        180,
+        100
+       ],
+       "f": "blue",
+       "o": 0.15,
+       "s": "line"
+      },
+      {
+       "c": [
+        170,
+        110,
+        18
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "piece (−)",
+       "x": 170,
+       "y": 146,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        170,
+        92,
+        170,
+        40
+       ],
+       "s": "ink",
+       "w": 2
+      },
+      {
+       "r": [
+        96,
+        70,
+        10,
+        70
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "anode (+)",
+       "x": 101,
+       "y": 54,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        130,
+        14,
+        80,
+        22
+       ],
+       "f": "panel",
+       "s": "line"
+      },
+      {
+       "t": "3–5 V",
+       "x": 170,
+       "y": 30,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "15–60 s",
+       "x": 260,
+       "y": 100,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   }
  ],

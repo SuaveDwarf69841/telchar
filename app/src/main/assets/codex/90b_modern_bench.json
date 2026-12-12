@@ -431,28 +431,37 @@
    ],
    "steps": [
     {
-     "t": "Know the material",
-     "d": "A stamp like 14/20 means 1/20 of the weight is a 14k gold layer bonded over a brass core. It looks and wears like gold as long as the layer isn't broken."
+     "t": "What it is",
+     "d": "Gold-filled (or rolled gold) is a thick layer of gold, at least 1/20 of the total weight in the US standard, bonded to a brass or copper core. It wears far longer than plating and is much cheaper than solid gold.",
+     "f": 0
     },
     {
-     "t": "Cut and form cold",
-     "d": "Bend, coil and wrap without heat where possible. Wire wrapping, jump rings and cold connections suit it well."
+     "t": "Avoid cutting through",
+     "d": "Cutting, filing and sanding can expose the core. Make cuts where they won't show, and keep filing light."
     },
     {
-     "t": "Protect the surface",
-     "d": "Use nylon-jaw pliers or tape the jaws of steel pliers. Scratches can go through the gold layer."
+     "t": "Join cold if you can",
+     "d": "Cold connections like rivets, jump rings and wire wraps avoid the problems of heat."
     },
     {
-     "t": "Solder gently",
-     "d": "If you must solder, use a small, quick flame and low-temperature or gold-filled solder. Long or hot heating spreads the gold into the brass and dulls it."
+     "t": "Solder carefully",
+     "d": "If you solder, use a low-temperature gold solder or a silver solder, little heat, and lots of flux. Overheating lets the core diffuse into the gold layer and discolours it."
     },
     {
-     "t": "File only cut ends",
-     "d": "File only the cut ends, lightly, to remove burrs. Filing surfaces exposes the brass core."
+     "t": "Pickle gently",
+     "d": "Use a mild, cool pickle briefly. Long pickling can etch the layer."
     },
     {
-     "t": "Finish lightly",
-     "d": "Tumble or polish lightly with a cloth. Avoid heavy buffing."
+     "t": "Don't overpolish",
+     "d": "Polish lightly with fine compounds. Heavy polishing wears through the gold layer."
+    },
+    {
+     "t": "Anneal carefully",
+     "d": "If you need to anneal, use a low heat and quench quickly to limit diffusion."
+    },
+    {
+     "t": "Label correctly",
+     "d": "Sell it as gold-filled or rolled gold, with the correct quality mark, not as solid gold."
     }
    ],
    "specs": [
@@ -502,6 +511,71 @@
    "checks": [
     "No brass shows through anywhere.",
     "The gold surface is bright and undamaged after finishing."
+   ],
+   "figs": [
+    {
+     "cap": "Gold-filled: a thick gold layer bonded to a base-metal core. Cutting, heavy filing or overheating exposes or spoils the core.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        60,
+        240,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        40,
+        74,
+        240,
+        40
+       ],
+       "f": "rose",
+       "o": 0.6
+      },
+      {
+       "r": [
+        40,
+        114,
+        240,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "gold layer",
+       "x": 290,
+       "y": 70,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "brass core",
+       "x": 290,
+       "y": 98,
+       "c": "rose",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M140,60 L160,90 L180,60",
+       "f": "void"
+      },
+      {
+       "t": "filing exposes the core",
+       "x": 160,
+       "y": 40,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
    ]
   },
   {
