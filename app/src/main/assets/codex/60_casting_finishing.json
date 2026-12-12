@@ -413,6 +413,93 @@
        "z": 8
       }
      ]
+    },
+    {
+     "cap": "Good vs bad castings: a fully filled, clean casting with crisp detail. Rounded edges and holes mean the metal was too cool or the sprue was too thin.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ full",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ short",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,120 L56,70 L108,70 L124,120 Z",
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "t": "crisp, full fill",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,120 Q210,74 236,72 Q270,72 280,120 Z",
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "c": [
+        226,
+        100,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        254,
+        108,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "t": "short fill, porosity",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [

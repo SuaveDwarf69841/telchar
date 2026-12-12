@@ -520,6 +520,77 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad doming: work down through the block, one hole size at a time, with a punch that fits. Jumping to a small hole too soon pleats and creases the edge.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ stepped down",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ rushed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,110 Q82,60 124,110 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "smooth, even dome",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,110 L206,92 L216,100 L228,78 L238,90 L250,76 L262,96 L272,88 L280,110 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "pleated: rushed sizes",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ]
   },

@@ -3103,6 +3103,87 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad drawing: a long, even taper, wax on the wire and one hole at a time, annealing when it stiffens. A short, blunt point snaps in the plate.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tapered",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ blunt",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,96 L100,96 L130,100 L100,104 L30,104 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "long taper",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,96 L276,96 L282,100 L276,104 L186,104 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        284,
+        92,
+        290,
+        108
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "blunt point: snaps",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
