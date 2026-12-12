@@ -39,6 +39,9 @@ PROJECTS = [
     {"name": "Link bracelet", "goal": ["link-bracelet"]},
     {"name": "Micro pavé halo ring", "goal": ["micro-pave", "halo-setting"]},
     {"name": "Selling your own work", "goal": ["commissions", "pricing-work", "jewellery-photography"]},
+    {"name": "Kundan pendant", "goal": ["kundan-setting", "pendant-bails"]},
+    {"name": "Celtic knot pendant", "goal": ["celtic-knotwork", "pendant-bails"]},
+    {"name": "Metal clay charm", "goal": ["metal-clay"]},
     {"name": "Bench jeweller's repair kit", "goal": ["shank-repair", "retipping-claws", "chain-repair", "ring-sizing"]},
 ]
 RANKS = [
