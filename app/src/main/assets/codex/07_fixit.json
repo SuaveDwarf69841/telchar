@@ -1109,6 +1109,26 @@
     "jewellery-drawing",
     "commissions"
    ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "Pierced corners are rounded instead of sharp",
+   "why": "The blade was pushed round the corner while cutting forward.",
+   "fix": "At a corner, keep the saw moving up and down on the spot without pushing forward, turn the work slowly until the blade faces the new line, then carry on.",
+   "ids": [
+    "piercing-saw"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Bright cuts look dull or grey",
+   "why": "The graver face and heel were not polished, or the cut was made in two attempts.",
+   "fix": "Polish the face and heel of the graver on fine paper or a ceramic lap, then cut each facet in one smooth pass.",
+   "ids": [
+    "bright-cutting",
+    "graver-sharpening",
+    "hand-engraving"
+   ]
   }
  ]
 }
