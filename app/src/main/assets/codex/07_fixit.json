@@ -271,7 +271,10 @@
    "fix": "Work through every grit, changing direction each time until the old scratches are gone.",
    "ids": [
     "filing-finishing",
-    "satin-finishes"
+    "satin-finishes",
+    "thrumming",
+    "matting",
+    "milgrain"
    ]
   },
   {
@@ -281,7 +284,10 @@
    "fix": "Degrease with detergent and pumice until water sheets off, and handle with gloves.",
    "ids": [
     "patina",
-    "flame-patina"
+    "flame-patina",
+    "protective-coatings",
+    "shakudo-shibuichi",
+    "niello"
    ]
   },
   {
@@ -410,7 +416,9 @@
    "fix": "Polish, steam-clean, electroclean and rinse, then plate at the right current.",
    "ids": [
     "electroplating",
-    "rhodium-plating"
+    "rhodium-plating",
+    "electroforming",
+    "gold-filled"
    ]
   },
   {
@@ -972,6 +980,37 @@
    "ids": [
     "filigree-scrolls",
     "filigree-wire"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Etched lines are fuzzy or undercut",
+   "why": "The resist lifted at the edges, or the piece was left in the etchant too long.",
+   "fix": "Degrease well before applying resist, burnish its edges down, and check depth often so you can stop in time. Electro-etching gives crisper walls.",
+   "ids": [
+    "etching",
+    "electro-etching",
+    "stamping-texturing"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Resin stays tacky or full of bubbles",
+   "why": "The two parts were mismeasured or mixed too fast, or the room was cold.",
+   "fix": "Measure by weight, stir slowly for the full time, warm the resin slightly to release bubbles, and cure somewhere warm.",
+   "ids": [
+    "resin-inlay",
+    "cold-enamel",
+    "enamel-repair"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Anodised colour is patchy",
+   "why": "The surface wasn't clean, or the voltage wasn't held steady over the whole piece.",
+   "fix": "Degrease and etch just before anodising, don't touch the metal, and keep it fully submerged at a steady voltage.",
+   "ids": [
+    "titanium-anodising"
    ]
   }
  ]
