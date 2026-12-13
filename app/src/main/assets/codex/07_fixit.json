@@ -1270,6 +1270,26 @@
     "enamel-basics",
     "sifted-enamel"
    ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "A sweat-soldered overlay has gaps at the edges",
+   "why": "The top layer was not flat, the solder was too sparse near the rim, or the piece was not heated evenly from below.",
+   "fix": "Flatten both layers before you start, flow small chips close to the edges of the top piece first, and heat from underneath until a fine silver line shows all the way around.",
+   "ids": [
+    "sweat-soldering",
+    "solder-troubleshooting"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Script letters look stiff or wobbly",
+   "why": "The graver is being pushed in straight runs instead of turning the work, and the thick and thin parts of each stroke are not planned.",
+   "fix": "Draw the letters first with clear thick and thin strokes, turn the work into the graver rather than steering the tool, and practise each letter on scrap copper before the real piece.",
+   "ids": [
+    "script-engraving",
+    "engraving-layout"
+   ]
   }
  ]
 }
