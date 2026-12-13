@@ -1210,6 +1210,27 @@
     "repair-intake",
     "pricing-work"
    ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "Drilled hole comes out angled",
+   "why": "The drill was held at a tilt, or the work moved while drilling.",
+   "fix": "Clamp the work flat on a wooden block, check the drill is upright from two sides before starting, and use light pressure with a sharp bit.",
+   "ids": [
+    "drilling",
+    "flex-shaft"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Engraving looks shallow after polishing",
+   "why": "The piece was polished hard after engraving, which rounds and wears down the cut edges.",
+   "fix": "Do all heavy finishing and polishing before engraving, then finish only lightly afterwards with a soft brush or cloth.",
+   "ids": [
+    "hand-engraving",
+    "script-engraving",
+    "polishing-motor"
+   ]
   }
  ]
 }
