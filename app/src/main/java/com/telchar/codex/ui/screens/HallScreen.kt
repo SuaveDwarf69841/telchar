@@ -119,6 +119,19 @@ fun HallScreen(nav: Nav) {
                 }
             }
             item { RecallPlate(nav) }
+            item {
+                Plate(Modifier.padding(horizontal = 16.dp).padding(top = 12.dp).testTag("troubles"), accent = Forge.Ember, onClick = { nav.troubleshooter() }) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) {
+                            Eyebrow("Troubleshooter", color = Forge.Ember)
+                            Spacer(Modifier.height(4.dp))
+                            Text("What went wrong?", style = MaterialTheme.typography.titleLarge, color = Forge.Text)
+                            Text("${codex.troubles.size} bench problems, causes and fixes", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
+                        }
+                        Text("Diagnose ›", style = MaterialTheme.typography.labelLarge, color = Forge.Ember)
+                    }
+                }
+            }
             val recentList = recent.mapNotNull { codex.technique(it) }.take(3)
             if (recentList.isNotEmpty()) {
                 item {

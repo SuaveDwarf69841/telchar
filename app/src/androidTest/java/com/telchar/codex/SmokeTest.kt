@@ -95,6 +95,11 @@ class SmokeTest {
         rule.onNodeWithTag("option-0").performClick(); sees("Next ›"); shot("10-recall")
     }
 
+    @Test fun troubleshooter() {
+        scrollTo("Diagnose ›"); tap("Diagnose ›"); sees("What went wrong?")
+        tap("Solder won't flow"); sees("Likely causes", substring = true); shot("11-troubleshooter")
+    }
+
     @Test fun agesAndSearch() {
         tap("Ages"); rule.waitForIdle(); shot("05-ages")
         tap("Hall"); rule.onAllNodes(hasText("Search") or hasContentDescription("Search")).onFirst().performClick()

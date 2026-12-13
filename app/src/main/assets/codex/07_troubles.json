@@ -1,0 +1,822 @@
+{
+ "troubles": [
+  {
+   "id": "solder-wont-flow",
+   "area": "Soldering",
+   "symptom": "Solder won't flow",
+   "sign": "The paillon sits there, slumps into a lump or balls up and refuses to run into the seam.",
+   "causes": [
+    {
+     "c": "The joint isn't hot enough. The torch is on the solder, not the metal, or a big piece is soaking up the heat.",
+     "fix": "Heat the whole piece, then the area around the seam. Solder flows towards the hottest metal, so bring both sides up together and let the solder follow the flame."
+    },
+    {
+     "c": "Dirty metal: oil, finger grease, old pickle residue or oxide on the joint.",
+     "fix": "Take it apart, clean the joint bright with a file or abrasive, degrease, re-flux and try again."
+    },
+    {
+     "c": "Flux burnt out because heating took too long, so the metal oxidised under it.",
+     "fix": "Use a hotter, bushier flame so you reach flow temperature faster; re-flux if the flux has gone dark and glassy-green."
+    },
+    {
+     "c": "A gap in the seam. Solder won't bridge daylight.",
+     "fix": "Refit the joint until no light shows through it. Solder is a glue, not a filler."
+    },
+    {
+     "c": "Wrong grade: hard solder on a piece that can't take the heat, or solder that has picked up oxide.",
+     "fix": "Check the grade, cut fresh paillons from clean sheet, and keep each grade in a marked container."
+    }
+   ],
+   "prevent": [
+    "Fit, clean, flux: in that order, every time.",
+    "Heat the mass first and the seam last.",
+    "Keep solder clean and labelled by grade."
+   ],
+   "see": [
+    "silver-soldering",
+    "solder-troubleshooting",
+    "gold-soldering",
+    "pickling"
+   ]
+  },
+  {
+   "id": "solder-balls",
+   "area": "Soldering",
+   "symptom": "Solder balls up and rolls away",
+   "sign": "Paillons curl into shiny beads that roll off the seam or sit on top without wetting it.",
+   "causes": [
+    {
+     "c": "The solder melted before the metal reached flow temperature. The flame was pointed straight at it.",
+     "fix": "Heat the piece from the far side or from below and only bring the flame to the seam once the metal glows evenly."
+    },
+    {
+     "c": "Flux bubbled as it dried and lifted the paillons.",
+     "fix": "Warm the piece gently first to dry the flux, or use a borax-based paste flux; push paillons back with a solder pick."
+    },
+    {
+     "c": "No flux under the solder, so its surface oxidised.",
+     "fix": "Dip paillons in flux before placing them."
+    }
+   ],
+   "prevent": [
+    "Dry flux slowly before full heat.",
+    "Try pick soldering: melt a ball on the pick and touch it to the hot seam."
+   ],
+   "see": [
+    "silver-soldering",
+    "pick-soldering",
+    "solder-troubleshooting"
+   ]
+  },
+  {
+   "id": "joint-opens",
+   "area": "Soldering",
+   "symptom": "An earlier joint came apart",
+   "sign": "A seam you soldered before opens up or slides while you solder something next to it.",
+   "causes": [
+    {
+     "c": "The same or a lower grade of solder was used again, so the first joint re-melted.",
+     "fix": "Work down the grades: hard first, then medium, then easy. Re-solder the opened joint with hard if nothing else is on yet."
+    },
+    {
+     "c": "Too much heat for too long near the old seam.",
+     "fix": "Shield old joints with yellow ochre, a heat sink, or tweezers clamped across as a heat sink; aim the flame away."
+    }
+   ],
+   "prevent": [
+    "Plan the soldering order before you start and note which grade each joint gets.",
+    "Bind or pin parts so a softening joint can't move."
+   ],
+   "see": [
+    "silver-soldering",
+    "sweat-soldering",
+    "solder-troubleshooting"
+   ]
+  },
+  {
+   "id": "pitted-seam",
+   "area": "Soldering",
+   "symptom": "Pits or pinholes along the seam",
+   "sign": "Small holes, a sunken line, or a grey seam that shows after filing and polishing.",
+   "causes": [
+    {
+     "c": "Overheating boiled zinc out of the solder and left it porous.",
+     "fix": "Remove the bad solder by filing to clean metal, re-flux and re-solder with fresh paillons at the right heat. Stop as soon as the solder flashes."
+    },
+    {
+     "c": "Not enough solder to fill the joint.",
+     "fix": "Add a little more solder to the seam and reflow it."
+    },
+    {
+     "c": "Pickle or flux trapped in a cavity boiling out.",
+     "fix": "Rinse thoroughly, dry in warm air, then re-flux and reflow."
+    }
+   ],
+   "prevent": [
+    "Use just enough heat: watch for the flash and pull the flame away.",
+    "Fit joints tight so solder fills a capillary gap, not a void."
+   ],
+   "see": [
+    "silver-soldering",
+    "solder-colour-matching",
+    "solder-troubleshooting"
+   ]
+  },
+  {
+   "id": "solder-everywhere",
+   "area": "Soldering",
+   "symptom": "Solder ran where you didn't want it",
+   "sign": "A silver film or lumps on the surface beyond the seam, often a shiny line on the outside of a ring.",
+   "causes": [
+    {
+     "c": "Too much solder.",
+     "fix": "Use smaller paillons; most seams need far less than you think."
+    },
+    {
+     "c": "The flame pulled solder across the surface because one area was hotter than the seam.",
+     "fix": "Heat evenly so the seam is the hottest place at the moment of flow."
+    },
+    {
+     "c": "No barrier on areas that must stay clean.",
+     "fix": "Paint yellow ochre, rouge or a commercial anti-flux where you don't want solder to go."
+    }
+   ],
+   "prevent": [
+    "Place solder on the inside of a ring so it is drawn through to the outside."
+   ],
+   "see": [
+    "silver-soldering",
+    "filing-finishing"
+   ]
+  },
+  {
+   "id": "firescale-shadow",
+   "area": "Heat and metal",
+   "symptom": "Grey or purple stain under the polish",
+   "sign": "A cloudy grey-purple shadow appears when you polish sterling, usually in patches near joints.",
+   "causes": [
+    {
+     "c": "Firescale: copper in sterling oxidises below the surface when the metal is heated without protection.",
+     "fix": "Remove it by sanding through the stained layer, or depletion-gild then plate or keep fine silver on top. Deep firescale needs repeated sanding and checking under a strong light."
+    },
+    {
+     "c": "Long, slow heating with no flux cover.",
+     "fix": "Coat the whole piece in a firescale-preventing flux (boric acid in alcohol, or a commercial paste) before every heat."
+    }
+   ],
+   "prevent": [
+    "Coat the piece in protective flux before each heat.",
+    "Heat fast, quench, pickle promptly.",
+    "Consider argentium or fine silver for heavily soldered work."
+   ],
+   "see": [
+    "firescale",
+    "pickling",
+    "depletion-gilding",
+    "silver-soldering"
+   ]
+  },
+  {
+   "id": "cracked-metal",
+   "area": "Heat and metal",
+   "symptom": "Metal cracks while forming",
+   "sign": "Cracks open at the edges of sheet, on a forged taper or on the outside of a bend.",
+   "causes": [
+    {
+     "c": "Work-hardened metal was pushed too far without annealing.",
+     "fix": "Anneal as soon as the metal feels springy or resists the hammer. Cracks can't be forged out: cut back to sound metal or solder and re-form."
+    },
+    {
+     "c": "Hot short: the metal was hammered or bent while still hot, or quenched too hot (especially some gold alloys).",
+     "fix": "Let gold cool to black heat before quenching unless the alloy maker says otherwise; never hammer hot silver."
+    },
+    {
+     "c": "Contamination such as lead from a soft solder or a dirty crucible, which makes metal brittle when heated.",
+     "fix": "Discard contaminated metal for refining; keep lead solder and its tools well away from the precious-metal bench."
+    }
+   ],
+   "prevent": [
+    "Anneal early and often.",
+    "Keep soft solder and lead tools on a separate bench."
+   ],
+   "see": [
+    "annealing",
+    "work-hardening",
+    "forging-silver",
+    "karat-alloying"
+   ]
+  },
+  {
+   "id": "metal-melted",
+   "area": "Heat and metal",
+   "symptom": "The piece melted or slumped",
+   "sign": "A wire balled up, an edge melted back, or a thin part sagged while you were soldering a thicker one.",
+   "causes": [
+    {
+     "c": "Thin parts heat far faster than thick ones; the flame stayed on the small part.",
+     "fix": "Heat the heavy part first and let conducted heat bring the thin part up. Rebuild the melted part and solder it on again."
+    },
+    {
+     "c": "The flame was too small and pointed, so it concentrated on one spot.",
+     "fix": "Use a larger, softer flame for general heating and keep it moving."
+    }
+   ],
+   "prevent": [
+    "Learn the colours: dull red is about annealing heat, and silver gives little warning before it melts."
+   ],
+   "see": [
+    "silver-soldering",
+    "annealing",
+    "fusing-silver"
+   ]
+  },
+  {
+   "id": "pickle-copper",
+   "area": "Heat and metal",
+   "symptom": "Pink copper coating after pickling",
+   "sign": "Silver or gold comes out of the pickle with a pink or copper-coloured film.",
+   "causes": [
+    {
+     "c": "Steel tweezers or binding wire went into the pickle, so copper from the solution plated onto the work.",
+     "fix": "Use copper or plastic tongs only. Remove the coating by gently heating and re-pickling in fresh pickle, or with a dilute hydrogen peroxide added to the pickle."
+    },
+    {
+     "c": "The pickle is old and loaded with copper.",
+     "fix": "Mix fresh pickle and neutralise the old solution with baking soda before disposal as your local rules require."
+    }
+   ],
+   "prevent": [
+    "Take off all binding wire before pickling."
+   ],
+   "see": [
+    "pickling",
+    "silver-soldering"
+   ]
+  },
+  {
+   "id": "casting-porosity",
+   "area": "Casting",
+   "symptom": "Pits and holes in a casting",
+   "sign": "Small holes, sponge-like areas or pits, often near the sprue or on heavy sections.",
+   "causes": [
+    {
+     "c": "Shrinkage porosity: the heavy part froze last and had no molten metal to draw from.",
+     "fix": "Sprue to the heaviest section with a sprue thick enough to freeze last; add a reservoir if needed."
+    },
+    {
+     "c": "Gas porosity from overheated metal, or metal that picked up gas and oxygen from an oxidising flame.",
+     "fix": "Melt with a reducing flame, don't overheat, use a little flux and clean scrap or fresh grain."
+    },
+    {
+     "c": "Investment breakdown from burnout that was too hot or too fast.",
+     "fix": "Follow the investment maker's burnout cycle and flask temperature exactly."
+    }
+   ],
+   "prevent": [
+    "Sprue to thick sections.",
+    "Mix no more than half used metal with fresh grain.",
+    "Weigh metal to the wax weight times the metal's specific gravity (about 10.4 for sterling), plus metal for the button."
+   ],
+   "see": [
+    "casting-defects",
+    "lost-wax-casting",
+    "wax-trees",
+    "crucible-melting"
+   ]
+  },
+  {
+   "id": "casting-incomplete",
+   "area": "Casting",
+   "symptom": "The casting didn't fill",
+   "sign": "Thin parts are missing, edges are rounded, or a prong or filigree area simply isn't there.",
+   "causes": [
+    {
+     "c": "The metal was too cold or the flask was too cold, so it froze before filling.",
+     "fix": "Raise the metal temperature a little and pour with the flask at the recommended temperature for the thickness."
+    },
+    {
+     "c": "Not enough metal, or the sprue was too thin or too long.",
+     "fix": "Weigh the metal properly and use a shorter, thicker sprue."
+    },
+    {
+     "c": "Air couldn't escape from thin parts.",
+     "fix": "Add vents, or use vacuum or centrifugal casting for fine work."
+    }
+   ],
+   "prevent": [
+    "Keep wax sections at least 0.6 mm for gravity and vacuum casting."
+   ],
+   "see": [
+    "casting-defects",
+    "lost-wax-casting",
+    "vacuum-casting",
+    "centrifugal-casting"
+   ]
+  },
+  {
+   "id": "casting-fins",
+   "area": "Casting",
+   "symptom": "Flash, fins or bubbles on the casting",
+   "sign": "Thin metal fins across the surface or little round metal bubbles in crevices.",
+   "causes": [
+    {
+     "c": "Fins: the investment cracked, from heating too fast or handling the flask before it set.",
+     "fix": "Let the investment set fully, then follow a slow, staged burnout."
+    },
+    {
+     "c": "Bubbles: air trapped against the wax when investing.",
+     "fix": "Use a debubblizer on the wax, vacuum the investment before and after pouring, and tap the flask."
+    }
+   ],
+   "prevent": [
+    "Weigh water and powder exactly; mixing ratio matters as much as burnout."
+   ],
+   "see": [
+    "investing-burnout",
+    "casting-cleanup",
+    "casting-defects"
+   ]
+  },
+  {
+   "id": "loose-stone",
+   "area": "Setting",
+   "symptom": "The stone is loose or turns",
+   "sign": "The stone wiggles or spins in its setting, or rattles when tapped.",
+   "causes": [
+    {
+     "c": "The seat is too big or not level, so the girdle doesn't sit evenly.",
+     "fix": "Unset, recut the seat with a bur matched to the stone size, and check the table is level before closing."
+    },
+    {
+     "c": "Prongs or bezel weren't pushed down enough or only touched in a few places.",
+     "fix": "Work around in opposite pairs, pushing each prong or the bezel wall fully onto the crown."
+    },
+    {
+     "c": "Metal is too hard or too springy to stay where it is pushed.",
+     "fix": "Anneal the setting before the stone goes in, where the stone can't take heat later."
+    }
+   ],
+   "prevent": [
+    "Gauge the stone and the seat before you cut.",
+    "Check from the side with a loupe: the girdle should sit in the seat all round."
+   ],
+   "see": [
+    "prong-setting",
+    "bezel-setting",
+    "bur-seats",
+    "stone-gauging"
+   ]
+  },
+  {
+   "id": "chipped-stone",
+   "area": "Setting",
+   "symptom": "The stone chipped or cracked while setting",
+   "sign": "A chip on the girdle or a corner, or a crack appearing as you pushed metal over.",
+   "causes": [
+    {
+     "c": "Pressure on a corner, point or thin girdle.",
+     "fix": "Protect points with V-prongs, push metal at the strongest part of the stone and take your time on fancy shapes."
+    },
+    {
+     "c": "The seat was tight or uneven, so the stone rocked on a high spot.",
+     "fix": "Cut the seat so the stone drops in without force and sits on the whole bearing."
+    },
+    {
+     "c": "A brittle or cleaved stone such as emerald, opal, tanzanite or fluorite.",
+     "fix": "Know the stone's durability before you start; use a bezel with soft pressure and don't use a hammer handpiece on fragile stones."
+    }
+   ],
+   "prevent": [
+    "Check the gem's hardness, toughness and cleavage first.",
+    "Never heat a stone you aren't sure about."
+   ],
+   "see": [
+    "gem-durability",
+    "fragile-stones",
+    "fancy-shape-setting",
+    "unsetting-stones"
+   ]
+  },
+  {
+   "id": "bezel-wavy",
+   "area": "Setting",
+   "symptom": "The bezel is wavy or creased",
+   "sign": "Pleats or ripples in the bezel wall when you push it over, or gaps between bezel and stone.",
+   "causes": [
+    {
+     "c": "The bezel wall is too tall, so too much metal has to fold over the stone.",
+     "fix": "File the bezel height so it covers only the edge needed to hold the stone, then burnish again."
+    },
+    {
+     "c": "Pushing in one direction round the stone.",
+     "fix": "Push at north, south, east and west, then the diagonals, so the metal gathers evenly."
+    },
+    {
+     "c": "The bezel was too thick or hard.",
+     "fix": "Use fine silver or thin bezel wire, and anneal before setting."
+    }
+   ],
+   "prevent": [
+    "Measure the stone's height before cutting the bezel wire."
+   ],
+   "see": [
+    "bezel-setting",
+    "faceted-bezel",
+    "burnishing"
+   ]
+  },
+  {
+   "id": "prong-snagging",
+   "area": "Setting",
+   "symptom": "Prongs snag clothes or a prong is lifting",
+   "sign": "A prong catches on fabric, or one claw has lifted away from the stone.",
+   "causes": [
+    {
+     "c": "Prong tips weren't rounded and finished.",
+     "fix": "Shape the tips with a cup bur to a smooth dome and burnish."
+    },
+    {
+     "c": "A worn or thin prong has bent open.",
+     "fix": "Push it back carefully; if it's thin, retip it before the stone falls out."
+    }
+   ],
+   "prevent": [
+    "Check claws on worn rings every few months."
+   ],
+   "see": [
+    "prong-setting",
+    "retipping-claws",
+    "repair-intake"
+   ]
+  },
+  {
+   "id": "pave-beads-weak",
+   "area": "Setting",
+   "symptom": "Pavé beads don't hold or look uneven",
+   "sign": "Beads are flat, of mixed sizes, or a stone shows light under one bead.",
+   "causes": [
+    {
+     "c": "Beads were raised from too little metal or cut too close to the stone.",
+     "fix": "Raise beads from metal further back and push it fully onto the girdle before rounding with a beading tool."
+    },
+    {
+     "c": "Uneven layout: holes drilled off the grid.",
+     "fix": "Lay out and drill to a measured grid; spacing between stones should be consistent."
+    }
+   ],
+   "prevent": [
+    "Practise on a test plate before setting a piece."
+   ],
+   "see": [
+    "pave-setting",
+    "bead-setting",
+    "micro-pave"
+   ]
+  },
+  {
+   "id": "enamel-cracks",
+   "area": "Enamel",
+   "symptom": "Enamel cracks or chips off",
+   "sign": "Fine cracks run through the enamel after firing, or enamel flakes off at the edges.",
+   "causes": [
+    {
+     "c": "No counter-enamel, so the metal and enamel shrink differently and the piece flexes.",
+     "fix": "Counter-enamel the back of thin work so stresses balance."
+    },
+    {
+     "c": "Enamel laid too thick in one coat.",
+     "fix": "Build up in thin coats, firing between each."
+    },
+    {
+     "c": "Bending or flexing the piece after enamelling.",
+     "fix": "Finish all forming and most soldering before enamelling; use heavier gauge metal."
+    }
+   ],
+   "prevent": [
+    "Use test tiles to learn each colour and its firing.",
+    "Counter-enamel anything thinner than about 1 mm."
+   ],
+   "see": [
+    "enamel-basics",
+    "enamel-test-tiles",
+    "enamel-repair"
+   ]
+  },
+  {
+   "id": "enamel-bubbles",
+   "area": "Enamel",
+   "symptom": "Bubbles, pits or black specks in enamel",
+   "sign": "Pinholes or bubbles in fired enamel, or dark specks trapped inside.",
+   "causes": [
+    {
+     "c": "Dirty metal or grease under the enamel.",
+     "fix": "Clean and degrease the metal immediately before laying enamel; don't touch it with bare fingers."
+    },
+    {
+     "c": "Enamel not washed, so fine particles cloud it.",
+     "fix": "Wash enamel until the water is clear, especially transparents."
+    },
+    {
+     "c": "Wet enamel fired before it dried.",
+     "fix": "Dry completely on top of the kiln before firing."
+    },
+    {
+     "c": "Firescale or oxides on sterling darken transparent colours.",
+     "fix": "Use fine silver, or depletion-gild sterling to bring up fine silver."
+    }
+   ],
+   "prevent": [
+    "Wash, dry and fire in a clean kiln."
+   ],
+   "see": [
+    "enamel-basics",
+    "wet-packing",
+    "enamel-test-tiles"
+   ]
+  },
+  {
+   "id": "enamel-colour-wrong",
+   "area": "Enamel",
+   "symptom": "The enamel colour came out wrong",
+   "sign": "Reds turned brown, transparents went cloudy, or a colour burnt out at the edges.",
+   "causes": [
+    {
+     "c": "Overfiring.",
+     "fix": "Fire to the gloss and no further; test each colour for its time and temperature."
+    },
+    {
+     "c": "Reaction with the metal: some reds and oranges turn on silver or copper.",
+     "fix": "Lay a flux coat first, or use colours made for that metal."
+    }
+   ],
+   "prevent": [
+    "Keep a set of test tiles for every colour on every metal you use."
+   ],
+   "see": [
+    "enamel-test-tiles",
+    "enamel-basics",
+    "paillons"
+   ]
+  },
+  {
+   "id": "polish-scratches",
+   "area": "Finishing",
+   "symptom": "Scratches still show after polishing",
+   "sign": "Fine lines run through a polished surface, or the polish looks hazy and wavy.",
+   "causes": [
+    {
+     "c": "A coarser grit wasn't fully removed before moving finer.",
+     "fix": "Go back to the grit that removes the scratch and work up again, changing direction with each grit so you can see when the last set is gone."
+    },
+    {
+     "c": "Too much polishing compound or a dirty buff.",
+     "fix": "Use a clean buff for each compound and keep compounds separate."
+    },
+    {
+     "c": "Pressing too hard on the buff, which drags the surface.",
+     "fix": "Let the buff do the work with light pressure."
+    }
+   ],
+   "prevent": [
+    "Sand in a different direction at each grit.",
+    "Keep a separate buff for each compound."
+   ],
+   "see": [
+    "filing-finishing",
+    "polishing-motor",
+    "satin-finishes"
+   ]
+  },
+  {
+   "id": "polish-dragout",
+   "area": "Finishing",
+   "symptom": "Polishing wore away detail",
+   "sign": "Crisp edges went soft, engraving faded or a dip appeared around a solder joint.",
+   "causes": [
+    {
+     "c": "Too much time on the motor.",
+     "fix": "Pre-finish with files and abrasives so polishing only needs to remove fine scratches."
+    },
+    {
+     "c": "Soft solder or a softer metal next to harder metal wears faster.",
+     "fix": "Polish across joints, not along them, and use a hard felt or a bristle brush to protect edges."
+    }
+   ],
+   "prevent": [
+    "Polish detail by hand with a burnisher or thrumming."
+   ],
+   "see": [
+    "polishing-motor",
+    "burnishing",
+    "thrumming"
+   ]
+  },
+  {
+   "id": "patina-patchy",
+   "area": "Finishing",
+   "symptom": "Patina is patchy or rubs off",
+   "sign": "Liver of sulphur goes blotchy, rainbow-coloured or flakes away.",
+   "causes": [
+    {
+     "c": "Grease on the surface.",
+     "fix": "Clean with a degreaser or pumice and handle only by the edges."
+    },
+    {
+     "c": "The solution was too strong or too hot.",
+     "fix": "Use a weak warm solution and build up the colour in several dips."
+    },
+    {
+     "c": "No sealing on worn areas.",
+     "fix": "Seal with wax or lacquer, or accept that raised areas will brighten with wear."
+    }
+   ],
+   "prevent": [
+    "Test on scrap of the same metal first."
+   ],
+   "see": [
+    "patina",
+    "protective-coatings",
+    "flame-patina"
+   ]
+  },
+  {
+   "id": "ring-wrong-size",
+   "area": "Forming",
+   "symptom": "The ring came out the wrong size",
+   "sign": "The finished ring is too small, too large, or not round.",
+   "causes": [
+    {
+     "c": "The blank length didn't include the metal thickness.",
+     "fix": "Use the inside diameter plus the thickness, times pi, for the blank length."
+    },
+    {
+     "c": "Stretching on the mandrel or filing the inside.",
+     "fix": "Stretch or shrink a plain band, or cut and resize; recalculate for anything set."
+    },
+    {
+     "c": "Out of round after soldering.",
+     "fix": "True it on a ring mandrel with a rawhide or nylon mallet, turning it end for end."
+    }
+   ],
+   "prevent": [
+    "Measure twice with a ring gauge, and remember wide bands fit tighter."
+   ],
+   "see": [
+    "ring-shank",
+    "ring-sizing",
+    "jewellery-math"
+   ]
+  },
+  {
+   "id": "dents-hammer-marks",
+   "area": "Forming",
+   "symptom": "Hammer marks or dents won't go",
+   "sign": "Sharp hammer marks, dents or creases that you can't remove.",
+   "causes": [
+    {
+     "c": "A hammer face that is marked, or a steel hammer used where a mallet was needed.",
+     "fix": "Polish the hammer face and use a rawhide or nylon mallet for shaping."
+    },
+    {
+     "c": "Hitting with the edge of the hammer.",
+     "fix": "Keep the face flat on the work; planish with overlapping light blows."
+    }
+   ],
+   "prevent": [
+    "Polish the faces of your hammers and stakes; every mark transfers."
+   ],
+   "see": [
+    "planishing",
+    "forging-silver",
+    "tool-maintenance",
+    "raising"
+   ]
+  },
+  {
+   "id": "saw-blades-break",
+   "area": "Forming",
+   "symptom": "Saw blades keep breaking",
+   "sign": "Blades snap every few cuts or bind in the metal.",
+   "causes": [
+    {
+     "c": "The blade isn't tight enough in the frame.",
+     "fix": "Tension it until it pings when plucked."
+    },
+    {
+     "c": "Forcing the saw or twisting at corners.",
+     "fix": "Let the blade cut on the down stroke with no forward pressure; turn corners by sawing on the spot while turning the work."
+    },
+    {
+     "c": "The wrong blade size for the metal thickness.",
+     "fix": "About two to three teeth should be in the metal at once; use finer blades for thin sheet."
+    }
+   ],
+   "prevent": [
+    "Lubricate the blade with wax.",
+    "Keep the frame upright."
+   ],
+   "see": [
+    "piercing-saw",
+    "bench-setup"
+   ]
+  },
+  {
+   "id": "filigree-melts",
+   "area": "Filigree and granulation",
+   "symptom": "Filigree wires melt while soldering",
+   "sign": "Fine wires ball up or disappear before the solder flows.",
+   "causes": [
+    {
+     "c": "Too much heat on the fine wires.",
+     "fix": "Heat from beneath on a mesh so the frame takes the heat and the fine wires come up last."
+    },
+    {
+     "c": "Too much solder or the wrong form.",
+     "fix": "Use powdered filigree solder sprinkled sparingly over fluxed work."
+    }
+   ],
+   "prevent": [
+    "Use fine silver for the wires and a frame wire heavier than the filling."
+   ],
+   "see": [
+    "filigree-soldering",
+    "filigree-basics",
+    "filigree-frames"
+   ]
+  },
+  {
+   "id": "granules-wont-fuse",
+   "area": "Filigree and granulation",
+   "symptom": "Granules don't fuse or slump",
+   "sign": "Granules fall off after heating, or melt flat into the base.",
+   "causes": [
+    {
+     "c": "Not enough copper at the surface for the eutectic bond (in true granulation).",
+     "fix": "Use the copper compound method, or a hydrated copper salt with glue, and heat until the surface flashes."
+    },
+    {
+     "c": "Too much heat, so the granules lose their shape.",
+     "fix": "Stop as soon as the surface flashes; keep granules and base of similar purity."
+    }
+   ],
+   "prevent": [
+    "Make granules a consistent size and keep them very clean."
+   ],
+   "see": [
+    "granulation",
+    "granule-patterns"
+   ]
+  },
+  {
+   "id": "engraving-skids",
+   "area": "Surface",
+   "symptom": "The graver skids or cuts ragged",
+   "sign": "The tool slips across the surface or the cut is dull and torn.",
+   "causes": [
+    {
+     "c": "A dull graver or rounded face.",
+     "fix": "Re-sharpen the face and heel, and test on your thumbnail."
+    },
+    {
+     "c": "The heel is too long or too short.",
+     "fix": "Reshape the heel to about 10 to 15 degrees and keep it short."
+    },
+    {
+     "c": "Too steep an angle into the metal.",
+     "fix": "Enter steeply, then lower the handle to cut, and stop if it starts to dig."
+    }
+   ],
+   "prevent": [
+    "Sharpen before every session."
+   ],
+   "see": [
+    "graver-sharpening",
+    "hand-engraving",
+    "bright-cutting"
+   ]
+  },
+  {
+   "id": "etch-undercut",
+   "area": "Surface",
+   "symptom": "Etching is blurry or undercut",
+   "sign": "Lines etch wide, edges are ragged or the resist lifted.",
+   "causes": [
+    {
+     "c": "The resist lifted because the metal wasn't clean.",
+     "fix": "Degrease and scrub the metal before applying resist."
+    },
+    {
+     "c": "Left in the etchant too long.",
+     "fix": "Check often and stop when the depth is right; deep etching undercuts lines."
+    }
+   ],
+   "prevent": [
+    "Etch face-down with the piece floating so debris falls away."
+   ],
+   "see": [
+    "etching",
+    "electro-etching"
+   ]
+  }
+ ]
+}

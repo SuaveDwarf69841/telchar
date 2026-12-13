@@ -26,8 +26,8 @@ Existing hobby apps in this space are mostly beading pattern libraries and shall
 
 | # | Cycle | What ships |
 | --- | --- | --- |
-| 1 | **Recall** (this PR) | Spaced-repetition drills generated from the codex: every spec, heat mark and pitfall becomes a four-choice card (about 1,400 in all). Leitner schedule (1, 3, 7, 14, 30, 60 days). Deck grows from what you read, mark, practise and master. Recall plate on the hall, "Drill ›" on every guide. |
-| 2 | **Troubleshooter** | "What went wrong?" Pick a symptom (firescale, pits, solder balled up, cracked shank, cloudy enamel, loose stone…), get the likely causes ranked, the fix, and links to the guides. New `troubles` content with a validator rule that every link resolves. |
+| 1 | **Recall** ✓ | Spaced-repetition drills generated from the codex: every spec, heat mark and pitfall becomes a four-choice card (about 1,400 in all). Leitner schedule (1, 3, 7, 14, 30, 60 days). Deck grows from what you read, mark, practise and master. Recall plate on the hall, "Drill ›" on every guide. |
+| 2 | **Troubleshooter** ✓ | "What went wrong?" Pick a symptom (firescale, pits, solder balled up, cracked shank, cloudy enamel, loose stone…), get the likely causes ranked, the fix, and links to the guides. New `troubles` content with a validator rule that every link resolves. |
 | 3 | **Styles atlas** | Named styles and movements (Etruscan granulation, Georgian, Victorian mourning, Arts and Crafts, Art Nouveau plique-à-jour, Art Deco, Mughal kundan, Celtic and Viking, Mid-century, contemporary) with how to recognise them, the techniques behind them and an "identify the period" recall deck. |
 | 4 | **Practice log** | Log an attempt at any practice exercise with photos, grade it against the guide's self-checks, see attempts over time. Mastery can require a passing logged attempt, so it is earned, not ticked. |
 | 5 | **Glossary everywhere** | The model already has a glossary slot. Fill it (≈300 bench terms) and make terms tappable in every guide, with a definition sheet and "see technique" links. |

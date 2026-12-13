@@ -271,6 +271,20 @@ fun TechniqueScreen(nav: Nav, id: String) {
             if (t.practice.isNotEmpty()) item { Callout("Practice exercises", t.practice, Forge.Mithril, "▸") }
             if (t.checks.isNotEmpty()) item { Callout("Check your work", t.checks, Forge.Silver, "✓") }
             if (t.pitfalls.isNotEmpty()) item { Callout("Common failures", t.pitfalls, Forge.Ember, "✕") }
+            val problems = codex.troublesFor(t.id)
+            if (problems.isNotEmpty()) item(key = "troubles") {
+                Column(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) {
+                    Eyebrow("If it goes wrong", Forge.Ember, Modifier.padding(start = 4.dp, bottom = 6.dp))
+                    problems.forEach { tr ->
+                        Text(
+                            "▸ ${tr.symptom}",
+                            style = MaterialTheme.typography.bodyLarge,
+                            color = Forge.Ember,
+                            modifier = Modifier.fillMaxWidth().clickable { nav.trouble(tr.id) }.padding(horizontal = 4.dp, vertical = 6.dp),
+                        )
+                    }
+                }
+            }
             if (t.tips.isNotEmpty()) item { Callout("Master's notes", t.tips, Forge.Gold, "✦") }
             if (t.safety.isNotEmpty()) item { Callout("Safety", t.safety, Forge.Rose, "!") }
             item(key = "watch") {

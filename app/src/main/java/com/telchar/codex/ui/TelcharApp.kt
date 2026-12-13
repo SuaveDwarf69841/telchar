@@ -67,6 +67,8 @@ class Nav(private val c: NavHostController) {
     fun level(n: Int) = c.navigate("level/$n")
     fun achievements() = c.navigate("achievements")
     /** "due" for today's review, or a technique id to drill that guide. */
+    fun troubleshooter() = c.navigate("troubles")
+    fun trouble(id: String) = c.navigate("trouble/$id")
     fun recall(scope: String = "due") = c.navigate("recall/$scope")
     fun tab(route: String) = c.navigate(route) {
         popUpTo(c.graph.findStartDestination().id) { saveState = true }
@@ -122,6 +124,8 @@ fun TelcharApp() {
                 composable("era/{id}") { EraScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("path/{id}") { PathScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("level/{n}") { com.telchar.codex.ui.screens.LevelScreen(nav, it.arguments?.getString("n")?.toIntOrNull() ?: 1) }
+                composable("troubles") { com.telchar.codex.ui.screens.TroubleshooterScreen(nav) }
+                composable("trouble/{id}") { com.telchar.codex.ui.screens.TroubleScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("recall/{scope}") { com.telchar.codex.ui.screens.RecallScreen(nav, it.arguments?.getString("scope") ?: "due") }
                 composable("bench/{id}") { com.telchar.codex.ui.screens.BenchModeScreen(nav, it.arguments?.getString("id").orEmpty()) }
             }

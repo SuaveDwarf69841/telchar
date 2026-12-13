@@ -10,6 +10,7 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 - **Learning paths:** 14 guided curricula (start here: the apprentice year, the bench jeweller's tests, first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop, fittings and findings, the repair bench, hollow and forged forms, rough stone to setting, the casting workshop, colour in the fire, your first collection) that track what you have mastered.
 - **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and today, with hallmarks, materials, iconic pieces and linked techniques.
 - **Recall:** spaced-repetition drills built from the codex. Every spec, temperature and warning in a guide becomes a four-choice card, and cards come back just as they start to fade (1, 3, 7, 14, 30, 60 days). Your deck grows from the guides you read, mark, practise and master; "Drill ›" on a guide tests you on that guide alone.
+- **Troubleshooter:** "What went wrong?" 30 bench problems (firescale, porosity, solder that won't flow, loose stones, cracked enamel and more) with what you see, likely causes most common first, the fix for each, how to avoid it next time and the guides that teach the cure. Guides list the problems they cure.
 - **Search** across every technique and age.
 
 ## Install

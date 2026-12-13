@@ -5,7 +5,7 @@ import json, pathlib, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/codex"
 tree = None
-data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": []}
+data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": [], "troubles": []}
 errors, warnings = [], []
 for f in sorted(root.glob("*.json")):
     try:
@@ -59,6 +59,22 @@ for t in data["techniques"]:
     for e in t.get("eras", []):
         if e not in eras:
             warnings.append(f"{where}: era '{e}' not found")
+troubles = ids("troubles")
+for tr in data["troubles"]:
+    where = f"{tr['_file']}:{tr['id']}"
+    for k in ("area", "symptom", "sign"):
+        if not tr.get(k):
+            errors.append(f"{where}: trouble needs '{k}'")
+    if len(tr.get("causes", [])) < 2:
+        errors.append(f"{where}: trouble needs at least two causes")
+    for c in tr.get("causes", []):
+        if not c.get("c") or not c.get("fix"):
+            errors.append(f"{where}: every cause needs 'c' and 'fix'")
+    if not tr.get("see"):
+        errors.append(f"{where}: trouble must link at least one technique")
+    for r in tr.get("see", []):
+        if r not in tech:
+            errors.append(f"{where}: technique '{r}' not found")
 prereq = {t["id"]: t.get("prereqs", []) for t in data["techniques"]}
 def loop(n, stack):
     if n in stack:
@@ -118,6 +134,6 @@ for w in warnings:
     print("warning:", w)
 for e in errors:
     print("ERROR:", e)
-print(f"{len(paths)} paths, {len(disc)} disciplines, {len(tech)} techniques, {len(eras)} eras, {len(tables)} tables; "
+print(f"{len(paths)} paths, {len(disc)} disciplines, {len(tech)} techniques, {len(eras)} eras, {len(tables)} tables, {len(data['troubles'])} troubles; "
       f"{len(errors)} errors, {len(warnings)} warnings")
 sys.exit(1 if errors or (strict and warnings) else 0)
