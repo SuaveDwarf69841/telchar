@@ -1387,6 +1387,24 @@
     "commissions",
     "pricing-work"
    ]
+  },
+  {
+   "group": "Casting",
+   "sym": "A cuttlebone casting came out blurry or incomplete",
+   "why": "The soft face was not brushed to reveal the grain, the model was pressed too shallow, or there were no vents so air stopped the metal.",
+   "fix": "Sand both halves flat, press the model firmly, brush the face lightly to open the growth lines, scratch thin vents up from the cavity, and pour quickly in one go.",
+   "ids": [
+    "cuttlebone-casting"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Pitch will not hold the work or is too hard",
+   "why": "The pitch is too cold or the wrong grade, or the metal was set in without being warmed, so it never gripped.",
+   "fix": "Warm the pitch surface gently with a soft flame, warm the metal too, press it in until pitch rises around the edges, and pick a softer grade for deep repoussé.",
+   "ids": [
+    "pitch-work"
+   ]
   }
  ]
 }
