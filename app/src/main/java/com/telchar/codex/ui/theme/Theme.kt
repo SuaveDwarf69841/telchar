@@ -4,6 +4,9 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
@@ -17,7 +20,9 @@ object Forge {
     val PanelHi = Color(0xFF16202B)
     val Line = Color(0xFF223040)
     val LineHi = Color(0xFF2F4357)
-    val Mithril = Color(0xFF5FE3D6)
+    /** The lead accent. A spark crate can swap it for another metal's glow (see BenchFeel.kt). */
+    var glow by mutableStateOf(Color(0xFF5FE3D6))
+    val Mithril: Color get() = glow
     val MithrilDim = Color(0xFF2B6F69)
     val Ember = Color(0xFFFF9A3D)
     val Gold = Color(0xFFE8C46A)
@@ -43,7 +48,7 @@ private val TelcharTypography = Typography(
     labelSmall = TextStyle(fontFamily = Mono, fontSize = 11.sp, letterSpacing = 0.6.sp),
 )
 
-private val TelcharColors = darkColorScheme(
+private fun telcharColors() = darkColorScheme(
     primary = Forge.Mithril,
     onPrimary = Forge.Void,
     secondary = Forge.Ember,
@@ -63,5 +68,5 @@ private val TelcharColors = darkColorScheme(
 
 @Composable
 fun TelcharTheme(content: @Composable () -> Unit) {
-    MaterialTheme(colorScheme = TelcharColors, typography = TelcharTypography, content = content)
+    MaterialTheme(colorScheme = telcharColors(), typography = TelcharTypography, content = content)
 }

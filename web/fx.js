@@ -32,7 +32,7 @@ function sparks(x, y, n = 14, hot = false) {
   if (calm()) return;
   const r = phone.getBoundingClientRect();
   for (let i = 0; i < n; i++) {
-    const s = document.createElement('i'); s.className = 'fx-spark' + (hot ? ' hot' : '');
+    const s = document.createElement('i'); s.className = 'fx-spark' + (hot ? ' hot' : '') + (look.spark ? ' sp-' + look.spark : '');
     const a = -Math.PI / 2 + (Math.random() - 0.5) * Math.PI * 1.5, d = 30 + Math.random() * (hot ? 90 : 55);
     s.style.left = `${x - r.left}px`; s.style.top = `${y - r.top}px`;
     s.style.setProperty('--dx', `${Math.cos(a) * d}px`); s.style.setProperty('--dy', `${Math.sin(a) * d + 30}px`);
@@ -65,11 +65,78 @@ function showGauge() {
 function seal(title) {
   tink(5, true); buzz([12, 60, 24]);
   const o = document.createElement('div'); o.className = 'fx-seal'; o.setAttribute('role', 'status');
-  o.innerHTML = `<div class="fx-seal-ring"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M60 8l45 26v52l-45 26-45-26V34z"/><path d="M60 22l33 19v38l-33 19-33-19V41z" class="in"/><path d="M60 40l6 10-6 10-6-10z" class="gem"/><text x="60" y="84" text-anchor="middle">DONE</text></svg></div>
+  o.innerHTML = `<div class="fx-seal-ring"><svg viewBox="0 0 120 120" aria-hidden="true">${SEALS[look.seal] || SEALS.hex}<path d="M60 40l6 10-6 10-6-10z" class="gem"/><text x="60" y="84" text-anchor="middle">DONE</text></svg></div>
     <div class="fx-seal-t">Every step struck</div><div class="fx-seal-s">${title ? title.replace(/[&<>"']/g, '') : 'Guide complete'}</div><div class="fx-seal-tap">Tap to continue</div>`;
   o.addEventListener('click', () => o.remove());
   phone.appendChild(o); setTimeout(() => o.isConnected && o.classList.add('out'), 4200); setTimeout(() => o.remove(), 4800);
 }
+const SEALS = {
+  hex: '<path d="M60 8l45 26v52l-45 26-45-26V34z"/><path d="M60 22l33 19v38l-33 19-33-19V41z" class="in"/>',
+  round: '<circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="38" class="in"/>',
+  shield: '<path d="M60 8l46 14v34c0 30-20 48-46 58C34 104 14 86 14 56V22z"/><path d="M60 22l32 10v24c0 22-14 36-32 43-18-7-32-21-32-43V32z" class="in"/>',
+  star: '<path d="M60 6l13 27 30-4-17 25 17 25-30-4-13 27-13-27-30 4 17-25-17-25 30 4z"/><circle cx="60" cy="60" r="30" class="in"/>',
+};
+
+/* ---- Spark crates: a surprise cosmetic for clearing the daily quests or finishing a guide for the first time.
+   Decoration only, so the surprise never gates learning. Rarity: common 60%, rare 30%, legendary 10%. ---- */
+const LOOK_KEY = 'telchar.look', CRATE_KEY = 'telchar.crates';
+const ld = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+const sv = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const look = Object.assign({ glow: 'mithril', spark: '', seal: 'hex', owned: ['glow:mithril', 'seal:hex', 'spark:'] }, ld(LOOK_KEY, {}));
+const crates = Object.assign({ n: 0, dailySeen: null, sealed: [] }, ld(CRATE_KEY, {}));
+const COSMETICS = [
+  { id: 'spark:blue', kind: 'spark', v: 'blue', tier: 'common', name: 'Gas-flame sparks', note: 'Sparks burn blue, like a well-tuned torch.' },
+  { id: 'spark:green', kind: 'spark', v: 'green', tier: 'common', name: 'Copper-green sparks', note: 'Copper salts colour a flame green.' },
+  { id: 'spark:violet', kind: 'spark', v: 'violet', tier: 'common', name: 'Potassium sparks', note: 'A lilac flame, the colour potassium gives.' },
+  { id: 'spark:white', kind: 'spark', v: 'white', tier: 'common', name: 'Magnesium sparks', note: 'Brilliant white, every strike.' },
+  { id: 'glow:ember', kind: 'glow', v: 'ember', tier: 'rare', name: 'Ember glow', note: 'The whole codex lit in forge orange.' },
+  { id: 'glow:gold', kind: 'glow', v: 'gold', tier: 'rare', name: 'Gold glow', note: 'Lit in 22-carat yellow.' },
+  { id: 'glow:rose', kind: 'glow', v: 'rose', tier: 'rare', name: 'Rose gold glow', note: 'Copper-rich rose gold.' },
+  { id: 'glow:verdigris', kind: 'glow', v: 'verdigris', tier: 'rare', name: 'Verdigris glow', note: 'The green patina of old bronze.' },
+  { id: 'glow:silver', kind: 'glow', v: 'silver', tier: 'rare', name: 'Fine silver glow', note: 'Cool, bright, 999 white.' },
+  { id: 'seal:round', kind: 'seal', v: 'round', tier: 'legendary', name: 'Signet seal', note: 'Your finished-guide seal becomes a round signet.' },
+  { id: 'seal:shield', kind: 'seal', v: 'shield', tier: 'legendary', name: 'Shield seal', note: 'A guild shield stamps each finished guide.' },
+  { id: 'seal:star', kind: 'seal', v: 'star', tier: 'legendary', name: 'Star seal', note: 'An eight-point star for every finished guide.' },
+];
+const GLOWS = { mithril: '#5FE3D6', ember: '#FF9A3D', gold: '#E8C46A', rose: '#F0A08B', verdigris: '#6FD39A', silver: '#D9E2EA' };
+function applyLook() {
+  document.documentElement.style.setProperty('--mith', GLOWS[look.glow] || GLOWS.mithril);
+  sv(LOOK_KEY, look);
+}
+function earnCrate(why) {
+  crates.n++; sv(CRATE_KEY, crates);
+  const t = document.createElement('div'); t.className = 'systoast fx-cratetoast'; t.style.top = '120px';
+  t.innerHTML = `<div class="sys-h"><span>System</span></div><div><b>Spark crate earned</b></div><div class="lab">${why} · open it in the Hall</div>`;
+  phone.appendChild(t); setTimeout(() => t.classList.add('out'), 3200); setTimeout(() => t.remove(), 3800);
+}
+function rollCosmetic() {
+  const r = Math.random(), tier = r < 0.6 ? 'common' : r < 0.9 ? 'rare' : 'legendary';
+  const left = COSMETICS.filter(c => !look.owned.includes(c.id));
+  if (!left.length) return null;
+  const pool = left.filter(c => c.tier === tier);
+  return (pool.length ? pool : left)[Math.floor(Math.random() * (pool.length || left.length))];
+}
+function equip(c) { look[c.kind] = c.v; applyLook(); }
+function openCrate() {
+  if (crates.n < 1) return;
+  crates.n--; sv(CRATE_KEY, crates);
+  const c = rollCosmetic();
+  if (c) { look.owned.push(c.id); equip(c); }
+  const o = document.createElement('div'); o.className = 'fx-crate'; o.setAttribute('role', 'status');
+  o.innerHTML = `<div class="fx-crate-box ${c ? 't-' + c.tier : ''}"><svg viewBox="0 0 100 100" aria-hidden="true"><path class="lid" d="M14 30l36-14 36 14-36 14z"/><path d="M14 30v40l36 14V44zM86 30v40L50 84V44z"/></svg></div>
+    <div class="fx-crate-r">${c ? `<div class="fx-crate-tier">${c.tier}</div><div class="fx-crate-name">${c.name}</div><div class="fx-crate-note">${c.note} Equipped.</div>` : '<div class="fx-crate-name">Collection complete</div><div class="fx-crate-note">Every cosmetic is yours. Switch between them in the Hall.</div>'}</div>
+    <div class="fx-seal-tap">Tap to continue</div>`;
+  o.addEventListener('click', () => { o.remove(); refreshPanel(); });
+  phone.appendChild(o);
+  tink(3); setTimeout(() => { o.classList.add('open'); tink(c?.tier === 'legendary' ? 5 : 4, true); buzz([10, 40, 20]); if (!calm()) { const b = o.querySelector('.fx-crate-box').getBoundingClientRect(); sparks(b.left + b.width / 2, b.top + b.height / 3, 26, true); } }, calm() ? 0 : 650);
+}
+/* Watch for a newly cleared day of daily quests (app.js stores them under telchar.daily). */
+function checkDaily() {
+  const d = ld('telchar.daily', []);
+  if (crates.dailySeen === null) { crates.dailySeen = d.length; sv(CRATE_KEY, crates); return; }   // first run: no back-pay, no penalty
+  if (d.length > crates.dailySeen) { crates.dailySeen = d.length; earnCrate('Daily quests cleared'); }
+}
+applyLook();
 
 /* ---- Wiring: watch step clicks in the capture phase, then act after app.js has re-rendered ---- */
 screen.addEventListener('click', ev => {
@@ -81,21 +148,38 @@ screen.addEventListener('click', ev => {
     const now = screen.querySelector(`[data-step="${CSS.escape(id)}"]`);
     if (now && !calm()) now.classList.add('fx-quench');
     const all = screen.querySelectorAll(`.step[data-step^="${CSS.escape(guide)}#"]`);
-    if (all.length > 1 && [...all].every(s => s.classList.contains('done'))) seal(screen.querySelector('h2')?.textContent);
+    if (all.length > 1 && [...all].every(s => s.classList.contains('done'))) {
+      seal(screen.querySelector('h2')?.textContent);
+      if (!crates.sealed.includes(guide)) { crates.sealed.push(guide); sv(CRATE_KEY, crates); setTimeout(() => earnCrate('First time through this guide'), 900); }
+    }
+    checkDaily();
   }, 0);
 }, true);
 
-/* ---- Bench feel settings, added to the Hall ---- */
+/* ---- Bench feel settings, spark crates and your cosmetics, added to the Hall ---- */
+function refreshPanel() { screen.querySelector('.fx-feel')?.remove(); feelPanel(); }
 function feelPanel() {
   if (!/^#?(hall)?$/.test(location.hash) || screen.querySelector('.fx-feel')) return;
+  checkDaily();
   const p = document.createElement('div'); p.className = 'fx-feel';
-  const chip = (k, label) => `<button class="fx-chip" data-feel="${k}">${label}</button>`;
-  p.innerHTML = `<div class="lab">Bench feel</div><div class="fx-chips">${chip('sound', feel.sound ? '♪ Sound on' : '♪ Sound off')}${chip('buzz', feel.buzz ? '≋ Buzz on' : '≋ Buzz off')}${chip('motion', feel.motion === 'calm' ? '◌ Calm motion' : '✦ Full motion')}</div>`;
-  p.querySelectorAll('.fx-chip').forEach(c => { c.classList.toggle('on', c.dataset.feel === 'motion' ? feel.motion === 'full' : feel[c.dataset.feel]); });
+  const chip = (k, label, on) => `<button class="fx-chip ${on ? 'on' : ''}" data-feel="${k}">${label}</button>`;
+  const owned = COSMETICS.filter(c => look.owned.includes(c.id));
+  const wear = (kind, v, name) => `<button class="fx-chip ${look[kind] === v ? 'on' : ''}" data-wear="${kind}:${v}">${name}</button>`;
+  p.innerHTML = `<div class="fx-crates"><div><div class="lab">Spark crates</div><div class="fx-crates-n">${crates.n ? `${crates.n} to open` : 'None waiting'}</div>
+      <div class="muted small">Clear the daily quests or finish a guide for the first time to earn one.</div></div>
+      <button class="fx-open" data-crate ${crates.n ? '' : 'disabled'}>Open</button></div>
+    <div class="lab" style="margin-top:14px">Your forge · ${owned.length} of ${COSMETICS.length} found</div>
+    <div class="fx-chips">${wear('glow', 'mithril', 'Mithril glow')}${wear('spark', '', 'Ember sparks')}${wear('seal', 'hex', 'Hex seal')}${owned.map(c => wear(c.kind, c.v, c.name)).join('')}</div>
+    <div class="lab" style="margin-top:14px">Bench feel</div>
+    <div class="fx-chips">${chip('sound', feel.sound ? '♪ Sound on' : '♪ Sound off', feel.sound)}${chip('buzz', feel.buzz ? '≋ Buzz on' : '≋ Buzz off', feel.buzz)}${chip('motion', feel.motion === 'calm' ? '◌ Calm motion' : '✦ Full motion', feel.motion !== 'calm')}</div>`;
   p.addEventListener('click', e => {
-    const c = e.target.closest('[data-feel]'); if (!c) return; e.stopPropagation();
+    e.stopPropagation();
+    if (e.target.closest('[data-crate]')) { openCrate(); return; }
+    const w = e.target.closest('[data-wear]');
+    if (w) { const [kind, v] = w.dataset.wear.split(':'); look[kind] = v; applyLook(); refreshPanel(); if (kind === 'spark') { const r = w.getBoundingClientRect(); sparks(r.left + r.width / 2, r.top, 16); } return; }
+    const c = e.target.closest('[data-feel]'); if (!c) return;
     const k = c.dataset.feel; feel[k] = k === 'motion' ? (feel.motion === 'calm' ? 'full' : 'calm') : !feel[k]; saveFeel(); document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
-    p.remove(); feelPanel(); if (k === 'sound' && feel.sound) tink(3);
+    refreshPanel(); if (k === 'sound' && feel.sound) tink(3);
   });
   screen.appendChild(p);
 }
