@@ -130,13 +130,14 @@ const views = {
     const list = (title, items, c, m) => items?.length ? `<div style="margin-top:20px"><div class="plate" style="--accent:${c}"><div class="eb" style="--accent:${c}">${title}</div>
       <ul class="pts" style="--c:${c}">${items.map(x => `<li data-m="${m}">${esc(x)}</li>`).join('')}</ul></div></div>` : '';
     const eras = (t.eras || []).map(era).filter(Boolean), rel = (t.related || []).map(tech).filter(Boolean);
-    const stepFigs = new Set(t.steps.map(s => s.f).filter(x => x != null));
+    const stepFigs = new Set([...t.steps.map(s => s.f).filter(x => x != null), ...(t.pf || [])]);
     const freeFigs = (t.figs || []).filter((_, i) => !stepFigs.has(i));
     return header(t.title, d?.name || 'Technique', a, true, `<span class="togs">
         <button class="icon ${P.marked.has(t.id) ? 'on' : ''}" style="--c:var(--rose);color:${P.marked.has(t.id) ? 'var(--rose)' : 'var(--muted)'}" data-mark="${t.id}" aria-label="Mark to study">${P.marked.has(t.id) ? ICON.markOn : ICON.mark}</button>
         <button class="icon" style="color:${P.mastered.has(t.id) ? 'var(--mith)' : 'var(--muted)'}" data-master="${t.id}" aria-label="Mastered">${ICON.ok}</button></span>`) +
       `<div class="pad" style="--accent:${a}"><div>${pips(t.level)} <span class="lab" style="color:var(--ember);margin-left:8px">${LEVELS[t.level]}</span> <span class="lab" style="margin-left:10px">⏱ ${esc(t.time)}</span></div>
       <p style="margin:12px 0 0">${esc(t.summary)}</p></div>` +
+      (t.why ? list('Why it works', [t.why], '#5FE3D6', '◆') : '') +
       (CHALLENGE && CHALLENGE.id === t.id && CHALLENGE.until > Date.now() ? `<div class="syswin daily"><div class="sys-h"><span>20-minute challenge</span></div><div>${esc(CHALLENGE.text)}</div>${timerBtns()}</div>` : '') +
       `<div class="firststep"><b>Just do this:</b> ${esc(firstStep(t))}${CHALLENGE && CHALLENGE.id === t.id && CHALLENGE.until > Date.now() ? '' : timerBtns()}</div>` +
       (freeFigs.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Visual guide</div></div><div class="figs">${freeFigs.map(figSvg).join('')}</div>` : '') +
@@ -150,7 +151,7 @@ const views = {
         t.steps.map((s, i) => { const on = P.steps.has(`${t.id}#${i}`);
           return `<button class="step ${on ? 'done' : ''}" style="--accent:${a}" data-step="${t.id}#${i}"><span class="n">${on ? '✓' : String(i + 1).padStart(2, '0')}</span><span class="grow"><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p>${s.f != null && t.figs?.[s.f] ? figSvg(t.figs[s.f]) : ''}</span></button>`; }).join('') : '') +
       list('Practice exercises', t.practice, '#5FE3D6', '▸') + list('Check your work', t.checks, '#D9E2EA', '✓') +
-      list('Common failures', t.pitfalls, '#FF9A3D', '✕') + list("Master's notes", t.tips, '#E8C46A', '✦') + list('Safety', t.safety, '#F08BA0', '!') + fixesFor(t) + watchBox(t, a) +
+      list('Common failures', t.pitfalls, '#FF9A3D', '✕') + ((t.pf || []).filter(i => t.figs?.[i]).length ? `<div class="figs">${t.pf.filter(i => t.figs?.[i]).map(i => figSvg(t.figs[i])).join('')}</div>` : '') + list("Master's notes", t.tips, '#E8C46A', '✦') + list('Variations', t.variations, '#D9E2EA', '≈') + list('Safety', t.safety, '#F08BA0', '!') + fixesFor(t) + watchBox(t, a) +
       `<div class="sec" style="--accent:${a}"><div class="eb">My photos</div></div><div id="myphotos" data-pid="${t.id}" class="myphotos"></div>` +
       (eras.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Seen in the ages</div></div><div class="tags">${eras.map(e => `<a class="tag" style="--c:var(--gold)" href="#e-${e.id}">${esc(e.name)}</a>`).join('')}</div>` : '') +
       (rel.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Related techniques</div></div>${rel.map(techRow).join('')}` : '');

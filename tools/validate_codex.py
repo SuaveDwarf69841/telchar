@@ -55,6 +55,13 @@ for t in data["techniques"]:
             errors.append(f"{where}: step missing t/d")
         if "f" in s and not 0 <= s["f"] < len(t.get("figs", [])):
             errors.append(f"{where}: step figure index {s['f']} out of range")
+    for i in t.get("pf", []):
+        if not 0 <= i < len(t.get("figs", [])):
+            errors.append(f"{where}: pitfall figure index {i} out of range")
+    if "why" in t and not isinstance(t["why"], str):
+        errors.append(f"{where}: why must be text")
+    if not all(isinstance(v, str) and v for v in t.get("variations", [])):
+        errors.append(f"{where}: variations must be non-empty text")
     for s in t.get("specs", []):
         if len(s) != 2:
             errors.append(f"{where}: spec must be a [key, value] pair")

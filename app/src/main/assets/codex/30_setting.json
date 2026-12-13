@@ -622,6 +622,131 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Bezel height: a wall just past the curve folds over smoothly; one that is too tall buckles when pushed.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        190,
+        146,
+        130,
+        7
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M203 146 Q203 96 255 90 Q307 96 307 146 Z",
+       "f": "mith",
+       "o": 0.25
+      },
+      {
+       "p": "M203 146 Q203 96 255 90 Q307 96 307 146",
+       "s": "mith",
+       "w": 1.3
+      },
+      {
+       "p": "M199 146 L199 96 L205 88 L201 82 L209 74",
+       "s": "metal",
+       "w": 3.5
+      },
+      {
+       "p": "M311 146 L311 96 L305 88 L309 82 L301 74",
+       "s": "metal",
+       "w": 3.5
+      },
+      {
+       "t": "wall buckles",
+       "x": 255,
+       "y": 66,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "too tall",
+       "x": 255,
+       "y": 172,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        146,
+        130,
+        7
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M33 146 Q33 96 85 90 Q137 96 137 146 Z",
+       "f": "mith",
+       "o": 0.25
+      },
+      {
+       "p": "M33 146 Q33 96 85 90 Q137 96 137 146",
+       "s": "mith",
+       "w": 1.3
+      },
+      {
+       "p": "M29 146 L29 118 Q30 112 38 109",
+       "s": "metal",
+       "w": 3.5
+      },
+      {
+       "p": "M141 146 L141 118 Q140 112 132 109",
+       "s": "metal",
+       "w": 3.5
+      },
+      {
+       "t": "just past the curve",
+       "x": 85,
+       "y": 66,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "about 1/3 of stone",
+       "x": 85,
+       "y": 172,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -647,6 +772,15 @@
      "url": "https://www.ganoksin.com/video/how-to-make-cabochon-bezel/",
      "by": "Ganoksin · Mechelle Lois · members"
     }
+   ],
+   "pf": [
+    3
+   ],
+   "why": "A bezel holds the stone because the metal wall is pushed past the widest point of the stone and over its curve. Fine silver or soft gold bends easily without springing back, so once the wall follows the curve the stone is locked in all round, with no single point taking the strain.",
+   "variations": [
+    "Use a step bezel or a bearing wire inside the wall for faceted stones that need a seat.",
+    "Roll the wall over with a rocker or hammer handpiece instead of a pusher for harder or thicker bezels.",
+    "Cut a scalloped or decorative top edge for a lighter look that still holds the stone."
    ]
   },
   {

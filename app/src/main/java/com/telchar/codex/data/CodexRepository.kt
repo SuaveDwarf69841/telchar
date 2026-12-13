@@ -117,6 +117,9 @@ object CodexRepository {
             prereqs = optJSONArray("prereqs").strings(),
             practice = optJSONArray("practice").strings(),
             checks = optJSONArray("checks").strings(),
+            why = optString("why"),
+            variations = optJSONArray("variations").strings(),
+            pitfallFigures = optJSONArray("pf")?.let { a -> List(a.length()) { a.getInt(it) } } ?: emptyList(),
         )
     }
 

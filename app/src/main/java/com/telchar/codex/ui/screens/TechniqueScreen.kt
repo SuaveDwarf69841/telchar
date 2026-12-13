@@ -127,7 +127,8 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                 }
             }
-            val stepFigs = t.steps.map { it.figure }.toSet()
+            if (t.why.isNotBlank()) item(key = "why") { Callout("Why it works", listOf(t.why), Forge.Mithril, "◆") }
+            val stepFigs = t.steps.map { it.figure }.toSet() + t.pitfallFigures
             val freeFigs = t.figures.filterIndexed { i, _ -> i !in stepFigs }
             if (freeFigs.isNotEmpty()) {
                 item { Section("Visual guide", color) }
@@ -270,7 +271,11 @@ fun TechniqueScreen(nav: Nav, id: String) {
             if (t.practice.isNotEmpty()) item { Callout("Practice exercises", t.practice, Forge.Mithril, "▸") }
             if (t.checks.isNotEmpty()) item { Callout("Check your work", t.checks, Forge.Silver, "✓") }
             if (t.pitfalls.isNotEmpty()) item { Callout("Common failures", t.pitfalls, Forge.Ember, "✕") }
+            t.pitfallFigures.mapNotNull { t.figures.getOrNull(it) }.forEachIndexed { i, f ->
+                item(key = "pf$i") { FigureView(f, Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
+            }
             if (t.tips.isNotEmpty()) item { Callout("Master's notes", t.tips, Forge.Gold, "✦") }
+            if (t.variations.isNotEmpty()) item(key = "variations") { Callout("Variations", t.variations, Forge.Silver, "≈") }
             if (t.safety.isNotEmpty()) item { Callout("Safety", t.safety, Forge.Rose, "!") }
             val fixes = codex.fixes.filter { t.id in it.ids }
             if (fixes.isNotEmpty()) item(key = "fixes") {

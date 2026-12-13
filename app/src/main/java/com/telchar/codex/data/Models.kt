@@ -57,6 +57,12 @@ data class Technique(
     val practice: List<String> = emptyList(),
     /** How to judge your own work without a teacher. */
     val checks: List<String> = emptyList(),
+    /** Why the method works: the metal or stone behaviour behind the steps. */
+    val why: String = "",
+    /** Other ways to reach the same result. */
+    val variations: List<String> = emptyList(),
+    /** Right-and-wrong figures (indexes into figures) shown with the common failures. */
+    val pitfallFigures: List<Int> = emptyList(),
 )
 
 data class Era(
