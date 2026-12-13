@@ -1,0 +1,813 @@
+{
+ "glossary": [
+  {
+   "term": "Alloy",
+   "def": "A mix of metals melted together. Sterling silver is an alloy of silver and copper; karat golds are alloys of gold with silver, copper and sometimes zinc or palladium.",
+   "see": [
+    "metals-and-alloys",
+    "karat-alloying"
+   ]
+  },
+  {
+   "term": "Annealing",
+   "def": "Heating work-hardened metal to soften it again so it can be bent, hammered or drawn further without cracking.",
+   "see": [
+    "annealing",
+    "work-hardening"
+   ]
+  },
+  {
+   "term": "Anvil",
+   "def": "A heavy steel block to hammer metal on. Small jewellers' anvils and bench blocks do the same job at the bench.",
+   "see": [
+    "forging-silver"
+   ]
+  },
+  {
+   "term": "Argentium",
+   "def": "A sterling-grade silver with germanium added, which resists firescale and tarnish and can be fused.",
+   "see": [
+    "firescale"
+   ]
+  },
+  {
+   "term": "Bail",
+   "def": "The loop or fitting at the top of a pendant that the chain passes through.",
+   "see": [
+    "pendant-bails"
+   ]
+  },
+  {
+   "term": "Basse-taille",
+   "def": "Translucent enamel laid over metal that has been carved or engraved, so the pattern shows through in deeper and lighter colour.",
+   "see": [
+    "basse-taille"
+   ]
+  },
+  {
+   "term": "Bearing",
+   "def": "The ledge cut inside a setting that the stone's girdle sits on.",
+   "see": [
+    "bur-seats",
+    "prong-setting"
+   ]
+  },
+  {
+   "term": "Bezel",
+   "def": "A band of metal that wraps round a stone and is pushed over its edge to hold it. Also the top facets of a gemstone's crown.",
+   "see": [
+    "bezel-setting"
+   ]
+  },
+  {
+   "term": "Bezel pusher",
+   "def": "A short steel tool with a flat or grooved face for pushing bezel walls and prongs onto a stone.",
+   "see": [
+    "bezel-setting"
+   ]
+  },
+  {
+   "term": "Binding wire",
+   "def": "Soft iron wire used to hold parts together while soldering. Take it off before pickling.",
+   "see": [
+    "silver-soldering",
+    "pickling"
+   ]
+  },
+  {
+   "term": "Borax",
+   "def": "A traditional flux for soldering and melting, used as a cone ground with water or as powder.",
+   "see": [
+    "silver-soldering",
+    "crucible-melting"
+   ]
+  },
+  {
+   "term": "Bright cut",
+   "def": "Engraving cuts angled to throw back light like facets, often used round bead-set stones.",
+   "see": [
+    "bright-cutting"
+   ]
+  },
+  {
+   "term": "Burnisher",
+   "def": "A highly polished hard steel or agate tool rubbed over metal to compress and shine it, or to close a bezel.",
+   "see": [
+    "burnishing"
+   ]
+  },
+  {
+   "term": "Burnout",
+   "def": "Heating an invested flask in a kiln to melt and burn away the wax, leaving a cavity for casting.",
+   "see": [
+    "investing-burnout"
+   ]
+  },
+  {
+   "term": "Bur",
+   "def": "A small rotary cutter for the flex-shaft. Setting burs cut seats for stones; ball, cylinder and cup burs shape and finish.",
+   "see": [
+    "bur-seats",
+    "flex-shaft"
+   ]
+  },
+  {
+   "term": "Button",
+   "def": "The lump of extra metal left at the top of the sprue in casting, which feeds the piece as it shrinks.",
+   "see": [
+    "lost-wax-casting"
+   ]
+  },
+  {
+   "term": "Cabochon",
+   "def": "A stone cut with a smooth domed top and a flat or slightly domed back, with no facets.",
+   "see": [
+    "cabochon-cutting",
+    "bezel-setting"
+   ]
+  },
+  {
+   "term": "Calibré",
+   "def": "Stones cut to exact sizes and shapes so they fit tightly side by side, as in Art Deco channel work.",
+   "see": [
+    "channel-setting"
+   ]
+  },
+  {
+   "term": "Cannetille",
+   "def": "Georgian goldwork built from fine coiled wire spirals, rosettes and granules, giving a lacy look from little metal.",
+   "see": [
+    "cannetille"
+   ]
+  },
+  {
+   "term": "Carat",
+   "def": "A unit of gemstone weight: 0.2 g. Not to be confused with karat, the purity of gold.",
+   "see": [
+    "stone-gauging"
+   ]
+  },
+  {
+   "term": "Casting grain",
+   "def": "Small pellets of metal made for melting and casting.",
+   "see": [
+    "crucible-melting"
+   ]
+  },
+  {
+   "term": "Chasing",
+   "def": "Moving metal from the front with blunt punches and a hammer to form detail, usually with the work set in pitch.",
+   "see": [
+    "chasing",
+    "pitch-work"
+   ]
+  },
+  {
+   "term": "Champlevé",
+   "def": "Enamel laid into recesses carved, etched or cast into the metal, leaving metal lines standing between colours.",
+   "see": [
+    "champleve"
+   ]
+  },
+  {
+   "term": "Claw",
+   "def": "Another word for a prong: a wire or tapered post that bends over a stone to hold it.",
+   "see": [
+    "prong-setting"
+   ]
+  },
+  {
+   "term": "Cloisonné",
+   "def": "Enamel laid into small cells (cloisons) made of fine wire soldered or fired onto the base.",
+   "see": [
+    "cloisonne"
+   ]
+  },
+  {
+   "term": "Collet",
+   "def": "A small cone or cup of metal that holds a stone, often made from sheet or tube.",
+   "see": [
+    "bezel-setting",
+    "tube-setting"
+   ]
+  },
+  {
+   "term": "Counter-enamel",
+   "def": "Enamel fired on the back of a piece to balance stresses so the front doesn't crack.",
+   "see": [
+    "enamel-basics"
+   ]
+  },
+  {
+   "term": "Crown",
+   "def": "The part of a faceted stone above the girdle.",
+   "see": [
+    "gem-durability"
+   ]
+  },
+  {
+   "term": "Crucible",
+   "def": "A heat-resistant dish for melting metal.",
+   "see": [
+    "crucible-melting"
+   ]
+  },
+  {
+   "term": "Culet",
+   "def": "The point or small facet at the bottom of a faceted stone.",
+   "see": [
+    "stone-gauging"
+   ]
+  },
+  {
+   "term": "Cuttlebone",
+   "def": "The internal shell of a cuttlefish. Soft enough to carve or press a model into for simple one-off castings.",
+   "see": [
+    "cuttlebone-casting"
+   ]
+  },
+  {
+   "term": "Dapping",
+   "def": "Forming domes from discs of sheet by hammering punches into a dapping block.",
+   "see": [
+    "doming-dapping"
+   ]
+  },
+  {
+   "term": "Depletion gilding",
+   "def": "Repeated heating and pickling to remove base metal from the surface, leaving a layer of fine gold or silver.",
+   "see": [
+    "depletion-gilding"
+   ]
+  },
+  {
+   "term": "Doming block",
+   "def": "A steel or brass block with hemispherical hollows of many sizes, used with matching punches.",
+   "see": [
+    "doming-dapping"
+   ]
+  },
+  {
+   "term": "Draw plate",
+   "def": "A hardened steel plate with tapering holes that wire is pulled through to make it thinner or change its shape.",
+   "see": [
+    "wire-drawing"
+   ]
+  },
+  {
+   "term": "Ductility",
+   "def": "How far a metal can be stretched, such as drawn into wire, before it breaks. Gold and silver are very ductile.",
+   "see": [
+    "wire-drawing"
+   ]
+  },
+  {
+   "term": "Electroforming",
+   "def": "Building up metal on a conductive model in an electroplating bath, often to make hollow, light forms.",
+   "see": [
+    "electroforming"
+   ]
+  },
+  {
+   "term": "Emery",
+   "def": "Abrasive paper or sticks used to remove file marks before polishing, worked through finer grits.",
+   "see": [
+    "filing-finishing"
+   ]
+  },
+  {
+   "term": "Enamel",
+   "def": "Powdered glass fused onto metal by heat.",
+   "see": [
+    "enamel-basics"
+   ]
+  },
+  {
+   "term": "Engraving",
+   "def": "Cutting lines into metal with a sharp graver, removing a chip of metal with each cut.",
+   "see": [
+    "hand-engraving"
+   ]
+  },
+  {
+   "term": "Eutectic",
+   "def": "The alloy mixture with the lowest melting point. Granules bond by forming a eutectic at their point of contact.",
+   "see": [
+    "granulation"
+   ]
+  },
+  {
+   "term": "Facet",
+   "def": "A flat polished face cut on a gemstone.",
+   "see": [
+    "gem-identification"
+   ]
+  },
+  {
+   "term": "Filigree",
+   "def": "Openwork or applied decoration made from fine twisted and flattened wires soldered together.",
+   "see": [
+    "filigree-basics"
+   ]
+  },
+  {
+   "term": "Findings",
+   "def": "Ready-made fittings such as clasps, jump rings, ear posts and pin catches.",
+   "see": [
+    "clasps-findings"
+   ]
+  },
+  {
+   "term": "Fine silver",
+   "def": "Silver at 99.9% purity. Soft, does not firescale, and fuses to itself without solder.",
+   "see": [
+    "fusing-silver",
+    "metals-and-alloys"
+   ]
+  },
+  {
+   "term": "Firescale",
+   "def": "A purple-grey copper oxide stain in sterling that forms below the surface when it is heated.",
+   "see": [
+    "firescale"
+   ]
+  },
+  {
+   "term": "Firestain",
+   "def": "Another name for firescale.",
+   "see": [
+    "firescale"
+   ]
+  },
+  {
+   "term": "Flask",
+   "def": "A steel cylinder that holds the investment and wax tree for casting.",
+   "see": [
+    "investing-burnout"
+   ]
+  },
+  {
+   "term": "Flex-shaft",
+   "def": "A motor hanging above the bench driving a handpiece on a flexible cable, for drilling, grinding and polishing.",
+   "see": [
+    "flex-shaft"
+   ]
+  },
+  {
+   "term": "Flux",
+   "def": "A paste or liquid that keeps oxygen off hot metal so solder can flow and metal stays clean.",
+   "see": [
+    "silver-soldering"
+   ]
+  },
+  {
+   "term": "Forging",
+   "def": "Shaping metal by hammering it, thickening or thinning it as needed.",
+   "see": [
+    "forging-silver"
+   ]
+  },
+  {
+   "term": "Gallery",
+   "def": "The decorative band or under-structure beneath a stone setting, between the head and the shank.",
+   "see": [
+    "ring-head-assembly"
+   ]
+  },
+  {
+   "term": "Gauge",
+   "def": "A measure of the thickness of sheet or wire. Brown & Sharpe (AWG) numbers are common; higher numbers are thinner.",
+   "see": [
+    "measuring-marking"
+   ]
+  },
+  {
+   "term": "Girdle",
+   "def": "The outer edge of a gemstone, where the crown meets the pavilion. Settings grip here.",
+   "see": [
+    "prong-setting",
+    "stone-gauging"
+   ]
+  },
+  {
+   "term": "Granulation",
+   "def": "Decoration made of tiny metal spheres bonded to a surface, ideally without visible solder.",
+   "see": [
+    "granulation"
+   ]
+  },
+  {
+   "term": "Graver",
+   "def": "A hardened steel cutting tool for engraving and for raising beads in setting.",
+   "see": [
+    "graver-sharpening"
+   ]
+  },
+  {
+   "term": "Guilloché",
+   "def": "Engine-turned patterns cut by machine into metal, often under translucent enamel.",
+   "see": [
+    "guilloche-enamel"
+   ]
+  },
+  {
+   "term": "Hallmark",
+   "def": "Official marks stamped on precious metal to show its fineness, the assay office and often the maker and year.",
+   "see": [
+    "hallmarking-prep"
+   ]
+  },
+  {
+   "term": "Hard solder",
+   "def": "The highest-melting grade of silver solder, used for the first joints of a piece.",
+   "see": [
+    "silver-soldering"
+   ]
+  },
+  {
+   "term": "Head",
+   "def": "The part of a ring or piece that holds the main stone, such as a four-claw head or a bezel cup.",
+   "see": [
+    "ring-head-assembly"
+   ]
+  },
+  {
+   "term": "Investment",
+   "def": "A plaster-based powder mixed with water and poured round a wax tree to make a casting mould.",
+   "see": [
+    "investing-burnout"
+   ]
+  },
+  {
+   "term": "Jump ring",
+   "def": "A small ring of wire, cut through so it can be opened and closed to join parts.",
+   "see": [
+    "jump-rings"
+   ]
+  },
+  {
+   "term": "Karat",
+   "def": "The purity of gold out of 24 parts: 18-karat is 18/24, or 75% gold.",
+   "see": [
+    "karat-alloying"
+   ]
+  },
+  {
+   "term": "Keum-boo",
+   "def": "A Korean technique of bonding thin gold foil to silver with heat and pressure.",
+   "see": [
+    "keum-boo"
+   ]
+  },
+  {
+   "term": "Kiln",
+   "def": "An electric furnace for enamelling, burnout or annealing at controlled temperatures.",
+   "see": [
+    "investing-burnout",
+    "enamel-basics"
+   ]
+  },
+  {
+   "term": "Kundan",
+   "def": "Indian setting of stones in highly refined gold foil, pressed round the stone cold.",
+   "see": [
+    "kundan-setting"
+   ]
+  },
+  {
+   "term": "Lemel",
+   "def": "Filings and scrap of precious metal, collected for refining.",
+   "see": [
+    "lemel-and-refining"
+   ]
+  },
+  {
+   "term": "Liver of sulphur",
+   "def": "Potassium sulphide, used in warm water to darken silver and copper.",
+   "see": [
+    "patina"
+   ]
+  },
+  {
+   "term": "Loupe",
+   "def": "A small magnifier, usually 10x, used to check settings, solder joints and stones.",
+   "see": [
+    "quality-control"
+   ]
+  },
+  {
+   "term": "Malleability",
+   "def": "How well a metal can be hammered or rolled without cracking.",
+   "see": [
+    "forging-silver"
+   ]
+  },
+  {
+   "term": "Mandrel",
+   "def": "A tapered steel rod used to shape and size rings and bezels.",
+   "see": [
+    "ring-sizing",
+    "ring-shank"
+   ]
+  },
+  {
+   "term": "Medium solder",
+   "def": "The middle grade of silver solder, for joints made after the first hard-soldered ones.",
+   "see": [
+    "silver-soldering"
+   ]
+  },
+  {
+   "term": "Milgrain",
+   "def": "A row of tiny beads along an edge, made by rolling a milgrain wheel along it.",
+   "see": [
+    "milgrain"
+   ]
+  },
+  {
+   "term": "Mokume-gane",
+   "def": "Japanese 'wood-grain metal': layers of different metals bonded, then carved and forged to show patterns.",
+   "see": [
+    "mokume-gane"
+   ]
+  },
+  {
+   "term": "Niello",
+   "def": "A black mixture of metal sulphides fused into engraved lines to show the pattern in black.",
+   "see": [
+    "niello"
+   ]
+  },
+  {
+   "term": "Oxidation",
+   "def": "The coloured or dark layer that forms when metal reacts with oxygen, usually when heated.",
+   "see": [
+    "pickling",
+    "firescale"
+   ]
+  },
+  {
+   "term": "Paillon",
+   "def": "A small piece of solder cut from strip. In enamel, a piece of thin foil fired under transparent enamel for sparkle.",
+   "see": [
+    "silver-soldering",
+    "paillons"
+   ]
+  },
+  {
+   "term": "Patina",
+   "def": "A coloured surface layer, natural or applied, such as darkened silver or green copper.",
+   "see": [
+    "patina"
+   ]
+  },
+  {
+   "term": "Pavé",
+   "def": "Many small stones set close together over a surface, held by tiny beads of metal, like a paved road.",
+   "see": [
+    "pave-setting"
+   ]
+  },
+  {
+   "term": "Pavilion",
+   "def": "The lower part of a faceted stone, below the girdle.",
+   "see": [
+    "stone-gauging"
+   ]
+  },
+  {
+   "term": "Pickle",
+   "def": "A mild acid bath (often sodium bisulphate or citric acid) that removes oxides and flux after heating.",
+   "see": [
+    "pickling"
+   ]
+  },
+  {
+   "term": "Pitch",
+   "def": "A firm but yielding resin compound that holds metal for chasing and repoussé.",
+   "see": [
+    "pitch-work"
+   ]
+  },
+  {
+   "term": "Planishing",
+   "def": "Smoothing and hardening a formed surface with light, overlapping blows of a polished hammer.",
+   "see": [
+    "planishing"
+   ]
+  },
+  {
+   "term": "Plique-à-jour",
+   "def": "Enamel with no metal backing, so light shines through like a stained-glass window.",
+   "see": [
+    "plique-a-jour"
+   ]
+  },
+  {
+   "term": "Prong",
+   "def": "A metal post that bends over a stone's crown to hold it. Also called a claw.",
+   "see": [
+    "prong-setting"
+   ]
+  },
+  {
+   "term": "Raising",
+   "def": "Forming a hollow vessel from flat sheet by hammering it in courses over a stake.",
+   "see": [
+    "raising"
+   ]
+  },
+  {
+   "term": "Repoussé",
+   "def": "Pushing metal out from the back to make relief, then refining it from the front with chasing.",
+   "see": [
+    "repousse"
+   ]
+  },
+  {
+   "term": "Reticulation",
+   "def": "Heating a special silver alloy until the surface ripples and wrinkles into a texture.",
+   "see": [
+    "reticulation"
+   ]
+  },
+  {
+   "term": "Rhodium plating",
+   "def": "A thin bright-white electroplated layer, often on white gold.",
+   "see": [
+    "rhodium-plating"
+   ]
+  },
+  {
+   "term": "Riser",
+   "def": "In casting, an extra reservoir of metal that feeds a thick section as it shrinks.",
+   "see": [
+    "wax-trees"
+   ]
+  },
+  {
+   "term": "Rolling mill",
+   "def": "A pair of hardened steel rollers for thinning sheet and wire or rolling textures into metal.",
+   "see": [
+    "rolling-mill",
+    "roll-printing"
+   ]
+  },
+  {
+   "term": "Rouge",
+   "def": "A red iron-oxide polishing compound for a final high shine.",
+   "see": [
+    "polishing-motor"
+   ]
+  },
+  {
+   "term": "Seat",
+   "def": "The groove or ledge cut into a setting for the stone's girdle to sit in.",
+   "see": [
+    "bur-seats"
+   ]
+  },
+  {
+   "term": "Shank",
+   "def": "The band of a ring, the part that goes round the finger.",
+   "see": [
+    "ring-shank",
+    "shank-repair"
+   ]
+  },
+  {
+   "term": "Shakudo",
+   "def": "A Japanese copper-gold alloy that patinates to a deep blue-black.",
+   "see": [
+    "shakudo-shibuichi"
+   ]
+  },
+  {
+   "term": "Shibuichi",
+   "def": "A Japanese copper-silver alloy that patinates to soft greys.",
+   "see": [
+    "shakudo-shibuichi"
+   ]
+  },
+  {
+   "term": "Shrinkage",
+   "def": "The amount metal and moulds shrink as they cool. Castings come out slightly smaller than the model.",
+   "see": [
+    "casting-defects"
+   ]
+  },
+  {
+   "term": "Solder",
+   "def": "An alloy that melts below the metal it joins, used to join parts by flowing into the seam.",
+   "see": [
+    "silver-soldering"
+   ]
+  },
+  {
+   "term": "Soldering block",
+   "def": "A heat-resistant block, such as charcoal or ceramic, that work sits on while soldering.",
+   "see": [
+    "silver-soldering"
+   ]
+  },
+  {
+   "term": "Sprue",
+   "def": "The channel that molten metal flows through into the mould. Also the wax rod that makes it.",
+   "see": [
+    "wax-trees",
+    "lost-wax-casting"
+   ]
+  },
+  {
+   "term": "Stake",
+   "def": "A shaped steel form held in a vice to hammer metal over when raising and forming.",
+   "see": [
+    "raising"
+   ]
+  },
+  {
+   "term": "Sterling",
+   "def": "Silver alloy of 92.5% silver, usually with copper.",
+   "see": [
+    "metals-and-alloys"
+   ]
+  },
+  {
+   "term": "Sweat soldering",
+   "def": "Melting solder onto one part first, then placing the second part on and reheating to join them.",
+   "see": [
+    "sweat-soldering"
+   ]
+  },
+  {
+   "term": "Table",
+   "def": "The large flat facet on top of a faceted stone.",
+   "see": [
+    "stone-gauging"
+   ]
+  },
+  {
+   "term": "Temper",
+   "def": "The hardness of metal. 'Half-hard' and 'dead soft' describe wire and sheet tempers.",
+   "see": [
+    "work-hardening"
+   ]
+  },
+  {
+   "term": "Thrumming",
+   "def": "Polishing hard-to-reach places by pulling cords or threads charged with compound through them.",
+   "see": [
+    "thrumming"
+   ]
+  },
+  {
+   "term": "Tripoli",
+   "def": "A brown cutting compound used before rouge to remove fine scratches.",
+   "see": [
+    "polishing-motor"
+   ]
+  },
+  {
+   "term": "Tube setting",
+   "def": "A stone set in the end of a tube, with the tube's rim burnished over the girdle.",
+   "see": [
+    "tube-setting"
+   ]
+  },
+  {
+   "term": "Tumbler",
+   "def": "A barrel that rotates or vibrates work with steel shot or media to harden and polish it.",
+   "see": [
+    "tumble-finishing"
+   ]
+  },
+  {
+   "term": "Vulcanised mould",
+   "def": "A rubber mould made by heating rubber round a metal master, for injecting waxes in production.",
+   "see": [
+    "rubber-moulding"
+   ]
+  },
+  {
+   "term": "Wax injector",
+   "def": "A heated pot that forces molten wax into a rubber mould to make copies for casting.",
+   "see": [
+    "wax-injection"
+   ]
+  },
+  {
+   "term": "Work hardening",
+   "def": "Metal becoming harder and springier as it is bent, hammered or drawn.",
+   "see": [
+    "work-hardening"
+   ]
+  },
+  {
+   "term": "Yellow ochre",
+   "def": "A clay paste painted on joints and areas to stop solder flowing there.",
+   "see": [
+    "silver-soldering"
+   ]
+  }
+ ]
+}

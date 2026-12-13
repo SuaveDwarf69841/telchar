@@ -88,6 +88,17 @@ for st in data["styles"]:
     for r in st.get("techniques", []):
         if r not in tech:
             errors.append(f"{where}: technique '{r}' not found")
+seen_terms = set()
+for gl in data["glossary"]:
+    where = f"{gl['_file']}:{gl.get('term')}"
+    if not gl.get("term") or not gl.get("def"):
+        errors.append(f"{where}: glossary entry needs 'term' and 'def'")
+    if gl.get("term", "").lower() in seen_terms:
+        errors.append(f"{where}: duplicate glossary term")
+    seen_terms.add(gl.get("term", "").lower())
+    for r in gl.get("see", []):
+        if r not in tech:
+            errors.append(f"{where}: technique '{r}' not found")
 prereq = {t["id"]: t.get("prereqs", []) for t in data["techniques"]}
 def loop(n, stack):
     if n in stack:
@@ -147,6 +158,6 @@ for w in warnings:
     print("warning:", w)
 for e in errors:
     print("ERROR:", e)
-print(f"{len(paths)} paths, {len(disc)} disciplines, {len(tech)} techniques, {len(eras)} eras, {len(tables)} tables, {len(data['troubles'])} troubles, {len(data['styles'])} styles; "
+print(f"{len(paths)} paths, {len(disc)} disciplines, {len(tech)} techniques, {len(eras)} eras, {len(tables)} tables, {len(data['troubles'])} troubles, {len(data['styles'])} styles, {len(data['glossary'])} terms; "
       f"{len(errors)} errors, {len(warnings)} warnings")
 sys.exit(1 if errors or (strict and warnings) else 0)

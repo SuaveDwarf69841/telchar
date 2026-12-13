@@ -100,6 +100,12 @@ class SmokeTest {
         tap("Save ›"); sees("Logged"); shot("13-practice")
     }
 
+    @Test fun glossary() {
+        tap("Codex"); sees("Glossary ·", substring = true)
+        rule.onAllNodesWithText("Glossary ·", substring = true).onFirst().performClick()
+        sees("bench words", substring = true); sees("Alloy"); shot("14-glossary")
+    }
+
     @Test fun recall() {
         // a fresh install has studied nothing, so the deck starts from the first learning path
         sees("Recall · spaced repetition"); tap("Review ›"); sees("Card 1 of", substring = true)

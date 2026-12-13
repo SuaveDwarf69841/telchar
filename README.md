@@ -13,7 +13,8 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 - **Troubleshooter:** "What went wrong?" 30 bench problems (firescale, porosity, solder that won't flow, loose stones, cracked enamel and more) with what you see, likely causes most common first, the fix for each, how to avoid it next time and the guides that teach the cure. Guides list the problems they cure.
 - **Styles atlas:** 21 styles from Etruscan granulation and Byzantine cloisonné to Art Deco, Retro and Brutalist, each with what to look for on a piece, a bench note, its age and the techniques that made it, plus an "Identify the style" quiz on the same spaced schedule as Recall.
 - **Practice log:** log an attempt at any guide's practice exercises, tick the self-checks your piece passes, add time and notes. Each attempt is graded (Keep at it, Getting it, Nearly there, Bench-proven) and lists the checks to aim for next time; a fully passed attempt offers to mark the technique mastered. The hall keeps your bench record.
-- **Search** across every technique and age.
+- **Glossary:** 113 bench words from alloy to yellow ochre, each with the guides that teach it. Every guide lists the glossary words it uses; tap one for its definition. Search finds words too.
+- **Search** across every technique, word and age.
 
 ## Install
 
