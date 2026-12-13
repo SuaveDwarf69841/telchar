@@ -112,7 +112,8 @@
     "tool-maintenance",
     "planishing",
     "hammer-textures",
-    "making-punches"
+    "making-punches",
+    "roll-printing"
    ]
   },
   {
@@ -169,7 +170,9 @@
     "channel-setting",
     "invisible-setting",
     "hammer-setting",
-    "platinum-setting"
+    "platinum-setting",
+    "kundan-setting",
+    "stone-in-place-casting"
    ]
   },
   {
@@ -204,7 +207,9 @@
    "ids": [
     "gem-durability",
     "fragile-stones",
-    "fancy-shape-setting"
+    "fancy-shape-setting",
+    "cabochon-cutting",
+    "stone-gauging"
    ]
   },
   {
@@ -383,7 +388,8 @@
     "gold-soldering",
     "solder-colour-matching",
     "high-karat-gold",
-    "gold-on-silver"
+    "gold-on-silver",
+    "ring-head-assembly"
    ]
   },
   {
@@ -484,7 +490,9 @@
     "bright-cutting",
     "engraving-layout",
     "florentine-finish",
-    "celtic-knotwork"
+    "celtic-knotwork",
+    "inlay",
+    "damascene"
    ]
   },
   {
@@ -494,7 +502,9 @@
    "fix": "Use a mandrel or gauge for every loop and draw it through the plate in small steps.",
    "ids": [
     "viking-knit",
-    "loop-in-loop"
+    "loop-in-loop",
+    "beaded-wire",
+    "wire-wrapping"
    ]
   },
   {
@@ -650,7 +660,9 @@
    "fix": "Weigh every metal to 0.01 g and keep tested recipes and samples.",
    "ids": [
     "karat-alloying",
-    "coloured-gold"
+    "coloured-gold",
+    "lemel-and-refining",
+    "metals-and-alloys"
    ]
   },
   {
@@ -1011,6 +1023,37 @@
    "fix": "Degrease and etch just before anodising, don't touch the metal, and keep it fully submerged at a steady voltage.",
    "ids": [
     "titanium-anodising"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Chasing tools punched through the metal",
+   "why": "The metal was too thin or unsupported, or the pitch was too cold and hard.",
+   "fix": "Use thicker sheet, warm the pitch so it supports the work, and build depth gradually from both sides with lighter blows.",
+   "ids": [
+    "chasing",
+    "repousse",
+    "pitch-work"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Mokume layers split apart when forged",
+   "why": "The stack wasn't clean or hot enough to bond fully, or it was forged too hard too soon.",
+   "fix": "Clean every layer to bare metal, clamp tightly, fire until the edges sweat, and forge gently at first, annealing often.",
+   "ids": [
+    "mokume-gane",
+    "fusing-silver",
+    "shakudo-shibuichi"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Metal clay cracked or shrank unevenly",
+   "why": "It dried too fast, was uneven in thickness, or wasn't fully fired.",
+   "fix": "Dry slowly and evenly, keep walls the same thickness, and fire for the full time and temperature the maker gives.",
+   "ids": [
+    "metal-clay"
    ]
   }
  ]
