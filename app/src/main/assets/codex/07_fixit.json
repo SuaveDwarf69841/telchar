@@ -1424,6 +1424,25 @@
    "ids": [
     "painted-enamel"
    ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Filigree bead halves do not meet",
+   "why": "The two halves were domed in different dapping holes or to different depths, so their rims are different sizes.",
+   "fix": "Dome both halves together in the same hole with the same punch, rub the rims flat on sandpaper on a glass plate, and check them against each other before soldering.",
+   "ids": [
+    "filigree-beads",
+    "filigree-doming"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "A hollow gold bead collapsed or burst",
+   "why": "Air sealed inside expands when heated and bursts the seam, or thin walls slumped under too much heat.",
+   "fix": "Drill a small vent hole before soldering the halves, use sheet thick enough for the size of bead, and heat the bead evenly with a soft, bushy flame.",
+   "ids": [
+    "hollow-gold-beads"
+   ]
   }
  ]
 }
