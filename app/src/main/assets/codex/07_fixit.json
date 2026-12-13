@@ -824,6 +824,47 @@
     "wax-trees",
     "lost-wax-casting"
    ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Drawn wire snaps in the draw plate",
+   "why": "The wire is work-hardened, not tapered enough to grip, or skipped a hole.",
+   "fix": "Anneal every few passes, file a longer taper on the end, wax the wire and go through every hole in order.",
+   "ids": [
+    "wire-drawing",
+    "annealing"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "White gold looks yellowish",
+   "why": "Most white golds are slightly yellow under their rhodium plating, which wears off over time.",
+   "fix": "Re-plate with rhodium, or choose a palladium white gold, which is whiter without plating.",
+   "ids": [
+    "white-gold",
+    "rhodium-plating",
+    "palladium"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Pickle splashed on skin or eyes",
+   "why": "Work was dropped into the pot, or pickle was used without eye protection.",
+   "fix": "Lower work in gently with copper or plastic tongs and wear safety glasses. Rinse skin or eyes with lots of clean water at once and get medical help for eyes.",
+   "ids": [
+    "pickling",
+    "workshop-safety"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Satin finish looks patchy",
+   "why": "The strokes went in different directions, or the surface wasn't evenly pre-finished.",
+   "fix": "Sand to an even finish first, then brush or pad in one direction with steady pressure, overlapping each stroke.",
+   "ids": [
+    "satin-finishes",
+    "filing-finishing"
+   ]
   }
  ]
 }
