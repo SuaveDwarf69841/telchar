@@ -29,7 +29,8 @@ class RecallTest {
     }
 
     @Test fun everyKindOfCardAppears() {
-        val kinds = (codex.techniques.flatMap { Recall.cardsFor(it, codex) } + codex.styles.flatMap { Recall.cardsFor(it, codex) }).map { it.kind }.toSet()
+        val kinds = (codex.techniques.flatMap { Recall.cardsFor(it, codex) } + codex.styles.flatMap { Recall.cardsFor(it, codex) } +
+            codex.glossary.mapNotNull { Recall.cardFor(it, codex) } + codex.troubles.mapNotNull { Recall.cardFor(it, codex) }).map { it.kind }.toSet()
         assertEquals(RecallCard.Kind.values().toSet(), kinds)
     }
 
@@ -64,6 +65,28 @@ class RecallTest {
         assertEquals(cards.first().id, drill.first().id)
         assertTrue(drill.size in 2..12)
         assertTrue(drill.all { it.kind == RecallCard.Kind.Style })
+    }
+
+    @Test fun wordAndTroubleCardsAreValidAndFoundById() {
+        val words = codex.glossary.mapNotNull { Recall.cardFor(it, codex) }
+        val troubles = codex.troubles.mapNotNull { Recall.cardFor(it, codex) }
+        assertTrue("most words make a card (${words.size})", words.size >= codex.glossary.size * 0.7)
+        assertEquals(codex.troubles.size, troubles.size)
+        (words + troubles).forEach { c ->
+            assertEquals(4, c.options.toSet().size)
+            assertTrue(c.answer in c.options)
+            assertTrue("${c.id} has no store separators", c.id.none { it in ";=," })
+            assertEquals(c, Recall.cardById(c.id, codex))
+        }
+        words.forEach { assertTrue("${it.id} doesn't give the word away", Glossary.fold(it.answer) !in Glossary.fold(it.prompt)) }
+    }
+
+    @Test fun studiedGuidesBringTheirWordsAndTroubles() {
+        val extras = Recall.extrasFor(setOf("silver-soldering"), codex)
+        assertTrue(extras.any { it.kind == RecallCard.Kind.Word })
+        assertTrue(extras.any { it.kind == RecallCard.Kind.Trouble })
+        val s = Recall.session(codex, listOf("silver-soldering"), emptyMap(), 10, newCards = 200, limit = 200)
+        assertTrue(s.any { it.kind == RecallCard.Kind.Word } && s.any { it.kind == RecallCard.Kind.Trouble })
     }
 
     @Test fun storeFormatRoundTrips() {

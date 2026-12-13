@@ -35,3 +35,14 @@ Existing hobby apps in this space are mostly beading pattern libraries and shall
 | 8 | **Polish and accessibility** ✓ Android pass done; web preview parity still to do | Bring Recall and later features to the browser preview; accessibility pass (TalkBack labels, large text), performance on low-end phones. |
 
 Cycles 2 to 5 are content-heavy and can be researched in parallel; 6 depends on nothing else.
+
+## Phase 2
+
+Phase 1 built the learning tools. Phase 2 widens what they cover and joins them up, one pull request on top of PR 10.
+
+| # | Cycle | What ships |
+| --- | --- | --- |
+| 9 | **Recall for words and problems** ✓ | Glossary words ("Which bench word means…?") and troubleshooter causes ("What most often causes…?") join Recall, drawn from the guides you study. |
+| 10 | **Troubleshooter, second bench** | About 25 more problems: chains and findings, wax and moulds, plating, mokume and fold-forming, engraving, stone damage from heat, tarnish and wear on finished work. |
+| 11 | **Styles atlas, second shelf** | About 15 more styles: Egyptian, Hellenistic, Roman, Gothic, Berlin iron, Scottish pebble, Taxco silver, Navajo and Zuni, Meiji, Scandinavian modern, Bauhaus, 1970s, Korean, Mexican filigree, Georgian paste. |
+| 12 | **Web preview parity** | Recall, troubleshooter, styles atlas, glossary and design sheet in the browser preview, so the app can be tried on any computer. |
