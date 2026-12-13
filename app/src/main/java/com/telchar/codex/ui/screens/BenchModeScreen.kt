@@ -66,7 +66,7 @@ fun BenchModeScreen(nav: Nav, id: String) {
                         Text(s.title, style = MaterialTheme.typography.headlineSmall, color = Forge.Text)
                         Spacer(Modifier.height(14.dp))
                         Text(s.detail, style = MaterialTheme.typography.titleLarge, color = Forge.Text)
-                        t.figures.getOrNull(s.figure)?.let { Spacer(Modifier.height(14.dp)); FigureView(it) }
+                        t.figures.getOrNull(s.figure)?.let { Spacer(Modifier.height(14.dp)); FigureView(it, playable = true) }
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         Plate(Modifier.weight(1f), accent = Forge.Silver, onClick = { if (i > 0) i-- }) {

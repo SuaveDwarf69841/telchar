@@ -132,7 +132,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
             if (freeFigs.isNotEmpty()) {
                 item { Section("Visual guide", color) }
                 freeFigs.forEachIndexed { i, f ->
-                    item(key = "fig$i") { FigureView(f, Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
+                    item(key = "fig$i") { FigureView(f, Modifier.padding(horizontal = 16.dp, vertical = 6.dp), playable = true) }
                 }
             }
             if (t.heat.isNotEmpty()) {
@@ -262,7 +262,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                             Text(s.detail, style = MaterialTheme.typography.bodyMedium, color = Forge.Text.copy(alpha = 0.78f))
                             t.figures.getOrNull(s.figure)?.let { fig ->
                                 Spacer(Modifier.height(10.dp))
-                                FigureView(fig)
+                                FigureView(fig, playable = true)
                             }
                         }
                     }

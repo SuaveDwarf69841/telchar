@@ -11,8 +11,19 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Row
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.PathMeasure
+import androidx.compose.ui.platform.testTag
+import com.telchar.codex.data.Motion
+import kotlinx.coroutines.launch
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
@@ -58,12 +69,22 @@ fun figColor(token: String?): Color = when (token) {
     else -> runCatching { Color(android.graphics.Color.parseColor(token)) }.getOrDefault(Forge.Text)
 }
 
+/**
+ * Draws a content diagram. With [playable], a Play control redraws it item by item, strokes
+ * drawn on like a pen and fills and labels fading in, so a procedure unfolds as it would at the bench.
+ */
 @Composable
-fun FigureView(fig: Figure, modifier: Modifier = Modifier) {
+fun FigureView(fig: Figure, modifier: Modifier = Modifier, playable: Boolean = false) {
     val measurer = rememberTextMeasurer()
     val paths = remember(fig) {
         fig.items.map { item -> if (item is FigPath) runCatching { PathParser().parsePathString(item.d).toPath() }.getOrNull() else null }
     }
+    // single-stroke paths can be drawn on; paths with several strokes fade in instead
+    val drawable = remember(fig) { fig.items.map { it is FigPath && it.stroke != null && it.fill == null && Motion.contours(it.d) == 1 } }
+    val n = fig.items.size.toFloat()
+    val head = remember(fig) { Animatable(n) }
+    val scope = rememberCoroutineScope()
+    val measure = remember { PathMeasure() }
     Column(modifier) {
         Canvas(
             Modifier
@@ -73,14 +94,24 @@ fun FigureView(fig: Figure, modifier: Modifier = Modifier) {
                 .border(1.dp, Forge.Line, SmallPlate),
         ) {
             val scale = size.width / fig.w
+            val p = head.value
             withTransform({ scale(scale, scale, pivot = Offset.Zero) }) {
                 fig.items.forEachIndexed { i, item ->
+                    val shown = Motion.reveal(p, i)
+                    if (shown <= 0f) return@forEachIndexed
                     when (item) {
                         is FigPath -> {
-                            val path = paths[i] ?: return@forEachIndexed
-                            if (item.fill != null) drawPath(path, figColor(item.fill), alpha = item.opacity)
+                            val full = paths[i] ?: return@forEachIndexed
+                            val drawOn = shown < 1f && drawable[i]
+                            val path = if (drawOn) {
+                                measure.setPath(full, false)
+                                // a fresh path each frame: the canvas may keep a reference until it renders
+                                Path().also { measure.getSegment(0f, measure.length * shown, it, true) }
+                            } else full
+                            val alpha = item.opacity * (if (drawOn) 1f else shown)
+                            if (item.fill != null) drawPath(path, figColor(item.fill), alpha = alpha)
                             if (item.stroke != null) drawPath(
-                                path, figColor(item.stroke), alpha = item.opacity,
+                                path, figColor(item.stroke), alpha = alpha,
                                 style = Stroke(
                                     width = item.width,
                                     cap = StrokeCap.Round,
@@ -96,15 +127,36 @@ fun FigureView(fig: Figure, modifier: Modifier = Modifier) {
                             val w = layout.size.width.toFloat()
                             val h = layout.size.height.toFloat()
                             val x = when (item.anchor) { "m" -> item.x - w / 2; "e" -> item.x - w; else -> item.x }
-                            drawText(layout, topLeft = Offset(x, item.y - h * 0.78f))
+                            drawText(layout, topLeft = Offset(x, item.y - h * 0.78f), alpha = shown)
                         }
                     }
                 }
             }
         }
-        if (fig.caption.isNotBlank()) {
+        if (fig.caption.isNotBlank() || playable) {
             Spacer(Modifier.height(6.dp))
-            Text(fig.caption, style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
+            Row {
+                Text(fig.caption, style = MaterialTheme.typography.labelMedium, color = Forge.Muted, modifier = Modifier.weight(1f))
+                if (playable && fig.items.size > 1) {
+                    Text(
+                        if (head.isRunning) "■ Stop" else "▶ Play",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = Forge.Mithril,
+                        modifier = Modifier
+                            .testTag("play-figure")
+                            .clickable {
+                                scope.launch {
+                                    if (head.isRunning) head.snapTo(n)
+                                    else {
+                                        head.snapTo(0f)
+                                        head.animateTo(n, tween(Motion.durationMs(fig.items.size), easing = LinearEasing))
+                                    }
+                                }
+                            }
+                            .padding(start = 12.dp, top = 2.dp, bottom = 2.dp),
+                    )
+                }
+            }
         }
     }
 }
