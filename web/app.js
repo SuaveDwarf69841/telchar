@@ -107,9 +107,7 @@ const views = {
     return header('Fix it', 'What went wrong, why, and what to do', '#FF7A9A', true) +
       `<p class="muted small" style="padding:0 20px">Find what you can see on the bench. Tap it for the cause and the fix, then open the guide.</p>` +
       groups.map(g => `<div class="sec"><div class="eb" style="--accent:var(--rose)">${esc(g)}</div></div>` +
-        C.fixes.filter(f => f.group === g).map(f => `<details class="fixit"><summary>${esc(f.sym)}</summary>
-          <p><b>Why:</b> ${esc(f.why)}</p><p><b>Fix:</b> ${esc(f.fix)}</p>
-          <div>${f.ids.map(tech).filter(Boolean).map(t => `<a class="chip" href="#t-${t.id}">${esc(t.title)}</a>`).join('')}</div></details>`).join('')).join('');
+        C.fixes.filter(f => f.group === g).map(f => fixCard(f)).join('')).join('');
   },
   codex() {
     return header('The Codex', `${C.techniques.length} techniques · ${C.disciplines.length} disciplines`, '#5FE3D6', false, `<a class="icon" href="#search" aria-label="Search">${ICON.search}</a>`) +
@@ -191,6 +189,11 @@ const views = {
 
 
 let lastQ = '';
+function fixCard(f, open) {
+  return `<details class="fixit"${open ? ' open' : ''}><summary>${esc(f.sym)}</summary>
+    <p><b>Why:</b> ${esc(f.why)}</p><p><b>Fix:</b> ${esc(f.fix)}</p>
+    <div>${f.ids.map(tech).filter(Boolean).map(t => `<a class="chip" href="#t-${t.id}">${esc(t.title)}</a>`).join('')}</div></details>`;
+}
 function runSearch(q) {
   lastQ = q;
   const terms = q.toLowerCase().split(/\s+/).filter(Boolean), out = document.getElementById('results');
@@ -200,7 +203,9 @@ function runSearch(q) {
   const ts = C.techniques.filter(t => hit(t.title, t.summary, (t.tools || []).join(), (t.materials || []).join(), t.steps.map(s => s.t + ' ' + s.d).join(' '), (t.specs || []).flat().join(' ')))
     .sort((a, b) => hit(b.title) - hit(a.title));
   const es = C.eras.filter(e => hit(e.name, e.summary, e.region, (e.hallmarks || []).join(), (e.iconic || []).join()));
-  out.innerHTML = (!ts.length && !es.length ? `<p class="empty">Nothing in the codex matches “${esc(q)}”.</p>` : '') +
+  const fs = (C.fixes || []).filter(f => hit(f.group, f.sym, f.why, f.fix));
+  out.innerHTML = (fs.length ? `<div class="sec" style="--accent:var(--rose)"><div class="eb" style="--accent:var(--rose)">Fix it · ${fs.length}</div></div>${fs.map(f => fixCard(f, fs.length === 1)).join('')}` : '') +
+    (!ts.length && !es.length && !fs.length ? `<p class="empty">Nothing in the codex matches “${esc(q)}”.</p>` : '') +
     (ts.length ? `<div class="sec"><div class="eb">Techniques · ${ts.length}</div></div>${ts.map(techRow).join('')}` : '') +
     (es.length ? `<div class="sec" style="--accent:var(--gold)"><div class="eb">Ages · ${es.length}</div></div>${es.map(e => `<a class="plate" style="--accent:var(--gold)" href="#e-${e.id}"><div class="lab" style="color:var(--gold)">${esc(e.period)}</div><h3>${esc(e.name)}</h3></a>`).join('')}` : '');
 }
