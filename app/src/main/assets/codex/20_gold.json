@@ -458,6 +458,101 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad alloying: weigh to 0.01 g, melt under flux and stir, then pour into a warm ingot mould. Guessed weights miss the karat; unstirred melts pour streaky and brittle.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ weighed, stirred",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ guessed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "even colour, sound",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M200,92 Q230,110 276,94",
+       "s": "copper",
+       "w": 4,
+       "o": 0.7
+      },
+      {
+       "l": [
+        240,
+        86,
+        244,
+        100
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "streaky, cracked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1049,6 +1144,103 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad colour match: alloy each colour to a tested recipe and keep samples. Eyeballing the copper or silver gives a colour that won't match the rest of the piece.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ mismatched",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        40,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        84,
+        86,
+        40,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "parts match",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        40,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        240,
+        86,
+        40,
+        28
+       ],
+       "f": "#D8A070"
+      },
+      {
+       "t": "mismatched tone",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1314,6 +1506,117 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad platinum soldering: dark welding glasses, a clean, dedicated block and tools. Steel or contamination from silver and gold work causes pits and brittle spots.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ clean",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ contaminated",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "t": "clean, dense",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "c": [
+        214,
+        96,
+        2.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        236,
+        104,
+        2.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        94,
+        2.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        270,
+        106,
+        2.5
+       ],
+       "f": "void"
+      },
+      {
+       "t": "contaminated: pits",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "platinum jewelry bench work"
@@ -1479,6 +1782,112 @@
        "p": "M297.4,56.6 L300,62 L302.6,56.6",
        "s": "gold",
        "w": 1.6
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad depletion gilding: many gentle cycles of heating and pickling build a thick fine layer. Polishing too hard afterwards cuts through to the base alloy.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ built up",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ cut through",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "#B07850"
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "thick fine skin",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "#B07850"
+      },
+      {
+       "r": [
+        196,
+        86,
+        30,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        256,
+        86,
+        24,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "polished through",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

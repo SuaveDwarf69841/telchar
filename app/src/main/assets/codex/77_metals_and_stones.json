@@ -680,6 +680,87 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad box: edges filed true and square before soldering so each side meets fully. Out-of-square sides leave gaps that solder can't fill.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ square",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        46,
+        70,
+        72,
+        60
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "square, tight",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M202,70 L274,74 L270,130 L202,130 Z",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M270,74 L278,72",
+       "s": "void",
+       "w": 3
+      },
+      {
+       "t": "out of square: gaps",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "hollow form box construction metalsmith"

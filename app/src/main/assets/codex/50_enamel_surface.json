@@ -929,6 +929,98 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad champlevé: cells cut with flat floors and the same depth. A sloping floor fires thin, pale enamel at one end and thick, dark at the other.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ level",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ sloped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        46,
+        90,
+        72,
+        16
+       ],
+       "f": "blue"
+      },
+      {
+       "t": "level floor, even colour",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M202,90 L274,90 L274,98 L202,112 Z",
+       "f": "blue"
+      },
+      {
+       "t": "sloping: uneven colour",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1190,6 +1282,167 @@
        "t": "no backing: enamel spans open cells like stained glass",
        "x": 160,
        "y": 164,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad plique-à-jour: small cells under about 5 mm that the enamel can bridge. Large cells won't hold the enamel and it drops through.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ small cells",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ too wide",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        42,
+        80,
+        18,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        62,
+        80,
+        18,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        82,
+        80,
+        18,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        102,
+        80,
+        18,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        43,
+        81,
+        16,
+        38
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "r": [
+        63,
+        81,
+        16,
+        38
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "r": [
+        83,
+        81,
+        16,
+        38
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "r": [
+        103,
+        81,
+        16,
+        38
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "t": "small cells, filled",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        80,
+        84,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        197,
+        81,
+        30,
+        10
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "t": "cell too big: dropped",
+       "x": 238,
+       "y": 150,
        "c": "muted",
        "a": "m",
        "z": 9

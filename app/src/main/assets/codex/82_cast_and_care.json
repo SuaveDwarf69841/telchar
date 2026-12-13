@@ -344,6 +344,105 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad half bezel: the two walls opposite each other and pushed down evenly. Walls off-centre let the stone slide out sideways.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ opposite",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ offset",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        22
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M60,88 Q56,100 60,112",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "p": "M104,88 Q108,100 104,112",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "walls opposite",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        22
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M216,88 Q212,100 216,112",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "p": "M228,80 Q238,76 248,80",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "not opposite: slides",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Half-bezel and tab setting jewelry tutorial"
@@ -959,6 +1058,122 @@
        "c": "green",
        "a": "m",
        "z": 11
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad cleaning: check each stone before the ultrasonic. Emeralds, opals, pearls and fracture-filled stones crack or lose their filling in it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ safe stone",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ unsafe stone",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        80,
+        84,
+        50
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "r": [
+        42,
+        98,
+        80,
+        30
+       ],
+       "f": "blue",
+       "o": 0.35
+      },
+      {
+       "p": "M70,104 L94,104 L88,96 L76,96 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "diamond: fine",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        80,
+        84,
+        50
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "r": [
+        198,
+        98,
+        80,
+        30
+       ],
+       "f": "blue",
+       "o": 0.35
+      },
+      {
+       "p": "M226,104 L250,104 L244,96 L232,96 Z",
+       "f": "green",
+       "o": 0.8
+      },
+      {
+       "p": "M234,98 l6,4 l4,-4",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "emerald: cracked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

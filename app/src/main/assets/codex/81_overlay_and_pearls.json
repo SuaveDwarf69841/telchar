@@ -965,6 +965,87 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad seat: the bezel seat cut to match the stone's pavilion angle, so the girdle rests evenly. A seat too shallow leaves the stone sitting high, the bezel can't reach it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ seated",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ high",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M46,90 L118,90 L82,126 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M40,124 L40,82 L48,86 M124,124 L124,82 L116,86",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "girdle on the seat",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M202,74 L274,74 L238,110 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M196,124 L196,84 M280,124 L280,84",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "sits high",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Bezel setting a faceted stone jewelry tutorial"
@@ -1187,6 +1268,103 @@
        "c": "mith",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad pearl setting: the peg roughened and glued with two-part epoxy, the pearl pushed fully down. A smooth peg or too little glue lets the pearl pull off.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ glued",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        92,
+        22
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "p": "M68,118 Q82,126 96,118",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "seated on the cup",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        80,
+        22
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "p": "M224,122 Q238,130 252,122",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        238,
+        104,
+        238,
+        124
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "gap: will pull off",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

@@ -544,6 +544,113 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad torch firing: heat from underneath and watch the surface go glossy. Flame on the top burns the colour and blows the enamel off.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ below",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ on top",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        84,
+        84,
+        8
+       ],
+       "f": "blue"
+      },
+      {
+       "r": [
+        40,
+        92,
+        84,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "p": "M70,140 L82,108 L94,140",
+       "f": "#FF8A30",
+       "o": 0.8
+      },
+      {
+       "t": "heated from below",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        84,
+        84,
+        8
+       ],
+       "f": "#3A3040"
+      },
+      {
+       "r": [
+        196,
+        92,
+        84,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "p": "M226,50 L238,78 L250,50",
+       "f": "#FF8A30",
+       "o": 0.8
+      },
+      {
+       "t": "flame on top: burnt",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Torch-fired enamel jewelry tutorial"
@@ -727,6 +834,107 @@
        "c": "blue",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad electroforming: conductive paint over every surface, sealed form, gentle current. Missed spots and high current give holes and nodules.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ nodular",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,120 Q50,70 82,70 Q114,70 114,120 Z",
+       "f": "copper"
+      },
+      {
+       "t": "even copper skin",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,120 Q206,70 238,70 Q270,70 270,120 Z",
+       "f": "copper"
+      },
+      {
+       "c": [
+        224,
+        96,
+        6
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        230,
+        72,
+        3
+       ],
+       "f": "copper"
+      },
+      {
+       "c": [
+        240,
+        72,
+        3
+       ],
+       "f": "copper"
+      },
+      {
+       "c": [
+        250,
+        72,
+        3
+       ],
+       "f": "copper"
+      },
+      {
+       "t": "holes, nodules",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
