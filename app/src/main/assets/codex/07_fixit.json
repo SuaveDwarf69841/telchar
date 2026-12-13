@@ -97,7 +97,7 @@
    "group": "Forming",
    "sym": "Edges crack in the rolling mill",
    "why": "Reductions are too big or the stock is hard.",
-   "fix": "Take small passes and anneal as soon as it gets stiff.",
+   "fix": "Take small passes, anneal as soon as it gets stiff, and file off any edge cracks before they spread further.",
    "ids": [
     "rolling-mill",
     "gold-stock"
@@ -131,7 +131,7 @@
    "group": "Forming",
    "sym": "The ring is cone-shaped",
    "why": "It was hammered on the tapered mandrel from one side only.",
-   "fix": "Flip the ring end-to-end on the mandrel every few blows.",
+   "fix": "Flip the ring end-to-end on the mandrel every few blows, and check it on the mandrel from both sides before you finish.",
    "ids": [
     "stacking-rings",
     "ring-shank",
@@ -181,7 +181,7 @@
    "group": "Setting",
    "sym": "The stone sits crooked",
    "why": "The seats were cut at different heights, or one side was pushed first.",
-   "fix": "Cut seats level, then push claws in opposite pairs.",
+   "fix": "Cut all the seats level with a setting bur, check the table is flat from the side, then push the claws in opposite pairs.",
    "ids": [
     "claw-basket",
     "prong-setting",
@@ -316,8 +316,8 @@
   {
    "group": "Enamel",
    "sym": "Enamel looks sugary or rough",
-   "why": "Underfired.",
-   "fix": "Fire again until it's glossy all over.",
+   "why": "Underfired: the enamel grains have not fully melted together.",
+   "fix": "Fire again a little longer or hotter until it is glossy all over, and use a test tile to find the right time for that enamel.",
    "ids": [
     "enamel-basics",
     "torch-fired-enamel"
@@ -408,7 +408,7 @@
    "group": "Forming",
    "sym": "Dome or raised form split",
    "why": "The metal work-hardened and wasn't annealed between courses.",
-   "fix": "Anneal after each course and push the form gradually.",
+   "fix": "Anneal after each course, push the form gradually, and file out any small split before it runs further.",
    "ids": [
     "raising",
     "repousse",
@@ -433,7 +433,7 @@
    "group": "Finishing",
    "sym": "Tumbled pieces came out dull",
    "why": "The shot was dry or dirty, or there was no burnishing compound.",
-   "fix": "Clean the shot, add compound and enough water to cover.",
+   "fix": "Clean the shot, add burnishing compound and enough water to just cover it, and run for at least an hour.",
    "ids": [
     "tumble-finishing"
    ]
@@ -441,8 +441,8 @@
   {
    "group": "Casting",
    "sym": "Rough, lumpy cast surface",
-   "why": "Investment was mixed wrong, or the sand or mould was loose.",
-   "fix": "Mix investment to the right ratio and pack moulds firmly.",
+   "why": "Investment was mixed with the wrong water ratio or not de-aired, or the sand or mould was packed too loosely.",
+   "fix": "Weigh the powder and water to the maker ratio, vacuum out the air, keep burnout on schedule, and pack sand moulds firmly.",
    "ids": [
     "investing-burnout",
     "sand-casting"
@@ -500,7 +500,7 @@
   {
    "group": "Wire and chain",
    "sym": "Twisted or Viking-knit chain is lumpy",
-   "why": "Uneven loop size or tension.",
+   "why": "The loops were different sizes, or the tension changed as you worked.",
    "fix": "Use a mandrel or gauge for every loop and draw it through the plate in small steps.",
    "ids": [
     "viking-knit",
@@ -625,7 +625,7 @@
   {
    "group": "Filigree",
    "sym": "Filigree cells flooded with solder",
-   "why": "Too much solder powder.",
+   "why": "Too much solder powder was used, so the extra had nowhere to go but into the cells.",
    "fix": "Sprinkle a light, even dusting over flux; you can add more but not take it away.",
    "ids": [
     "filigree-soldering",
@@ -670,7 +670,7 @@
   {
    "group": "Gold",
    "sym": "Acid test says gold but it's plated",
-   "why": "You tested only the surface.",
+   "why": "You tested only the surface, which can be a thin plated or filled layer over base metal.",
    "fix": "File a small notch first and test the metal underneath.",
    "ids": [
     "gold-testing",
@@ -734,7 +734,7 @@
    "group": "Chains and findings",
    "sym": "Ear wires hurt to wear",
    "why": "The end that goes through the ear was left sharp.",
-   "fix": "File the end round, then sand and polish it smooth.",
+   "fix": "File the end round, then sand and polish it smooth, and check it by drawing it across the back of your hand.",
    "ids": [
     "earring-making",
     "ear-clips"
