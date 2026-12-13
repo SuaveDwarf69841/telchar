@@ -405,6 +405,103 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad rhodium: polished, steam-cleaned and electrocleaned first, the plate goes on bright white. Polish residue gives cloudy, yellow patches.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ clean",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ cloudy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        32
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "t": "bright white",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        32
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "c": [
+        214,
+        98,
+        10
+       ],
+       "f": "gold",
+       "o": 0.6
+      },
+      {
+       "c": [
+        260,
+        102,
+        12
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "t": "cloudy yellow patches",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "rhodium plating jewelry"
@@ -554,6 +651,77 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad wax: keep walls at least 0.6 mm and smooth into each other. Paper-thin walls or sharp internal corners won't cast.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ solid",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ too thin",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,120 L40,80 Q40,70 50,70 L114,70 Q124,70 124,80 L124,120 L112,120 L112,82 L52,82 L52,120 Z",
+       "f": "blue",
+       "o": 0.6
+      },
+      {
+       "t": "even walls, soft corners",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,120 L196,70 L280,70 L280,120 L278,120 L278,72 L198,72 L198,120 Z",
+       "f": "blue",
+       "o": 0.6
+      },
+      {
+       "t": "too thin: won't fill",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

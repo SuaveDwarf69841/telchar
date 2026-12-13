@@ -1160,6 +1160,84 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad polishing: light pressure, lots of passes, work held below centre and moving. Pressing hard in one place washes out edges and drags in pits.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ crisp",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ washed out",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        24
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "crisp edges",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,114 L186,96 Q190,90 200,90 L276,90 Q286,90 290,96 L290,114 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M230,90 Q238,98 246,90",
+       "f": "void"
+      },
+      {
+       "t": "washed-out edges, dip",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "polishing motor jewelry tripoli rouge"

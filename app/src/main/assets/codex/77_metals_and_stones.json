@@ -296,6 +296,162 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad billet: perfectly clean, flat sheets bonded under even pressure fuse solid. Dirt or uneven heat leaves gaps that peel apart when forged.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ bonded",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ delaminated",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        80,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        30,
+        88,
+        104,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        30,
+        96,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        30,
+        104,
+        104,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        30,
+        112,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "t": "fully bonded layers",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        80,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        186,
+        88,
+        104,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        186,
+        96,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        186,
+        104,
+        104,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        186,
+        112,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "p": "M220,96 Q240,90 260,96",
+       "s": "void",
+       "w": 2.5
+      },
+      {
+       "t": "gap: delaminating",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "mokume gane"
@@ -1234,6 +1390,98 @@
        "c": "steel",
        "a": "s",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad inlay: the channel undercut slightly so the inlay locks in, and filled flush. A straight-walled channel lets it lift out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ locked",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lifting",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        86,
+        104,
+        34
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M60,86 L104,86 L108,104 L56,104 Z",
+       "f": "copper"
+      },
+      {
+       "t": "undercut: locked",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        86,
+        104,
+        34
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        216,
+        80,
+        44,
+        22
+       ],
+       "f": "copper"
+      },
+      {
+       "t": "straight walls: lifts",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

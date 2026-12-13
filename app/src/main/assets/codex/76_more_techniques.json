@@ -1798,6 +1798,100 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad sand mould: sand packed firmly and evenly, with a smooth sprue. Loose sand washes away and the cast comes out rough and lumpy.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ firm",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ loose",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        60,
+        84,
+        70
+       ],
+       "f": "#8A6A40",
+       "o": 0.8
+      },
+      {
+       "r": [
+        66,
+        80,
+        32,
+        24
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "firm sand, crisp cast",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        60,
+        84,
+        70
+       ],
+       "f": "#8A6A40",
+       "o": 0.8
+      },
+      {
+       "p": "M222,80 L254,80 L256,90 L250,96 L254,104 L222,104 L218,94 Z",
+       "f": "silver"
+      },
+      {
+       "t": "loose sand: rough",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Sand casting with casting clay jewelry tutorial"

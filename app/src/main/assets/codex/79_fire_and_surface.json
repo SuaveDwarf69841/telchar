@@ -154,6 +154,97 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad fusing: bring the whole piece up together and watch for the flash, then pull the flame. Holding too long melts the pieces into blobs.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ fused",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ melted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        68,
+        100,
+        14
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        96,
+        100,
+        14
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        82,
+        100,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "fused, shape kept",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M210,108 Q216,88 236,94 Q256,86 266,104 Q252,116 230,112 Z",
+       "f": "silver"
+      },
+      {
+       "t": "held too long: blob",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "fusing fine silver argentium"

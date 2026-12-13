@@ -1324,6 +1324,102 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad plating: a perfectly clean, degreased piece at the right current plates evenly. Grease or too much current gives patchy, burnt, dark deposits.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ patchy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        32
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "even bright plate",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        32
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        214,
+        96,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        264,
+        86,
+        24,
+        28
+       ],
+       "f": "#5A4A30"
+      },
+      {
+       "t": "bare patch, burnt edge",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "electroplating jewelry rhodium"

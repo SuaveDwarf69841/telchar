@@ -500,6 +500,81 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad bangle: shaped round on the bangle mandrel, flipped often. Hammered on one side only, it goes oval and conical and slips off the hand badly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ round",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ oval",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        98,
+        34
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "t": "round",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M238,64 C276,64 278,132 238,132 C206,132 204,64 238,64 Z",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "t": "oval, lopsided",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Making cuffs and bangles jewelry tutorial"

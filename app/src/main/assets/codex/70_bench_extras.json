@@ -1473,6 +1473,81 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad hook: the hook's tip turned up slightly and ends filed round. A straight, sharp tip slips off and snags clothes.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ secure",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ slips",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,70 L50,110 Q50,130 70,130 Q90,130 90,110 L90,96 Q90,90 96,88",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "tip turned up, round",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,70 L206,110 Q206,130 226,130 Q246,130 246,110 L246,90",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M243,90 L246,82 L249,90",
+       "f": "silver"
+      },
+      {
+       "t": "straight, sharp tip",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "making clasps findings silver"
@@ -1641,6 +1716,111 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad stamping: punch held upright on a steel block, one firm blow. Tilting or a second, shifted blow leaves a shallow edge or a double image.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ crisp",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ doubled",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "A",
+       "x": 82,
+       "y": 112,
+       "c": "void",
+       "a": "m",
+       "z": 18
+      },
+      {
+       "t": "crisp, single strike",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "A",
+       "x": 236,
+       "y": 112,
+       "c": "void",
+       "a": "m",
+       "z": 18
+      },
+      {
+       "t": "A",
+       "x": 241,
+       "y": 110,
+       "c": "void",
+       "a": "m",
+       "z": 18
+      },
+      {
+       "t": "double strike",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -2122,6 +2302,173 @@
        "c": "gold",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad knots: each knot pushed tight against the pearl with an awl. Loose knots leave gaps and let the pearls rub.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ snug",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        44,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        70,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        96,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        122,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        57,
+        100,
+        3
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        83,
+        100,
+        3
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        109,
+        100,
+        3
+       ],
+       "f": "muted"
+      },
+      {
+       "t": "snug knots",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        196,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        228,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        266,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        212,
+        100,
+        3
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        244,
+        100,
+        3
+       ],
+       "f": "muted"
+      },
+      {
+       "l": [
+        206,
+        100,
+        256,
+        100
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "gaps along the thread",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

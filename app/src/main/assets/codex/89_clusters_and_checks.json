@@ -1250,6 +1250,138 @@
        "f": "silver"
       }
      ]
+    },
+    {
+     "cap": "Good vs bad casting: a cast with the right flask and metal temperature is dense and crisp. Too cold gives cold shuts and rounded edges; too hot gives porosity.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ dense",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ porous",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        80,
+        84,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "dense, crisp",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        80,
+        84,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        210,
+        92,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        224,
+        104,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        96,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        266,
+        110,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        236,
+        88,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        88,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "p": "M200,80 Q206,76 212,80",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "porosity, rounded edge",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "jewelry casting defects porosity"

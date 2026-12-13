@@ -410,6 +410,123 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad bail: big enough for the chain's clasp and soldered square at the top, so the pendant hangs facing forward. Too small or skewed and it twists.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ good bail",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ twists",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        70,
+        50,
+        24,
+        24
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 10
+      },
+      {
+       "c": [
+        82,
+        108,
+        24
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "l": [
+        82,
+        74,
+        82,
+        84
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "faces forward",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        232,
+        54,
+        12,
+        16
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 5
+      },
+      {
+       "p": "M220,104 Q240,80 262,112 Q238,132 220,104 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "l": [
+        238,
+        70,
+        240,
+        84
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "tiny, twisted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Bails and jump rings for pendants jewelry tutorial"
