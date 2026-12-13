@@ -364,7 +364,8 @@ views.tree = function () {
       <div class="grow"><div class="lab">Smith · Lv. ${R.got}</div><h3 class="sys-name">${esc(R.rank.name)}</h3>${TITLE ? `<div class="titletag">“${esc(TITLE)}”</div>` : ''}
       <div class="lab" style="color:var(--muted)">${R.got} / ${R.all} skills · core ${R.core}/${T.core.length} · masterworks ${R.caps}/${T.capstones.length}</div></div></div>
     <div class="stats">${stats}</div>
-    <div class="forgerow"><span>EXP <b>${exp().toLocaleString()}</b></span><span>🔥 <b>${streak()}</b> day streak</span><a href="#ach">Achievements <b>${ACHV.size}/${ACH.length}</b></a></div>
+    <div class="forgerow"><span>EXP <b>${exp().toLocaleString()}</b></span><span>⚒ <b>${benchDays()}</b> days at the bench</span><a href="#ach">Achievements <b>${ACHV.size}/${ACH.length}</b></a></div>
+    ${weekStrip()}
     ${R.next ? `<div class="exp"><span>EXP to Rank ${esc(R.next.letter || '')} · ${esc(R.next.name)}</span><span>${Math.round(R.nextProg * 100)}%</span></div><div class="bar sysbar"><i style="width:${R.nextProg * 100}%"></i></div><div class="muted small" style="margin-top:6px">${esc(R.next.blurb)}</div>` : '<div class="muted small" style="margin-top:10px">Every skill on the grid is mastered. There is nothing left to forge but your own masterpieces.</div>'}</div>`;
   const toggleBar = `<div class="seg"><button data-treeview="map" class="${TREE.view === 'map' ? 'on' : ''}">Map</button><button data-treeview="list" class="${TREE.view === 'list' ? 'on' : ''}">Next skills</button></div>`;
   let body;
@@ -523,6 +524,17 @@ function logEvent(kind, id) {
   store.set('log', LOG);
   forgeCheck();
 }
+const activeDays = () => Object.keys(LOG).filter(k => LOG[k].s || LOG[k].m || LOG[k].t);
+/** Every day you've done any work. It only ever goes up: no streak to break, nothing to lose. */
+const benchDays = () => activeDays().length;
+/** This week, Monday to Sunday: worked days glow, today is outlined, nothing is marked as missed. */
+function weekStrip() {
+  const on = new Set(activeDays()), now = new Date(), mon = new Date(now); mon.setDate(now.getDate() - (now.getDay() + 6) % 7);
+  let warm = 0;
+  const cells = 'MTWTFSS'.split('').map((l, i) => { const d = new Date(mon); d.setDate(mon.getDate() + i); const k = dayKey(d), lit = on.has(k); if (lit) warm++;
+    return `<i class="${lit ? 'lit' : ''} ${k === dayKey() ? 'today' : ''} ${d > now && k !== dayKey() ? 'later' : ''}"><b>${l}</b></i>`; }).join('');
+  return `<div class="week"><span class="lab">This week · ${warm ? `${warm} warm day${warm === 1 ? '' : 's'}` : 'the forge is ready when you are'}</span><div class="weekcells">${cells}</div></div>`;
+}
 const exp = () => P.steps.size * 10 + P.mastered.size * 100 + DAILY.size * 50 + SESSIONS.reduce((a, b) => a + b, 0);
 /** Days in a row with some work, where one missed day in between doesn't break it: the forge stays warm for 48 hours. */
 function streak() {
@@ -562,8 +574,8 @@ const ACH = [
   ['Masterwork', 'Master a masterwork skill', '★', st => st.caps >= 1],
   ['Daily clear', 'Clear all three daily quests', '☀', st => st.daily >= 1],
   ['Seven fires', 'Clear the daily quests on 7 days', '☀', st => st.daily >= 7],
-  ['Keeping it warm', 'Reach a 3-day streak', '🔥', st => st.streak >= 3],
-  ['Eternal flame', 'Reach a 14-day streak', '🔥', st => st.streak >= 14],
+  ['Keeping it warm', 'Work at the bench on 3 different days', '🔥', st => st.benchDays >= 3],
+  ['Eternal flame', 'Work at the bench on 14 different days', '🔥', st => st.benchDays >= 14],
   ['Night smith', 'Work after 10 PM', '☾', st => st.night],
   ['Dawn hammer', 'Work before 7 AM', '☼', st => st.early],
   ['Quest complete', 'Finish a quest route', '⚑', st => st.quests >= 1],
@@ -573,7 +585,7 @@ const ACH = [
 function forgeStats() {
   const T = C.tree, days = Object.values(LOG);
   return { steps: P.steps.size, mastered: P.mastered.size, core: T.core.every(id => P.mastered.has(id)), caps: T.capstones.filter(id => P.mastered.has(id)).length,
-    allDisc: C.disciplines.every(d => [...P.mastered].some(id => tech(id)?.discipline === d.id)), daily: DAILY.size, streak: streak(),
+    allDisc: C.disciplines.every(d => [...P.mastered].some(id => tech(id)?.discipline === d.id)), daily: DAILY.size, streak: streak(), benchDays: benchDays(),
     night: days.some(e => e.night), early: days.some(e => e.early), quests: QUESTS_DONE, sessions: SESSIONS.length };
 }
 /** After any change: award the daily bonus and any new achievements, with a system message for each. */
@@ -612,7 +624,7 @@ views.ach = function () {
     return `<div class="ach ${on ? 'on' : ''}"><div class="achhex">${on ? glyph : '?'}</div><b>${on ? esc(name) : 'Locked'}</b><span>${esc(desc)}</span></div>`; }).join('')}</div>
     <div class="sec" style="--accent:var(--gold)"><div class="eb">Titles won</div></div>
     <div class="projrow" style="margin:0 16px;flex-wrap:wrap">${LOOT.length ? LOOT.map(tl => `<button class="chip ${tl === TITLE ? 'on' : ''}" data-title="${esc(tl)}">${esc(tl)}</button>`).join('') : '<span class="muted small">Master skills to win titles. Masterworks always drop one.</span>'}</div>
-    <div class="muted small" style="margin:14px 18px">Streak: ${st.streak} day${st.streak === 1 ? '' : 's'}. Missing a single day won't break it; the forge stays warm for 48 hours.</div>`;
+    <div class="muted small" style="margin:14px 18px">Days at the bench: ${st.benchDays}. This count only goes up. Rest days are part of the craft: hands and eyes need them.</div>`;
 };
 // ---- Watch: hand-picked videos plus an always-current search
 function fixesFor(t) {

@@ -52,3 +52,14 @@
 /* Calm motion: keep the feedback (colour, tick, sound) but drop the movement */
 .fx-calm .fx-heat,.fx-calm .fx-seal,.fx-calm .fx-seal-ring,.fx-calm .step.fx-quench,.fx-calm .step.fx-quench .n{animation:none}
 @media(prefers-reduced-motion:reduce){.fx-heat,.fx-seal,.fx-seal-ring,.step.fx-quench,.step.fx-quench .n,.fx-heat-cool i{animation:none}}
+
+/* Week strip (batch 2): worked days glow, today is outlined, nothing is ever marked as missed */
+.week{margin:2px 0 10px}
+.weekcells{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:6px}
+.weekcells i{height:26px;display:grid;place-items:center;background:var(--panel);border:1px solid var(--line);clip-path:polygon(0 0,calc(100% - 6px) 0,100% 6px,100% 100%,6px 100%,0 calc(100% - 6px))}
+.weekcells i b{font:500 10px var(--mono);color:var(--faint)}
+.weekcells i.lit{background:linear-gradient(180deg,#FFB060,#E0553A);border-color:#FFB060;box-shadow:0 0 10px rgba(255,140,60,.45)}
+.weekcells i.lit b{color:#1a0a04}
+.weekcells i.today{border-color:var(--mith)}
+.weekcells i.today:not(.lit) b{color:var(--mith)}
+.weekcells i.later{opacity:.45}

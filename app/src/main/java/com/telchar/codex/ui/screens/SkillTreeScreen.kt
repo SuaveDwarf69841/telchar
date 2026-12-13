@@ -140,12 +140,13 @@ fun SkillTreeScreen(nav: Nav) {
                     Spacer(Modifier.height(10.dp))
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                         Text("EXP ${com.telchar.codex.data.Forge.exp(steps.size, mastered.size, daily.size, progress.sessions.value.sum())}", style = MaterialTheme.typography.labelMedium, color = Forge.Text)
-                        Text("🔥 ${com.telchar.codex.data.Forge.streak(log)} day streak", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
+                        Text("⚒ ${com.telchar.codex.data.Forge.benchDays(log)} days at the bench", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
                         Text(
                             "Achievements ${achieved.size}/${com.telchar.codex.data.Forge.achievements.size}", style = MaterialTheme.typography.labelMedium, color = Forge.Gold,
                             modifier = Modifier.clickable { nav.achievements() }.padding(vertical = 6.dp),
                         )
                     }
+                    com.telchar.codex.ui.components.WeekStrip(log)
                     progress.title.value?.let { Text("TITLE · ${it.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Forge.Gold) }
                     val next = standing.next
                     Spacer(Modifier.height(8.dp))
@@ -622,7 +623,7 @@ fun AchievementsScreen(nav: Nav) {
             }
             item {
                 Text(
-                    "Streak: ${com.telchar.codex.data.Forge.streak(log)} days. Missing a single day won't break it; the forge stays warm for 48 hours.",
+                    "Days at the bench: ${com.telchar.codex.data.Forge.benchDays(log)}. This count only goes up. Rest days are part of the craft: hands and eyes need them.",
                     style = MaterialTheme.typography.bodyMedium, color = Forge.Muted, modifier = Modifier.padding(18.dp),
                 )
             }

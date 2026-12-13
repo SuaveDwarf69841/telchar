@@ -39,6 +39,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
@@ -218,6 +219,34 @@ fun BenchFeelSettings(modifier: Modifier = Modifier) {
         TagRow(listOf(sound, buzz, motion)) { item ->
             when (item) { sound -> BenchFeelPrefs.sound = !BenchFeelPrefs.sound; buzz -> BenchFeelPrefs.buzz = !BenchFeelPrefs.buzz; else -> BenchFeelPrefs.calm = !BenchFeelPrefs.calm }
             BenchFeelPrefs.save(); if (item == sound && BenchFeelPrefs.sound) Anvil.tink(3)
+        }
+    }
+}
+
+/** This week, Monday to Sunday. Worked days glow ember, today is outlined, nothing is ever marked as missed. Keep in step with weekStrip() in web/app.js. */
+@Composable
+fun WeekStrip(log: Map<String, com.telchar.codex.data.DayLog>) {
+    val days = com.telchar.codex.data.Forge.week(log)
+    val warm = days.count { it.worked }
+    Column(Modifier.fillMaxWidth().padding(top = 2.dp, bottom = 10.dp)) {
+        Text(
+            if (warm == 0) "THIS WEEK · THE FORGE IS READY WHEN YOU ARE" else "THIS WEEK · $warm WARM DAY${if (warm == 1) "" else "S"}",
+            style = MaterialTheme.typography.labelSmall, color = Forge.Muted,
+        )
+        Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+            days.forEach { d ->
+                val bg = if (d.worked) androidx.compose.ui.graphics.Brush.verticalGradient(listOf(Color(0xFFFFB060), Color(0xFFE0553A)))
+                    else androidx.compose.ui.graphics.SolidColor(Forge.Panel)
+                val edge = when { d.today -> Forge.Mithril; d.worked -> Color(0xFFFFB060); else -> Forge.Line }
+                Box(
+                    Modifier.weight(1f).height(26.dp).background(bg).border(1.dp, edge)
+                        .alpha(if (d.later) 0.45f else 1f),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Text(d.letter.toString(), fontFamily = Mono, fontSize = 10.sp,
+                        color = when { d.worked -> Color(0xFF1A0A04); d.today -> Forge.Mithril; else -> Forge.Faint })
+                }
+            }
         }
     }
 }
