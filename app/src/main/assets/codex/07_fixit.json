@@ -1170,6 +1170,26 @@
     "karat-alloying",
     "crucible-melting"
    ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "A chain broke again next to the repair",
+   "why": "The heat annealed the links beside the joint, so they are soft and stretch or open in wear.",
+   "fix": "Use the smallest flame and least solder you can, protect neighbouring links with heat-shield paste, and lightly harden the area afterwards by tumbling or burnishing.",
+   "ids": [
+    "chain-repair",
+    "work-hardening"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Eye strain or headaches from fine work",
+   "why": "Peering at small work without enough magnification or light, and without breaks.",
+   "fix": "Use a head loupe or bench magnifier, a bright daylight lamp placed to avoid glare, and look at something far away for a minute every 20 minutes.",
+   "ids": [
+    "bench-setup",
+    "workshop-safety"
+   ]
   }
  ]
 }
