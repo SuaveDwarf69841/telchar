@@ -123,7 +123,8 @@
    "fix": "Blank length = (inside diameter + metal thickness) × π. Stretch or cut and resolder to fix it.",
    "ids": [
     "jewellery-math",
-    "ring-sizing"
+    "ring-sizing",
+    "measuring-marking"
    ]
   },
   {
@@ -1078,6 +1079,35 @@
    "ids": [
     "bench-setup",
     "workshop-safety"
+   ]
+  },
+  {
+   "group": "Business",
+   "sym": "A finished piece cost more than I charged",
+   "why": "Time, metal loss and findings were not counted, or the price was set before the design was final.",
+   "fix": "Log every hour, add 10 to 20 percent for metal loss, price only from a signed-off design, and take a deposit that covers materials.",
+   "ids": [
+    "pricing-work",
+    "commissions"
+   ]
+  },
+  {
+   "group": "Business",
+   "sym": "Jewellery photos look dull or have a colour cast",
+   "why": "Mixed light sources, a busy background, or the camera choosing the white balance.",
+   "fix": "Use one daylight-balanced light source, a plain grey or white background, white and black reflector cards, and set the white balance manually.",
+   "ids": [
+    "jewellery-photography"
+   ]
+  },
+  {
+   "group": "Business",
+   "sym": "A design looked right on paper but not when made",
+   "why": "It was drawn only from the front and not at true scale.",
+   "fix": "Draw top, front and side views at 1:1 or 2:1, check stone sizes against the drawing, and make a quick copper or wax mock-up first.",
+   "ids": [
+    "jewellery-drawing",
+    "commissions"
    ]
   }
  ]
