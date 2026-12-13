@@ -1190,6 +1190,26 @@
     "bench-setup",
     "workshop-safety"
    ]
+  },
+  {
+   "group": "Business",
+   "sym": "The client did not like the finished piece",
+   "why": "The design was never fully agreed, or it changed along the way without a record.",
+   "fix": "Get written sign-off on the sketch, then the wax or CAD, and on the stones before cutting metal. Take a deposit and note every change and its cost in writing.",
+   "ids": [
+    "commissions",
+    "jewellery-drawing"
+   ]
+  },
+  {
+   "group": "Business",
+   "sym": "A repair customer disputes the price",
+   "why": "Work started without a written quote, or extra work was found and done without asking.",
+   "fix": "Give a written estimate at intake, and phone the customer for approval before doing anything that costs more than quoted.",
+   "ids": [
+    "repair-intake",
+    "pricing-work"
+   ]
   }
  ]
 }
