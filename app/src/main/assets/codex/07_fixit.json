@@ -1329,6 +1329,25 @@
     "hammer-textures",
     "stamping-texturing"
    ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Loop-in-loop chain is stiff or kinks",
+   "why": "The links were fused or bent unevenly, the chain was not annealed before drawing, or it was pulled through too many holes at once.",
+   "fix": "Anneal the finished chain, roll it under a board to even it out, then pull it through a wooden draw plate one hole at a time with steady, straight pulls.",
+   "ids": [
+    "loop-in-loop"
+   ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Curb chain links will not lie flat",
+   "why": "Each link was twisted by a different amount, so the chain rolls instead of lying in a flat band.",
+   "fix": "Hold the chain with a fixed length between two pliers, twist the whole section evenly by the same turn, then planish it lightly on a steel block to set the links.",
+   "ids": [
+    "curb-chain",
+    "cable-chain"
+   ]
   }
  ]
 }
