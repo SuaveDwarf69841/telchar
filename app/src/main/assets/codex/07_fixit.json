@@ -1250,6 +1250,26 @@
    "ids": [
     "cabochon-cutting"
    ]
+  },
+  {
+   "group": "Casting",
+   "sym": "The sprue cracked off or the casting came out short",
+   "why": "The sprue was too thin or too long, so it froze before the casting had finished feeding and left a weak neck.",
+   "fix": "Make the main sprue at least as thick as the thickest part of the model, keep it short, and attach it to the heaviest section with a smooth wax fillet.",
+   "ids": [
+    "lost-wax-casting",
+    "casting-defects"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "The enamelled piece curled after firing",
+   "why": "Enamel shrinks as it cools and pulls thin metal into a curve when only one side is coated.",
+   "fix": "Fire a coat of counter enamel on the back before or with the front, keep both sides roughly the same thickness, and flatten under a weight while the piece is still warm.",
+   "ids": [
+    "enamel-basics",
+    "sifted-enamel"
+   ]
   }
  ]
 }
