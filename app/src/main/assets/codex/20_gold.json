@@ -470,7 +470,8 @@
    "checks": [
     "Your calculation is right: fine gold weight divided by total weight matches the karat.",
     "The metal works without cracking."
-   ]
+   ],
+   "vq": "alloying karat gold melting"
   },
   {
    "id": "gold-soldering",
@@ -734,7 +735,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "soldering gold jewelry karat solder"
   },
   {
    "id": "coloured-gold",
@@ -952,7 +954,8 @@
    "checks": [
     "Colours are even and match your reference samples.",
     "Each alloy works without cracking."
-   ]
+   ],
+   "vq": "colored gold alloys rose green white"
   },
   {
    "id": "platinum",
@@ -1205,7 +1208,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "platinum jewelry bench work"
   },
   {
    "id": "depletion-gilding",
@@ -1383,7 +1387,8 @@
    "checks": [
     "The surface colour is an even rich gold.",
     "Burnishing gives a bright, high-karat colour."
-   ]
+   ],
+   "vq": "depletion gilding"
   },
   {
    "id": "keum-boo",
@@ -1555,7 +1560,8 @@
     "The gold foil is fully bonded with no lifting edges.",
     "The gold surface is smooth with no bubbles.",
     "Burnishing the edges doesn't lift the foil."
-   ]
+   ],
+   "vq": "keum boo tutorial"
   }
  ]
 }

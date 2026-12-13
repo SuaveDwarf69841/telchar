@@ -272,6 +272,34 @@ fun TechniqueScreen(nav: Nav, id: String) {
             if (t.pitfalls.isNotEmpty()) item { Callout("Common failures", t.pitfalls, Forge.Ember, "✕") }
             if (t.tips.isNotEmpty()) item { Callout("Master's notes", t.tips, Forge.Gold, "✦") }
             if (t.safety.isNotEmpty()) item { Callout("Safety", t.safety, Forge.Rose, "!") }
+            item(key = "watch") {
+                val ctx = androidx.compose.ui.platform.LocalContext.current
+                fun open(url: String) = runCatching { ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url))) }
+                Section("Watch", color)
+                Column(Modifier.padding(horizontal = 16.dp)) {
+                    t.videos.forEach { v ->
+                        Row(Modifier.fillMaxWidth().clickable { open(v.url) }.padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                            Text("▶", color = Forge.Ember, modifier = Modifier.width(26.dp))
+                            Column(Modifier.weight(1f)) {
+                                Text(v.title, style = MaterialTheme.typography.bodyLarge, color = Forge.Text)
+                                if (v.by.isNotBlank()) Text(v.by, style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                            }
+                        }
+                    }
+                    val q = t.videoQuery.ifBlank { "${t.title} jewellery tutorial" }
+                    Row(Modifier.fillMaxWidth().clickable { open("https://www.youtube.com/results?search_query=" + android.net.Uri.encode(q)) }.padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Text("⌕", color = Forge.Mithril, modifier = Modifier.width(26.dp))
+                        Column(Modifier.weight(1f)) {
+                            Text("Search YouTube: \"$q\"", style = MaterialTheme.typography.bodyLarge, color = Forge.Text)
+                            Text("Opens a search, so you always get current videos", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        }
+                    }
+                }
+            }
+            item(key = "photos") {
+                Section("My photos", color)
+                com.telchar.codex.ui.components.MyPhotos(t.id, color, Modifier.padding(horizontal = 16.dp))
+            }
             val eras = t.eras.mapNotNull { codex.era(it) }
             if (eras.isNotEmpty()) {
                 item {

@@ -221,7 +221,8 @@
     "Fired enamel is smooth and glossy, like glass.",
     "No dark spots or bare patches show.",
     "The piece is flat, with no cracks thanks to the counter enamel."
-   ]
+   ],
+   "vq": "enameling basics kiln firing"
   },
   {
    "id": "cloisonne",
@@ -654,7 +655,8 @@
     "Wires stand upright and are fully held in the enamel.",
     "Each cell is filled flush with the wire tops.",
     "No enamel colour runs into the next cell."
-   ]
+   ],
+   "vq": "cloisonne enamel tutorial"
   },
   {
    "id": "champleve",
@@ -806,7 +808,8 @@
     "Enamel fills each recess flush with the metal after stoning.",
     "There are no bubbles, pits or low spots.",
     "Metal surfaces between the cells are clean and bright."
-   ]
+   ],
+   "vq": "champleve enamel"
   },
   {
    "id": "plique-a-jour",
@@ -1068,7 +1071,8 @@
    ],
    "checks": [
     "Each cell is fully filled and the enamel is clear like stained glass."
-   ]
+   ],
+   "vq": "plique a jour enamel"
   },
   {
    "id": "repousse",
@@ -1254,7 +1258,8 @@
    "checks": [
     "The relief is smooth and even, without cracks or thin spots.",
     "The outline is crisp."
-   ]
+   ],
+   "vq": "repousse metal tutorial"
   },
   {
    "id": "chasing",
@@ -1594,7 +1599,8 @@
     "Lines are smooth and continuous, with no stepping or bounce marks.",
     "The depth is even along each line.",
     "The background texture is even."
-   ]
+   ],
+   "vq": "chasing metal pitch tutorial"
   },
   {
    "id": "hand-engraving",
@@ -1757,7 +1763,8 @@
     "Cuts are clean and bright with no ragged edges.",
     "Line depth is even along the cut.",
     "Curves are smooth, with no stepping."
-   ]
+   ],
+   "vq": "hand engraving graver jewelry"
   },
   {
    "id": "etching",
@@ -2077,7 +2084,8 @@
     "The etched lines are clean and sharp at the edges.",
     "The depth is even across the piece.",
     "No unwanted pitting shows where the resist should have protected the metal."
-   ]
+   ],
+   "vq": "etching copper silver ferric chloride jewelry"
   },
   {
    "id": "reticulation",
@@ -2334,7 +2342,8 @@
    "checks": [
     "The texture is even and doesn't have holes.",
     "The piece hasn't melted through anywhere."
-   ]
+   ],
+   "vq": "reticulation silver"
   }
  ]
 }

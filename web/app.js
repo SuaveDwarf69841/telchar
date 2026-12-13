@@ -140,7 +140,8 @@ const views = {
         t.steps.map((s, i) => { const on = P.steps.has(`${t.id}#${i}`);
           return `<button class="step ${on ? 'done' : ''}" style="--accent:${a}" data-step="${t.id}#${i}"><span class="n">${on ? '✓' : String(i + 1).padStart(2, '0')}</span><span class="grow"><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p>${s.f != null && t.figs?.[s.f] ? figSvg(t.figs[s.f]) : ''}</span></button>`; }).join('') : '') +
       list('Practice exercises', t.practice, '#5FE3D6', '▸') + list('Check your work', t.checks, '#D9E2EA', '✓') +
-      list('Common failures', t.pitfalls, '#FF9A3D', '✕') + list("Master's notes", t.tips, '#E8C46A', '✦') + list('Safety', t.safety, '#F08BA0', '!') +
+      list('Common failures', t.pitfalls, '#FF9A3D', '✕') + list("Master's notes", t.tips, '#E8C46A', '✦') + list('Safety', t.safety, '#F08BA0', '!') + watchBox(t, a) +
+      `<div class="sec" style="--accent:${a}"><div class="eb">My photos</div></div><div id="myphotos" data-pid="${t.id}" class="myphotos"></div>` +
       (eras.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Seen in the ages</div></div><div class="tags">${eras.map(e => `<a class="tag" style="--c:var(--gold)" href="#e-${e.id}">${esc(e.name)}</a>`).join('')}</div>` : '') +
       (rel.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Related techniques</div></div>${rel.map(techRow).join('')}` : '');
   },
@@ -595,6 +596,52 @@ views.ach = function () {
     <div class="projrow" style="margin:0 16px;flex-wrap:wrap">${LOOT.length ? LOOT.map(tl => `<button class="chip ${tl === TITLE ? 'on' : ''}" data-title="${esc(tl)}">${esc(tl)}</button>`).join('') : '<span class="muted small">Master skills to win titles. Masterworks always drop one.</span>'}</div>
     <div class="muted small" style="margin:14px 18px">Streak: ${st.streak} day${st.streak === 1 ? '' : 's'}. Missing a single day won't break it; the forge stays warm for 48 hours.</div>`;
 };
+// ---- Watch: hand-picked videos plus an always-current search
+function watchBox(t, a) {
+  const q = t.vq || `${t.title} jewellery tutorial`;
+  const row = (href, mark, title, by) => `<a class="vid" href="${esc(href)}" target="_blank" rel="noopener"><span class="vm">${mark}</span><span class="grow"><b>${esc(title)}</b>${by ? `<small>${esc(by)}</small>` : ''}</span></a>`;
+  return `<div class="sec" style="--accent:${a}"><div class="eb">Watch</div></div><div class="vids">` +
+    (t.videos || []).map(v => row(v.url, '▶', v.title, v.by)).join('') +
+    row('https://www.youtube.com/results?search_query=' + encodeURIComponent(q), '⌕', `Search YouTube: "${q}"`, 'Opens a search, so you always get current videos') + '</div>';
+}
+
+// ---- My photos: kept in this browser only (IndexedDB), shrunk to 1400 px
+const PHOTOS = { db: null, mem: {} };
+function photoDb() {
+  if (PHOTOS.db) return PHOTOS.db;
+  PHOTOS.db = new Promise(res => { try { const r = indexedDB.open('telchar-photos', 1); r.onupgradeneeded = () => r.result.createObjectStore('p'); r.onsuccess = () => res(r.result); r.onerror = () => res(null); } catch { res(null); } });
+  return PHOTOS.db;
+}
+async function photosGet(id) { const db = await photoDb(); if (!db) return PHOTOS.mem[id] || []; return new Promise(res => { const q = db.transaction('p').objectStore('p').get(id); q.onsuccess = () => res(q.result || []); q.onerror = () => res([]); }); }
+async function photosSet(id, list) { const db = await photoDb(); if (!db) { PHOTOS.mem[id] = list; return; } return new Promise(res => { const tx = db.transaction('p', 'readwrite'); tx.objectStore('p').put(list, id); tx.oncomplete = res; tx.onerror = res; }); }
+function shrinkImage(file) {
+  return new Promise(res => { const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = () => { const k = Math.min(1, 1400 / Math.max(img.width, img.height)), c = document.createElement('canvas'); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k); c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url); res(c.toDataURL('image/jpeg', 0.85)); };
+    img.onerror = () => res(null); img.src = url; });
+}
+async function photosWire() {
+  const box = document.getElementById('myphotos'); if (!box) return;
+  const id = box.dataset.pid, list = await photosGet(id);
+  box.innerHTML = `<p class="muted">${list.length ? `${list.length} photo${list.length > 1 ? 's' : ''} · tap one to add a note or remove it` : 'Keep a record of your own work here: your first attempt, the fix, the finished piece. Photos stay in this browser.'}</p>` +
+    (list.length ? `<div class="phrow">${list.map((p, i) => `<button class="ph" data-ph="${i}"><img src="${p.src}" alt=""><small>${esc(p.note || ' ')}</small></button>`).join('')}</div>` : '') +
+    `<div class="tags"><label class="tag" style="--c:var(--ember)">📷 Take a photo<input type="file" accept="image/*" capture="environment" hidden></label><label class="tag" style="--c:var(--ember)">🖼 Add from gallery<input type="file" accept="image/*" multiple hidden></label></div>`;
+  box.querySelectorAll('input[type=file]').forEach(inp => inp.addEventListener('change', async () => {
+    const cur = await photosGet(id);
+    for (const f of inp.files) { const src = await shrinkImage(f); if (src) cur.push({ src, note: '', at: Date.now() }); }
+    await photosSet(id, cur); photosWire();
+  }));
+  box.querySelectorAll('[data-ph]').forEach(b => b.addEventListener('click', () => {
+    const i = +b.dataset.ph, p = list[i], o = document.createElement('div'); o.className = 'phview';
+    o.innerHTML = `<div class="syswin"><img src="${p.src}" alt=""><textarea placeholder="Note, e.g. first try, solder balled at the left joint">${esc(p.note || '')}</textarea><div class="tags"><button class="tag" data-save style="--c:var(--mith)">Save</button><button class="tag" data-del style="--c:var(--rose)">Delete photo</button><button class="tag" data-close>Close</button></div></div>`;
+    document.body.appendChild(o);
+    o.addEventListener('click', async e => {
+      if (e.target === o || e.target.closest('[data-close]')) o.remove();
+      else if (e.target.closest('[data-save]')) { list[i].note = o.querySelector('textarea').value; await photosSet(id, list); o.remove(); photosWire(); }
+      else if (e.target.closest('[data-del]')) { list.splice(i, 1); await photosSet(id, list); o.remove(); photosWire(); }
+    });
+  }));
+}
+
 const hist = [];
 function route(keepScroll) {
   if (!C) return;
@@ -608,6 +655,7 @@ function route(keepScroll) {
   S.scrollTop = keepScroll ? top : 0;
   document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
   if (h === 'tree') treeWire();
+  if (m && m[1] === 't') photosWire();
   if (h === 'search') { const q = document.getElementById('q'); q.focus(); q.addEventListener('input', () => runSearch(q.value)); runSearch(q.value); }
 }
 window.addEventListener('hashchange', () => { hist.push(location.hash); route(false); });
