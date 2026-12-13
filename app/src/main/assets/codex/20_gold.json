@@ -564,7 +564,8 @@
    ],
    "checks": [
     "Your calculation is right: fine gold weight divided by total weight matches the karat.",
-    "The metal works without cracking."
+    "The metal works without cracking.",
+    "The ingot is solid with no holes, pits or cracks when rolled."
    ],
    "vq": "alloying karat gold melting"
   },
@@ -708,7 +709,8 @@
    ],
    "checks": [
     "The joint is invisible and the colour matches.",
-    "The joint is full and doesn't show a pit."
+    "The joint is full and doesn't show a pit.",
+    "No solder has flowed onto the surface away from the joint."
    ],
    "figs": [
     {
@@ -1253,7 +1255,8 @@
    ],
    "checks": [
     "Colours are even and match your reference samples.",
-    "Each alloy works without cracking."
+    "Each alloy works without cracking.",
+    "Joints between different colours are clean, with no solder visible at the seam."
    ],
    "vq": "colored gold alloys rose green white"
   },
