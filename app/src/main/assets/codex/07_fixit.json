@@ -1461,6 +1461,25 @@
    "ids": [
     "sgraffito-enamel"
    ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Torch-fired enamel has burnt or black spots",
+   "why": "The flame was played on the enamel face, so it overheated and burnt, or flux and dirt from the flame landed on it.",
+   "fix": "Support the piece on a mesh trivet and heat only from underneath, keep the flame moving, stop as soon as the surface goes glossy, and clean the metal well before sifting.",
+   "ids": [
+    "torch-fired-enamel"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Monogram letters look crowded or unbalanced",
+   "why": "The letters were drawn at the same weight and size without planning which one leads, so they clash where they overlap.",
+   "fix": "Sketch the monogram large on paper first, make the surname initial the largest or central letter, decide which strokes pass over and under, then transfer it with a scribed outline.",
+   "ids": [
+    "monogram-engraving",
+    "engraving-layout"
+   ]
   }
  ]
 }
