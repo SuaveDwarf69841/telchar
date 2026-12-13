@@ -41,7 +41,10 @@
    "fix": "Remove the old solder, clean the joint, and solder again with fresh solder and less heat.",
    "ids": [
     "solder-troubleshooting",
-    "pick-soldering"
+    "pick-soldering",
+    "tube-making",
+    "seamed-forms",
+    "hollow-gold-beads"
    ]
   },
   {
@@ -161,7 +164,12 @@
     "bezel-setting",
     "flush-setting",
     "tube-setting",
-    "star-setting"
+    "star-setting",
+    "bar-setting",
+    "channel-setting",
+    "invisible-setting",
+    "hammer-setting",
+    "platinum-setting"
    ]
   },
   {
@@ -390,7 +398,9 @@
    "ids": [
     "raising",
     "repousse",
-    "hydraulic-press"
+    "hydraulic-press",
+    "filigree-doming",
+    "dome-ring"
    ]
   },
   {
@@ -515,7 +525,8 @@
    "fix": "Thicken walls to at least 0.6 mm, and sprue into the thickest part so it keeps being fed as it shrinks.",
    "ids": [
     "wax-building",
-    "wax-trees"
+    "wax-trees",
+    "wax-carving"
    ]
   },
   {
@@ -525,7 +536,8 @@
    "fix": "Lower the wax temperature and pressure, clamp between flat plates and cut a zig-zag parting line.",
    "ids": [
     "wax-injection",
-    "rubber-moulding"
+    "rubber-moulding",
+    "rtv-moulds"
    ]
   },
   {
@@ -583,7 +595,11 @@
    "fix": "Pack the scrolls tight against each other and the frame, and use powdered solder sparingly.",
    "ids": [
     "filigree-basics",
-    "filigree-soldering"
+    "filigree-soldering",
+    "filigree-beads",
+    "filigree-ring",
+    "filigree-repair",
+    "cannetille"
    ]
   },
   {
@@ -614,7 +630,9 @@
    "ids": [
     "rose-gold",
     "white-gold",
-    "karat-alloying"
+    "karat-alloying",
+    "ingot-making",
+    "crucible-melting"
    ]
   },
   {
