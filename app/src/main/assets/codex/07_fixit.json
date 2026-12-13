@@ -865,6 +865,47 @@
     "satin-finishes",
     "filing-finishing"
    ]
+  },
+  {
+   "group": "Setting",
+   "sym": "The bezel won't close over the stone",
+   "why": "The bezel wall is too thick or hard, or too little of it stands above the stone's curve.",
+   "fix": "Anneal the bezel, thin the top edge slightly from the outside, and make sure about 1 mm stands above the point where the stone starts to curve in.",
+   "ids": [
+    "bezel-setting",
+    "faceted-bezel"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "The solder pallion jumped off the joint",
+   "why": "The flux bubbled as it dried, or the flame hit the solder directly.",
+   "fix": "Dry the flux gently with a soft flame first, then heat the metal around the joint, not the solder itself. Pick soldering also helps.",
+   "ids": [
+    "silver-soldering",
+    "pick-soldering"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "The sheet warped after soldering or annealing",
+   "why": "Uneven heating, or stresses from rolling were released by the heat.",
+   "fix": "Heat evenly over the whole piece, support thin sheet on a flat block, and flatten afterwards with a rawhide mallet on a steel block.",
+   "ids": [
+    "annealing",
+    "silver-soldering",
+    "rolling-mill"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Filigree scrolls don't match",
+   "why": "The wire lengths weren't measured, or each scroll was bent freehand.",
+   "fix": "Cut wire to set lengths and wind each scroll on the same tool or jig, checking against a card gauge.",
+   "ids": [
+    "filigree-scrolls",
+    "filigree-wire"
+   ]
   }
  ]
 }
