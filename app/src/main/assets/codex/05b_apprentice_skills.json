@@ -190,6 +190,118 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad at the polishing motor: hair tied back, no gloves, work below the wheel's centre. Loose hair, gloves or chains get caught and pulled in.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ safe",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ catch risk",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        90,
+        28
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "l": [
+        82,
+        90,
+        82,
+        62
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "r": [
+        62,
+        120,
+        26,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "below centre",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        90,
+        28
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "p": "M200,60 C220,80 226,70 238,90",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "r": [
+        232,
+        54,
+        26,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "above centre, loose",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "jewelry studio safety torch ventilation"
@@ -1630,6 +1742,120 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad hammer faces: a polished, dent-free face leaves a clean surface. Every nick in a hammer face prints into every blow.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ polished",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ nicked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        54,
+        70,
+        56,
+        40
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        54,
+        110,
+        110,
+        110
+       ],
+       "s": "text",
+       "w": 2.5
+      },
+      {
+       "r": [
+        30,
+        124,
+        104,
+        12
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "polished face",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        210,
+        70,
+        56,
+        40
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M210,110 L224,110 L228,104 L232,110 L248,110 L252,106 L256,110 L266,110",
+       "s": "muted",
+       "w": 2.5
+      },
+      {
+       "r": [
+        186,
+        124,
+        104,
+        12
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "nicked: marks the work",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "jeweler tool maintenance care"
@@ -2914,6 +3140,97 @@
        "y": 130,
        "c": "silver",
        "a": "e",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad tongue: the folded tongue springs open just enough to snap in and hold. A flattened tongue has no spring and falls open.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ springy",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flat",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        60,
+        32
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M90,92 L130,92 L130,100 L96,108",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "sprung V tongue",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        60,
+        32
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M246,94 L286,94 L286,100 L246,100",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "flat: no spring",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
        "z": 9
       }
      ]

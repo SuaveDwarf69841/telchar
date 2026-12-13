@@ -3689,6 +3689,122 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad raising: courses of overlapping blows in even rings, annealing after each course. Uneven courses fold the metal into pleats that crack.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ pleated",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,130 L52,70 L112,70 L124,130",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        44,
+        120,
+        120,
+        120
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "l": [
+        46,
+        108,
+        118,
+        108
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "l": [
+        48,
+        96,
+        116,
+        96
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "l": [
+        50,
+        84,
+        114,
+        84
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "t": "even courses",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,130 L208,70 L268,70 L280,130",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M214,110 l6,-10 l6,10 l6,-10 l6,10",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "pleats: crack risk",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [

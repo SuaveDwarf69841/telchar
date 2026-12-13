@@ -692,6 +692,77 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad dome: an even, smooth curve from the girdle up, keeping the stone wet. A flat top with sharp shoulders looks clumsy and chips in a bezel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ domed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flat-topped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M36,120 Q82,50 128,120 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "even dome",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M192,120 L200,84 L276,84 L284,120 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "flat top, sharp shoulder",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Cutting a cabochon jewelry tutorial"

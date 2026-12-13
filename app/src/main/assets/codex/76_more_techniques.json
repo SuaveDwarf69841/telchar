@@ -523,6 +523,113 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad tension seats: grooves cut exactly level on both sides so the stone sits square. Uneven grooves tilt the stone and it can pop out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ level",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ tilted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        80,
+        30,
+        50
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        104,
+        80,
+        30,
+        50
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M56,100 L108,100 L96,86 L68,86 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "level grooves",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        80,
+        30,
+        50
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        260,
+        80,
+        30,
+        50
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M212,106 L264,94 L250,80 L222,90 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "tilted: can pop",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Tension setting jewelry tutorial"
@@ -1206,6 +1313,139 @@
        "c": "ember",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad filigree soldering: fine solder powder sprinkled sparingly over flux. Too much floods the cells and blurs the pattern.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ crisp",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flooded",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        56,
+        100,
+        11
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        82,
+        100,
+        11
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        108,
+        100,
+        11
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "crisp open cells",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        212,
+        100,
+        11
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        238,
+        100,
+        11
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        264,
+        100,
+        11
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        238,
+        100,
+        10
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        264,
+        100,
+        10
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "cells flooded",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

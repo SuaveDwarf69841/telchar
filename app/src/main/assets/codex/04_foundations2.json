@@ -148,6 +148,85 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad face: one flat facet at a single angle, polished bright. A rocked, rounded face won't bite and skids off the metal.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flat facet",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ rounded",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,110 L110,110 L134,90 L30,90 Z",
+       "f": "steel"
+      },
+      {
+       "l": [
+        110,
+        110,
+        134,
+        90
+       ],
+       "s": "text",
+       "w": 2.5
+      },
+      {
+       "t": "one flat facet",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,110 L266,110 Q284,104 290,90 L186,90 Z",
+       "f": "steel"
+      },
+      {
+       "t": "rounded: skids",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Shaping and sharpening gravers jewelry tutorial"
@@ -319,6 +398,118 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad handpiece grip: hold it like a pencil and brace your hand on the bench pin. Holding it unsupported lets the bur jump and skid across the work.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ braced",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ floating",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        40,
+        60,
+        110,
+        110
+       ],
+       "s": "steel",
+       "w": 7
+      },
+      {
+       "r": [
+        30,
+        116,
+        104,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "c": [
+        110,
+        112,
+        6
+       ],
+       "f": "skin"
+      },
+      {
+       "t": "braced on the pin",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        196,
+        50,
+        266,
+        100
+       ],
+       "s": "steel",
+       "w": 7
+      },
+      {
+       "r": [
+        186,
+        126,
+        104,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M262,104 l8,6 l-4,4 l10,2",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "unsupported: bur jumps",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Using a flex shaft jewelry tutorial"
@@ -475,6 +666,180 @@
        "c": "ember",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad burnishing: a mirror-polished burnisher, lubricated, gives a bright shine. A scratched burnisher drags its own scratches into the work.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ polished",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ scratched",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M40,96 L124,96",
+       "s": "text",
+       "w": 3
+      },
+      {
+       "t": "bright streak",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        196,
+        96,
+        204,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        206,
+        96,
+        214,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        216,
+        96,
+        224,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        226,
+        96,
+        234,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        236,
+        96,
+        244,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        246,
+        96,
+        254,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        256,
+        96,
+        264,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        266,
+        96,
+        274,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        276,
+        96,
+        284,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "scratches dragged in",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -819,6 +1184,136 @@
        "c": "gold",
        "a": "s",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad heat: solder flows to the hottest point. Heat the whole piece so the joint is hottest. Heating only one side pulls the solder onto that side and leaves the joint open.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even heat",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ one side hot",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        90,
+        60,
+        24
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        84,
+        90,
+        60,
+        24
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        82,
+        90,
+        82,
+        114
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "p": "M50,140 Q82,124 114,140",
+       "s": "orange",
+       "w": 2
+      },
+      {
+       "t": "joint heated evenly",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        176,
+        90,
+        60,
+        24
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        240,
+        90,
+        60,
+        24
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        176,
+        86,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M180,140 Q196,124 212,140",
+       "s": "orange",
+       "w": 2
+      },
+      {
+       "t": "ran to the hot side",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

@@ -170,6 +170,101 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad retipping: the stone is removed, or protected and heat-safe, and new metal fused onto clean, filed claws. Heating near a heat-sensitive stone cracks or clouds it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ stone out",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ stone cracked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,110 L70,60 L76,60 L60,110 Z",
+       "f": "gold"
+      },
+      {
+       "c": [
+        73,
+        56,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "new tip, stone out",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,110 L226,60 L232,60 L216,110 Z",
+       "f": "gold"
+      },
+      {
+       "c": [
+        229,
+        56,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M236,80 L276,80 L266,96 L246,96 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M248,82 l6,8 l4,-6",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "stone left in: cracked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "retipping prongs jewelry repair"
@@ -339,6 +434,125 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad link repair: solder the new link away from its neighbours with heat sink or wet paper. Heating the whole chain anneals it and can solder links together.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ shielded",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ bridged",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,100 a12,8 0 1 0 24,0 a12,8 0 1 0 -24,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M70,100 a12,8 0 1 0 24,0 a12,8 0 1 0 -24,0",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "p": "M100,100 a12,8 0 1 0 24,0 a12,8 0 1 0 -24,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "r": [
+        36,
+        110,
+        28,
+        18
+       ],
+       "f": "blue",
+       "o": 0.4
+      },
+      {
+       "r": [
+        100,
+        110,
+        28,
+        18
+       ],
+       "f": "blue",
+       "o": 0.4
+      },
+      {
+       "t": "neighbours shielded",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,100 a12,8 0 1 0 24,0 a12,8 0 1 0 -24,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M226,100 a12,8 0 1 0 24,0 a12,8 0 1 0 -24,0",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "p": "M256,100 a12,8 0 1 0 24,0 a12,8 0 1 0 -24,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "c": [
+        228,
+        100,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "solder bridged links",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -822,6 +1036,92 @@
        "c": "ink",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad fold forming: annealed sheet, the fold hammered flat in even blows, then annealed before unfolding. Unfolding work-hardened metal splits the crease.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ annealed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ split",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,120 Q82,60 124,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        82,
+        76,
+        82,
+        90
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "smooth open fold",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,120 Q238,60 280,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M232,76 L238,84 L244,76",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "split along the crease",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

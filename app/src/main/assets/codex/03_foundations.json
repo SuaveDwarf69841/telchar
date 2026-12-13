@@ -605,6 +605,107 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad marking: a fine scribed line read straight on is accurate to a fraction of a millimetre. A thick marker line, or reading the rule at an angle, is out by a whole mm.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ fine",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thick",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        82,
+        86,
+        82,
+        124
+       ],
+       "s": "text",
+       "w": 0.8
+      },
+      {
+       "t": "fine scribe line",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        232,
+        86,
+        12,
+        38
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "t": "thick: ±1 mm",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "jewelry making measuring marking out dividers scribe"
@@ -1396,6 +1497,112 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad heating: flux-coated, quickly heated silver comes out of the pickle clean white. Long, slow heating without flux leaves grey firescale stains under the surface.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ clean",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ firescale",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        32
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "clean white",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        32
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        214,
+        96,
+        10
+       ],
+       "f": "#6A6670",
+       "o": 0.7
+      },
+      {
+       "c": [
+        254,
+        104,
+        13
+       ],
+       "f": "#6A6670",
+       "o": 0.7
+      },
+      {
+       "c": [
+        276,
+        92,
+        6
+       ],
+       "f": "#6A6670",
+       "o": 0.7
+      },
+      {
+       "t": "grey firescale clouds",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
