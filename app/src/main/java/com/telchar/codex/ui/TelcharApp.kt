@@ -70,6 +70,7 @@ class Nav(private val c: NavHostController) {
     /** "due" for today's review, or a technique id to drill that guide. */
     fun practice(id: String) = c.navigate("practice/$id")
     fun practiceLog() = c.navigate("practice-log")
+    fun design(id: String) = c.navigate("design/$id")
     fun glossary() = c.navigate("glossary")
     fun styles() = c.navigate("styles")
     fun style(id: String) = c.navigate("style/$id")
@@ -133,6 +134,7 @@ fun TelcharApp() {
                 composable("level/{n}") { com.telchar.codex.ui.screens.LevelScreen(nav, it.arguments?.getString("n")?.toIntOrNull() ?: 1) }
                 composable("practice/{id}") { com.telchar.codex.ui.screens.PracticeScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("practice-log") { com.telchar.codex.ui.screens.PracticeLogScreen(nav) }
+                composable("design/{id}") { com.telchar.codex.ui.screens.DesignScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("glossary") { com.telchar.codex.ui.screens.GlossaryScreen(nav) }
                 composable("styles") { com.telchar.codex.ui.screens.StylesScreen(nav) }
                 composable("style/{id}") { com.telchar.codex.ui.screens.StyleScreen(nav, it.arguments?.getString("id").orEmpty()) }
