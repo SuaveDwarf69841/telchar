@@ -698,6 +698,46 @@
     "workshop-safety",
     "silver-soldering"
    ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "The saw wanders off the line",
+   "why": "The blade is twisted, the frame is tilted, or you're pushing sideways.",
+   "fix": "Re-fit the blade with its teeth pointing down and out, keep the frame upright and let the blade turn slowly into curves.",
+   "ids": [
+    "piercing-saw"
+   ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "Drill bits break inside the hole",
+   "why": "The drill bound up from too much pressure, no lubricant, or a tilted hand.",
+   "fix": "Use cutting wax, lift the drill often to clear chips, and keep it upright with light pressure.",
+   "ids": [
+    "drilling",
+    "flex-shaft"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "The graver point keeps breaking",
+   "why": "The point is too thin or too hard, or you're levering it out of the cut.",
+   "fix": "Re-sharpen with a sturdier heel, temper the tip slightly, and finish each cut by lowering the handle rather than prising.",
+   "ids": [
+    "graver-sharpening",
+    "hand-engraving"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "A pearl lost its shine",
+   "why": "Acid from skin, perfume or cleaning products has dulled the nacre.",
+   "fix": "Wipe pearls with a soft damp cloth after wearing, put them on last and keep them away from chemicals and ultrasonic cleaners.",
+   "ids": [
+    "jewellery-cleaning",
+    "pearl-knotting",
+    "gem-durability"
+   ]
   }
  ]
 }
