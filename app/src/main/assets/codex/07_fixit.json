@@ -1060,6 +1060,25 @@
    "ids": [
     "metal-clay"
    ]
+  },
+  {
+   "group": "Forming",
+   "sym": "A rivet head split or bent over",
+   "why": "The rivet wire was too long, too hard, or struck at an angle.",
+   "fix": "Anneal the rivet wire, leave only about half the wire diameter standing above the surface, and spread it with light, straight taps from a small ball-peen hammer before flattening.",
+   "ids": [
+    "cold-connections"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Neck, back or wrist aches after bench work",
+   "why": "The bench is too low or the bench pin sits too far away, so you hunch over the work.",
+   "fix": "Raise the bench or lower the chair so the bench pin sits at about chest height, sit close with feet flat, and take a short break every half hour.",
+   "ids": [
+    "bench-setup",
+    "workshop-safety"
+   ]
   }
  ]
 }
