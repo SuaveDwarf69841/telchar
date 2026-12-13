@@ -1480,6 +1480,24 @@
     "monogram-engraving",
     "engraving-layout"
    ]
+  },
+  {
+   "group": "Casting",
+   "sym": "A tufa mould crumbled or cracked during the pour",
+   "why": "Tufa is soft and holds moisture, so a damp block or a mould carved too thin at the edges breaks when the hot metal hits it.",
+   "fix": "Dry the tufa block thoroughly first, leave thick walls around the cavity, bind the two halves firmly with wire, and preheat the mould gently before pouring.",
+   "ids": [
+    "tufa-casting"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "Drilling chipped or cracked a pearl",
+   "why": "The bit was dull or ran dry and hot, or it was pushed too hard so it burst out of the far side.",
+   "fix": "Use a sharp, small bit with water, peck in short strokes to clear dust, drill halfway from each side, and hold the pearl in a padded vice.",
+   "ids": [
+    "pearl-drilling"
+   ]
   }
  ]
 }
