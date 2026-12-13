@@ -781,6 +781,49 @@
     "ring-sizing",
     "chain-repair"
    ]
+  },
+  {
+   "group": "Stones",
+   "sym": "A stone changed colour after soldering",
+   "why": "Heat-sensitive stones such as opal, emerald, tanzanite and many treated stones react to the torch.",
+   "fix": "Take stones out before heating, or use cold connections or a laser near them. Check each stone's heat tolerance first.",
+   "ids": [
+    "gem-durability",
+    "unsetting-stones",
+    "laser-welding"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Engraved letters are uneven heights",
+   "why": "No guide lines were laid out, or the design was transferred unevenly.",
+   "fix": "Scribe a baseline and cap line first, then transfer the design and check it with a loupe before cutting.",
+   "ids": [
+    "engraving-layout",
+    "monogram-engraving",
+    "script-engraving"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "A toggle clasp keeps slipping open",
+   "why": "The bar is too short for the ring, or the chain next to it is too long and stiff.",
+   "fix": "Make the bar at least a third longer than the ring's inside diameter, and add a few small links next to the bar so it can turn.",
+   "ids": [
+    "toggle-clasp",
+    "clasps-findings"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "The casting shrank or sank in one spot",
+   "why": "Shrinkage porosity: the heavy part cooled last with no metal left to feed it.",
+   "fix": "Put the sprue on the thickest part, make it thicker than the part it feeds, and leave a bigger button.",
+   "ids": [
+    "casting-defects",
+    "wax-trees",
+    "lost-wax-casting"
+   ]
   }
  ]
 }
