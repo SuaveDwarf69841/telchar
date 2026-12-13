@@ -63,7 +63,8 @@ class SmokeTest {
     private fun back() { rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() } }
 
     @Test fun hall() {
-        sees("TELCHAR"); sees("Learning paths"); shot("01-hall")
+        // the recall, practice log and troubleshooter plates sit above the paths: scroll them into view
+        sees("TELCHAR"); shot("01-hall"); scrollTo("Learning paths"); sees("Learning paths")
     }
 
     @Test fun techniqueAndBenchMode() {
