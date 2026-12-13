@@ -105,7 +105,9 @@
    "fix": "Polish the hammer face, then planish with light, overlapping blows.",
    "ids": [
     "tool-maintenance",
-    "planishing"
+    "planishing",
+    "hammer-textures",
+    "making-punches"
    ]
   },
   {
@@ -203,7 +205,10 @@
    "ids": [
     "casting-defects",
     "investing-burnout",
-    "wax-trees"
+    "wax-trees",
+    "centrifugal-casting",
+    "steam-casting",
+    "gold-casting"
    ]
   },
   {
@@ -214,7 +219,10 @@
    "ids": [
     "casting-defects",
     "cuttlebone-casting",
-    "vacuum-casting"
+    "vacuum-casting",
+    "charcoal-casting",
+    "tufa-casting",
+    "organic-casting"
    ]
   },
   {
@@ -276,7 +284,10 @@
     "sifted-enamel",
     "cloisonne",
     "painted-enamel",
-    "grisaille"
+    "grisaille",
+    "en-ronde-bosse",
+    "guilloche-enamel",
+    "sgraffito-enamel"
    ]
   },
   {
@@ -347,7 +358,9 @@
    "fix": "Use solder of the same karat and colour, pickle the joint clean and use plenty of flux.",
    "ids": [
     "gold-soldering",
-    "solder-colour-matching"
+    "solder-colour-matching",
+    "high-karat-gold",
+    "gold-on-silver"
    ]
   },
   {
@@ -439,7 +452,9 @@
    "ids": [
     "hand-engraving",
     "bright-cutting",
-    "engraving-layout"
+    "engraving-layout",
+    "florentine-finish",
+    "celtic-knotwork"
    ]
   },
   {
@@ -889,7 +904,9 @@
    "fix": "Anneal the bezel, thin the top edge slightly from the outside, and make sure about 1 mm stands above the point where the stone starts to curve in.",
    "ids": [
     "bezel-setting",
-    "faceted-bezel"
+    "faceted-bezel",
+    "half-bezel",
+    "cabochon-claw-setting"
    ]
   },
   {
