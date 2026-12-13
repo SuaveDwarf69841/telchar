@@ -1290,6 +1290,25 @@
     "script-engraving",
     "engraving-layout"
    ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Flame patina colours turn muddy brown",
+   "why": "The metal was heated too long or too fast, so the colours ran past blue and purple into a dull oxide, or the surface was greasy.",
+   "fix": "Degrease the piece, heat slowly with a soft flame from below or at the edge, watch the colours travel, and quench the moment the colour you want arrives.",
+   "ids": [
+    "flame-patina",
+    "patina"
+   ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "The saw blade binds and sticks in the cut",
+   "why": "The blade is dry, slack or tilted, so its teeth clog and the kerf pinches the back of the blade.",
+   "fix": "Rub the blade on beeswax or cut lube, re-tension it until it pings, keep the frame upright, and back out gently along the cut instead of twisting.",
+   "ids": [
+    "piercing-saw"
+   ]
   }
  ]
 }
