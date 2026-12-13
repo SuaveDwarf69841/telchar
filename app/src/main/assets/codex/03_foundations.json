@@ -353,7 +353,13 @@
      ]
     }
    ],
-   "vq": "jeweler bench setup ergonomics bench pin"
+   "vq": "jeweler bench setup ergonomics bench pin",
+   "why": "Fine work needs the piece close to your eyes and solidly supported. A high bench and a bench pin bring the work up to eye level without bending your neck, and the pin gives you something firm to push against, so your hands can make small, controlled movements instead of fighting the work.",
+   "variations": [
+    "Use a portable bench pin that clamps to a sturdy table if you have no room for a full bench.",
+    "Fit a leather skin or a pull-out drawer under the pin instead of a tray to catch filings.",
+    "Set up a separate small soldering corner on a metal sheet away from the main bench if space is tight."
+   ]
   },
   {
    "id": "measuring-marking",
@@ -713,7 +719,13 @@
      ]
     }
    ],
-   "vq": "jewelry making measuring marking out dividers scribe"
+   "vq": "jewelry making measuring marking out dividers scribe",
+   "why": "Every part of a piece depends on the one before it, so small errors add up. Measuring from one reference edge and scribing a fine line gives you a mark narrower than the saw blade, so you can cut exactly on or beside it and the parts fit without filling gaps later.",
+   "variations": [
+    "Print a template from a drawing and glue it on the metal instead of scribing every line.",
+    "Use dividers set from a ruler instead of a calliper for repeated equal spacing.",
+    "Measure ring sizes with a set of sizing rings, or wrap a paper strip round the finger when no gauge is to hand."
+   ]
   },
   {
    "id": "drilling",
@@ -1034,7 +1046,13 @@
      ]
     }
    ],
-   "vq": "drilling holes in metal jewelry making"
+   "vq": "drilling holes in metal jewelry making",
+   "why": "A twist drill cuts only at its tip. A punched dimple holds the tip in place so it cannot wander, lubricant reduces heat and friction, and steady light pressure lets the flutes carry chips out instead of packing them in, which is what usually snaps small drills.",
+   "variations": [
+    "Use a pin vice and turn the drill by hand for very fine holes in delicate work.",
+    "Drill in a bench drill press for holes that must be exactly upright.",
+    "Use a ball bur to start a seat or a small hole in curved surfaces where a twist drill would skate."
+   ]
   },
   {
    "id": "jump-rings",
@@ -1356,9 +1374,148 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Open a jump ring by twisting the ends sideways, never by pulling them apart.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M60 86 Q60 56 85 56 Q110 56 110 86 Q110 116 85 116 Q60 116 60 88",
+       "s": "metal",
+       "w": 4
+      },
+      {
+       "p": "M60 86 L55 96",
+       "s": "metal",
+       "w": 4
+      },
+      {
+       "l": [
+        45,
+        121,
+        65,
+        101
+       ],
+       "s": "green",
+       "w": 1.5
+      },
+      {
+       "l": [
+        65,
+        101,
+        59,
+        102
+       ],
+       "s": "green",
+       "w": 1.5
+      },
+      {
+       "l": [
+        65,
+        101,
+        65,
+        107
+       ],
+       "s": "green",
+       "w": 1.5
+      },
+      {
+       "t": "twist ends sideways",
+       "x": 85,
+       "y": 146,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "ring stays round",
+       "x": 85,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M235 101 Q225 61 255 56 Q285 61 275 101",
+       "s": "metal",
+       "w": 4
+      },
+      {
+       "l": [
+        227,
+        106,
+        213,
+        118
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "l": [
+        283,
+        106,
+        297,
+        118
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "pulled apart",
+       "x": 255,
+       "y": 146,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "goes oval, never closes flush",
+       "x": 255,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Making and closing jump rings jewelry tutorial"
+   "vq": "Making and closing jump rings jewelry tutorial",
+   "why": "A ring opened sideways twists the ends out of line without changing the curve, so it can be twisted back to a perfect circle. Pulling the ends apart bends the whole ring out of shape and work-hardens it unevenly, so it never closes neatly again.",
+   "variations": [
+    "Use a jump ring maker with a sawing jig to make large batches of identical rings.",
+    "Fuse fine silver rings with a torch instead of soldering them.",
+    "Make oval or square rings by winding on a shaped mandrel."
+   ],
+   "pf": [
+    2
+   ]
   },
   {
    "id": "firescale",
@@ -1627,7 +1784,13 @@
      ]
     }
    ],
-   "vq": "firescale sterling silver prevent remove"
+   "vq": "firescale sterling silver prevent remove",
+   "why": "Sterling is 7.5 percent copper. When it is heated in air, oxygen soaks a little way into the metal and turns that copper into copper oxide below the surface. Pickle only cleans the surface, so the stain stays hidden until polishing reaches it. Keeping oxygen off the metal, or using an alloy with less free copper, stops it forming.",
+   "variations": [
+    "Use a firescale-resistant sterling alloy for pieces that need a lot of soldering.",
+    "Build up a fine silver skin by depletion silvering and finish with a light polish only.",
+    "Cover remaining firescale with plating or a dark patina instead of removing metal."
+   ]
   }
  ]
 }
