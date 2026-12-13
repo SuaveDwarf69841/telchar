@@ -1405,6 +1405,25 @@
    "ids": [
     "pitch-work"
    ]
+  },
+  {
+   "group": "Gold",
+   "sym": "Gold-filled wire shows brass after filing",
+   "why": "The gold layer on gold-filled stock is a thin skin over brass, so filing, sanding or heavy polishing cuts through it.",
+   "fix": "Plan the design so cut ends are hidden or capped, shape by bending rather than filing, finish only with soft polishing cloths, and use solid gold where you need to file.",
+   "ids": [
+    "gold-filled",
+    "gold-stock"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Painted enamel colours blurred together",
+   "why": "Each layer was fired while still wet or too thick, so the fine painted enamels flowed into each other.",
+   "fix": "Let every painted layer dry fully, keep the layers thin, fire short and a little cooler for detail, and build the picture up over several firings.",
+   "ids": [
+    "painted-enamel"
+   ]
   }
  ]
 }
