@@ -1029,6 +1029,14 @@
     "The surface is an even grey-white after pickling, with no shiny melted patches or blistering.",
     "If the edges look glassy or rounded, the metal got too hot. Lower the flame and keep it moving.",
     "A bend that cracks on the outside means it was not annealed fully, or it was quenched while still red."
+   ],
+   "vq": "annealing sterling silver torch",
+   "videos": [
+    {
+     "title": "Anneal Your Metal",
+     "url": "https://www.ganoksin.com/video/anneal-your-metal/",
+     "by": "Ganoksin · Melissa Muir"
+    }
    ]
   },
   {
@@ -1108,7 +1116,7 @@
    ],
    "tips": [
     "The pink copper film can be used deliberately: some smiths copper-plate silver this way before patinating.",
-    "Depletion gilding (the Mesoamerican mise-en-couleur) is just repeated heating and pickling to leach copper from the surface of a gold alloy."
+    "Depletion gilding (mise en couleur, used by ancient American goldsmiths on gold-copper tumbaga) is repeated heating and pickling to leach copper from the surface of a gold alloy."
    ],
    "safety": [
     "Wear eye protection. Pickle is mild but still acidic.",
@@ -1389,7 +1397,8 @@
     "A pink film means steel touched the pickle or the pickle is old and full of copper. Remove the steel or mix fresh pickle.",
     "Pickle that has turned strongly blue is loaded with copper and should be changed.",
     "Hollow pieces don't drip or fizz after rinsing in baking soda water."
-   ]
+   ],
+   "vq": "pickle jewelry after soldering"
   },
   {
    "id": "piercing-saw",
@@ -1872,6 +1881,14 @@
     "The cut edge is vertical, not bevelled. A bevel means the frame was tilted.",
     "You break fewer than one blade per practice piece. Frequent breaks mean too much forward pressure or a twisted frame.",
     "Inside corners are sharp, not rounded."
+   ],
+   "vq": "jewelers saw piercing tutorial",
+   "videos": [
+    {
+     "title": "Introduction to Sawing & Piercing",
+     "url": "https://www.ganoksin.com/video/introduction-to-sawing-piercing/",
+     "by": "Ganoksin · Pattie Parkhurst & Richard Sweetman · members"
+    }
    ]
   },
   {
@@ -2344,6 +2361,14 @@
     "Solder that sits in balls means the metal was not hot enough, or the joint was dirty.",
     "Bend a practice joint until it breaks. A good joint breaks in the metal beside it, not along the seam.",
     "Little or no excess solder means less cleaning: aim for small pallions."
+   ],
+   "vq": "silver soldering jewelry hard medium easy solder",
+   "videos": [
+    {
+     "title": "Bench Tip: Conduction Soldering",
+     "url": "https://www.gia.edu/bench-tip-how-to-use-the-conduction-soldering-technique",
+     "by": "GIA jewelry manufacturing instructors"
+    }
    ]
   },
   {
@@ -2369,7 +2394,7 @@
    "steps": [
     {
      "t": "Measure the finger",
-     "d": "Use a ring sizer that matches the band width; wide bands need a half size larger. Convert the size to the inner diameter (ID) using the ring size table."
+     "d": "Use a ring sizer that matches the band width; wide bands need a half size larger. Convert the size to the inner diameter (ID) using a ring size chart for your country."
     },
     {
      "t": "Calculate the blank",
@@ -2411,7 +2436,7 @@
     ],
     [
      "UK O ID",
-     "≈ 17.6 mm"
+     "≈ 17.3 mm (about US 7)"
     ],
     [
      "Typical band",
@@ -2615,7 +2640,8 @@
     "Looking down from the top, it is perfectly round and the edges are parallel.",
     "The seam is invisible from inside and outside.",
     "The edges are square and smooth, and the inside is gently rounded for comfort."
-   ]
+   ],
+   "vq": "how to make a silver band ring to size"
   },
   {
    "id": "forging-silver",
@@ -2901,7 +2927,8 @@
     "The surface is smooth, without deep hammer marks or cracks.",
     "The taper is even and straight.",
     "Edges show no splitting."
-   ]
+   ],
+   "vq": "forging silver wire jewelry hammer"
   },
   {
    "id": "wire-drawing",
@@ -3197,7 +3224,8 @@
     "The wire is the size you want, measured with the calliper at both ends.",
     "The surface is smooth and bright, without scratches or flat spots.",
     "The wire is round in cross-section: check the calliper reading at two angles."
-   ]
+   ],
+   "vq": "drawing wire draw plate jewelry"
   },
   {
    "id": "raising",
@@ -3480,7 +3508,8 @@
    "checks": [
     "Walls are even in thickness with no cracks.",
     "The bowl is symmetrical."
-   ]
+   ],
+   "vq": "silversmithing raising a vessel"
   }
  ]
 }

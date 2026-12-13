@@ -191,7 +191,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "rivets cold connections jewelry"
   },
   {
    "id": "ring-sizing",
@@ -216,7 +217,7 @@
    "steps": [
     {
      "t": "Measure",
-     "d": "Check the current size on a ring mandrel and confirm the new size with the customer's finger on sizers. Each UK or US size is roughly 0.8 mm of circumference.",
+     "d": "Check the current size on a ring mandrel and confirm the new size with the customer's finger on sizers. Each US size is about 0.8 mm of inside diameter, or about 2.5 mm of circumference; each UK letter is about half that.",
      "f": 0
     },
     {
@@ -465,6 +466,14 @@
       }
      ]
     }
+   ],
+   "vq": "ring sizing up down jeweler",
+   "videos": [
+    {
+     "title": "Sizing a Ring",
+     "url": "https://www.ganoksin.com/video/sizing-a-ring/",
+     "by": "Ganoksin"
+    }
    ]
   },
   {
@@ -476,7 +485,7 @@
    "summary": "Rolling a strip of sheet into a seamed tube and drawing it down to size. Tube is the starting point for hinges, bezels for round stones, bails, beads and tube rivets.",
    "tools": [
     "Draw plate with round holes",
-    "Drawbench or vise with draw tongs",
+    "Drawbench or vice with draw tongs",
     "Swage block or grooved stake",
     "Steel rod or wire core",
     "Jeweller's saw and files",
@@ -526,7 +535,7 @@
    "specs": [
     [
      "Strip width",
-     "≈ 3 × tube OD"
+     "π × (OD − wall)"
     ],
     [
      "Wall",
@@ -693,7 +702,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "Making tube from sheet jewelry tutorial"
   },
   {
    "id": "hinge-making",
@@ -911,7 +921,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "Knuckle hinges jewelry tutorial"
   },
   {
    "id": "clasps-findings",
@@ -1102,7 +1113,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "making clasps findings silver"
   },
   {
    "id": "stamping-texturing",
@@ -1271,7 +1283,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "Stamping and roll-printing textures jewelry tutorial"
   },
   {
    "id": "wax-carving",
@@ -1346,7 +1359,7 @@
     "Forgetting shrinkage makes the cast ring too small."
    ],
    "tips": [
-    "Use the metal weight converter's wax-to-metal mode to order exactly enough metal.",
+    "Weigh the wax and multiply by the metal's density (about 10.4 for sterling) to order enough metal, plus the sprue.",
     "Carve signets slightly thicker at the face so the casting can be stoned flat."
    ],
    "safety": [
@@ -1533,7 +1546,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "Carving a ring in wax jewelry tutorial"
   },
   {
    "id": "pearl-knotting",
@@ -1750,7 +1764,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "pearl knotting tutorial"
   }
  ],
  "paths": [

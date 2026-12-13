@@ -37,6 +37,9 @@ for t in data["techniques"]:
         errors.append(f"{where}: unknown discipline {t['discipline']}")
     if not 1 <= t.get("level", 1) <= 5:
         errors.append(f"{where}: level out of range")
+        for v in t.get("videos", []):
+            if not (v.get("title") and str(v.get("url", "")).startswith("https://")):
+                errors.append(f"{where}: video needs a title and an https url")
     for s in t.get("steps", []):
         if not s.get("t") or not s.get("d"):
             errors.append(f"{where}: step missing t/d")

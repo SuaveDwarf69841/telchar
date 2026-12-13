@@ -252,3 +252,13 @@ select{font:16px var(--body);color:var(--ink);background:var(--panel);border:1px
 .ft-embers i{position:absolute;bottom:-4px;width:3px;height:3px;border-radius:50%;background:#FFB060;box-shadow:0 0 6px #FF7A2A;animation:ftember 3s linear infinite}
 @keyframes ftember{from{transform:translateY(0);opacity:1}to{transform:translateY(-60px);opacity:0}}
 .chip.on{background:rgba(232,196,106,.15);border-color:var(--gold)}
+
+.vids{margin:0 16px}.vid{display:flex;gap:10px;align-items:center;padding:9px 0;color:var(--text);text-decoration:none;border-bottom:1px solid var(--line)}
+.vid b{display:block;font-weight:500}.vid small{display:block;color:var(--muted);font-size:11px}.vm{width:22px;color:var(--ember);text-align:center}
+.myphotos{margin:0 16px}.myphotos .muted{color:var(--muted);margin:0 0 10px}.phrow{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;margin-bottom:6px}
+.ph{flex:0 0 120px;background:none;border:0;padding:0;cursor:pointer;color:var(--muted);text-align:left}.ph img{width:120px;height:120px;object-fit:cover;border:1px solid var(--line)}
+.ph small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11px}
+.myphotos label.tag{cursor:pointer}
+.phview{position:fixed;inset:0;z-index:60;background:rgba(2,4,8,.85);display:flex;align-items:center;justify-content:center;padding:16px}
+.phview .syswin{max-width:520px;width:100%;margin:0}.phview img{width:100%;max-height:60vh;object-fit:contain}
+.phview textarea{width:100%;box-sizing:border-box;margin:10px 0;min-height:60px;background:var(--deep,#0B1016);color:var(--text);border:1px solid var(--line);padding:8px;font:inherit}

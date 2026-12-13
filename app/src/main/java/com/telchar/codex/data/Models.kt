@@ -48,6 +48,9 @@ data class Technique(
     val related: List<String>,
     val figures: List<Figure> = emptyList(),
     val heat: List<HeatMark> = emptyList(),
+    /** Hand-picked videos, and the words to search for more. */
+    val videos: List<Video> = emptyList(),
+    val videoQuery: String = "",
     /** Techniques to learn before this one. */
     val prereqs: List<String> = emptyList(),
     /** Graded practice exercises, as a teacher would set them. */
@@ -112,3 +115,6 @@ data class Codex(
     fun techniquesFor(disciplineId: String) =
         techniques.filter { it.discipline == disciplineId }.sortedBy { it.level }
 }
+
+/** A video worth watching for a guide. */
+data class Video(val title: String, val url: String, val by: String = "")

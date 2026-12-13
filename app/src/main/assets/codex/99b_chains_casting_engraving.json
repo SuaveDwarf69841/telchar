@@ -181,7 +181,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "prince of wales chain"
   },
   {
    "id": "foxtail-chain",
@@ -244,7 +245,7 @@
     ],
     [
      "Wire",
-     "Fine silver, 0.6–0.8 mm"
+     "Fine silver or sterling, 0.6–1.0 mm"
     ]
    ],
    "pitfalls": [
@@ -433,7 +434,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "foxtail chain"
   },
   {
    "id": "charcoal-casting",
@@ -668,7 +670,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "charcoal block casting"
   },
   {
    "id": "gold-casting",
@@ -828,7 +831,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "casting gold jewelry"
   },
   {
    "id": "matting",
@@ -1846,7 +1850,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "matting punch texture chasing"
   },
   {
    "id": "script-engraving",
@@ -2087,7 +2092,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "script engraving"
   },
   {
    "id": "platinum-setting",
@@ -2142,7 +2148,7 @@
     },
     {
      "t": "Collect the filings",
-     "d": "Platinum is worth far more than gold by the gram, so sweep filings and bur dust into their own labelled jar for refining."
+     "d": "Platinum is valuable and refiners pay for it separately, so sweep filings and bur dust into their own labelled jar for refining."
     }
    ],
    "specs": [
@@ -2299,7 +2305,8 @@
       }
      ]
     }
-   ]
+   ],
+   "vq": "setting stones in platinum"
   }
  ]
 }

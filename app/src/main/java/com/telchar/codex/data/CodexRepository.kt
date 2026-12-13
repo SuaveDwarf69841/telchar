@@ -109,6 +109,8 @@ object CodexRepository {
             eras = optJSONArray("eras").strings(),
             related = optJSONArray("related").strings(),
             figures = parseFigures(optJSONArray("figs")),
+            videos = optJSONArray("videos")?.let { a -> (0 until a.length()).map { i -> a.getJSONObject(i).let { v -> Video(v.getString("title"), v.getString("url"), v.optString("by")) } } } ?: emptyList(),
+            videoQuery = optString("vq"),
             heat = parseHeat(optJSONArray("heat")),
             prereqs = optJSONArray("prereqs").strings(),
             practice = optJSONArray("practice").strings(),
