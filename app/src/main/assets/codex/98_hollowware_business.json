@@ -201,6 +201,82 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad sinking: rings of overlapping blows from the edge inwards, annealing often. Hammering the centre first stretches it thin.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thin",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,90 Q82,140 134,90",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "even thickness",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,90 Q238,150 290,90",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M230,118 Q238,122 246,118",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "thinned centre",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "sinking a dish silversmith"

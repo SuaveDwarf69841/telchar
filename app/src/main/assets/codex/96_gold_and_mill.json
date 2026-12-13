@@ -497,6 +497,110 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad stock: roll and draw gold in small steps, annealing as you go. Big reductions crack the edges and you lose expensive metal.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ stepped",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ forced",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        94,
+        104,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "clean wire and sheet",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        94,
+        104,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M200,94 l3,5 l-3,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M218,94 l3,5 l-3,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M236,94 l3,5 l-3,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M254,94 l3,5 l-3,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M272,94 l3,5 l-3,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "t": "edge cracks",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Making your own gold sheet and wire jewelry tutorial"
@@ -714,6 +818,116 @@
        "x": 160,
        "y": 22,
        "c": "blue",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad acid test: file a small notch first so you test the metal under any plating. Testing only the surface reads plated metal as solid gold.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ notched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ surface",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        90,
+        84,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M70,90 L76,98 L82,90",
+       "f": "gold"
+      },
+      {
+       "c": [
+        76,
+        82,
+        5
+       ],
+       "f": "#A0E0A0",
+       "o": 0.6
+      },
+      {
+       "t": "notched first",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        90,
+        84,
+        20
+       ],
+       "f": "#B07850"
+      },
+      {
+       "r": [
+        196,
+        90,
+        84,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        238,
+        82,
+        5
+       ],
+       "f": "#A0E0A0",
+       "o": 0.6
+      },
+      {
+       "t": "surface only: fooled",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
        "a": "m",
        "z": 9
       }
@@ -954,6 +1168,105 @@
        "c": "silver",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad rose gold: quench as soon as it stops glowing after annealing. Rose gold cooled slowly turns hard and brittle and can crack in the mill.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ quenched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ slow-cooled",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "#E0A080"
+      },
+      {
+       "t": "quenched: soft",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "#E0A080"
+      },
+      {
+       "l": [
+        220,
+        86,
+        224,
+        100
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "l": [
+        256,
+        114,
+        260,
+        100
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "slow-cooled: cracked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -1200,6 +1513,113 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad solder colour: use solder of the same karat and colour as the piece. Yellow solder on white or rose gold leaves a visible line.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ visible",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        86,
+        60,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "r": [
+        84,
+        86,
+        60,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "t": "white on white",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        176,
+        86,
+        60,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "r": [
+        240,
+        86,
+        60,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "l": [
+        238,
+        86,
+        238,
+        114
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "yellow line shows",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
