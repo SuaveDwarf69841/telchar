@@ -1,0 +1,4768 @@
+{
+ "techniques": [
+  {
+   "id": "granule-making",
+   "discipline": "filigree",
+   "title": "Making and sorting granules",
+   "level": 3,
+   "time": "2–3 hours per batch",
+   "summary": "Every granulated piece starts with a jar of perfectly round, perfectly sorted granules. This guide covers cutting equal pieces of metal, balling them in charcoal powder in a crucible, cleaning them and sieving them into sizes, so that a row of granules reads as one even line instead of a string of mismatched beads.",
+   "tools": [
+    "Small fireclay or graphite crucible",
+    "Kiln, or a torch big enough to bring the crucible to red heat",
+    "Steel mandrel or drill shank for coiling wire",
+    "Jeweller's saw or flush cutters",
+    "Fine scissors for sheet fringes",
+    "Stacked brass sieves or graded mesh screens",
+    "Porcelain dish and fine tea strainer",
+    "Loupe (10×)"
+   ],
+   "materials": [
+    "Fine silver, or the same gold alloy as the base you will granulate onto",
+    "Fine charcoal powder (lump hardwood charcoal ground and sieved)",
+    "Pickle",
+    "Small lidded jars, one per size"
+   ],
+   "steps": [
+    {
+     "t": "Choose the metal",
+     "d": "Granules must be the same metal or alloy as the base, or a very close one. Fine silver is the place to learn; 22k or 20k yellow gold is the classic. Sterling and gold below about 18k are poor choices because their copper oxidises and their melting range is wide."
+    },
+    {
+     "t": "Make equal pieces",
+     "d": "Equal volume gives equal granules. The most reliable way is to coil wire tightly on a mandrel and saw or cut the coil into jump rings: every ring holds the same amount of metal. For bigger runs, roll sheet very thin, cut a comb-like fringe with scissors, then cut across the fringe into tiny squares called pallions.",
+     "f": 0
+    },
+    {
+     "t": "Work out the size",
+     "d": "A ring of wire Ø d coiled on a mandrel of Ø D gives a ball of roughly ∛(4.7 × d² × (D + d)), since each ring holds about the volume of a ball of that size. In practice, 0.3 mm wire on a 1 mm mandrel gives granules of about 0.8 mm; 0.25 mm wire on a 0.6 mm mandrel gives about 0.6 mm. Make a test batch and measure before cutting a thousand."
+    },
+    {
+     "t": "Layer in charcoal",
+     "d": "Sprinkle a layer of charcoal powder about 10 mm deep in the crucible, scatter pieces so none touch, cover with more charcoal and repeat. Each piece must be surrounded by powder, or neighbours fuse into dumbbells.",
+     "f": 1
+    },
+    {
+     "t": "Fire to red heat",
+     "d": "Heat the crucible until it glows evenly red right through, in a kiln at a little above the metal's melting point (fine silver melts at 962 °C) or with a large torch. Hold it there for a few minutes. Take a pinch out and drop it in water: if the pieces are round, the batch is done."
+    },
+    {
+     "t": "Release and wash",
+     "d": "Let the crucible cool, tip it into a bowl of water and stir. Charcoal floats and the granules sink. Pour the black water off through a tea strainer, and repeat until the water runs clear."
+    },
+    {
+     "t": "Clean",
+     "d": "Pickle silver granules briefly and rinse. For colloidal (copper-salt) work, clean them bright. For direct fusing, many goldsmiths leave gold granules unpickled so a thin oxide skin keeps them from sticking to each other."
+    },
+    {
+     "t": "Sieve into sizes",
+     "d": "Stack the sieves, coarsest on top, and shake gently. Each tray now holds a single size band. Roll each band across a tilted sheet of paper: round granules roll away, flat or misshapen ones stay behind and go back for remelting.",
+     "f": 2
+    },
+    {
+     "t": "Store by size",
+     "d": "Label each jar with the diameter you measured with a loupe or calliper, not the sieve number. Keep a sample card with a few granules of each size glued on."
+    }
+   ],
+   "specs": [
+    [
+     "Typical sizes",
+     "0.3–1.0 mm; classic work 0.4–0.8 mm"
+    ],
+    [
+     "Etruscan finest",
+     "Down to about 0.1–0.2 mm (pulviscolo, 'dust')"
+    ],
+    [
+     "Charcoal layer",
+     "≈ 10 mm between layers"
+    ],
+    [
+     "Fine silver melts",
+     "962 °C"
+    ],
+    [
+     "Size tolerance in one pattern",
+     "±0.05 mm, or it shows"
+    ],
+    [
+     "Yield",
+     "Expect 5–15% rejects per batch"
+    ]
+   ],
+   "heat": [
+    [
+     "Charcoal glows, pieces start to round",
+     800,
+     "muted"
+    ],
+    [
+     "Fine silver melts and balls",
+     962,
+     "ember"
+    ],
+    [
+     "Pure gold melts",
+     1064,
+     "gold"
+    ]
+   ],
+   "pitfalls": [
+    "Pieces touching in the crucible and fusing into pairs.",
+    "Cutting by eye instead of by coil, so sizes vary widely.",
+    "Charcoal ground too coarse, so granules come out pitted or faceted.",
+    "Firing too briefly: pieces round on the outside of the crucible but stay flat in the centre.",
+    "Mixing two sieve bands in one pattern."
+   ],
+   "tips": [
+    "A single wire size and mandrel per size you want is easier than sieving one wild batch.",
+    "Balling one piece at a time on a charcoal block works for a few dozen granules but leaves a small flat where each one sat; the crucible method gives truer spheres.",
+    "Fine filings from a coarse file make the very smallest granules, but they vary wildly in size, so sieve carefully.",
+    "Keep a magnet nearby: a pass over each batch pulls out any steel from cutters or files."
+   ],
+   "safety": [
+    "Handle the crucible with proper tongs and set it on a fireproof surface; red-hot fireclay looks no different from cold fireclay a minute later.",
+    "Grind and sieve charcoal outdoors or under extraction and wear a dust mask: the dust is fine, flammable and irritating to the lungs.",
+    "Granules roll and bounce. Work over a tray with a lip so they don't end up on the floor, in food or in a pet."
+   ],
+   "eras": [
+    "mesopotamia",
+    "etruscan",
+    "greek-hellenistic",
+    "modern"
+   ],
+   "related": [
+    "granulation",
+    "granule-patterns",
+    "etruscan-granulation",
+    "fused-granulation",
+    "balled-wire"
+   ],
+   "prereqs": [
+    "wire-drawing",
+    "annealing"
+   ],
+   "practice": [
+    "Coil 0.3 mm fine silver on a 1 mm mandrel, cut 100 rings and ball them in one crucible batch. Count how many came out round.",
+    "Make three batches from three wire and mandrel pairs and sieve each. Measure ten granules of each with a loupe and record the spread.",
+    "Make 200 granules from a sheet fringe instead and compare the size spread with the coil method."
+   ],
+   "checks": [
+    "Granules roll freely across tilted paper with no wobble.",
+    "Under a loupe, granules in one jar look identical when laid in a row.",
+    "No pairs, dumbbells or flat-sided granules remain in a finished jar.",
+    "Each jar is labelled with a measured diameter."
+   ],
+   "why": "Molten metal pulls itself into a sphere because surface tension makes the smallest possible surface for its volume. Charcoal powder keeps every piece apart and soaks up oxygen around it, so the metal melts clean and rounds up without sticking to anything. The granule size depends only on how much metal was in the piece, which is why equal pieces matter more than anything else.",
+   "variations": [
+    "Torch balling on charcoal: fine for a few dozen larger granules (1 mm and up).",
+    "Kiln batches: the most even heat, good for several thousand granules at once.",
+    "Gold granules: use 22k or 20k; the colour stays rich and the melting range is narrow.",
+    "Bimetal work: gold granules on fine silver need the copper-salt method and careful heat, because the two metals melt at different temperatures."
+   ],
+   "figs": [
+    {
+     "cap": "Equal pieces, equal granules: coil wire on a mandrel and cut it into rings, or cut a sheet fringe into small squares (pallions).",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        70,
+        120,
+        10
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M30,62 q4,8 0,18 q-4,10 4,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M39,62 q4,8 0,18 q-4,10 4,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M48,62 q4,8 0,18 q-4,10 4,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M57,62 q4,8 0,18 q-4,10 4,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M66,62 q4,8 0,18 q-4,10 4,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M75,62 q4,8 0,18 q-4,10 4,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M84,62 q4,8 0,18 q-4,10 4,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M93,62 q4,8 0,18 q-4,10 4,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M102,62 q4,8 0,18 q-4,10 4,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M111,62 q4,8 0,18 q-4,10 4,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M120,62 q4,8 0,18 q-4,10 4,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "coil, then cut into rings",
+       "x": 80,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        190,
+        40,
+        6,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        200,
+        40,
+        6,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        210,
+        40,
+        6,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        220,
+        40,
+        6,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        230,
+        40,
+        6,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        240,
+        40,
+        6,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        250,
+        40,
+        6,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        260,
+        40,
+        6,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        270,
+        40,
+        6,
+        50
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        186,
+        100,
+        286,
+        100
+       ],
+       "s": "ember",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "fringe, then cut across",
+       "x": 238,
+       "y": 120,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        190,
+        140,
+        6,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        200,
+        140,
+        6,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        210,
+        140,
+        6,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        220,
+        140,
+        6,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        230,
+        140,
+        6,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        240,
+        140,
+        6,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        250,
+        140,
+        6,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        260,
+        140,
+        6,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        270,
+        140,
+        6,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "pallions",
+       "x": 238,
+       "y": 162,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Layer pieces in charcoal powder so none touch, and fire the crucible to red heat until each piece pulls itself into a sphere.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,40 L120,150 L200,150 L220,40",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "r": [
+        108.0,
+        50,
+        104.0,
+        12
+       ],
+       "f": "void",
+       "o": 0.9
+      },
+      {
+       "r": [
+        108.6,
+        70,
+        102.8,
+        12
+       ],
+       "f": "void",
+       "o": 0.9
+      },
+      {
+       "r": [
+        109.2,
+        90,
+        101.6,
+        12
+       ],
+       "f": "void",
+       "o": 0.9
+      },
+      {
+       "r": [
+        109.8,
+        110,
+        100.4,
+        12
+       ],
+       "f": "void",
+       "o": 0.9
+      },
+      {
+       "r": [
+        110.4,
+        130,
+        99.2,
+        12
+       ],
+       "f": "void",
+       "o": 0.9
+      },
+      {
+       "c": [
+        118,
+        66,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        132,
+        66,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        146,
+        66,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        160,
+        66,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        174,
+        66,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        188,
+        66,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        125,
+        86,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        139,
+        86,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        153,
+        86,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        167,
+        86,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        181,
+        86,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        195,
+        86,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        118,
+        106,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        132,
+        106,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        146,
+        106,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        160,
+        106,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        174,
+        106,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        188,
+        106,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        125,
+        126,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        139,
+        126,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        153,
+        126,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        167,
+        126,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        181,
+        126,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        195,
+        126,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "charcoal layer",
+       "x": 228,
+       "y": 60,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "pieces apart",
+       "x": 228,
+       "y": 90,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M130,170 q10,-12 0,-20 M160,170 q10,-12 0,-20 M190,170 q10,-12 0,-20",
+       "s": "flame",
+       "w": 2
+      },
+      {
+       "t": "red heat",
+       "x": 60,
+       "y": 160,
+       "c": "flame",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Sieve into size bands, then roll each band down a tilted sheet: round granules roll away, misshapen ones stay behind.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        30,
+        100,
+        14
+       ],
+       "s": "line"
+      },
+      {
+       "r": [
+        30,
+        60,
+        100,
+        14
+       ],
+       "s": "line"
+      },
+      {
+       "r": [
+        30,
+        90,
+        100,
+        14
+       ],
+       "s": "line"
+      },
+      {
+       "t": "1.0 mm",
+       "x": 130,
+       "y": 41,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "0.8 mm",
+       "x": 140,
+       "y": 71,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "0.6 mm",
+       "x": 140,
+       "y": 101,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M190,60 L300,130",
+       "s": "line",
+       "w": 2
+      },
+      {
+       "c": [
+        280,
+        112,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        294,
+        122,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M206,64 l7,3 l-2,6 l-7,-2 z",
+       "f": "silver"
+      },
+      {
+       "t": "round: rolls",
+       "x": 280,
+       "y": 150,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "flat: stays",
+       "x": 206,
+       "y": 50,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "making granules for granulation charcoal crucible"
+  },
+  {
+   "id": "etruscan-granulation",
+   "discipline": "filigree",
+   "title": "Etruscan-style fine granulation",
+   "level": 5,
+   "time": "Several days, spread over many sessions",
+   "summary": "The Etruscans of the 7th and 6th centuries BCE covered gold with lines, triangles, meanders and even silhouettes of animals made of granules so small they read as a frosted texture. The joins show no solder at all. This guide teaches the copper-salt method rediscovered by H. A. P. Littledale (British patent, 1933) in 22k gold, from paste recipe to the final, nerve-racking flash of heat.",
+   "tools": [
+    "Kiln with a temperature controller, or a large soft bushy torch flame",
+    "Steel mesh or 2 mm steel plate as a heat spreader",
+    "Charcoal block or ceramic soldering board",
+    "Sable or synthetic size 000 brush",
+    "Fine tweezers and a dampened toothpick",
+    "Binocular magnifier or optivisor (×3–×5)",
+    "Small glass slab and palette knife for mixing paste"
+   ],
+   "materials": [
+    "22k yellow gold sheet, 0.5–0.8 mm (about as thick as the granules)",
+    "22k granules sorted to one size",
+    "Copper(II) hydroxide or basic copper carbonate (malachite) powder",
+    "Gum tragacanth (or hide glue / fish glue)",
+    "Distilled water",
+    "Diluted hard-soldering flux (optional, a drop)"
+   ],
+   "steps": [
+    {
+     "t": "How it works",
+     "d": "The paste holds each granule in place while it dries. When you heat it, the glue chars to carbon, which pulls the oxygen out of the copper salt and leaves a film of pure copper at each contact. Copper and gold form an alloy that melts lower than either metal on its own, so for a moment only the tiny contact zone liquefies and bonds. The copper then soaks into the gold and the join disappears.",
+     "f": 0
+    },
+    {
+     "t": "Prepare the base",
+     "d": "Cut and form the base sheet first: domes, bezels and frames are all made before granulating, because later solder heat would disturb the granules. Anneal, pickle and clean until bright, then degrease. Lightly scribe the guide lines of the pattern so granules have a groove to sit in."
+    },
+    {
+     "t": "Mix the paste",
+     "d": "Mix copper hydroxide and gum tragacanth roughly 1 : 1 by volume, then thin with distilled water to the consistency of thin cream. A drop of diluted flux helps on alloys that oxidise. Keep it covered; make a fresh batch every few days."
+    },
+    {
+     "t": "Clean the granules",
+     "d": "Pickle the granules bright and rinse them in distilled water. The copper film needs clean, oxide-free gold to bond to."
+    },
+    {
+     "t": "Lay the pattern",
+     "d": "Brush a thin stroke of paste along a scribed line. With a damp brush tip, pick up one granule at a time and set it in place, nudging each one until it just kisses its neighbour. Classic Etruscan layouts are rows, point-down triangles, zigzags and lozenges.",
+     "f": 1
+    },
+    {
+     "t": "Dry completely",
+     "d": "Let the piece dry slowly for several hours or overnight, away from draughts and under a lamp at most. Wet paste boils, and boiling throws granules off the piece."
+    },
+    {
+     "t": "Heat the whole piece",
+     "d": "Rest the piece on a steel mesh or plate. In a kiln, ramp to about 600 °C and hold so the glue burns out (it goes black, then grey), then raise towards about 890 °C. With a torch, heat the steel from below first so the heat creeps up into the piece, then play a large, soft, slightly reducing flame over the whole thing."
+    },
+    {
+     "t": "Watch for the flash",
+     "d": "At the bonding moment the surface suddenly looks wet and mirror-bright, and the granules seem to settle a hair. Hold for a second or two and then take the heat away at once. A few seconds longer and granules sink into the base.",
+     "f": 2
+    },
+    {
+     "t": "Cool and inspect",
+     "d": "Let it cool in air, pickle, rinse and inspect under magnification. Each granule should be round and attached by a tiny neck. Re-paste and refire any that are loose; it is better to fire in several small stages than to risk the whole design in one."
+    },
+    {
+     "t": "Finish gently",
+     "d": "Never polish granulated areas with a mop: it fills the gaps with compound and rounds the granules. Clean with a soft brass brush and soapy water, and burnish only the plain areas around the pattern."
+    }
+   ],
+   "specs": [
+    [
+     "Base alloy",
+     "22k (91.6%) or 20k gold; 18k is the lowest that works well"
+    ],
+    [
+     "Granule Ø",
+     "0.3–0.8 mm to learn; Etruscan finest ≈ 0.1–0.2 mm"
+    ],
+    [
+     "Base thickness",
+     "About the granule diameter"
+    ],
+    [
+     "Paste",
+     "Cu(OH)₂ : gum tragacanth ≈ 1 : 1, thinned with distilled water"
+    ],
+    [
+     "Glue burnout",
+     "≈ 600 °C, until black then grey"
+    ],
+    [
+     "Bonding (gold)",
+     "≈ 850–890 °C, a flash of bright surface"
+    ],
+    [
+     "Bonding (fine silver)",
+     "Ag–Cu eutectic, 779 °C"
+    ],
+    [
+     "Stages",
+     "Fire in small sections, 3–6 firings per piece"
+    ]
+   ],
+   "heat": [
+    [
+     "Glue chars, copper salt reduces",
+     600,
+     "muted"
+    ],
+    [
+     "Ag–Cu eutectic (silver work)",
+     779,
+     "ember"
+    ],
+    [
+     "Gold–copper bonding zone",
+     890,
+     "gold"
+    ],
+    [
+     "Fine silver melts",
+     962,
+     "rose"
+    ]
+   ],
+   "pitfalls": [
+    "Too much paste: copper floods between granules and leaves a coppery stain or webs.",
+    "Firing before the paste is dry, so granules spit off.",
+    "Heating only from above, so the granules reach temperature before the base and melt into blobs.",
+    "Using sterling or low-karat gold, whose copper oxidises and whose melting range starts too low.",
+    "Holding the heat after the flash, so granules sink and lose their roundness."
+   ],
+   "tips": [
+    "Practise in fine silver with copper hydroxide first: it bonds at 779 °C, far below its melting point, which gives you a forgiving margin.",
+    "Make a test tile with a line of each granule size and fire it before every big job; your torch or kiln will have its own personality.",
+    "Lay the design on a paper template at full size with a wet brush, then transfer granules to the metal; a granule placed twice is a granule that rolls.",
+    "Granulate before setting stones or enamelling; the piece will need to see full heat again."
+   ],
+   "safety": [
+    "Copper hydroxide and copper carbonate are harmful if swallowed and irritating to eyes. Read the safety data sheet, wear gloves when mixing, label the jar and keep it away from food.",
+    "Burning glue gives off smoke: fire under extraction or in a well-ventilated kiln room.",
+    "A kiln near 900 °C radiates fiercely. Use long tongs, heat-resistant gloves and protective glasses rated for infrared when you open the door to look."
+   ],
+   "eras": [
+    "etruscan",
+    "greek-hellenistic",
+    "mesopotamia",
+    "modern"
+   ],
+   "related": [
+    "granulation",
+    "granule-patterns",
+    "granule-making",
+    "fused-granulation",
+    "high-karat-gold",
+    "karat-alloying"
+   ],
+   "prereqs": [
+    "granulation",
+    "granule-making"
+   ],
+   "practice": [
+    "In fine silver, fuse one straight line of 30 granules on a 20 mm disc in a single firing.",
+    "In fine silver, make a point-down triangle five rows high, then a lozenge of two triangles base to base.",
+    "In 22k gold, granulate a 10 mm meander or zigzag band on a domed disc in three separate firings.",
+    "Copy a small Etruscan motif from a museum photograph, such as a row of triangles under a rim, at full size."
+   ],
+   "checks": [
+    "Seen from the side, every granule is still a sphere, attached by a neck smaller than a third of its diameter.",
+    "No coppery colour, webbing or solder fillets show between granules.",
+    "Brushing firmly with a soft brass brush removes no granules.",
+    "Lines are straight and gaps even when looked at under ×5.",
+    "The base shows no melted, glossy patches or sagging."
+   ],
+   "why": "Gold and copper together melt lower than either alone, so a film of copper only a few microns thick turns each contact point into a tiny, temporary low-melting alloy. Because there is so little of it, it soaks into the surrounding gold as soon as the bond forms, raising the melting point back up. That's why the join looks like the metal simply grew together, and why the same granules can be refired again and again without falling off.",
+   "variations": [
+    "Pulviscolo ('dust') granulation: granules of 0.1–0.2 mm used as a frosted texture, the Etruscan masterpiece of the 7th century BCE.",
+    "Silhouette granulation: figures of animals or people outlined or filled with granules, as on Etruscan fibulae and bracelets.",
+    "Granulation on curved surfaces: domes and beads, where granules need a scribed groove or a heavier paste to stay put.",
+    "Fusing without copper: see the guide to fused granulation for direct fusing of gold or fine silver."
+   ],
+   "figs": [
+    {
+     "cap": "Copper-salt bonding: the glue chars, the copper salt reduces to copper, and only the tiny contact zone becomes a low-melting gold–copper alloy.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        110,
+        260,
+        22
+       ],
+       "f": "gold",
+       "o": 0.6
+      },
+      {
+       "c": [
+        90,
+        92,
+        18
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        160,
+        92,
+        18
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        230,
+        92,
+        18
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M80,110 q10,-4 20,0",
+       "s": "rose",
+       "w": 4
+      },
+      {
+       "p": "M150,110 q10,-4 20,0",
+       "s": "rose",
+       "w": 4
+      },
+      {
+       "p": "M220,110 q10,-4 20,0",
+       "s": "rose",
+       "w": 4
+      },
+      {
+       "t": "copper film at each contact",
+       "x": 160,
+       "y": 160,
+       "c": "rose",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "tiny neck, no solder",
+       "x": 160,
+       "y": 50,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Classic Etruscan layouts: a straight row, point-down triangles and a lozenge, every granule just touching its neighbours.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        30.0,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        38.5,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        47.0,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        55.5,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        64.0,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        72.5,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        81.0,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        89.5,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        98.0,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        106.5,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        115.0,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        123.5,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        132.0,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        140.5,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        30,
+        80.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        38,
+        80.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        46,
+        80.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        54,
+        80.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        62,
+        80.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        34,
+        86.96,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        42,
+        86.96,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        50,
+        86.96,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        58,
+        86.96,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        38,
+        93.92,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        46,
+        93.92,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        54,
+        93.92,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        42,
+        100.88,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        50,
+        100.88,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        46,
+        107.84,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        110,
+        80.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        118,
+        80.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        126,
+        80.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        134,
+        80.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        142,
+        80.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        114,
+        86.96,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        122,
+        86.96,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        130,
+        86.96,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        138,
+        86.96,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        118,
+        93.92,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        126,
+        93.92,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        134,
+        93.92,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        122,
+        100.88,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        130,
+        100.88,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        126,
+        107.84,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        210,
+        112.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        218,
+        112.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        226,
+        112.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        234,
+        112.0,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        214,
+        118.96,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        222,
+        118.96,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        230,
+        118.96,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        218,
+        125.92,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        226,
+        125.92,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        222,
+        132.88,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        222,
+        104,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        218,
+        97,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        226,
+        97,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        214,
+        90,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        222,
+        90,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        230,
+        90,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "row",
+       "x": 290,
+       "y": 44,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "triangles",
+       "x": 70,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "lozenge",
+       "x": 240,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Reading the heat: the glue burns black, then grey; at bonding the surface flashes bright. Remove the heat within a second or two.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        70,
+        80,
+        40
+       ],
+       "f": "void",
+       "s": "line"
+      },
+      {
+       "t": "1 glue black",
+       "x": 60,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        70,
+        80,
+        40
+       ],
+       "f": "steel",
+       "o": 0.6,
+       "s": "line"
+      },
+      {
+       "t": "2 grey, glowing",
+       "x": 160,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        220,
+        70,
+        80,
+        40
+       ],
+       "f": "gold",
+       "s": "line"
+      },
+      {
+       "p": "M232,80 l20,0 M262,96 l26,0",
+       "s": "ink",
+       "w": 2,
+       "o": 0.8
+      },
+      {
+       "t": "3 flash: stop!",
+       "x": 260,
+       "y": 130,
+       "c": "ember",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    }
+   ],
+   "vq": "etruscan granulation copper hydroxide 22k gold"
+  },
+  {
+   "id": "fused-granulation",
+   "discipline": "filigree",
+   "title": "Fused granulation without solder",
+   "level": 5,
+   "time": "Half a day per piece, plus practice",
+   "summary": "Direct fusing joins granules to a base with heat alone: no solder, no copper salt. The surfaces of granule and base melt for an instant and weld. It works best in fine silver and high-karat gold and is the purest form of granulation, but the window between nothing happening and everything melting is only a few degrees wide.",
+   "tools": [
+    "Torch with a large, soft, bushy flame (or a kiln)",
+    "Steel plate about 2 mm thick, a little larger than the piece",
+    "Charcoal block",
+    "Fine brush (000)",
+    "Magnification"
+   ],
+   "materials": [
+    "Fine silver or 22k gold base sheet",
+    "Granules of the same metal, one size",
+    "Diluted flux, or gum tragacanth mixed with powdered borax (about 1 : 4)"
+   ],
+   "steps": [
+    {
+     "t": "Match the metals",
+     "d": "Granules and base must be the same metal, and ideally fine silver or 22k gold. Their melting range is narrow, so the surface can melt without the core slumping."
+    },
+    {
+     "t": "Make the base thick enough",
+     "d": "Use a base about as thick as the granules are wide. A thin base heats faster than the granules and melts first."
+    },
+    {
+     "t": "Score and degrease",
+     "d": "Scribe shallow lines where the granules will go, sand lightly and degrease. The groove stops granules rolling and gives each one two contact points."
+    },
+    {
+     "t": "Set the granules",
+     "d": "Use a tiny amount of diluted flux, or a binder of 1 part gum tragacanth to 4 parts ground borax, to hold each granule. Many goldsmiths leave gold granules unpickled so a faint oxide skin keeps them from fusing to each other.",
+     "f": 0
+    },
+    {
+     "t": "Dry",
+     "d": "Dry for several hours. The binder should be fully hard before any heat touches it."
+    },
+    {
+     "t": "Heat from below",
+     "d": "Set the piece on the steel plate. Heat the edge of the plate so heat creeps under the piece. When the base glows dull red, bring a big, soft flame over the top and keep it moving over the whole piece.",
+     "f": 1
+    },
+    {
+     "t": "See the fuse",
+     "d": "When the surface of granules and base looks equally shiny and seems to 'blink', the contacts have welded. Hold a second, then take the flame away.",
+     "f": 1
+    },
+    {
+     "t": "Cool and test",
+     "d": "Air-cool, pickle and brush firmly with a brass brush. Any granule that comes away gets re-set and refired with the next section."
+    }
+   ],
+   "specs": [
+    [
+     "Metals",
+     "Fine silver on fine silver; 22k on 22k"
+    ],
+    [
+     "Base thickness",
+     "≈ granule diameter"
+    ],
+    [
+     "Binder",
+     "Diluted flux, or gum tragacanth : borax ≈ 1 : 4"
+    ],
+    [
+     "Steel plate",
+     "≈ 2 mm, slightly bigger than the piece"
+    ],
+    [
+     "Fusing window",
+     "Just below the melting point; a few degrees"
+    ],
+    [
+     "Fine silver melts",
+     "962 °C"
+    ]
+   ],
+   "heat": [
+    [
+     "Dull red, start top flame",
+     700,
+     "muted"
+    ],
+    [
+     "Fusing: surface flashes",
+     950,
+     "ember"
+    ],
+    [
+     "Fine silver melts",
+     962,
+     "rose"
+    ]
+   ],
+   "pitfalls": [
+    "Pickling gold granules bright so they weld to each other in clumps.",
+    "Flame too small and sharp, so one area overheats while the rest stays cold.",
+    "Base much thinner than the granules, so the base melts first.",
+    "Trying to fuse sterling silver: firescale forms and the copper-rich skin melts unevenly."
+   ],
+   "tips": [
+    "Fine silver is the friendliest metal to learn fusing; save gold until you can fuse a perfect row ten times in a row.",
+    "Use a dim room or shade the piece from bright light so you can see the surface change.",
+    "A kiln at a set temperature removes the guesswork for flat pieces; a torch gives more control on domes and small areas.",
+    "Fuse in sections: a big piece rarely reaches an even heat all over."
+   ],
+   "safety": [
+    "Fusing happens close to the melting point, with your face close to the work. Wear eye protection rated for infrared and keep hair tied back.",
+    "Let the steel plate cool fully before you touch or move it; it holds heat for minutes."
+   ],
+   "eras": [
+    "etruscan",
+    "greek-hellenistic",
+    "modern"
+   ],
+   "related": [
+    "etruscan-granulation",
+    "granulation",
+    "fusing-silver",
+    "granule-patterns"
+   ],
+   "prereqs": [
+    "fusing-silver",
+    "granule-making"
+   ],
+   "practice": [
+    "Fuse ten single granules spread across a fine silver disc, then a row of ten.",
+    "Fuse a rosette: six granules round a central one.",
+    "Make two identical fine silver test pieces, one fused and one granulated with copper salt, and compare them side by side."
+   ],
+   "checks": [
+    "Granules are round with no flat bottoms or slumped sides.",
+    "Granules are separate, not welded into clumps.",
+    "The base is flat and shows no glossy melted patches.",
+    "Firm brushing removes nothing."
+   ],
+   "why": "Just below its melting point, the outermost layer of metal becomes mobile and atoms move freely across a point of contact, so two clean surfaces of the same metal weld without any added material. Because the granule and the base are the same metal, nothing different is left at the joint, so it is invisible and never discolours.",
+   "variations": [
+    "Kiln fusing: flat work on a steel tray in a kiln held a few degrees below the melting point.",
+    "Carbide method: granulating on a sheet coated with a carbon or carbide layer for a strongly reducing environment.",
+    "Granules fused into filigree: set at the junctions of filigree coils and fused as a final, light firing."
+   ],
+   "figs": [
+    {
+     "cap": "For direct fusing, the base is about as thick as the granules and each granule sits in a shallow scribed groove.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        90,
+        260,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        60,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        74,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        88,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        102,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        116,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        130,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        144,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        158,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        172,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        186,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        200,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        214,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        228,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        242,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        256,
+        83,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        30,
+        80,
+        30,
+        104
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "base ≈ granule Ø",
+       "x": 30,
+       "y": 124,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "same metal, no solder",
+       "x": 160,
+       "y": 50,
+       "c": "ember",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    },
+    {
+     "cap": "Heat the steel plate from the edge so heat creeps under the piece, then bring a large soft flame over the top until the surface flashes.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        110,
+        240,
+        8
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        100,
+        98,
+        120,
+        12
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        110,
+        93,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        120,
+        93,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        130,
+        93,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        140,
+        93,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        150,
+        93,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        160,
+        93,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        170,
+        93,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        180,
+        93,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        190,
+        93,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        200,
+        93,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        210,
+        93,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M20,135 q20,-10 30,-20",
+       "s": "flame",
+       "w": 3
+      },
+      {
+       "t": "1 heat the plate edge",
+       "x": 40,
+       "y": 160,
+       "c": "flame",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M160,30 q-20,20 0,50 q20,-30 0,-50",
+       "s": "flame",
+       "w": 2
+      },
+      {
+       "t": "2 big soft flame",
+       "x": 200,
+       "y": 40,
+       "c": "flame",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "fusing granulation fine silver no solder"
+  },
+  {
+   "id": "portuguese-filigree",
+   "discipline": "filigree",
+   "title": "Portuguese filigree: frame and fill",
+   "level": 4,
+   "time": "2–4 days for a heart pendant",
+   "summary": "Portugal's filigrana, made above all in Gondomar and Póvoa de Lanhoso in the Minho, is the best-known living filigree tradition in Europe. Its workshops split the work into two crafts: the armação, a frame of heavier wire that sets the shape, and the enchimento, the fill of flattened twisted wire that women called enchedeiras packed into each cell. This guide teaches that system and the forms it is famous for: the Viana heart, arrecadas earrings and filigree beads.",
+   "tools": [
+    "Drawplate and draw bench, or ready-drawn wire",
+    "Hand drill or pin vice for twisting",
+    "Rolling mill or polished hammer and anvil for flattening",
+    "Fine tweezers (several)",
+    "Round-nose and flat-nose pliers",
+    "Charcoal block or soldering mesh",
+    "Torch with a soft, bushy flame",
+    "Wooden block (cepo) and a wooden or horn punch for doming",
+    "Fine sieve or salt shaker for powder solder"
+   ],
+   "materials": [
+    "Frame wire: square or flat wire about 0.8–1.0 mm, in 925 silver or 800 (19.2k) gold",
+    "Fill wire: two strands of 0.3–0.4 mm fine silver or gold twisted and flattened to about 0.25 mm × 0.9 mm",
+    "Filigree powder solder (solder filings mixed with borax)",
+    "Borax or a liquid filigree flux",
+    "Pickle"
+   ],
+   "steps": [
+    {
+     "t": "Know the division of labour",
+     "d": "In the traditional workshop one person bends the armação (frame) and another does the enchimento (fill). Thinking the same way helps: make all the frames for a piece first, check them against the drawing, and only then start filling."
+    },
+    {
+     "t": "Make the fill wire",
+     "d": "Twist two strands of fine wire tightly together in a hand drill, anneal, and pass the twisted wire through the rolling mill or hammer it flat. It becomes a flat ribbon with a beaded, rope-like edge on each side: the signature texture of Portuguese work.",
+     "f": 0
+    },
+    {
+     "t": "Bend the armação",
+     "d": "Form the outline of each cell in frame wire: the heart outline, the inner dividing lines (linhas mestras), the flame crown. Solder each frame closed with hard solder before filling. The frame must lie dead flat on a steel block."
+    },
+    {
+     "t": "Fill the cells",
+     "d": "Wind the flat fill wire into small coils, S-scrolls and teardrops, and press them into each cell so they hold by tension against the frame and each other. Portuguese hearts are typically filled with tight, overlapping small rosettes; work from the edges inwards.",
+     "f": 1
+    },
+    {
+     "t": "Check the tension",
+     "d": "Turn the piece upside down over your palm. Nothing should fall out. Loose units get a little more coil, or a neighbour pushed harder against them."
+    },
+    {
+     "t": "Powder-solder from the back",
+     "d": "Brush on flux, sprinkle powder solder thinly over the back, dry it, and heat the whole piece evenly until the solder flashes into every contact at once. Pickle and check; re-solder any area that didn't take."
+    },
+    {
+     "t": "Edge with twisted wire",
+     "d": "Solder a border of twisted wire round the outline; it hides the frame joints and gives the classic finished edge."
+    },
+    {
+     "t": "Dome the heart",
+     "d": "Anneal the soldered panel and dome it gently on a wooden block with a wooden or horn punch to give the heart its rounded belly (the coração côvado). Steel punches flatten the wire texture."
+    },
+    {
+     "t": "Add the centre and crown",
+     "d": "Solder on the separately made flame crown and a small three-dimensional filigree flower or a granule cluster at the centre. Some hearts carry small enamelled flowers or a central medallion."
+    },
+    {
+     "t": "Whiten and finish",
+     "d": "Pickle, then brush with a soft brass brush and soapy water to a satin white (silver) or soft yellow (gold). Brighten the frame edges and border with a burnisher; leave the fill matte so it reads as lace."
+    }
+   ],
+   "specs": [
+    [
+     "Silver",
+     "925 is usual today"
+    ],
+    [
+     "Traditional gold",
+     "800 fineness (19.2k)"
+    ],
+    [
+     "Frame (armação)",
+     "≈ 0.8–1.0 mm square or flat"
+    ],
+    [
+     "Fill (enchimento)",
+     "2 × 0.3–0.4 mm twisted, flattened to ≈ 0.25 × 0.9 mm"
+    ],
+    [
+     "Heart pendant sizes",
+     "≈ 15 mm to 60 mm or more"
+    ],
+    [
+     "Centres",
+     "Gondomar and Póvoa de Lanhoso (Minho)"
+    ]
+   ],
+   "pitfalls": [
+    "Frames that aren't flat, so the fill can't be wedged evenly and pops out.",
+    "Fill wire not flattened enough: the coils spring open instead of holding their shape.",
+    "Too much powder solder, which floods the gaps and kills the lace effect.",
+    "Doming before every joint is soldered, so cells burst open.",
+    "Polishing the fill on a mop, which snags and tears the coils."
+   ],
+   "tips": [
+    "Make all the fill units for a heart before you start packing, sorted by shape in a palette.",
+    "A pin pushed into a cork makes a handy post to wind tiny rosettes round.",
+    "Draw the heart's linhas mestras first; the four or five main lines decide how the fill flows.",
+    "Make a dozen small hearts before a large one; the Viana heart is a test of even fill more than size."
+   ],
+   "safety": [
+    "Powder solder floats in the air when you sprinkle it. Sprinkle low over the work, and never use solder that contains cadmium.",
+    "Borax and pickle splash when heated pieces go in. Let work stop glowing before you pickle it and wear eye protection."
+   ],
+   "eras": [
+    "byzantine",
+    "georgian",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "filigree-wire",
+    "filigree-frames",
+    "filigree-soldering",
+    "filigree-doming",
+    "filigree-heart-pendant",
+    "arrecada-earrings"
+   ],
+   "prereqs": [
+    "filigree-frames",
+    "filigree-soldering"
+   ],
+   "practice": [
+    "Make one metre of Portuguese fill wire: two strands twisted and flattened. Keep 50 mm from each stage on a card.",
+    "Fill a 20 mm square frame with small rosettes, solder it from the back and check nothing moves.",
+    "Make a 25 mm flat filigree heart with four linhas mestras, then dome it on a wooden block."
+   ],
+   "checks": [
+    "Holding the piece to the light, every cell is evenly filled with no bald spots or crushed coils.",
+    "The fill is flush with the frame on both faces.",
+    "No solder blobs or bridges are visible from the front.",
+    "The dome is even, and the border wire sits tight to the frame all round."
+   ],
+   "why": "Flattening twisted wire makes a ribbon that is stiff across its width but bends easily along its length. Wound into coils, it acts like a spring: pressed into a cell, each coil pushes outwards against the frame and its neighbours, so the whole panel locks together before any solder is used. The solder then only has to freeze a structure that already holds itself.",
+   "variations": [
+    "Coração côvado: domed, rounded filigree heart.",
+    "Coração opado: hollow heart made of two domed halves soldered together.",
+    "Coração flamejante: heart with a flame crown, the form people usually mean by 'Viana heart'.",
+    "Arrecadas: crescent hoop earrings with a movable half-moon; see the arrecada earrings project.",
+    "Contas de Viana: hollow gold beads decorated with granules, made almost only in Póvoa de Lanhoso workshops."
+   ],
+   "figs": [
+    {
+     "cap": "Portuguese fill wire: two fine strands twisted, then flattened into a ribbon with a beaded edge on each side.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,50 q6,-8 12,0 q6,8 12,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M42,50 q6,-8 12,0 q6,8 12,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M54,50 q6,-8 12,0 q6,8 12,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M66,50 q6,-8 12,0 q6,8 12,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M78,50 q6,-8 12,0 q6,8 12,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M90,50 q6,-8 12,0 q6,8 12,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M102,50 q6,-8 12,0 q6,8 12,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M114,50 q6,-8 12,0 q6,8 12,0",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "1 twist two strands",
+       "x": 30,
+       "y": 30,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        30,
+        100,
+        190,
+        14
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "c": [
+        36,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        48,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        60,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        72,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        84,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        96,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        108,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        120,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        132,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        144,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        156,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        168,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        180,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        192,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        204,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        216,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        36,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        48,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        60,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        72,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        84,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        96,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        108,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        120,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        132,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        144,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        156,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        168,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        180,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        192,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        204,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        216,
+        114,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "2 flatten: beaded ribbon",
+       "x": 30,
+       "y": 140,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        240,
+        95,
+        40,
+        24
+       ],
+       "s": "line"
+      },
+      {
+       "t": "≈ 0.25 × 0.9 mm",
+       "x": 260,
+       "y": 140,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Armação and enchimento: a heavier frame sets the shape and divides it with main lines; small rosettes of flat wire fill each cell.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,160 L70,80 A45,45 0 0 1 160,50 A45,45 0 0 1 250,80 Z",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        160,
+        50,
+        160,
+        160
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M95,85 Q160,110 225,85",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M111.5,70.0 A2.2,2.2 0 0 1 107.1,70.0 A3.6,3.6 0 0 1 114.3,70.0 A5.0,5.0 0 0 1 104.3,70.0 A6.4,6.4 0 0 1 117.1,70.0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M131.5,78.0 A2.2,2.2 0 0 1 127.1,78.0 A3.6,3.6 0 0 1 134.3,78.0 A5.0,5.0 0 0 1 124.3,78.0 A6.4,6.4 0 0 1 137.1,78.0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M191.5,78.0 A2.2,2.2 0 0 1 187.1,78.0 A3.6,3.6 0 0 1 194.3,78.0 A5.0,5.0 0 0 1 184.3,78.0 A6.4,6.4 0 0 1 197.1,78.0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M211.5,70.0 A2.2,2.2 0 0 1 207.1,70.0 A3.6,3.6 0 0 1 214.3,70.0 A5.0,5.0 0 0 1 204.3,70.0 A6.4,6.4 0 0 1 217.1,70.0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M131.5,120.0 A2.2,2.2 0 0 1 127.1,120.0 A3.6,3.6 0 0 1 134.3,120.0 A5.0,5.0 0 0 1 124.3,120.0 A6.4,6.4 0 0 1 137.1,120.0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M191.5,120.0 A2.2,2.2 0 0 1 187.1,120.0 A3.6,3.6 0 0 1 194.3,120.0 A5.0,5.0 0 0 1 184.3,120.0 A6.4,6.4 0 0 1 197.1,120.0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M146.5,140.0 A2.2,2.2 0 0 1 142.1,140.0 A3.6,3.6 0 0 1 149.3,140.0 A5.0,5.0 0 0 1 139.3,140.0 A6.4,6.4 0 0 1 152.1,140.0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M176.5,140.0 A2.2,2.2 0 0 1 172.1,140.0 A3.6,3.6 0 0 1 179.3,140.0 A5.0,5.0 0 0 1 169.3,140.0 A6.4,6.4 0 0 1 182.1,140.0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M101.5,95.0 A2.2,2.2 0 0 1 97.1,95.0 A3.6,3.6 0 0 1 104.3,95.0 A5.0,5.0 0 0 1 94.3,95.0 A6.4,6.4 0 0 1 107.1,95.0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "p": "M221.5,95.0 A2.2,2.2 0 0 1 217.1,95.0 A3.6,3.6 0 0 1 224.3,95.0 A5.0,5.0 0 0 1 214.3,95.0 A6.4,6.4 0 0 1 227.1,95.0",
+       "s": "gold",
+       "w": 1.2
+      },
+      {
+       "t": "armação",
+       "x": 250,
+       "y": 40,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "(frame)",
+       "x": 250,
+       "y": 54,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "enchimento",
+       "x": 236,
+       "y": 150,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "(fill)",
+       "x": 236,
+       "y": 164,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "filigrana portuguesa Gondomar como se faz"
+  },
+  {
+   "id": "indian-filigree",
+   "discipline": "filigree",
+   "title": "Indian filigree: Cuttack tarakasi and Karimnagar",
+   "level": 4,
+   "time": "2–5 days for a brooch or small figure",
+   "summary": "India has two great silver filigree centres. In Cuttack, Odisha, the craft called tarakasi (from tara, wire, and kasi, design) is more than 500 years old and makes everything from toe rings to temple-sized Durga Puja backdrops. In Karimnagar, Telangana, silver filigree came with goldsmith Kadarla Ramayya of Elgandal about two centuries ago and received a Geographical Indication tag in 2007. Both build three-dimensional forms from many small flat panels: frames of heavier wire, filled with fine twisted wire, joined with powdered solder.",
+   "tools": [
+    "Drawplate or wire-drawing bench",
+    "Small flame: blowpipe and lamp, or a fine torch",
+    "Tweezers and fine scissors",
+    "Simple wooden or steel formers for repeated shapes",
+    "Charcoal block",
+    "Soft brass brush"
+   ],
+   "materials": [
+    "Silver of 90% purity or better (fine silver for fill is easiest)",
+    "Frame wire about 0.8 mm, fill wire 0.25–0.35 mm",
+    "Borax, dissolved in water",
+    "Silver solder filings or powder",
+    "Pickle; soap-nut (reetha) or mild detergent for washing"
+   ],
+   "steps": [
+    {
+     "t": "Cast and draw the wire",
+     "d": "Traditionally silver is melted in a clay crucible over charcoal with hand bellows, cast into a rod in an open mould and drawn down to wire. Today you can start from ready-drawn wire. You need two sizes: a sturdier frame wire and a fine fill wire."
+    },
+    {
+     "t": "Twist and flatten the fill",
+     "d": "Twist two fine strands together and flatten them, as in most filigree. Tarakasi fill is often wound very tightly, so the finished panels look almost like woven cloth."
+    },
+    {
+     "t": "Design in panels",
+     "d": "Break the object into flat panels: a peacock might be a body panel, two wing panels, a tail fan of many feather panels and a crest. Draw each panel at full size."
+    },
+    {
+     "t": "Soften and bend the frames",
+     "d": "Anneal the frame wire in a small flame until soft, then bend each panel outline with tweezers on the drawing. Solder each frame closed.",
+     "f": 0
+    },
+    {
+     "t": "Fill each panel",
+     "d": "Cut and wind the fill into coils and teardrops and pack each frame tightly. Cuttack work favours dense, flowing floral and scroll fills; Karimnagar is known for very fine, almost lace-like geometric fills on trays and boxes."
+    },
+    {
+     "t": "Flux and solder",
+     "d": "Dip the filled panel in borax solution, sprinkle powder solder over it, and heat it with a small flame until the solder runs. Pickle."
+    },
+    {
+     "t": "Assemble in three dimensions",
+     "d": "Bend panels to shape and solder them together edge to edge, joining the biggest pieces first with the highest-melting solder and adding small parts last. Prop pieces with binding wire or clips.",
+     "f": 1
+    },
+    {
+     "t": "Clean and brighten",
+     "d": "Pickle, then boil or wash in a soap-nut solution or detergent and scrub with a soft brass brush. Burnish frame edges for sparkle."
+    }
+   ],
+   "specs": [
+    [
+     "Silver purity",
+     "≥ 90%"
+    ],
+    [
+     "Frame wire",
+     "≈ 0.8 mm"
+    ],
+    [
+     "Fill wire",
+     "≈ 0.25–0.35 mm, twisted and flattened"
+    ],
+    [
+     "Cuttack (Odisha)",
+     "Tarakasi, over 500 years old, GI-tagged"
+    ],
+    [
+     "Karimnagar (Telangana)",
+     "GI tag 2007"
+    ],
+    [
+     "Typical work",
+     "Jewellery, deity figures, trays, boxes, temple replicas"
+    ]
+   ],
+   "pitfalls": [
+    "Assembling panels before each one is fully soldered: they fall apart when bent.",
+    "Using the same solder for every stage, so earlier joints open as you add parts.",
+    "Panels designed without a stiff outer frame, which buckle when the piece is handled.",
+    "Heating a large assembled piece with a small flame, so one side overheats while the other never reaches solder heat."
+   ],
+   "tips": [
+    "Make a paper model of a 3-D piece first and unfold it: each face becomes a filigree panel.",
+    "For repeated shapes like petals or feathers, bend frame wire round pins in a block so every one matches.",
+    "Leave a little frame wire sticking out at each panel edge as a tab to hold during assembly; trim it at the end.",
+    "Study photographs of Odissi dance ornaments and Durga Puja chandi medha to see how dense fill is combined with open space."
+   ],
+   "safety": [
+    "Melting over open charcoal makes carbon monoxide. Only do it outdoors or under strong extraction.",
+    "Use cadmium-free solder; old filigree solders sometimes contained cadmium, whose fumes are dangerous."
+   ],
+   "eras": [
+    "mughal",
+    "modern"
+   ],
+   "related": [
+    "filigree-frames",
+    "filigree-soldering",
+    "filigree-doming",
+    "hollow-filigree-forms",
+    "portuguese-filigree"
+   ],
+   "prereqs": [
+    "filigree-frames",
+    "filigree-soldering"
+   ],
+   "practice": [
+    "Make five identical leaf panels using a pin jig, fill them and solder them.",
+    "Join three panels into a small open box or pyramid.",
+    "Make a filigree butterfly brooch from four wing panels, a body and a pin, assembled at an angle."
+   ],
+   "checks": [
+    "Panels of the same shape match when laid on top of each other.",
+    "Every assembly joint holds when the piece is gently squeezed.",
+    "Fill is evenly dense across all panels.",
+    "Earlier joints show no signs of having reflowed when later parts were added."
+   ],
+   "why": "A flat filigree panel is weak when bent but surprisingly strong along its plane. Joining panels edge to edge at angles turns them into a box-like shell, like folded card, so even large figures stand up although they are mostly air.",
+   "variations": [
+    "Cuttack tarakasi: flowing floral fill, figures of animals, deities and temples, Odissi dance ornaments.",
+    "Karimnagar filigree: very fine fill on trays, boxes, spoons and jewellery.",
+    "Filigree with granulation: granules set in the eyes of scrolls.",
+    "Chandi medha: very large silver filigree backdrops for Durga Puja in Cuttack, the biggest filigree made anywhere."
+   ],
+   "figs": [
+    {
+     "cap": "Indian filigree is built from flat panels: anneal the frame wire, bend it on a full-size drawing and solder it closed before filling.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,140 Q60,40 120,40 Q160,40 150,90 Q140,140 40,140 Z",
+       "s": "muted",
+       "w": 1,
+       "d": true
+      },
+      {
+       "p": "M44,138 Q62,44 120,44 Q156,44 146,90 Q136,136 44,138 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M81.5,90.0 A2.1,2.1 0 0 1 77.2,90.0 A3.4,3.4 0 0 1 84.1,90.0 A4.8,4.8 0 0 1 74.6,90.0 A6.0,6.0 0 0 1 86.7,90.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M101.5,70.0 A2.1,2.1 0 0 1 97.2,70.0 A3.4,3.4 0 0 1 104.1,70.0 A4.8,4.8 0 0 1 94.6,70.0 A6.0,6.0 0 0 1 106.7,70.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M121.5,100.0 A2.1,2.1 0 0 1 117.2,100.0 A3.4,3.4 0 0 1 124.1,100.0 A4.8,4.8 0 0 1 114.6,100.0 A6.0,6.0 0 0 1 126.7,100.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M91.5,115.0 A2.1,2.1 0 0 1 87.2,115.0 A3.4,3.4 0 0 1 94.1,115.0 A4.8,4.8 0 0 1 84.6,115.0 A6.0,6.0 0 0 1 96.7,115.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "panel on its drawing",
+       "x": 95,
+       "y": 165,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M220,140 l20,-90 l20,90 z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M240,50 l40,90 l-40,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "panels joined",
+       "x": 250,
+       "y": 165,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Assemble a 3-D form from panels: the biggest joints first with hard solder, the smallest parts last with easier solders.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,140 L160,140 L200,100 L100,100 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M60,140 L60,70 L100,30 L100,100",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M160,140 L160,70 L200,30 L200,100",
+       "s": "silver",
+       "w": 2,
+       "d": true
+      },
+      {
+       "t": "hard",
+       "x": 120,
+       "y": 160,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "medium",
+       "x": 40,
+       "y": 100,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "easy",
+       "x": 240,
+       "y": 60,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "Cuttack tarakasi silver filigree making"
+  },
+  {
+   "id": "maltese-filigree",
+   "discipline": "filigree",
+   "title": "Maltese filigree",
+   "level": 4,
+   "time": "1–3 days for a cross or brooch",
+   "summary": "Silver filigree has been made in Malta since the time of the Knights of St John, who ruled the islands from 1530 to 1798 and used it in church silver: candleholders, frames and religious objects. Workshops still make it today, from Valletta to Marsaskala. Its signature pieces are the eight-pointed Maltese cross, hearts, butterflies, leaves and boats, built from fine, densely packed silver scrollwork with bright, crisp frames. This guide shows how to build a filigree Maltese cross the way it's still made.",
+   "tools": [
+    "Tweezers and flat-nose pliers",
+    "A jig board with pins for the cross arms",
+    "Hand drill for twisting",
+    "Rolling mill or flat hammer",
+    "Charcoal block",
+    "Torch with a soft flame",
+    "Burnisher"
+   ],
+   "materials": [
+    "925 or fine silver frame wire, about 0.8–1.0 mm square",
+    "Fine silver fill wire, twisted and flattened",
+    "Powder solder and flux, or paillons of easy solder",
+    "Jump ring and bail wire"
+   ],
+   "steps": [
+    {
+     "t": "Understand the cross",
+     "d": "The Maltese cross has four arms that widen outwards and end in a V notch, giving eight points, said to stand for the eight obligations of the Knights. The four arms must match exactly, or the cross looks crooked at once."
+    },
+    {
+     "t": "Make one arm frame on a jig",
+     "d": "Draw one arm at full size and drive pins at each corner. Bend the frame wire round the pins and solder it closed. Make four from the same jig so they're identical.",
+     "f": 0
+    },
+    {
+     "t": "Fill each arm",
+     "d": "Fill each arm with tight scrolls of flat fill wire, mirroring the layout so opposite arms match. Maltese work packs the fill densely; aim for no gaps wider than the fill wire itself."
+    },
+    {
+     "t": "Solder each arm",
+     "d": "Powder-solder each arm from the back and pickle. Check all four against each other on the drawing."
+    },
+    {
+     "t": "Make the centre",
+     "d": "Make a small round or square centre frame and fill it, or add a cluster of granules or a small domed boss."
+    },
+    {
+     "t": "Join the arms",
+     "d": "Lay the arms and centre on the drawing on a charcoal block, pinned in place, and solder the four arms to the centre with medium solder. Check the cross is square with a set square before it cools.",
+     "f": 1
+    },
+    {
+     "t": "Add the edge and bail",
+     "d": "Run a fine twisted wire round the outline if you like, and solder a bail or jump ring to the top arm with easy solder."
+    },
+    {
+     "t": "Finish",
+     "d": "Pickle, brass-brush with soapy water and burnish the frame edges bright. Maltese pieces are usually left bright silver; a light oxidation (liver of sulphur) brushed back makes the fill stand out."
+    }
+   ],
+   "specs": [
+    [
+     "Cross",
+     "Four arms, eight points"
+    ],
+    [
+     "Typical size",
+     "20–40 mm across for a pendant"
+    ],
+    [
+     "Metal",
+     "Silver, today usually 925"
+    ],
+    [
+     "Frame",
+     "≈ 0.8–1.0 mm"
+    ],
+    [
+     "Joins",
+     "Arms with medium solder, bail with easy"
+    ],
+    [
+     "History",
+     "Knights of St John in Malta, 1530–1798"
+    ]
+   ],
+   "pitfalls": [
+    "Arms bent by eye that don't match.",
+    "Joining the arms off the drawing, so the cross ends up skewed.",
+    "Sparse, loose fill that rattles: Maltese work is dense.",
+    "A bail soldered with hard solder after the arms, reflowing the arm joints."
+   ],
+   "tips": [
+    "Make five arm frames and keep the best four.",
+    "Mirror the fill pattern of the left arm on the right, and the top on the bottom; the eye reads symmetry first.",
+    "Small Maltese crosses make excellent earrings; make a pair from one set of eight arms.",
+    "Look at Maltese church silver and 19th-century cannetille Maltese-cross brooches for layout ideas, but keep your fill flat and crisp."
+   ],
+   "safety": [
+    "Steel pins in the jig board get hot: use tweezers when moving work off the board.",
+    "Liver of sulphur smells of rotten eggs and the gas is toxic in quantity; use it in a ventilated place and don't mix it with acid."
+   ],
+   "eras": [
+    "renaissance",
+    "georgian",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "filigree-frames",
+    "filigree-soldering",
+    "portuguese-filigree",
+    "filigree-heart-pendant",
+    "pendant-bails"
+   ],
+   "prereqs": [
+    "filigree-frames",
+    "filigree-soldering"
+   ],
+   "practice": [
+    "Make four identical cross arms on a jig and check them by stacking.",
+    "Assemble a 25 mm filigree Maltese cross pendant.",
+    "Make a filigree butterfly brooch in the Maltese manner, wings mirrored left to right."
+   ],
+   "checks": [
+    "The four arms are the same size and shape within half a millimetre.",
+    "The cross is square: opposite arms line up through the centre.",
+    "The fill is dense and even, with no rattle when shaken.",
+    "The bail is centred on the top arm and the cross hangs straight."
+   ],
+   "why": "Building the cross from identical parts on one jig means symmetry comes from the tool, not from the eye. Joining the parts on the drawing then holds the geometry while the solder freezes it, which is how workshops make crosses that look machine-true by hand.",
+   "variations": [
+    "Maltese cross pendants and earrings.",
+    "Filigree hearts and leaf brooches.",
+    "Boats and butterflies, popular modern Maltese subjects.",
+    "Cannetille Maltese crosses: the 1820s–1840s European fashion for gold crosses in coiled wire and granules (see cannetille)."
+   ],
+   "figs": [
+    {
+     "cap": "Make every arm on one pin jig so the four arms of the Maltese cross are identical.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M140,150 L120,50 L140,70 L160,50 L180,70 L200,50 L180,150 Z",
+       "s": "muted",
+       "w": 1,
+       "d": true
+      },
+      {
+       "p": "M160,150 L130,60 L160,80 L190,60 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        160,
+        150,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        130,
+        60,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        160,
+        80,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "c": [
+        190,
+        60,
+        3
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "pins at the corners",
+       "x": 316,
+       "y": 60,
+       "c": "steel",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "one jig, four arms",
+       "x": 160,
+       "y": 172,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Join four arms and a centre on the drawing. Opposite arms must line up through the centre.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,85 L140,30 L160,42 L180,30 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M160,115 L140,170 L160,158 L180,170 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M145,100 L90,80 L102,100 L90,120 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M175,100 L230,80 L218,100 L230,120 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        160,
+        100,
+        14
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        160,
+        20,
+        160,
+        178
+       ],
+       "s": "mith",
+       "w": 1,
+       "d": true
+      },
+      {
+       "l": [
+        80,
+        100,
+        240,
+        100
+       ],
+       "s": "mith",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "check square",
+       "x": 244,
+       "y": 50,
+       "c": "mith",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "Maltese silver filigree making"
+  },
+  {
+   "id": "filigree-traditions",
+   "discipline": "filigree",
+   "title": "Filigree traditions of the world",
+   "level": 3,
+   "time": "A study session per tradition",
+   "summary": "Filigree has taken root all over the world, and each centre has a 'handwriting' you can learn to read and copy. This guide is a field guide to the main living traditions beyond Portugal, India and Malta: Genoa and Campo Ligure in Italy, Midyat telkari in Turkey, Zanjan in Iran, Kotagede in Java, Mompox in Colombia and the sølje brooches of Norway, with the bench habits each one teaches.",
+   "tools": [
+    "Your usual filigree kit",
+    "Loupe and a sketchbook",
+    "Museum and maker photographs"
+   ],
+   "materials": [
+    "Silver frame and fill wire",
+    "Powder solder and flux"
+   ],
+   "steps": [
+    {
+     "t": "Read a piece like a maker",
+     "d": "For any filigree piece, ask four questions: how thick is the frame compared with the fill? Is the fill flat ribbon, round twisted wire or plain wire? Is it open (à jour) or soldered onto a backing sheet? Is it flat, domed, or built up in panels? The answers place most pieces in a tradition.",
+     "f": 0
+    },
+    {
+     "t": "Genoa and Campo Ligure, Italy",
+     "d": "Filigree reached Genoa by the 13th century, and the mountain town of Campo Ligure became its modern capital after Antonio Oliveri opened a workshop in 1884; at its height there were 33 workshops, and a civic filigree museum holds about 200 pieces. Ligurian work is light and airy, with very fine fill and lots of open space. Lesson: restraint. Leave cells half-empty and let the frame draw the shape."
+    },
+    {
+     "t": "Midyat telkari, Turkey",
+     "d": "In Midyat and Mardin, silversmiths have made telkari (from tel, wire) for centuries, passed from master to apprentice. It gained Geographical Indication status as 'Midyat Telkarisi' in 2021. Rings, necklaces, earrings, bracelets and brooches are the main work, often with dense fill and bold frames. Lesson: build big pieces from many small, identical units."
+    },
+    {
+     "t": "Zanjan malileh, Iran",
+     "d": "Zanjan in north-west Iran is the country's best-known filigree centre, where the craft is called malileh. Filigree has been worked across Iran and Central Asia for a very long time, and the region is close to where the oldest filigree of all was found, in Mesopotamia. Lesson: study the long Near Eastern line that Iberian, Indian and Anatolian work all descend from in part."
+    },
+    {
+     "t": "Kotagede, Java",
+     "d": "In Kotagede, Yogyakarta, workshops draw sterling wire, flatten or twist it, and bend frames round metal patterns for repeated shapes. Fill is held on paper backing for soldering: flux, a sprinkle of solder, and the torch burns the paper away. Pieces are cleaned with lerak (soapberry) juice and a toothbrush, and edges are burnished with a graver. Lesson: the paper-backing trick and the burnished edge.",
+     "f": 1
+    },
+    {
+     "t": "Mompox, Colombia",
+     "d": "Mompox, once a colonial gold-storage town on the Magdalena river, learned filigree from Iberian smiths whose craft carried Arab roots. Today it is mostly silver, with gold to order. Motifs are leaves, flowers, birds such as macaws, butterflies, fish, frogs and tears, and each workshop has its own style. Lesson: nature motifs and recognisable personal style."
+    },
+    {
+     "t": "Norway: the sølje",
+     "d": "The sølje is the filigree brooch worn with the bunad, Norway's regional folk costume. It has a filigree base hung with small dished pendants that move and catch the light, and regional types such as Telemark, Hardanger and Voss. Historic pieces are often 830 silver; makers such as J. Tostrup (from 1832) and David-Andersen (1876–2012) industrialised it. Lesson: movement, with dangles hung on small rings."
+    },
+    {
+     "t": "Make a sampler",
+     "d": "Pick three traditions and make a 25 mm sample tile in each style using the same wire, so you can see how style comes from proportion and layout, not materials."
+    }
+   ],
+   "specs": [
+    [
+     "Genoa / Campo Ligure",
+     "Airy, very fine fill; Campo Ligure from 1884"
+    ],
+    [
+     "Midyat telkari",
+     "Dense fill, large forms; GI 2021"
+    ],
+    [
+     "Zanjan malileh",
+     "Iran's main filigree centre"
+    ],
+    [
+     "Kotagede",
+     "Sterling; paper backing; burnished edges"
+    ],
+    [
+     "Mompox",
+     "Silver, nature motifs, Iberian–Arab roots"
+    ],
+    [
+     "Norwegian sølje",
+     "Filigree base with moving dished dangles; often 830 silver"
+    ]
+   ],
+   "pitfalls": [
+    "Copying a style's motifs without its proportions; the frame-to-fill ratio is what makes it look right.",
+    "Calling a piece by a region's name when you can't trace it; many 'Maltese' crosses were made elsewhere.",
+    "Forgetting that dangles need room to swing; sølje pendants that touch each other clatter and wear."
+   ],
+   "tips": [
+    "Photograph museum pieces with a ruler or coin in shot when allowed, so you can measure wire sizes later.",
+    "Keep a 'handwriting' page per tradition in your sketchbook: frame size, fill type, typical motifs.",
+    "Living makers often run short workshops; a day at a bench in Malta, Gondomar or Campo Ligure teaches more than a month of photos."
+   ],
+   "safety": [
+    "Burning paper backing smokes and can flare. Solder under extraction and keep the block clear of loose paper."
+   ],
+   "eras": [
+    "byzantine",
+    "medieval",
+    "mughal",
+    "viking",
+    "georgian",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "portuguese-filigree",
+    "indian-filigree",
+    "maltese-filigree",
+    "applied-filigree",
+    "filigree-basics"
+   ],
+   "prereqs": [
+    "filigree-basics"
+   ],
+   "practice": [
+    "Make three 25 mm sample tiles: Ligurian (airy), telkari (dense) and Kotagede (paper-backed).",
+    "Design a Mompox-style bird or leaf pendant at full size.",
+    "Make a small sølje-style brooch with three dished dangles on jump rings."
+   ],
+   "checks": [
+    "Someone else can match each of your sample tiles to its tradition.",
+    "The frame-to-fill proportion of each tile matches your reference photo.",
+    "Dangles swing freely without touching each other."
+   ],
+   "why": "All filigree uses the same physics: stiff frames, springy flat fill, and solder to freeze it. What changes between traditions is proportion, density and layout, so you can learn any tradition with the same kit once you can measure and reproduce those three things.",
+   "variations": [
+    "Open (à jour) filigree: no backing, light passes through.",
+    "Applied filigree: wires soldered onto a sheet, common in Byzantine and medieval church work.",
+    "Filigree with enamel: plique-à-jour fills the cells with transparent enamel, as in Russian and Norwegian work.",
+    "Filigree with granules: granules set where scrolls meet."
+   ],
+   "figs": [
+    {
+     "cap": "Reading a piece: frame weight against fill, fill type, open or backed, flat or built up.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        40,
+        80,
+        80
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M46.5,65.0 A2.3,2.3 0 0 1 41.9,65.0 A3.9,3.9 0 0 1 49.7,65.0 A5.5,5.5 0 0 1 38.7,65.0 A7.1,7.1 0 0 1 52.9,65.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M76.5,95.0 A2.3,2.3 0 0 1 71.9,95.0 A3.9,3.9 0 0 1 79.7,95.0 A5.5,5.5 0 0 1 68.7,95.0 A7.1,7.1 0 0 1 82.9,95.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "airy (Liguria)",
+       "x": 60,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        40,
+        80,
+        80
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M136.0,55.0 A1.6,1.6 0 0 1 132.8,55.0 A2.8,2.8 0 0 1 138.4,55.0 A4.0,4.0 0 0 1 130.4,55.0 A5.2,5.2 0 0 1 140.8,55.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M136.0,70.0 A1.6,1.6 0 0 1 132.8,70.0 A2.8,2.8 0 0 1 138.4,70.0 A4.0,4.0 0 0 1 130.4,70.0 A5.2,5.2 0 0 1 140.8,70.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M136.0,85.0 A1.6,1.6 0 0 1 132.8,85.0 A2.8,2.8 0 0 1 138.4,85.0 A4.0,4.0 0 0 1 130.4,85.0 A5.2,5.2 0 0 1 140.8,85.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M136.0,100.0 A1.6,1.6 0 0 1 132.8,100.0 A2.8,2.8 0 0 1 138.4,100.0 A4.0,4.0 0 0 1 130.4,100.0 A5.2,5.2 0 0 1 140.8,100.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M151.0,55.0 A1.6,1.6 0 0 1 147.8,55.0 A2.8,2.8 0 0 1 153.4,55.0 A4.0,4.0 0 0 1 145.4,55.0 A5.2,5.2 0 0 1 155.8,55.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M151.0,70.0 A1.6,1.6 0 0 1 147.8,70.0 A2.8,2.8 0 0 1 153.4,70.0 A4.0,4.0 0 0 1 145.4,70.0 A5.2,5.2 0 0 1 155.8,70.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M151.0,85.0 A1.6,1.6 0 0 1 147.8,85.0 A2.8,2.8 0 0 1 153.4,85.0 A4.0,4.0 0 0 1 145.4,85.0 A5.2,5.2 0 0 1 155.8,85.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M151.0,100.0 A1.6,1.6 0 0 1 147.8,100.0 A2.8,2.8 0 0 1 153.4,100.0 A4.0,4.0 0 0 1 145.4,100.0 A5.2,5.2 0 0 1 155.8,100.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M166.0,55.0 A1.6,1.6 0 0 1 162.8,55.0 A2.8,2.8 0 0 1 168.4,55.0 A4.0,4.0 0 0 1 160.4,55.0 A5.2,5.2 0 0 1 170.8,55.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M166.0,70.0 A1.6,1.6 0 0 1 162.8,70.0 A2.8,2.8 0 0 1 168.4,70.0 A4.0,4.0 0 0 1 160.4,70.0 A5.2,5.2 0 0 1 170.8,70.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M166.0,85.0 A1.6,1.6 0 0 1 162.8,85.0 A2.8,2.8 0 0 1 168.4,85.0 A4.0,4.0 0 0 1 160.4,85.0 A5.2,5.2 0 0 1 170.8,85.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M166.0,100.0 A1.6,1.6 0 0 1 162.8,100.0 A2.8,2.8 0 0 1 168.4,100.0 A4.0,4.0 0 0 1 160.4,100.0 A5.2,5.2 0 0 1 170.8,100.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M181.0,55.0 A1.6,1.6 0 0 1 177.8,55.0 A2.8,2.8 0 0 1 183.4,55.0 A4.0,4.0 0 0 1 175.4,55.0 A5.2,5.2 0 0 1 185.8,55.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M181.0,70.0 A1.6,1.6 0 0 1 177.8,70.0 A2.8,2.8 0 0 1 183.4,70.0 A4.0,4.0 0 0 1 175.4,70.0 A5.2,5.2 0 0 1 185.8,70.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M181.0,85.0 A1.6,1.6 0 0 1 177.8,85.0 A2.8,2.8 0 0 1 183.4,85.0 A4.0,4.0 0 0 1 175.4,85.0 A5.2,5.2 0 0 1 185.8,85.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M181.0,100.0 A1.6,1.6 0 0 1 177.8,100.0 A2.8,2.8 0 0 1 183.4,100.0 A4.0,4.0 0 0 1 175.4,100.0 A5.2,5.2 0 0 1 185.8,100.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "dense (telkari)",
+       "x": 160,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        220,
+        40,
+        80,
+        80
+       ],
+       "f": "silver",
+       "o": 0.25,
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M246.5,65.0 A2.2,2.2 0 0 1 242.1,65.0 A3.6,3.6 0 0 1 249.3,65.0 A5.0,5.0 0 0 1 239.3,65.0 A6.4,6.4 0 0 1 252.1,65.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M276.5,65.0 A2.2,2.2 0 0 1 272.1,65.0 A3.6,3.6 0 0 1 279.3,65.0 A5.0,5.0 0 0 1 269.3,65.0 A6.4,6.4 0 0 1 282.1,65.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M261.5,95.0 A2.2,2.2 0 0 1 257.1,95.0 A3.6,3.6 0 0 1 264.3,95.0 A5.0,5.0 0 0 1 254.3,95.0 A6.4,6.4 0 0 1 267.1,95.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "backed (applied)",
+       "x": 260,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Kotagede trick: hold fill units on paper, flux, sprinkle solder and fire; the paper burns away as the solder flows.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        60,
+        200,
+        80
+       ],
+       "f": "faint",
+       "o": 0.5
+      },
+      {
+       "t": "paper",
+       "x": 70,
+       "y": 56,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        90,
+        70,
+        140,
+        60
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M116.5,90.0 A2.2,2.2 0 0 1 112.0,90.0 A3.8,3.8 0 0 1 119.5,90.0 A5.2,5.2 0 0 1 109.0,90.0 A6.8,6.8 0 0 1 122.5,90.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M146.5,110.0 A2.2,2.2 0 0 1 142.0,110.0 A3.8,3.8 0 0 1 149.5,110.0 A5.2,5.2 0 0 1 139.0,110.0 A6.8,6.8 0 0 1 152.5,110.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M176.5,90.0 A2.2,2.2 0 0 1 172.0,90.0 A3.8,3.8 0 0 1 179.5,90.0 A5.2,5.2 0 0 1 169.0,90.0 A6.8,6.8 0 0 1 182.5,90.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M206.5,110.0 A2.2,2.2 0 0 1 202.0,110.0 A3.8,3.8 0 0 1 209.5,110.0 A5.2,5.2 0 0 1 199.0,110.0 A6.8,6.8 0 0 1 212.5,110.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        110,
+        150,
+        1.5
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        122,
+        154,
+        1.5
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        134,
+        150,
+        1.5
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        146,
+        154,
+        1.5
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        158,
+        150,
+        1.5
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        170,
+        154,
+        1.5
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        182,
+        150,
+        1.5
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        194,
+        154,
+        1.5
+       ],
+       "f": "ember"
+      },
+      {
+       "c": [
+        206,
+        150,
+        1.5
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "solder sprinkled",
+       "x": 160,
+       "y": 172,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "filigree traditions telkari Mompox Campo Ligure"
+  },
+  {
+   "id": "hollow-filigree-forms",
+   "discipline": "filigree",
+   "title": "Hollow filigree forms",
+   "level": 5,
+   "time": "2–4 days",
+   "summary": "Hollow filigree turns flat lace into volume: beads, eggs, hearts, cones, boxes and the bodies of animals and boats. This guide covers the four ways goldsmiths build hollow filigree (two domed halves, segments like an orange, panels assembled like a box, and coiling round a former) and how to join, vent and finish them so they stay light but don't collapse.",
+   "tools": [
+    "Wooden dapping block and wooden or horn punches",
+    "Formers: dowels, steel or wooden eggs, cones",
+    "Binding wire (iron, annealed)",
+    "Third hand and fine tweezers",
+    "Torch with a soft bushy flame",
+    "Charcoal block with a hollow carved in it",
+    "Dividers and a ring of card for marking seams"
+   ],
+   "materials": [
+    "Frame wire about 0.8–1.0 mm (heavier for rims and seams: 1.0–1.2 mm)",
+    "Flat twisted fill wire",
+    "Hard, medium and easy solder (powder and paillons)",
+    "Flux",
+    "Sheet for bands, bezels or caps (0.4–0.5 mm)"
+   ],
+   "steps": [
+    {
+     "t": "Pick a construction",
+     "d": "Two halves: for beads, eggs, rounded hearts. Segments: for long ovoids and melon shapes. Panels: for boxes, cones, animals. Former-built: for tubes and cones, coiled or bent round a shaped core. Choose by how much the shape curves: the more it curves in two directions, the smaller each part must be.",
+     "f": 0
+    },
+    {
+     "t": "Make a stiff rim",
+     "d": "Every opening and every seam needs a rim of frame wire heavier than the rest. For two halves, make two identical rings of 1.0–1.2 mm wire, soldered with hard solder, and check they match by stacking them."
+    },
+    {
+     "t": "Fill and solder flat",
+     "d": "Fill each half or segment flat, inside its frame, and solder every contact. A hollow form is only as strong as its weakest flat joint."
+    },
+    {
+     "t": "Shape gently",
+     "d": "Anneal and dome each half in a wooden block with a wooden punch, from a large shallow cup to a smaller deeper one, annealing between stages. For segments, curve each one over a wooden former of the finished shape."
+    },
+    {
+     "t": "True the seams",
+     "d": "Rub the rims of both halves on a flat file or sandpaper on glass until they meet all round with no light showing through. A good seam makes the final solder joint almost automatic.",
+     "f": 1
+    },
+    {
+     "t": "Join with a band or straight",
+     "d": "Either solder the halves straight rim to rim, or set a thin sheet band (a 'belt') between them, which is stronger and gives a place for a twisted-wire border. Bind the halves together with iron binding wire looped so it can't slip."
+    },
+    {
+     "t": "Vent and solder",
+     "d": "Any closed form with a sheet part must have a vent hole, or trapped air and steam blow the seam apart and pickle gets trapped inside. Open filigree vents itself. Solder the seam with medium solder, heating the whole form evenly in a hollow in the charcoal block."
+    },
+    {
+     "t": "Add caps, bails and decoration",
+     "d": "Solder end caps, bead holes, bails, rosettes or granules last, with easy solder, working from the heaviest part to the lightest."
+    },
+    {
+     "t": "Clean inside and out",
+     "d": "Pickle, then rinse thoroughly by moving the piece in clean water and blowing water out of it. Neutralise in a baking soda solution, rinse again and dry in warm air. Brush the outside with a soft brass brush and soapy water."
+    }
+   ],
+   "specs": [
+    [
+     "Rims and seams",
+     "1.0–1.2 mm, heavier than the frame"
+    ],
+    [
+     "Cells",
+     "≈ 0.8–1.0 mm frame"
+    ],
+    [
+     "Bands",
+     "0.4–0.5 mm sheet, 1.5–3 mm wide"
+    ],
+    [
+     "Solder order",
+     "Halves hard → seam medium → fittings easy"
+    ],
+    [
+     "Bead sizes",
+     "8–20 mm is a good range to learn"
+    ],
+    [
+     "Vent",
+     "Required for any closed sheet part"
+    ]
+   ],
+   "pitfalls": [
+    "Rims that don't match, so the seam gaps and won't solder.",
+    "Doming in one go, so joints burst or the fill flattens.",
+    "No vent on a sheet-backed form: it splits on heating or weeps pickle for weeks.",
+    "Iron binding wire left on in the pickle, which copper-plates the silver.",
+    "Heating only the seam: the thin filigree beside it reaches melting point before the heavy rim reaches solder heat."
+   ],
+   "tips": [
+    "Make your first hollow forms in copper or brass wire to learn the shapes cheaply.",
+    "For eggs and long beads, a wooden egg turned on a lathe makes a perfect former for every segment.",
+    "Portuguese filigree beads were made from two filigree flowers soldered face to face; it's a forgiving first hollow form.",
+    "Weigh your parts as you go: hollow filigree should feel almost weightless; if it's heavy, the fill is too dense or the solder is flooding."
+   ],
+   "safety": [
+    "Never heat a sealed hollow form: trapped air expands violently. Always vent.",
+    "Remove binding wire before pickling, and use plastic or copper tongs in the pickle."
+   ],
+   "eras": [
+    "byzantine",
+    "mughal",
+    "georgian",
+    "modern"
+   ],
+   "related": [
+    "filigree-beads",
+    "filigree-doming",
+    "hollow-gold-beads",
+    "seamed-forms",
+    "portuguese-filigree",
+    "indian-filigree"
+   ],
+   "prereqs": [
+    "filigree-doming",
+    "filigree-beads"
+   ],
+   "practice": [
+    "Make a 12 mm round filigree bead from two domed halves joined straight, rim to rim.",
+    "Make a 15 mm bead with a sheet band between the halves and a twisted-wire border over the band.",
+    "Make an egg from four segments curved over a wooden former.",
+    "Make an open cone 25 mm long from one filigree panel rolled round a cone former and seamed."
+   ],
+   "checks": [
+    "Seen from every angle the form is round or true, with no flat spots or dents.",
+    "Seams are continuous and even all round.",
+    "Gently squeezing between finger and thumb produces no movement or creaking.",
+    "No pickle runs out after the piece has dried.",
+    "The piece is light for its size."
+   ],
+   "why": "A curved shell is many times stiffer than the same metal laid flat, because any force pressing on it has to stretch the surface rather than just bend it. That's why a hollow filigree bead, almost all air, can survive being worn, as long as its rims and seams are strong enough to keep the curve from opening.",
+   "variations": [
+    "Two-half beads (Portuguese and Indian beads).",
+    "Coração opado: the Portuguese hollow heart made from two domed halves.",
+    "Segmented ovoids and melon beads.",
+    "Boxes, vinaigrettes and figurines built from panels (Cuttack and Karimnagar).",
+    "Hollow cones for earring drops and tassel caps."
+   ],
+   "figs": [
+    {
+     "cap": "Four ways to build hollow filigree: two halves, segments, panels, or round a former.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,90 A30,30 0 0 1 80,90 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M20,96 A30,30 0 0 0 80,96 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "two halves",
+       "x": 50,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M130,50 Q100,95 130,140 Q160,95 130,50 Z",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M130,50 Q120,95 130,140",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M130,50 Q140,95 130,140",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "segments",
+       "x": 130,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M180,130 L220,130 L240,110 L200,110 Z M180,130 L180,80 L200,60 L200,110 M220,130 L220,80 L240,60 L240,110 M180,80 L220,80 L240,60 L200,60",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "panels",
+       "x": 210,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M270,60 L300,60 L285,140 Z",
+       "f": "wood",
+       "o": 0.6
+      },
+      {
+       "p": "M268,70 L302,70 M272,90 L298,90 M276,110 L294,110",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "former",
+       "x": 285,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "True the rims on a flat abrasive until no light shows through the seam, then bind and solder.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        120,
+        240,
+        10
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M80,120 A50,50 0 0 1 180,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "rub flat on abrasive",
+       "x": 220,
+       "y": 150,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M210,60 A30,30 0 0 1 270,60 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M210,64 A30,30 0 0 0 270,64 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        206,
+        62,
+        274,
+        62
+       ],
+       "s": "green",
+       "w": 1
+      },
+      {
+       "t": "no gap",
+       "x": 240,
+       "y": 22,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "hollow filigree bead two halves soldering"
+  },
+  {
+   "id": "arrecada-earrings",
+   "discipline": "filigree",
+   "title": "Project: filigree crescent earrings",
+   "level": 4,
+   "time": "3–4 days",
+   "summary": "A complete earring project inspired by the Portuguese arrecadas of the Minho: a crescent of filigree with a movable half-moon at its centre, hung from a hoop. You'll make a matching pair, which is the real skill: two pieces of handmade lace that look identical, balance on the ear and weigh no more than a few grams.",
+   "tools": [
+    "Pin jig board",
+    "Tweezers, round- and flat-nose pliers",
+    "Hand drill for twisting",
+    "Rolling mill",
+    "Charcoal block and torch",
+    "Wooden dapping block and punches",
+    "Ring mandrel or dowel for the hoops",
+    "Scale reading to 0.01 g",
+    "Cup bur and file for ear wire ends"
+   ],
+   "materials": [
+    "925 silver frame wire, 0.9–1.0 mm square (about 40 cm)",
+    "Fine silver fill wire, 0.35 mm, twisted and flattened (about 2 m)",
+    "925 silver wire 0.8–0.9 mm for ear hooks",
+    "0.5 mm sheet for the half-moon, or fill it in filigree",
+    "Hard, medium and easy solder; powder solder",
+    "Flux, pickle"
+   ],
+   "steps": [
+    {
+     "t": "Design the pair",
+     "d": "Draw the crescent at full size, 25–35 mm wide, with a hanging loop at each horn and an opening in the middle for the half-moon. Draw the half-moon separately. Mark the cells inside the crescent, mirrored left to right. Trace the drawing twice: one for each earring.",
+     "f": 0
+    },
+    {
+     "t": "Make a jig",
+     "d": "Drive pins into a board at every corner and tight curve of the crescent outline. Both crescent frames are bent round the same pins, so they're the same."
+    },
+    {
+     "t": "Bend and solder the frames",
+     "d": "Bend the outer and inner outline of each crescent and the cell dividers, and solder each frame with hard solder. Stack the two finished frames to check they match; adjust now, not later."
+    },
+    {
+     "t": "Fill the cells",
+     "d": "Wind flat fill into small coils and S-scrolls and press them into the cells, mirroring the layout between the two earrings so they form a true pair rather than two copies."
+    },
+    {
+     "t": "Solder the fill",
+     "d": "Flux and powder-solder each crescent from the back, heat evenly and pickle. Check against the light for loose units, and re-solder."
+    },
+    {
+     "t": "Make the half-moons",
+     "d": "Pierce two small crescents from 0.5 mm sheet, or make them in filigree. Dome them slightly in the wooden block. Solder a small ring to the top of each so it can swing.",
+     "f": 1
+    },
+    {
+     "t": "Hang the half-moon",
+     "d": "Solder a short bar or loop of wire across the centre opening of each crescent, with medium solder, and hang the half-moon on it so it moves freely when the earring is worn."
+    },
+    {
+     "t": "Curve the crescents",
+     "d": "Anneal and dome each crescent very slightly in the wooden block so it has a gentle belly; it catches the light and makes it stiffer."
+    },
+    {
+     "t": "Border and drops",
+     "d": "Solder a twisted-wire border round each outline with medium solder. Add small balls or granules along the bottom edge (the 'bells' of traditional arrecadas) with easy solder if you like."
+    },
+    {
+     "t": "Make the hoops",
+     "d": "Form the hook or hoop from 0.8–0.9 mm silver wire round a dowel, file and cup-bur the end smooth, and work-harden it by tumbling or a few light taps. Attach it through the loops at the horns."
+    },
+    {
+     "t": "Balance and weigh",
+     "d": "Hang both earrings side by side. They should hang straight, at the same angle, and weigh within a tenth of a gram of each other. Remove or add a drop to balance if needed."
+    },
+    {
+     "t": "Finish",
+     "d": "Pickle, brass-brush with soapy water, burnish the borders and tumble briefly in steel shot with burnishing compound to harden and brighten the hoops."
+    }
+   ],
+   "specs": [
+    [
+     "Crescent width",
+     "25–35 mm"
+    ],
+    [
+     "Frame",
+     "0.9–1.0 mm square, 925"
+    ],
+    [
+     "Fill",
+     "0.35 mm fine silver, twisted and flattened"
+    ],
+    [
+     "Ear wire",
+     "0.8–0.9 mm (20–21 gauge), hardened"
+    ],
+    [
+     "Weight per earring",
+     "Aim for 2–4 g"
+    ],
+    [
+     "Pair tolerance",
+     "Within 0.1 g and 0.5 mm"
+    ],
+    [
+     "Solder order",
+     "Frames hard → fill powder → bar and border medium → drops easy"
+    ]
+   ],
+   "pitfalls": [
+    "Making the second earring after the first is finished: proportions drift. Make them side by side, step by step.",
+    "Copying rather than mirroring the fill, so the pair looks odd when worn.",
+    "Half-moons that are too heavy, so the earring tips forward.",
+    "Soft ear wires that bend open in use.",
+    "Hooks with sharp ends that scratch the ear."
+   ],
+   "tips": [
+    "Do every step on both earrings before moving on to the next step.",
+    "Lay the two frames on top of each other often; your eye can't spot a half-millimetre difference at arm's length, but stacking can.",
+    "If you sell earrings, note the weight on the tag; light filigree is a selling point.",
+    "Arrecadas are often worn with a matching heart or bead necklace; keep your drawing to make the set."
+   ],
+   "safety": [
+    "Ear wires go through skin: use nickel-free silver or gold, polish the end smooth and clean them before wearing.",
+    "Tumblers are heavy and loud; keep them on a stable surface and check the barrel seal before running."
+   ],
+   "eras": [
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "portuguese-filigree",
+    "earring-making",
+    "filigree-frames",
+    "filigree-doming",
+    "filigree-heart-pendant"
+   ],
+   "prereqs": [
+    "filigree-frames",
+    "filigree-soldering",
+    "earring-making"
+   ],
+   "practice": [
+    "Make a pair of simple 15 mm filigree circles as earrings to practise pairing.",
+    "Make the full crescent earrings in copper or brass as a trial run.",
+    "Make the project in silver and weigh and photograph the pair side by side."
+   ],
+   "checks": [
+    "Stacked, the two crescents line up within 0.5 mm.",
+    "The two earrings weigh within 0.1 g of each other.",
+    "Half-moons swing freely and don't catch.",
+    "Hooks are hard, smooth and don't open under light pressure.",
+    "Both earrings hang straight at the same angle."
+   ],
+   "why": "An earring hangs from one point, so its balance decides how it looks when worn. Keeping the weight low and central, with a light frame above and the swinging half-moon below, lets the earring hang plumb and move with the head, which is exactly what makes arrecadas so lively when worn.",
+   "variations": [
+    "Classic arrecada: crescent with a movable half-moon and an inverted triangle below.",
+    "Fan-shaped centre instead of a half-moon.",
+    "Gold version in 18k or 19.2k (800) gold.",
+    "Small studs: a filigree rosette on a post, as a matching lighter pair."
+   ],
+   "figs": [
+    {
+     "cap": "Crescent earring: frame and mirrored cells, hoop at the horns, a swinging half-moon in the centre opening.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,60 A100,100 0 0 0 260,60 A100,70 0 0 1 60,60 Z",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M80,82 L95,120 M120,104 L125,140 M160,110 L160,148 M200,104 L195,140 M240,82 L225,120",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M91.2,100.0 A1.8,1.8 0 0 1 87.6,100.0 A3.0,3.0 0 0 1 93.6,100.0 A4.2,4.2 0 0 1 85.2,100.0 A5.4,5.4 0 0 1 96.0,100.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M111.2,125.0 A1.8,1.8 0 0 1 107.6,125.0 A3.0,3.0 0 0 1 113.6,125.0 A4.2,4.2 0 0 1 105.2,125.0 A5.4,5.4 0 0 1 116.0,125.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M143.2,135.0 A1.8,1.8 0 0 1 139.6,135.0 A3.0,3.0 0 0 1 145.6,135.0 A4.2,4.2 0 0 1 137.2,135.0 A5.4,5.4 0 0 1 148.0,135.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M179.2,135.0 A1.8,1.8 0 0 1 175.6,135.0 A3.0,3.0 0 0 1 181.6,135.0 A4.2,4.2 0 0 1 173.2,135.0 A5.4,5.4 0 0 1 184.0,135.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M211.2,125.0 A1.8,1.8 0 0 1 207.6,125.0 A3.0,3.0 0 0 1 213.6,125.0 A4.2,4.2 0 0 1 205.2,125.0 A5.4,5.4 0 0 1 216.0,125.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M231.2,100.0 A1.8,1.8 0 0 1 227.6,100.0 A3.0,3.0 0 0 1 233.6,100.0 A4.2,4.2 0 0 1 225.2,100.0 A5.4,5.4 0 0 1 236.0,100.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M60,60 Q60,20 160,15 Q260,20 260,60",
+       "s": "silver",
+       "w": 2,
+       "d": true
+      },
+      {
+       "t": "hoop",
+       "x": 160,
+       "y": 12,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        140,
+        80,
+        180,
+        80
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M150,84 A14,14 0 0 0 170,84 A10,8 0 0 1 150,84 Z",
+       "f": "silver"
+      },
+      {
+       "t": "half-moon",
+       "x": 160,
+       "y": 103,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "The half-moon hangs on a small ring from a bar across the centre, so it swings freely.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        110,
+        50,
+        210,
+        50
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        160,
+        60,
+        8
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M120,72 A50,50 0 0 0 200,72 A40,30 0 0 1 120,72 Z",
+       "f": "silver"
+      },
+      {
+       "t": "bar (medium solder)",
+       "x": 316,
+       "y": 50,
+       "c": "muted",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "swings",
+       "x": 220,
+       "y": 100,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "arrecadas de Viana filigrana brincos"
+  },
+  {
+   "id": "filigree-heart-pendant",
+   "discipline": "filigree",
+   "title": "Project: filigree heart pendant with crown",
+   "level": 4,
+   "time": "3–5 days",
+   "summary": "A complete pendant project in the manner of the Portuguese Viana heart: a domed filigree heart with a crown of stylised flames, a twisted-wire border, a centre rosette and a bail. It brings together frame-making, fill, powder soldering, doming and staged assembly in one piece that people will recognise across a room.",
+   "tools": [
+    "Pin jig board",
+    "Tweezers, round- and flat-nose pliers",
+    "Hand drill for twisting",
+    "Rolling mill",
+    "Charcoal block and torch",
+    "Wooden block (cepo) and wooden or horn punches",
+    "Third hand",
+    "Brass brush and burnisher"
+   ],
+   "materials": [
+    "925 silver frame wire, 0.9–1.0 mm square (about 50 cm)",
+    "Fine silver fill wire, 0.35 mm, twisted and flattened (about 3 m)",
+    "925 twisted border wire (about 15 cm)",
+    "Granules or a small sheet disc for the centre",
+    "Jump ring or bail stock, 1.0 mm",
+    "Hard, medium and easy solder; powder solder",
+    "Flux and pickle"
+   ],
+   "steps": [
+    {
+     "t": "Draw it",
+     "d": "Draw the heart about 30–40 mm tall with four or five main lines (linhas mestras) dividing it into cells, and draw the flame crown separately, about a third of the heart's height. Mark where the crown meets the heart and where the bail goes.",
+     "f": 0
+    },
+    {
+     "t": "Bend the heart frame",
+     "d": "Bend the heart outline in one piece of frame wire, starting at the point, and solder the joint at the bottom point with hard solder. Bend the main lines, fit them tight into the outline, and solder them in with hard solder."
+    },
+    {
+     "t": "Bend the crown",
+     "d": "Bend the flame crown as a separate frame: three, five or seven flames rising from a base bar. Solder it with hard solder."
+    },
+    {
+     "t": "Fill heart and crown",
+     "d": "Fill every cell with small rosettes and scrolls of flat fill wire, from the edges inwards, mirroring left and right. Leave the centre cell for the rosette."
+    },
+    {
+     "t": "Powder-solder",
+     "d": "Flux and powder-solder heart and crown from the back. Pickle and check against the light; re-solder any loose units."
+    },
+    {
+     "t": "Dome the heart",
+     "d": "Anneal the heart and dome it gently on the wooden block with a wooden punch to give it a rounded belly. Work from the edge towards the centre, little by little.",
+     "f": 1
+    },
+    {
+     "t": "Border",
+     "d": "Bend twisted border wire round the heart outline and solder it with medium solder; it covers the frame joint and stiffens the edge after doming."
+    },
+    {
+     "t": "Centre rosette",
+     "d": "Make a small filigree rosette, a granule cluster, or a domed disc with granules, and solder it into the centre cell with medium solder."
+    },
+    {
+     "t": "Attach the crown",
+     "d": "Set the crown above the heart, touching at two or three points, and solder it with easy solder. Check from the side that the crown follows the curve of the domed heart."
+    },
+    {
+     "t": "Bail",
+     "d": "Solder a jump ring or a folded bail to the top of the crown with easy solder, centred so the heart hangs straight."
+    },
+    {
+     "t": "Finish",
+     "d": "Pickle, neutralise and brass-brush with soapy water. Burnish the border and crown edges bright, leave the fill satin. Optional: light oxidation brushed back to deepen the fill."
+    }
+   ],
+   "specs": [
+    [
+     "Heart height",
+     "30–40 mm (traditional range ≈ 15–60 mm+)"
+    ],
+    [
+     "Crown",
+     "≈ ⅓ of heart height"
+    ],
+    [
+     "Frame",
+     "0.9–1.0 mm square"
+    ],
+    [
+     "Fill",
+     "0.35 mm fine silver, twisted and flattened"
+    ],
+    [
+     "Bail",
+     "Inside Ø ≥ 3 mm for a chain, 1.0 mm wire"
+    ],
+    [
+     "Solder order",
+     "Frames hard → fill powder → border and centre medium → crown and bail easy"
+    ]
+   ],
+   "pitfalls": [
+    "Doming before the fill is fully soldered, so cells burst.",
+    "A crown attached flat to a domed heart: it sticks out and catches.",
+    "A bail off centre, so the heart hangs tilted.",
+    "A border soldered before doming, which kinks when the heart is domed.",
+    "Too much solder at the crown joint, filling the flames."
+   ],
+   "tips": [
+    "Make the crown first if you're short of time; it's the part that tells people what the piece is.",
+    "Keep the heart's bottom point sharp: file it to a neat V after the border is on.",
+    "A heart and arrecada earrings from the same drawing make a classic Minho set.",
+    "Photograph the piece against dark velvet with side light; filigree reads as lace only when light passes through it."
+   ],
+   "safety": [
+    "Domed filigree has very little mass and heats in seconds. Keep the flame moving and back off as soon as the solder flows.",
+    "Pickle splashes: lower work in with copper or plastic tongs."
+   ],
+   "eras": [
+    "georgian",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "portuguese-filigree",
+    "arrecada-earrings",
+    "filigree-doming",
+    "pendant-bails",
+    "maltese-filigree"
+   ],
+   "prereqs": [
+    "filigree-frames",
+    "filigree-soldering",
+    "filigree-doming"
+   ],
+   "practice": [
+    "Make a 20 mm flat filigree heart with three main lines.",
+    "Make a flame crown and attach it to the 20 mm heart.",
+    "Make the full 35 mm pendant with domed heart, border, centre rosette and bail."
+   ],
+   "checks": [
+    "The heart is symmetrical: fold a tracing of it down the centre line and the halves match.",
+    "The dome is even, with no flat or kinked areas.",
+    "The crown follows the curve of the heart and has no flooded flames.",
+    "The pendant hangs straight on a chain.",
+    "Holding it to the light, every cell shows even lace."
+   ],
+   "why": "The heart is built from the outside in: a hard-soldered frame first, fill second, shaping third, decoration last with ever-lower-melting solders. Each stage locks the previous one in place before the next is added, so a piece made of hundreds of tiny parts survives five or six heatings without anything moving.",
+   "variations": [
+    "Coração côvado: domed heart, as in this project.",
+    "Coração opado: hollow heart from two domed halves joined with a band.",
+    "Flat heart with enamelled flowers in the cells.",
+    "Maltese-cross pendant built the same way, from four arms and a centre."
+   ],
+   "figs": [
+    {
+     "cap": "Heart pendant: flame crown, heart with main lines, centre rosette, twisted border and bail.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M160,170 L95,105 A35,35 0 0 1 160,75 A35,35 0 0 1 225,105 Z",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        160,
+        75,
+        160,
+        170
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M110,112 Q160,130 210,112",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        160,
+        118,
+        8
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M129.2,98.0 A1.8,1.8 0 0 1 125.6,98.0 A3.0,3.0 0 0 1 131.6,98.0 A4.2,4.2 0 0 1 123.2,98.0 A5.4,5.4 0 0 1 134.0,98.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M193.2,98.0 A1.8,1.8 0 0 1 189.6,98.0 A3.0,3.0 0 0 1 195.6,98.0 A4.2,4.2 0 0 1 187.2,98.0 A5.4,5.4 0 0 1 198.0,98.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M141.2,145.0 A1.8,1.8 0 0 1 137.6,145.0 A3.0,3.0 0 0 1 143.6,145.0 A4.2,4.2 0 0 1 135.2,145.0 A5.4,5.4 0 0 1 146.0,145.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M181.2,145.0 A1.8,1.8 0 0 1 177.6,145.0 A3.0,3.0 0 0 1 183.6,145.0 A4.2,4.2 0 0 1 175.2,145.0 A5.4,5.4 0 0 1 186.0,145.0",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M130,72 L140,40 L150,62 L160,25 L170,62 L180,40 L190,72 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        160,
+        18,
+        6
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "crown",
+       "x": 205,
+       "y": 45,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "bail",
+       "x": 175,
+       "y": 15,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "centre rosette",
+       "x": 230,
+       "y": 125,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "main lines",
+       "x": 60,
+       "y": 125,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Dome the soldered heart on a wooden block with a wooden punch, working from the edge towards the centre.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        110,
+        200,
+        50
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M100,110 A60,30 0 0 0 220,110",
+       "f": "void",
+       "s": "line"
+      },
+      {
+       "p": "M110,112 A50,22 0 0 0 210,112",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        160,
+        30,
+        160,
+        80
+       ],
+       "s": "wood",
+       "w": 8
+      },
+      {
+       "c": [
+        160,
+        88,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "t": "wooden punch",
+       "x": 200,
+       "y": 50,
+       "c": "wood",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "edge → centre",
+       "x": 160,
+       "y": 175,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "filigree heart pendant making Viana"
+  }
+ ],
+ "paths": [
+  {
+   "id": "filigree-master",
+   "name": "Filigree and granulation master",
+   "glyph": "✺",
+   "accent": "#E8C46A",
+   "blurb": "From twisted wire to Etruscan granulation: the frame-and-fill craft of Portugal, India and Malta, hollow forms, and two finished projects.",
+   "steps": [
+    "twisted-wire",
+    "filigree-wire",
+    "filigree-scrolls",
+    "filigree-frames",
+    "filigree-soldering",
+    "portuguese-filigree",
+    "arrecada-earrings",
+    "filigree-doming",
+    "filigree-heart-pendant",
+    "maltese-filigree",
+    "indian-filigree",
+    "filigree-beads",
+    "hollow-filigree-forms",
+    "filigree-traditions",
+    "granule-making",
+    "granulation",
+    "fused-granulation",
+    "etruscan-granulation",
+    "granule-patterns"
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Armação",
+   "def": "Portuguese for the frame of a filigree piece: heavier wire that sets the outline and divides it into cells.",
+   "see": [
+    "portuguese-filigree",
+    "filigree-frames"
+   ]
+  },
+  {
+   "term": "Enchimento",
+   "def": "Portuguese for the fill of flattened twisted wire packed into the cells of a filigree frame. The women who did it in Gondomar were called enchedeiras.",
+   "see": [
+    "portuguese-filigree"
+   ]
+  },
+  {
+   "term": "Linhas mestras",
+   "def": "The main lines that divide a Portuguese filigree heart into cells and decide how the fill flows.",
+   "see": [
+    "portuguese-filigree",
+    "filigree-heart-pendant"
+   ]
+  },
+  {
+   "term": "Arrecadas",
+   "def": "Portuguese crescent hoop earrings from the Minho, made in filigree with a movable half-moon at the centre.",
+   "see": [
+    "arrecada-earrings"
+   ]
+  },
+  {
+   "term": "Contas de Viana",
+   "def": "Hollow Portuguese gold beads made from two domed halves and decorated with granules, made mostly in Póvoa de Lanhoso.",
+   "see": [
+    "hollow-filigree-forms",
+    "portuguese-filigree"
+   ]
+  },
+  {
+   "term": "Tarakasi",
+   "def": "The silver filigree of Cuttack, Odisha, India: from tara, wire, and kasi, design.",
+   "see": [
+    "indian-filigree"
+   ]
+  },
+  {
+   "term": "Telkari",
+   "def": "Turkish filigree, above all from Midyat and Mardin; 'Midyat Telkarisi' is a protected geographical indication.",
+   "see": [
+    "filigree-traditions"
+   ]
+  },
+  {
+   "term": "Malileh",
+   "def": "The name for filigree in Zanjan, Iran.",
+   "see": [
+    "filigree-traditions"
+   ]
+  },
+  {
+   "term": "Sølje",
+   "def": "Norwegian filigree brooch worn with the bunad folk costume, hung with small dished pendants that move.",
+   "see": [
+    "filigree-traditions"
+   ]
+  },
+  {
+   "term": "Pallion",
+   "def": "A tiny square cut from thin sheet, used as a piece of solder or melted into a granule.",
+   "see": [
+    "granule-making"
+   ]
+  },
+  {
+   "term": "Pulviscolo",
+   "def": "Italian for 'dust': Etruscan granulation with granules so small, about 0.1–0.2 mm, that they read as a frosted texture.",
+   "see": [
+    "etruscan-granulation"
+   ]
+  },
+  {
+   "term": "Colloidal hard soldering",
+   "def": "Granulation bonding with a copper salt and glue: the glue chars, the copper salt reduces to copper, and a low-melting alloy forms only at each contact. Patented by H. A. P. Littledale in 1933.",
+   "see": [
+    "etruscan-granulation",
+    "granulation"
+   ]
+  },
+  {
+   "term": "Chrysocolla",
+   "def": "Pliny the Elder's 'gold glue': the ancient copper-based mixture used to join gold, the forerunner of copper-salt granulation.",
+   "see": [
+    "etruscan-granulation"
+   ]
+  },
+  {
+   "term": "Fill wire",
+   "def": "Fine wire, usually two strands twisted together and flattened, wound into coils and scrolls to fill filigree frames.",
+   "see": [
+    "portuguese-filigree",
+    "filigree-wire"
+   ]
+  }
+ ],
+ "fixes": [
+  {
+   "group": "Filigree",
+   "sym": "Granules turned coppery or webbed together",
+   "why": "Too much copper-salt paste, or paste painted between granules, so excess copper flowed into the gaps.",
+   "fix": "Pickle, then use a thinner paste painted only under each granule. On gold, a few anneal-and-pickle cycles can bring the colour back.",
+   "ids": [
+    "etruscan-granulation",
+    "granulation"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Granules spit off the piece as soon as it's heated",
+   "why": "The binder wasn't dry, so the water in it boiled under the granules.",
+   "fix": "Dry overnight or under a lamp before any heat, and bring the heat up slowly from below.",
+   "ids": [
+    "etruscan-granulation",
+    "fused-granulation"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Granules came out flat-sided or in pairs",
+   "why": "Pieces touched each other or the crucible, or the charcoal layer was too thin.",
+   "fix": "Layer pieces in at least 10 mm of fine charcoal so none touch, and sieve out the rejects for remelting.",
+   "ids": [
+    "granule-making"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Fill units drop out when the panel is turned over",
+   "why": "The fill isn't under tension: the coils are too small for the cell, or the fill wire wasn't flattened enough to hold its shape.",
+   "fix": "Wind slightly bigger coils and press them in so each pushes on its neighbours. Flatten fill wire further if coils spring open.",
+   "ids": [
+    "portuguese-filigree",
+    "filigree-frames"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Hollow filigree bead split along the seam when heated",
+   "why": "Trapped air or steam with no vent, or rims that didn't meet so the solder bridged a gap.",
+   "fix": "True the rims flat until no light shows, drill a vent in any sheet part, bind the halves and heat the whole bead evenly.",
+   "ids": [
+    "hollow-filigree-forms",
+    "filigree-beads"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "A pair of filigree earrings doesn't match",
+   "why": "Frames were bent by eye, or one earring was finished before the other was started.",
+   "fix": "Bend both frames on one pin jig and do every step on both earrings before moving on.",
+   "ids": [
+    "arrecada-earrings",
+    "maltese-filigree"
+   ]
+  }
+ ]
+}
