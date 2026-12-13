@@ -6,11 +6,11 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 
 ## What's inside
 
-- **Codex:** 226 techniques across 8 disciplines, each with specs, tools, materials, what to learn first, tickable bench steps, practice exercises, self-checks, labelled diagrams, a good-vs-bad comparison, heat maps, common failures, master's notes and safety. Bench mode shows the steps one at a time in large type and keeps the screen awake.
-- **Learning paths:** 14 guided curricula (start here: the apprentice year, the bench jeweller's tests, first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop, fittings and findings, the repair bench, hollow and forged forms, rough stone to setting, the casting workshop, colour in the fire, your first collection) that track what you have mastered.
+- **Codex:** 252 techniques across 8 disciplines, each with a short "why it works" note, specs, tools, materials, what to learn first, tickable bench steps, practice exercises, self-checks, labelled diagrams, a good-vs-bad comparison, heat maps, common failures with right-vs-wrong pictures, master's notes, variations and safety. Bench mode shows the steps one at a time in large type and keeps the screen awake.
+- **Learning paths:** 16 guided curricula (start here: the apprentice year, the bench jeweller's tests, first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop, fittings and findings, the repair bench, hollow and forged forms, rough stone to setting, the casting workshop, colour in the fire, your first collection, the engraver's road, the lapidary bench) that track what you have mastered.
 - **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and today, with hallmarks, materials, iconic pieces and linked techniques.
 - **Skill tree:** a hexagon map from the core skills out to each discipline's masterwork, with ranks, goal routes and ready-made projects.
-- **Fix it:** 141 common bench problems (solder won't flow, porosity, loose stones, cloudy enamel and more), each with the cause, the fix and the guides that teach it. Every guide also lists its own under "If it goes wrong".
+- **Fix it:** 152 common bench problems (solder won't flow, porosity, loose stones, cloudy enamel and more), each with the cause, the fix and the guides that teach it. Every guide also lists its own under "If it goes wrong".
 - **Watch and My photos:** curated videos and a YouTube search on every guide, plus your own bench photos and notes, kept on your phone.
 - **Search** across every technique, age and Fix it problem.
 
@@ -45,4 +45,4 @@ Temperatures, solder flow points and alloy figures are typical values from commo
 
 ## Adding content
 
-Content lives in JSON so it can grow without touching code. Each technique can carry `figs`: vector diagrams written in a tiny drawing format (paths `p`, circles `c`, rects `r`, lines `l`, text `t`, with named colours such as `mith`, `ember`, `gold`, `metal`). A step can show a figure inline with `"f": index`, and `heat` adds marks to the technique's heat map. Teaching fields: `prereqs` (technique ids to learn first), `practice` (graded exercises) and `checks` (how to judge your own work). Run `python3 tools/validate_codex.py --strict` after editing.
+Content lives in JSON so it can grow without touching code. Each technique can carry `figs`: vector diagrams written in a tiny drawing format (paths `p`, circles `c`, rects `r`, lines `l`, text `t`, with named colours such as `mith`, `ember`, `gold`, `metal`). A step can show a figure inline with `"f": index`, and `heat` adds marks to the technique's heat map. Teaching fields: `prereqs` (technique ids to learn first), `practice` (graded exercises) and `checks` (how to judge your own work). Depth fields: `why` (why the method works), `variations` (other ways to do it) and `pf` (figure indexes shown as right-vs-wrong pictures under Common failures). Run `python3 tools/validate_codex.py --strict` after editing.

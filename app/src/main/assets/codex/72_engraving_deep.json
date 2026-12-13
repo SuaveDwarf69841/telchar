@@ -1,0 +1,3296 @@
+{
+ "techniques": [
+  {
+   "id": "graver-shapes",
+   "discipline": "surface",
+   "title": "Graver shapes and point geometry",
+   "level": 3,
+   "time": "An afternoon to set up, a lifetime to refine",
+   "summary": "Which graver does what, and why the angles matter. Square, onglette, flat, round, knife and V-point gravers each cut a different groove, and small changes to the face angle, heel and point angle change how a cut looks and how easily the tool slips. This guide picks up where basic sharpening leaves off.",
+   "tools": [
+    "Square, onglette, flat (0.5–2 mm), round and knife gravers, plus HSS or carbide square blanks for V points",
+    "Sharpening fixture with angle settings (or a home-made block jig)",
+    "Diamond laps or plates: coarse (about 260–600 grit) for shaping, fine (1200 grit or finer) for sharpening",
+    "Ceramic lap or polishing film for the final mirror finish",
+    "Bench grinder or belt with a water pot (for shaping shanks only)",
+    "10× loupe or stereo microscope",
+    "Protractor or angle gauge"
+   ],
+   "materials": [
+    "Copper practice plate, 1.5–2 mm thick",
+    "Light oil or water for the plates, per the maker",
+    "Marker pen (to see which facet you are touching)"
+   ],
+   "steps": [
+    {
+     "t": "Know the families",
+     "d": "Square and V gravers cut V-shaped lines for outlines, script and shading. Onglettes have a rounded belly that cuts lines that swell when rolled. Flats cut flat-bottomed lines, bright-cuts, wriggles and backgrounds. Rounds cut soft U-grooves for decoration and clean-up. Knife gravers cut hair-thin lines. Most engravers do 80% of their work with one or two V gravers and one flat.",
+     "f": 0
+    },
+    {
+     "t": "Choose the point angle",
+     "d": "A square blank gives a 90° V. Grinding the two sides to a wider angle (commonly 105°, 110° or 120°) gives a wider, brighter line for the same depth, so the cut is shallower and quicker. Narrow points (90°, or 80° knife-like) go deeper for the same width and suit fine shading and hard steel. Start with one 90° and one 120°.",
+     "f": 0
+    },
+    {
+     "t": "Shape the shank first",
+     "d": "Grind the top and sides of the shank so it narrows over the last 10–25 mm behind the tip. A slim shank lets you see the point, turn tighter curves and reach inside rings. Keep the steel cool: dip it every few seconds and never let it change colour, or the tip softens."
+    },
+    {
+     "t": "Set the face",
+     "d": "Mark the face with marker and sharpen it on the fine lap in the fixture at about 45° to the shaft. Steeper faces (50–55°) are stronger and suit hard metals; lower faces (40°) cut more freely in soft gold and copper but chip sooner. The marker shows when the whole face is touching.",
+     "f": 1
+    },
+    {
+     "t": "Set the heel",
+     "d": "Put a short heel on the underside of the point at about 15° (range 10–20°). Keep it short, about 0.2–0.5 mm: long heels track straight but resist turning; short heels turn easily. Many engravers relieve the belly behind the heel with two small facets so only the heel rides in the cut.",
+     "f": 1
+    },
+    {
+     "t": "Polish both facets",
+     "d": "Finish the face and heel on a ceramic lap or very fine film. A mirror heel burnishes the walls of the cut as it travels; a scratchy heel leaves scratchy walls."
+    },
+    {
+     "t": "Test on copper",
+     "d": "Cut a straight line, a tight curve and a tapered line. A good point enters with little force, holds depth at the heel angle, turns without chattering and leaves a mirror-bright groove. If it skids, the point is broken or the heel is too long or too steep."
+    },
+    {
+     "t": "Label and store",
+     "d": "Mark each graver's point angle on its handle and keep points in a rack or capped. Write down your fixture settings so you can repeat them exactly."
+    }
+   ],
+   "specs": [
+    [
+     "Face angle",
+     "About 45° (40° soft metals, 50–55° hard metals)"
+    ],
+    [
+     "Heel angle",
+     "About 15° (10–20°); travel angle follows the heel"
+    ],
+    [
+     "Heel length",
+     "Short: about 0.2–0.5 mm"
+    ],
+    [
+     "Point angles",
+     "90° general, 105–110° shading, 120° bright lines and script"
+    ],
+    [
+     "Flat widths",
+     "0.5–2 mm common for jewellery (made from 0.2 mm to 5 mm)"
+    ],
+    [
+     "Steel",
+     "HSS tough and forgiving; carbide holds an edge longer but chips if rocked"
+    ],
+    [
+     "Finish",
+     "Mirror polish on face and heel"
+    ]
+   ],
+   "pitfalls": [
+    "Grinding the point on a dry grinder: blue or straw colours mean the tip is soft and will dull at once.",
+    "Sharpening freehand and getting a rounded face; use a fixture until you can feel the facet sitting flat.",
+    "A heel so long the graver won't turn, or so steep the graver dives.",
+    "Rocking carbide gravers sideways: carbide cracks where HSS would only dull.",
+    "Polishing the edges round on a soft buff; polish on a flat, hard lap only."
+   ],
+   "tips": [
+    "Colour the facet with marker before each sharpening: the stone takes off the ink only where it touches.",
+    "Touch up the face only, a few strokes, when the cut stops being bright; reshape the heel only when it chips.",
+    "Make your first V gravers from cheap HSS blanks; save carbide until your geometry is consistent.",
+    "Narrow the shank close to the tip: it improves visibility more than any magnifier."
+   ],
+   "safety": [
+    "Wear eye protection at the grinder and when shaping on coarse diamond plates.",
+    "Cap or rack sharp points; reaching across a bench of bare gravers punctures palms.",
+    "Keep the hand holding the work behind the graver's line of travel: a slipping graver drives deep, and puncture wounds in fingers are the commonest engraving injury."
+   ],
+   "eras": [
+    "renaissance",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "graver-sharpening",
+    "hand-engraving",
+    "bright-cutting",
+    "engraving-shading"
+   ],
+   "prereqs": [
+    "graver-sharpening"
+   ],
+   "practice": [
+    "Make a 90° and a 120° V graver from square blanks. Cut a 30 mm straight line with each at the same depth and compare the widths.",
+    "Sharpen the same graver with a 10°, 15° and 20° heel. Cut a tight S-curve with each and note which turns most easily.",
+    "Make a flat graver 1 mm wide and cut a 10 mm square of bright background.",
+    "Grind two gravers deliberately wrong (rounded face, long heel) and cut with them, so you can recognise the feel of each fault."
+   ],
+   "checks": [
+    "Under 10× the face and heel each show a single flat, mirror facet with a crisp edge between them.",
+    "The graver enters copper at the heel angle and holds depth without pressure.",
+    "Lines cut with it are bright along both walls, not grey or torn.",
+    "You can repeat the same geometry from your written fixture settings."
+   ],
+   "why": "A graver is a tiny wedge plane. The face angle decides how strong the edge is and how the chip curls away; the heel is a skid that sets the depth, so the cut stays at one depth as long as you hold the handle at the heel angle. The polished heel burnishes the walls behind the edge, which is what makes an engraved line sparkle.",
+   "variations": [
+    "Lindsay-style points with parallel relieved heels, which cut like a V but lean over like a flat.",
+    "Bent (cranked) gravers for reaching inside rings and boxes.",
+    "Lining gravers with several parallel teeth for quick ruled backgrounds.",
+    "Bright-cut flats with chamfered corners for faceted cuts beside stones."
+   ],
+   "figs": [
+    {
+     "cap": "Graver tips seen end-on, and the groove each one leaves. A wider point angle cuts a wider line for the same depth.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "End views of common graver tips",
+       "x": 160,
+       "y": 18,
+       "c": "mith",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M18,60 L30,48 L42,60 L30,72 Z",
+       "s": "steel",
+       "w": 1.2,
+       "f": "steel",
+       "o": 0.85
+      },
+      {
+       "t": "square",
+       "x": 30,
+       "y": 96,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M70,50 Q80,44 90,50 L84,74 Q80,78 76,74 Z",
+       "s": "steel",
+       "w": 1.2,
+       "f": "steel",
+       "o": 0.85
+      },
+      {
+       "t": "onglette",
+       "x": 80,
+       "y": 96,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M118,54 H142 V66 H118 Z",
+       "s": "steel",
+       "w": 1.2,
+       "f": "steel",
+       "o": 0.85
+      },
+      {
+       "t": "flat",
+       "x": 130,
+       "y": 96,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M170,54 H190 V62 Q180,76 170,62 Z",
+       "s": "steel",
+       "w": 1.2,
+       "f": "steel",
+       "o": 0.85
+      },
+      {
+       "t": "round",
+       "x": 180,
+       "y": 96,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M226,48 L234,48 L232,78 L228,78 Z",
+       "s": "steel",
+       "w": 1.2,
+       "f": "steel",
+       "o": 0.85
+      },
+      {
+       "t": "knife",
+       "x": 230,
+       "y": 96,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M270,54 L300,54 L285,63 Z",
+       "s": "steel",
+       "w": 1.2,
+       "f": "steel",
+       "o": 0.85
+      },
+      {
+       "t": "120° V",
+       "x": 285,
+       "y": 96,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "Groove each one cuts",
+       "x": 160,
+       "y": 120,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        10,
+        135,
+        310,
+        135
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "p": "M18,135 L30,150 L42,135",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "p": "M70,135 Q80,156 90,135",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "p": "M118,135 L118,147 L142,147 L142,135",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "p": "M170,135 Q180,152 190,135",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "p": "M226,135 L230,154 L234,135",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "p": "M270,135 L285,143 L300,135",
+       "s": "gold",
+       "w": 1.4
+      },
+      {
+       "t": "wider V = brighter, shallower line",
+       "x": 160,
+       "y": 172,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Side view of a sharpened graver: face about 45°, a short heel about 15°, and the belly relieved behind it so only the heel touches.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,70 L230,70 L280,120 L230,120 L20,120 Z",
+       "s": "steel",
+       "w": 1.4,
+       "f": "steel",
+       "o": 0.35
+      },
+      {
+       "p": "M230,70 L280,120",
+       "s": "mith",
+       "w": 2.2
+      },
+      {
+       "l": [
+        262,
+        120,
+        284,
+        120
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M150,120 L262,120",
+       "s": "muted",
+       "w": 1,
+       "d": true
+      },
+      {
+       "l": [
+        20,
+        150,
+        300,
+        150
+       ],
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "p": "M276,150 L300,138",
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "t": "face ≈ 45°",
+       "x": 262,
+       "y": 60,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "heel ≈ 15°, 0.2–0.5 mm long",
+       "x": 250,
+       "y": 138,
+       "c": "gold",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "belly relief",
+       "x": 150,
+       "y": 112,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "work surface",
+       "x": 30,
+       "y": 166,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "travel angle ≈ heel angle",
+       "x": 300,
+       "y": 176,
+       "c": "ember",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "graver geometry point angle heel sharpening engraving"
+  },
+  {
+   "id": "engraving-shading",
+   "discipline": "surface",
+   "title": "Shading and cross-hatching",
+   "level": 4,
+   "time": "Weeks of practice; minutes per area",
+   "summary": "Making an engraving look solid by cutting tapered lines, line layers and cross-hatching that read as shadow. Tone comes from how close the lines are, how wide (deep) they are and how many layers cross, so shading is controlled cutting, not drawing.",
+   "tools": [
+    "Sharp 90° or 105–120° V graver",
+    "Knife graver for the finest lines",
+    "Engraver's block or ball vice",
+    "Magnification (stereo microscope at 5–10× is ideal)",
+    "Pencil and paper for tone studies"
+   ],
+   "materials": [
+    "Copper or brass practice plates 40 × 40 × 1.5–2 mm",
+    "Layout white or transfer wax",
+    "Fine marker"
+   ],
+   "steps": [
+    {
+     "t": "Decide where the light is",
+     "d": "Pick one light direction for the whole piece, traditionally from the upper left. Shade the sides of each form that face away from it. Mark the shadow areas lightly on your layout."
+    },
+    {
+     "t": "Cut all outlines first",
+     "d": "Engrave every outline before any shading. Outlines on the shadow side can be cut a little deeper (wider) so they already read darker."
+    },
+    {
+     "t": "Cut tapered lines from the dark edge",
+     "d": "Start each shading line at the outline on the shadow side at full depth, then lower the handle slightly as you push so the graver lifts out and the line thins to nothing. Deep start, thin finish: the taper is what makes it look like a gradient.",
+     "f": 0
+    },
+    {
+     "t": "Follow the form",
+     "d": "Run the lines along the shape, not straight across it: across a leaf they follow the curve of the leaf; on a cylinder they run along its length. Lines that ignore the form make it look flat."
+    },
+    {
+     "t": "Space the lines evenly",
+     "d": "Keep spacing even within one area. Closer lines read darker. On jewellery, lines around 0.15–0.3 mm apart are typical; practise a fixed gap until it is automatic. Cut a whole row before moving your hand or turning the work.",
+     "f": 1
+    },
+    {
+     "t": "Cross for darker tones",
+     "d": "For deeper shadow, cut a second layer at about 30–45° to the first, shorter than the first layer so it sits only in the darkest part. Crossing at exactly 90° makes a grid that can read as a texture rather than shade.",
+     "f": 1
+    },
+    {
+     "t": "Darken by widening, not crowding",
+     "d": "When lines are close enough, darken further by cutting them deeper (wider) rather than adding more lines, so the metal between them does not crumble."
+    },
+    {
+     "t": "Shade backgrounds last",
+     "d": "For a dark background, cut short close lines or stipple-like nicks with the graver held steep, so it stutters forward in small chips. Keep backgrounds lower in contrast than the main subject."
+    },
+    {
+     "t": "Check under raking light",
+     "d": "Tilt the piece under a single lamp. Shading should look like smooth shadow from arm's length; if it looks like stripes, the lines are too far apart or too even in width."
+    }
+   ],
+   "specs": [
+    [
+     "Tone controls",
+     "Spacing, line width (depth), number of layers"
+    ],
+    [
+     "Typical spacing",
+     "About 0.15–0.3 mm on jewellery"
+    ],
+    [
+     "Cross angle",
+     "About 30–45° to the first layer"
+    ],
+    [
+     "Line shape",
+     "Deep at the dark edge, tapering out to light"
+    ],
+    [
+     "Order",
+     "Outlines, then first layer, then crosses, then backgrounds"
+    ],
+    [
+     "Gravers",
+     "90° V for fine lines, 105–120° V for wider tone"
+    ]
+   ],
+   "pitfalls": [
+    "Lines that are all the same width, so the shading reads as stripes.",
+    "Crowding lines so closely the metal between them tears out.",
+    "Shading that ignores the light direction, so forms look lit from two sides.",
+    "Cross-hatching over an entire shape instead of only its darkest part.",
+    "Polishing hard after shading, which rounds the fine lines away; finish the surface before you engrave."
+   ],
+   "tips": [
+    "Do pencil tone studies of the design first; if it does not read in pencil it will not read in metal.",
+    "Cut a few test lines in the margin of your plate to settle the gap before cutting the real area.",
+    "Rub a little dark wax or ink into practice shading to see the tone clearly, then clean it off.",
+    "Less shading usually looks better than more; leave light areas bright and uncut."
+   ],
+   "safety": [
+    "Keep the hand holding the work behind the graver's line of travel: a slipping graver drives deep, and puncture wounds in fingers are the commonest engraving injury.",
+    "Long sessions of short repetitive cuts strain wrists and thumbs; take a break every 30–40 minutes.",
+    "Work under good light and magnification rather than leaning close; neck strain is a real bench injury."
+   ],
+   "eras": [
+    "renaissance",
+    "georgian",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "hand-engraving",
+    "graver-shapes",
+    "engraving-layout",
+    "banners-borders"
+   ],
+   "prereqs": [
+    "hand-engraving",
+    "engraving-layout"
+   ],
+   "practice": [
+    "Cut a tone ladder: five squares of 10 mm from light to dark using only spacing, then a second ladder using spacing plus cross-hatching.",
+    "Shade a simple sphere (a circle lit from the upper left) with tapered curved lines.",
+    "Shade a single acanthus leaf, with the lines following each lobe.",
+    "Copy a small part of an old print engraving onto copper, matching its line spacing."
+   ],
+   "checks": [
+    "From arm's length the shading reads as smooth shadow, not stripes.",
+    "Every line tapers cleanly to nothing at its light end.",
+    "Spacing is even within each area.",
+    "The light comes from the same direction everywhere in the piece."
+   ],
+   "why": "The eye averages fine lines into a grey. A cut line throws back light along its bright walls but its floor and the shadow it casts look dark, so more, wider and crossed lines mean less flat bright surface and a darker tone. Tapering each line makes that grey fade smoothly, which the eye reads as a curved surface turning away from the light.",
+   "variations": [
+    "Stipple shading: rows of tiny graver nicks or punched dots instead of lines.",
+    "Bulino (very fine Italian-style) shading with a knife graver and hundreds of short lines.",
+    "Background shading with a lining graver for quick, even ruled tone.",
+    "Contrast shading on gun-style scroll, with darkened backgrounds behind bright scroll."
+   ],
+   "figs": [
+    {
+     "cap": "Shading: each line is deepest (widest) at the dark edge and tapers out as the graver lifts. Even-width lines look like stripes, not shadow.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.2,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.2,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tapered, following form",
+       "x": 82,
+       "y": 24,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "✗ even, flat lines",
+       "x": 238,
+       "y": 24,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M30,150 Q80,40 140,150",
+       "s": "silver",
+       "w": 1.4
+      },
+      {
+       "p": "M42,150 L46,110",
+       "s": "silver",
+       "w": 2.4
+      },
+      {
+       "p": "M51,149 L55,113",
+       "s": "silver",
+       "w": 2.1799999999999997
+      },
+      {
+       "p": "M60,148 L64,116",
+       "s": "silver",
+       "w": 1.96
+      },
+      {
+       "p": "M69,147 L73,119",
+       "s": "silver",
+       "w": 1.7399999999999998
+      },
+      {
+       "p": "M78,146 L82,122",
+       "s": "silver",
+       "w": 1.52
+      },
+      {
+       "p": "M87,145 L91,125",
+       "s": "silver",
+       "w": 1.2999999999999998
+      },
+      {
+       "p": "M96,144 L100,128",
+       "s": "silver",
+       "w": 1.0799999999999998
+      },
+      {
+       "p": "M105,143 L109,131",
+       "s": "silver",
+       "w": 0.8599999999999999
+      },
+      {
+       "p": "M114,142 L118,134",
+       "s": "silver",
+       "w": 0.6399999999999999
+      },
+      {
+       "p": "M186,150 Q236,40 296,150",
+       "s": "silver",
+       "w": 1.4
+      },
+      {
+       "l": [
+        198,
+        150,
+        202,
+        118
+       ],
+       "s": "silver",
+       "w": 1.0
+      },
+      {
+       "l": [
+        207,
+        150,
+        211,
+        118
+       ],
+       "s": "silver",
+       "w": 1.0
+      },
+      {
+       "l": [
+        216,
+        150,
+        220,
+        118
+       ],
+       "s": "silver",
+       "w": 1.0
+      },
+      {
+       "l": [
+        225,
+        150,
+        229,
+        118
+       ],
+       "s": "silver",
+       "w": 1.0
+      },
+      {
+       "l": [
+        234,
+        150,
+        238,
+        118
+       ],
+       "s": "silver",
+       "w": 1.0
+      },
+      {
+       "l": [
+        243,
+        150,
+        247,
+        118
+       ],
+       "s": "silver",
+       "w": 1.0
+      },
+      {
+       "l": [
+        252,
+        150,
+        256,
+        118
+       ],
+       "s": "silver",
+       "w": 1.0
+      },
+      {
+       "l": [
+        261,
+        150,
+        265,
+        118
+       ],
+       "s": "silver",
+       "w": 1.0
+      },
+      {
+       "l": [
+        270,
+        150,
+        274,
+        118
+       ],
+       "s": "silver",
+       "w": 1.0
+      },
+      {
+       "t": "deep at the dark edge, lifting out to light",
+       "x": 160,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      }
+     ]
+    },
+    {
+     "cap": "Building tone: open single lines, closer lines, a second layer crossed at 30–45°, then wider cuts in both layers.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "Tone ladder: one layer, then cross at 30–45°",
+       "x": 160,
+       "y": 18,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        14,
+        30,
+        66,
+        100
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "l": [
+        27.2,
+        34,
+        27.2,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        40.4,
+        34,
+        40.4,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        53.6,
+        34,
+        53.6,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        66.8,
+        34,
+        66.8,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "t": "light",
+       "x": 47,
+       "y": 146,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        90,
+        30,
+        66,
+        100
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "l": [
+        98.2,
+        34,
+        98.2,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        106.5,
+        34,
+        106.5,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        114.8,
+        34,
+        114.8,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        123.0,
+        34,
+        123.0,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        131.2,
+        34,
+        131.2,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        139.5,
+        34,
+        139.5,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        147.8,
+        34,
+        147.8,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "t": "mid",
+       "x": 123,
+       "y": 146,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        166,
+        30,
+        66,
+        100
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "l": [
+        174.2,
+        34,
+        174.2,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        182.5,
+        34,
+        182.5,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        190.8,
+        34,
+        190.8,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        199.0,
+        34,
+        199.0,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        207.2,
+        34,
+        207.2,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        215.5,
+        34,
+        215.5,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        223.8,
+        34,
+        223.8,
+        126
+       ],
+       "s": "silver",
+       "w": 0.9
+      },
+      {
+       "l": [
+        170,
+        50,
+        228,
+        26
+       ],
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "l": [
+        170,
+        62,
+        228,
+        38
+       ],
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "l": [
+        170,
+        74,
+        228,
+        50
+       ],
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "l": [
+        170,
+        86,
+        228,
+        62
+       ],
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "l": [
+        170,
+        98,
+        228,
+        74
+       ],
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "l": [
+        170,
+        110,
+        228,
+        86
+       ],
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "l": [
+        170,
+        122,
+        228,
+        98
+       ],
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "l": [
+        170,
+        134,
+        228,
+        110
+       ],
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "t": "dark",
+       "x": 199,
+       "y": 146,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        242,
+        30,
+        66,
+        100
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "l": [
+        248.0,
+        34,
+        248.0,
+        126
+       ],
+       "s": "silver",
+       "w": 1.3
+      },
+      {
+       "l": [
+        254.0,
+        34,
+        254.0,
+        126
+       ],
+       "s": "silver",
+       "w": 1.3
+      },
+      {
+       "l": [
+        260.0,
+        34,
+        260.0,
+        126
+       ],
+       "s": "silver",
+       "w": 1.3
+      },
+      {
+       "l": [
+        266.0,
+        34,
+        266.0,
+        126
+       ],
+       "s": "silver",
+       "w": 1.3
+      },
+      {
+       "l": [
+        272.0,
+        34,
+        272.0,
+        126
+       ],
+       "s": "silver",
+       "w": 1.3
+      },
+      {
+       "l": [
+        278.0,
+        34,
+        278.0,
+        126
+       ],
+       "s": "silver",
+       "w": 1.3
+      },
+      {
+       "l": [
+        284.0,
+        34,
+        284.0,
+        126
+       ],
+       "s": "silver",
+       "w": 1.3
+      },
+      {
+       "l": [
+        290.0,
+        34,
+        290.0,
+        126
+       ],
+       "s": "silver",
+       "w": 1.3
+      },
+      {
+       "l": [
+        296.0,
+        34,
+        296.0,
+        126
+       ],
+       "s": "silver",
+       "w": 1.3
+      },
+      {
+       "l": [
+        302.0,
+        34,
+        302.0,
+        126
+       ],
+       "s": "silver",
+       "w": 1.3
+      },
+      {
+       "l": [
+        246,
+        50,
+        304,
+        26
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        246,
+        62,
+        304,
+        38
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        246,
+        74,
+        304,
+        50
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        246,
+        86,
+        304,
+        62
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        246,
+        98,
+        304,
+        74
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        246,
+        110,
+        304,
+        86
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        246,
+        122,
+        304,
+        98
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        246,
+        134,
+        304,
+        110
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "t": "darkest",
+       "x": 275,
+       "y": 146,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "closer, wider and crossed lines = darker",
+       "x": 160,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "hand engraving shading cross hatching tutorial"
+  },
+  {
+   "id": "wriggle-cuts",
+   "discipline": "surface",
+   "title": "Wriggle cuts",
+   "level": 3,
+   "time": "A few sessions to learn",
+   "summary": "A zigzag line made by rocking a flat graver from corner to corner while it moves forward. Known as wriggle-work on Dutch and English pewter around 1680–1720, it is still used for borders, ring bands and quick, sparkly texture.",
+   "tools": [
+    "Flat graver 0.5–1.5 mm wide (1 mm is a good start)",
+    "Fine diamond and ceramic laps",
+    "Engraver's block or vice",
+    "Visor magnifier (2–3×) rather than a microscope"
+   ],
+   "materials": [
+    "Copper or brass practice plate",
+    "Silver strip 1–1.5 mm thick for a band",
+    "Marker for guide lines"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the flat",
+     "d": "Sharpen the face at about 45° with a short heel or no heel at all; many people find no heel slips less when wriggling. Put a tiny 45° chamfer on each corner of the heel: broken corners are the main cause of slips."
+    },
+    {
+     "t": "Mark a guide line",
+     "d": "Draw or lightly scribe the centre line of the wriggle. For a border, draw two light lines the width of the zigzag apart."
+    },
+    {
+     "t": "Set the start",
+     "d": "Hold the graver at a slightly steeper angle than for ordinary cutting and press one corner into the metal at the start of the line."
+    },
+    {
+     "t": "Rock and push",
+     "d": "Roll your wrist so the graver rocks onto the other corner, keeping light forward pressure. The corner that was cutting pivots while the other corner swings forward and bites. Rock back. Each rock adds one zag.",
+     "f": 0
+    },
+    {
+     "t": "Find the rhythm",
+     "d": "Keep the rocks even, like a slow metronome. Tight wriggles come from rocking with little forward push; push more and the zigzag opens out. Keep the spacing between nicks constant: big jumps are where slips happen.",
+     "f": 0
+    },
+    {
+     "t": "Follow curves",
+     "d": "On curves, turn the work under the graver as you go, as with any engraving, rather than steering with your hand."
+    },
+    {
+     "t": "Finish the line",
+     "d": "Ease off the push and stop on a rock so the last nick is the same size as the others. Do not drag the graver out."
+    },
+    {
+     "t": "Clean up",
+     "d": "Remove burrs lightly with a burnisher or fine abrasive. Heavy polishing rounds the sparkling facets."
+    }
+   ],
+   "specs": [
+    [
+     "Tool",
+     "Flat graver, about 1 mm wide"
+    ],
+    [
+     "Face",
+     "About 45°, polished"
+    ],
+    [
+     "Heel",
+     "Very short or none; tiny corner chamfers"
+    ],
+    [
+     "Tight or open",
+     "Set by forward push, not by rock size"
+    ],
+    [
+     "Magnification",
+     "Low (visor), so you see the rhythm"
+    ]
+   ],
+   "pitfalls": [
+    "Too little side tilt: the graver skates instead of biting. Rock further onto each corner.",
+    "Uneven spacing between nicks, which looks shaky and invites slips.",
+    "Chipped corners on the flat; re-sharpen as soon as the zigzag stops being bright.",
+    "Working under high magnification, where you lose the rhythm of the whole line."
+   ],
+   "tips": [
+    "Count or hum a steady beat while rocking; rhythm matters more than force.",
+    "Practise straight wriggles before curved ones, and wide flats before narrow ones.",
+    "Lock the engraving block so it doesn't turn while you rock, then unlock it for curves.",
+    "Use a round graver the same way for a softer, scalloped wriggle."
+   ],
+   "safety": [
+    "Keep the hand holding the work behind the graver's line of travel: a slipping graver drives deep, and puncture wounds in fingers are the commonest engraving injury.",
+    "Rocking cuts slip sideways as well as forward; keep the holding hand to the side and behind the cut.",
+    "Some engravers wear a cut-resistant glove on the holding hand when learning; it helps against slices, less against punctures."
+   ],
+   "eras": [
+    "celtic",
+    "roman",
+    "georgian",
+    "modern"
+   ],
+   "related": [
+    "hand-engraving",
+    "bright-cutting",
+    "banners-borders",
+    "graver-shapes"
+   ],
+   "prereqs": [
+    "hand-engraving"
+   ],
+   "practice": [
+    "Cut five 40 mm straight wriggle lines, each with a little more forward push than the last, and compare tight to open.",
+    "Cut a wriggle border around a 30 mm circle on copper.",
+    "Cut a wriggle band around a silver ring blank between two ruled lines.",
+    "Copy a tulip or bird from a piece of antique wriggle-work pewter (museum photos are fine) using only wriggle lines."
+   ],
+   "checks": [
+    "Every nick is the same size and the same distance apart.",
+    "Both sides of the zigzag line up along the guide lines.",
+    "The cuts are bright, with no skid marks between nicks.",
+    "Curves have the same rhythm as straight runs."
+   ],
+   "why": "A flat graver's edge is a straight line with two corners. Rolling it shifts the cut to one corner and lets the other swing forward, so the graver walks across the metal, cutting a short bright facet at each step. Because every facet is tilted, they catch the light at alternate angles, which is why wriggle-work sparkles from a short distance.",
+   "variations": [
+    "Open 'zipper' wriggle with heavy forward push.",
+    "Double wriggle: two rows sharing one centre line.",
+    "Round-graver wriggle for soft scallops.",
+    "Wriggle backgrounds behind raised or bright-cut motifs."
+   ],
+   "figs": [
+    {
+     "cap": "Wriggle cuts: a flat graver rocked from corner to corner while it moves forward. Less forward push makes a tight zigzag; more opens it out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,60 L26,52 L32,68 L38,52 L44,68 L50,52 L56,68 L62,52 L68,68 L74,52 L80,68 L86,52 L92,68 L98,52 L104,68 L110,52 L116,68 L122,52 L128,68 L134,52 L140,68 L146,52 L152,68 L158,52 L164,68 L170,52 L176,68 L182,52 L188,68 L194,52 L200,68 L206,52 L212,68 L218,52 L224,68 L230,52 L236,68 L242,52 L248,68 L254,52 L260,68 L266,52 L272,68 L278,52 L284,68 L290,52 L296,68",
+       "s": "silver",
+       "w": 1.6
+      },
+      {
+       "p": "M20,130 L32,118 L44,142 L56,118 L68,142 L80,118 L92,142 L104,118 L116,142 L128,118 L140,142 L152,118 L164,142 L176,118 L188,142 L200,118 L212,142 L224,118 L236,142 L248,118 L260,142 L272,118 L284,142 L296,118",
+       "s": "silver",
+       "w": 1.6
+      },
+      {
+       "t": "tight: rock fast, push little",
+       "x": 160,
+       "y": 92,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "open: same rock, more push",
+       "x": 160,
+       "y": 166,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        268,
+        92,
+        14,
+        18
+       ],
+       "s": "steel",
+       "f": "steel",
+       "o": 0.7
+      },
+      {
+       "p": "M262,100 Q275,86 288,100",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "rock",
+       "x": 275,
+       "y": 82,
+       "c": "ember",
+       "a": "m",
+       "z": 8
+      }
+     ]
+    }
+   ],
+   "vq": "wriggle cut engraving flat graver"
+  },
+  {
+   "id": "ring-inside-engraving",
+   "discipline": "surface",
+   "title": "Engraving inside rings",
+   "level": 4,
+   "time": "30–60 minutes per inscription once learned",
+   "summary": "Cutting names, dates and messages inside a band by hand. The surface is curved, cramped and often thin, so the work needs a narrowed or bent graver, a steady holder, careful layout around the circumference and shallow cuts that leave the ring strong.",
+   "tools": [
+    "V graver with the shank narrowed for 20–25 mm behind the tip, or a bent inside-ring graver",
+    "Small flat graver about 1 mm wide",
+    "Ring holder: wooden ring clamp, leather-lined holder, taped dowel or a rubber stopper on the engraving block",
+    "Ring mandrel and gauge",
+    "Dividers and a fine marker",
+    "Burnisher",
+    "Magnification"
+   ],
+   "materials": [
+    "Practice bands in copper or brass",
+    "Layout white or transfer wax",
+    "Masking tape"
+   ],
+   "steps": [
+    {
+     "t": "Size first, engrave last",
+     "d": "Do all sizing, soldering and polishing of the inside before engraving. Stretching or sizing afterwards distorts letters, and buffing afterwards rounds them away."
+    },
+    {
+     "t": "Measure the space",
+     "d": "Inner circumference is π × inner diameter: about 53 mm for a size N (UK) or size 6½ (US). Measure the band width and subtract at least 0.5 mm margin on each edge; on a comfort-fit band keep to the flatter centre. Mark the hallmark and avoid cutting over it.",
+     "f": 0
+    },
+    {
+     "t": "Lay out the text",
+     "d": "Count the letters and spaces and divide the available length. Rule faint top and bottom lines with dividers run off each edge. Centre the text on the top of the ring or start it just after the hallmark. Letters usually read the right way up when the ring is held with its top edge away from you; choose one direction and keep it for matching pairs."
+    },
+    {
+     "t": "Mount the ring",
+     "d": "Hold the ring in a clamp or on a taped dowel so your hand can turn it freely. Mask the outside with tape if it is set or polished."
+    },
+    {
+     "t": "Cut the part nearest you",
+     "d": "Work on the inside surface closest to you, through the open end, so the graver's handle clears the far wall. The narrowed shank is what makes this possible on small sizes.",
+     "f": 0
+    },
+    {
+     "t": "Turn the ring, not the hand",
+     "d": "Keep the graver hand still and rotate the ring into each curve. Cut a few letters, then rotate the ring to bring the next ones to the cutting zone."
+    },
+    {
+     "t": "Keep it shallow",
+     "d": "Cut letters about 0.05–0.15 mm deep: deep enough to read, shallow enough that the band keeps its strength and the letters do not catch dirt. On a thin band, under 1.3 mm, use a wider point and less depth rather than cutting deeper."
+    },
+    {
+     "t": "Clean up gently",
+     "d": "Remove burrs with a light burnisher stroke or a fine abrasive stick laid along the band. Never buff the inside after engraving."
+    }
+   ],
+   "specs": [
+    [
+     "Letter height",
+     "Usually 1.2–2 mm on a 3–6 mm band"
+    ],
+    [
+     "Edge margin",
+     "At least 0.5 mm each side"
+    ],
+    [
+     "Depth",
+     "About 0.05–0.15 mm"
+    ],
+    [
+     "Inner length",
+     "π × inner diameter (≈ 53 mm at UK N / US 6½)"
+    ],
+    [
+     "Graver",
+     "V point (105–120° reads well small), shank narrowed 20–25 mm behind tip"
+    ],
+    [
+     "Order",
+     "Size and polish, then lay out, then engrave"
+    ]
+   ],
+   "pitfalls": [
+    "Engraving before sizing, then stretching the ring and distorting the letters.",
+    "Running out of room: always lay out the full text before the first cut.",
+    "Letters wandering off the ruled lines on the curve; rotate more often.",
+    "Cutting too deep on a thin band and weakening it.",
+    "Slipping off the edge of the band and scoring the outside; mask it."
+   ],
+   "tips": [
+    "If you make the ring yourself, engrave the strip while it is still flat, before bending: it is far easier.",
+    "Write the text on tape around a mandrel at the same size to check fit before marking the ring.",
+    "Shorter words and initials with a date usually look better than long messages squeezed in.",
+    "Script and Roman both work; block capitals are easiest to read at under 1.5 mm."
+   ],
+   "safety": [
+    "Keep the hand holding the work behind the graver's line of travel: a slipping graver drives deep, and puncture wounds in fingers are the commonest engraving injury.",
+    "Gripping small rings for long periods strains the hand; use a holder so your grip can stay light.",
+    "Take breaks every half hour; repetitive small cuts are a common cause of wrist and thumb pain."
+   ],
+   "eras": [
+    "georgian",
+    "victorian",
+    "edwardian",
+    "modern"
+   ],
+   "related": [
+    "script-engraving",
+    "monogram-engraving",
+    "ring-sizing",
+    "engraving-layout"
+   ],
+   "prereqs": [
+    "monogram-engraving",
+    "engraving-layout"
+   ],
+   "practice": [
+    "Engrave your initials and a date inside a copper band, size N/6½ or larger.",
+    "Lay out a ten-letter word on tape around a mandrel and transfer it to a ring, checking centring.",
+    "Engrave the same message inside two bands as a matching pair, reading the same way.",
+    "Engrave a flat strip, then bend it into a ring and compare the effort with cutting inside a finished band."
+   ],
+   "checks": [
+    "The text is centred and evenly spaced around the band.",
+    "Letters sit between the ruled lines with clear margins at both edges.",
+    "Cuts are bright, shallow and free of burrs; the band still feels smooth.",
+    "The hallmark is untouched."
+   ],
+   "why": "Inside a ring the surface curves away from the graver and the far wall blocks the handle, so the cut has to be made close to you with a slim tool. Turning the ring keeps the graver at a constant angle to the surface, which is what keeps depth and line width even around a curve.",
+   "variations": [
+    "Engraving the flat strip before forming the ring.",
+    "Hidden messages under a stone or on the outside of a signet's shank.",
+    "Machine methods: inside-ring engraving machines, pantographs and lasers, which are faster but look different from hand-cut letters.",
+    "Fingerprint or handwriting engraved from a customer's sample."
+   ],
+   "figs": [
+    {
+     "cap": "Engraving inside a ring: a graver narrowed behind the tip clears the far wall. Cut on the part of the inside nearest you and turn the ring, not your hand.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        110,
+        95,
+        62
+       ],
+       "s": "gold",
+       "w": 10,
+       "o": 0.85
+      },
+      {
+       "c": [
+        110,
+        95,
+        57
+       ],
+       "s": "mith",
+       "w": 0.8,
+       "d": true
+      },
+      {
+       "p": "M70,140 Q110,158 150,140",
+       "s": "void",
+       "w": 2
+      },
+      {
+       "t": "cut zone",
+       "x": 110,
+       "y": 128,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M300,40 L200,120 L150,150",
+       "s": "steel",
+       "w": 6
+      },
+      {
+       "p": "M200,120 L150,150",
+       "s": "steel",
+       "w": 2.5
+      },
+      {
+       "t": "narrowed shank",
+       "x": 272,
+       "y": 108,
+       "c": "steel",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "keep 0.5 mm clear of each edge",
+       "x": 316,
+       "y": 176,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "p": "M110,20 A60,60 0 0,1 168,70",
+       "s": "ember",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "turn the ring",
+       "x": 160,
+       "y": 22,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "hand engraving inside ring by hand"
+  },
+  {
+   "id": "inlay-channel",
+   "discipline": "surface",
+   "title": "Cutting a gold or silver inlay channel",
+   "level": 5,
+   "time": "1–3 hours for a short line",
+   "summary": "Engraving a narrow, undercut channel and hammering fine gold or fine silver wire into it so it locks permanently, then levelling it flush. It is the line-inlay method used on rings, knives and firearms, and pairs with engraving to add a second colour.",
+   "tools": [
+    "90° V or square graver",
+    "Flat gravers about 0.3–0.5 mm wide",
+    "Small onglette (or knife) graver for undercutting",
+    "Brass or copper setting punch with a cross-filed face, slightly wider than the wire",
+    "Smooth flat planishing punch",
+    "Small chasing hammer or a pneumatic engraver with a punch",
+    "Scraper, fine files and stones",
+    "Draw plate (carbide preferred)",
+    "Magnification"
+   ],
+   "materials": [
+    "Fine (24 ct) gold or fine (999) silver wire, about 0.3–0.45 mm (0.013–0.017 in)",
+    "Base metal harder than the inlay: sterling, steel, copper or bronze",
+    "Practice plates"
+   ],
+   "steps": [
+    {
+     "t": "Choose metals that work",
+     "d": "The inlay must be softer than the base: fine gold into silver, steel or copper; fine silver into copper, bronze or steel. Do every soldering job on the piece before inlaying, because heat can loosen, discolour or alloy the inlay."
+    },
+    {
+     "t": "Draw and anneal the wire",
+     "d": "Draw the wire down to size and anneal it fully, then cool and clean it. Soft wire flows into the undercut; hard wire springs back out."
+    },
+    {
+     "t": "Cut the channel",
+     "d": "Cut along the line with the V or square graver, then follow it with a flat graver to make a flat-bottomed groove with near-vertical walls. Aim for a depth about half the wire's diameter and a width a little less than the wire.",
+     "f": 0
+    },
+    {
+     "t": "Undercut the walls",
+     "d": "With a small onglette lift a fine curl along the bottom of each wall so the groove is wider at the bottom than at the top, a shallow dovetail. A big dovetail is not needed; a clean, continuous undercut is.",
+     "f": 0
+    },
+    {
+     "t": "Add tooth to the floor",
+     "d": "Optionally raise small burrs in the floor with light cross-cuts from a fine graver, so the gold has something extra to grip."
+    },
+    {
+     "t": "Tack the wire",
+     "d": "Lay the end of the wire over the channel and tap it in with the textured punch for a few millimetres. Move along a little at a time, tacking the wire into the groove before setting it fully."
+    },
+    {
+     "t": "Drive it home",
+     "d": "Go back along the line with firmer blows so the wire spreads into the undercut on both sides. Trim the end with a sharp graver and tuck it in. At corners, cut the wire and start a new piece rather than bending it sharply.",
+     "f": 0
+    },
+    {
+     "t": "Level and finish",
+     "d": "Planish lightly with the smooth punch, then scrape, file and stone the inlay flush with the surface. Polish lightly. You can engrave detail into the gold afterwards.",
+     "f": 0
+    }
+   ],
+   "specs": [
+    [
+     "Channel depth",
+     "About half the wire diameter"
+    ],
+    [
+     "Wire",
+     "Fine gold or fine silver, annealed, 0.3–0.45 mm"
+    ],
+    [
+     "Undercut",
+     "Small curl along each bottom edge (shallow dovetail)"
+    ],
+    [
+     "Punch",
+     "Brass or copper, cross-filed face, slightly wider than the wire"
+    ],
+    [
+     "Rule",
+     "Inlay softer than base; solder before inlaying"
+    ]
+   ],
+   "pitfalls": [
+    "Wire that is not fully annealed, which springs out of the groove.",
+    "A channel wider than the wire, so nothing locks.",
+    "Uneven or broken undercut, so sections lift when levelled.",
+    "Filing the inlay flush before it is fully driven home.",
+    "Inlaying before soldering, then ruining it with heat."
+   ],
+   "tips": [
+    "Test the wire in the channel before setting: it should sit proud and just too wide to drop in.",
+    "Use a brass punch: steel punches can cut the soft gold.",
+    "A short heel on the flat graver helps around scroll curves; a longer one keeps straight channels straight.",
+    "Keep the gold scraps and filings: fine gold dust is valuable and recyclable."
+   ],
+   "safety": [
+    "Keep the hand holding the work behind the graver's line of travel: a slipping graver drives deep, and puncture wounds in fingers are the commonest engraving injury.",
+    "Wear eye protection when hammering punches; chips of steel or gold can fly.",
+    "Hold the work in a vice or block, not in your hand, while hammering."
+   ],
+   "eras": [
+    "roman",
+    "viking",
+    "mughal",
+    "japan-edo",
+    "modern"
+   ],
+   "related": [
+    "inlay",
+    "damascene",
+    "hand-engraving",
+    "graver-shapes"
+   ],
+   "prereqs": [
+    "hand-engraving",
+    "graver-shapes"
+   ],
+   "practice": [
+    "Cut and inlay a 20 mm straight line of fine silver wire into copper.",
+    "Inlay a gold line into a gentle curve on copper, then a full circle, joining the ends neatly.",
+    "Inlay a short border on a silver ring blank, then engrave a small leaf onto the gold.",
+    "Section a practice inlay with a saw and look at the undercut under magnification."
+   ],
+   "checks": [
+    "The inlay cannot be lifted with a fingernail or a graver point at any spot.",
+    "The surface is flush with no gaps at the edges under 10×.",
+    "Line width is even and corners are sharp.",
+    "A sectioned test piece shows the gold filling the undercut."
+   ],
+   "why": "Soft annealed fine metal flows under hammer blows like stiff clay. Driven into a groove that is wider at the bottom than the top, it spreads into the undercut and cannot be pulled back out through the narrower opening. Hammering also work-hardens it, so it stays put.",
+   "variations": [
+    "Sheet (pocket) inlay: a chiselled, undercut cavity filled with sheet slightly thicker than the cavity is deep.",
+    "Damascene (overlay): gold hammered onto a cross-hatched surface rather than into a channel.",
+    "Japanese nunome zōgan, a fine cross-hatched overlay used on sword fittings.",
+    "Punched-groove inlay for very fine wire, raising burrs with a liner and closing them with a matting punch."
+   ],
+   "figs": [
+    {
+     "cap": "An inlay channel in section: cut the groove, lift a small curl along each bottom corner to undercut it, then hammer in annealed fine gold or silver so it spreads into the undercut and locks.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "1. groove",
+       "x": 55,
+       "y": 22,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "2. undercut",
+       "x": 160,
+       "y": 22,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "3. set & level",
+       "x": 265,
+       "y": 22,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        10,
+        50,
+        90,
+        60
+       ],
+       "f": "silver",
+       "o": 0.55
+      },
+      {
+       "p": "M42,50 L46,74 L64,74 L68,50 Z",
+       "s": "silver",
+       "w": 1.2,
+       "f": "void"
+      },
+      {
+       "r": [
+        115,
+        50,
+        90,
+        60
+       ],
+       "f": "silver",
+       "o": 0.55
+      },
+      {
+       "p": "M147,50 L149,74 L143,80 L177,80 L171,74 L173,50 Z",
+       "s": "silver",
+       "w": 1.2,
+       "f": "void"
+      },
+      {
+       "p": "M143,80 L149,74 M177,80 L171,74",
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "r": [
+        220,
+        50,
+        90,
+        60
+       ],
+       "f": "silver",
+       "o": 0.55
+      },
+      {
+       "p": "M252,50 L254,74 L248,80 L282,80 L276,74 L278,50 Z",
+       "s": "silver",
+       "w": 1.2,
+       "f": "gold"
+      },
+      {
+       "l": [
+        220,
+        50,
+        310,
+        50
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "t": "depth ≈ half the wire",
+       "x": 62,
+       "y": 128,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "dovetail grips",
+       "x": 160,
+       "y": 128,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "flush, then polish",
+       "x": 265,
+       "y": 128,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        160,
+        156,
+        9
+       ],
+       "s": "gold",
+       "w": 1,
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "t": "wire a little wider than the top of the groove",
+       "x": 160,
+       "y": 176,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "gold wire inlay engraving channel undercut"
+  },
+  {
+   "id": "banners-borders",
+   "discipline": "surface",
+   "title": "Engraved banners, ribbons and borders",
+   "level": 3,
+   "time": "1–2 hours to lay out and cut a design",
+   "summary": "Framing work with ruled, rope, bead and bright-cut borders, and carrying lettering on scrolling ribbon banners that fold back on themselves. Borders tie a piece together; banners give lettering a place to sit on lockets, trophies and signet rings.",
+   "tools": [
+    "V graver",
+    "Flat graver for bright-cut borders",
+    "Lining graver (optional) for parallel lines",
+    "Dividers or a scratch gauge",
+    "Circle and ellipse templates",
+    "Engraver's block",
+    "Magnification"
+   ],
+   "materials": [
+    "Copper practice plates",
+    "Layout white or transfer wax",
+    "Tracing paper"
+   ],
+   "steps": [
+    {
+     "t": "Pick a border to suit the piece",
+     "d": "Single or double ruled lines suit plain modern work; rope borders (short slanted cuts) and bead borders suit Victorian and traditional pieces; bright-cut zigzags suit silver and wedding bands. A border should be quieter than the main design.",
+     "f": 0
+    },
+    {
+     "t": "Rule the border lines",
+     "d": "Run dividers or a scratch gauge along the edge of the piece to scribe faint lines at an even distance. On round pieces use a circle template or dividers from the centre."
+    },
+    {
+     "t": "Cut the border",
+     "d": "Cut the main ruled lines first in single, steady passes, turning the work for curves. Then cut the repeated units, rope slants or bead dots, spacing them with dividers so they meet evenly at the join.",
+     "f": 0
+    },
+    {
+     "t": "Fit the banner to the words",
+     "d": "Write the lettering first, then draw a single centre curve under it long enough to hold the words. Draw the two ribbon edges an equal distance above and below that curve.",
+     "f": 0
+    },
+    {
+     "t": "Fold the ends",
+     "d": "At each end bring the ribbon back under itself with a short diagonal fold, then finish it with a swallowtail notch. The folded-back part is the back of the ribbon.",
+     "f": 0
+    },
+    {
+     "t": "Set the letters square to the curve",
+     "d": "Each letter's upright axis should point at the centre of the curve's bend, so letters fan out on arcs. Keep letter heights to about two-thirds of the ribbon width."
+    },
+    {
+     "t": "Cut the banner",
+     "d": "Cut the ribbon outlines, then the lettering, then shade the turned-back parts with close lines or cross-hatching so they read darker than the front."
+    },
+    {
+     "t": "Unify",
+     "d": "Step back and check the balance: borders even, banner centred, shading consistent with one light direction."
+    }
+   ],
+   "specs": [
+    [
+     "Border spacing",
+     "Even all round, set with dividers"
+    ],
+    [
+     "Letter height",
+     "About two-thirds of ribbon width"
+    ],
+    [
+     "Letter axis",
+     "Square to the ribbon's curve"
+    ],
+    [
+     "Turn-backs",
+     "Shaded darker than the front"
+    ],
+    [
+     "Order",
+     "Border lines, border units, banner outline, letters, shading"
+    ]
+   ],
+   "pitfalls": [
+    "Rope or bead units that don't meet evenly where the border joins; space them out with dividers first.",
+    "Banner edges that pinch or swell because they weren't drawn from one centre line.",
+    "Letters standing vertical on a curved ribbon, so they look like they are falling over.",
+    "A border busier than the design inside it."
+   ],
+   "tips": [
+    "Draw banners on tracing paper and flip them to check symmetry.",
+    "On a ring or bangle, wrap the border design on paper around the piece to check the repeat.",
+    "Odd numbers of repeated units around a centre ornament usually look better than even ones.",
+    "A plain double-line border can rescue a design that feels unfinished."
+   ],
+   "safety": [
+    "Keep the hand holding the work behind the graver's line of travel: a slipping graver drives deep, and puncture wounds in fingers are the commonest engraving injury.",
+    "Long border runs tempt fast cuts; keep each stroke short and controlled."
+   ],
+   "eras": [
+    "georgian",
+    "victorian",
+    "edwardian",
+    "modern"
+   ],
+   "related": [
+    "engraving-layout",
+    "monogram-engraving",
+    "engraving-shading",
+    "wriggle-cuts",
+    "bright-cutting"
+   ],
+   "prereqs": [
+    "engraving-layout",
+    "hand-engraving"
+   ],
+   "practice": [
+    "Cut a double-ruled border with a rope border between the lines around a 40 mm square.",
+    "Cut a bead border around a 30 mm circle with the dots meeting evenly.",
+    "Draw and cut a ribbon banner with one fold at each end and a four-letter word in it.",
+    "Engrave a locket front with a border, a central monogram and a small banner underneath."
+   ],
+   "checks": [
+    "Border lines are parallel and evenly spaced all round.",
+    "Repeated units are even and meet cleanly at the join.",
+    "The banner's edges stay parallel and its folds look like folded ribbon.",
+    "Letters fan out square to the curve and are centred in the banner."
+   ],
+   "why": "Borders give the eye a frame, so the centre design looks deliberate and complete. A ribbon only reads as ribbon if its two edges are parallel and its back is darker than its front: those are the cues the eye uses to understand a folded strip.",
+   "variations": [
+    "Bright-cut zigzag or leaf borders on silver.",
+    "Wriggle borders for a quick sparkling frame.",
+    "Greek key and other geometric borders laid out on a grid.",
+    "Rolled scroll banners with a curl at each end instead of a swallowtail."
+   ],
+   "figs": [
+    {
+     "cap": "A ribbon banner: two parallel edges follow one centre curve, the ends fold back with a swallowtail notch, and the turned-back parts are shaded darker so they read as the reverse of the ribbon.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M70,76 Q160,46 250,76",
+       "s": "muted",
+       "w": 0.6,
+       "d": true,
+       "o": 0.5
+      },
+      {
+       "p": "M70,58 Q160,28 250,58",
+       "s": "silver",
+       "w": 1.4
+      },
+      {
+       "p": "M70,82 Q160,52 250,82",
+       "s": "silver",
+       "w": 1.4
+      },
+      {
+       "p": "M70,58 L50,78 L70,82",
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "p": "M250,58 L270,78 L250,82",
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "p": "M50,78 L20,78 L34,92 L20,106 L58,106 L70,82",
+       "s": "silver",
+       "w": 1.4
+      },
+      {
+       "p": "M270,78 L300,78 L286,92 L300,106 L262,106 L250,82",
+       "s": "silver",
+       "w": 1.4
+      },
+      {
+       "l": [
+        26,
+        80,
+        30,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        31,
+        80,
+        35,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        36,
+        80,
+        40,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        41,
+        80,
+        45,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        46,
+        80,
+        50,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        51,
+        80,
+        55,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        56,
+        80,
+        60,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        262,
+        80,
+        266,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        267,
+        80,
+        271,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        272,
+        80,
+        276,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        277,
+        80,
+        281,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        282,
+        80,
+        286,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        287,
+        80,
+        291,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "l": [
+        292,
+        80,
+        296,
+        104
+       ],
+       "s": "silver",
+       "w": 0.7
+      },
+      {
+       "t": "FIDELIS",
+       "x": 160,
+       "y": 63,
+       "c": "mith",
+       "a": "m",
+       "z": 12
+      },
+      {
+       "t": "letters stand square to the curve",
+       "x": 160,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "turn-back",
+       "x": 40,
+       "y": 124,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "swallowtail",
+       "x": 286,
+       "y": 124,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        20,
+        150,
+        300,
+        150
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        20,
+        156,
+        300,
+        156
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        24,
+        160,
+        30,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        32,
+        160,
+        38,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        40,
+        160,
+        46,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        48,
+        160,
+        54,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        56,
+        160,
+        62,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        64,
+        160,
+        70,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        72,
+        160,
+        78,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        80,
+        160,
+        86,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        88,
+        160,
+        94,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        96,
+        160,
+        102,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        104,
+        160,
+        110,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        112,
+        160,
+        118,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        120,
+        160,
+        126,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        128,
+        160,
+        134,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        136,
+        160,
+        142,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        144,
+        160,
+        150,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        152,
+        160,
+        158,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        160,
+        160,
+        166,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        168,
+        160,
+        174,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        176,
+        160,
+        182,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        184,
+        160,
+        190,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        192,
+        160,
+        198,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        200,
+        160,
+        206,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        208,
+        160,
+        214,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        216,
+        160,
+        222,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        224,
+        160,
+        230,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        232,
+        160,
+        238,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        240,
+        160,
+        246,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        248,
+        160,
+        254,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        256,
+        160,
+        262,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        264,
+        160,
+        270,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        272,
+        160,
+        278,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        280,
+        160,
+        286,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        288,
+        160,
+        294,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        296,
+        160,
+        302,
+        170
+       ],
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "t": "double-line and rope borders",
+       "x": 160,
+       "y": 146,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      }
+     ]
+    }
+   ],
+   "vq": "engraving ribbon banner border hand engraving"
+  },
+  {
+   "id": "lettering-ladder",
+   "discipline": "surface",
+   "title": "The lettering ladder",
+   "level": 2,
+   "time": "15 minutes a day over months",
+   "summary": "A graded series of lettering exercises that takes you from straight lines to finished inscriptions. Each rung uses only the skills below it, so you always know what to practise next and when you are ready to move on.",
+   "tools": [
+    "Square or 90° V graver",
+    "120° V or onglette for thick strokes",
+    "Flat graver about 1 mm",
+    "Engraver's block",
+    "Dividers, ruler and protractor",
+    "Magnification"
+   ],
+   "materials": [
+    "Copper practice plates 40 × 40 × 1.5–2 mm (several)",
+    "Layout white or transfer wax",
+    "Graph paper and pencil",
+    "A notebook to log each session"
+   ],
+   "steps": [
+    {
+     "t": "Rung 1: straight lines",
+     "d": "Cut rows of parallel straight lines 30 mm long at an even depth, without scooping in or out at the ends. Then cut lines that start, run and stop exactly on marks.",
+     "f": 0
+    },
+    {
+     "t": "Rung 2: curves and circles",
+     "d": "Cut arcs, S-curves and full circles at an even width by turning the plate, not your hand. Close each circle where it began."
+    },
+    {
+     "t": "Rung 3: the line of beauty",
+     "d": "Cut a curve that goes thin, thick, thin: cut a hairline first, then go over its middle again rolling the graver onto its side to widen it. This one stroke is the heart of script and shaded lettering."
+    },
+    {
+     "t": "Rung 4: block capitals",
+     "d": "Cut sans-serif capitals at 6 mm tall. Learn them in families: straight letters (H I L T E F), then round letters (O C G Q D S), then diagonal letters (A V W M N K X Y Z). Keep every stroke the same width.",
+     "f": 1
+    },
+    {
+     "t": "Rung 5: Roman capitals",
+     "d": "Add thick and thin: downstrokes and right-hand diagonals thick, horizontals and left diagonals thin, serifs flicked out with the graver point. Let round letters overshoot the guide lines slightly so they look the same height.",
+     "f": 1
+    },
+    {
+     "t": "Rung 6: lowercase and numbers",
+     "d": "Cut Roman lowercase and the numbers 0–9 at 4 mm, then 2 mm, using an x-height line."
+    },
+    {
+     "t": "Rung 7: script",
+     "d": "Cut a script alphabet with a fixed slant, commonly between 45° and 55° from the baseline: thick downstrokes, hairline upstrokes, smooth joins. Use the script guide for details."
+    },
+    {
+     "t": "Rung 8: words and spacing",
+     "d": "Cut whole words and space them by eye so the gaps look even, not by measuring: round letters sit closer, straight letters further apart. Practise test words like 'minimum' and 'hamburgefonts' that mix every letter shape."
+    },
+    {
+     "t": "Rung 9: real pieces",
+     "d": "Move to curved surfaces and small sizes: a monogram on a pendant, a name inside a ring, a word in a banner. Log each piece and what you would change."
+    }
+   ],
+   "specs": [
+    [
+     "Daily practice",
+     "About 15 minutes, every day"
+    ],
+    [
+     "Starting size",
+     "6–8 mm capitals, then 4 mm, then 2 mm"
+    ],
+    [
+     "Script slant",
+     "Fixed, commonly 45–55° from the baseline"
+    ],
+    [
+     "Move up when",
+     "Checks pass in three sessions in a row"
+    ],
+    [
+     "Practice plate",
+     "Copper 40 × 40 × 1.5–2 mm"
+    ]
+   ],
+   "pitfalls": [
+    "Jumping to script before you can cut a clean straight line.",
+    "Spacing letters by measurement, which makes words look patchy.",
+    "Practising long sessions now and then instead of short daily ones.",
+    "Only practising letters you like; the awkward ones (S, R, K, g) need the most work."
+   ],
+   "tips": [
+    "Draw each exercise on graph paper first; if you can't draw it, you can't cut it.",
+    "Turn the plate upside down to judge spacing; the letters become shapes and gaps stand out.",
+    "Date every practice plate and keep them; looking back is the best motivation.",
+    "Copy lettering from good old engraved silver and printed type rather than inventing styles too early."
+   ],
+   "safety": [
+    "Keep the hand holding the work behind the graver's line of travel: a slipping graver drives deep, and puncture wounds in fingers are the commonest engraving injury.",
+    "Stop when your hand tires; tired hands slip."
+   ],
+   "eras": [
+    "georgian",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "script-engraving",
+    "monogram-engraving",
+    "ring-inside-engraving",
+    "engraving-layout"
+   ],
+   "prereqs": [
+    "hand-engraving"
+   ],
+   "practice": [
+    "Rungs 1–3: one plate of lines, one of curves and circles, one of lines of beauty.",
+    "Rungs 4–5: the full capital alphabet in block, then in Roman, at 6 mm.",
+    "Rungs 6–8: your name and a date in Roman lowercase, then in script, at 4 mm and 2 mm.",
+    "Rung 9: a pendant monogram and a ring inscription."
+   ],
+   "checks": [
+    "Straight lines have the same depth from end to end.",
+    "Letters of one family match in width and stroke weight.",
+    "Round letters look the same height as flat ones.",
+    "Spacing looks even when the plate is turned upside down."
+   ],
+   "why": "Lettering is a few strokes repeated: straights, curves and the swelling line of beauty. Mastering each stroke alone, then combining them in families, means each new letter reuses movements your hands already know, so progress compounds instead of starting over with every style.",
+   "variations": [
+    "Old English (blackletter) as an advanced rung after script.",
+    "Block letters cut out as double outlines and then shaded.",
+    "Reverse lettering for seals and signet rings.",
+    "Lettering with a lining or bright-cut graver for a different sparkle."
+   ],
+   "figs": [
+    {
+     "cap": "The lettering ladder: each rung uses only skills from the rungs below it. Move up when your checks pass three sessions in a row.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "The lettering ladder",
+       "x": 160,
+       "y": 16,
+       "c": "mith",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        40,
+        160,
+        120,
+        160
+       ],
+       "s": "steel",
+       "w": 1.6
+      },
+      {
+       "t": "1 straight lines",
+       "x": 132,
+       "y": 164,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        40,
+        144,
+        120,
+        144
+       ],
+       "s": "steel",
+       "w": 1.6
+      },
+      {
+       "t": "2 curves & circles",
+       "x": 132,
+       "y": 148,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        40,
+        128,
+        120,
+        128
+       ],
+       "s": "steel",
+       "w": 1.6
+      },
+      {
+       "t": "3 line of beauty",
+       "x": 132,
+       "y": 132,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        40,
+        112,
+        120,
+        112
+       ],
+       "s": "steel",
+       "w": 1.6
+      },
+      {
+       "t": "4 block capitals",
+       "x": 132,
+       "y": 116,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        40,
+        96,
+        120,
+        96
+       ],
+       "s": "steel",
+       "w": 1.6
+      },
+      {
+       "t": "5 Roman capitals",
+       "x": 132,
+       "y": 100,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        40,
+        80,
+        120,
+        80
+       ],
+       "s": "steel",
+       "w": 1.6
+      },
+      {
+       "t": "6 lowercase & numbers",
+       "x": 132,
+       "y": 84,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        40,
+        64,
+        120,
+        64
+       ],
+       "s": "steel",
+       "w": 1.6
+      },
+      {
+       "t": "7 script",
+       "x": 132,
+       "y": 68,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        40,
+        48,
+        120,
+        48
+       ],
+       "s": "steel",
+       "w": 1.6
+      },
+      {
+       "t": "8 words & spacing",
+       "x": 132,
+       "y": 52,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        40,
+        32,
+        120,
+        32
+       ],
+       "s": "steel",
+       "w": 1.6
+      },
+      {
+       "t": "9 real pieces",
+       "x": 132,
+       "y": 36,
+       "c": "gold",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        40,
+        168,
+        40,
+        26
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "l": [
+        120,
+        168,
+        120,
+        26
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "climb a rung when the checks pass three times running",
+       "x": 160,
+       "y": 178,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      }
+     ]
+    },
+    {
+     "cap": "Roman capitals on a grid: verticals and the sides of round letters cut thick, horizontals thin, serifs flicked out with the graver point. Round letters sit slightly over the guide lines so they look the same height.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        20,
+        50,
+        300,
+        50
+       ],
+       "s": "mith",
+       "w": 0.8,
+       "d": true
+      },
+      {
+       "l": [
+        20,
+        130,
+        300,
+        130
+       ],
+       "s": "mith",
+       "w": 0.8,
+       "d": true
+      },
+      {
+       "l": [
+        50,
+        50,
+        50,
+        130
+       ],
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "l": [
+        90,
+        50,
+        90,
+        130
+       ],
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "l": [
+        50,
+        90,
+        90,
+        90
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "l": [
+        40,
+        50,
+        60,
+        50
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        80,
+        50,
+        100,
+        50
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        40,
+        130,
+        60,
+        130
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "l": [
+        80,
+        130,
+        100,
+        130
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "c": [
+        160,
+        90,
+        42
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "p": "M130.3,60.3 A42,42 0 0,0 130.3,119.7",
+       "s": "silver",
+       "w": 4.5
+      },
+      {
+       "p": "M189.7,60.3 A42,42 0 0,1 189.7,119.7",
+       "s": "silver",
+       "w": 4.5
+      },
+      {
+       "l": [
+        236,
+        130,
+        256,
+        50
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "l": [
+        256,
+        50,
+        276,
+        130
+       ],
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "l": [
+        244,
+        102,
+        270,
+        102
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "t": "O overshoots",
+       "x": 160,
+       "y": 150,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "thick down,",
+       "x": 70,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "thick on the right",
+       "x": 256,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "thin across",
+       "x": 70,
+       "y": 161,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "hand engraving lettering practice exercises"
+  }
+ ],
+ "paths": [
+  {
+   "id": "engraver",
+   "name": "The engraver's road",
+   "glyph": "⟋",
+   "accent": "C9D6E3",
+   "blurb": "From a sharp graver to inlaid, shaded and lettered work: the order a teacher would set it.",
+   "steps": [
+    "graver-sharpening",
+    "graver-shapes",
+    "hand-engraving",
+    "engraving-layout",
+    "lettering-ladder",
+    "wriggle-cuts",
+    "bright-cutting",
+    "banners-borders",
+    "monogram-engraving",
+    "script-engraving",
+    "engraving-shading",
+    "ring-inside-engraving",
+    "inlay-channel"
+   ]
+  }
+ ],
+ "fixes": [
+  {
+   "group": "Engraving",
+   "sym": "Shading looks like stripes, not shadow",
+   "why": "The lines are too far apart or all the same width.",
+   "fix": "Cut lines closer, start each deep at the dark edge and let it taper out; add a crossed layer only in the darkest part.",
+   "ids": [
+    "engraving-shading"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Wriggle cut keeps slipping",
+   "why": "The flat's corners are chipped, the heel is too long, or the nick spacing is uneven.",
+   "fix": "Re-sharpen with tiny chamfers on the heel corners, shorten or remove the heel, and keep a steady rocking rhythm.",
+   "ids": [
+    "wriggle-cuts",
+    "graver-shapes"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Inlaid gold lifts when filed flush",
+   "why": "The channel lacks a continuous undercut, the wire wasn't annealed, or it wasn't driven home before filing.",
+   "fix": "Remove it, re-cut the undercut along both walls, anneal fresh wire and set it fully before levelling.",
+   "ids": [
+    "inlay-channel"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Ring inscription ran out of room",
+   "why": "The text was cut before laying out the whole message around the circumference.",
+   "fix": "Measure the inner length (π × diameter), lay out all letters on tape first, then transfer and cut.",
+   "ids": [
+    "ring-inside-engraving",
+    "engraving-layout"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Graver won't turn on tight curves",
+   "why": "The heel is too long or the shank is too wide near the tip.",
+   "fix": "Shorten the heel to about 0.2–0.5 mm and narrow the shank behind the tip.",
+   "ids": [
+    "graver-shapes"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Letters on a banner look like they are falling over",
+   "why": "They were cut upright instead of square to the ribbon's curve.",
+   "fix": "Re-lay out with each letter's axis pointing at the centre of the curve's bend.",
+   "ids": [
+    "banners-borders"
+   ]
+  }
+ ]
+}

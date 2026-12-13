@@ -1,0 +1,2388 @@
+{
+ "techniques": [
+  {
+   "id": "casting-metals-compared",
+   "discipline": "casting",
+   "title": "Casting bronze, silver and gold compared",
+   "level": 4,
+   "time": "Reference, then a test day per metal",
+   "summary": "The same lost-wax process behaves differently in each metal. Bronze runs hot and oxidises, sterling loses heat fast and firescales, and gold is dense, costly and splits into alloys with very different melting points. This guide sets the three side by side so you can move a design from one metal to another without guessing.",
+   "tools": [
+    "Burnout kiln with a controller",
+    "Casting machine (vacuum or centrifugal)",
+    "A separate crucible for each metal and alloy",
+    "Pyrometer or thermocouple for the melt, if you have one",
+    "Scales reading to 0.01 g",
+    "Casting log"
+   ],
+   "materials": [
+    "Casting grain from a known supplier, with its data sheet",
+    "Gypsum-bonded investment (and phosphate-bonded for palladium white gold)",
+    "Flux for precious metals (boric acid or borax)",
+    "Charcoal or a reducing cover flux for bronze"
+   ],
+   "steps": [
+    {
+     "t": "Start from the data sheet",
+     "d": "Every casting alloy has a melting range (solidus to liquidus), a recommended pour temperature and a suggested flask range. Read it before you cast. The numbers in this guide are typical values to plan with, not replacements for your supplier's sheet.",
+     "f": 0
+    },
+    {
+     "t": "Know the melting ranges",
+     "d": "Sterling melts between about 802 and 893 °C. An 18 ct yellow casting alloy melts at about 860–900 °C. A tin bronze of 90% copper and 10% tin is fully liquid at about 1040 °C. Nickel-free palladium white golds can melt at 1250–1300 °C, far above the others.",
+     "f": 0
+    },
+    {
+     "t": "Set the pour temperature",
+     "d": "Pour about 50–110 °C above the liquidus for vacuum casting and about 30–70 °C above for centrifugal casting, using less superheat for heavy, simple pieces. Typical pours: sterling about 980–1040 °C, 18 ct yellow about 1000 °C, tin bronze about 1090–1100 °C."
+    },
+    {
+     "t": "Set the flask temperature",
+     "d": "Use the coolest flask that still fills. Heavy, simple pieces cast at about 425–540 °C and fine, detailed work at about 595–700 °C. White golds sit at the high end. Bronze casters usually keep the flask around 480–540 °C, because the hot metal already strains the investment."
+    },
+    {
+     "t": "Silver: fight heat loss and oxygen",
+     "d": "Sterling conducts heat very well, so thin sections freeze quickly; feed generously and use a warmer flask for fine work. Its copper oxidises into firescale, so melt under a reducing flame with a little boric acid and do not hold it molten for longer than needed."
+    },
+    {
+     "t": "Gold: fight cost and contamination",
+     "d": "Gold is about 1.5 times as dense as sterling, so the same wax needs far more metal by weight and pushes harder on the mould. Keep a crucible per alloy and colour, because a trace of nickel white gold spoils yellow gold. Red and rose golds should be quenched promptly to stay soft."
+    },
+    {
+     "t": "Bronze: fight tin loss and scale",
+     "d": "Bronze needs the highest heat of the three and oxidises fast. Melt quickly, keep the melt covered with charcoal or a cover flux, stir before pouring and top up with fresh metal so the tin content does not drift. Expect a dark scale that needs pickling or blasting."
+    },
+    {
+     "t": "Watch the investment limit",
+     "d": "Ordinary gypsum-bonded investment starts to break down at high temperatures and gives off sulphur gases. That shows up as gas porosity, dark scale and a glassy white film, most often on bronze and high-temperature golds. Metals pouring above about 1200 °C, such as palladium white golds, need phosphate-bonded investment.",
+     "f": 1
+    },
+    {
+     "t": "Weigh the metal for each",
+     "d": "Multiply the wax weight by the metal's density ratio, then add the button. Sterling is about ×10.4, 14 ct yellow about ×13.4, 18 ct yellow about ×15.5, tin bronze about ×8.8 and yellow brass about ×8.5. These assume a wax density near 1.0, so check yours."
+    },
+    {
+     "t": "Cast a test before switching metal",
+     "d": "When you move a design from silver to gold or bronze, cast one piece first and check fill, surface and size. Each metal shrinks a little differently, and a bronze version of a silver design may need thicker sprues and a hotter melt."
+    }
+   ],
+   "specs": [
+    [
+     "Sterling",
+     "Melts ~802–893 °C; pour ~980–1040 °C; wax ×10.4"
+    ],
+    [
+     "18 ct yellow",
+     "Melts ~860–900 °C; pour ~1000 °C; flask ~620–680 °C; wax ×15.5"
+    ],
+    [
+     "Tin bronze 90/10",
+     "Liquid ~1040 °C; pour ~1090–1100 °C; flask ~480–540 °C; wax ×8.8"
+    ],
+    [
+     "Pd white gold",
+     "Melts ~1250–1300 °C; pour ~1350–1400 °C; phosphate investment"
+    ],
+    [
+     "Superheat",
+     "Vacuum ~50–110 °C; centrifugal ~30–70 °C over liquidus"
+    ],
+    [
+     "Flask",
+     "Coolest that fills: ~425 °C heavy to ~700 °C filigree"
+    ]
+   ],
+   "pitfalls": [
+    "Using sterling flask settings for gold or bronze and getting misruns or rough, scaly surfaces.",
+    "Sharing one crucible between alloys, which carries nickel, zinc or copper oxide into the next melt.",
+    "Overheating bronze in gypsum investment, which breaks the investment down and leaves gas holes and a white glassy crust.",
+    "Forgetting the density difference and running out of gold half way into the flask."
+   ],
+   "tips": [
+    "Keep a one-page card for each alloy you use with its melting range, pour, flask, wax ratio and quench time.",
+    "Cast a new design in brass or bronze first only if you will also cast it in that metal; otherwise test in the real alloy, because fill and shrink differ.",
+    "Bronze and brass castings clean up faster if you bead-blast before pickling.",
+    "If you have no melt thermometer, learn the colour and the way the melt spins and rolls at the right temperature, and write down how long the torch took."
+   ],
+   "safety": [
+    "Brass contains zinc, which boils at 907 °C and gives off zinc oxide fumes that cause metal fume fever. Melt brass and many bronzes only under local exhaust extraction.",
+    "Some old bronzes contain lead, and old scrap can carry cadmium solder or paint. Never melt unknown copper alloys at the bench.",
+    "Wear a shaded face shield, leather apron, heat gloves and leather shoes; a full flask of bronze or gold holds a lot of heat.",
+    "Use phosphate-bonded investment only with a dust mask and wet cleanup: both investment types contain crystalline silica."
+   ],
+   "eras": [
+    "bronze-age",
+    "modern"
+   ],
+   "related": [
+    "gold-casting",
+    "lost-wax-casting",
+    "crucible-melting",
+    "casting-defects",
+    "karat-alloying",
+    "palladium"
+   ],
+   "prereqs": [
+    "investing-burnout",
+    "crucible-melting",
+    "metals-and-alloys"
+   ],
+   "practice": [
+    "Make an alloy card for each metal you own from its supplier's data sheet.",
+    "Cast the same small ring in sterling and in bronze in one week, and compare fill, surface and finished size.",
+    "Work out the metal needed for one 1.8 g wax in sterling, 14 ct, 18 ct and bronze, including a 10 g button."
+   ],
+   "checks": [
+    "You can give the pour and flask temperature for each metal you cast without looking it up.",
+    "Each alloy has its own labelled crucible.",
+    "Your metal estimates come within about 10% of what you actually used."
+   ],
+   "figs": [
+    {
+     "cap": "Where each metal melts and pours. The gap between liquidus and pour is the superheat; bronze and palladium white gold sit far higher than silver and yellow gold.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        40,
+        150,
+        300,
+        150
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "t": "800",
+       "x": 40,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "1000",
+       "x": 145,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "1200",
+       "x": 250,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "°C",
+       "x": 305,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "sterling",
+       "x": 4,
+       "y": 22,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        40,
+        26,
+        47,
+        10
+       ],
+       "f": "silver",
+       "o": 0.45
+      },
+      {
+       "r": [
+        130,
+        26,
+        31,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "18 ct Y",
+       "x": 4,
+       "y": 52,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        71,
+        56,
+        21,
+        10
+       ],
+       "f": "gold",
+       "o": 0.45
+      },
+      {
+       "r": [
+        142,
+        56,
+        10,
+        10
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "bronze",
+       "x": 4,
+       "y": 82,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        66,
+        86,
+        100,
+        10
+       ],
+       "f": "ember",
+       "o": 0.45
+      },
+      {
+       "r": [
+        192,
+        86,
+        6,
+        10
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "Pd white",
+       "x": 4,
+       "y": 112,
+       "c": "metal",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "r": [
+        276,
+        116,
+        24,
+        10
+       ],
+       "f": "metal",
+       "o": 0.45
+      },
+      {
+       "t": "pour → 1400",
+       "x": 300,
+       "y": 112,
+       "c": "metal",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "pale = melting range   bright = pour",
+       "x": 170,
+       "y": 145,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs overheated investment. A clean, cool-enough flask gives a bright skin; gypsum pushed too hot under bronze breaks down and leaves gas holes and a glassy white crust.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ right heat",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ too hot",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,120 C40,70 124,70 124,120",
+       "s": "ember",
+       "w": 8
+      },
+      {
+       "t": "clean skin",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,120 C196,70 280,70 280,120",
+       "s": "ember",
+       "w": 8
+      },
+      {
+       "c": [
+        214,
+        92,
+        2.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        238,
+        78,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        262,
+        90,
+        2.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        82,
+        1.5
+       ],
+       "f": "void"
+      },
+      {
+       "p": "M200,108 L212,100 L222,110 Z",
+       "f": "#F2F2F6",
+       "o": 0.8
+      },
+      {
+       "t": "pits + white crust",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "heat": [
+    [
+     "Sterling liquidus",
+     893,
+     "silver"
+    ],
+    [
+     "Zinc boils (brass fumes)",
+     907,
+     "red"
+    ],
+    [
+     "18 ct yellow pour",
+     1000,
+     "gold"
+    ],
+    [
+     "Sterling pour (typical)",
+     1010,
+     "silver"
+    ],
+    [
+     "Tin bronze liquidus",
+     1040,
+     "ember"
+    ],
+    [
+     "Tin bronze pour",
+     1095,
+     "ember"
+    ]
+   ],
+   "vq": "casting bronze vs silver jewelry lost wax",
+   "why": "A metal fills a mould only while it is liquid, and it freezes as soon as it has given enough heat to the investment. The pour temperature, the flask temperature and the metal's own heat capacity and conductivity together set how long you have. Each metal sits at a different point on that balance, so each needs its own settings.",
+   "variations": [
+    "Argentium and other germanium silvers form a protective oxide and resist firescale; use their maker's lower flask settings.",
+    "Silicon bronze casts more cleanly than tin bronze and is popular for budget production pieces.",
+    "Shibuichi and shakudo can be cast, but they are usually made as sheet and fabricated."
+   ]
+  },
+  {
+   "id": "casting-shrinkage",
+   "discipline": "casting",
+   "title": "Planning for shrinkage",
+   "level": 3,
+   "time": "1 hour to plan, one test flask to measure",
+   "summary": "Every step between your model and the finished piece changes its size a little: the rubber mould, the wax, the investment and the metal itself, and then filing and polishing. This guide shows where the shrinkage comes from, how to measure your own, and how to size rings, bezels and moulded parts so they finish at the size you meant.",
+   "tools": [
+    "Digital calipers reading to 0.01 mm",
+    "Ring mandrel and ring gauges",
+    "Scales",
+    "Calculator or the app's jewellery maths tools",
+    "Notebook or casting log"
+   ],
+   "materials": [
+    "Wax sheet or wire for test bars",
+    "A test flask's worth of investment and metal"
+   ],
+   "steps": [
+    {
+     "t": "Know the two kinds of shrinkage",
+     "d": "Metal shrinks twice. While it freezes it loses about 5–6% of its volume, and the sprue and button must feed that loss or you get shrinkage holes. As the solid casting cools to room temperature it then contracts by about 1.5–2% in length, which changes the size.",
+     "f": 0
+    },
+    {
+     "t": "Add up the whole chain",
+     "d": "From a finished wax to the metal, careful casters usually lose about 1–2% in size, because the investment expands slightly and offsets part of the metal's contraction. A rubber mould adds anything from almost 0% to several percent, and injected wax adds a little more. Factors multiply, so 3% in the mould and 1.5% in casting is about 4.5% overall.",
+     "f": 0
+    },
+    {
+     "t": "Measure your own factor",
+     "d": "Make two wax test bars 50.00 mm long and about 3 mm square, with a fine line scribed at each end. Cast them with your normal tree, flask and metal. Measure between the lines and divide 50 by the result: 49.2 mm means a factor of 1.016, or 1.6%."
+    },
+    {
+     "t": "Measure the mould too",
+     "d": "If you mould, measure the same bar as a metal master, then as an injected wax, then as a casting. Now you know how much each stage takes away, and can fix the stage that varies most."
+    },
+    {
+     "t": "Size rings by thickness",
+     "d": "A thin band from a wax at the finished size usually ends up about a quarter size small; heavy rings lose more. A good starting rule is to make the wax a quarter size up for thin and medium rings and half a size up for heavy ones, then adjust to your own measurements.",
+     "f": 1
+    },
+    {
+     "t": "Allow for cleanup",
+     "d": "Filing, sanding and polishing take metal off too. Add about 0.1–0.2 mm to surfaces you will finish, and remember that polishing the inside of a shank can open a ring by about an eighth of a size."
+    },
+    {
+     "t": "Size stone seats",
+     "d": "Cast bezels and seats a little tight and open them with a bur, rather than loose. A common bench method is to wrap the stone with one or two turns of masking tape and build the bezel wax around that."
+    },
+    {
+     "t": "Scale CAD and printed models",
+     "d": "When you print a model to cast directly, scale it up by your measured factor in the CAD software. For moulded production, scale the master by the combined factor of mould, wax and metal."
+    },
+    {
+     "t": "Keep the process steady",
+     "d": "Shrinkage only stays predictable if you invest, burn out and cast the same way each time. Change one thing, such as the rubber or the flask temperature, and measure again."
+    }
+   ],
+   "specs": [
+    [
+     "Freezing shrink",
+     "~5–6% by volume; fed by sprue and button"
+    ],
+    [
+     "Wax to metal",
+     "~1–2% linear, typical"
+    ],
+    [
+     "Rubber mould",
+     "~0–4%, depends on rubber and method"
+    ],
+    [
+     "Ring allowance",
+     "+¼ size thin/medium, +½ size heavy"
+    ],
+    [
+     "Cleanup allowance",
+     "+0.1–0.2 mm on finished faces"
+    ],
+    [
+     "Combining factors",
+     "Multiply: 1.03 × 1.015 = 1.045"
+    ]
+   ],
+   "pitfalls": [
+    "Adding percentages instead of multiplying them over several generations of moulds.",
+    "Using someone else's shrinkage figure without testing it with your own rubber, wax and metal.",
+    "Making a bezel exactly to the stone size, which casts too tight to set or needs heavy reworking.",
+    "Forgetting the cleanup allowance, then polishing a ring under minimum thickness."
+   ],
+   "tips": [
+    "Keep your test bars and label them; they are a ruler for your whole casting process.",
+    "Measure ring shanks inside diameter on calipers as well as on the mandrel, so you can compare castings exactly.",
+    "If size matters more than surface, make the piece slightly large and stretch or file it down; growing a casting is harder.",
+    "Write the factor you used on the mould box so the next batch is sized the same way."
+   ],
+   "safety": [
+    "Measuring is safe, but the test flask is a full casting: wear the usual face shield, apron and heat gloves.",
+    "Let test bars cool and pickle them in a lidded pickle pot before handling and measuring."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "casting-defects",
+    "rubber-moulding",
+    "ring-sizing",
+    "jewellery-math",
+    "wax-injection"
+   ],
+   "prereqs": [
+    "lost-wax-casting",
+    "jewellery-math"
+   ],
+   "practice": [
+    "Cast two 50 mm wax bars and work out your casting shrinkage factor.",
+    "Mould a metal bar, inject three waxes, cast them, and find the shrinkage at each stage.",
+    "Make a size 7 band wax a quarter size up, cast it, finish it, and check the final size."
+   ],
+   "checks": [
+    "You have a written shrinkage factor for your own casting set-up.",
+    "Your test ring finished within an eighth of a size of the target.",
+    "Your bezel cast slightly tight and opened cleanly with a bur."
+   ],
+   "figs": [
+    {
+     "cap": "The size chain. Each stage takes a little, and the losses multiply: model, rubber mould, injected wax, then metal and cleanup.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        10,
+        50,
+        60,
+        60
+       ],
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "master",
+       "x": 40,
+       "y": 128,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "−mould",
+       "x": 85,
+       "y": 40,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        72,
+        80,
+        98,
+        80
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "r": [
+        100,
+        52,
+        56,
+        56
+       ],
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "t": "wax",
+       "x": 128,
+       "y": 128,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "−wax",
+       "x": 170,
+       "y": 40,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        158,
+        80,
+        184,
+        80
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "r": [
+        186,
+        54,
+        53,
+        53
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "casting",
+       "x": 212,
+       "y": 128,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "−polish",
+       "x": 258,
+       "y": 40,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        241,
+        80,
+        264,
+        80
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "r": [
+        266,
+        55,
+        51,
+        51
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "final",
+       "x": 292,
+       "y": 128,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "factor = 1.03 × 1.015 × …",
+       "x": 160,
+       "y": 160,
+       "c": "gold",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    },
+    {
+     "cap": "Size rings by weight. A thin band loses little; a heavy signet shrinks more, so its wax starts larger.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        80,
+        85,
+        42
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        80,
+        85,
+        46
+       ],
+       "s": "ember",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "t": "thin: +¼ size",
+       "x": 80,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        240,
+        85,
+        38
+       ],
+       "s": "silver",
+       "w": 14
+      },
+      {
+       "c": [
+        240,
+        85,
+        46
+       ],
+       "s": "ember",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "t": "heavy: +½ size",
+       "x": 240,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "orange = wax size",
+       "x": 160,
+       "y": 20,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "casting shrinkage ring size wax allowance",
+   "why": "Metals expand when hot and contract as they cool, and they also shrink as their atoms pack into a solid. Investment expands as it is heated, especially the cristobalite in it, which cancels part of that loss. What remains, plus the shrinkage of rubber and wax, is small but steady, so once you have measured it you can plan for it.",
+   "variations": [
+    "Low-shrink and no-shrink rubbers cut mould shrinkage close to zero but cost more.",
+    "Direct-printed castable resins skip the mould, so you only scale for casting shrinkage.",
+    "Some casters size heavy rings small and stretch them up on a ring stretcher after casting."
+   ]
+  },
+  {
+   "id": "master-models",
+   "discipline": "casting",
+   "title": "Making a master model to reproduce",
+   "level": 4,
+   "time": "1–3 days",
+   "summary": "A master is the perfect original that a rubber mould copies, so every waxed copy, and every casting after it, carries its quality and its faults. This guide covers choosing the master's material, sizing it for shrinkage, designing it to mould and cast well, fitting its sprue, and finishing and plating it for a long-lived production mould.",
+   "tools": [
+    "Calipers and ring gauges",
+    "Files, abrasive papers and polishing motor",
+    "Soldering kit",
+    "Loupe or microscope",
+    "Plating rectifier, if you plate",
+    "Vulcaniser or RTV mould kit"
+   ],
+   "materials": [
+    "Sterling, brass or bronze for vulcanised moulds",
+    "Wax, resin or other originals for cold-cure (RTV) moulds",
+    "Brass or copper rod about 3 mm for the sprue",
+    "Rhodium plating solution, or copper and nickel undercoats"
+   ],
+   "steps": [
+    {
+     "t": "Choose the mould, then the master",
+     "d": "Vulcanised rubber is pressed at about 150–160 °C, so the master must be metal: sterling, brass or bronze. Wax, resin, printed and natural originals need a cold-cure silicone (RTV) mould instead.",
+     "f": 0
+    },
+    {
+     "t": "Size it for the whole chain",
+     "d": "Make the master larger than the final piece by your measured mould, wax and metal shrinkage, multiplied together. Ring masters are often made in one larger size and the waxes cut and sized for each order."
+    },
+    {
+     "t": "Give it enough metal",
+     "d": "Make the master a little heavier than the finished piece, many workshops say about 10%, so there is metal to file and polish away. Keep walls thick enough to inject and cast reliably; very thin areas fill badly in wax and in metal."
+    },
+    {
+     "t": "Design for the mould",
+     "d": "Every hollow under an overhang must be released by cutting the rubber. Avoid closed hollows, keep backs open where you can, and plan where the parting line will run so it falls on an edge that is easy to clean."
+    },
+    {
+     "t": "Fit the sprue to the master",
+     "d": "Solder a round sprue, about 3 mm, to the thickest part of the master, at the point where you want the casting sprue. This rod forms the injection channel in the mould, so wax enters where metal later will.",
+     "f": 0
+    },
+    {
+     "t": "Separate fine details",
+     "d": "Very fine details, such as applied granules or small claws, often mould and cast better as separate parts added later. A simpler master gives a stronger mould and fewer torn waxes."
+    },
+    {
+     "t": "Finish it perfectly",
+     "d": "Remove every scratch and file mark and polish to the finish you want. The mould copies the surface exactly, so time spent here saves time on every casting.",
+     "f": 1
+    },
+    {
+     "t": "Plate for release",
+     "d": "Plating with rhodium gives a hard, smooth surface that wax releases from and that will not stain the rubber. On silver and brass, a copper then nickel undercoat helps the rhodium hold and stops copper oxide spoiling the rubber."
+    },
+    {
+     "t": "Mould and inspect the first waxes",
+     "d": "Make the mould, then inject and inspect the first few waxes with a loupe. Fix tears, flash and air traps in the mould or the master before you cast any metal.",
+     "f": 1
+    },
+    {
+     "t": "Record and store",
+     "d": "Number the master and mould and write down the size, the shrinkage factor, the rubber and the injection settings. Store the master safely, because it is how you make a new mould when the old one wears out."
+    }
+   ],
+   "specs": [
+    [
+     "Vulcanised mould",
+     "Metal master; ~150–160 °C press"
+    ],
+    [
+     "RTV mould",
+     "Wax, resin, printed or natural originals"
+    ],
+    [
+     "Weight allowance",
+     "~10% over the finished piece"
+    ],
+    [
+     "Sprue on master",
+     "Round, ~3 mm, at the thickest point"
+    ],
+    [
+     "Plating",
+     "Copper + nickel undercoat, rhodium top"
+    ]
+   ],
+   "pitfalls": [
+    "Putting a wax or resin original into a hot vulcaniser, which melts or distorts it.",
+    "Making the master at the finished size, so every casting comes out small.",
+    "Leaving file marks and pits, which then appear on every casting.",
+    "Placing the sprue on a thin part, which gives short waxes and porous castings."
+   ],
+   "tips": [
+    "Make one first master, mould it, cast a test, and only then make the final master with corrected sizes.",
+    "For ring families, make a large-size master and size the waxes, rather than making a master for every size.",
+    "A metal master made by casting a CAD print is quick, but clean up the print lines fully before plating.",
+    "Keep a second mould of your best sellers, so a torn mould never stops production."
+   ],
+   "safety": [
+    "Plating solutions can be toxic and corrosive; follow the maker's sheet, wear gloves and goggles, and ventilate.",
+    "A vulcaniser runs at about 150–160 °C; use gloves and let moulds cool before handling them.",
+    "Wear a dust mask and use extraction when sanding and polishing the master."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "rubber-moulding",
+    "rtv-moulds",
+    "wax-injection",
+    "casting-shrinkage",
+    "rhodium-plating",
+    "wax-trees"
+   ],
+   "prereqs": [
+    "rubber-moulding",
+    "casting-shrinkage"
+   ],
+   "practice": [
+    "Make a sterling pendant master with a soldered sprue, polish it and mould it.",
+    "Inject five waxes from your mould and inspect them for flash, tears and air traps.",
+    "Make a ring master one size up and cut and size three waxes from it to different sizes."
+   ],
+   "checks": [
+    "Your waxes come out complete and release cleanly from the mould.",
+    "Castings from the mould finish at the intended size.",
+    "The master is numbered and its settings are recorded."
+   ],
+   "figs": [
+    {
+     "cap": "A master ready to mould: metal, oversized for shrinkage, with a round sprue soldered to its thickest point. The sprue becomes the wax injection channel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        80,
+        40
+       ],
+       "s": "mith",
+       "w": 10
+      },
+      {
+       "r": [
+        154,
+        126,
+        12,
+        36
+       ],
+       "f": "metal"
+      },
+      {
+       "t": "~3 mm sprue at thickest part",
+       "x": 245,
+       "y": 150,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "oversize by shrink factor",
+       "x": 70,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        70,
+        36,
+        125,
+        55
+       ],
+       "s": "line",
+       "w": 1.5,
+       "d": true
+      },
+      {
+       "t": "polished + plated",
+       "x": 255,
+       "y": 40,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs poor master. A polished, plated master gives clean waxes; scratches and pits in the master appear on every wax and every casting.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ polished",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ file marks",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        95,
+        35
+       ],
+       "s": "mith",
+       "w": 10
+      },
+      {
+       "c": [
+        238,
+        95,
+        35
+       ],
+       "s": "steel",
+       "w": 10
+      },
+      {
+       "l": [
+        214,
+        80,
+        224,
+        88
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        250,
+        110,
+        260,
+        116
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        240,
+        70,
+        248,
+        74
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "clean waxes",
+       "x": 82,
+       "y": 156,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "faults copied",
+       "x": 238,
+       "y": 156,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "making master model for rubber mold jewelry",
+   "why": "A rubber mould is a faithful negative of the master, and wax is a faithful copy of the mould. Nothing in the chain can add quality the master lacks, but every stage removes a little size. Getting the master right once, with the size and finish planned, gives hundreds of good copies.",
+   "variations": [
+    "Printed resin masters moulded in RTV silicone, which is fast for one-off collections.",
+    "Masters cast in a hard alloy such as bronze, which wear better than silver during repeated moulding.",
+    "Split masters, where a ring head and shank are moulded separately and assembled in wax."
+   ]
+  },
+  {
+   "id": "sprue-layouts",
+   "discipline": "casting",
+   "title": "Sprue layouts for tricky shapes",
+   "level": 4,
+   "time": "1–2 hours per tree, plus test casts",
+   "summary": "A single sprue to the thickest part works for a plain ring, but wide plates, heavy-headed rings, hollow domes, long thin links and fine filigree each need their own feeding plan. This guide gives the rules behind good sprueing and a layout for each awkward shape.",
+   "tools": [
+    "Wax pen or spatula",
+    "Sprue wax wire in 1.5, 2.5, 3.5 and 4.5 mm",
+    "Calipers",
+    "Rubber flask bases and flasks",
+    "Casting log"
+   ],
+   "materials": [
+    "Waxes or prints to sprue",
+    "Sprue wax and reservoir balls",
+    "Debubbliser"
+   ],
+   "steps": [
+    {
+     "t": "Feed from thin to thick to sprue",
+     "d": "Metal shrinks as it freezes, and the last part to freeze draws liquid metal from the parts still liquid. Arrange the sprues so the casting freezes from its thinnest parts, through its thickest part, back into the sprue and button. Then the shrinkage ends up in the button, not in the piece.",
+     "f": 0
+    },
+    {
+     "t": "Size the feed sprue",
+     "d": "Attach each feed sprue to the thickest section. Its cross-section should be roughly equal to, or a little larger than, the section it feeds. Round sprues are best: a flattened sprue of the same area freezes much sooner."
+    },
+    {
+     "t": "Taper and smooth",
+     "d": "Let each sprue widen slightly toward the trunk, about 1.1 to 1 for straight sprues and up to 1.3 to 1 for bent ones, and blend every joint with a smooth fillet. Sharp corners break off investment that the metal then carries into the casting."
+    },
+    {
+     "t": "Wide, flat plates",
+     "d": "Feed a wide plate from two or three points on its thickest edge with a Y or fan-shaped feed, so metal does not have to travel across the whole plate from one point. Round the inside of each Y fork.",
+     "f": 1
+    },
+    {
+     "t": "Rings with heavy heads",
+     "d": "Feed the heavy part. Put the main sprue into the head or the heaviest part of the shank, and add a second, thinner sprue to the bottom of the shank if it is thin, so both parts fill before freezing."
+    },
+    {
+     "t": "Hollow and domed pieces",
+     "d": "Feed hollow forms at the rim or the thickest wall, never on a thin crown. Add a vent, a thin wax wire from a far point back toward the button, if air can be trapped in the dome."
+    },
+    {
+     "t": "Long, thin links and bars",
+     "d": "Feed long pieces at more than one point, about every 25–30 mm, so metal does not have to travel the full length through a thin section. A slightly hotter flask helps."
+    },
+    {
+     "t": "Heavy pieces: add a reservoir",
+     "d": "For signets and thick pieces, place a wax ball on the feed sprue close to the piece, slightly thicker than the piece. It stays liquid longest and feeds the shrinkage."
+    },
+    {
+     "t": "Fine filigree and thin work",
+     "d": "Use a hotter flask, roughly 595–700 °C, several short feeds and vents at the far tips. Cast fine work on its own tree, not with heavy pieces, because the flask temperature has to suit the hardest piece to fill.",
+     "f": 1
+    },
+    {
+     "t": "Test, then fix one thing",
+     "d": "Cast a test tree, inspect every piece and section one if you suspect hidden holes. Change one sprue at a time and note what changed in your casting log."
+    }
+   ],
+   "specs": [
+    [
+     "Feed size",
+     "About equal to or a little larger than the section"
+    ],
+    [
+     "Feed position",
+     "Thickest section"
+    ],
+    [
+     "Taper",
+     "~1.1:1 straight, up to ~1.3:1 bent"
+    ],
+    [
+     "Long pieces",
+     "A feed every ~25–30 mm"
+    ],
+    [
+     "Reservoir",
+     "Ball near the piece, thicker than the piece"
+    ],
+    [
+     "Filigree flask",
+     "~595–700 °C, own tree"
+    ]
+   ],
+   "pitfalls": [
+    "Feeding a heavy head through a thin shank, which freezes first and leaves a porous head.",
+    "Flattened or pinched sprues that freeze before the piece is full.",
+    "Mixing thick and thin pieces on one tree, so either the thin pieces misrun or the thick ones are rough.",
+    "Sharp, unfilleted joins that break off investment into the casting."
+   ],
+   "tips": [
+    "Draw the sprue plan before you build; mark the thickest part of each piece in pencil on a sketch.",
+    "When in doubt, sprue thicker and shorter; a sprue that is too big costs a little cleanup, a sprue that is too small costs the casting.",
+    "Point fine features downward in the flask, so metal reaches them with the most pressure.",
+    "Keep a photo of each tree beside its casting results to build your own library of layouts."
+   ],
+   "safety": [
+    "Wax pens are hot; use a stand and switch them off when you leave the bench.",
+    "Reservoirs and extra sprues mean more metal in the flask; check the weight against your crucible before you melt."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "wax-trees",
+    "casting-defects",
+    "vacuum-casting",
+    "centrifugal-casting",
+    "casting-shrinkage"
+   ],
+   "prereqs": [
+    "wax-trees",
+    "casting-defects"
+   ],
+   "practice": [
+    "Sprue a 30 mm wide flat pendant once with a single feed and once with a Y feed, cast both and compare.",
+    "Sprue a signet ring with a reservoir, cast it, and saw it in half to check the head for porosity.",
+    "Cast a tree of thin filigree pieces on its own at a hotter flask and log the fill."
+   ],
+   "checks": [
+    "The sectioned heavy piece is solid, with the porosity in the button or reservoir.",
+    "Wide and long pieces filled to their far edges.",
+    "You can explain the feed plan for each piece on your tree."
+   ],
+   "figs": [
+    {
+     "cap": "Directional freezing: thin parts freeze first, then the thick part, then the sprue and button, which carry the shrinkage away from the piece.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        130,
+        130,
+        60,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "button: freezes last",
+       "x": 250,
+       "y": 150,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        154,
+        80,
+        12,
+        50
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M100,40 L220,40 L200,80 L120,80 Z",
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "thin: 1st",
+       "x": 60,
+       "y": 40,
+       "c": "blue",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "thick: 2nd",
+       "x": 255,
+       "y": 70,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        80,
+        50,
+        110,
+        50
+       ],
+       "s": "blue",
+       "w": 1.5,
+       "d": true
+      },
+      {
+       "l": [
+        220,
+        70,
+        200,
+        70
+       ],
+       "s": "ember",
+       "w": 1.5,
+       "d": true
+      }
+     ]
+    },
+    {
+     "cap": "Layouts for tricky shapes: a Y feed for a wide plate, a reservoir for a heavy head and several short feeds with vents for filigree.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        10,
+        30,
+        90,
+        22
+       ],
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "p": "M30,52 C40,80 50,90 55,110 M80,52 C70,80 60,90 55,110",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "r": [
+        51,
+        110,
+        8,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "Y feed",
+       "x": 55,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        160,
+        45,
+        22
+       ],
+       "s": "silver",
+       "w": 10
+      },
+      {
+       "c": [
+        160,
+        95,
+        9
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        156,
+        67,
+        8,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        156,
+        104,
+        8,
+        46
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "reservoir",
+       "x": 160,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M230,40 C250,20 280,20 300,40 C280,60 250,60 230,40",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "l": [
+        240,
+        47,
+        260,
+        110
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        290,
+        47,
+        270,
+        110
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        265,
+        30,
+        265,
+        110
+       ],
+       "s": "steel",
+       "w": 1,
+       "d": true
+      },
+      {
+       "r": [
+        260,
+        110,
+        10,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "feeds + vent",
+       "x": 265,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "sprue design jewelry casting thick thin pieces",
+   "why": "Silver and gold alloys shrink by about 5–6% as they freeze, so some part of the metal must stay liquid to refill the space. Thick sections and round sprues hold heat longest. By making the sprue and button the last places to freeze, and keeping their path to the piece open, you move the shrinkage holes out of the piece and into metal you cut away.",
+   "variations": [
+    "Bottom-fed sprueing in vacuum casting, where the vacuum helps pull metal into thin areas.",
+    "Spoke or wheel trees for many identical rings, each fed at the same point.",
+    "Printed sprues designed in CAD with the model, so every print is fed the same way."
+   ]
+  },
+  {
+   "id": "casting-metal-reuse",
+   "discipline": "casting",
+   "title": "Reusing casting metal safely",
+   "level": 3,
+   "time": "30 min per batch, plus records",
+   "summary": "Buttons, sprues and rejected castings are valuable, but each melt costs the alloy a little of its zinc and deoxidisers and adds oxides, investment and gas. This guide covers what you can safely recast, how to clean and sort it, how much fresh metal to add, and when to send metal to a refiner instead.",
+   "tools": [
+    "Labelled scrap jars or bags, one per alloy",
+    "Pickle pot",
+    "Ultrasonic cleaner or bead blaster",
+    "Strong magnet",
+    "Scales",
+    "Rolling mill for a test ingot"
+   ],
+   "materials": [
+    "Buttons, sprues and rejected castings",
+    "Fresh casting grain of the same alloy",
+    "Flux (boric acid or borax)"
+   ],
+   "steps": [
+    {
+     "t": "Sort what can be recast",
+     "d": "Recast only clean buttons, sprues and whole rejected castings of a known alloy. Filings, lemel, polishing dust, soldered pieces, plated items and unknown scrap go to the refiner, not back into the crucible.",
+     "f": 0
+    },
+    {
+     "t": "Know why old metal casts worse",
+     "d": "Each melt burns off some zinc and the small additions that help the metal fill and stay bright. It also picks up copper oxide, specks of investment and gas. After several cycles you see more porosity, a dull surface and harder, more brittle metal."
+    },
+    {
+     "t": "Clean it",
+     "d": "Pickle the scrap, then scrub, blast or ultrasonically clean it until every speck of investment is gone. Cut off any part of a sprue or button with investment trapped in it, and pass a magnet over it to catch steel, such as broken saw blades."
+    },
+    {
+     "t": "Dry it",
+     "d": "Make sure all scrap is completely dry before it goes into a crucible. Water trapped in a crack turns to steam in molten metal and can throw metal out of the crucible."
+    },
+    {
+     "t": "Keep alloys apart",
+     "d": "Store scrap in labelled containers by alloy and colour, and add how many times it has been cast. A little nickel white gold ruins yellow gold, and silver solder in sterling scrap lowers its melting point and causes porosity."
+    },
+    {
+     "t": "Mix with fresh metal",
+     "d": "Use at least half fresh casting grain in every melt; most suppliers say no more than 50% scrap. The button and sprues should also weigh at least as much as the pieces, so the scrap stays in balance with your production.",
+     "f": 1
+    },
+    {
+     "t": "Melt it well",
+     "d": "Melt in the crucible kept for that alloy, under a reducing flame or protective gas, with a pinch of flux to collect oxides. Skim before pouring and do not overheat."
+    },
+    {
+     "t": "Test doubtful metal",
+     "d": "If you are unsure of a batch, pour a small ingot and roll it. Clean metal rolls to a smooth, crack-free strip; cracking, pitting or hard spots mean it should go to the refiner."
+    },
+    {
+     "t": "Purge regularly",
+     "d": "Send old scrap and every reused batch that is giving trouble to a refiner, so your stock stays fresh. Many casting houses purge every six months or so."
+    },
+    {
+     "t": "Keep records",
+     "d": "Weigh metal in and out of every flask. The difference is your loss, and a sudden rise tells you something is wrong with the metal or the process."
+    }
+   ],
+   "specs": [
+    [
+     "Fresh metal",
+     "At least 50% of every melt"
+    ],
+    [
+     "Reuse",
+     "Clean buttons, sprues, whole rejects"
+    ],
+    [
+     "Refine",
+     "Filings, lemel, dust, soldered, unknown"
+    ],
+    [
+     "Purge",
+     "About every 6 months"
+    ],
+    [
+     "Test",
+     "Roll a small ingot; it should not crack"
+    ]
+   ],
+   "pitfalls": [
+    "Recasting the same metal again and again without fresh grain, which builds up porosity and dull surfaces.",
+    "Leaving investment on buttons and sprues, which then appears as hard inclusions in new castings.",
+    "Mixing alloys or colours of gold in one jar or crucible.",
+    "Putting damp scrap or wet tools into molten metal."
+   ],
+   "tips": [
+    "Mark each jar with the alloy and a tally of melts, for example 'Sterling D – 2nd cast'.",
+    "Weigh fresh and reused metal separately when you load the crucible, and write the ratio in your log.",
+    "Cast the most critical pieces from fresh metal only, and use mixed metal for simpler work.",
+    "Many suppliers sell replenisher alloys that restore lost zinc and deoxidisers; use them only by the maker's directions."
+   ],
+   "safety": [
+    "Never melt scrap containing old solder of unknown make; older solders can contain cadmium, which gives off very toxic fumes.",
+    "Unknown scrap can contain lead or paint; send it to a refiner rather than melting it yourself.",
+    "Dry everything that goes near molten metal, and keep the floor dry.",
+    "Melt under extraction and wear a face shield, apron and heat gloves."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "crucible-melting",
+    "lemel-and-refining",
+    "casting-defects",
+    "ingot-making",
+    "gold-casting"
+   ],
+   "prereqs": [
+    "crucible-melting",
+    "lemel-and-refining"
+   ],
+   "practice": [
+    "Sort a box of mixed scrap into recastable, refine and unknown.",
+    "Cast the same small piece from fresh metal and from 100% three-times-cast scrap and compare the surface and porosity.",
+    "Pour and roll a test ingot from your reused silver and judge it."
+   ],
+   "checks": [
+    "All scrap containers are labelled by alloy and melt count.",
+    "Your log shows at least half fresh metal in every melt.",
+    "Your metal loss per flask is steady."
+   ],
+   "figs": [
+    {
+     "cap": "Sort scrap three ways: clean buttons and sprues to recast, dirty and fine scrap to the refiner, unknown metal set aside.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        15,
+        60,
+        80,
+        90
+       ],
+       "s": "green",
+       "w": 1.5
+      },
+      {
+       "t": "recast",
+       "x": 55,
+       "y": 50,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        40,
+        110,
+        12
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        60,
+        90,
+        8,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        120,
+        60,
+        80,
+        90
+       ],
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "t": "refine",
+       "x": 160,
+       "y": 50,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        140,
+        120,
+        2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        150,
+        130,
+        2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        165,
+        115,
+        2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        175,
+        135,
+        2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        185,
+        120,
+        2
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        225,
+        60,
+        80,
+        90
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "unknown",
+       "x": 265,
+       "y": 50,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "?",
+       "x": 265,
+       "y": 115,
+       "c": "red",
+       "a": "m",
+       "z": 20
+      }
+     ]
+    },
+    {
+     "cap": "Mix at least half fresh grain with clean scrap in every melt.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M110,60 L210,60 L195,140 L125,140 Z",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "c": [
+        135,
+        125,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        152,
+        125,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        144,
+        112,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        170,
+        125,
+        7
+       ],
+       "f": "mith"
+      },
+      {
+       "c": [
+        187,
+        125,
+        7
+       ],
+       "f": "mith"
+      },
+      {
+       "c": [
+        178,
+        112,
+        7
+       ],
+       "f": "mith"
+      },
+      {
+       "t": "scrap ≤ 50%",
+       "x": 60,
+       "y": 100,
+       "c": "silver",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "fresh ≥ 50%",
+       "x": 260,
+       "y": 100,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "heat": [
+    [
+     "Zinc boils off in long melts",
+     907,
+     "red"
+    ],
+    [
+     "Sterling liquidus",
+     893,
+     "silver"
+    ]
+   ],
+   "vq": "reusing casting scrap silver gold fresh metal",
+   "why": "Casting alloys are made with small amounts of zinc and other elements that clean the melt, help it flow and keep the surface bright. These are used up a little in every melt, while oxides and dirt build up. Adding fresh metal keeps the alloy close to its design, and refining resets it completely.",
+   "variations": [
+    "Using a replenisher alloy instead of fresh grain, following the supplier's ratio.",
+    "Refining all scrap and casting only from fresh grain, common in high-value platinum and high-karat work.",
+    "Turning clean scrap into sheet or wire for fabrication instead of recasting it."
+   ]
+  },
+  {
+   "id": "casting-mastery",
+   "discipline": "casting",
+   "title": "Master caster: running a controlled casting process",
+   "level": 5,
+   "time": "Ongoing; a full test grid takes about a week",
+   "summary": "A master caster does not rely on luck. Every flask is made the same way, every setting is written down, and every failure is traced to one cause. This guide brings the casting skills together into a controlled process, with standard settings, test grids, a casting log and the checks that turn good castings into reliably good castings.",
+   "tools": [
+    "Programmable burnout kiln with a calibrated thermocouple",
+    "Vacuum investing machine",
+    "Vacuum or centrifugal casting machine",
+    "Melt thermometer or induction melter with readout",
+    "Scales reading to 0.01 g",
+    "Jeweller's saw and microscope for sectioning",
+    "Casting log or spreadsheet"
+   ],
+   "materials": [
+    "Investment from one supplier and batch",
+    "Distilled water",
+    "Casting grain with data sheets",
+    "Wax or resin test patterns of known size"
+   ],
+   "steps": [
+    {
+     "t": "See the whole system",
+     "d": "Fill and surface depend on a chain of choices: pattern, tree, investment mix, burnout, flask temperature, metal temperature, casting force and quench. Write each one down as a fixed standard before you try to improve anything.",
+     "f": 0
+    },
+    {
+     "t": "Mix investment by weight",
+     "d": "Weigh powder and measure water every time, at the ratio on the maker's sheet, commonly about 38–40 parts water to 100 parts powder. Use water at about 21–24 °C, mix and vacuum within the working time, and pour."
+    },
+    {
+     "t": "Let it set",
+     "d": "Leave invested flasks undisturbed for at least an hour before moving them or starting burnout. Moving them early causes cracks, fins and flash."
+    },
+    {
+     "t": "Run a written burnout",
+     "d": "Use a stepped programme: hold low to remove the water and wax, hold around 370 °C while the investment changes, ramp to about 730 °C to burn off every trace, then drop to casting temperature and hold for at least an hour. Resin prints often need longer, gentler cycles; use the resin maker's schedule.",
+     "f": 1
+    },
+    {
+     "t": "Set flask temperature by the hardest piece",
+     "d": "Choose the flask temperature for the piece on the tree that is hardest to fill, and do not mix very thick and very thin pieces on one tree."
+    },
+    {
+     "t": "Control superheat",
+     "d": "Measure the metal, rather than guessing. Cast about 50–110 °C over the liquidus for vacuum and about 30–70 °C for centrifugal, then adjust in 10–20 °C steps."
+    },
+    {
+     "t": "Run a test grid",
+     "d": "To find the best settings for a new piece or alloy, cast several identical trees. Vary flask temperature on one axis and metal temperature on the other, for example 500, 550 and 600 °C against three metal temperatures, and judge every result the same way.",
+     "f": 1
+    },
+    {
+     "t": "Judge castings objectively",
+     "d": "Weigh each casting, check fill under magnification, rate the surface, and section one piece per batch to look for hidden porosity. Give each a score so you can compare."
+    },
+    {
+     "t": "Quench at the same point",
+     "d": "Let the flask stand until the button has lost its red glow, then quench, usually about 10–20 minutes after casting depending on alloy and flask size. Record the time."
+    },
+    {
+     "t": "Track yield and loss",
+     "d": "For each flask record how many pieces passed, the metal in and out, and the fresh-to-reused ratio. Falling yield or rising loss warns you of a problem before customers see it."
+    },
+    {
+     "t": "Change one thing at a time",
+     "d": "When something goes wrong, read the defect, choose the most likely cause and change only that setting. Changing several at once hides the cure."
+    },
+    {
+     "t": "Write standard sheets",
+     "d": "When a setting works, write it on a standard sheet for that piece: tree, flask, metal, temperatures and quench. The next casting starts from proven settings, not memory."
+    }
+   ],
+   "specs": [
+    [
+     "Investment ratio",
+     "Maker's sheet; often ~38–40 : 100 water to powder"
+    ],
+    [
+     "Set time",
+     "At least 1 hour before burnout"
+    ],
+    [
+     "Burnout top",
+     "~730 °C, then down to casting temperature"
+    ],
+    [
+     "Hold at cast temp",
+     "At least 1 hour"
+    ],
+    [
+     "Superheat",
+     "Vacuum ~50–110 °C; centrifugal ~30–70 °C"
+    ],
+    [
+     "Quench",
+     "After the button loses its glow, ~10–20 min"
+    ]
+   ],
+   "pitfalls": [
+    "Changing several settings at once, then not knowing which one fixed or caused the problem.",
+    "Trusting the kiln's display without checking it against a calibrated thermocouple.",
+    "Mixing investment by eye, which changes strength, surface and expansion from flask to flask.",
+    "Not sectioning castings, so hidden porosity is only found by the customer or the setter."
+   ],
+   "tips": [
+    "Check your kiln temperature with an independent thermocouple placed where the flasks sit.",
+    "Use one investment batch for a whole test grid, so the investment is not an extra variable.",
+    "Photograph each tree before investing and each casting after; pictures make patterns obvious.",
+    "Review your casting log every month and look for slow drifts in yield, loss or surface."
+   ],
+   "safety": [
+    "Investment powder contains crystalline silica; mix under extraction, wear a fitted dust mask and clean up wet.",
+    "Burnout gives off smoke and gases; vent the kiln outdoors and never open it during wax burnout, when the residue can flare.",
+    "Wear a shaded face shield, leather apron, heat gloves and leather shoes for every cast, and keep the floor dry.",
+    "Keep the casting machine balanced and shielded; an unbalanced centrifuge can throw molten metal."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "casting-defects",
+    "investing-burnout",
+    "vacuum-casting",
+    "centrifugal-casting",
+    "quality-control",
+    "gold-casting"
+   ],
+   "prereqs": [
+    "casting-metals-compared",
+    "sprue-layouts",
+    "casting-metal-reuse",
+    "investing-burnout"
+   ],
+   "practice": [
+    "Write a standard sheet for your everyday sterling ring tree, covering every setting.",
+    "Run a three-by-three test grid of flask and metal temperatures on a difficult piece and pick the best settings.",
+    "Keep a full casting log for ten flasks and calculate yield and metal loss for each."
+   ],
+   "checks": [
+    "Two flasks made on different days from the same sheet give the same result.",
+    "You can trace any defect in your last ten flasks to a likely cause in your log.",
+    "Your yield stays steady or rises from month to month."
+   ],
+   "figs": [
+    {
+     "cap": "The casting chain. Each link has a written standard; a defect is traced back to one link and fixed there.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        10,
+        30,
+        60,
+        26
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "pattern",
+       "x": 40,
+       "y": 47,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        90,
+        30,
+        60,
+        26
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "tree",
+       "x": 120,
+       "y": 47,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        170,
+        30,
+        60,
+        26
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "invest",
+       "x": 200,
+       "y": 47,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        250,
+        30,
+        60,
+        26
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "burnout",
+       "x": 280,
+       "y": 47,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        250,
+        100,
+        60,
+        26
+       ],
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "t": "flask °C",
+       "x": 280,
+       "y": 117,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        170,
+        100,
+        60,
+        26
+       ],
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "t": "metal °C",
+       "x": 200,
+       "y": 117,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        90,
+        100,
+        60,
+        26
+       ],
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "t": "cast",
+       "x": 120,
+       "y": 117,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        10,
+        100,
+        60,
+        26
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "t": "quench",
+       "x": 40,
+       "y": 117,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        70,
+        43,
+        90,
+        43
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "l": [
+        150,
+        43,
+        170,
+        43
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "l": [
+        230,
+        43,
+        250,
+        43
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "l": [
+        280,
+        56,
+        280,
+        100
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "l": [
+        250,
+        113,
+        230,
+        113
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "l": [
+        170,
+        113,
+        150,
+        113
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "l": [
+        90,
+        113,
+        70,
+        113
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "t": "log every link",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "A test grid: identical trees cast at three flask and three metal temperatures. The best square becomes the standard; here, the middle row and column.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "flask °C →",
+       "x": 190,
+       "y": 20,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "500",
+       "x": 130,
+       "y": 38,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "550",
+       "x": 190,
+       "y": 38,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "600",
+       "x": 250,
+       "y": 38,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "metal",
+       "x": 50,
+       "y": 70,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "+60",
+       "x": 80,
+       "y": 70,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "+90",
+       "x": 80,
+       "y": 110,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "+120",
+       "x": 80,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        105,
+        50,
+        50,
+        34
+       ],
+       "f": "red",
+       "o": 0.35
+      },
+      {
+       "r": [
+        165,
+        50,
+        50,
+        34
+       ],
+       "f": "ember",
+       "o": 0.35
+      },
+      {
+       "r": [
+        225,
+        50,
+        50,
+        34
+       ],
+       "f": "ember",
+       "o": 0.35
+      },
+      {
+       "r": [
+        105,
+        90,
+        50,
+        34
+       ],
+       "f": "ember",
+       "o": 0.35
+      },
+      {
+       "r": [
+        165,
+        90,
+        50,
+        34
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "r": [
+        225,
+        90,
+        50,
+        34
+       ],
+       "f": "ember",
+       "o": 0.35
+      },
+      {
+       "r": [
+        105,
+        130,
+        50,
+        34
+       ],
+       "f": "ember",
+       "o": 0.35
+      },
+      {
+       "r": [
+        165,
+        130,
+        50,
+        34
+       ],
+       "f": "ember",
+       "o": 0.35
+      },
+      {
+       "r": [
+        225,
+        130,
+        50,
+        34
+       ],
+       "f": "red",
+       "o": 0.35
+      },
+      {
+       "t": "best",
+       "x": 190,
+       "y": 111,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "heat": [
+    [
+     "Hold while investment changes",
+     370,
+     "blue"
+    ],
+    [
+     "Typical flask, heavy pieces",
+     480,
+     "silver"
+    ],
+    [
+     "Typical flask, fine work",
+     650,
+     "gold"
+    ],
+    [
+     "Burnout top",
+     730,
+     "ember"
+    ]
+   ],
+   "vq": "jewelry casting process control burnout schedule test",
+   "why": "Casting has many variables, and most defects come from a few of them drifting. When every step is fixed and recorded, a change in the result points straight to its cause. That is what lets professional casting houses cast hundreds of flasks with high yields: not secret tricks, but steady, measured work.",
+   "variations": [
+    "Induction melting with inert gas cover, which gives precise metal temperatures.",
+    "Tilt casting and pressure casting machines used in large production.",
+    "Casting from 3D-printed resin patterns, which needs its own burnout and test grid."
+   ]
+  }
+ ]
+}

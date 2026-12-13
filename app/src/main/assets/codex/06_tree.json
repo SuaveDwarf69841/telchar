@@ -17,7 +17,7 @@
   "capstones": [
    "raising",
    "electroforming",
-   "stone-in-place-casting",
+   "casting-mastery",
    "micro-pave",
    "platinum",
    "granule-patterns",
@@ -271,67 +271,67 @@
   "modules": [
    {
     "discipline": "silver",
-    "x": 10.72,
-    "y": -13.8,
+    "x": 9.71,
+    "y": -14.53,
     "a0": -90.0,
-    "span": 75.7,
+    "span": 67.5,
     "reach": 16.87
    },
    {
     "discipline": "finishing",
-    "x": 15.45,
-    "y": 3.22,
-    "a0": -14.3,
-    "span": 52.15,
-    "reach": 15.18
-   },
-   {
-    "discipline": "casting",
-    "x": 9.28,
-    "y": 13.52,
-    "a0": 37.85,
-    "span": 35.33,
+    "x": 16.4,
+    "y": 0.21,
+    "a0": -22.5,
+    "span": 46.5,
     "reach": 15.8
    },
    {
+    "discipline": "casting",
+    "x": 12.17,
+    "y": 11.86,
+    "a0": 24.0,
+    "span": 40.5,
+    "reach": 16.39
+   },
+   {
     "discipline": "setting",
-    "x": -4.46,
-    "y": 18.65,
-    "a0": 73.18,
-    "span": 60.56,
-    "reach": 18.58
+    "x": -1.8,
+    "y": 19.6,
+    "a0": 64.5,
+    "span": 61.5,
+    "reach": 19.08
    },
    {
     "discipline": "gold",
-    "x": -14.66,
-    "y": 7.99,
-    "a0": 133.74,
-    "span": 35.33,
+    "x": -13.11,
+    "y": 10.34,
+    "a0": 126.0,
+    "span": 31.5,
     "reach": 16.1
    },
    {
     "discipline": "filigree",
-    "x": -17.17,
-    "y": -0.76,
-    "a0": 169.07,
-    "span": 26.92,
-    "reach": 16.59
+    "x": -16.71,
+    "y": 3.1,
+    "a0": 157.5,
+    "span": 24.0,
+    "reach": 16.39
    },
    {
     "discipline": "enamel",
-    "x": -14.08,
-    "y": -8.79,
-    "a0": 195.98,
-    "span": 31.96,
-    "reach": 16.0
+    "x": -15.78,
+    "y": -6.3,
+    "a0": 181.5,
+    "span": 40.5,
+    "reach": 16.39
    },
    {
     "discipline": "surface",
-    "x": -5.66,
-    "y": -14.73,
-    "a0": 227.94,
-    "span": 42.06,
-    "reach": 15.18
+    "x": -7.11,
+    "y": -15.96,
+    "a0": 222.0,
+    "span": 48.0,
+    "reach": 16.87
    }
   ],
   "nodes": [
@@ -362,7 +362,7 @@
    {
     "id": "burnishing",
     "q": 3,
-    "r": 0,
+    "r": -1,
     "req": [
      "workshop-safety"
     ],
@@ -389,7 +389,7 @@
    {
     "id": "firescale",
     "q": 2,
-    "r": 2,
+    "r": 1,
     "req": [
      "workshop-safety"
     ],
@@ -397,8 +397,8 @@
    },
    {
     "id": "flex-shaft",
-    "q": 3,
-    "r": 1,
+    "q": 4,
+    "r": -1,
     "req": [
      "workshop-safety"
     ],
@@ -406,8 +406,8 @@
    },
    {
     "id": "graver-sharpening",
-    "q": 0,
-    "r": -3,
+    "q": -1,
+    "r": -2,
     "req": [
      "workshop-safety"
     ],
@@ -415,8 +415,8 @@
    },
    {
     "id": "jewellery-cleaning",
-    "q": 2,
-    "r": 1,
+    "q": 3,
+    "r": 0,
     "req": [
      "workshop-safety"
     ],
@@ -469,7 +469,7 @@
    },
    {
     "id": "viking-knit",
-    "q": 4,
+    "q": 2,
     "r": -1,
     "req": [
      "workshop-safety"
@@ -506,8 +506,8 @@
    },
    {
     "id": "byzantine-chain",
-    "q": 2,
-    "r": 3,
+    "q": 3,
+    "r": 2,
     "req": [
      "jump-rings"
     ],
@@ -535,7 +535,7 @@
    {
     "id": "cord-ends",
     "q": 3,
-    "r": 2,
+    "r": 1,
     "req": [
      "jump-rings"
     ],
@@ -551,8 +551,17 @@
     "up": "bench-setup"
    },
    {
-    "id": "hand-engraving",
+    "id": "graver-shapes",
     "q": 1,
+    "r": -4,
+    "req": [
+     "graver-sharpening"
+    ],
+    "up": "graver-sharpening"
+   },
+   {
+    "id": "hand-engraving",
+    "q": 0,
     "r": -4,
     "req": [
      "graver-sharpening",
@@ -618,7 +627,7 @@
    {
     "id": "rope-chain",
     "q": 4,
-    "r": 2,
+    "r": 1,
     "req": [
      "jump-rings"
     ],
@@ -626,8 +635,8 @@
    },
    {
     "id": "tool-maintenance",
-    "q": 4,
-    "r": 1,
+    "q": 5,
+    "r": -1,
     "req": [
      "bench-setup"
     ],
@@ -635,8 +644,8 @@
    },
    {
     "id": "wax-carving",
-    "q": 1,
-    "r": 3,
+    "q": 2,
+    "r": 2,
     "req": [
      "measuring-marking"
     ],
@@ -663,8 +672,8 @@
    },
    {
     "id": "casting-cleanup",
-    "q": 1,
-    "r": 4,
+    "q": 2,
+    "r": 3,
     "req": [
      "filing-finishing",
      "flex-shaft"
@@ -683,8 +692,8 @@
    },
    {
     "id": "cold-enamel",
-    "q": -3,
-    "r": -2,
+    "q": -4,
+    "r": -1,
     "req": [
      "filing-finishing"
     ],
@@ -692,8 +701,8 @@
    },
    {
     "id": "crucible-melting",
-    "q": 0,
-    "r": 5,
+    "q": 1,
+    "r": 3,
     "req": [
      "workshop-safety",
      "metals-and-alloys"
@@ -703,7 +712,7 @@
    {
     "id": "cuff-bracelet",
     "q": 5,
-    "r": -2,
+    "r": -3,
     "req": [
      "annealing",
      "piercing-saw",
@@ -713,8 +722,8 @@
    },
    {
     "id": "cuttlebone-casting",
-    "q": -1,
-    "r": 5,
+    "q": 0,
+    "r": 4,
     "req": [
      "annealing",
      "pickling"
@@ -723,7 +732,7 @@
    },
    {
     "id": "depletion-gilding",
-    "q": -6,
+    "q": -5,
     "r": 3,
     "req": [
      "annealing",
@@ -734,7 +743,7 @@
    {
     "id": "doming-dapping",
     "q": 5,
-    "r": -3,
+    "r": -4,
     "req": [
      "annealing",
      "piercing-saw"
@@ -752,8 +761,8 @@
    },
    {
     "id": "enamel-basics",
-    "q": -2,
-    "r": -3,
+    "q": -3,
+    "r": -2,
     "req": [
      "pickling",
      "bench-setup"
@@ -762,8 +771,8 @@
    },
    {
     "id": "engraving-layout",
-    "q": 2,
-    "r": -6,
+    "q": 0,
+    "r": -5,
     "req": [
      "jewellery-drawing",
      "measuring-marking"
@@ -772,8 +781,8 @@
    },
    {
     "id": "etching",
-    "q": 0,
-    "r": -5,
+    "q": 2,
+    "r": -6,
     "req": [
      "filing-finishing"
     ],
@@ -781,7 +790,7 @@
    },
    {
     "id": "flame-patina",
-    "q": 2,
+    "q": 1,
     "r": -5,
     "req": [
      "annealing",
@@ -791,8 +800,8 @@
    },
    {
     "id": "florentine-finish",
-    "q": 3,
-    "r": -7,
+    "q": -1,
+    "r": -3,
     "req": [
      "hand-engraving"
     ],
@@ -801,7 +810,7 @@
    {
     "id": "forging-silver",
     "q": 4,
-    "r": -5,
+    "r": -6,
     "req": [
      "annealing",
      "bench-setup"
@@ -811,7 +820,7 @@
    {
     "id": "fusing-silver",
     "q": 6,
-    "r": -3,
+    "r": -4,
     "req": [
      "annealing",
      "pickling"
@@ -829,8 +838,8 @@
    },
    {
     "id": "hammer-textures",
-    "q": 0,
-    "r": -4,
+    "q": 2,
+    "r": -5,
     "req": [
      "annealing"
     ],
@@ -838,8 +847,8 @@
    },
    {
     "id": "hydraulic-press",
-    "q": 4,
-    "r": -6,
+    "q": 3,
+    "r": -5,
     "req": [
      "annealing",
      "piercing-saw"
@@ -848,8 +857,8 @@
    },
    {
     "id": "ingot-making",
-    "q": -5,
-    "r": 4,
+    "q": -4,
+    "r": 3,
     "req": [
      "annealing",
      "lemel-and-refining"
@@ -857,14 +866,33 @@
     "up": "lemel-and-refining"
    },
    {
+    "id": "inlay-channel",
+    "q": 0,
+    "r": -3,
+    "req": [
+     "hand-engraving",
+     "graver-shapes"
+    ],
+    "up": "hand-engraving"
+   },
+   {
     "id": "keum-boo",
     "q": -5,
-    "r": 3,
+    "r": 4,
     "req": [
      "annealing",
      "pickling"
     ],
     "up": "pickling"
+   },
+   {
+    "id": "lettering-ladder",
+    "q": 1,
+    "r": -6,
+    "req": [
+     "hand-engraving"
+    ],
+    "up": "hand-engraving"
    },
    {
     "id": "making-punches",
@@ -877,8 +905,8 @@
    },
    {
     "id": "monogram-engraving",
-    "q": -1,
-    "r": -3,
+    "q": 3,
+    "r": -7,
     "req": [
      "hand-engraving"
     ],
@@ -886,8 +914,8 @@
    },
    {
     "id": "patina",
-    "q": 3,
-    "r": 3,
+    "q": 5,
+    "r": 1,
     "req": [
      "filing-finishing"
     ],
@@ -895,8 +923,8 @@
    },
    {
     "id": "pitch-work",
-    "q": 3,
-    "r": -6,
+    "q": -1,
+    "r": -5,
     "req": [
      "workshop-safety",
      "annealing"
@@ -905,7 +933,7 @@
    },
    {
     "id": "polishing-motor",
-    "q": 5,
+    "q": 4,
     "r": 2,
     "req": [
      "filing-finishing",
@@ -915,8 +943,8 @@
    },
    {
     "id": "pricing-work",
-    "q": 4,
-    "r": 3,
+    "q": 5,
+    "r": 2,
     "req": [
      "jewellery-math"
     ],
@@ -933,7 +961,7 @@
    },
    {
     "id": "roll-printing",
-    "q": 1,
+    "q": 3,
     "r": -6,
     "req": [
      "annealing"
@@ -942,7 +970,7 @@
    },
    {
     "id": "rolling-mill",
-    "q": 5,
+    "q": 4,
     "r": -5,
     "req": [
      "annealing",
@@ -953,7 +981,7 @@
    {
     "id": "satin-finishes",
     "q": 5,
-    "r": 1,
+    "r": 0,
     "req": [
      "filing-finishing"
     ],
@@ -983,8 +1011,8 @@
    },
    {
     "id": "stamping-texturing",
-    "q": 1,
-    "r": -5,
+    "q": -1,
+    "r": -4,
     "req": [
      "annealing",
      "bench-setup"
@@ -993,16 +1021,7 @@
    },
    {
     "id": "thrumming",
-    "q": 5,
-    "r": 0,
-    "req": [
-     "filing-finishing"
-    ],
-    "up": "filing-finishing"
-   },
-   {
-    "id": "tumble-finishing",
-    "q": 5,
+    "q": 6,
     "r": -1,
     "req": [
      "filing-finishing"
@@ -1010,8 +1029,17 @@
     "up": "filing-finishing"
    },
    {
+    "id": "tumble-finishing",
+    "q": 6,
+    "r": -2,
+    "req": [
+     "filing-finishing"
+    ],
+    "up": "filing-finishing"
+   },
+   {
     "id": "wax-building",
-    "q": 0,
+    "q": 1,
     "r": 4,
     "req": [
      "wax-carving"
@@ -1020,8 +1048,8 @@
    },
    {
     "id": "wax-trees",
-    "q": 2,
-    "r": 4,
+    "q": 3,
+    "r": 3,
     "req": [
      "wax-carving"
     ],
@@ -1030,16 +1058,35 @@
    {
     "id": "wire-drawing",
     "q": 5,
-    "r": -4,
+    "r": -5,
     "req": [
      "annealing"
     ],
     "up": "annealing"
    },
    {
+    "id": "wriggle-cuts",
+    "q": -1,
+    "r": -6,
+    "req": [
+     "hand-engraving"
+    ],
+    "up": "hand-engraving"
+   },
+   {
+    "id": "banners-borders",
+    "q": 2,
+    "r": -8,
+    "req": [
+     "engraving-layout",
+     "hand-engraving"
+    ],
+    "up": "engraving-layout"
+   },
+   {
     "id": "beaded-wire",
     "q": -6,
-    "r": 1,
+    "r": 2,
     "req": [
      "wire-drawing",
      "silver-soldering"
@@ -1048,7 +1095,7 @@
    },
    {
     "id": "bezel-setting",
-    "q": -3,
+    "q": -2,
     "r": 6,
     "req": [
      "silver-soldering",
@@ -1060,7 +1107,7 @@
    {
     "id": "box-construction",
     "q": 7,
-    "r": -6,
+    "r": -7,
     "req": [
      "silver-soldering",
      "measuring-marking",
@@ -1071,7 +1118,7 @@
    {
     "id": "brooch-findings",
     "q": 6,
-    "r": -5,
+    "r": -6,
     "req": [
      "silver-soldering",
      "cold-connections",
@@ -1081,8 +1128,8 @@
    },
    {
     "id": "cable-chain",
-    "q": 3,
-    "r": 4,
+    "q": 4,
+    "r": 3,
     "req": [
      "jump-rings",
      "silver-soldering"
@@ -1090,9 +1137,19 @@
     "up": "silver-soldering"
    },
    {
+    "id": "casting-metal-reuse",
+    "q": 2,
+    "r": 5,
+    "req": [
+     "crucible-melting",
+     "lemel-and-refining"
+    ],
+    "up": "crucible-melting"
+   },
+   {
     "id": "chain-repair",
-    "q": 6,
-    "r": -2,
+    "q": 7,
+    "r": -3,
     "req": [
      "jump-rings",
      "silver-soldering"
@@ -1101,8 +1158,8 @@
    },
    {
     "id": "champleve",
-    "q": -4,
-    "r": -3,
+    "q": -6,
+    "r": -1,
     "req": [
      "enamel-basics",
      "etching"
@@ -1111,12 +1168,21 @@
    },
    {
     "id": "charcoal-casting",
-    "q": 0,
-    "r": 6,
+    "q": 1,
+    "r": 5,
     "req": [
      "crucible-melting"
     ],
     "up": "crucible-melting"
+   },
+   {
+    "id": "counter-enamelling",
+    "q": -4,
+    "r": -3,
+    "req": [
+     "enamel-basics"
+    ],
+    "up": "enamel-basics"
    },
    {
     "id": "cufflinks",
@@ -1131,7 +1197,7 @@
    {
     "id": "earring-making",
     "q": 7,
-    "r": -3,
+    "r": -4,
     "req": [
      "jump-rings",
      "wire-drawing",
@@ -1141,8 +1207,8 @@
    },
    {
     "id": "electro-etching",
-    "q": 2,
-    "r": -8,
+    "q": 0,
+    "r": -7,
     "req": [
      "etching"
     ],
@@ -1150,16 +1216,34 @@
    },
    {
     "id": "electroforming",
-    "q": 7,
-    "r": 1,
+    "q": 8,
+    "r": -1,
     "req": [
      "electroplating"
     ],
     "up": "electroplating"
    },
    {
-    "id": "enamel-test-tiles",
+    "id": "enamel-colour-copper",
     "q": -3,
+    "r": -4,
+    "req": [
+     "enamel-basics"
+    ],
+    "up": "enamel-basics"
+   },
+   {
+    "id": "enamel-colour-gold",
+    "q": -6,
+    "r": 0,
+    "req": [
+     "enamel-basics"
+    ],
+    "up": "enamel-basics"
+   },
+   {
+    "id": "enamel-colour-silver",
+    "q": -5,
     "r": -3,
     "req": [
      "enamel-basics"
@@ -1167,9 +1251,37 @@
     "up": "enamel-basics"
    },
    {
-    "id": "filigree-wire",
+    "id": "enamel-firing-schedules",
     "q": -5,
     "r": -1,
+    "req": [
+     "enamel-basics"
+    ],
+    "up": "enamel-basics"
+   },
+   {
+    "id": "enamel-test-tiles",
+    "q": -4,
+    "r": -2,
+    "req": [
+     "enamel-basics"
+    ],
+    "up": "enamel-basics"
+   },
+   {
+    "id": "engraving-shading",
+    "q": -2,
+    "r": -7,
+    "req": [
+     "hand-engraving",
+     "engraving-layout"
+    ],
+    "up": "engraving-layout"
+   },
+   {
+    "id": "filigree-wire",
+    "q": -5,
+    "r": 0,
     "req": [
      "wire-drawing",
      "annealing"
@@ -1178,8 +1290,8 @@
    },
    {
     "id": "fold-forming",
-    "q": -1,
-    "r": -6,
+    "q": 1,
+    "r": -8,
     "req": [
      "annealing",
      "forging-silver"
@@ -1189,7 +1301,7 @@
    {
     "id": "gold-filled",
     "q": -6,
-    "r": 2,
+    "r": 3,
     "req": [
      "wire-wrapping",
      "silver-soldering"
@@ -1198,8 +1310,8 @@
    },
    {
     "id": "hallmarking-prep",
-    "q": 6,
-    "r": -1,
+    "q": 7,
+    "r": -2,
     "req": [
      "filing-finishing",
      "silver-soldering"
@@ -1208,8 +1320,8 @@
    },
    {
     "id": "inlay",
-    "q": -1,
-    "r": -7,
+    "q": 4,
+    "r": -8,
     "req": [
      "piercing-saw",
      "silver-soldering"
@@ -1218,8 +1330,8 @@
    },
    {
     "id": "investing-burnout",
-    "q": 1,
-    "r": 5,
+    "q": 2,
+    "r": 4,
     "req": [
      "wax-trees"
     ],
@@ -1236,8 +1348,8 @@
    },
    {
     "id": "laser-welding",
-    "q": 7,
-    "r": -1,
+    "q": 8,
+    "r": -2,
     "req": [
      "silver-soldering"
     ],
@@ -1245,8 +1357,8 @@
    },
    {
     "id": "loop-in-loop",
-    "q": 6,
-    "r": 2,
+    "q": 7,
+    "r": 0,
     "req": [
      "fusing-silver",
      "jump-rings"
@@ -1255,8 +1367,8 @@
    },
    {
     "id": "lost-wax-casting",
-    "q": -1,
-    "r": 6,
+    "q": 0,
+    "r": 5,
     "req": [
      "wax-carving",
      "wax-trees"
@@ -1265,8 +1377,8 @@
    },
    {
     "id": "mokume-gane",
-    "q": 1,
-    "r": -8,
+    "q": 3,
+    "r": -9,
     "req": [
      "forging-silver",
      "annealing"
@@ -1275,8 +1387,8 @@
    },
    {
     "id": "paillons",
-    "q": -1,
-    "r": -5,
+    "q": -4,
+    "r": -4,
     "req": [
      "enamel-basics"
     ],
@@ -1284,8 +1396,8 @@
    },
    {
     "id": "painted-enamel",
-    "q": -1,
-    "r": -4,
+    "q": -3,
+    "r": -5,
     "req": [
      "enamel-basics"
     ],
@@ -1294,7 +1406,7 @@
    {
     "id": "pearl-cup-setting",
     "q": -5,
-    "r": 5,
+    "r": 6,
     "req": [
      "drilling",
      "silver-soldering"
@@ -1304,7 +1416,7 @@
    {
     "id": "pendant-bails",
     "q": 6,
-    "r": -4,
+    "r": -5,
     "req": [
      "silver-soldering",
      "jump-rings",
@@ -1315,7 +1427,7 @@
    {
     "id": "pick-soldering",
     "q": 7,
-    "r": -4,
+    "r": -5,
     "req": [
      "silver-soldering"
     ],
@@ -1324,7 +1436,7 @@
    {
     "id": "planishing",
     "q": 6,
-    "r": -6,
+    "r": -7,
     "req": [
      "forging-silver",
      "doming-dapping"
@@ -1334,7 +1446,7 @@
    {
     "id": "quality-control",
     "q": 7,
-    "r": 0,
+    "r": -1,
     "req": [
      "filing-finishing",
      "silver-soldering"
@@ -1353,8 +1465,8 @@
    },
    {
     "id": "reticulation",
-    "q": 0,
-    "r": -7,
+    "q": 2,
+    "r": -9,
     "req": [
      "annealing",
      "depletion-gilding"
@@ -1363,13 +1475,23 @@
    },
    {
     "id": "rhodium-plating",
-    "q": 4,
-    "r": 4,
+    "q": 5,
+    "r": 3,
     "req": [
      "electroplating",
      "filing-finishing"
     ],
     "up": "electroplating"
+   },
+   {
+    "id": "ring-inside-engraving",
+    "q": -1,
+    "r": -7,
+    "req": [
+     "monogram-engraving",
+     "engraving-layout"
+    ],
+    "up": "monogram-engraving"
    },
    {
     "id": "ring-shank",
@@ -1385,8 +1507,8 @@
    },
    {
     "id": "sand-casting",
-    "q": 1,
-    "r": 6,
+    "q": 3,
+    "r": 4,
     "req": [
      "cuttlebone-casting"
     ],
@@ -1394,7 +1516,7 @@
    },
    {
     "id": "script-engraving",
-    "q": 4,
+    "q": 0,
     "r": -8,
     "req": [
      "monogram-engraving",
@@ -1405,7 +1527,7 @@
    {
     "id": "seamed-forms",
     "q": 8,
-    "r": -5,
+    "r": -6,
     "req": [
      "jewellery-math",
      "silver-soldering"
@@ -1414,8 +1536,8 @@
    },
    {
     "id": "sgraffito-enamel",
-    "q": -3,
-    "r": -4,
+    "q": -5,
+    "r": -2,
     "req": [
      "enamel-basics"
     ],
@@ -1423,8 +1545,8 @@
    },
    {
     "id": "sifted-enamel",
-    "q": -2,
-    "r": -4,
+    "q": -3,
+    "r": -3,
     "req": [
      "enamel-basics",
      "pickling"
@@ -1434,7 +1556,7 @@
    {
     "id": "spoon-forging",
     "q": 8,
-    "r": -4,
+    "r": -5,
     "req": [
      "forging-silver",
      "doming-dapping"
@@ -1444,7 +1566,7 @@
    {
     "id": "sweat-soldering",
     "q": 7,
-    "r": -5,
+    "r": -6,
     "req": [
      "silver-soldering"
     ],
@@ -1452,8 +1574,8 @@
    },
    {
     "id": "titanium-anodising",
-    "q": 5,
-    "r": 3,
+    "q": 6,
+    "r": 2,
     "req": [
      "electroplating"
     ],
@@ -1462,7 +1584,7 @@
    {
     "id": "toggle-clasp",
     "q": 6,
-    "r": -7,
+    "r": -8,
     "req": [
      "jump-rings",
      "silver-soldering"
@@ -1471,8 +1593,8 @@
    },
    {
     "id": "torch-fired-enamel",
-    "q": -4,
-    "r": -2,
+    "q": -2,
+    "r": -4,
     "req": [
      "enamel-basics"
     ],
@@ -1490,8 +1612,8 @@
    },
    {
     "id": "tufa-casting",
-    "q": 2,
-    "r": 5,
+    "q": 0,
+    "r": 6,
     "req": [
      "crucible-melting",
      "cuttlebone-casting"
@@ -1501,7 +1623,7 @@
    {
     "id": "twisted-wire",
     "q": -5,
-    "r": 0,
+    "r": 1,
     "req": [
      "annealing",
      "wire-drawing"
@@ -1511,7 +1633,7 @@
    {
     "id": "wet-packing",
     "q": -2,
-    "r": -5,
+    "r": -3,
     "req": [
      "enamel-basics"
     ],
@@ -1520,7 +1642,7 @@
    {
     "id": "bangle-making",
     "q": 9,
-    "r": -5,
+    "r": -6,
     "req": [
      "ring-shank",
      "annealing",
@@ -1530,8 +1652,8 @@
    },
    {
     "id": "basse-taille",
-    "q": -3,
-    "r": -5,
+    "q": -7,
+    "r": -1,
     "req": [
      "champleve",
      "hand-engraving"
@@ -1540,8 +1662,8 @@
    },
    {
     "id": "box-clasp",
-    "q": 5,
-    "r": -8,
+    "q": 6,
+    "r": -9,
     "req": [
      "box-construction",
      "work-hardening"
@@ -1550,17 +1672,38 @@
    },
    {
     "id": "casting-defects",
-    "q": 3,
-    "r": 5,
+    "q": 2,
+    "r": 6,
     "req": [
      "lost-wax-casting"
     ],
     "up": "lost-wax-casting"
    },
    {
-    "id": "centrifugal-casting",
-    "q": 0,
+    "id": "casting-metals-compared",
+    "q": 1,
     "r": 7,
+    "req": [
+     "investing-burnout",
+     "crucible-melting",
+     "metals-and-alloys"
+    ],
+    "up": "investing-burnout"
+   },
+   {
+    "id": "casting-shrinkage",
+    "q": 1,
+    "r": 6,
+    "req": [
+     "lost-wax-casting",
+     "jewellery-math"
+    ],
+    "up": "lost-wax-casting"
+   },
+   {
+    "id": "centrifugal-casting",
+    "q": 4,
+    "r": 4,
     "req": [
      "lost-wax-casting",
      "wax-trees"
@@ -1569,8 +1712,8 @@
    },
    {
     "id": "channel-setting",
-    "q": -2,
-    "r": 7,
+    "q": -1,
+    "r": 6,
     "req": [
      "bezel-setting",
      "measuring-marking"
@@ -1579,7 +1722,7 @@
    },
    {
     "id": "chasing",
-    "q": 2,
+    "q": 4,
     "r": -9,
     "req": [
      "repousse",
@@ -1589,8 +1732,8 @@
    },
    {
     "id": "clasps-findings",
-    "q": 6,
-    "r": 3,
+    "q": 7,
+    "r": 1,
     "req": [
      "jump-rings",
      "silver-soldering",
@@ -1601,7 +1744,7 @@
    {
     "id": "coloured-gold",
     "q": -7,
-    "r": 2,
+    "r": 3,
     "req": [
      "karat-alloying"
     ],
@@ -1610,7 +1753,7 @@
    {
     "id": "comfort-fit-band",
     "q": 8,
-    "r": -3,
+    "r": -4,
     "req": [
      "ring-shank",
      "jewellery-math",
@@ -1620,7 +1763,7 @@
    },
    {
     "id": "curb-chain",
-    "q": 6,
+    "q": 5,
     "r": -8,
     "req": [
      "jump-rings",
@@ -1630,8 +1773,8 @@
    },
    {
     "id": "damascene",
-    "q": 0,
-    "r": -8,
+    "q": 1,
+    "r": -9,
     "req": [
      "hand-engraving",
      "inlay"
@@ -1641,7 +1784,7 @@
    {
     "id": "dome-ring",
     "q": 8,
-    "r": -6,
+    "r": -7,
     "req": [
      "doming-dapping",
      "ring-shank"
@@ -1651,7 +1794,7 @@
    {
     "id": "ear-clips",
     "q": 9,
-    "r": -6,
+    "r": -7,
     "req": [
      "earring-making",
      "cold-connections"
@@ -1659,9 +1802,19 @@
     "up": "earring-making"
    },
    {
-    "id": "enamel-stoning",
+    "id": "enamel-foil-grounds",
     "q": -5,
-    "r": -2,
+    "r": -4,
+    "req": [
+     "enamel-basics",
+     "enamel-colour-copper"
+    ],
+    "up": "enamel-colour-copper"
+   },
+   {
+    "id": "enamel-stoning",
+    "q": -2,
+    "r": -5,
     "req": [
      "wet-packing"
     ],
@@ -1670,7 +1823,7 @@
    {
     "id": "faceted-bezel",
     "q": -5,
-    "r": 6,
+    "r": 7,
     "req": [
      "bezel-setting"
     ],
@@ -1679,7 +1832,7 @@
    {
     "id": "filigree-basics",
     "q": -7,
-    "r": 1,
+    "r": 2,
     "req": [
      "twisted-wire",
      "silver-soldering"
@@ -1689,7 +1842,7 @@
    {
     "id": "filigree-scrolls",
     "q": -6,
-    "r": 0,
+    "r": 1,
     "req": [
      "twisted-wire",
      "wire-drawing"
@@ -1718,7 +1871,7 @@
    },
    {
     "id": "gem-durability",
-    "q": -5,
+    "q": -4,
     "r": 7,
     "req": [
      "bezel-setting"
@@ -1727,8 +1880,8 @@
    },
    {
     "id": "gold-casting",
-    "q": 0,
-    "r": 8,
+    "q": 2,
+    "r": 7,
     "req": [
      "investing-burnout",
      "crucible-melting",
@@ -1739,7 +1892,7 @@
    {
     "id": "gold-on-silver",
     "q": -7,
-    "r": 3,
+    "r": 4,
     "req": [
      "silver-soldering",
      "bezel-setting"
@@ -1749,7 +1902,7 @@
    {
     "id": "gold-soldering",
     "q": -8,
-    "r": 3,
+    "r": 4,
     "req": [
      "silver-soldering",
      "karat-alloying"
@@ -1759,7 +1912,7 @@
    {
     "id": "gold-stock",
     "q": -7,
-    "r": 4,
+    "r": 5,
     "req": [
      "karat-alloying",
      "rolling-mill",
@@ -1770,7 +1923,7 @@
    {
     "id": "grisaille",
     "q": -4,
-    "r": -4,
+    "r": -5,
     "req": [
      "painted-enamel"
     ],
@@ -1778,8 +1931,8 @@
    },
    {
     "id": "half-bezel",
-    "q": -6,
-    "r": 7,
+    "q": -4,
+    "r": 6,
     "req": [
      "bezel-setting"
     ],
@@ -1787,7 +1940,7 @@
    },
    {
     "id": "hammer-setting",
-    "q": -5,
+    "q": -4,
     "r": 8,
     "req": [
      "bezel-setting",
@@ -1798,7 +1951,7 @@
    {
     "id": "hinge-making",
     "q": 10,
-    "r": -6,
+    "r": -7,
     "req": [
      "tube-making",
      "box-construction"
@@ -1807,7 +1960,7 @@
    },
    {
     "id": "irregular-bezel",
-    "q": -4,
+    "q": -3,
     "r": 7,
     "req": [
      "bezel-setting"
@@ -1817,15 +1970,25 @@
    {
     "id": "jewellery-photography",
     "q": 8,
-    "r": -1,
+    "r": -3,
     "req": [
      "quality-control"
     ],
     "up": "quality-control"
    },
    {
+    "id": "limoges-layering",
+    "q": -6,
+    "r": -3,
+    "req": [
+     "painted-enamel",
+     "enamel-firing-schedules"
+    ],
+    "up": "painted-enamel"
+   },
+   {
     "id": "milgrain",
-    "q": -4,
+    "q": -3,
     "r": 8,
     "req": [
      "bezel-setting",
@@ -1835,8 +1998,8 @@
    },
    {
     "id": "niello",
-    "q": -5,
-    "r": -3,
+    "q": -2,
+    "r": -6,
     "req": [
      "champleve",
      "silver-soldering"
@@ -1845,8 +2008,8 @@
    },
    {
     "id": "organic-casting",
-    "q": -1,
-    "r": 7,
+    "q": 3,
+    "r": 5,
     "req": [
      "lost-wax-casting"
     ],
@@ -1854,7 +2017,7 @@
    },
    {
     "id": "prong-setting",
-    "q": -7,
+    "q": -6,
     "r": 7,
     "req": [
      "bezel-setting",
@@ -1866,7 +2029,7 @@
    {
     "id": "raising",
     "q": 8,
-    "r": -8,
+    "r": -9,
     "req": [
      "annealing",
      "forging-silver",
@@ -1875,9 +2038,18 @@
     "up": "planishing"
    },
    {
+    "id": "reading-test-tiles",
+    "q": -6,
+    "r": -2,
+    "req": [
+     "enamel-test-tiles"
+    ],
+    "up": "enamel-test-tiles"
+   },
+   {
     "id": "resin-inlay",
-    "q": 4,
-    "r": -9,
+    "q": -1,
+    "r": -8,
     "req": [
      "box-construction"
     ],
@@ -1886,7 +2058,7 @@
    {
     "id": "ring-sizing",
     "q": 8,
-    "r": -7,
+    "r": -8,
     "req": [
      "ring-shank",
      "silver-soldering",
@@ -1896,7 +2068,7 @@
    },
    {
     "id": "rubber-moulding",
-    "q": 1,
+    "q": 0,
     "r": 7,
     "req": [
      "lost-wax-casting"
@@ -1906,7 +2078,7 @@
    {
     "id": "shakudo-shibuichi",
     "q": -8,
-    "r": 4,
+    "r": 5,
     "req": [
      "karat-alloying",
      "patina"
@@ -1916,7 +2088,7 @@
    {
     "id": "signet-ring",
     "q": 7,
-    "r": -8,
+    "r": -9,
     "req": [
      "ring-shank",
      "silver-soldering",
@@ -1927,7 +2099,7 @@
    {
     "id": "sinking",
     "q": 9,
-    "r": -4,
+    "r": -5,
     "req": [
      "planishing",
      "annealing"
@@ -1937,7 +2109,7 @@
    {
     "id": "spinner-ring",
     "q": 9,
-    "r": -7,
+    "r": -8,
     "req": [
      "ring-shank",
      "doming-dapping"
@@ -1946,7 +2118,7 @@
    },
    {
     "id": "split-shank",
-    "q": 6,
+    "q": 5,
     "r": -9,
     "req": [
      "ring-shank",
@@ -1957,7 +2129,7 @@
    {
     "id": "stacking-rings",
     "q": 7,
-    "r": -7,
+    "r": -8,
     "req": [
      "ring-shank",
      "stamping-texturing"
@@ -1966,15 +2138,6 @@
    },
    {
     "id": "steam-casting",
-    "q": 2,
-    "r": 6,
-    "req": [
-     "lost-wax-casting"
-    ],
-    "up": "lost-wax-casting"
-   },
-   {
-    "id": "stone-in-place-casting",
     "q": 3,
     "r": 6,
     "req": [
@@ -1983,8 +2146,17 @@
     "up": "lost-wax-casting"
    },
    {
+    "id": "stone-in-place-casting",
+    "q": -1,
+    "r": 7,
+    "req": [
+     "lost-wax-casting"
+    ],
+    "up": "lost-wax-casting"
+   },
+   {
     "id": "tube-setting",
-    "q": -3,
+    "q": -2,
     "r": 7,
     "req": [
      "bezel-setting",
@@ -1995,8 +2167,8 @@
    },
    {
     "id": "vacuum-casting",
-    "q": -1,
-    "r": 8,
+    "q": 4,
+    "r": 5,
     "req": [
      "lost-wax-casting"
     ],
@@ -2004,7 +2176,7 @@
    },
    {
     "id": "bar-setting",
-    "q": -7,
+    "q": -6,
     "r": 9,
     "req": [
      "channel-setting"
@@ -2014,7 +2186,7 @@
    {
     "id": "bead-setting",
     "q": -3,
-    "r": 8,
+    "r": 9,
     "req": [
      "flush-setting",
      "graver-sharpening"
@@ -2023,8 +2195,8 @@
    },
    {
     "id": "cabochon-claw-setting",
-    "q": -8,
-    "r": 7,
+    "q": -7,
+    "r": 8,
     "req": [
      "prong-setting",
      "bezel-setting"
@@ -2034,7 +2206,7 @@
    {
     "id": "claw-basket",
     "q": -8,
-    "r": 8,
+    "r": 9,
     "req": [
      "prong-setting",
      "silver-soldering"
@@ -2043,8 +2215,8 @@
    },
    {
     "id": "cloisonne",
-    "q": -4,
-    "r": -5,
+    "q": -6,
+    "r": -4,
     "req": [
      "enamel-basics",
      "filigree-basics"
@@ -2054,7 +2226,7 @@
    {
     "id": "cluster-setting",
     "q": -7,
-    "r": 8,
+    "r": 9,
     "req": [
      "prong-setting",
      "drilling"
@@ -2063,8 +2235,8 @@
    },
    {
     "id": "en-ronde-bosse",
-    "q": -5,
-    "r": -4,
+    "q": -7,
+    "r": -2,
     "req": [
      "wet-packing",
      "enamel-stoning",
@@ -2074,8 +2246,8 @@
    },
    {
     "id": "filigree-frames",
-    "q": -6,
-    "r": -1,
+    "q": -7,
+    "r": 1,
     "req": [
      "filigree-scrolls",
      "silver-soldering"
@@ -2084,8 +2256,8 @@
    },
    {
     "id": "filigree-soldering",
-    "q": -7,
-    "r": 0,
+    "q": -8,
+    "r": 2,
     "req": [
      "filigree-basics"
     ],
@@ -2093,7 +2265,7 @@
    },
    {
     "id": "gem-identification",
-    "q": -5,
+    "q": -4,
     "r": 9,
     "req": [
      "gem-durability"
@@ -2102,8 +2274,8 @@
    },
    {
     "id": "guilloche-enamel",
-    "q": -2,
-    "r": -6,
+    "q": -5,
+    "r": -5,
     "req": [
      "basse-taille",
      "enamel-stoning"
@@ -2112,8 +2284,8 @@
    },
    {
     "id": "high-karat-gold",
-    "q": -8,
-    "r": 2,
+    "q": -9,
+    "r": 4,
     "req": [
      "gold-soldering",
      "fusing-silver"
@@ -2134,7 +2306,7 @@
    {
     "id": "hollow-gold-beads",
     "q": -9,
-    "r": 4,
+    "r": 5,
     "req": [
      "doming-dapping",
      "gold-soldering"
@@ -2144,7 +2316,7 @@
    {
     "id": "link-bracelet",
     "q": 10,
-    "r": -4,
+    "r": -5,
     "req": [
      "jump-rings",
      "hinge-making",
@@ -2154,8 +2326,8 @@
    },
    {
     "id": "locket-making",
-    "q": 7,
-    "r": -9,
+    "q": 8,
+    "r": -10,
     "req": [
      "hinge-making",
      "box-construction"
@@ -2163,9 +2335,19 @@
     "up": "hinge-making"
    },
    {
+    "id": "master-models",
+    "q": 0,
+    "r": 8,
+    "req": [
+     "rubber-moulding",
+     "casting-shrinkage"
+    ],
+    "up": "rubber-moulding"
+   },
+   {
     "id": "matting",
-    "q": 3,
-    "r": -9,
+    "q": -2,
+    "r": -8,
     "req": [
      "chasing",
      "pitch-work"
@@ -2174,8 +2356,8 @@
    },
    {
     "id": "palladium",
-    "q": -10,
-    "r": 4,
+    "q": -8,
+    "r": 3,
     "req": [
      "gold-soldering"
     ],
@@ -2183,8 +2365,8 @@
    },
    {
     "id": "pearl-drilling",
-    "q": -6,
-    "r": 9,
+    "q": -5,
+    "r": 8,
     "req": [
      "drilling",
      "gem-durability"
@@ -2193,8 +2375,8 @@
    },
    {
     "id": "platinum",
-    "q": -10,
-    "r": 5,
+    "q": -9,
+    "r": 7,
     "req": [
      "gold-soldering"
     ],
@@ -2202,8 +2384,8 @@
    },
    {
     "id": "repair-intake",
-    "q": 5,
-    "r": 4,
+    "q": 6,
+    "r": 3,
     "req": [
      "gem-durability",
      "quality-control"
@@ -2212,7 +2394,7 @@
    },
    {
     "id": "retipping-claws",
-    "q": -7,
+    "q": -5,
     "r": 10,
     "req": [
      "prong-setting",
@@ -2222,8 +2404,8 @@
    },
    {
     "id": "ring-head-assembly",
-    "q": -6,
-    "r": 10,
+    "q": -5,
+    "r": 9,
     "req": [
      "prong-setting",
      "ring-shank"
@@ -2232,8 +2414,8 @@
    },
    {
     "id": "rose-gold",
-    "q": -9,
-    "r": 3,
+    "q": -10,
+    "r": 6,
     "req": [
      "gold-soldering",
      "coloured-gold"
@@ -2242,8 +2424,8 @@
    },
    {
     "id": "rtv-moulds",
-    "q": -1,
-    "r": 9,
+    "q": 1,
+    "r": 8,
     "req": [
      "rubber-moulding"
     ],
@@ -2252,7 +2434,7 @@
    {
     "id": "shank-repair",
     "q": -9,
-    "r": 5,
+    "r": 6,
     "req": [
      "ring-sizing",
      "silver-soldering"
@@ -2262,15 +2444,25 @@
    {
     "id": "solder-colour-matching",
     "q": -8,
-    "r": 5,
+    "r": 6,
     "req": [
      "gold-soldering"
     ],
     "up": "gold-soldering"
    },
    {
+    "id": "sprue-layouts",
+    "q": 3,
+    "r": 7,
+    "req": [
+     "wax-trees",
+     "casting-defects"
+    ],
+    "up": "casting-defects"
+   },
+   {
     "id": "star-setting",
-    "q": -3,
+    "q": -2,
     "r": 9,
     "req": [
      "flush-setting",
@@ -2290,8 +2482,8 @@
    },
    {
     "id": "tension-setting",
-    "q": -8,
-    "r": 9,
+    "q": -7,
+    "r": 10,
     "req": [
      "prong-setting"
     ],
@@ -2299,8 +2491,8 @@
    },
    {
     "id": "unsetting-stones",
-    "q": -4,
-    "r": 9,
+    "q": -2,
+    "r": 8,
     "req": [
      "bezel-setting",
      "prong-setting"
@@ -2310,7 +2502,7 @@
    {
     "id": "v-prong-setting",
     "q": -7,
-    "r": 6,
+    "r": 7,
     "req": [
      "prong-setting",
      "gem-durability"
@@ -2319,8 +2511,8 @@
    },
    {
     "id": "wax-injection",
-    "q": 2,
-    "r": 7,
+    "q": 4,
+    "r": 6,
     "req": [
      "rubber-moulding"
     ],
@@ -2328,8 +2520,8 @@
    },
    {
     "id": "white-gold",
-    "q": -9,
-    "r": 6,
+    "q": -8,
+    "r": 7,
     "req": [
      "gold-soldering"
     ],
@@ -2337,8 +2529,8 @@
    },
    {
     "id": "applied-filigree",
-    "q": -6,
-    "r": -2,
+    "q": -8,
+    "r": 1,
     "req": [
      "filigree-scrolls",
      "filigree-soldering"
@@ -2347,8 +2539,8 @@
    },
    {
     "id": "cannetille",
-    "q": -7,
-    "r": -1,
+    "q": -9,
+    "r": 2,
     "req": [
      "filigree-soldering",
      "doming-dapping"
@@ -2356,9 +2548,21 @@
     "up": "filigree-soldering"
    },
    {
+    "id": "casting-mastery",
+    "q": 5,
+    "r": 5,
+    "req": [
+     "casting-metals-compared",
+     "sprue-layouts",
+     "casting-metal-reuse",
+     "investing-burnout"
+    ],
+    "up": "sprue-layouts"
+   },
+   {
     "id": "commissions",
-    "q": 7,
-    "r": 2,
+    "q": 8,
+    "r": 1,
     "req": [
      "jewellery-drawing",
      "repair-intake"
@@ -2366,9 +2570,19 @@
     "up": "repair-intake"
    },
    {
+    "id": "doublets-triplets",
+    "q": -8,
+    "r": 8,
+    "req": [
+     "cabochon-cutting",
+     "gem-identification"
+    ],
+    "up": "gem-identification"
+   },
+   {
     "id": "enamel-repair",
-    "q": -5,
-    "r": -5,
+    "q": -7,
+    "r": -3,
     "req": [
      "repair-intake",
      "enamel-test-tiles",
@@ -2378,7 +2592,7 @@
    },
    {
     "id": "fancy-shape-setting",
-    "q": -8,
+    "q": -2,
     "r": 10,
     "req": [
      "v-prong-setting",
@@ -2388,8 +2602,8 @@
    },
    {
     "id": "filigree-beads",
-    "q": -7,
-    "r": -2,
+    "q": -8,
+    "r": 0,
     "req": [
      "filigree-frames",
      "doming-dapping"
@@ -2398,8 +2612,8 @@
    },
    {
     "id": "filigree-doming",
-    "q": -9,
-    "r": 1,
+    "q": -10,
+    "r": 4,
     "req": [
      "filigree-frames",
      "doming-dapping"
@@ -2408,8 +2622,8 @@
    },
    {
     "id": "filigree-repair",
-    "q": -8,
-    "r": 0,
+    "q": -9,
+    "r": 1,
     "req": [
      "filigree-soldering",
      "repair-intake",
@@ -2419,8 +2633,8 @@
    },
    {
     "id": "filigree-ring",
-    "q": -8,
-    "r": 1,
+    "q": -9,
+    "r": 3,
     "req": [
      "filigree-frames",
      "ring-shank"
@@ -2429,8 +2643,8 @@
    },
    {
     "id": "fragile-stones",
-    "q": -4,
-    "r": 10,
+    "q": -7,
+    "r": 11,
     "req": [
      "gem-durability",
      "bezel-setting",
@@ -2440,8 +2654,8 @@
    },
    {
     "id": "granulation",
-    "q": -8,
-    "r": -1,
+    "q": -7,
+    "r": 0,
     "req": [
      "fusing-silver",
      "high-karat-gold"
@@ -2450,8 +2664,8 @@
    },
    {
     "id": "kundan-setting",
-    "q": -9,
-    "r": 8,
+    "q": -8,
+    "r": 10,
     "req": [
      "bezel-setting",
      "high-karat-gold"
@@ -2459,8 +2673,17 @@
     "up": "bezel-setting"
    },
    {
+    "id": "matching-pairs",
+    "q": -4,
+    "r": 10,
+    "req": [
+     "stone-gauging"
+    ],
+    "up": "stone-gauging"
+   },
+   {
     "id": "pave-setting",
-    "q": -5,
+    "q": -3,
     "r": 10,
     "req": [
      "bead-setting"
@@ -2469,8 +2692,8 @@
    },
    {
     "id": "platinum-setting",
-    "q": -9,
-    "r": 9,
+    "q": -5,
+    "r": 11,
     "req": [
      "platinum",
      "prong-setting",
@@ -2480,8 +2703,8 @@
    },
    {
     "id": "plique-a-jour",
-    "q": -6,
-    "r": -3,
+    "q": -8,
+    "r": -1,
     "req": [
      "cloisonne",
      "filigree-soldering"
@@ -2489,9 +2712,40 @@
     "up": "cloisonne"
    },
    {
+    "id": "repolishing-stones",
+    "q": -6,
+    "r": 11,
+    "req": [
+     "cabochon-cutting",
+     "gem-identification",
+     "unsetting-stones"
+    ],
+    "up": "unsetting-stones"
+   },
+   {
+    "id": "stone-orientation",
+    "q": -6,
+    "r": 10,
+    "req": [
+     "cabochon-cutting",
+     "gem-identification"
+    ],
+    "up": "gem-identification"
+   },
+   {
+    "id": "faceting-intro",
+    "q": -7,
+    "r": 12,
+    "req": [
+     "cabochon-cutting",
+     "stone-orientation"
+    ],
+    "up": "stone-orientation"
+   },
+   {
     "id": "granule-patterns",
-    "q": -9,
-    "r": 0,
+    "q": -10,
+    "r": 3,
     "req": [
      "granulation",
      "balled-wire"
@@ -2500,8 +2754,8 @@
    },
    {
     "id": "halo-setting",
-    "q": -7,
-    "r": 11,
+    "q": -9,
+    "r": 10,
     "req": [
      "pave-setting",
      "prong-setting"
@@ -2510,7 +2764,7 @@
    },
    {
     "id": "invisible-setting",
-    "q": -4,
+    "q": -3,
     "r": 11,
     "req": [
      "channel-setting",
@@ -2520,7 +2774,7 @@
    },
    {
     "id": "micro-pave",
-    "q": -9,
+    "q": -8,
     "r": 11,
     "req": [
      "pave-setting",
