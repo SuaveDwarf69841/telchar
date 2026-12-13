@@ -1147,6 +1147,123 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad cufflink: the swivel bar soldered square to the back and long enough for a double cuff. A short or tilted bar pulls the front sideways.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ square",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ tilted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        46,
+        60,
+        72,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        82,
+        74,
+        82,
+        116
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "r": [
+        62,
+        116,
+        40,
+        8
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "square, long post",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        202,
+        60,
+        72,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        238,
+        74,
+        250,
+        96
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "r": [
+        232,
+        96,
+        40,
+        8
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "short, tilted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Making cufflinks jewelry tutorial"
@@ -1367,6 +1484,135 @@
        "c": "ember",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad for assay: use only solder of the same standard and leave a clean, flat spot for the mark. Low-grade solder or a curved, decorated spot gets the piece rejected.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ ready",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ rejected",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        70,
+        92,
+        24,
+        16
+       ],
+       "s": "text",
+       "w": 1
+      },
+      {
+       "t": "flat space for mark",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M200,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M210,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M220,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M230,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M240,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M250,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M260,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M270,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "no space, low solder",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

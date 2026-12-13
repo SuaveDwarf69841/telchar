@@ -1326,6 +1326,107 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad pin: the pin hardened and sprung so it presses up into the catch, with the point just past it. A soft or short pin drops out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ sprung",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ slack",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        70,
+        104,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M40,104 L120,100",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M116,96 L124,96 L124,104 Q120,108 116,104",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "sprung into catch",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        70,
+        104,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M196,104 L264,116",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M272,96 L280,96 L280,104 Q276,108 272,104",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "soft pin: drops out",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Brooch pins and catches jewelry tutorial"
@@ -1499,6 +1600,107 @@
        "c": "mith",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad balling: wire end pointed down in a hot, focused flame so the ball forms centred. Heating from the side gives a lopsided, pitted ball.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ round",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lopsided",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        82,
+        50,
+        82,
+        110
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        82,
+        114,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "round, centred",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        238,
+        50,
+        238,
+        110
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M236,108 Q250,110 248,118 Q240,122 236,116 Z",
+       "f": "silver"
+      },
+      {
+       "c": [
+        244,
+        114,
+        1.2
+       ],
+       "f": "void"
+      },
+      {
+       "t": "lopsided, pitted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -1703,6 +1905,98 @@
        "c": "steel",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad cuff: edges and ends filed smooth and rounded, the opening sized to slip on side-on. Sharp corners scratch the wrist.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ comfortable",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ sharp",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,120 C40,60 124,60 124,120",
+       "s": "silver",
+       "w": 7
+      },
+      {
+       "c": [
+        40,
+        120,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        124,
+        120,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "rounded ends",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,120 C196,60 280,60 280,120",
+       "s": "silver",
+       "w": 7
+      },
+      {
+       "p": "M192,120 L200,124 M276,124 L284,120",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "sharp corners",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

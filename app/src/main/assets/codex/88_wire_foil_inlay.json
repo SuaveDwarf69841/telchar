@@ -1480,6 +1480,100 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad paillons: pricked with tiny holes and laid flat on a fired base coat. Unpricked foil traps gas and lifts into bubbles.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ pricked",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ bubbled",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "blue",
+       "o": 0.8
+      },
+      {
+       "r": [
+        60,
+        94,
+        44,
+        16
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "flat, glowing",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "blue",
+       "o": 0.8
+      },
+      {
+       "p": "M216,110 L216,98 Q238,84 260,98 L260,110 Z",
+       "f": "gold"
+      },
+      {
+       "t": "trapped gas: bubbled",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "paillons enamel foil"
@@ -1693,6 +1787,115 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad palladium: heat quickly to soldering heat and keep the flame moving. Holding it hot too long lets it absorb gas and blister.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ quick heat",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ overheated",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "#D8D8E0"
+      },
+      {
+       "t": "smooth",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "#D8D8E0"
+      },
+      {
+       "c": [
+        214,
+        92,
+        4
+       ],
+       "f": "#D8D8E0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        236,
+        92,
+        4
+       ],
+       "f": "#D8D8E0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        258,
+        92,
+        4
+       ],
+       "f": "#D8D8E0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "blistered",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

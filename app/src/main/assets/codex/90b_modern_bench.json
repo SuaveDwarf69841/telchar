@@ -164,6 +164,92 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad unsetting: lift each claw gently with a thin blade, a little at a time. Prising the stone out against one claw chips the girdle.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ lifted",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ prised",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M46,100 L118,100 L104,84 L60,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M42,130 L42,80 M122,130 L122,80",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "claws lifted evenly",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M202,100 L274,100 L260,84 L216,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M198,130 L198,88 Q202,80 214,80 M278,130 L278,80",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M210,94 l6,6 l4,-6",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "prised: girdle chipped",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Taking stones out safely jewelry tutorial"
@@ -317,6 +403,107 @@
        "c": "ember",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad spinner: the outer ring a little loose, the core's edges flared evenly all round. Uneven flaring lets the spinner bind or fall off.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ free",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ binding",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        80,
+        84,
+        40
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        56,
+        88,
+        52,
+        24
+       ],
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "p": "M40,78 L36,72 M124,78 L128,72",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "spins freely",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        80,
+        84,
+        40
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M212,92 L264,86 L264,110 L212,114 Z",
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "t": "binds",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -556,6 +743,112 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad flame patina: clean copper, a soft flame moving slowly, quenched as soon as the colour you want appears. Overheating goes straight to dull black.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ controlled",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ burnt",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        32
+       ],
+       "f": "#C07040"
+      },
+      {
+       "r": [
+        30,
+        84,
+        34,
+        32
+       ],
+       "f": "#E0B050"
+      },
+      {
+       "r": [
+        64,
+        84,
+        34,
+        32
+       ],
+       "f": "#B05080"
+      },
+      {
+       "r": [
+        98,
+        84,
+        36,
+        32
+       ],
+       "f": "#4060B0"
+      },
+      {
+       "t": "bands of colour",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        32
+       ],
+       "f": "#2A2020"
+      },
+      {
+       "t": "overheated: black",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "flame patina copper torch"
@@ -721,6 +1014,130 @@
        "c": "red",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad gold-filled: solder only with low heat and file only lightly. Filing deep or heating too hot exposes the brass core.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ intact",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ brass exposed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "#B09060"
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        40,
+        108,
+        84,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "gold layer intact",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "#B09060"
+      },
+      {
+       "r": [
+        196,
+        86,
+        30,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        256,
+        86,
+        24,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        196,
+        108,
+        84,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "brass showing",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -1001,6 +1418,185 @@
        "c": "blue",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad laser weld: a tight joint and overlapping pulses at the right power give a smooth seam. Gaps or too much power leave holes and spatter.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ smooth",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ spatter",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        52,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        82,
+        90,
+        52,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        82,
+        92,
+        2.5
+       ],
+       "f": "silver",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        82,
+        96,
+        2.5
+       ],
+       "f": "silver",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        82,
+        100,
+        2.5
+       ],
+       "f": "silver",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        82,
+        104,
+        2.5
+       ],
+       "f": "silver",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        82,
+        108,
+        2.5
+       ],
+       "f": "silver",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "t": "smooth seam",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        50,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        240,
+        90,
+        50,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        238,
+        98,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        226,
+        82,
+        1.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        250,
+        84,
+        1.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        244,
+        78,
+        1.5
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "holes, spatter",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

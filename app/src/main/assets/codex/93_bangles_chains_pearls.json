@@ -170,6 +170,91 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad hinged bangle: the hinge knuckles lined up on the bangle's centre line so it closes flush. An offset hinge leaves a step where it closes.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flush",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ stepped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M82,66 C120,66 120,134 82,134 C44,134 44,66 82,66 Z",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "r": [
+        78,
+        60,
+        8,
+        12
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "flush close",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M238,66 C276,66 276,134 238,134",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "p": "M242,134 C204,134 204,66 242,70",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "stepped close",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Hinged bangles jewelry tutorial"
@@ -326,6 +411,177 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad curb: every link twisted by the same amount so the chain lies flat. Uneven twisting makes it roll and kink.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flat",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ kinked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        34,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        54,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        74,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        94,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        114,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "t": "lies flat",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        190,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        210,
+        96,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        230,
+        92,
+        8,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        250,
+        96,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        270,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "t": "kinks",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -523,6 +779,107 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad pearl drilling: a fine drill, held wet in a pearl vice, drilled from both ends to meet. Drilling through from one side chips the nacre where it exits.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ clean",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ chipped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        24
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "l": [
+        58,
+        100,
+        106,
+        100
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "t": "clean both ends",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        24
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "l": [
+        214,
+        100,
+        262,
+        100
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "p": "M260,94 L266,100 L260,106",
+       "f": "void"
+      },
+      {
+       "t": "chipped exit",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Drilling pearls jewelry tutorial"
@@ -681,6 +1038,82 @@
        ],
        "s": "ember",
        "w": 0.6
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad split shank: both branches the same width, splitting evenly from one point. Uneven branches look lopsided.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lopsided",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M82,140 L82,110 Q82,96 62,80 M82,110 Q82,96 102,80",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "even split",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M238,140 L238,110 Q238,96 218,80",
+       "s": "gold",
+       "w": 7
+      },
+      {
+       "p": "M238,110 Q246,96 258,80",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "lopsided",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -847,6 +1280,95 @@
        "c": "silver",
        "a": "s",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad dome ring: the dome sanded to sit tight on the band before soldering. A dome that rocks leaves a gap that solder can't bridge.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ seated",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,100 Q82,56 124,100 Z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        40,
+        100,
+        84,
+        8
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "seated tight",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,96 Q238,52 280,92 Z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        196,
+        100,
+        84,
+        8
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "rocks: gap",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

@@ -151,6 +151,103 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad signet: a solid, flat top thick enough to engrave, blending smoothly into the shank. A thin top won't take a deep engraving.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ solid",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thin",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        56,
+        66,
+        52,
+        18
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        82,
+        112,
+        26
+       ],
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "t": "thick, flat top",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        212,
+        76,
+        52,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        238,
+        112,
+        26
+       ],
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "t": "thin top",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Fabricated signet rings jewelry tutorial"
@@ -872,6 +969,135 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad bright cut: a polished flat graver tilted to one side cuts a sloped mirror facet. A dull graver leaves a grey, matte cut that won't sparkle.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ bright",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ dull",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "p": "M40,92 l8,8 l-8,8 Z",
+       "f": "#FFFFFF"
+      },
+      {
+       "p": "M54,92 l8,8 l-8,8 Z",
+       "f": "#FFFFFF"
+      },
+      {
+       "p": "M68,92 l8,8 l-8,8 Z",
+       "f": "#FFFFFF"
+      },
+      {
+       "p": "M82,92 l8,8 l-8,8 Z",
+       "f": "#FFFFFF"
+      },
+      {
+       "p": "M96,92 l8,8 l-8,8 Z",
+       "f": "#FFFFFF"
+      },
+      {
+       "p": "M110,92 l8,8 l-8,8 Z",
+       "f": "#FFFFFF"
+      },
+      {
+       "t": "mirror facets",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "p": "M196,92 l8,8 l-8,8 Z",
+       "f": "muted"
+      },
+      {
+       "p": "M210,92 l8,8 l-8,8 Z",
+       "f": "muted"
+      },
+      {
+       "p": "M224,92 l8,8 l-8,8 Z",
+       "f": "muted"
+      },
+      {
+       "p": "M238,92 l8,8 l-8,8 Z",
+       "f": "muted"
+      },
+      {
+       "p": "M252,92 l8,8 l-8,8 Z",
+       "f": "muted"
+      },
+      {
+       "p": "M266,92 l8,8 l-8,8 Z",
+       "f": "muted"
+      },
+      {
+       "t": "dull, matte",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "bright cut engraving"
@@ -1041,6 +1267,89 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad clean-up: cut the sprue a little away from the piece, then file and sand it flush. Cutting into the piece leaves a dent you can't fill.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flush",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ dented",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,110 Q82,70 124,110 Z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        78,
+        62,
+        8,
+        10
+       ],
+       "f": "silver",
+       "o": 0.5
+      },
+      {
+       "t": "sprue cut proud, filed",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,110 Q238,70 280,110 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M232,86 L238,94 L244,86 Z",
+       "f": "void"
+      },
+      {
+       "t": "cut too deep: dent",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
