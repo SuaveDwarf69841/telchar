@@ -103,7 +103,9 @@
     "Re-tip a worn claw on a scrap ring, protecting the stone."
    ],
    "checks": [
-    "The new tip is rounded and the same size as the other claws."
+    "The new tip is rounded and the same size as the other claws.",
+    "The join between old claw and new tip can't be seen after polishing.",
+    "The stone is tight and undamaged after the work."
    ],
    "figs": [
     {
@@ -913,7 +915,8 @@
    ],
    "checks": [
     "The fold opens without cracking along the edge.",
-    "The shape is symmetrical."
+    "The shape is symmetrical.",
+    "The surface is free of hammer marks you didn't intend."
    ],
    "figs": [
     {
