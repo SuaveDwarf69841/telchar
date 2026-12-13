@@ -1013,6 +1013,82 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad: bend annealed metal and it moves smoothly. Keep working it without annealing and it springs back, then cracks.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ soft",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ hardened",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,120 Q82,60 124,120",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "annealed: smooth bend",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,120 L232,70 L244,70 L280,120",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "p": "M234,66 l4,8 l4,-8",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "work-hardened: cracks",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "work hardening annealing silver explained"

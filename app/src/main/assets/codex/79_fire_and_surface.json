@@ -1096,6 +1096,119 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad layout: letters drawn on a centre line and spaced by eye, checked before cutting. Free cutting leaves letters drifting and crowded.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ planned",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ drifting",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "A B C",
+       "x": 82,
+       "y": 108,
+       "c": "void",
+       "a": "m",
+       "z": 16
+      },
+      {
+       "t": "even, centred",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "A",
+       "x": 206,
+       "y": 104,
+       "c": "void",
+       "a": "m",
+       "z": 16
+      },
+      {
+       "t": "B",
+       "x": 222,
+       "y": 112,
+       "c": "void",
+       "a": "m",
+       "z": 16
+      },
+      {
+       "t": "C",
+       "x": 238,
+       "y": 100,
+       "c": "void",
+       "a": "m",
+       "z": 16
+      },
+      {
+       "t": "drifting, crowded",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "hand engraving monogram letters"

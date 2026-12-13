@@ -2164,6 +2164,104 @@
        "w": 0.6
       }
      ]
+    },
+    {
+     "cap": "Good vs bad final check: inspect under a 10× loupe in good light, turning it every way. A quick glance misses pits, firescale and lifted claws.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ loupe",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ glance",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        92,
+        26
+       ],
+       "s": "text",
+       "w": 3
+      },
+      {
+       "l": [
+        100,
+        110,
+        118,
+        128
+       ],
+       "s": "text",
+       "w": 4
+      },
+      {
+       "c": [
+        82,
+        92,
+        4
+       ],
+       "f": "red"
+      },
+      {
+       "t": "loupe finds the pit",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        92,
+        26
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.4
+      },
+      {
+       "t": "glance: missed",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "jewelry quality control check before delivery"
@@ -2386,6 +2484,146 @@
        ],
        "s": "line",
        "w": 1
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad intake: note and photograph every chip, worn claw and stamp before you start. Skip it, and old damage looks like yours.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ recorded",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ unrecorded",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        50,
+        54,
+        64,
+        76
+       ],
+       "s": "text",
+       "w": 2
+      },
+      {
+       "l": [
+        58,
+        68,
+        106,
+        68
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        58,
+        80,
+        106,
+        80
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        58,
+        92,
+        106,
+        92
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        58,
+        104,
+        106,
+        104
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        58,
+        116,
+        106,
+        116
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "damage recorded",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        206,
+        54,
+        64,
+        76
+       ],
+       "s": "muted",
+       "w": 2,
+       "o": 0.5
+      },
+      {
+       "t": "?",
+       "x": 238,
+       "y": 100,
+       "c": "red",
+       "a": "m",
+       "z": 28
+      },
+      {
+       "t": "no record",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -3384,6 +3622,87 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad sister hook: the two halves line up and close flat with spring. Misaligned halves leave a gap the chain can slip through.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ aligned",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,100 Q50,70 80,70 Q110,70 110,100 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M50,100 Q50,130 80,130 Q110,130 110,100 Z",
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "t": "closed flat",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,100 Q206,70 236,70 Q266,70 266,100 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M212,108 Q212,138 242,138 Q272,138 272,108 Z",
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "t": "misaligned gap",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

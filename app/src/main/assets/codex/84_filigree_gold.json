@@ -486,6 +486,107 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad ingot: warm, oiled mould, metal fully molten, one steady pour. A cold mould or slow pour gives laps, voids and a cracked bar.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ solid",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flawed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        24
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "solid bar",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        24
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M206,86 Q216,96 226,86",
+       "f": "void"
+      },
+      {
+       "c": [
+        254,
+        100,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "l": [
+        270,
+        86,
+        272,
+        98
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "laps, voids, crack",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "pouring ingot rolling mill"

@@ -201,6 +201,115 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad steam casting: the wet pad pressed down fast and firmly as soon as the metal is fully molten. Slow or hesitant pressing lets the metal freeze first.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ pressed fast",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ too slow",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        50,
+        60,
+        64,
+        60
+       ],
+       "f": "#E8E8E0",
+       "o": 0.6
+      },
+      {
+       "r": [
+        70,
+        76,
+        24,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "filled",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        206,
+        60,
+        64,
+        60
+       ],
+       "f": "#E8E8E0",
+       "o": 0.6
+      },
+      {
+       "r": [
+        226,
+        76,
+        24,
+        30
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "r": [
+        226,
+        76,
+        24,
+        12
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "froze before filling",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Steam casting jewelry tutorial"
