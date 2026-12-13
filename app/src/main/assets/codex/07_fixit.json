@@ -404,6 +404,105 @@
     "box-clasp",
     "clasps-findings"
    ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "The graver skids off the metal",
+   "why": "The face is rounded or dull, or the angle is too low.",
+   "fix": "Re-sharpen to one flat, polished face and start the cut at a steeper angle.",
+   "ids": [
+    "graver-sharpening",
+    "hand-engraving"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Engraved lines look ragged",
+   "why": "A dull graver or a changing hand angle.",
+   "fix": "Polish the face, brace your hand and keep the angle steady through the cut.",
+   "ids": [
+    "hand-engraving",
+    "bright-cutting",
+    "engraving-layout"
+   ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Twisted or Viking-knit chain is lumpy",
+   "why": "Uneven loop size or tension.",
+   "fix": "Use a mandrel or gauge for every loop and draw it through the plate in small steps.",
+   "ids": [
+    "viking-knit",
+    "loop-in-loop"
+   ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Balled wire ends are lopsided",
+   "why": "The flame hit the wire from the side.",
+   "fix": "Point the wire straight down into the hottest part of the flame.",
+   "ids": [
+    "balled-wire"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "I can't tell what the stone is",
+   "why": "Colour alone fools you: many stones look alike.",
+   "fix": "Test with a loupe, refractometer and other tools before naming or pricing it.",
+   "ids": [
+    "gem-identification",
+    "gem-durability"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "A stone clouded or cracked in the ultrasonic",
+   "why": "Emeralds, opals, pearls and fracture-filled stones can't take it.",
+   "fix": "Check each stone before cleaning; clean fragile ones with warm soapy water and a soft brush.",
+   "ids": [
+    "jewellery-cleaning",
+    "fragile-stones"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Wax models won't cast thin parts",
+   "why": "Walls are under about 0.6 mm or sprued at the wrong end.",
+   "fix": "Thicken walls and sprue to the thickest part so metal feeds the thin areas last.",
+   "ids": [
+    "wax-building",
+    "wax-trees"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Rubber mould casts have flash",
+   "why": "Wax too hot, too much pressure, or a straight parting line.",
+   "fix": "Lower the wax temperature and pressure, clamp between flat plates and cut a zig-zag parting line.",
+   "ids": [
+    "wax-injection",
+    "rubber-moulding"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "The bangle is oval or cone-shaped",
+   "why": "It was hammered on one side of the mandrel only.",
+   "fix": "Flip it end-to-end every few blows and true it on the bangle mandrel.",
+   "ids": [
+    "bangle-making",
+    "cuff-bracelet"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Burnishing leaves scratches",
+   "why": "The burnisher itself is scratched.",
+   "fix": "Polish the burnisher to a mirror and lubricate it with soapy water.",
+   "ids": [
+    "burnishing"
+   ]
   }
  ]
 }
