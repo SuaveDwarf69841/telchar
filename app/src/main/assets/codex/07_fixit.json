@@ -1348,6 +1348,26 @@
     "curb-chain",
     "cable-chain"
    ]
+  },
+  {
+   "group": "Setting",
+   "sym": "A V-prong does not grip the stone point",
+   "why": "The V was cut at a different angle from the corner of the stone, or the seat is too shallow, so the point rocks.",
+   "fix": "Measure the corner angle, file the inside of the V to match it, cut a seat just deep enough to take the girdle, then close the two walls evenly from both sides.",
+   "ids": [
+    "v-prong-setting",
+    "prong-setting"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "Enamel chipped on an old piece",
+   "why": "Old enamel was knocked or flexed, and firing again could crack the rest or melt old solder joints.",
+   "fix": "Clean the chip, then fill it with a cold enamel or a coloured epoxy resin matched on a test tile, level it when cured, and tell the client it is a cold repair.",
+   "ids": [
+    "enamel-repair",
+    "cold-enamel"
+   ]
   }
  ]
 }
