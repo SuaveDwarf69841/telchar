@@ -1682,6 +1682,115 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad basse-taille: a carved floor with smooth depth changes under clear enamel gives light and shade. Rough carving shows every tool mark.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ smooth",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ rough",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M30,120 Q60,96 82,108 Q104,120 134,100 L134,120 Z",
+       "f": "muted",
+       "o": 0.5
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "green",
+       "o": 0.35
+      },
+      {
+       "t": "smooth shading",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M186,120 L200,104 L210,114 L224,100 L236,116 L252,98 L266,112 L290,102 L290,120 Z",
+       "f": "muted",
+       "o": 0.5
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "green",
+       "o": 0.35
+      },
+      {
+       "t": "tool marks show",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Basse-taille enamel jewelry tutorial"

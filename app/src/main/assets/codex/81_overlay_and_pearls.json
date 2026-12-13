@@ -787,6 +787,120 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad painted enamel: thin layers, each fired before the next. Painting it on thick in one go crawls and bubbles.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ layered",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thick",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "p": "M50,104 Q70,92 90,104 Q110,116 120,100",
+       "s": "blue",
+       "w": 3
+      },
+      {
+       "t": "thin, fired layers",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "p": "M206,104 Q226,92 246,104 Q266,116 276,100",
+       "s": "blue",
+       "w": 8,
+       "o": 0.8
+      },
+      {
+       "c": [
+        222,
+        102,
+        2
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "c": [
+        248,
+        102,
+        2
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "c": [
+        264,
+        102,
+        2
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "t": "thick: crawled",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Painted enamel and grisaille jewelry tutorial"

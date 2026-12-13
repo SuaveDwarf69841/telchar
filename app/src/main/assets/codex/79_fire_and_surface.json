@@ -1415,6 +1415,101 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad niiro patina: the piece polished, degreased and warmed in the solution develops a deep, even colour. Polish residue gives patchy brown.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ patchy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        32
+       ],
+       "f": "#202030"
+      },
+      {
+       "t": "deep even black-blue",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        32
+       ],
+       "f": "#202030"
+      },
+      {
+       "c": [
+        216,
+        98,
+        10
+       ],
+       "f": "#7A5030"
+      },
+      {
+       "c": [
+        258,
+        104,
+        8
+       ],
+       "f": "#7A5030"
+      },
+      {
+       "t": "patchy brown",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "shakudo shibuichi"

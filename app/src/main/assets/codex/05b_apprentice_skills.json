@@ -559,6 +559,153 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad: keep scrap of each alloy separate and labelled. Mixing sterling, fine silver and gold scrap ruins the metal for reuse.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ sorted",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ mixed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        70,
+        36,
+        50
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        88,
+        70,
+        36,
+        50
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "925",
+       "x": 58,
+       "y": 100,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "9ct",
+       "x": 106,
+       "y": 100,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "separate, labelled",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        206,
+        70,
+        64,
+        50
+       ],
+       "s": "muted",
+       "w": 2
+      },
+      {
+       "c": [
+        220,
+        100,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        232,
+        108,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        246,
+        96,
+        3
+       ],
+       "f": "copper"
+      },
+      {
+       "c": [
+        258,
+        106,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        240,
+        88,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "mixed: unusable",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "jewelry metals explained sterling gold karat"
@@ -727,6 +874,96 @@
        "c": "green",
        "a": "m",
        "z": 11
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad blank length: (inner diameter + thickness) × π. Measuring the inner circle only makes the ring a size or more too small.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ correct",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ short",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        26
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "l": [
+        56,
+        100,
+        108,
+        100
+       ],
+       "s": "muted",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "ID + thickness",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        20
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "t": "ID only: too small",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -909,6 +1146,111 @@
        "s": "line",
        "d": true,
        "w": 0.8
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad drawing: draw the piece life-size, front and side, with measurements. A small sketch hides problems with scale and thickness.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ measured",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ vague",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        62,
+        100,
+        18
+       ],
+       "s": "text",
+       "w": 1.5
+      },
+      {
+       "r": [
+        96,
+        82,
+        12,
+        36
+       ],
+       "s": "text",
+       "w": 1.5
+      },
+      {
+       "t": "18",
+       "x": 62,
+       "y": 126,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "2",
+       "x": 102,
+       "y": 126,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "two views, sized",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        8
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "tiny sketch only",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -1194,6 +1536,98 @@
        "c": "muted",
        "a": "s",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad stone choice: a hard, tough stone for an everyday ring. Soft stones such as opal or pearl in a daily ring scratch and wear quickly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ durable",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ soft",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        112,
+        24
+       ],
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "p": "M70,90 L94,90 L88,80 L76,80 Z",
+       "f": "mith"
+      },
+      {
+       "t": "sapphire: daily wear",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        112,
+        24
+       ],
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "p": "M226,90 Q238,72 250,90 Z",
+       "f": "#E0D8F0"
+      },
+      {
+       "p": "M232,84 l4,4 M240,80 l3,5",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "opal: scratched",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

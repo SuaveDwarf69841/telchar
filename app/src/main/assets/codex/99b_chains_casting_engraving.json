@@ -5562,6 +5562,102 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad script: thick strokes cut by rolling the graver on downstrokes, hairlines on upstrokes, all at the same slant. Even-width lines look flat and lifeless.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ shaded",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flat",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M44,112 Q56,84 66,96 Q72,108 82,92 Q92,80 100,108",
+       "s": "void",
+       "w": 3
+      },
+      {
+       "p": "M100,108 Q110,90 120,96",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "thick and thin",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M200,112 Q212,84 222,96 Q228,108 238,92 Q248,80 256,108 Q266,90 276,96",
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "one weight: flat",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "script engraving"
@@ -5773,6 +5869,87 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad platinum claws: leave them a little thicker and push slowly; platinum moves less than gold. Thin, hurried claws in platinum crack or spring back.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ thick",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thin",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M46,100 L118,100 L104,84 L60,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M42,130 L42,88 Q46,80 58,80 M122,130 L122,88 Q118,80 106,80",
+       "s": "#E4E4EA",
+       "w": 6
+      },
+      {
+       "t": "thick, pushed slowly",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M202,100 L274,100 L260,84 L216,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M198,130 L198,86 Q200,80 206,78 M278,130 L278,80",
+       "s": "#E4E4EA",
+       "w": 2.5
+      },
+      {
+       "t": "thin, sprung back",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

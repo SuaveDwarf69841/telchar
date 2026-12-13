@@ -230,6 +230,259 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad beaded wire: the beading tool held square and rolled with even pressure gives round, regular beads. Tilting gives flattened, uneven beads.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ regular",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ uneven",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        36,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        44,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        52,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        60,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        68,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        76,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        84,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        92,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        100,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        108,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        116,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        124,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "round, regular",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        192,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        200,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        208,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        216,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        224,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        232,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        240,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        248,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        256,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        264,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        272,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        280,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "uneven",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Making beaded wire jewelry tutorial"
@@ -442,6 +695,96 @@
        "c": "silver",
        "a": "s",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad filigree bead: two matching domed halves, joined at the seam so the pattern meets. Mismatched halves don't line up.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ mismatched",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        24
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "l": [
+        58,
+        100,
+        106,
+        100
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "halves match",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M214,100 A24,24 0 0 1 262,100",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M218,104 A20,20 0 0 0 258,104",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "halves mismatched",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -856,6 +1199,100 @@
        "c": "steel",
        "a": "s",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad damascene: finely cross-hatched steel with gold wire hammered firmly into it. A smooth surface won't grip and the gold peels.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ keyed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ peeling",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "#3A3A44"
+      },
+      {
+       "p": "M44,104 Q64,90 82,104 Q100,118 120,100",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "t": "gold keyed in",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "#3A3A44"
+      },
+      {
+       "p": "M200,104 Q220,90 238,104",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "p": "M238,104 Q250,96 262,80",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "t": "peeling",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

@@ -154,6 +154,81 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad frame: heavier wire than the fill, joined with one neat solder seam. A thin frame bends out of shape once the fill is soldered in.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ sturdy",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flimsy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        30
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "heavy, round",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M238,70 C266,72 270,120 240,130 C214,134 204,96 222,76 Z",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "t": "thin: distorted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Filigree frames and dividers jewelry tutorial"
@@ -306,6 +381,97 @@
        "c": "ink",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad scrolls: rolled with round-nose pliers to the same size and tightness. Scrolls of different sizes leave gaps in the pattern.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ mixed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M48,100 a8,8 0 1 1 8,8 a4,4 0 1 1 -4,-4",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M72,100 a8,8 0 1 1 8,8 a4,4 0 1 1 -4,-4",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M96,100 a8,8 0 1 1 8,8 a4,4 0 1 1 -4,-4",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "matched scrolls",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M204,100 a12,12 0 1 1 12,12 a6,6 0 1 1 -6,-6",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M236,100 a5,5 0 1 1 5,5",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M256,96 a10,10 0 1 1 10,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "mixed sizes",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -838,6 +1004,91 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad high karat: 22 ct is soft, so use thicker sections and protective settings. Thin, high-karat claws wear through quickly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ thick",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thin",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        56,
+        70,
+        52,
+        50
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "thick sections",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        212,
+        70,
+        52,
+        50
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "p": "M232,70 l4,-10 M244,70 l4,-6",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "t": "thin: wears through",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "22k gold jewelry making"
@@ -976,6 +1227,96 @@
        "c": "ink",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad sgraffito: scratch the design through unfired, dried enamel with a clean tool. Scratching wet enamel smears and closes the lines.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ dry",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ wet",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "blue"
+      },
+      {
+       "p": "M44,104 Q64,90 82,104 Q100,118 120,100",
+       "s": "#F2F2F6",
+       "w": 1.5
+      },
+      {
+       "t": "crisp lines",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "blue"
+      },
+      {
+       "p": "M200,104 Q220,90 238,104 Q256,118 276,100",
+       "s": "#F2F2F6",
+       "w": 4,
+       "o": 0.4
+      },
+      {
+       "t": "smeared",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
