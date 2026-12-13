@@ -262,3 +262,13 @@ select{font:16px var(--body);color:var(--ink);background:var(--panel);border:1px
 .phview{position:fixed;inset:0;z-index:60;background:rgba(2,4,8,.85);display:flex;align-items:center;justify-content:center;padding:16px}
 .phview .syswin{max-width:520px;width:100%;margin:0}.phview img{width:100%;max-height:60vh;object-fit:contain}
 .phview textarea{width:100%;box-sizing:border-box;margin:10px 0;min-height:60px;background:var(--deep,#0B1016);color:var(--text);border:1px solid var(--line);padding:8px;font:inherit}
+
+/* Recall answer buttons */
+.rcopt { display: flex; gap: 12px; align-items: center; width: calc(100% - 32px); margin: 6px 16px; padding: 12px 14px; text-align: left; font: inherit; color: var(--text, #E8EEF4);
+  background: rgba(217, 226, 234, .04); border: 1px solid rgba(217, 226, 234, .35); cursor: pointer; clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 8px 100%, 0 calc(100% - 8px)); }
+.rcopt b { color: var(--silver, #D9E2EA); }
+.rcopt.right { border-color: var(--mith); background: rgba(95, 227, 214, .12); }
+.rcopt.right b { color: var(--mith); }
+.rcopt.wrong { border-color: var(--rose); background: rgba(240, 139, 160, .12); }
+.rcopt.wrong b { color: var(--rose); }
+.rcopt.dim { opacity: .5; }
