@@ -118,6 +118,7 @@ fun HallScreen(nav: Nav) {
                     }
                 }
             }
+            item { RecallPlate(nav) }
             val recentList = recent.mapNotNull { codex.technique(it) }.take(3)
             if (recentList.isNotEmpty()) {
                 item {
@@ -263,3 +264,40 @@ internal fun MasteryRing(ratio: Float, modifier: Modifier) {
     }
 }
 
+
+/** Today's spaced-repetition review: how many cards are due and how many new ones wait. */
+@Composable
+private fun RecallPlate(nav: Nav) {
+    val codex = LocalCodex.current
+    val entries by com.telchar.codex.ui.LocalRecall.current.entries
+    val studied = studiedTechniques()
+    val today = com.telchar.codex.data.RecallStore.epochDay()
+    val due = com.telchar.codex.data.Recall.dueCount(entries, today)
+    val fresh = remember(studied, entries) {
+        studied.mapNotNull(codex::technique).sumOf { t -> com.telchar.codex.data.Recall.cardsFor(t, codex).count { it.id !in entries } }
+    }
+    val learned = entries.values.count { it.box >= com.telchar.codex.data.Recall.LEARNED_BOX }
+    Plate(Modifier.padding(horizontal = 16.dp).padding(top = 12.dp).testTag("recall"), accent = Forge.Mithril, onClick = { nav.recall() }) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Eyebrow("Recall · spaced repetition", color = Forge.Mithril)
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    when {
+                        due > 0 -> "$due card${if (due == 1) "" else "s"} due"
+                        fresh > 0 -> "${minOf(fresh, 8)} new cards ready"
+                        else -> "All caught up"
+                    },
+                    style = MaterialTheme.typography.titleLarge,
+                    color = Forge.Text,
+                )
+                Text(
+                    "${entries.size} in your deck · $learned held long-term",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = Forge.Muted,
+                )
+            }
+            Text("Review ›", style = MaterialTheme.typography.labelLarge, color = Forge.Mithril)
+        }
+    }
+}

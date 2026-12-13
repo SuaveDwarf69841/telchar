@@ -9,6 +9,7 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 - **Codex:** 226 techniques across 8 disciplines, each with specs, tools, materials, what to learn first, tickable bench steps, practice exercises, self-checks, labelled diagrams, heat maps, common failures, master's notes and safety. Bench mode shows the steps one at a time in large type and keeps the screen awake.
 - **Learning paths:** 14 guided curricula (start here: the apprentice year, the bench jeweller's tests, first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop, fittings and findings, the repair bench, hollow and forged forms, rough stone to setting, the casting workshop, colour in the fire, your first collection) that track what you have mastered.
 - **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and today, with hallmarks, materials, iconic pieces and linked techniques.
+- **Recall:** spaced-repetition drills built from the codex. Every spec, temperature and warning in a guide becomes a four-choice card, and cards come back just as they start to fade (1, 3, 7, 14, 30, 60 days). Your deck grows from the guides you read, mark, practise and master; "Drill ›" on a guide tests you on that guide alone.
 - **Search** across every technique and age.
 
 ## Install
@@ -35,6 +36,10 @@ Requires JDK 17 and the Android SDK (API 35).
 | `web/` | Browser preview of the app, built from the same content |
 | `tools/validate_codex.py` | Content validator (runs in CI, strict) |
 | `tools/build_web.py` | Builds the browser preview into `web/dist` |
+
+## Roadmap
+
+See [ROADMAP.md](ROADMAP.md) for the development cycles planned next.
 
 ## Content notes
 

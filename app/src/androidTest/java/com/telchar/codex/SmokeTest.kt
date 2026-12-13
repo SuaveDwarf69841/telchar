@@ -89,6 +89,12 @@ class SmokeTest {
         scrollTo("Next skills"); tap("Next skills"); sees("Your route"); tap("Abandon"); sees("Core skills"); shot("09-next-skills")
     }
 
+    @Test fun recall() {
+        // a fresh install has studied nothing, so the deck starts from the first learning path
+        sees("Recall · spaced repetition"); tap("Review ›"); sees("Card 1 of", substring = true)
+        rule.onNodeWithTag("option-0").performClick(); sees("Next ›"); shot("10-recall")
+    }
+
     @Test fun agesAndSearch() {
         tap("Ages"); rule.waitForIdle(); shot("05-ages")
         tap("Hall"); rule.onAllNodes(hasText("Search") or hasContentDescription("Search")).onFirst().performClick()
