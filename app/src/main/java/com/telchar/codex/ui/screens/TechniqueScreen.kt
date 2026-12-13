@@ -66,7 +66,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
     val checks by progress.stepChecks
     val doneSteps = t.steps.indices.count { "${t.id}#$it" in checks }
     val journal = com.telchar.codex.ui.LocalJournal.current
-    androidx.compose.runtime.LaunchedEffect(t.id) { journal.viewed(t.id) }
+    androidx.compose.runtime.LaunchedEffect(t.id) { journal.viewed(t.id); progress.opened(t.discipline) }
 
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
@@ -109,6 +109,22 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                     Spacer(Modifier.height(12.dp))
                     Text(t.summary, style = MaterialTheme.typography.bodyLarge, color = Forge.Text)
+                }
+            }
+            item {
+                val ch = LocalProgress.current.challenge.value?.takeIf { it.id == t.id && it.until > System.currentTimeMillis() }
+                if (ch != null) {
+                    com.telchar.codex.ui.components.SystemWindow("Challenge · 20 minutes", Modifier.padding(horizontal = 16.dp, vertical = 10.dp), accent = Forge.Gold) {
+                        Text(ch.text, style = MaterialTheme.typography.bodyLarge, color = Forge.Text)
+                        Spacer(Modifier.height(8.dp))
+                        com.telchar.codex.ui.components.Tag("⏱ Start 20 min", Forge.Gold) { com.telchar.codex.ui.components.ForgeTimer.start(20) }
+                    }
+                } else {
+                    com.telchar.codex.ui.components.SystemWindow("Just do this", Modifier.padding(horizontal = 16.dp, vertical = 10.dp), accent = Forge.Ember) {
+                        Text(com.telchar.codex.data.Forge.firstStep(t), style = MaterialTheme.typography.bodyLarge, color = Forge.Text)
+                        Spacer(Modifier.height(8.dp))
+                        com.telchar.codex.ui.components.TimerChips()
+                    }
                 }
             }
             val stepFigs = t.steps.map { it.figure }.toSet()

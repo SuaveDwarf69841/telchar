@@ -538,6 +538,87 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad bezels: a good bezel hugs the stone evenly all round with no gaps. Pushing one side too far first leaves pleats and a tilted stone.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ tilted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,100 Q82,60 124,100 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M34,120 L34,96 L46,90 M130,120 L130,96 L118,90",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "even, tight",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,104 Q238,56 280,96 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M190,120 L190,90 L204,84 M286,120 L286,100",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "tilted, gap one side",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -754,6 +835,87 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad claws: each tip folds snugly onto the crown and is rounded smooth. A gap under the tip lets the stone rattle and catches on fabric.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ snug",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,100 L124,100 L110,84 L54,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M36,130 L36,88 Q40,80 52,80 M128,130 L128,88 Q124,80 112,80",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "tips on the crown",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,100 L280,100 L266,84 L210,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M192,130 L192,80 M284,130 L284,80",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "gap: stone can move",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -919,6 +1081,107 @@
        "t": "hole: 0.1–0.2 mm smaller than girdle",
        "x": 160,
        "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad flush setting: the table sits level with the metal and the burnished edge is a fine, even line. Set too deep, metal swallows the stone; too high, the girdle shows and catches.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flush",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ proud",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        40
+       ],
+       "f": "gold",
+       "o": 0.7
+      },
+      {
+       "p": "M66,90 L82,110 L98,90 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "l": [
+        64,
+        90,
+        100,
+        90
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "table level",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        40
+       ],
+       "f": "gold",
+       "o": 0.7
+      },
+      {
+       "p": "M222,72 L238,96 L254,72 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "sits proud: girdle shows",
+       "x": 238,
+       "y": 150,
        "c": "muted",
        "a": "m",
        "z": 9
@@ -2534,6 +2797,211 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad pavé: stones in tidy rows with tables at one height and beads of equal size. Uneven heights flash at different angles and look messy.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ uneven",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        44,
+        80,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        44,
+        106,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        70,
+        80,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        70,
+        106,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        96,
+        80,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        96,
+        106,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        122,
+        80,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        122,
+        106,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "one height, even beads",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        198,
+        80,
+        8
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        198,
+        106,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        224,
+        75,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        227,
+        101,
+        12
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        250,
+        80,
+        12
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        256,
+        106,
+        8
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        276,
+        75,
+        8
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        276,
+        101,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "uneven: messy sparkle",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -2723,6 +3191,177 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad channel setting: stones sit edge to edge at one level, held by both walls. A gap or a low stone means one wall isn't gripping, and it will drop out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tight",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        30,
+        80,
+        134,
+        80
+       ],
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "l": [
+        30,
+        116,
+        134,
+        116
+       ],
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "r": [
+        34,
+        84,
+        23,
+        28
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "r": [
+        59,
+        84,
+        23,
+        28
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "r": [
+        84,
+        84,
+        23,
+        28
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "r": [
+        109,
+        84,
+        23,
+        28
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "edge to edge",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        186,
+        80,
+        290,
+        80
+       ],
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "l": [
+        186,
+        116,
+        290,
+        116
+       ],
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "r": [
+        190,
+        84,
+        23,
+        28
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "r": [
+        222,
+        90,
+        23,
+        24
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "r": [
+        256,
+        84,
+        23,
+        28
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "gap, low stone",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -2878,6 +3517,97 @@
        "t": "ID ≈ 0.85 × stone Ø",
        "x": 160,
        "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad tube setting: the seat is cut level so the girdle sits flat, then the rim is burnished down evenly. A tilted seat leaves the stone crooked and one side loose.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ level",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ tilted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        50,
+        90,
+        64,
+        40
+       ],
+       "f": "gold",
+       "o": 0.7
+      },
+      {
+       "p": "M50,90 L82,70 L114,90 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "level, rim burnished",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        206,
+        90,
+        64,
+        40
+       ],
+       "f": "gold",
+       "o": 0.7
+      },
+      {
+       "p": "M206,96 L238,66 L270,84 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "tilted seat",
+       "x": 238,
+       "y": 150,
        "c": "muted",
        "a": "m",
        "z": 9

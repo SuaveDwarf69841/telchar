@@ -133,8 +133,22 @@ fun SkillTreeScreen(nav: Nav) {
                             }
                         }
                     }
+                    val steps by progress.stepChecks
+                    val daily by progress.daily
+                    val log by progress.log
+                    val achieved by progress.achievements
+                    Spacer(Modifier.height(10.dp))
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                        Text("EXP ${com.telchar.codex.data.Forge.exp(steps.size, mastered.size, daily.size, progress.sessions.value.sum())}", style = MaterialTheme.typography.labelMedium, color = Forge.Text)
+                        Text("🔥 ${com.telchar.codex.data.Forge.streak(log)} day streak", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
+                        Text(
+                            "Achievements ${achieved.size}/${com.telchar.codex.data.Forge.achievements.size}", style = MaterialTheme.typography.labelMedium, color = Forge.Gold,
+                            modifier = Modifier.clickable { nav.achievements() }.padding(vertical = 6.dp),
+                        )
+                    }
+                    progress.title.value?.let { Text("TITLE · ${it.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Forge.Gold) }
                     val next = standing.next
-                    Spacer(Modifier.height(12.dp))
+                    Spacer(Modifier.height(8.dp))
                     if (next != null) {
                         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                             Text("EXP TO RANK ${next.letter} · ${next.name.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Forge.Mithril)
@@ -147,6 +161,46 @@ fun SkillTreeScreen(nav: Nav) {
                     } else {
                         Text("Every skill on the grid is mastered. There is nothing left to forge but your own masterpieces.", style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
                     }
+                }
+            }
+            item(key = "daily") {
+                val log by progress.log
+                val daily by progress.daily
+                val quests = com.telchar.codex.data.Forge.dailyQuests(codex, tree, log, mastered) { progress.setTodaySkillQuest(it) }
+                val cleared = com.telchar.codex.data.today() in daily
+                SystemWindow("Daily quests", Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Ember) {
+                    quests.forEach { q ->
+                        Row(
+                            Modifier.fillMaxWidth().clickable {
+                                q.technique?.let { nav.technique(it) } ?: q.discipline?.let { nav.discipline(it) }
+                            }.padding(vertical = 8.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Box(Modifier.size(18.dp).border(1.dp, Forge.Ember).background(if (q.done) Forge.Ember else Color.Transparent), contentAlignment = Alignment.Center) {
+                                if (q.done) Text("✓", color = Forge.Void, style = MaterialTheme.typography.labelSmall)
+                            }
+                            Spacer(Modifier.width(10.dp))
+                            Text(q.text, style = MaterialTheme.typography.bodyMedium, color = if (q.done) Forge.Muted else Forge.Text, modifier = Modifier.weight(1f))
+                            Text("${q.progress}/${q.need}", style = MaterialTheme.typography.labelMedium, color = Forge.Ember)
+                        }
+                    }
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        (if (cleared) "All cleared today · +50 EXP earned" else "Clear all three for +50 EXP. New quests every day.").uppercase(),
+                        style = MaterialTheme.typography.labelSmall, color = if (cleared) Forge.Mithril else Forge.Muted,
+                    )
+                    Spacer(Modifier.height(10.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Tag("🎲 Roll the forge", Forge.Gold) {
+                            val ready = tree.nodes.map { it.id }.filter { tree.state(it, mastered) == State.Ready }.mapNotNull { codex.technique(it) }
+                            val pick = (ready.ifEmpty { codex.techniques }).random()
+                            val task = pick.practice.randomOrNull() ?: pick.steps.firstOrNull()?.title ?: pick.summary
+                            progress.setChallenge(com.telchar.codex.data.ProgressStore.Challenge(pick.id, task, System.currentTimeMillis() + 20 * 60_000L))
+                            nav.technique(pick.id)
+                        }
+                    }
+                    Spacer(Modifier.height(6.dp))
+                    com.telchar.codex.ui.components.TimerChips()
                 }
             }
             item {
@@ -524,6 +578,54 @@ private fun TreeMap(
             MapButton("−") { camera.ppu = (camera.ppu / 1.4f).coerceAtLeast(minPpu()) }
             MapButton("⤢") { camera.cx = 0f; camera.cy = 0f; camera.ppu = minPpu() }
             MapButton("◎") { camera.cx = 0f; camera.cy = 0f; camera.ppu = width / (2 * coreView) }
+        }
+    }
+}
+
+/** Every achievement, unlocked or not. */
+@Composable
+fun AchievementsScreen(nav: Nav) {
+    val progress = LocalProgress.current
+    val achieved by progress.achievements
+    val log by progress.log
+    val all = com.telchar.codex.data.Forge.achievements
+    ScreenBox {
+        LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
+            item { Header("Achievements", "${achieved.size} of ${all.size} unlocked", accent = Forge.Gold, onBack = { nav.back() }) }
+            items(all.chunked(2)) { pair ->
+                Row(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    pair.forEach { a ->
+                        val on = a.name in achieved
+                        Column(
+                            Modifier.weight(1f).border(1.dp, if (on) Forge.Gold.copy(alpha = 0.6f) else Forge.Line).background(Forge.Panel).padding(12.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                        ) {
+                            Text(if (on) a.glyph else "?", style = MaterialTheme.typography.headlineSmall, color = if (on) Color(0xFFFFD9A8) else Forge.Faint)
+                            Text(if (on) a.name else "Locked", style = MaterialTheme.typography.titleSmall, color = if (on) Forge.Text else Forge.Muted)
+                            Text(a.description, style = MaterialTheme.typography.bodySmall, color = Forge.Muted, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+                        }
+                    }
+                    if (pair.size == 1) Spacer(Modifier.weight(1f))
+                }
+            }
+            item {
+                val loot by progress.loot
+                val title by progress.title
+                SystemWindow("Titles won · ${loot.size}/${com.telchar.codex.data.Forge.titles.size}", Modifier.padding(horizontal = 16.dp, vertical = 10.dp), accent = Forge.Gold) {
+                    if (loot.isEmpty()) Text("Master skills to win titles. Masterworks always drop one.", style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
+                    else {
+                        Text("Tap a title to wear it.", style = MaterialTheme.typography.bodySmall, color = Forge.Muted)
+                        Spacer(Modifier.height(6.dp))
+                        com.telchar.codex.ui.components.TagRow(loot.map { if (it == title) "★ $it" else it }, Forge.Gold) { progress.equip(it.removePrefix("★ ")) }
+                    }
+                }
+            }
+            item {
+                Text(
+                    "Streak: ${com.telchar.codex.data.Forge.streak(log)} days. Missing a single day won't break it; the forge stays warm for 48 hours.",
+                    style = MaterialTheme.typography.bodyMedium, color = Forge.Muted, modifier = Modifier.padding(18.dp),
+                )
+            }
         }
     }
 }

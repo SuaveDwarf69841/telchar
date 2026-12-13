@@ -903,6 +903,90 @@
        "w": 1.6
       }
      ]
+    },
+    {
+     "cap": "Good vs bad annealing: heat evenly to a dull red glow in dim light. Too hot and the surface goes grainy or melts; too cool and it stays hard.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ dull red",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ overheated",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        24
+       ],
+       "f": "#B04020",
+       "o": 0.85
+      },
+      {
+       "t": "even dull red",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        24
+       ],
+       "f": "#FFB060"
+      },
+      {
+       "p": "M230,90 q8,-8 16,0",
+       "f": "silver"
+      },
+      {
+       "t": "too hot: grainy, slumped",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "heat": [
@@ -1177,6 +1261,118 @@
        "c": "flame",
        "a": "m",
        "z": 8
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad pickling: warm pickle, copper or brass tongs, rinse after. Steel in the pickle copper-plates everything in it pink.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ copper tongs",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ steel tweezers",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        70,
+        104,
+        60
+       ],
+       "f": "green",
+       "o": 0.35,
+       "s": "line"
+      },
+      {
+       "l": [
+        60,
+        40,
+        80,
+        100
+       ],
+       "s": "rose",
+       "w": 3
+      },
+      {
+       "t": "copper tongs",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        70,
+        104,
+        60
+       ],
+       "f": "green",
+       "o": 0.35,
+       "s": "line"
+      },
+      {
+       "l": [
+        216,
+        40,
+        236,
+        100
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "r": [
+        250,
+        100,
+        30,
+        10
+       ],
+       "f": "rose"
+      },
+      {
+       "t": "steel: pink plating",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -1558,6 +1754,107 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad sawing: an upright blade with gentle, full strokes follows the line. A tilted blade or forcing it wanders and snaps blades.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ upright",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ tilted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        110,
+        104,
+        14
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "l": [
+        82,
+        40,
+        82,
+        110
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "upright, full strokes",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        110,
+        104,
+        14
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "l": [
+        220,
+        40,
+        250,
+        110
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "tilted: bevelled edge",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1874,6 +2171,125 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad solder joints: a good joint shows a thin, even line that has flowed right through. A bad one sits as a lump, or has a visible gap.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flowed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ balled",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        80,
+        60,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        82,
+        80,
+        60,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        81,
+        80,
+        81,
+        110
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "t": "thin line, flowed through",
+       "x": 82,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        176,
+        80,
+        58,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        242,
+        80,
+        58,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        238,
+        78,
+        7
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "balled solder, gap below",
+       "x": 238,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -2682,6 +3098,87 @@
        "t": "tongs",
        "x": 270,
        "y": 132,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad drawing: a long, even taper, wax on the wire and one hole at a time, annealing when it stiffens. A short, blunt point snaps in the plate.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tapered",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ blunt",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,96 L100,96 L130,100 L100,104 L30,104 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "long taper",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,96 L276,96 L282,100 L276,104 L186,104 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        284,
+        92,
+        290,
+        108
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "blunt point: snaps",
+       "x": 238,
+       "y": 150,
        "c": "muted",
        "a": "m",
        "z": 9

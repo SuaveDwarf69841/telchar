@@ -25,6 +25,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -35,6 +36,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.geometry.Offset
@@ -114,6 +116,24 @@ fun RankHex(letter: String, modifier: Modifier = Modifier.size(74.dp, 84.dp)) {
  * Watches the mastered skills and shows a system message for each new one, and a
  * full-screen rank-up when the smith climbs a rank. Place it over the whole app.
  */
+/** The forge timer: one focus session at a time, shared by every screen. */
+object ForgeTimer {
+    var minutes by androidx.compose.runtime.mutableIntStateOf(0)
+    var endsAt by androidx.compose.runtime.mutableLongStateOf(0L)
+    val running get() = endsAt > 0L
+    fun start(m: Int) { minutes = m; endsAt = System.currentTimeMillis() + m * 60_000L }
+    fun stop() { endsAt = 0L; minutes = 0 }
+}
+
+/** Small row of focus-session buttons. */
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+@Composable
+fun TimerChips(color: Color = Forge.Ember) {
+    androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        listOf(5, 15, 25).forEach { m -> com.telchar.codex.ui.components.Tag("⏱ $m min", color) { ForgeTimer.start(m) } }
+    }
+}
+
 @Composable
 fun BoxScope.SystemAlerts() {
     val codex = LocalCodex.current
@@ -122,19 +142,92 @@ fun BoxScope.SystemAlerts() {
     val tree = codex.tree ?: return
     val discIds = remember(codex) { codex.disciplines.map { it.id } }
     fun standing(m: Set<String>) = tree.standing(m, { codex.technique(it)?.discipline }, discIds)
+    val steps by progress.stepChecks
+    val log by progress.log
+    val daily by progress.daily
+    val achieved by progress.achievements
+    val goal by progress.goal
     var last by remember { mutableStateOf(mastered) }
+    var lastSteps by remember { mutableStateOf(steps.size) }
     var toast by remember { mutableStateOf<Pair<String, String>?>(null) }
+    val queue = remember { androidx.compose.runtime.mutableStateListOf<Pair<String, String>>() }
     var rankUp by remember { mutableStateOf<com.telchar.codex.data.SkillTree.Standing?>(null) }
+    var expPop by remember { mutableStateOf(0) }
     LaunchedEffect(mastered) {
         val added = mastered - last
         val before = standing(last)
         last = mastered
         val id = added.firstOrNull() ?: return@LaunchedEffect
         val after = standing(mastered)
-        toast = (codex.technique(id)?.title ?: id) to "Lv. ${before.mastered} → Lv. ${after.mastered}"
+        queue += "Skill mastered · ${codex.technique(id)?.title ?: id}" to "Lv. ${before.mastered} → Lv. ${after.mastered} · +100 EXP"
+        com.telchar.codex.data.Forge.rollLoot(id, id in tree.capstones, progress.loot.value)?.let { progress.addLoot(it); queue += "Loot dropped · Title: $it" to "Equipped. Change it on the Achievements page" }
         if (after.index > before.index) rankUp = after
-        delay(2800)
-        toast = null
+        if (id in goal && tree.route(goal).all { it in mastered }) progress.questFinished()
+    }
+    LaunchedEffect(steps.size) {
+        if (steps.size > lastSteps) { expPop++ }
+        lastSteps = steps.size
+    }
+    // Daily bonus and achievements, checked whenever anything changes.
+    // Forge timer: tick, embers and the finish reward.
+    if (ForgeTimer.running) {
+        var now by remember { mutableStateOf(System.currentTimeMillis()) }
+        LaunchedEffect(ForgeTimer.endsAt) {
+            while (ForgeTimer.running) {
+                now = System.currentTimeMillis()
+                if (now >= ForgeTimer.endsAt) {
+                    val m = ForgeTimer.minutes
+                    ForgeTimer.stop(); progress.sessionDone(m)
+                    queue += "Forge session complete · $m min" to "+$m EXP · the fire held"
+                    break
+                }
+                delay(1000)
+            }
+        }
+        val total = ForgeTimer.minutes * 60_000f
+        val left = (ForgeTimer.endsAt - now).coerceAtLeast(0)
+        val done = (1f - left / total).coerceIn(0f, 1f)
+        Row(
+            Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(horizontal = 12.dp, vertical = 76.dp)
+                .background(Color(0xF0120A06)).border(1.dp, Forge.Ember).padding(horizontal = 12.dp, vertical = 8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text("🔥".repeat(1 + (done * 4).toInt()), modifier = Modifier.width(78.dp))
+            Column(Modifier.weight(1f)) {
+                Text("FORGE TIMER · %d:%02d".format(left / 60000, (left / 1000) % 60), color = Forge.Ember, style = MaterialTheme.typography.labelMedium)
+                Spacer(Modifier.height(4.dp))
+                Box(Modifier.fillMaxWidth().height(4.dp).background(Forge.Line)) {
+                    Box(Modifier.fillMaxWidth(done).height(4.dp).background(Brush.horizontalGradient(listOf(Forge.Ember, Color(0xFFFFD9A8)))))
+                }
+            }
+            Text("✕", color = Forge.Muted, modifier = Modifier.clickable { ForgeTimer.stop() }.padding(start = 12.dp, top = 4.dp, bottom = 4.dp, end = 4.dp))
+        }
+    }
+    LaunchedEffect(mastered, steps.size, log, progress.questsDone.value) {
+        val day = com.telchar.codex.data.today()
+        if (day !in daily && com.telchar.codex.data.Forge.dailyQuests(codex, tree, log, mastered) { progress.setTodaySkillQuest(it) }.all { it.done }) {
+            progress.claimDaily(day); queue += "Daily quests cleared" to "+50 EXP bonus"
+        }
+        val st = com.telchar.codex.data.Forge.stats(codex, tree, steps.size, mastered, progress.daily.value.size, log, progress.questsDone.value, progress.sessions.value.size)
+        com.telchar.codex.data.Forge.achievements.filter { it.name !in progress.achievements.value && it.test(st) }.forEach {
+            progress.unlock(it.name); queue += "Achievement unlocked · ${it.glyph} ${it.name}" to it.description
+        }
+    }
+    LaunchedEffect(queue.size, toast) {
+        if (toast == null && queue.isNotEmpty()) {
+            toast = queue.removeAt(0)
+            delay(2600)
+            toast = null
+            delay(300)
+        }
+    }
+    if (expPop > 0) {
+        val a = remember(expPop) { Animatable(0f) }
+        LaunchedEffect(expPop) { a.animateTo(1f, androidx.compose.animation.core.tween(1000)) }
+        if (a.value < 1f) Text(
+            "+10 EXP", color = Forge.Mithril, fontWeight = FontWeight.SemiBold,
+            modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = (110 + 60 * a.value).dp).graphicsLayerAlpha(1f - a.value),
+        )
     }
     AnimatedVisibility(
         toast != null, Modifier.align(Alignment.TopCenter).padding(horizontal = 20.dp, vertical = 48.dp),
@@ -144,7 +237,7 @@ fun BoxScope.SystemAlerts() {
         Column(Modifier.fillMaxWidth().background(Color(0xF5071016)).border(1.dp, Forge.Mithril).padding(horizontal = 14.dp, vertical = 12.dp)) {
             SystemTitle("System")
             Spacer(Modifier.height(8.dp))
-            Text("Skill mastered · ${t.first}", color = Forge.Text, style = MaterialTheme.typography.bodyLarge)
+            Text(t.first, color = Forge.Text, style = MaterialTheme.typography.bodyLarge)
             Text(t.second.uppercase(), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
         }
     }
@@ -169,3 +262,5 @@ fun BoxScope.SystemAlerts() {
         }
     }
 }
+
+private fun Modifier.graphicsLayerAlpha(alpha: Float) = this.alpha(alpha.coerceIn(0f, 1f))

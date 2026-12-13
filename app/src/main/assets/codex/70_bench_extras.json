@@ -367,6 +367,103 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad sizing: cut, add or remove metal, solder and true it round on the mandrel. Stretching a ring several sizes thins the band and can crack it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ cut and soldered",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ stretched",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        92,
+        34
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "t": "even thickness",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        92,
+        36
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "l": [
+        238,
+        56,
+        238,
+        64
+       ],
+       "s": "void",
+       "w": 6
+      },
+      {
+       "c": [
+        238,
+        56,
+        2
+       ],
+       "f": "red"
+      },
+      {
+       "t": "thin and cracked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ]
   },
@@ -1354,6 +1451,85 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad wax models: walls of even thickness (at least about 0.8 mm) cast well. Thin spots fail to fill, and thick lumps shrink and pit.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ uneven",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,120 Q82,50 124,120",
+       "s": "rose",
+       "w": 8
+      },
+      {
+       "t": "even walls",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,120 Q238,50 280,120",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "c": [
+        266,
+        104,
+        10
+       ],
+       "f": "rose"
+      },
+      {
+       "t": "thin spot, thick lump",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

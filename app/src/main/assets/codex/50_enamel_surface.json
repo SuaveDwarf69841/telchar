@@ -459,6 +459,187 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad cloisonné: fill each cell level with the wires over a few firings, then stone flat. Underfilled cells leave dips; overfill floods over the wires.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ level",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ underfilled",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        30
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "l": [
+        30,
+        90,
+        30,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        56,
+        90,
+        56,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        82,
+        90,
+        82,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        108,
+        90,
+        108,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        134,
+        90,
+        134,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "level with wires",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        102,
+        104,
+        18
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "l": [
+        186,
+        90,
+        186,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        212,
+        90,
+        212,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        238,
+        90,
+        238,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        264,
+        90,
+        264,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        290,
+        90,
+        290,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "underfilled: dips",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1262,6 +1443,142 @@
        "w": 1
       }
      ]
+    },
+    {
+     "cap": "Good vs bad chasing: many light, overlapping blows walking the tool along the line give a smooth groove. A few heavy blows leave stepped dents and can split the metal.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ light, overlapping",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ heavy, spaced",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        24
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M36,100 Q82,94 128,100",
+       "s": "void",
+       "w": 2
+      },
+      {
+       "t": "smooth line",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        24
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        194,
+        98,
+        206,
+        100
+       ],
+       "s": "void",
+       "w": 3
+      },
+      {
+       "l": [
+        212,
+        98,
+        224,
+        100
+       ],
+       "s": "void",
+       "w": 3
+      },
+      {
+       "l": [
+        230,
+        98,
+        242,
+        100
+       ],
+       "s": "void",
+       "w": 3
+      },
+      {
+       "l": [
+        248,
+        98,
+        260,
+        100
+       ],
+       "s": "void",
+       "w": 3
+      },
+      {
+       "l": [
+        266,
+        98,
+        278,
+        100
+       ],
+       "s": "void",
+       "w": 3
+      },
+      {
+       "t": "stepped dents",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1630,6 +1947,123 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad etching: resist painted solid with clean edges, and the back and sides covered. Thin or scratched resist lets the acid bite where you didn't want it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ solid resist",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ patchy resist",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        80,
+        104,
+        40
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        50,
+        90,
+        64,
+        20
+       ],
+       "f": "void",
+       "o": 0.85
+      },
+      {
+       "t": "crisp edges",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        80,
+        104,
+        40
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        206,
+        90,
+        64,
+        20
+       ],
+       "f": "void",
+       "o": 0.85
+      },
+      {
+       "c": [
+        224,
+        86,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        262,
+        116,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "t": "pitting from thin resist",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1781,6 +2215,108 @@
        "t": "skin wrinkles into ridges",
        "x": 160,
        "y": 154,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad reticulation: bring the surface just to the point it ripples, and move the flame on. Hold too long and the sheet melts through.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ rippled",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ holed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        80,
+        104,
+        40
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M36,100 q8,-8 16,0 t16,0 t16,0 t16,0 t16,0 t16,0",
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "t": "ridges, sheet intact",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        80,
+        104,
+        40
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        232,
+        100,
+        9
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        256,
+        94,
+        6
+       ],
+       "f": "void"
+      },
+      {
+       "t": "melted through",
+       "x": 238,
+       "y": 150,
        "c": "muted",
        "a": "m",
        "z": 9

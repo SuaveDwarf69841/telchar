@@ -221,3 +221,34 @@ select{font:16px var(--body);color:var(--ink);background:var(--panel);border:1px
 .rk-name{font:600 24px var(--head);color:#fff;letter-spacing:1px}
 .rk-sub{font:13px var(--mono);color:var(--muted)}
 .rk-tap{margin-top:24px;font:11px var(--mono);letter-spacing:3px;text-transform:uppercase;color:var(--faint)}
+
+/* Forge extras: EXP row, daily quests, achievements, EXP pops */
+.forgerow{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:4px 0 8px;font:500 12px var(--mono);color:var(--muted)}
+.forgerow b{color:#fff}.forgerow a{color:var(--gold);text-decoration:none}
+.syswin.daily{border-color:rgba(255,154,61,.55);box-shadow:0 0 18px rgba(255,154,61,.14),inset 0 0 22px rgba(255,154,61,.06)}
+.daily .sys-h{color:var(--ember);text-shadow:0 0 8px rgba(255,154,61,.7)}.daily .sys-h span{background:rgba(255,154,61,.08)}
+.dq{display:flex;align-items:center;gap:10px;padding:8px 2px;border-bottom:1px solid rgba(255,154,61,.15);color:var(--ink);text-decoration:none;font:14px var(--body)}
+.dq i{flex:none;width:18px;height:18px;border:1px solid var(--ember);display:flex;align-items:center;justify-content:center;font-style:normal;color:var(--void);font-size:12px}
+.dq.done i{background:var(--ember)}.dq.done span{color:var(--muted);text-decoration:line-through}
+.dq b{font:500 12px var(--mono);color:var(--ember)}
+.exppop{position:absolute;z-index:35;pointer-events:none;font:600 14px var(--mono);color:var(--mith);text-shadow:0 0 8px var(--mith);animation:exppop 1.1s ease-out forwards}
+@keyframes exppop{from{opacity:1;transform:translate(-50%,-50%)}to{opacity:0;transform:translate(-50%,-180%)}}
+.achgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:8px 16px}
+.ach{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:14px 10px;border:1px solid var(--line);background:var(--panel);opacity:.55}
+.ach.on{opacity:1;border-color:rgba(232,196,106,.6);box-shadow:0 0 14px rgba(232,196,106,.15)}
+.ach b{font:600 14px var(--head);color:#fff}.ach span{font:12px var(--body);color:var(--muted)}
+.achhex{width:48px;height:54px;display:flex;align-items:center;justify-content:center;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:var(--line);font-size:22px;color:var(--muted)}
+.ach.on .achhex{background:radial-gradient(circle,#5a3a10,#1a0e04);color:#FFD9A8;text-shadow:0 0 8px #FF9A3D}
+
+.titletag{font:500 12px var(--mono);color:var(--gold);letter-spacing:.5px;margin:-2px 0 4px;text-shadow:0 0 8px rgba(232,196,106,.5)}
+.dailyacts{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.timerbtns{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px}.timerbtns .lab{margin-right:4px}
+.firststep{margin:10px 16px 0;padding:12px 14px;border-left:3px solid var(--ember);background:rgba(255,154,61,.06);font:14px var(--body);color:var(--ink)}
+.firststep b{color:var(--ember)}
+#forgetimer{position:absolute;left:16px;right:16px;bottom:84px;z-index:30;display:flex;align-items:center;gap:12px;padding:10px 14px;background:rgba(20,10,4,.95);border:1px solid var(--ember);box-shadow:0 0 18px rgba(255,120,40,.3);overflow:hidden}
+#forgetimer b{font:600 20px var(--mono);color:#FFD9A8;text-shadow:0 0 8px #FF9A3D}#forgetimer .ft-l{font:500 11px var(--mono);letter-spacing:2px;text-transform:uppercase;color:var(--ember);flex:1}
+#forgetimer button{background:none;border:0;color:var(--muted);font-size:16px;cursor:pointer;position:relative}
+.ft-embers{position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,rgba(255,90,20,calc(var(--heat)*.35)),transparent)}
+.ft-embers i{position:absolute;bottom:-4px;width:3px;height:3px;border-radius:50%;background:#FFB060;box-shadow:0 0 6px #FF7A2A;animation:ftember 3s linear infinite}
+@keyframes ftember{from{transform:translateY(0);opacity:1}to{transform:translateY(-60px);opacity:0}}
+.chip.on{background:rgba(232,196,106,.15);border-color:var(--gold)}
