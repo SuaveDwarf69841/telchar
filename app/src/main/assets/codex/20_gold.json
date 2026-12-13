@@ -734,6 +734,113 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad gold joints: karat solder of the same colour leaves a seam you can't see. Silver solder on gold shows as a grey line and fails assay.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ grey line",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        80,
+        60,
+        30
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        82,
+        80,
+        60,
+        30
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "matched karat solder",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        176,
+        80,
+        60,
+        30
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        240,
+        80,
+        60,
+        30
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        238,
+        80,
+        238,
+        110
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "t": "grey silver-solder line",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "soldering gold jewelry karat solder"
@@ -1542,6 +1649,100 @@
        "x": 160,
        "y": 126,
        "c": "void",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad keum-boo: foil burnished from the centre out on hot fine silver lies flat with sealed edges. Cold metal or dragging leaves lifting edges and tears.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ bonded",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lifting",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        60,
+        98,
+        44,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "flat, edges sealed",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M216,112 L216,98 L252,98 L262,90 L260,112 Z",
+       "f": "gold"
+      },
+      {
+       "t": "lifted corner, torn",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
        "a": "m",
        "z": 9
       }

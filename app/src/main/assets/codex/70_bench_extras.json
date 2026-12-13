@@ -190,6 +190,138 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad rivets: about half the wire's diameter left proud each side spreads into a neat domed head. Too much bends over; too little can't form a head.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ domed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ bent",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        90,
+        84,
+        10
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        40,
+        102,
+        84,
+        10
+       ],
+       "f": "copper",
+       "o": 0.7
+      },
+      {
+       "p": "M76,90 q6,-6 12,0 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M76,112 q6,6 12,0 Z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        79,
+        88,
+        6,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "domed heads both sides",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        90,
+        84,
+        10
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        196,
+        102,
+        84,
+        10
+       ],
+       "f": "copper",
+       "o": 0.7
+      },
+      {
+       "r": [
+        235,
+        88,
+        6,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M238,88 L238,70 L252,64",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "too long: bent over",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "rivets cold connections jewelry"
@@ -701,6 +833,102 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad tube: a parallel strip draws into a straight seam. A tapering strip twists the seam round the tube and it won't solder cleanly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ straight",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ twisted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        86,
+        104,
+        28
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        30,
+        100,
+        134,
+        100
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "straight seam",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        86,
+        104,
+        28
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M186,90 C220,110 256,88 290,110",
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "spiralled seam",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Making tube from sheet jewelry tutorial"
@@ -918,6 +1146,139 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad hinges: knuckles cut square and lined up on one axis, with tiny gaps. Solder flooding between knuckles locks the hinge solid.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ free",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ soldered solid",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        36,
+        90,
+        28,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        68,
+        90,
+        28,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        100,
+        90,
+        28,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "square, free gaps",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        192,
+        90,
+        28,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        224,
+        90,
+        28,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        256,
+        90,
+        28,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        218,
+        92,
+        8,
+        16
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        250,
+        92,
+        8,
+        16
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "solder in gaps: locked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

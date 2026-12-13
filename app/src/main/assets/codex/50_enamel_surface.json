@@ -206,6 +206,141 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad firing: pull the piece as soon as it's glossy all over. Underfired enamel is sugary and rough; overfired colours burn and thin at the edges.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ glossy",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ underfired",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M36,110 Q82,80 128,110 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "smooth gloss",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M192,110 Q238,80 284,110 Z",
+       "f": "mith",
+       "o": 0.4
+      },
+      {
+       "c": [
+        206,
+        104,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        216,
+        101,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        226,
+        98,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        236,
+        104,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        246,
+        101,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        256,
+        98,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        266,
+        104,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        276,
+        101,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "t": "sugary, underfired",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1245,6 +1380,85 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad repoussé: push the form out gradually over the whole area, annealing often. Driving one spot deep stretches it thin and tears it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ gradual",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ torn",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,120 Q82,60 134,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "even, gradual",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,120 L226,118 Q238,40 250,118 L290,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        238,
+        62,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "t": "driven deep: torn",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1745,6 +1959,97 @@
        "y": 20,
        "c": "muted",
        "a": "s",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad engraving: a sharp, polished graver held at a steady angle cuts a bright, even line. A dull graver or changing angle leaves a dull, wavy, stepped cut.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ sharp",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ dull",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M40,105 Q82,95 124,105",
+       "s": "text",
+       "w": 2.5
+      },
+      {
+       "t": "bright, even cut",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M196,105 L210,101 L214,107 L232,99 L238,106 L256,100 L262,108 L280,103",
+       "s": "muted",
+       "w": 2
+      },
+      {
+       "t": "dull, stepped",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
        "z": 9
       }
      ]

@@ -2622,6 +2622,99 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad band joins: ends sawn square and sprung together so no light shows. A V-gap fills with solder and shows as a pale line or pit.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tight",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        92,
+        32
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "l": [
+        82,
+        58,
+        82,
+        66
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "t": "tight, invisible seam",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        92,
+        32
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M232,56 L238,66 L244,56 Z",
+       "f": "void"
+      },
+      {
+       "t": "V gap at the seam",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -2911,6 +3004,107 @@
        "c": "mith",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad forging: anneal as soon as the metal stiffens. Hammering work-hardened metal cracks it at the edges.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ annealed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ cracked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,100 L110,94 L134,100 L110,106 Z",
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "smooth taper",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,100 L266,94 L290,100 L266,106 Z",
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "l": [
+        230,
+        94,
+        233,
+        99
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "l": [
+        250,
+        106,
+        253,
+        101
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "l": [
+        270,
+        95,
+        272,
+        99
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "edge cracks: too hard",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

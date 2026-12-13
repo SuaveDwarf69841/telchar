@@ -1325,6 +1325,103 @@
        "w": 1.6
       }
      ]
+    },
+    {
+     "cap": "Good vs bad patina: a clean, degreased piece in warm solution darkens evenly. Fingerprints and grease leave pale blotches; boiling solution flakes.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ blotchy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        80,
+        104,
+        40
+       ],
+       "f": "#3A3A44"
+      },
+      {
+       "t": "even dark tone",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        80,
+        104,
+        40
+       ],
+       "f": "#3A3A44"
+      },
+      {
+       "c": [
+        218,
+        96,
+        9
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "c": [
+        256,
+        108,
+        7
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "blotches from grease",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [

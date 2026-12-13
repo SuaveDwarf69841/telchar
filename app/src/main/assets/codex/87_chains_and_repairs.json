@@ -193,6 +193,105 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad chain: every link soldered with a tiny pallion so it still moves. Too much solder runs into the next link and locks them together.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ free",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ locked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M56,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M82,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "links move freely",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M190,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M216,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M242,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        220,
+        100,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "links soldered together",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Hand-made cable chain jewelry tutorial"

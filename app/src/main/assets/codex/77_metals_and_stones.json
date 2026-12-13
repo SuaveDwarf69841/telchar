@@ -896,6 +896,102 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad wrapping: flat, parallel frame wires bound tightly. Twisted or loose bundles look messy and let the stone slip.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tidy",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ loose",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,70 Q82,60 114,70 L114,130 Q82,140 50,130 Z",
+       "f": "mith",
+       "o": 0.5
+      },
+      {
+       "p": "M46,70 L46,130",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M43,70 L43,130",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M40,70 L40,130",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "flat, tight bundle",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,70 Q238,60 270,70 L270,130 Q238,140 206,130 Z",
+       "f": "mith",
+       "o": 0.5
+      },
+      {
+       "p": "M200,70 C196,90 206,100 198,130",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M196,72 C204,92 192,104 202,128",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "crossed, loose",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Wire wrapping a stone jewelry tutorial"

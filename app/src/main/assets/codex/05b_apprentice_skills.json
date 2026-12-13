@@ -2291,6 +2291,87 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad V-prongs: the stone's point sits right down in the bottom of the V, with metal on both sides. A point short of the V is left bare and chips.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ covered",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ exposed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,96 L104,80 L104,112 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M96,72 L116,96 L96,120",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "point inside the V",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,96 L250,80 L250,112 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M262,72 L282,96 L262,120",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "point exposed",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "V-prongs for pointed stones jewelry tutorial"
@@ -2507,6 +2588,175 @@
        "c": "silver",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad bar setting: bars evenly spaced so every stone is gripped on both sides. One wide gap leaves a stone loose.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        66,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        102,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        138,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        51,
+        100,
+        13
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        87,
+        100,
+        13
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        123,
+        100,
+        13
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "even spacing",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        222,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        266,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        207,
+        100,
+        13
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        247,
+        100,
+        13
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "wide gap: loose stone",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

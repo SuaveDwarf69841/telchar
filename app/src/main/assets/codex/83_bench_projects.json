@@ -175,6 +175,82 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad rounding: flip the ring on the tapered mandrel as you tap so both edges stay the same size. Tapping one way only makes a cone.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flipped",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ one side",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        50,
+        80,
+        64,
+        40
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "parallel sides",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,80 L270,80 L262,120 L214,120 Z",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "conical: not flipped",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Stacking rings from wire jewelry tutorial"
@@ -335,6 +411,145 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad pick soldering: heat the work first; when it's hot enough the ball leaves the pick and flows into the joint. On cold work the ball just sits on top.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flowed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ sitting",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        100,
+        50,
+        20
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        84,
+        100,
+        50,
+        20
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        82,
+        100,
+        82,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        82,
+        96,
+        110,
+        60
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "flowed into the seam",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        100,
+        50,
+        20
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        240,
+        100,
+        50,
+        20
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        238,
+        96,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        238,
+        90,
+        266,
+        60
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "ball sitting: work cold",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
