@@ -33,6 +33,7 @@ object CodexRepository {
         val tables = mutableListOf<RefTable>()
         val glossary = mutableListOf<Term>()
         val troubles = mutableListOf<Trouble>()
+        val styles = mutableListOf<Style>()
         var tree: SkillTree? = null
         for (text in texts) {
             val root = JSONObject(text)
@@ -48,6 +49,12 @@ object CodexRepository {
             root.optJSONArray("eras")?.forEachObject { eras += it.toEra() }
             root.optJSONArray("tables")?.forEachObject { tables += it.toTable() }
             root.optJSONObject("tree")?.let { tree = it.toTree() }
+            root.optJSONArray("styles")?.forEachObject {
+                styles += Style(
+                    it.getString("id"), it.getString("name"), it.optString("period"), it.optString("era"), it.optString("region"),
+                    it.optString("look"), it.optJSONArray("recognise").strings(), it.optJSONArray("techniques").strings(), it.optString("note"),
+                )
+            }
             root.optJSONArray("troubles")?.forEachObject { o ->
                 val causes = mutableListOf<Trouble.Cause>()
                 o.optJSONArray("causes")?.forEachObject { causes += Trouble.Cause(it.getString("c"), it.getString("fix")) }
@@ -55,7 +62,7 @@ object CodexRepository {
             }
             root.optJSONArray("glossary")?.forEachObject { glossary += Term(it.getString("term"), it.getString("def"), it.optJSONArray("see").strings()) }
         }
-        return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables, glossary = glossary.sortedBy { it.term.lowercase() }, tree = tree, troubles = troubles)
+        return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables, glossary = glossary.sortedBy { it.term.lowercase() }, tree = tree, troubles = troubles, styles = styles)
     }
 
     private inline fun JSONArray.forEachObject(block: (JSONObject) -> Unit) {

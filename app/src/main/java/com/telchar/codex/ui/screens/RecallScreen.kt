@@ -71,11 +71,15 @@ fun RecallScreen(nav: Nav, scope: String) {
     val store = LocalRecall.current
     val studied = studiedTechniques()
     val drillOf = codex.technique(scope)
+    val styles = scope == "styles"
     val queue = remember(scope) {
         mutableStateListOf<RecallCard>().apply {
             addAll(
-                if (drillOf != null) Recall.cardsFor(drillOf, codex)
-                else Recall.session(codex, studied, store.entries.value, RecallStore.epochDay()),
+                when {
+                    drillOf != null -> Recall.cardsFor(drillOf, codex)
+                    styles -> Recall.styleDrill(codex, store.entries.value, RecallStore.epochDay())
+                    else -> Recall.session(codex, studied, store.entries.value, RecallStore.epochDay())
+                },
             )
         }
     }
@@ -89,8 +93,8 @@ fun RecallScreen(nav: Nav, scope: String) {
     ScreenBox {
         Column(Modifier.verticalScroll(rememberScrollState()).padding(bottom = 32.dp)) {
             Header(
-                drillOf?.title ?: "Recall",
-                if (drillOf != null) "Drill · every card in this guide" else "Spaced repetition · ${store.reviewedToday} answered today",
+                drillOf?.title ?: if (styles) "Identify the style" else "Recall",
+                if (drillOf != null) "Drill · every card in this guide" else if (styles) "Styles atlas · spaced repetition" else "Spaced repetition · ${store.reviewedToday} answered today",
                 accent = Forge.Mithril,
                 onBack = { nav.back() },
             )
@@ -100,10 +104,11 @@ fun RecallScreen(nav: Nav, scope: String) {
                 card == null -> Summary(nav, right, total, missed.distinct().mapNotNull(codex::technique).map { it.id to it.title })
                 else -> {
                     val t = codex.technique(card.techniqueId)
-                    val accent = codex.discipline(t?.discipline ?: "")?.accent?.let(::Color) ?: Forge.Mithril
+                    val st = codex.style(card.styleId)
+                    val accent = codex.discipline(t?.discipline ?: "")?.accent?.let(::Color) ?: if (st != null) Forge.Gold else Forge.Mithril
                     Progress(index, queue.size, accent)
                     Plate(Modifier.padding(horizontal = 16.dp, vertical = 8.dp), accent = accent) {
-                        Eyebrow("${card.kind.label} · ${t?.title ?: ""}", color = accent)
+                        Eyebrow(if (t != null) "${card.kind.label} · ${t.title}" else card.kind.label, color = accent)
                         Spacer(Modifier.height(10.dp))
                         Text(card.prompt, style = MaterialTheme.typography.titleLarge, color = Forge.Text)
                     }
@@ -129,7 +134,7 @@ fun RecallScreen(nav: Nav, scope: String) {
                                     // only the first answer moves the card in the schedule; the repeat is practice
                                     if (first) { seen += card.id; store.answer(card.id, ok) }
                                     if (ok) { if (first) right++ } else {
-                                        missed += card.techniqueId
+                                        if (card.techniqueId.isNotEmpty()) missed += card.techniqueId
                                         // a missed card comes round again before the session ends
                                         if (queue.count { it.id == card.id } < 2) queue += card
                                     }
@@ -152,6 +157,7 @@ fun RecallScreen(nav: Nav, scope: String) {
                         )
                         Row(Modifier.padding(horizontal = 16.dp).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                             if (t != null) Button("Open guide", Forge.Muted, Modifier.weight(1f)) { nav.technique(t.id) }
+                            if (st != null) Button("Open style", Forge.Muted, Modifier.weight(1f)) { nav.style(st.id) }
                             Button("Next ›", Forge.Mithril, Modifier.weight(1f)) { chosen = null; index++ }
                         }
                     }

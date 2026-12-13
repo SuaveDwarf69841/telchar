@@ -13,7 +13,7 @@ class RecallTest {
     }
 
     @Test fun everyCardHasFourDistinctChoicesIncludingTheAnswer() {
-        val cards = codex.techniques.flatMap { Recall.cardsFor(it, codex) }
+        val cards = codex.techniques.flatMap { Recall.cardsFor(it, codex) } + codex.styles.flatMap { Recall.cardsFor(it, codex) }
         assertTrue("the codex yields hundreds of cards (got ${cards.size})", cards.size >= 500)
         assertEquals("card ids are unique", cards.size, cards.map { it.id }.toSet().size)
         cards.forEach { c ->
@@ -29,7 +29,7 @@ class RecallTest {
     }
 
     @Test fun everyKindOfCardAppears() {
-        val kinds = codex.techniques.flatMap { Recall.cardsFor(it, codex) }.map { it.kind }.toSet()
+        val kinds = (codex.techniques.flatMap { Recall.cardsFor(it, codex) } + codex.styles.flatMap { Recall.cardsFor(it, codex) }).map { it.kind }.toSet()
         assertEquals(RecallCard.Kind.values().toSet(), kinds)
     }
 
@@ -51,6 +51,19 @@ class RecallTest {
         assertTrue(s.drop(1).none { it.id == first.id })
         assertTrue(s.size > 1)
         assertTrue("nothing due and nothing studied gives an empty session", Recall.session(codex, emptyList(), emptyMap(), 60).isEmpty())
+    }
+
+    @Test fun styleCardsAreFoundByIdAndDrilled() {
+        val st = codex.styles.first()
+        val cards = Recall.cardsFor(st, codex)
+        assertEquals(st.recognise.size, cards.size)
+        cards.forEach { assertEquals(it, Recall.cardById(it.id, codex)); assertEquals(st.name, it.answer); assertEquals(st.id, it.styleId) }
+        val t = codex.techniques.first { Recall.cardsFor(it, codex).isNotEmpty() }
+        Recall.cardsFor(t, codex).forEach { assertEquals(it, Recall.cardById(it.id, codex)) }
+        val drill = Recall.styleDrill(codex, mapOf(cards.first().id to Recall.Entry(1, 5)), today = 10)
+        assertEquals(cards.first().id, drill.first().id)
+        assertTrue(drill.size in 2..12)
+        assertTrue(drill.all { it.kind == RecallCard.Kind.Style })
     }
 
     @Test fun storeFormatRoundTrips() {

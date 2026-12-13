@@ -5,7 +5,7 @@ import json, pathlib, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/codex"
 tree = None
-data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": [], "troubles": []}
+data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": [], "troubles": [], "styles": []}
 errors, warnings = [], []
 for f in sorted(root.glob("*.json")):
     try:
@@ -75,6 +75,19 @@ for tr in data["troubles"]:
     for r in tr.get("see", []):
         if r not in tech:
             errors.append(f"{where}: technique '{r}' not found")
+styles = ids("styles")
+for st in data["styles"]:
+    where = f"{st['_file']}:{st['id']}"
+    for k in ("name", "period", "look", "note"):
+        if not st.get(k):
+            errors.append(f"{where}: style needs '{k}'")
+    if st.get("era") not in eras:
+        errors.append(f"{where}: era '{st.get('era')}' not found")
+    if len(st.get("recognise", [])) < 3:
+        errors.append(f"{where}: style needs at least three features to recognise it by")
+    for r in st.get("techniques", []):
+        if r not in tech:
+            errors.append(f"{where}: technique '{r}' not found")
 prereq = {t["id"]: t.get("prereqs", []) for t in data["techniques"]}
 def loop(n, stack):
     if n in stack:
@@ -134,6 +147,6 @@ for w in warnings:
     print("warning:", w)
 for e in errors:
     print("ERROR:", e)
-print(f"{len(paths)} paths, {len(disc)} disciplines, {len(tech)} techniques, {len(eras)} eras, {len(tables)} tables, {len(data['troubles'])} troubles; "
+print(f"{len(paths)} paths, {len(disc)} disciplines, {len(tech)} techniques, {len(eras)} eras, {len(tables)} tables, {len(data['troubles'])} troubles, {len(data['styles'])} styles; "
       f"{len(errors)} errors, {len(warnings)} warnings")
 sys.exit(1 if errors or (strict and warnings) else 0)

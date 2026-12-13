@@ -100,6 +100,11 @@ class SmokeTest {
         tap("Solder won't flow"); sees("Likely causes", substring = true); shot("11-troubleshooter")
     }
 
+    @Test fun stylesAtlas() {
+        tap("Ages"); tap("Open ›"); sees("Identify the style"); shot("12-styles")
+        tap("Quiz ›"); sees("Card 1 of", substring = true); rule.onNodeWithTag("option-0").performClick(); sees("Open style")
+    }
+
     @Test fun agesAndSearch() {
         tap("Ages"); rule.waitForIdle(); shot("05-ages")
         tap("Hall"); rule.onAllNodes(hasText("Search") or hasContentDescription("Search")).onFirst().performClick()

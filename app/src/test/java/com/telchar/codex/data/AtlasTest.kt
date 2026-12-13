@@ -5,8 +5,8 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import java.io.File
 
-/** Every problem in the troubleshooter is complete, points at real guides and can be found by what you see. */
-class TroubleTest {
+/** The troubleshooter and the styles atlas are complete, link real guides and can be searched. */
+class AtlasTest {
     private val codex: Codex by lazy {
         val dir = listOf("src/main/assets/codex", "app/src/main/assets/codex").map(::File).first { it.isDirectory }
         CodexRepository.parse(dir.listFiles()!!.filter { it.name.endsWith(".json") }.sortedBy { it.name }.map { it.readText() })
@@ -29,6 +29,17 @@ class TroubleTest {
         assertTrue(codex.troubles.filter { it.matches("grey polish") }.any { it.id == "firescale-shadow" })
         assertTrue(codex.troubles.all { it.matches("") })
         assertTrue(codex.troubles.none { it.matches("zzqx") })
+    }
+
+    @Test fun stylesAreCompleteAndLinked() {
+        assertTrue(codex.styles.size >= 15)
+        assertEquals(codex.styles.size, codex.styles.map { it.id }.toSet().size)
+        codex.styles.forEach { st ->
+            assertTrue("${st.id} belongs to an age", codex.era(st.era) != null)
+            assertTrue("${st.id} can be recognised", st.recognise.size >= 3)
+            st.techniques.forEach { assertTrue("${st.id} links $it", codex.technique(it) != null) }
+        }
+        assertTrue(codex.stylesOf("victorian").size >= 2)
     }
 
     @Test fun guidesShowTheirProblems() {

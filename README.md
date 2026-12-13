@@ -11,6 +11,7 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 - **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and today, with hallmarks, materials, iconic pieces and linked techniques.
 - **Recall:** spaced-repetition drills built from the codex. Every spec, temperature and warning in a guide becomes a four-choice card, and cards come back just as they start to fade (1, 3, 7, 14, 30, 60 days). Your deck grows from the guides you read, mark, practise and master; "Drill ›" on a guide tests you on that guide alone.
 - **Troubleshooter:** "What went wrong?" 30 bench problems (firescale, porosity, solder that won't flow, loose stones, cracked enamel and more) with what you see, likely causes most common first, the fix for each, how to avoid it next time and the guides that teach the cure. Guides list the problems they cure.
+- **Styles atlas:** 21 styles from Etruscan granulation and Byzantine cloisonné to Art Deco, Retro and Brutalist, each with what to look for on a piece, a bench note, its age and the techniques that made it, plus an "Identify the style" quiz on the same spaced schedule as Recall.
 - **Search** across every technique and age.
 
 ## Install

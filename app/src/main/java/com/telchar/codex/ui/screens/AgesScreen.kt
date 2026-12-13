@@ -40,6 +40,7 @@ fun AgesScreen(nav: Nav) {
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header("Ages of the Craft", "${codex.eras.size} eras · timeline", accent = Forge.Gold) }
+            item { StylesAtlasPlate(nav, Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             if (codex.eras.isEmpty()) {
                 item { Text("The chronicle is being written.", color = Forge.Muted, modifier = Modifier.padding(20.dp)) }
             }
@@ -122,6 +123,11 @@ fun EraScreen(nav: Nav, id: String) {
                         e.iconic.forEach { Bullet(it, Forge.Mithril) }
                     }
                 }
+            }
+            val styles = codex.stylesOf(id)
+            if (styles.isNotEmpty()) {
+                item { Eyebrow("Styles of this age", Forge.Gold, Modifier.padding(start = 20.dp, top = 24.dp, bottom = 10.dp)) }
+                styles.forEach { st -> item(key = "style-" + st.id) { StyleRow(st, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) } }
             }
             if (techs.isNotEmpty()) {
                 item { Eyebrow("Techniques of this age", Forge.Gold, Modifier.padding(start = 20.dp, top = 24.dp, bottom = 10.dp)) }

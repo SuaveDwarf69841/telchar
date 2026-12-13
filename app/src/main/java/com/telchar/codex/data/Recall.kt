@@ -20,8 +20,10 @@ data class RecallCard(
     val answer: String,
     /** Four choices, the answer among them, in a fixed shuffled order. */
     val options: List<String>,
+    /** For a style card, the style it describes; empty for technique cards. */
+    val styleId: String = "",
 ) {
-    enum class Kind(val label: String) { Spec("Spec"), Heat("Heat"), Pitfall("Warning") }
+    enum class Kind(val label: String) { Spec("Spec"), Heat("Heat"), Pitfall("Warning"), Style("Identify the style") }
 }
 
 object Recall {
@@ -65,11 +67,40 @@ object Recall {
         return out
     }
 
+    /** Prefix that marks a style card's id, e.g. "style.art-deco:r:0". */
+    const val STYLE = "style."
+
+    /** "Which style is this?" One card per feature, with other styles as the wrong choices. */
+    fun cardsFor(st: Style, codex: Codex): List<RecallCard> {
+        val unlike = codex.styles.filter { it.id != st.id && it.era != st.era && it.techniques.none { t -> t in st.techniques } }.map { it.name }
+        val others = codex.styles.filter { it.id != st.id }.map { it.name }
+        return st.recognise.mapIndexedNotNull { i, f ->
+            val id = "$STYLE${st.id}:r:$i"
+            card(id, null, RecallCard.Kind.Style, "Which style shows this? ${f.trimEnd('.')}.", st.name, listOf(unlike, others))?.copy(styleId = st.id)
+        }
+    }
+
+    /** Finds a card by its id, technique or style. */
+    fun cardById(id: String, codex: Codex): RecallCard? {
+        val source = id.substringBefore(':')
+        val cards = if (source.startsWith(STYLE)) codex.style(source.removePrefix(STYLE))?.let { cardsFor(it, codex) }
+        else codex.technique(source)?.let { cardsFor(it, codex) }
+        return cards?.firstOrNull { it.id == id }
+    }
+
+    /** "Identify the period": style cards that are due first, then new ones, shuffled by day. */
+    fun styleDrill(codex: Codex, entries: Map<String, Entry>, today: Long, limit: Int = 12): List<RecallCard> {
+        val all = codex.styles.flatMap { cardsFor(it, codex) }
+        val due = all.filter { entries[it.id]?.let { e -> e.due <= today } == true }
+        val fresh = all.filter { it.id !in entries }.shuffled(Random(today))
+        return (due + fresh).take(limit)
+    }
+
     /**
      * Builds a card with three wrong choices taken, in order of preference, from [pools].
      * The picks and the order depend only on the card's id, so a card looks the same each time it is shown.
      */
-    private fun card(id: String, t: Technique, kind: RecallCard.Kind, prompt: String, answer: String, pools: List<List<String>>): RecallCard? {
+    private fun card(id: String, t: Technique?, kind: RecallCard.Kind, prompt: String, answer: String, pools: List<List<String>>): RecallCard? {
         val rnd = Random(id.hashCode())
         val wrong = mutableListOf<String>()
         val norm = { s: String -> s.lowercase().filter { it.isLetterOrDigit() } }
@@ -81,7 +112,7 @@ object Recall {
             }
         }
         if (wrong.size < 3) return null
-        return RecallCard(id, t.id, kind, prompt, answer, (wrong + answer).shuffled(rnd))
+        return RecallCard(id, t?.id ?: "", kind, prompt, answer, (wrong + answer).shuffled(rnd))
     }
 
     /**
@@ -97,7 +128,7 @@ object Recall {
         limit: Int = 20,
     ): List<RecallCard> {
         val due = entries.filter { it.value.due <= today }.entries.sortedWith(compareBy({ it.value.due }, { it.value.box })).map { it.key }
-        val dueCards = due.mapNotNull { id -> codex.technique(id.substringBefore(':'))?.let { t -> cardsFor(t, codex).firstOrNull { it.id == id } } }
+        val dueCards = due.mapNotNull { cardById(it, codex) }
         val fresh = studied.distinct().mapNotNull(codex::technique).flatMap { cardsFor(it, codex) }.filter { it.id !in entries }
         // spread new cards across techniques rather than taking every card of the first one
         val spread = fresh.groupBy { it.techniqueId }.values.let { groups ->
