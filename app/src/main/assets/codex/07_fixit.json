@@ -1309,6 +1309,26 @@
    "ids": [
     "piercing-saw"
    ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "The filigree frame warps while soldering the infill",
+   "why": "The thin frame heats faster than the infill and moves, or it is resting on an uneven surface.",
+   "fix": "Lay the work on a flat soldering block, pin or bind the frame, solder from the centre outwards with small amounts of solder, and let it cool in place before lifting.",
+   "ids": [
+    "filigree-frames",
+    "filigree-soldering"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Hammered texture looks patchy or uneven",
+   "why": "The blows land at different strengths and spacing, or the hammer face has a flat spot or a nick.",
+   "fix": "Polish the hammer face, work in overlapping rows with steady, even blows, turn the piece a little after each row, and test on scrap first.",
+   "ids": [
+    "hammer-textures",
+    "stamping-texturing"
+   ]
   }
  ]
 }

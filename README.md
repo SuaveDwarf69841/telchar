@@ -10,7 +10,7 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 - **Learning paths:** 14 guided curricula (start here: the apprentice year, the bench jeweller's tests, first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop, fittings and findings, the repair bench, hollow and forged forms, rough stone to setting, the casting workshop, colour in the fire, your first collection) that track what you have mastered.
 - **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and today, with hallmarks, materials, iconic pieces and linked techniques.
 - **Skill tree:** a hexagon map from the core skills out to each discipline's masterwork, with ranks, goal routes and ready-made projects.
-- **Fix it:** 121 common bench problems (solder won't flow, porosity, loose stones, cloudy enamel and more), each with the cause, the fix and the guides that teach it. Every guide also lists its own under "If it goes wrong".
+- **Fix it:** 123 common bench problems (solder won't flow, porosity, loose stones, cloudy enamel and more), each with the cause, the fix and the guides that teach it. Every guide also lists its own under "If it goes wrong".
 - **Watch and My photos:** curated videos and a YouTube search on every guide, plus your own bench photos and notes, kept on your phone.
 - **Search** across every technique, age and Fix it problem.
 
