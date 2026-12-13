@@ -738,6 +738,49 @@
     "pearl-knotting",
     "gem-durability"
    ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Jump rings won't close neatly",
+   "why": "The rings were cut with snips, or opened sideways by pulling them apart.",
+   "fix": "Saw rings from a coil so the ends are flush, and open and close them with a twist, never by pulling the ends apart.",
+   "ids": [
+    "jump-rings",
+    "chain-repair"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Filigree wires sag or lift during soldering",
+   "why": "The frame was packed loosely, or the wires weren't flat before heating.",
+   "fix": "Pack the scrolls tightly so they touch everywhere, tap them flat with a soft mallet, and heat from underneath.",
+   "ids": [
+    "filigree-frames",
+    "filigree-soldering",
+    "applied-filigree"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "Rose gold cracked after annealing",
+   "why": "It was left to cool slowly and became hard and brittle.",
+   "fix": "Quench rose and red golds in water straight after annealing, while still glowing faintly.",
+   "ids": [
+    "rose-gold",
+    "coloured-gold",
+    "annealing"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "Solder flowed into a nearby old joint",
+   "why": "The old joint used the same or lower solder, or it wasn't protected from the heat.",
+   "fix": "Protect old joints with yellow ochre or heat-shield paste, use a lower solder for the repair, and keep the flame focused on the new joint.",
+   "ids": [
+    "solder-troubleshooting",
+    "ring-sizing",
+    "chain-repair"
+   ]
   }
  ]
 }
