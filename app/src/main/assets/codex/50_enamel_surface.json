@@ -1465,7 +1465,8 @@
     "Pierce a small frame and fill the openings with transparent enamel."
    ],
    "checks": [
-    "Each cell is fully filled and the enamel is clear like stained glass."
+    "Each cell is fully filled and the enamel is clear like stained glass.",
+    "Light passes evenly through every cell, with no cracks or cloudy patches."
    ],
    "vq": "plique a jour enamel"
   },
@@ -1732,7 +1733,8 @@
    ],
    "checks": [
     "The relief is smooth and even, without cracks or thin spots.",
-    "The outline is crisp."
+    "The outline is crisp.",
+    "The back of the piece is clean, with no pitch left in the hollows."
    ],
    "vq": "repousse metal tutorial"
   },
@@ -2915,7 +2917,8 @@
    ],
    "checks": [
     "The texture is even and doesn't have holes.",
-    "The piece hasn't melted through anywhere."
+    "The piece hasn't melted through anywhere.",
+    "The piece still bends slightly without cracking, showing the metal isn't brittle."
    ],
    "vq": "reticulation silver"
   }
