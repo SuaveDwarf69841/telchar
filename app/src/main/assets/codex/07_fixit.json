@@ -503,6 +503,105 @@
    "ids": [
     "burnishing"
    ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Enamel pulled back from the edges",
+   "why": "Too thick at the edge, or the metal was greasy there.",
+   "fix": "Clean the edges well, keep the edge coat thin and stone it level.",
+   "ids": [
+    "enamel-basics",
+    "enamel-stoning"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Plique-à-jour enamel fell through",
+   "why": "The cells are too wide for the enamel to bridge.",
+   "fix": "Keep cells under about 5 mm and fill in thin layers on mica.",
+   "ids": [
+    "plique-a-jour"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Champlevé colour is uneven",
+   "why": "The cell floors aren't level, so the enamel varies in depth.",
+   "fix": "Cut and stone the floors flat at the same depth before enamelling.",
+   "ids": [
+    "champleve",
+    "basse-taille"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Filigree came apart while soldering",
+   "why": "Scrolls weren't touching, or too much heat reflowed earlier joints.",
+   "fix": "Pack the scrolls tight against each other and the frame, and use powdered solder sparingly.",
+   "ids": [
+    "filigree-basics",
+    "filigree-soldering"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Filigree cells flooded with solder",
+   "why": "Too much solder powder.",
+   "fix": "Sprinkle a light, even dusting over flux; you can add more but not take it away.",
+   "ids": [
+    "filigree-soldering",
+    "applied-filigree"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Granules melted into blobs",
+   "why": "Too much heat, or granules of mixed sizes.",
+   "fix": "Sort granules by size and bring the piece up gently until they just fuse.",
+   "ids": [
+    "granulation",
+    "granule-patterns"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "Gold cracked in the mill",
+   "why": "Rose or nickel white gold was cooled slowly after annealing.",
+   "fix": "Quench rose and white golds as soon as the glow fades, and roll in small passes.",
+   "ids": [
+    "rose-gold",
+    "white-gold",
+    "karat-alloying"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "The alloy came out the wrong colour",
+   "why": "Weights were guessed, or the recipe wasn't followed.",
+   "fix": "Weigh every metal to 0.01 g and keep tested recipes and samples.",
+   "ids": [
+    "karat-alloying",
+    "coloured-gold"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "Acid test says gold but it's plated",
+   "why": "You tested only the surface.",
+   "fix": "File a small notch first and test the metal underneath.",
+   "ids": [
+    "gold-testing"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "Pearl pulled off its peg",
+   "why": "Smooth peg, too little glue, or the pearl wasn't fully seated.",
+   "fix": "Roughen the peg, use two-part epoxy and press the pearl right down.",
+   "ids": [
+    "pearl-cup-setting",
+    "pearl-drilling"
+   ]
   }
  ]
 }
