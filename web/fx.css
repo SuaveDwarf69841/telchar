@@ -1,0 +1,54 @@
+/* Telchar bench feel: sparks, quench flash, heat gauge, finished-guide seal, settings chips. Pairs with fx.js. */
+
+/* Sparks: tiny embers flung from the tap point, falling under a little gravity */
+.fx-spark{position:absolute;z-index:36;width:3px;height:3px;border-radius:50%;pointer-events:none;background:#FFD08A;
+  box-shadow:0 0 4px #FF9A3D,0 0 10px #FF6B1A;transform:translate(-50%,-50%);animation:fxspark .6s cubic-bezier(.15,.6,.4,1) forwards}
+.fx-spark.hot{background:#FFF6E0;box-shadow:0 0 6px #FFE2B8,0 0 14px #FF9A3D}
+@keyframes fxspark{0%{opacity:1;transform:translate(-50%,-50%) scale(1.4)}
+  100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.4)}}
+
+/* Quench: the step plate flashes hot then settles to its accent, like metal dipped in the pickle */
+.step.fx-quench{animation:fxquench .7s ease-out}
+.step.fx-quench .n{animation:fxnum .45s cubic-bezier(.2,1.8,.4,1)}
+@keyframes fxquench{0%{box-shadow:inset 0 0 0 1px #FFB060,inset 0 0 28px rgba(255,140,60,.45);background:color-mix(in srgb,#FF9A3D 18%,var(--panel))}100%{box-shadow:none}}
+@keyframes fxnum{0%{transform:scale(.4) rotate(-20deg)}100%{transform:none}}
+
+/* Heat gauge: appears once a rhythm starts, colour climbs from cherry to white, a thin bar shows it cooling */
+.fx-heat{position:absolute;z-index:34;right:14px;top:14px;display:flex;align-items:center;gap:8px;padding:7px 10px 9px;background:rgba(9,12,16,.92);
+  border:1px solid var(--hc);color:var(--hc);font:500 11px/1 var(--mono);letter-spacing:.6px;text-transform:uppercase;
+  box-shadow:0 0 18px color-mix(in srgb,var(--hc) 40%,transparent);animation:toastin .3s ease-out;--hc:#E0553A;transition:border-color .3s,color .3s,box-shadow .3s}
+.fx-heat[data-h="3"]{--hc:#FF8A3D}.fx-heat[data-h="4"]{--hc:#FFC35A}.fx-heat[data-h="5"]{--hc:#FFF1D6}
+.fx-heat-pips{display:flex;gap:2px}
+.fx-heat-pips i{width:6px;height:10px;background:var(--line);transform:skewX(-12deg)}
+.fx-heat-pips i.on{background:var(--hc);box-shadow:0 0 6px var(--hc)}
+.fx-heat-cool{position:absolute;left:0;right:0;bottom:0;height:2px;background:transparent}
+.fx-heat-cool i{display:block;height:100%;background:var(--hc);transform-origin:left;animation:fxcool linear forwards}
+@keyframes fxcool{from{transform:scaleX(1)}to{transform:scaleX(0);opacity:.3}}
+.fx-heat.flare{animation:fxflare .7s ease-out}
+@keyframes fxflare{0%{box-shadow:0 0 0 0 #FFF1D6,0 0 60px #FF9A3D}100%{box-shadow:0 0 18px color-mix(in srgb,var(--hc) 40%,transparent)}}
+.fx-heat.out{opacity:0;transform:translateY(-8px);transition:all .45s}
+
+/* Seal: a maker's mark stamped over the screen when every step of a guide is checked */
+.fx-seal{position:absolute;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;cursor:pointer;
+  background:radial-gradient(circle at 50% 42%,rgba(20,44,46,.94),rgba(4,6,9,.96) 68%);animation:toastin .3s}
+.fx-seal.out{opacity:0;transition:opacity .5s}
+.fx-seal-ring{width:150px;height:150px;animation:fxstamp .55s cubic-bezier(.3,1.7,.5,1)}
+.fx-seal svg{width:100%;height:100%;overflow:visible}
+.fx-seal path{fill:none;stroke:var(--mith);stroke-width:3;filter:drop-shadow(0 0 8px var(--mith))}
+.fx-seal path.in{stroke:var(--silver);stroke-width:1.5;stroke-dasharray:4 4}
+.fx-seal path.gem{fill:var(--ember);stroke:none;filter:drop-shadow(0 0 10px var(--ember))}
+.fx-seal text{fill:var(--silver);font:600 14px var(--head);letter-spacing:4px}
+.fx-seal-t{font:300 28px/1.1 var(--head);letter-spacing:3px;color:#fff;text-transform:uppercase;text-align:center}
+.fx-seal-s{font:14px var(--body);color:var(--mith);text-align:center;padding:0 30px}
+.fx-seal-tap{font:11px var(--mono);color:var(--muted);letter-spacing:.6px;text-transform:uppercase;margin-top:14px}
+@keyframes fxstamp{0%{transform:scale(2.4) rotate(-14deg);opacity:0}60%{opacity:1}100%{transform:none}}
+
+/* Bench feel settings on the Hall */
+.fx-feel{margin:18px 16px 6px;padding:12px 14px;border:1px dashed var(--line)}
+.fx-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.fx-chip{min-height:36px;padding:6px 12px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font:12px var(--mono);cursor:pointer}
+.fx-chip.on{border-color:color-mix(in srgb,var(--mith) 60%,transparent);color:var(--mith);background:color-mix(in srgb,var(--mith) 8%,var(--panel))}
+
+/* Calm motion: keep the feedback (colour, tick, sound) but drop the movement */
+.fx-calm .fx-heat,.fx-calm .fx-seal,.fx-calm .fx-seal-ring,.fx-calm .step.fx-quench,.fx-calm .step.fx-quench .n{animation:none}
+@media(prefers-reduced-motion:reduce){.fx-heat,.fx-seal,.fx-seal-ring,.step.fx-quench,.step.fx-quench .n,.fx-heat-cool i{animation:none}}

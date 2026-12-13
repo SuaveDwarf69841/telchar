@@ -123,7 +123,7 @@ fun TelcharApp() {
                 composable("bench/{id}") { com.telchar.codex.ui.screens.BenchModeScreen(nav, it.arguments?.getString("id").orEmpty()) }
             }
         }
-        androidx.compose.foundation.layout.Box(androidx.compose.ui.Modifier.fillMaxSize()) { SystemAlerts() }
+        androidx.compose.foundation.layout.Box(androidx.compose.ui.Modifier.fillMaxSize()) { SystemAlerts(); com.telchar.codex.ui.components.BenchFeel() }
         com.telchar.codex.ui.components.UpdatePrompt()
     }
 }

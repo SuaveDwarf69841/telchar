@@ -213,6 +213,7 @@ fun HallScreen(nav: Nav) {
                     TechniqueRow(t, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp))
                 }
             }
+            item { com.telchar.codex.ui.components.BenchFeelSettings(Modifier.padding(horizontal = 16.dp, vertical = 18.dp)) }
         }
     }
 }
