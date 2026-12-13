@@ -602,6 +602,102 @@
     "pearl-cup-setting",
     "pearl-drilling"
    ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "Customer says the damage is new",
+   "why": "Existing chips, wear and stamps weren't recorded at intake.",
+   "fix": "Inspect under a loupe, note and photograph everything before you start, and have the customer agree it.",
+   "ids": [
+    "repair-intake",
+    "quality-control"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "Resizing left a visible seam",
+   "why": "The join wasn't tight, or the solder didn't match.",
+   "fix": "Saw, file the ends square so no light shows, and use matching hard solder.",
+   "ids": [
+    "ring-sizing",
+    "solder-colour-matching"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "New half shank shows a step",
+   "why": "The new section's profile or karat doesn't match.",
+   "fix": "Match the profile with a profile gauge and the karat with the old shank, and put joints at the shoulders.",
+   "ids": [
+    "shank-repair"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "A stone cracked while I re-tipped the claws",
+   "why": "Heat-sensitive stones were left in the setting.",
+   "fix": "Unset heat-sensitive stones first, or protect them and use a laser welder.",
+   "ids": [
+    "retipping-claws",
+    "unsetting-stones",
+    "laser-welding"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "Ear wires hurt to wear",
+   "why": "The end that goes through the ear was left sharp.",
+   "fix": "File the end round, then sand and polish it smooth.",
+   "ids": [
+    "earring-making"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "A brooch keeps coming undone",
+   "why": "The pin is soft or too short for the catch.",
+   "fix": "Work-harden the pin, spring it up into the catch and make it reach just past it.",
+   "ids": [
+    "brooch-findings"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "Cord pulls out of its end cap",
+   "why": "The cord isn't pushed all the way in, or the crimp is shallow.",
+   "fix": "Push the cord fully in, crimp firmly in the middle and add a dot of glue.",
+   "ids": [
+    "cord-ends"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Coughing or headaches at the bench",
+   "why": "Fumes from flux, pickle, patinas or cadmium solder.",
+   "fix": "Use ventilation that pulls fumes away from your face, cadmium-free solder and covered pickle.",
+   "ids": [
+    "workshop-safety"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Work got snatched by the polishing motor",
+   "why": "It was held above the wheel's centre, or something loose caught.",
+   "fix": "Hold work below centre, tie hair back, no gloves or loose sleeves, and never polish chains loose on the wheel.",
+   "ids": [
+    "workshop-safety",
+    "polishing-motor"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Burns from the torch or hot work",
+   "why": "Work picked up too soon, or the flame was left lit and unattended.",
+   "fix": "Quench or use tweezers, keep a bowl of water close, and turn the torch off when you put it down.",
+   "ids": [
+    "workshop-safety",
+    "silver-soldering"
+   ]
   }
  ]
 }
