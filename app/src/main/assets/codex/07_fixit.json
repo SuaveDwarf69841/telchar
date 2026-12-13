@@ -303,6 +303,107 @@
     "jump-rings",
     "clasps-findings"
    ]
+  },
+  {
+   "group": "Setting",
+   "sym": "Claw tips catch on clothes",
+   "why": "Tips weren't rounded, or there's a gap under the tip.",
+   "fix": "Push each tip snug onto the crown, then round it with a cup bur and burnish.",
+   "ids": [
+    "prong-setting",
+    "retipping-claws"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "Bead-set stones are loose",
+   "why": "Beads were raised too small or too close to the seat.",
+   "fix": "Raise beads from further back so they're bigger, and push them firmly over the girdle.",
+   "ids": [
+    "bead-setting",
+    "micro-pave"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "Gold won't solder cleanly",
+   "why": "Wrong karat solder, or the gold is oxidised.",
+   "fix": "Use solder of the same karat and colour, pickle the joint clean and use plenty of flux.",
+   "ids": [
+    "gold-soldering",
+    "solder-colour-matching"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Wire twists unevenly",
+   "why": "The wire wasn't annealed, or the pull was uneven.",
+   "fix": "Anneal first, keep steady tension and turn at an even speed.",
+   "ids": [
+    "twisted-wire",
+    "annealing"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Dome or raised form split",
+   "why": "The metal work-hardened and wasn't annealed between courses.",
+   "fix": "Anneal after each course and push the form gradually.",
+   "ids": [
+    "raising",
+    "repousse",
+    "hydraulic-press"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Plating is patchy or peeling",
+   "why": "The piece wasn't fully clean before plating.",
+   "fix": "Polish, steam-clean, electroclean and rinse, then plate at the right current.",
+   "ids": [
+    "electroplating",
+    "rhodium-plating"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Tumbled pieces came out dull",
+   "why": "The shot was dry or dirty, or there was no burnishing compound.",
+   "fix": "Clean the shot, add compound and enough water to cover.",
+   "ids": [
+    "tumble-finishing"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Rough, lumpy cast surface",
+   "why": "Investment was mixed wrong, or the sand or mould was loose.",
+   "fix": "Mix investment to the right ratio and pack moulds firmly.",
+   "ids": [
+    "investing-burnout",
+    "sand-casting"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Enamel bubbled or pitted",
+   "why": "Grease, unwashed grains or gas from foil under the enamel.",
+   "fix": "Degrease the metal, wash grains and prick foil before firing.",
+   "ids": [
+    "enamel-basics",
+    "paillons",
+    "wet-packing"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "Clasp keeps opening",
+   "why": "The tongue or spring has lost its tension.",
+   "fix": "Re-spring the box clasp tongue, or replace a worn spring ring.",
+   "ids": [
+    "box-clasp",
+    "clasps-findings"
+   ]
   }
  ]
 }
