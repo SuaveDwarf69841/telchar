@@ -44,6 +44,6 @@ Phase 1 built the learning tools. Phase 2 widens what they cover and joins them 
 | # | Cycle | What ships |
 | --- | --- | --- |
 | 9 | **Recall for words and problems** ✓ | Glossary words ("Which bench word means…?") and troubleshooter causes ("What most often causes…?") join Recall, drawn from the guides you study. |
-| 10 | **Troubleshooter, second bench** | About 25 more problems: chains and findings, wax and moulds, plating, mokume and fold-forming, engraving, stone damage from heat, tarnish and wear on finished work. |
+| 10 | **Troubleshooter, second bench** ✓ | 24 more problems (54 in all): chains and findings, wax and moulds, plating, mokume and fold-forming, engraving, stone damage from heat, tarnish and wear on finished work. |
 | 11 | **Styles atlas, second shelf** | About 15 more styles: Egyptian, Hellenistic, Roman, Gothic, Berlin iron, Scottish pebble, Taxco silver, Navajo and Zuni, Meiji, Scandinavian modern, Bauhaus, 1970s, Korean, Mexican filigree, Georgian paste. |
 | 12 | **Web preview parity** | Recall, troubleshooter, styles atlas, glossary and design sheet in the browser preview, so the app can be tried on any computer. |
