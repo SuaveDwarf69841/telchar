@@ -3253,7 +3253,7 @@
    "title": "Working on chaser's pitch",
    "level": 2,
    "time": "Ongoing",
-   "summary": "Preparing a pitch bowl, setting metal into the pitch, and removing it cleanly, which is the base of all chasing and repoussé. The pitch supports the metal while letting it move under the punches.",
+   "summary": "Preparing a pitch bowl, choosing and adjusting pitch, setting metal into it and removing it cleanly. This is the base of all chasing and repoussé. Pitch holds the metal firmly while giving way under the punches, and getting its hardness, temperature and grip right decides how well the metal moves.",
    "tools": [
     "Pitch bowl and ring stand",
     "Heat gun or soft torch",
@@ -3271,12 +3271,20 @@
      "f": 0
     },
     {
+     "t": "Fill a new bowl",
+     "d": "To save pitch, fill the bottom third of the bowl with concrete and press finger holes into it so the pitch grips. Break the pitch into golf-ball pieces inside a cloth, then melt it in a little at a time with a heat gun, filling the holes first and keeping air out. Slightly overfill, tape a collar round the rim, and leave it to cool overnight. An 8-inch (20 cm) bowl takes about 2.3 kg of pitch."
+    },
+    {
      "t": "Choose the hardness",
      "d": "Harder pitch suits fine detail and thin metal; softer pitch suits deep repoussé. Warm rooms soften pitch; add filler for harder, oil for softer."
     },
     {
      "t": "Warm the pitch",
      "d": "Warm the pitch surface with a soft torch flame until it's soft and sticky, without boiling or burning it. Burnt pitch smokes and goes brittle."
+    },
+    {
+     "t": "Know when it's too hot",
+     "d": "A glossy surface means the pitch is too hot to touch; whitening or bubbling means it is starting to burn, and burnt pitch leaves hard ash. Move the heat gun away whenever you see either."
     },
     {
      "t": "Prepare the metal",
@@ -3312,21 +3320,42 @@
     [
      "Working temperature",
      "Warm enough to take a thumbprint, about 50 to 60 °C"
+    ],
+    [
+     "Bowl fill",
+     "Bottom third concrete; about 2.3 kg pitch for a 20 cm bowl, 1.4 kg for 13 cm"
+    ],
+    [
+     "Ingredients",
+     "Resin or pitch base, filler (plaster or pumice) for firmness, softener (oil, tallow or Venice turpentine)"
+    ],
+    [
+     "Pitch frame",
+     "At least 75 mm of pitch"
+    ],
+    [
+     "Heat source",
+     "Heat gun preferred; a torch can ignite the pitch"
     ]
    ],
    "pitfalls": [
     "Overheating the pitch so it burns and goes brittle.",
     "Annealing with pitch still on the metal.",
-    "Air pockets under the metal."
+    "Air pockets under the metal.",
+    "Quenching a freshly filled bowl before the surface has set, which traps bubbles.",
+    "Using roofing tar or black tar pitch, which is too hard and brittle for chasing."
    ],
    "tips": [
     "Fill deep repoussé forms with pitch before turning them over.",
     "Keep the bowl covered when not in use.",
-    "Warm the pitch surface gently before setting the metal, so it grips without bubbles underneath."
+    "Warm the pitch surface gently before setting the metal, so it grips without bubbles underneath.",
+    "German red pitch is a good, medium all-rounder for small work in copper, silver and gold, and it cleans off easily.",
+    "On sterling, dissolve the pitch with solvent and flux before annealing to limit firescale."
    ],
    "safety": [
     "Heat pitch gently and ventilate; burnt pitch fumes are harmful.",
-    "Hot pitch sticks to skin and burns; keep water nearby."
+    "Hot pitch sticks to skin and burns; keep water nearby.",
+    "Molten pitch burns badly and sticks: wear long natural-fibre sleeves and safety glasses when melting or chopping it."
    ],
    "eras": [
     "ancient-egypt",
@@ -3522,7 +3551,14 @@
      ]
     }
    ],
-   "vq": "chasers pitch bowl"
+   "vq": "chasers pitch bowl",
+   "why": "Pitch is a very stiff liquid. Under a sudden blow it acts like a solid and supports the metal; under slow pressure it flows, so the metal can sink and stretch into it. The filler makes it stiffer and the softener makes it more fluid, which is why warmth and recipe change how it behaves.",
+   "variations": [
+    "A pitch frame or tray for large flat panels.",
+    "A pitch stick: a small form filled with pitch and held in a vice, for rings and hollow forms.",
+    "Filling a hollow vessel with pitch to chase its outside.",
+    "Pitch substitutes such as lead blocks, plasticine or synthetic chasing compounds for quick work."
+   ]
   },
   {
    "id": "hammer-textures",

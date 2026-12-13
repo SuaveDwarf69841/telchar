@@ -1,0 +1,2319 @@
+{
+ "techniques": [
+  {
+   "id": "precision-tube",
+   "discipline": "silver",
+   "title": "Precision tube and knuckles",
+   "level": 3,
+   "time": "2–4 hours",
+   "summary": "Hinges, catches and brooch joints are only as good as the tube they are made from. This guide goes past basic tube-making to tube that is round, true and the right bore for its pin, and to knuckles that are cut square, seated tight and laid out so the hinge is strong.",
+   "tools": [
+    "Drawplate (round) and draw tongs",
+    "Steel mandrels: drill shanks or piano wire",
+    "Tube-cutting jig (joint tool) or jointing gauge",
+    "Jeweller's saw with 6/0 or 8/0 blades",
+    "Cylinder and ball burs matching the tube size",
+    "Round and chenier (barrette) needle files",
+    "Calipers and a five-sided broach"
+   ],
+   "materials": [
+    "Sheet of 0.4–0.6 mm for seamed tube",
+    "Bought seamless tube for critical hinges",
+    "Hard solder",
+    "Hard-drawn wire for pins, to fit the bore"
+   ],
+   "steps": [
+    {
+     "t": "Choose seamed or seamless",
+     "d": "Seamless tube has an even wall and no seam to split, so it is the safest choice for hinges that work hard. Seamed tube you make yourself is fine for catches, bails and decorative knuckles, as long as the seam is soldered solid.",
+     "f": 0
+    },
+    {
+     "t": "Work out the strip",
+     "d": "Cut the strip width as π × (outside diameter − wall). For a 3.0 mm tube from 0.5 mm sheet that is π × 2.5 = about 7.85 mm. Cut it long and taper one end to a point so it can be gripped through the drawplate."
+    },
+    {
+     "t": "Draw over a mandrel",
+     "d": "After forming the tube and soldering the seam with hard solder, draw it down with a polished steel mandrel inside. The mandrel sets the bore exactly, so the hinge pin will be a snug push fit, and drawing over it also makes the wall even and the tube round.",
+     "f": 0
+    },
+    {
+     "t": "Match wall to metal",
+     "d": "Sterling needs a thicker wall than gold for the same strength. As a guide, use about 0.3–0.5 mm wall in silver and 0.2–0.4 mm in gold for catches, and the thicker end for hinges that will open many times."
+    },
+    {
+     "t": "Cut knuckles square",
+     "d": "Hold the tube in a joint tool or cutting jig and cut with a fine blade, rolling the tube toward the blade so the cut goes round it evenly. File each end square in the jig, and clean the bore with a broach so no burr catches the pin."
+    },
+    {
+     "t": "Lay out the knuckles",
+     "d": "Use an odd number. For three knuckles, the classic layout is a centre knuckle of about half the length and two outer ones of about a quarter each. Avoid a small centre between large outer knuckles: it tends to tear away from its part.",
+     "f": 1
+    },
+    {
+     "t": "Cut the seat",
+     "d": "The tube must sit in a groove, not on a flat edge. Drill along the join line, saw to the drill, then open the groove with a cylinder bur or round file the same diameter as the tube until the tube lies along it with no gap."
+    },
+    {
+     "t": "Keep knuckles in line",
+     "d": "Lay all the knuckles on one length of wire or a mandrel before soldering, so their bores line up. Mark which knuckles belong to which part, and paint stop-off on the ones that must not solder to that side."
+    },
+    {
+     "t": "Check the bore before you pin",
+     "d": "Push the pin wire through all the knuckles. It should go in with firm hand pressure and turn smoothly, with no point where it binds."
+    }
+   ],
+   "specs": [
+    [
+     "Strip width",
+     "π × (OD − wall)"
+    ],
+    [
+     "Wall",
+     "Silver ~0.3–0.5 mm; gold ~0.2–0.4 mm"
+    ],
+    [
+     "Knuckles",
+     "Odd; 3-knuckle = ¼ + ½ + ¼"
+    ],
+    [
+     "Knuckle length",
+     "≥ ~1.5 × tube Ø"
+    ],
+    [
+     "Blade",
+     "6/0–8/0"
+    ],
+    [
+     "Pin",
+     "Hard-drawn, snug push fit"
+    ]
+   ],
+   "pitfalls": [
+    "Tube drawn without a mandrel, whose bore is oval or varies, so the pin binds or rattles.",
+    "Knuckles cut at a slant, which leave visible gaps and make the hinge twist.",
+    "Seating tube on a flat edge, which gives a weak line joint that snaps off.",
+    "A small centre knuckle between large outer ones, which tears off its part."
+   ],
+   "tips": [
+    "Keep a set of polished mandrels marked with their diameters next to your drawplate.",
+    "Draw a little more tube than you need; spare lengths save remaking it for the next hinge.",
+    "Pre-cut knuckles in the jig all at once so they are the same length.",
+    "When the seam opens on drawing, re-solder it before you go further, not after."
+   ],
+   "safety": [
+    "Draw tongs pull hard: keep fingers clear of the drawplate and wear eye protection in case the point snaps.",
+    "Use extraction when soldering and pickle in a lidded pot."
+   ],
+   "eras": [
+    "roman",
+    "georgian",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "tube-making",
+    "hinge-making",
+    "wire-drawing",
+    "hinge-design",
+    "brooch-mechanisms"
+   ],
+   "prereqs": [
+    "tube-making",
+    "wire-drawing"
+   ],
+   "practice": [
+    "Make 60 mm of 3 mm tube drawn over a mandrel, and check the bore with the pin at both ends.",
+    "Cut ten knuckles 4 mm long in a jig and check them with calipers.",
+    "Seat a three-knuckle tube on a 30 mm sheet edge with no visible gap."
+   ],
+   "checks": [
+    "Your tube is round and the pin slides through its whole length.",
+    "All knuckles are the same length within about 0.05 mm.",
+    "The seat holds the tube with no light showing underneath."
+   ],
+   "figs": [
+    {
+     "cap": "Seamed tube drawn over a steel mandrel: the mandrel sets the bore so the hinge pin fits exactly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        60,
+        60,
+        60
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "drawplate",
+       "x": 60,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        90,
+        80,
+        150,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        90,
+        87,
+        200,
+        6
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "l": [
+        90,
+        76,
+        240,
+        76
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "seam",
+       "x": 200,
+       "y": 70,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "mandrel sets the bore",
+       "x": 230,
+       "y": 120,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "← pull",
+       "x": 270,
+       "y": 60,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong knuckles. Square, even knuckles in a filed seat make a firm hinge; slanted cuts and a tiny centre knuckle make a weak one.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ ¼ ½ ¼",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ small centre",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        80,
+        30,
+        16
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        52,
+        80,
+        58,
+        16
+       ],
+       "f": "mith"
+      },
+      {
+       "r": [
+        112,
+        80,
+        30,
+        16
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        20,
+        98,
+        142,
+        98
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "square, in a seat",
+       "x": 82,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M176,80 L226,80 L222,96 L176,96 Z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        226,
+        80,
+        20,
+        16
+       ],
+       "f": "mith"
+      },
+      {
+       "p": "M250,80 L300,80 L300,96 L246,96 Z",
+       "f": "silver"
+      },
+      {
+       "t": "slanted, small centre",
+       "x": 238,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "making hinge tubing knuckles jewelry joint tool",
+   "why": "A pin can only turn smoothly in a bore that is round and straight all the way through. Drawing over a mandrel forces the inside of the tube to the mandrel's size, and cutting knuckles square in a jig keeps every face at right angles to that bore. When the bores line up, the pin carries the load evenly instead of bending at one tight spot.",
+   "variations": [
+    "Buy seamless tube and only cut and seat it, which is how most production hinges are made.",
+    "Use thick-walled tube or sheet with a rivet for a strong two-knuckle joint.",
+    "Saw thin false grooves into a three-knuckle hinge so it looks like a many-knuckle one."
+   ]
+  },
+  {
+   "id": "hinge-design",
+   "discipline": "silver",
+   "title": "Hinge design: stops, hidden and friction hinges",
+   "level": 5,
+   "time": "1–2 days",
+   "summary": "A basic knuckle hinge lets two parts swing. A master's hinge also stops at the right angle, holds its position or stays almost invisible. This guide covers planning a hinge for its job, building opening stops into the parts, sinking a hinge flush, friction and spring hinges, and the solder order and pinning that keep it all straight.",
+   "tools": [
+    "Joint tool and calipers",
+    "Cylinder burs and chenier files",
+    "Dividers",
+    "Stop-off (yellow ochre, correction fluid or a stop-off pen)",
+    "Riveting hammer and steel block",
+    "Small drill and broach"
+   ],
+   "materials": [
+    "Seamless or mandrel-drawn tube",
+    "Hard and medium solder",
+    "Hard-drawn wire for the pin, a whisker over the bore",
+    "Hardened sheet for spring hinges"
+   ],
+   "steps": [
+    {
+     "t": "Start from the job",
+     "d": "Decide what the hinge must do: how far it opens, whether it must stay open, whether it may show, and how often it will be used. A locket lid, a bangle and a box lid each need a different hinge.",
+     "f": 0
+    },
+    {
+     "t": "Size the tube to the load",
+     "d": "Larger, thicker tube is stronger and wears longer. Bangle and box hinges need heavier tube than lockets. Keep the tube diameter no bigger than the thickness of the parts if the hinge should look neat."
+    },
+    {
+     "t": "Build in a stop",
+     "d": "Behind the hinge, the two parts' edges meet as it opens. Bevel those edges: the steeper the bevel, the further it opens before they touch and stop. Try the angle on scrap first, then file the real parts a little at a time until the lid stops where you want, often around 100–110 degrees.",
+     "f": 0
+    },
+    {
+     "t": "Sink a hidden hinge",
+     "d": "To hide a hinge, cut the seat deep enough that the tube sits partly inside the wall, so only a thin line of knuckle shows. The deeper the seat, the less metal is left behind it, so use a thicker wall at the hinge."
+    },
+    {
+     "t": "Make it hold: friction",
+     "d": "For a lid that stays where you leave it, use a pin slightly oversize and force it through, as many makers do for every hinge. It will ease a little with use, so start tight."
+    },
+    {
+     "t": "Make it spring: a spring hinge",
+     "d": "For a bangle that opens itself, fit a strip of hardened sheet inside the hinge end so it presses the two halves apart, and a catch to hold them closed. Solder it away from the spring, or rivet it, so it keeps its hardness."
+    },
+    {
+     "t": "Solder in the right order",
+     "d": "Stop-off every knuckle that must not join a part. Solder the outer knuckles to one part with hard solder, clean up, then the centre knuckle to the other part with hard or medium solder, checking alignment between each heat."
+    },
+    {
+     "t": "Check before pinning",
+     "d": "Close the hinge on a loose wire and look along it: the parts must meet evenly, the gaps between knuckles should be tiny and the pin must slide all the way through."
+    },
+    {
+     "t": "Pin it",
+     "d": "Point the hard pin, push it through, trim it slightly proud and spread each end with light hammer taps on a steel block, or fit it flush if the hinge may need taking apart.",
+     "f": 1
+    },
+    {
+     "t": "Test it",
+     "d": "Open and close it fifty times. It should move smoothly, stop at the same angle every time and not loosen."
+    }
+   ],
+   "specs": [
+    [
+     "Stop",
+     "Bevelled meeting edges; often 100–110° opening"
+    ],
+    [
+     "Hidden hinge",
+     "Tube sunk into a deep seat"
+    ],
+    [
+     "Friction",
+     "Pin a whisker over the bore"
+    ],
+    [
+     "Solder order",
+     "Outer knuckles (hard), then centre"
+    ],
+    [
+     "Test",
+     "50 open-close cycles"
+    ]
+   ],
+   "pitfalls": [
+    "No stop, so the lid swings back and levers the knuckles off.",
+    "A hidden hinge cut so deep the wall behind it tears.",
+    "Soldering a spring hinge's spring, which anneals it so it no longer springs.",
+    "Riveting the pin hard on a hinge that will one day need repair."
+   ],
+   "tips": [
+    "Make a cardboard model of the parts to try the opening angle before cutting metal.",
+    "Draw the hinge in cross-section at five times size; the stop bevels become obvious.",
+    "A drop of light oil on the pin before the first test makes the break-in smoother.",
+    "On lockets and boxes, keep the catch on the side opposite the hinge so it closes square."
+   ],
+   "safety": [
+    "Hardened pin wire can snap and fly when cut; hold both ends and wear eye protection.",
+    "Stop-off and flux fumes need extraction.",
+    "Hold small parts in a vice or pin vice when riveting, not in your fingers."
+   ],
+   "eras": [
+    "georgian",
+    "victorian",
+    "art-deco",
+    "modern"
+   ],
+   "related": [
+    "hinge-making",
+    "precision-tube",
+    "locket-making",
+    "hinged-bangle",
+    "box-construction"
+   ],
+   "prereqs": [
+    "hinge-making",
+    "precision-tube"
+   ],
+   "practice": [
+    "Make two hinged plates with a stop at about 100 degrees.",
+    "Make a small box lid with a hinge sunk so only a hairline shows.",
+    "Make a friction hinge that holds a lid at any angle."
+   ],
+   "checks": [
+    "Your stop hinge stops at the planned angle every time.",
+    "The hidden hinge shows only a fine line when closed.",
+    "No hinge loosens after fifty cycles."
+   ],
+   "figs": [
+    {
+     "cap": "A stop hinge seen end-on. Bevelled edges behind the knuckle meet as it opens and stop the lid at the planned angle.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        110,
+        120,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        160,
+        110,
+        10
+       ],
+       "f": "mith"
+      },
+      {
+       "c": [
+        160,
+        110,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "p": "M168,104 L250,40 L258,50 L174,118 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M150,110 L150,124 L156,118 Z",
+       "f": "ember"
+      },
+      {
+       "t": "bevels meet = stop",
+       "x": 80,
+       "y": 90,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "lid",
+       "x": 250,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "base",
+       "x": 90,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong pin. A hard pin, lightly spread at each end, holds the hinge true; a soft pin hammered hard bends and splits the end knuckles.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ light spread",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ over-hammered",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        85,
+        104,
+        18
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        26,
+        94,
+        138,
+        94
+       ],
+       "s": "metal",
+       "w": 3
+      },
+      {
+       "c": [
+        26,
+        94,
+        3
+       ],
+       "f": "metal"
+      },
+      {
+       "c": [
+        138,
+        94,
+        3
+       ],
+       "f": "metal"
+      },
+      {
+       "t": "hard pin",
+       "x": 82,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        85,
+        104,
+        18
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M180,88 L190,94 L180,100",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M296,88 L286,94 L296,100",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "split knuckles",
+       "x": 238,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "jewelry hinge stop hidden hinge box lid",
+   "why": "A hinge turns about its pin, so anything behind the pin moves in the opposite direction to the lid. Bevelling the edges behind the pin sets exactly where they collide, which turns the parts themselves into a stop. Friction comes from a slightly oversized pin, and a spring hinge stores energy in hardened metal, which is why heat must stay away from it.",
+   "variations": [
+    "Hinges with an inner tube bearing, which spreads the wear and can be replaced.",
+    "Hinges on Georgian and Victorian lockets, made with many fine knuckles in gold.",
+    "Piano-hinge tube cut to length for long boxes and cases."
+   ]
+  },
+  {
+   "id": "tongue-box-clasp",
+   "discipline": "silver",
+   "title": "Box clasps and tongue catches from scratch",
+   "level": 4,
+   "time": "4–6 hours",
+   "summary": "Building a complete box clasp to measured dimensions: a housing folded and soldered from one strip, a sprung folded tongue, a trigger that rises through the slot, and the end plate that carries the tongue. The tongue's spring is what makes the click, so the guide shows how to keep it hard.",
+   "tools": [
+    "Square file and triangular file for scoring",
+    "Dividers and calipers",
+    "Flat pliers and a rawhide mallet",
+    "Jeweller's saw and needle files",
+    "Steel block"
+   ],
+   "materials": [
+    "0.7 mm sheet for the housing, roof, floor and end plate",
+    "0.7 mm sheet for the tongue (or 0.4–0.5 mm for a small clasp)",
+    "2 × 3 mm rectangular stock or 2 mm sheet for the trigger",
+    "Hard and medium solder"
+   ],
+   "steps": [
+    {
+     "t": "Plan the size",
+     "d": "A good everyday clasp has a housing about 10 × 15 mm outside, made from 0.7 mm sheet. Scale every part with it, and draw the clasp full-size before you cut anything.",
+     "f": 0
+    },
+    {
+     "t": "Fold the housing from one strip",
+     "d": "Cut a strip about 2 mm wide and 55 mm long. Mark the four sides, score each fold square to the strip with a square file to about three-quarters, then almost through the thickness, and bend each corner to 90 degrees."
+    },
+    {
+     "t": "Solder the frame",
+     "d": "Solder the three scored corners with hard solder, then close and solder the fourth. Solder the floor on, then the roof, leaving them slightly oversize to file back later."
+    },
+    {
+     "t": "Cut the tongue opening",
+     "d": "Mark the opening on one short wall, leaving about 0.6 mm of metal behind it, and saw and file it out to the folded tongue's thickness. Then cut the trigger slot in the roof, square and the width of the trigger."
+    },
+    {
+     "t": "Fold the tongue",
+     "d": "Cut a strip about 9 mm wide and 40 mm long from 0.7 mm sheet and fold it double, so the two layers spring apart. File the sides until it slides into the housing with no side play.",
+     "f": 1
+    },
+    {
+     "t": "Harden the spring",
+     "d": "The tongue must not be soldered near its fold. Strike the folded end with a mallet on a steel block to work-harden it, and open it slightly so the top leaf springs up."
+    },
+    {
+     "t": "Fit the trigger",
+     "d": "Solder a trigger of 2 × 3 mm stock to the top leaf of the tongue, cut with a 0.7 mm notch so it catches behind the roof slot and overhangs the tongue end by about 0.7 mm. Trim it to about 3 mm high."
+    },
+    {
+     "t": "Fit the end plate",
+     "d": "Solder the tongue's tail into a slot cut in an end plate of 0.7 mm sheet, and trim the tab flush. The end plate carries the jump ring or chain on that side."
+    },
+    {
+     "t": "Adjust the click",
+     "d": "Push the tongue home. The trigger should rise into the slot with a crisp click and the clasp should not pull apart. If it is weak, open the leaves a little; if it is stiff, close them slightly."
+    },
+    {
+     "t": "Finish",
+     "d": "File the housing flush, sand through 240 and 400 grit and polish. Keep polishing compound out of the box and clean it in an ultrasonic."
+    }
+   ],
+   "specs": [
+    [
+     "Housing",
+     "~10 × 15 mm from 0.7 mm sheet"
+    ],
+    [
+     "Housing strip",
+     "~2 × 55 mm"
+    ],
+    [
+     "Tongue blank",
+     "~9 × 40 mm, folded to ~1.4 mm"
+    ],
+    [
+     "Behind the opening",
+     "~0.6 mm metal"
+    ],
+    [
+     "Trigger",
+     "2 × 3 mm; notch 0.7 mm; overhang 0.7 mm"
+    ],
+    [
+     "Scored folds",
+     "~75% then ~95% deep"
+    ]
+   ],
+   "pitfalls": [
+    "Soldering near the tongue's fold, which anneals the spring so the clasp never clicks.",
+    "Scoring folds too deep, which crack when bent.",
+    "A tongue with side play, which lets the trigger miss the slot.",
+    "Too little metal behind the opening, which tears when the clasp is pulled."
+   ],
+   "tips": [
+    "Make two tongues; one can be bent to test while the other is kept for final fitting.",
+    "Fill each scored fold with a little hard solder as you bend it, so the corner is strong.",
+    "Put the trigger slightly proud of the roof so it can be pressed with a fingernail.",
+    "Re-harden a soft tongue on a repair by hammering, not by bending it back and forth."
+   ],
+   "safety": [
+    "Keep scored strips away from your fingers when bending; sharp edges cut.",
+    "Use extraction when soldering and pickle in a lidded pot."
+   ],
+   "eras": [
+    "victorian",
+    "art-deco",
+    "modern"
+   ],
+   "related": [
+    "box-clasp",
+    "box-construction",
+    "safety-catches",
+    "hinged-bangle",
+    "work-hardening"
+   ],
+   "prereqs": [
+    "box-clasp",
+    "box-construction",
+    "work-hardening"
+   ],
+   "practice": [
+    "Make a 10 × 15 mm box clasp from a drawing and test it 50 times.",
+    "Make a narrow 6 mm clasp with a 0.4 mm tongue for a fine bracelet.",
+    "Repair a soft tongue on an old clasp by hardening and resetting it."
+   ],
+   "checks": [
+    "The clasp clicks clearly and does not pull apart.",
+    "The trigger presses easily with a fingernail.",
+    "All corners are solid and square."
+   ],
+   "figs": [
+    {
+     "cap": "Parts of a box clasp: a housing folded from one strip, a folded tongue whose top leaf springs up, and a trigger that rises through the slot.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        160,
+        60,
+        140,
+        60
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        240,
+        56,
+        24,
+        6
+       ],
+       "f": "void"
+      },
+      {
+       "t": "slot",
+       "x": 252,
+       "y": 48,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        20,
+        70,
+        14,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M34,90 L230,90 L230,96 L34,96 Z",
+       "f": "mith"
+      },
+      {
+       "p": "M34,90 L200,74 L230,72 L230,78 L200,80 L34,96 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "r": [
+        232,
+        58,
+        10,
+        16
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "trigger",
+       "x": 272,
+       "y": 140,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "folded tongue",
+       "x": 110,
+       "y": 120,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "housing",
+       "x": 185,
+       "y": 140,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "end plate",
+       "x": 27,
+       "y": 135,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong tongue. A hammered, unsoldered fold springs open; a fold heated by solder goes soft and lies flat.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ sprung",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ annealed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,110 L130,110 L130,116 L30,116 Z",
+       "f": "mith"
+      },
+      {
+       "p": "M30,110 L110,88 L130,86 L130,92 L110,94 L30,116 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "leaves open",
+       "x": 82,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,110 L286,110 L286,116 L186,116 Z",
+       "f": "steel"
+      },
+      {
+       "p": "M186,108 L286,106 L286,110 L186,112 Z",
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "t": "flat, no click",
+       "x": 238,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "box clasp fabrication tongue jewelry",
+   "why": "The tongue is a leaf spring. Folding it and hammering it work-hardens the metal, so the top leaf pushes back when squeezed. Pressed into the housing it bends, and once the trigger reaches the slot it springs up and locks against the slot's edge. Heat from soldering would let the metal recrystallise and go soft, which is why the fold is never soldered.",
+   "variations": [
+    "Double-tongue tube clasps, where two tongues spring into a round tube.",
+    "Hidden box clasps built into the last link of a bracelet.",
+    "Ready-made tongues fitted to your own housings in production work."
+   ]
+  },
+  {
+   "id": "safety-catches",
+   "discipline": "silver",
+   "title": "Safety catches: figure-8, lever and guards",
+   "level": 4,
+   "time": "2–3 hours per catch",
+   "summary": "A box clasp can open if its trigger is knocked. A safety catch is a second lock that holds the piece closed anyway. This guide covers the main types, the figure-8, the strip lever, the rotating riveted safety, hidden safeties and trigger guards, and how to build and fit each one.",
+   "tools": [
+    "Jeweller's saw and needle files",
+    "Round-nose and flat pliers",
+    "Drill and broach",
+    "Riveting hammer and steel block",
+    "Tube-cutting jig"
+   ],
+   "materials": [
+    "Hard-drawn wire about 0.8–1.0 mm for figure-8 loops",
+    "Short lengths of tube for pivots",
+    "Wire or granules for the catch balls",
+    "0.5–0.7 mm sheet for levers and guards",
+    "Hard and medium solder"
+   ],
+   "steps": [
+    {
+     "t": "Know the types",
+     "d": "A figure-8 is a wire loop that pivots in a short tube on one half and snaps over a ball on the other. A strip lever works the same way with a strip of sheet. A rotating safety is a loosely riveted bar that turns to catch a pin. Guards are raised blocks either side of the trigger so it cannot be pressed by accident.",
+     "f": 0
+    },
+    {
+     "t": "Place it where it works",
+     "d": "Fit the safety on the side or top of the clasp, across the join, so it only engages when the clasp is fully closed. If it can close while the tongue is not locked, it gives false security."
+    },
+    {
+     "t": "Figure-8: the pivot",
+     "d": "Solder a short piece of tube across one half, near the join, with hard solder. Its bore should fit the loop wire snugly."
+    },
+    {
+     "t": "Figure-8: the ball",
+     "d": "Solder a small ball, about 1.5–2 mm, or a short post to the other half, positioned so the far loop of the figure-8 just stretches over it."
+    },
+    {
+     "t": "Figure-8: the loop",
+     "d": "Bend hard-drawn wire into a figure-8, threading one loop through the pivot tube before closing it. Size the second loop so it must stretch slightly to pass over the ball, which gives the snap.",
+     "f": 1
+    },
+    {
+     "t": "Harden and adjust",
+     "d": "Do not solder the loop closed if you can avoid it; if you must, re-harden it by hammering lightly on a block. Adjust until it snaps over firmly but opens with a fingernail."
+    },
+    {
+     "t": "Rotating safety",
+     "d": "Rivet a small bar loosely to one half, with a hook or notch at its end. Solder a small loop or tube to the other half. The bar turns to drop over the loop and lock."
+    },
+    {
+     "t": "Trigger guards",
+     "d": "Solder two small blocks or decorative motifs either side of the trigger, a little higher than it. The trigger can still be pressed with a fingernail but not by brushing against clothing."
+    },
+    {
+     "t": "Test it",
+     "d": "Close the clasp, engage the safety, then press the trigger and pull: the piece must stay closed. Open and close the safety 30 times and check it is still firm."
+    }
+   ],
+   "specs": [
+    [
+     "Figure-8 wire",
+     "Hard-drawn ~0.8–1.0 mm"
+    ],
+    [
+     "Catch ball",
+     "~1.5–2 mm"
+    ],
+    [
+     "Pivot",
+     "Short tube, hard soldered"
+    ],
+    [
+     "Engages",
+     "Only when fully closed"
+    ],
+    [
+     "Test",
+     "Trigger pressed, clasp still holds"
+    ]
+   ],
+   "pitfalls": [
+    "A safety that closes even when the tongue is not locked.",
+    "A soft, annealed figure-8 that bends open and stays open.",
+    "A ball too large, so the loop is stretched and loses its spring.",
+    "Guards so tall that the trigger cannot be reached at all."
+   ],
+   "tips": [
+    "Make two figure-8s at once and fit the one with the better snap.",
+    "Put the safety on the side away from the wearer's skin so it is easy to reach.",
+    "On bracelets, two figure-8s, one each side, add security for heavy pieces.",
+    "A small ball soldered to the end of a lever gives the fingernail something to push."
+   ],
+   "safety": [
+    "Hard wire springs when bent; hold it firmly and wear eye protection.",
+    "Use extraction for soldering, and never solder near the clasp's tongue fold."
+   ],
+   "eras": [
+    "victorian",
+    "art-deco",
+    "modern"
+   ],
+   "related": [
+    "tongue-box-clasp",
+    "box-clasp",
+    "hinged-bangle",
+    "rivets-in-depth"
+   ],
+   "prereqs": [
+    "tongue-box-clasp",
+    "precision-tube",
+    "rivets-in-depth"
+   ],
+   "practice": [
+    "Fit a figure-8 safety to a box clasp you made.",
+    "Fit a rotating riveted safety to a second clasp.",
+    "Add trigger guards to a clasp and test that clothing cannot open it."
+   ],
+   "checks": [
+    "With the safety on, the piece stays closed when the trigger is pressed.",
+    "The safety only engages when the clasp is fully closed.",
+    "It still snaps firmly after 30 cycles."
+   ],
+   "figs": [
+    {
+     "cap": "A figure-8 safety: one loop pivots in a tube on one half, the other snaps over a ball on the other half.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        70,
+        130,
+        60
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        152,
+        70,
+        140,
+        60
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "l": [
+        151,
+        66,
+        151,
+        134
+       ],
+       "s": "muted",
+       "w": 1,
+       "d": true
+      },
+      {
+       "r": [
+        118,
+        60,
+        16,
+        8
+       ],
+       "f": "metal"
+      },
+      {
+       "c": [
+        192,
+        64,
+        4
+       ],
+       "f": "metal"
+      },
+      {
+       "p": "M126,64 C126,40 160,40 160,52 C160,64 200,40 200,64 C200,84 160,80 160,64",
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "pivot tube",
+       "x": 110,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "ball",
+       "x": 200,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong figure-8. A hard loop that must stretch slightly over the ball snaps firmly; a soft loop or a loop too large hangs loose.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ snaps",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ loose",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        5
+       ],
+       "f": "metal"
+      },
+      {
+       "p": "M60,100 C60,80 104,80 104,100 C104,120 60,120 60,100",
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "snug",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        5
+       ],
+       "f": "metal"
+      },
+      {
+       "p": "M206,100 C206,66 270,66 270,100 C270,134 206,134 206,100",
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "hangs off",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "figure 8 safety catch box clasp making",
+   "why": "A safety catch works independently of the main clasp, so a single accident cannot undo both. The figure-8 relies on a hardened wire loop that must stretch elastically over a ball; as long as the wire stays hard, it springs back and holds.",
+   "variations": [
+    "Hinged pin flaps that press a pin into a hole to block the tongue.",
+    "Hidden horizontal safeties sawn from sheet for a clean outside.",
+    "Double safeties, one on each side of wide bracelets."
+   ]
+  },
+  {
+   "id": "rivets-in-depth",
+   "discipline": "silver",
+   "title": "Rivets in depth: tube, flush and moving rivets",
+   "level": 3,
+   "time": "1–3 hours",
+   "summary": "Beyond the basic wire rivet: tube rivets that flare without splitting, flush rivets that disappear into the surface, nail-head and decorative rivets, and rivets that leave a joint free to move. These are the cold connections used for hinges, pivots, mixed materials and repairs where heat cannot be used.",
+   "tools": [
+    "Drill and drill bits matching your wire and tube",
+    "Centre punch and a larger drill or countersink bur",
+    "Riveting hammer and a steel block",
+    "Scribe or centre punch for flaring, and small dapping punches",
+    "Flat file and flush cutters"
+   ],
+   "materials": [
+    "Wire for rivets, 1.0–1.6 mm",
+    "Tube with a wall of about 0.3–0.5 mm",
+    "Card or paper for spacers",
+    "The parts to join"
+   ],
+   "steps": [
+    {
+     "t": "Fit every hole",
+     "d": "Drill the hole the same size as the rivet wire or tube, so it goes in with a push. A loose rivet bends instead of spreading and never tightens.",
+     "f": 0
+    },
+    {
+     "t": "Leave the right amount proud",
+     "d": "For wire rivets, leave about 1 mm, or roughly half the wire diameter, standing proud on each side. Too much bends over; too little will not make a head."
+    },
+    {
+     "t": "Spread it evenly",
+     "d": "Rest the work on a steel block and tap the rivet with light blows, turning the work and alternating sides, so the head spreads evenly and the parts are pulled together."
+    },
+    {
+     "t": "Tube rivets: flare first",
+     "d": "Leave about 0.5 mm of tube proud on each side. Open each end with a scribe or centre punch turned in the bore, alternating sides, then a small dapping punch, and finally tap the flare flat or dome it.",
+     "f": 1
+    },
+    {
+     "t": "Flush rivets",
+     "d": "Countersink each hole slightly with a larger drill or a cone bur. Rivet as usual so the head fills the countersink, then file flush. With matching metal, the rivet almost disappears."
+    },
+    {
+     "t": "Nail-head and decorative rivets",
+     "d": "Ball one end of the wire in the flame or solder a small disc, dome or stone setting to it before fitting. Only the other end then needs spreading, which is useful when one side cannot be hammered."
+    },
+    {
+     "t": "Moving rivets",
+     "d": "For a joint that must turn, put a piece of card or paper between the parts before riveting. Remove it afterwards by soaking or burning it out, and the gap lets the parts move freely on the rivet.",
+     "f": 1
+    },
+    {
+     "t": "Protect fragile layers",
+     "d": "When riveting stone, shell, enamel or wood, use tube rivets or light taps, and put a leather or plastic sheet under the work so the blows do not crack it."
+    },
+    {
+     "t": "Finish the heads",
+     "d": "Shape the heads with a file or a cup bur and remove hammer marks. Check the joint is tight or moves freely, as you planned."
+    }
+   ],
+   "specs": [
+    [
+     "Hole",
+     "Same Ø as the rivet"
+    ],
+    [
+     "Wire proud",
+     "~1 mm, or ~½ Ø, each side"
+    ],
+    [
+     "Tube wall",
+     "~0.3–0.5 mm"
+    ],
+    [
+     "Tube proud",
+     "~0.5 mm each side"
+    ],
+    [
+     "Moving joint",
+     "Paper or card spacer"
+    ],
+    [
+     "Edge distance",
+     "≥ 2 × rivet Ø"
+    ]
+   ],
+   "pitfalls": [
+    "An oversized hole, so the rivet bends instead of spreading.",
+    "Flaring tube too fast, which splits it.",
+    "Hammering hard on brittle materials, which cracks them.",
+    "Riveting a moving joint without a spacer, which locks it solid."
+   ],
+   "tips": [
+    "Drill through all the layers together, clamped, so the holes line up.",
+    "Anneal tube before cutting it into rivets; soft tube flares without splitting.",
+    "Fit one rivet first, then drill the next hole through the parts so they cannot shift.",
+    "Use a pin vice to hold short rivet wire while filing its ends square."
+   ],
+   "safety": [
+    "Clamp parts for drilling; never hold small parts in your fingers against a drill.",
+    "Wear eye protection when cutting wire and hammering rivets."
+   ],
+   "eras": [
+    "bronze-age",
+    "viking",
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "cold-connections",
+    "drilling",
+    "hinge-design",
+    "brooch-mechanisms",
+    "safety-catches"
+   ],
+   "prereqs": [
+    "cold-connections",
+    "drilling"
+   ],
+   "practice": [
+    "Rivet two silver plates with three flush rivets that cannot be seen after finishing.",
+    "Set four tube rivets through silver and wood without splitting either.",
+    "Make a moving pivot joint between two strips with a paper spacer."
+   ],
+   "checks": [
+    "Your fixed rivets are tight and do not turn.",
+    "Your tube rivets are evenly flared with no splits.",
+    "Your moving joint turns freely without wobble."
+   ],
+   "figs": [
+    {
+     "cap": "Rivet types in section: a wire rivet with spread heads, a flush rivet filling its countersink and a flared tube rivet.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        80,
+        80,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        20,
+        92,
+        80,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "r": [
+        56,
+        74,
+        8,
+        34
+       ],
+       "f": "metal"
+      },
+      {
+       "p": "M50,74 L70,74 L64,80 L56,80 Z",
+       "f": "metal"
+      },
+      {
+       "p": "M50,108 L70,108 L64,102 L56,102 Z",
+       "f": "metal"
+      },
+      {
+       "t": "wire",
+       "x": 60,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        120,
+        80,
+        80,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        120,
+        92,
+        80,
+        10
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "p": "M152,80 L168,80 L164,86 L164,96 L168,102 L152,102 L156,96 L156,86 Z",
+       "f": "metal"
+      },
+      {
+       "t": "flush",
+       "x": 160,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        220,
+        80,
+        80,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        220,
+        92,
+        80,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "r": [
+        254,
+        76,
+        3,
+        30
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        263,
+        76,
+        3,
+        30
+       ],
+       "f": "metal"
+      },
+      {
+       "p": "M248,76 L257,76 L257,80 Z",
+       "f": "metal"
+      },
+      {
+       "p": "M272,76 L263,76 L263,80 Z",
+       "f": "metal"
+      },
+      {
+       "p": "M248,106 L257,106 L257,102 Z",
+       "f": "metal"
+      },
+      {
+       "p": "M272,106 L263,106 L263,102 Z",
+       "f": "metal"
+      },
+      {
+       "t": "tube",
+       "x": 260,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong. A rivet in a hole of its own size spreads into a firm head; in an oversized hole it bends and stays loose.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tight hole",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ loose hole",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        78,
+        84,
+        8,
+        32
+       ],
+       "f": "metal"
+      },
+      {
+       "p": "M72,84 L92,84 L86,90 L78,90 Z",
+       "f": "metal"
+      },
+      {
+       "t": "firm",
+       "x": 82,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        230,
+        90,
+        16,
+        20
+       ],
+       "f": "void"
+      },
+      {
+       "p": "M236,80 L242,90 L236,118",
+       "s": "metal",
+       "w": 6
+      },
+      {
+       "t": "bent, loose",
+       "x": 238,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "tube rivet flush rivet jewelry making",
+   "why": "Hammering the end of a rivet makes it shorter and fatter. In a hole of the same size the shank can only swell sideways into the hole, so it locks tight, and the spread end forms a head bigger than the hole. Countersinking gives that head somewhere to go below the surface, and a spacer leaves room for movement once it is removed.",
+   "variations": [
+    "Screw and nut fixings, used for pieces that must come apart.",
+    "Tab settings and folds, which hold parts without any rivet.",
+    "Pressing tube rivets with a small arbor press for even production results."
+   ]
+  },
+  {
+   "id": "brooch-mechanisms",
+   "discipline": "silver",
+   "title": "Brooch joints, catches and pins from scratch",
+   "level": 4,
+   "time": "3–5 hours",
+   "summary": "Making the whole brooch fitting yourself: a joint with a built-in spring, a tube catch with a turning safety, and a hard, sharp pin stem of the right length and gauge. A good brooch fitting holds the piece upright, springs firmly into the catch and cannot be pulled open by fabric.",
+   "tools": [
+    "Tube-cutting jig and needle files",
+    "Drill and broach",
+    "Riveting hammer and steel block",
+    "Flat and round-nose pliers",
+    "Separating disc for hard wire",
+    "Fine sharpening stone or 600-grit paper"
+   ],
+   "materials": [
+    "Tube with a wall of about 0.3–0.5 mm in silver or 0.2–0.4 mm in gold",
+    "About 1 mm sheet for the catch upright",
+    "Hard-drawn pin wire, about 0.8–1.0 mm (stainless, nickel white gold or hard-drawn silver)",
+    "Rivet wire to fit the joint",
+    "Hard and medium solder"
+   ],
+   "steps": [
+    {
+     "t": "Place the fittings",
+     "d": "Put the joint and catch in the upper part of the brooch, above the centre of weight, so it hangs upright instead of tipping forward. Run the pin horizontally or slightly diagonally, with the catch opening facing down so gravity keeps the pin in.",
+     "f": 0
+    },
+    {
+     "t": "Make the joint",
+     "d": "Solder two small upright plates, or a short tube split into two outer knuckles, to the back with hard solder. Drill a cross hole for the rivet and broach it smooth."
+    },
+    {
+     "t": "Make the pin with a spring",
+     "d": "Flatten the joint end of the pin wire into a small paddle and drill it for the rivet. File a small hump or shoulder at the back of the paddle that presses against the brooch when the pin is closed, so the pin springs upward into the catch.",
+     "f": 1
+    },
+    {
+     "t": "Size the pin",
+     "d": "Use about 0.8 mm wire for small brooches and about 1.0 mm for long spans, which would otherwise flex out of the catch. Cut the pin just a little longer than the distance from the joint to the catch, about 1–2 mm past it."
+    },
+    {
+     "t": "Make a tube catch",
+     "d": "Solder a short tube to a 1 mm upright with hard solder. Saw a slot as wide as the pin and 2–3 mm long through the tube where it meets the upright."
+    },
+    {
+     "t": "Add a turning safety",
+     "d": "Fit a second, inner tube that turns inside the first, with its own slot and a small handle or knob. Turn it to line up the slots to open, and turn it back to trap the pin."
+    },
+    {
+     "t": "Solder the catch",
+     "d": "Solder the catch upright to the brooch with medium solder, lined up so the closed pin enters the slot."
+    },
+    {
+     "t": "Harden and point the pin",
+     "d": "Keep the pin wire hard; do not heat it. Grind a long, smooth point and polish it so it passes through fabric without snagging. Bend a gentle curve in the stem so it springs into the catch.",
+     "f": 1
+    },
+    {
+     "t": "Rivet and test",
+     "d": "Rivet the pin into the joint, leaving it free to turn. Close it in the catch, pull on the brooch through cloth, and open and close it twenty times."
+    }
+   ],
+   "specs": [
+    [
+     "Position",
+     "Upper part, above centre of weight"
+    ],
+    [
+     "Catch opening",
+     "Faces down"
+    ],
+    [
+     "Pin wire",
+     "~0.8 mm small; ~1.0 mm long spans"
+    ],
+    [
+     "Pin length",
+     "~1–2 mm past the catch"
+    ],
+    [
+     "Catch tube wall",
+     "Silver ~0.3–0.5; gold ~0.2–0.4 mm"
+    ],
+    [
+     "Catch slot",
+     "Pin width, 2–3 mm long"
+    ]
+   ],
+   "pitfalls": [
+    "Fittings placed low, so the brooch tips forward on the garment.",
+    "A soft pin that bends after a few wears.",
+    "A pin stem that stops short of the catch, or sticks out far enough to catch fingers.",
+    "A blunt or rough point that tears fabric."
+   ],
+   "tips": [
+    "Use a separating disc, not your cutters, on hard-drawn stainless pin wire.",
+    "On a long brooch, use two pins or a pin with a tube across the top for stability.",
+    "Make the joint and catch a matching pair in style; they are seen when the brooch is handled.",
+    "Test on a heavy wool coat, the toughest fabric your customer is likely to use."
+   ],
+   "safety": [
+    "Sharpened pins are sharp; cap them with a small cork or tube while you work on the brooch.",
+    "Hard wire can snap and fly when cut; hold both ends and wear eye protection.",
+    "Do not use nickel-releasing pin wire where it will touch skin for long periods."
+   ],
+   "eras": [
+    "roman",
+    "medieval",
+    "victorian",
+    "art-nouveau",
+    "modern"
+   ],
+   "related": [
+    "brooch-findings",
+    "precision-tube",
+    "rivets-in-depth",
+    "hinge-making"
+   ],
+   "prereqs": [
+    "brooch-findings",
+    "precision-tube",
+    "rivets-in-depth"
+   ],
+   "practice": [
+    "Make a full joint, pin and tube catch with a turning safety on a 40 mm brooch.",
+    "Make a pin with a sprung hump and test that it springs up into the catch.",
+    "Fit a double pin to a long bar brooch."
+   ],
+   "checks": [
+    "The brooch hangs upright on fabric.",
+    "The pin springs into the catch and the safety locks it.",
+    "The point passes through cloth cleanly."
+   ],
+   "figs": [
+    {
+     "cap": "Brooch back: joint and catch above the centre, catch opening facing down, pin stem 1–2 mm past the catch.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,40 L280,40 L280,150 L40,150 Z",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "l": [
+        40,
+        95,
+        280,
+        95
+       ],
+       "s": "muted",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "centre of weight",
+       "x": 46,
+       "y": 90,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "r": [
+        60,
+        60,
+        12,
+        16
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        230,
+        60,
+        18,
+        16
+       ],
+       "f": "metal"
+      },
+      {
+       "p": "M230,70 L248,70 L248,76 L230,76 Z",
+       "f": "void"
+      },
+      {
+       "l": [
+        72,
+        66,
+        252,
+        70
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "joint",
+       "x": 66,
+       "y": 55,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "catch, opens down",
+       "x": 215,
+       "y": 55,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "pin 1–2 mm past catch",
+       "x": 160,
+       "y": 125,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong pin. A hard, polished point with a sprung hump passes through cloth and stays in the catch; a soft, blunt pin snags and drops out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ hard, sharp",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ soft, blunt",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M24,100 L130,96 L140,98 L130,100 Z",
+       "f": "mith"
+      },
+      {
+       "p": "M24,96 L30,92 L34,100 Z",
+       "f": "ember"
+      },
+      {
+       "t": "hump spring",
+       "x": 60,
+       "y": 130,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M180,100 C220,110 250,120 296,126 L296,130 C250,124 220,114 180,104 Z",
+       "f": "steel"
+      },
+      {
+       "t": "bent, blunt",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "making brooch pin joint catch from scratch",
+   "why": "The pin is a spring held between two points, the joint and the catch. The hump at the joint end presses against the brooch, so the pin always tries to swing up into the catch, and hard wire keeps that spring for years. Placing the fittings above the centre of weight makes the brooch hang from them, rather than tip over them.",
+   "variations": [
+    "C-catches with a rollover safety, the most common bought catch.",
+    "Penannular brooches, where the pin pivots on a ring and locks by turning.",
+    "Stick pins with a clutch, for lapel pieces."
+   ]
+  },
+  {
+   "id": "earring-findings-scratch",
+   "discipline": "silver",
+   "title": "Earring findings from scratch: posts, nuts, lever-backs and hinged hoops",
+   "level": 3,
+   "time": "2–4 hours per pair",
+   "summary": "Making every earring finding by hand: posts with a groove for the back, friction ear nuts, lever-backs with a riveted wire and snap catch, and hinged hoops that click shut. The guide also covers the nickel rules for anything that goes through a piercing.",
+   "tools": [
+    "Drawplate",
+    "Flex shaft with a chuck",
+    "Triangular needle file or grooving cutters",
+    "Dapping block and disc cutter",
+    "Drill, broach and riveting hammer",
+    "Small tube-cutting jig"
+   ],
+   "materials": [
+    "Post wire about 0.8–0.9 mm in sterling, gold, platinum or titanium",
+    "0.3–0.4 mm sheet for ear nuts",
+    "Strip about 0.5 mm for lever-back catches",
+    "Tube for hinged hoops",
+    "Hard and easy solder"
+   ],
+   "steps": [
+    {
+     "t": "Use piercing-safe metal",
+     "d": "Anything that passes through a piercing must release almost no nickel; in the UK and EU the limit for piercing posts is 0.2 micrograms per square centimetre per week. Use sterling, nickel-free gold, platinum or titanium, and avoid nickel white gold and plated base metal for posts.",
+     "f": 0
+    },
+    {
+     "t": "Make the posts",
+     "d": "Draw wire to about 0.8–0.9 mm, straighten it by stretching, and cut posts about 10–11 mm long. Round and polish the ends."
+    },
+    {
+     "t": "Groove the posts",
+     "d": "Spin the post in a flex shaft and cut a shallow groove with a triangular file where the ear nut's back edge will sit. Keep it shallow; a deep groove weakens the post and can snap.",
+     "f": 0
+    },
+    {
+     "t": "Solder and harden",
+     "d": "Solder each post slightly above the centre of the earring with hard or medium solder, holding it upright. Soldering softens it, so harden it afterwards by twisting it a full turn and back with pliers, which also tests the joint."
+    },
+    {
+     "t": "Make friction ear nuts",
+     "d": "Cut a small disc of 0.3–0.4 mm sheet, dome it slightly, drill a hole a little smaller than the post at its centre, and curl two tabs from the edge in toward the hole so they grip the post."
+    },
+    {
+     "t": "Make lever-backs",
+     "d": "Rivet a hard wire to a pivot on the earring, filing the holes smooth with a broach so it swings freely. Make the catch as a small channel from strip, soldered on, that the wire snaps into.",
+     "f": 1
+    },
+    {
+     "t": "Make hinged hoops",
+     "d": "Solder a short tube knuckle to one end of the hoop and pin a curved wire into it. File the other end of the hoop with a small hole or notch that the wire snaps into, and harden the wire so it clicks."
+    },
+    {
+     "t": "Match the pair",
+     "d": "Make every part for both earrings at the same time, measuring one against the other. Check the posts are at the same height and angle on both."
+    },
+    {
+     "t": "Test",
+     "d": "Push the nuts on and off ten times: they should grip firmly. Open and close lever-backs and hoops twenty times and check they still click."
+    }
+   ],
+   "specs": [
+    [
+     "Post wire",
+     "~0.8–0.9 mm"
+    ],
+    [
+     "Post length",
+     "~10–11 mm"
+    ],
+    [
+     "Groove",
+     "Shallow, where the nut sits"
+    ],
+    [
+     "Nut sheet",
+     "~0.3–0.4 mm"
+    ],
+    [
+     "Nickel, piercing posts",
+     "< 0.2 µg/cm²/week (UK/EU)"
+    ],
+    [
+     "Post position",
+     "Slightly above centre"
+    ]
+   ],
+   "pitfalls": [
+    "Grooves cut too deep, so posts snap off at the groove.",
+    "Posts left soft after soldering, which bend in the ear.",
+    "Lever-back holes left rough, so the wire binds or wears loose.",
+    "Using nickel-releasing alloys or plated base metal for posts."
+   ],
+   "tips": [
+    "Use a brass tube stop in the cutters to cut posts to the same length every time.",
+    "Pre-flux the post end and tack the solder chip to it first, then heat the earring.",
+    "For heavy studs, use a larger ear nut or a disc behind it to spread the load.",
+    "Buy springless lever-back blanks to study before making your own."
+   ],
+   "safety": [
+    "Do not use cadmium-bearing solders on earrings; UK and EU rules restrict cadmium in jewellery.",
+    "Clean and sterilise finished posts before they go in someone's ear.",
+    "Use extraction when soldering and pickle in a lidded pot."
+   ],
+   "eras": [
+    "roman",
+    "victorian",
+    "art-deco",
+    "modern"
+   ],
+   "related": [
+    "earring-making",
+    "ear-clips",
+    "rivets-in-depth",
+    "precision-tube",
+    "work-hardening"
+   ],
+   "prereqs": [
+    "earring-making",
+    "rivets-in-depth",
+    "work-hardening"
+   ],
+   "practice": [
+    "Make and fit a pair of grooved posts with hand-made friction nuts.",
+    "Make a pair of lever-back earrings with riveted wires.",
+    "Make a pair of 20 mm hinged hoops that click shut."
+   ],
+   "checks": [
+    "Posts are straight, hard and identical on both earrings.",
+    "Nuts grip firmly after ten removals.",
+    "Lever-backs and hoops close with a clear click."
+   ],
+   "figs": [
+    {
+     "cap": "A post, groove and friction nut: a shallow groove near the tip where the nut's curled tabs grip.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        60,
+        20,
+        60
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "earring",
+       "x": 50,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        60,
+        86,
+        150,
+        8
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        180,
+        86,
+        4,
+        8
+       ],
+       "f": "void"
+      },
+      {
+       "t": "shallow groove",
+       "x": 120,
+       "y": 70,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M190,60 C176,60 176,120 190,120",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M200,82 C192,82 190,86 186,90 M200,98 C192,98 190,94 186,90",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "ear nut",
+       "x": 200,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "10–11 mm",
+       "x": 135,
+       "y": 110,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong groove. A shallow groove holds the nut; a deep one weakens the post until it snaps.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ shallow",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ too deep",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        10
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        110,
+        90,
+        4,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        110,
+        98,
+        4,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "t": "strong",
+       "x": 82,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        10
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        266,
+        90,
+        6,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        266,
+        96,
+        6,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "t": "snaps here",
+       "x": 268,
+       "y": 130,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "making earring posts ear nuts lever back by hand",
+   "why": "Earring findings are tiny springs and levers. A post is a short beam that must stay stiff, so it is hardened after the heat of soldering has softened it. Nuts and catches grip by springing against the post or wire, so they too must stay hard. A shallow groove gives the nut a place to sit without removing much of the post's strength.",
+   "variations": [
+    "Threaded posts with screw backs for valuable studs.",
+    "Titanium or platinum posts for wearers with sensitive ears.",
+    "Omega clip backs combined with posts for heavier earrings."
+   ]
+  }
+ ]
+}

@@ -1609,6 +1609,10 @@
    ],
    "steps": [
     {
+     "t": "Size the rings",
+     "d": "For single loop-in-loop, rings of about 10 to 16 times the wire diameter inside are a good start, for example 0.8 mm wire on about 10–13 mm rings. Make a 3 cm test in copper and count links per centimetre to work out how many rings you need, then add 10 per cent."
+    },
+    {
      "t": "Make and fuse rings",
      "d": "Coil wire on a mandrel, saw into rings, close tightly and fuse each joint with a torch (fine silver fuses without solder)."
     },
@@ -1619,6 +1623,10 @@
     {
      "t": "Fold",
      "d": "Fold each oval in half to make a U with two loops at its ends."
+    },
+    {
+     "t": "Start with a handle",
+     "d": "Fold the first link and wire a scrap handle through its bend, so you have something to hold and to clamp. Cut the handle and the first link off when the chain is finished."
     },
     {
      "t": "Loop through",
@@ -1646,17 +1654,27 @@
     [
      "Finish",
      "Wooden draw plate"
+    ],
+    [
+     "Ring size",
+     "About 10–16 × wire diameter inside, e.g. 0.8 mm wire on 10–13 mm rings"
+    ],
+    [
+     "Drawing",
+     "Anneal every few passes through the plate"
     ]
    ],
    "pitfalls": [
     "Unevenly sized rings give a lumpy chain.",
     "Sterling rings need solder; fine silver fuses cleanly.",
-    "Stretching links unevenly on the mandrel, so the chain twists and kinks instead of hanging straight."
+    "Stretching links unevenly on the mandrel, so the chain twists and kinks instead of hanging straight.",
+    "Joints not fully fused, which open when the link is stretched or the chain is drawn."
    ],
    "tips": [
     "Double loop-in-loop passes each link through two previous links for a denser chain.",
     "Fuse fine silver loops instead of soldering: there's no solder to clog the links.",
-    "Make all the loops on one mandrel so every link is the same size and the chain hangs evenly."
+    "Make all the loops on one mandrel so every link is the same size and the chain hangs evenly.",
+    "Keep one stretched 'ruler' link and check every new link against it."
    ],
    "safety": [
     "See soldering safety; fusing uses a hot, small flame.",
@@ -1843,7 +1861,14 @@
     "The chain is supple.",
     "After drawing, the chain is the same diameter along its length."
    ],
-   "vq": "loop in loop chain"
+   "vq": "loop in loop chain",
+   "why": "Each folded link is held by the loops of the one before it, so the chain's strength is in the shape, not in solder joints between links. Only the closure of each ring is joined. Drawing the chain through a plate presses every link to one diameter and tightens the weave.",
+   "variations": [
+    "Double and two-way double loop-in-loop (the 'Roman' chains).",
+    "Flat strap chains of several single chains linked side by side.",
+    "Loop-in-loop in high-karat gold, which fuses like fine silver.",
+    "Mixed-metal chains alternating silver and copper or gold links."
+   ]
   }
  ]
 }

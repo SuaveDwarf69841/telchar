@@ -6,11 +6,11 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 
 ## What's inside
 
-- **Codex:** 270 techniques across 8 disciplines, each with a short "why it works" note, specs, tools, materials, what to learn first, tickable bench steps, practice exercises, self-checks, labelled diagrams, a good-vs-bad comparison, heat maps, common failures with right-vs-wrong pictures, master's notes, variations and safety. Bench mode shows the steps one at a time in large type and keeps the screen awake.
-- **Learning paths:** 18 guided curricula (start here: the apprentice year, the bench jeweller's tests, first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop, fittings and findings, the repair bench, hollow and forged forms, rough stone to setting, the casting workshop, colour in the fire, your first collection, the engraver's road, the lapidary bench, filigree and granulation master, through the ages) that track what you have mastered.
+- **Codex:** 292 techniques across 8 disciplines, each with a short "why it works" note, specs, tools, materials, what to learn first, tickable bench steps, practice exercises, self-checks, labelled diagrams, a good-vs-bad comparison, heat maps, common failures with right-vs-wrong pictures, master's notes, variations and safety. Bench mode shows the steps one at a time in large type and keeps the screen awake.
+- **Learning paths:** 20 guided curricula (start here: the apprentice year, the bench jeweller's tests, first silver ring, stone setter, gold and heritage metals, ornament and colour, production workshop, fittings and findings, the repair bench, hollow and forged forms, rough stone to setting, the casting workshop, colour in the fire, your first collection, the engraver's road, the lapidary bench, filigree and granulation master, through the ages, the chaser's bench, the chain maker) that track what you have mastered.
 - **Ages:** 24 illustrated eras from Bronze Age gold and Ur to Art Deco and today, with hallmarks, materials, iconic pieces and linked techniques.
 - **Skill tree:** a hexagon map from the core skills out to each discipline's masterwork, with ranks, goal routes and ready-made projects.
-- **Fix it:** 158 common bench problems (solder won't flow, porosity, loose stones, cloudy enamel and more), each with the cause, the fix and the guides that teach it. Every guide also lists its own under "If it goes wrong".
+- **Fix it:** 165 common bench problems (solder won't flow, porosity, loose stones, cloudy enamel and more), each with the cause, the fix and the guides that teach it. Every guide also lists its own under "If it goes wrong".
 - **Watch and My photos:** curated videos and a YouTube search on every guide, plus your own bench photos and notes, kept on your phone.
 - **Search** across every technique, age and Fix it problem.
 

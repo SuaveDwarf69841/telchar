@@ -375,6 +375,10 @@
      "d": "Stretch each ring into a long oval over two round-nose pliers or a pair of nails, about twice as long as wide. Anneal them all together."
     },
     {
+     "t": "Use a centre rod",
+     "d": "Push a knitting needle or tapered awl down the centre of the chain as you work. It holds the loops open and keeps the four sides even, so each new link drops into place instead of being forced."
+    },
+    {
      "t": "Fold the first links",
      "d": "Fold each oval in half into a U shape over a thin rod. Start the chain by tying a short scrap wire through the first link as a handle."
     },
@@ -408,17 +412,23 @@
     [
      "Ratio",
      "Link ID about 4 to 5 x wire thickness before folding"
+    ],
+    [
+     "Draw down",
+     "Anneal before drawing and every few passes"
     ]
    ],
    "pitfalls": [
     "Links of different lengths.",
     "Pulling through the draw plate too hard.",
-    "Uneven folding that makes the chain twist."
+    "Uneven folding that makes the chain twist.",
+    "Pickle trapped inside the dense weave; rinse and neutralise with baking soda after every pickle."
    ],
    "tips": [
     "Fine silver fuses easily and needs no solder.",
     "Make a short sample first to learn the pattern.",
-    "Pull the finished chain through a draw plate to even out the links."
+    "Pull the finished chain through a draw plate to even out the links.",
+    "Finish the ends with tube caps that grip several links, not jump rings; see 'Terminals and clasps for woven chains'."
    ],
    "safety": [
     "Pull chains through draw plates slowly; they can snap back.",
@@ -741,7 +751,14 @@
      ]
     }
    ],
-   "vq": "foxtail chain"
+   "vq": "foxtail chain",
+   "why": "Because each link passes through two earlier links and folds back, the chain is held in a tight, interlocking braid. The load spreads round the whole circumference, so foxtail is strong for its weight while staying flexible in every direction.",
+   "variations": [
+    "Square foxtail, drawn through a square hole for flat sides.",
+    "Machine 'foxtail' chain, which copies the look with looser tolerances.",
+    "Graduated foxtail, with link size increasing toward the front.",
+    "Foxtail bracelets with box or magnetic clasps in end caps."
+   ]
   },
   {
    "id": "charcoal-casting",
@@ -1395,6 +1412,10 @@
      "f": 0
     },
     {
+     "t": "Vary the textures",
+     "d": "Make several matting tools with different faces: a centre-punch dot pattern for a fine sand, crossed file lines for a hatched frost, a single line for a directional texture, and a rough-ground face for a coarse grain. Each gives a different background and they can be combined in one piece."
+    },
+    {
      "t": "Prepare the metal",
      "d": "Anneal the sheet, pickle it and set it in warm pitch, or tape it to a steel block if the piece is flat and won't be chased. Pitch gives a softer, deeper texture."
     },
@@ -1436,17 +1457,23 @@
     [
      "Hammer",
      "Light chasing hammer, even, quick taps"
+    ],
+    [
+     "Texture options",
+     "Centre-punched dots, crossed file lines, single lines, ground grain"
     ]
    ],
    "pitfalls": [
     "Patchy texture from uneven blows.",
     "Punching into the design's edge.",
-    "Too heavy blows that distort thin metal."
+    "Too heavy blows that distort thin metal.",
+    "Striking the same spot twice, which changes the texture and leaves a darker patch."
    ],
    "tips": [
     "Make your own matting punches by texturing the end of a steel rod.",
     "Matting hides small tool marks in backgrounds.",
-    "Overlap strikes slightly and keep the punch moving so no pattern lines appear."
+    "Overlap strikes slightly and keep the punch moving so no pattern lines appear.",
+    "Contrast planished (mirror-smooth) and matted areas on purpose; the eye reads the difference as depth."
    ],
    "safety": [
     "Hold punches firmly upright to avoid slips.",
@@ -5362,7 +5389,14 @@
      ]
     }
    ],
-   "vq": "matting punch texture chasing"
+   "vq": "matting punch texture chasing",
+   "why": "A matt surface scatters light in all directions, so it looks darker and flatter, while a planished surface reflects it in one direction and flashes bright. Placing the two side by side makes raised forms look lighter and higher than they are.",
+   "variations": [
+    "Sand-blast or bead-blast backgrounds as a modern alternative.",
+    "Ring-matting (ring punches) for a scaled background, as on Japanese and Renaissance work.",
+    "Nanako, the Japanese fish-roe texture of tiny regular rings, struck one by one.",
+    "Pattern punches such as small stars or crosses used as a repeating ground."
+   ]
   },
   {
    "id": "script-engraving",
