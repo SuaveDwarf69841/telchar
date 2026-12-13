@@ -1368,6 +1368,25 @@
     "enamel-repair",
     "cold-enamel"
    ]
+  },
+  {
+   "group": "Stones",
+   "sym": "Knots between pearls are loose or uneven",
+   "why": "The thread was not pre-stretched, the knots were not pushed tight against each pearl, or the thread is too thin for the drill holes.",
+   "fix": "Stretch the silk first, choose a thread that just fills the holes, and use an awl to slide each knot right up to the pearl before pulling it tight.",
+   "ids": [
+    "pearl-knotting"
+   ]
+  },
+  {
+   "group": "Business",
+   "sym": "Running out of time before a deadline",
+   "why": "Each piece is made start to finish one at a time, and no time was allowed for finishing, photos or mistakes.",
+   "fix": "Work back from the deadline, batch the same step across all pieces (saw all, solder all, polish all), and keep a buffer of a day for finishing and surprises.",
+   "ids": [
+    "commissions",
+    "pricing-work"
+   ]
   }
  ]
 }
