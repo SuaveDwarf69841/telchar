@@ -27,6 +27,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.telchar.codex.data.Codex
@@ -127,7 +129,11 @@ fun RecallScreen(nav: Nav, scope: String) {
                                 .border(1.dp, color.copy(alpha = if (state == 0) 0.35f else 0.8f), SmallPlate)
                                 .background(color.copy(alpha = if (state == 1 || state == 2) 0.12f else 0.04f), SmallPlate)
                                 .testTag("option-$i")
-                                .clickable(enabled = chosen == null) {
+                                .semantics {
+                                    if (state == 1) stateDescription = "Correct answer"
+                                    if (state == 2) stateDescription = "Your answer, wrong"
+                                }
+                                .clickable(enabled = chosen == null, role = androidx.compose.ui.semantics.Role.Button) {
                                     chosen = opt
                                     val ok = opt == card.answer
                                     val first = card.id !in seen

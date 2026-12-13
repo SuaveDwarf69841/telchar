@@ -3,6 +3,7 @@ package com.telchar.codex.ui.screens
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -67,7 +68,7 @@ private fun TickRow(text: String, on: Boolean, color: Color, tag: String, onClic
             .border(1.dp, color.copy(alpha = if (on) 0.8f else 0.3f), SmallPlate)
             .background(color.copy(alpha = if (on) 0.12f else 0.03f), SmallPlate)
             .testTag(tag)
-            .clickable(onClick = onClick)
+            .toggleable(value = on, role = androidx.compose.ui.semantics.Role.Checkbox, onValueChange = { onClick() })
             .padding(horizontal = 12.dp, vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {

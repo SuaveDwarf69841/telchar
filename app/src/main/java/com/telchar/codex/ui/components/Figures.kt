@@ -22,6 +22,8 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathMeasure
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import com.telchar.codex.data.Motion
 import kotlinx.coroutines.launch
 import androidx.compose.ui.Modifier
@@ -91,7 +93,11 @@ fun FigureView(fig: Figure, modifier: Modifier = Modifier, playable: Boolean = f
                 .fillMaxWidth()
                 .aspectRatio(fig.w / fig.h)
                 .background(Color(0xFF060A0E), SmallPlate)
-                .border(1.dp, Forge.Line, SmallPlate),
+                .border(1.dp, Forge.Line, SmallPlate)
+                .semantics {
+                    // TalkBack reads the caption and the diagram's labels in drawing order
+                    contentDescription = (listOf(fig.caption.ifBlank { "Diagram" }) + fig.items.filterIsInstance<FigText>().map { it.text }).joinToString(". ")
+                },
         ) {
             val scale = size.width / fig.w
             val p = head.value
@@ -174,6 +180,7 @@ fun HeatScale(marks: List<HeatMark>, modifier: Modifier = Modifier) {
             .height(rowH * sorted.size + 44.dp)
             .background(Color(0xFF060A0E), SmallPlate)
             .border(1.dp, Forge.Line, SmallPlate)
+            .semantics { contentDescription = "Heat scale. " + sorted.joinToString(". ") { "${it.label}, ${it.tempC} degrees C" } }
             .padding(12.dp),
     ) {
         val barY = size.height - 14.dp.toPx()

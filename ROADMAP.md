@@ -33,6 +33,6 @@ Existing hobby apps in this space are mostly beading pattern libraries and shall
 | 5 | **Glossary everywhere** ✓ | 113 bench terms with "see technique" links; every guide lists the words it uses, tap for the definition; glossary in search. |
 | 6 | **Motion diagrams** ✓ | Animate the existing vector figures step by step (draw-on paths, moving torch and hammer marks) so procedures play like a demonstration. |
 | 7 | **Design in the Forge** ✓ app side (add-on importer to follow in the Blender PR) | From a setting or construction guide, export a parameter file the Blender add-on opens as a starting design (stone size, bezel wall, prong count, metal). Keeps CAD in Blender, where it was moved. |
-| 8 | **Web preview parity and polish** | Bring Recall and later features to the browser preview; accessibility pass (TalkBack labels, large text), performance on low-end phones. |
+| 8 | **Polish and accessibility** ✓ Android pass done; web preview parity still to do | Bring Recall and later features to the browser preview; accessibility pass (TalkBack labels, large text), performance on low-end phones. |
 
 Cycles 2 to 5 are content-heavy and can be researched in parallel; 6 and 7 depend on nothing else.
