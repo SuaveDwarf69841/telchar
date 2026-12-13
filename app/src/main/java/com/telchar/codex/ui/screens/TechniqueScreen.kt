@@ -272,6 +272,18 @@ fun TechniqueScreen(nav: Nav, id: String) {
             if (t.pitfalls.isNotEmpty()) item { Callout("Common failures", t.pitfalls, Forge.Ember, "✕") }
             if (t.tips.isNotEmpty()) item { Callout("Master's notes", t.tips, Forge.Gold, "✦") }
             if (t.safety.isNotEmpty()) item { Callout("Safety", t.safety, Forge.Rose, "!") }
+            val fixes = codex.fixes.filter { t.id in it.ids }
+            if (fixes.isNotEmpty()) item(key = "fixes") {
+                Section("If it goes wrong", Forge.Rose)
+                Column(Modifier.padding(horizontal = 16.dp)) {
+                    fixes.forEach { f ->
+                        Plate(Modifier.padding(vertical = 4.dp), accent = Forge.Rose, onClick = { nav.fix() }, padding = 14.dp) {
+                            Text(f.symptom, style = MaterialTheme.typography.titleSmall, color = Forge.Text)
+                            Text(f.fix, style = MaterialTheme.typography.bodySmall, color = Forge.Muted)
+                        }
+                    }
+                }
+            }
             item(key = "watch") {
                 val ctx = androidx.compose.ui.platform.LocalContext.current
                 fun open(url: String) = runCatching { ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url))) }

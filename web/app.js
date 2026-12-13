@@ -149,7 +149,7 @@ const views = {
         t.steps.map((s, i) => { const on = P.steps.has(`${t.id}#${i}`);
           return `<button class="step ${on ? 'done' : ''}" style="--accent:${a}" data-step="${t.id}#${i}"><span class="n">${on ? '✓' : String(i + 1).padStart(2, '0')}</span><span class="grow"><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p>${s.f != null && t.figs?.[s.f] ? figSvg(t.figs[s.f]) : ''}</span></button>`; }).join('') : '') +
       list('Practice exercises', t.practice, '#5FE3D6', '▸') + list('Check your work', t.checks, '#D9E2EA', '✓') +
-      list('Common failures', t.pitfalls, '#FF9A3D', '✕') + list("Master's notes", t.tips, '#E8C46A', '✦') + list('Safety', t.safety, '#F08BA0', '!') + watchBox(t, a) +
+      list('Common failures', t.pitfalls, '#FF9A3D', '✕') + list("Master's notes", t.tips, '#E8C46A', '✦') + list('Safety', t.safety, '#F08BA0', '!') + fixesFor(t) + watchBox(t, a) +
       `<div class="sec" style="--accent:${a}"><div class="eb">My photos</div></div><div id="myphotos" data-pid="${t.id}" class="myphotos"></div>` +
       (eras.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Seen in the ages</div></div><div class="tags">${eras.map(e => `<a class="tag" style="--c:var(--gold)" href="#e-${e.id}">${esc(e.name)}</a>`).join('')}</div>` : '') +
       (rel.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Related techniques</div></div>${rel.map(techRow).join('')}` : '');
@@ -613,6 +613,10 @@ views.ach = function () {
     <div class="muted small" style="margin:14px 18px">Streak: ${st.streak} day${st.streak === 1 ? '' : 's'}. Missing a single day won't break it; the forge stays warm for 48 hours.</div>`;
 };
 // ---- Watch: hand-picked videos plus an always-current search
+function fixesFor(t) {
+  const fs = (C.fixes || []).filter(f => f.ids.includes(t.id));
+  return fs.length ? `<div class="sec"><div class="eb" style="--accent:var(--rose)">Fix it</div><h2>If it goes wrong</h2></div>${fs.map(f => fixCard(f)).join('')}` : '';
+}
 function watchBox(t, a) {
   const q = t.vq || `${t.title} jewellery tutorial`;
   const row = (href, mark, title, by) => `<a class="vid" href="${esc(href)}" target="_blank" rel="noopener"><span class="vm">${mark}</span><span class="grow"><b>${esc(title)}</b>${by ? `<small>${esc(by)}</small>` : ''}</span></a>`;
