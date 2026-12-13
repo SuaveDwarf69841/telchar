@@ -1443,6 +1443,24 @@
    "ids": [
     "hollow-gold-beads"
    ]
+  },
+  {
+   "group": "Casting",
+   "sym": "A sand casting has a rough or washed-out face",
+   "why": "The sand was packed too loosely or too wet, so the molten metal eroded the mould face as it poured in.",
+   "fix": "Use sand that just holds a squeeze shape, ram it firmly around the pattern, dust the pattern with parting powder, and cut a smooth, gentle sprue so the metal does not hit the cavity hard.",
+   "ids": [
+    "sand-casting"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Sgraffito lines filled in during firing",
+   "why": "The top coat was too thick or still damp when scratched, so loose grains fell back in or the enamel flowed over the lines.",
+   "fix": "Apply a thin, even top coat, let it dry completely, scratch through cleanly with a sharp point, blow away loose grains, and fire just long enough to fuse.",
+   "ids": [
+    "sgraffito-enamel"
+   ]
   }
  ]
 }
