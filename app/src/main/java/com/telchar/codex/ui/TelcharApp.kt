@@ -65,6 +65,7 @@ class Nav(private val c: NavHostController) {
     fun bench(id: String) = c.navigate("bench/$id")
     fun level(n: Int) = c.navigate("level/$n")
     fun achievements() = c.navigate("achievements")
+    fun fix() = c.navigate("fix")
     fun tab(route: String) = c.navigate(route) {
         popUpTo(c.graph.findStartDestination().id) { saveState = true }
         launchSingleTop = true
@@ -113,6 +114,7 @@ fun TelcharApp() {
                 composable("codex") { CodexScreen(nav) }
                 composable("ages") { AgesScreen(nav) }
                 composable("search") { SearchScreen(nav) }
+                composable("fix") { com.telchar.codex.ui.screens.FixScreen(nav) }
                 composable("discipline/{id}") { DisciplineScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("technique/{id}") { TechniqueScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("era/{id}") { EraScreen(nav, it.arguments?.getString("id").orEmpty()) }

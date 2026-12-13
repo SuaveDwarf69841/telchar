@@ -5,7 +5,7 @@ import json, pathlib, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/codex"
 tree = None
-data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": []}
+data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": [], "fixes": []}
 errors, warnings = [], []
 for f in sorted(root.glob("*.json")):
     try:
@@ -27,6 +27,16 @@ def ids(kind):
     return set(seen)
 
 disc, tech, eras, tables, paths = ids("disciplines"), ids("techniques"), ids("eras"), ids("tables"), ids("paths")
+seen_sym = set()
+for fx in data["fixes"]:
+    if not all(fx.get(k) for k in ("group", "sym", "why", "fix")):
+        errors.append(f"fix in {fx['_file']}: needs group, sym, why and fix")
+    if fx.get("sym") in seen_sym:
+        errors.append(f"fix '{fx.get('sym')}' is listed twice")
+    seen_sym.add(fx.get("sym"))
+    for r in fx.get("ids", []):
+        if r not in tech:
+            errors.append(f"fix '{fx.get('sym')}': technique '{r}' not found")
 for p in data["paths"]:
     for r in p.get("steps", []):
         if r not in tech:

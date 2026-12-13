@@ -127,6 +127,20 @@ fun HallScreen(nav: Nav) {
                 }
                 items(recentList, key = { "recent-" + it.id }) { t -> TechniqueRow(t, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
             }
+            if (codex.fixes.isNotEmpty()) {
+                item {
+                    Plate(Modifier.padding(horizontal = 16.dp, vertical = 10.dp), accent = Forge.Rose, onClick = { nav.fix() }) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            HexBadge("?!", Forge.Rose, 44.dp)
+                            Spacer(Modifier.width(12.dp))
+                            Column(Modifier.weight(1f)) {
+                                Text("Something went wrong?", style = MaterialTheme.typography.titleMedium, color = Forge.Text)
+                                Text("FIX IT: ${codex.fixes.size} COMMON PROBLEMS AND HOW TO FIX THEM", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                            }
+                        }
+                    }
+                }
+            }
             if (codex.paths.isNotEmpty()) {
                 item {
                     Column(Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) {

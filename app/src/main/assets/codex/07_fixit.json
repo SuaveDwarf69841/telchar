@@ -1,0 +1,308 @@
+{
+ "fixes": [
+  {
+   "group": "Soldering",
+   "sym": "Solder balls up and won't flow",
+   "why": "The joint isn't hot enough, the metal is dirty or the flux burned off.",
+   "fix": "Pickle and clean the joint, re-flux, and heat the whole piece until the solder flows towards the heat.",
+   "ids": [
+    "silver-soldering",
+    "solder-troubleshooting",
+    "pickling"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "Solder runs everywhere except the joint",
+   "why": "Solder flows to the hottest spot. One side was hotter, or the joint had a gap.",
+   "fix": "Close the gap so no light shows. Heat the larger part first, then bring both up together.",
+   "ids": [
+    "solder-troubleshooting",
+    "silver-soldering",
+    "ring-shank"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "An earlier joint fell open",
+   "why": "You re-used the same solder, or held the heat too long.",
+   "fix": "Use hard, then medium, then easy solder. Protect old joints with paste or yellow ochre.",
+   "ids": [
+    "silver-soldering",
+    "solder-troubleshooting"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "Pits or holes in the seam",
+   "why": "Too much heat burned out the zinc in the solder, or dirt was trapped.",
+   "fix": "Remove the old solder, clean the joint, and solder again with fresh solder and less heat.",
+   "ids": [
+    "solder-troubleshooting",
+    "pick-soldering"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "A pale line shows at the joint",
+   "why": "The solder colour doesn't match, or the joint gap was too wide.",
+   "fix": "Fit the joint tighter and use solder that matches the metal's karat and colour.",
+   "ids": [
+    "solder-colour-matching",
+    "gold-soldering"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "Grey stains that come back after polishing",
+   "why": "Firescale: copper in the silver oxidised under the surface.",
+   "fix": "Coat with flux or firescale protection before heating. Remove it by sanding, or depletion-whiten and keep a skin of fine silver.",
+   "ids": [
+    "firescale",
+    "depletion-gilding"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "The piece came out of the pickle pink",
+   "why": "Steel touched the pickle and copper-plated everything.",
+   "fix": "Fish out the steel, use copper or plastic tongs, and change the pickle. A brief dip in fresh pickle with hydrogen peroxide removes the pink.",
+   "ids": [
+    "pickling"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Metal cracks when I bend or hammer it",
+   "why": "It's work-hardened, or it got too hot while annealing.",
+   "fix": "Anneal to a dull red as soon as it stiffens, and quench. Never hammer metal that's springing back.",
+   "ids": [
+    "annealing",
+    "work-hardening",
+    "forging-silver"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Edges crack in the rolling mill",
+   "why": "Reductions are too big or the stock is hard.",
+   "fix": "Take small passes and anneal as soon as it gets stiff.",
+   "ids": [
+    "rolling-mill",
+    "gold-stock"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Hammer marks I can't get rid of",
+   "why": "The hammer face is nicked, or blows were too heavy.",
+   "fix": "Polish the hammer face, then planish with light, overlapping blows.",
+   "ids": [
+    "tool-maintenance",
+    "planishing"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "My ring is the wrong size",
+   "why": "The blank length was measured from the inside diameter only.",
+   "fix": "Blank length = (inside diameter + metal thickness) × π. Stretch or cut and resolder to fix it.",
+   "ids": [
+    "jewellery-math",
+    "ring-sizing"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "The ring is cone-shaped",
+   "why": "It was hammered on the tapered mandrel from one side only.",
+   "fix": "Flip the ring end-to-end on the mandrel every few blows.",
+   "ids": [
+    "stacking-rings",
+    "ring-shank"
+   ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "Saw blades keep snapping",
+   "why": "The blade is too loose, tilted, or forced.",
+   "fix": "Tension the blade until it pings, keep it upright and let it cut on the down stroke.",
+   "ids": [
+    "piercing-saw"
+   ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "The drill skates off the mark",
+   "why": "There's no punch mark to start in.",
+   "fix": "Centre-punch first, keep the drill upright and use lubricant.",
+   "ids": [
+    "drilling"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "The stone is loose after setting",
+   "why": "The seat was too shallow or uneven, or the claws didn't reach past the girdle.",
+   "fix": "Cut the seat to the stone's angle with the right bur, then push claws and bezel down evenly.",
+   "ids": [
+    "bur-seats",
+    "prong-setting",
+    "bezel-setting"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "The stone sits crooked",
+   "why": "The seats were cut at different heights, or one side was pushed first.",
+   "fix": "Cut seats level, then push claws in opposite pairs.",
+   "ids": [
+    "claw-basket",
+    "prong-setting",
+    "tension-setting"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "The bezel pleated or wrinkled",
+   "why": "Too much bezel height, or one side was pushed all the way first.",
+   "fix": "Trim the bezel to just over the curve, then push north, south, east, west and work round evenly.",
+   "ids": [
+    "bezel-setting",
+    "irregular-bezel"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "I chipped a stone while setting",
+   "why": "Pressure on one point, a seat that's too small, or a fragile stone.",
+   "fix": "Check hardness and toughness first. Use gentle, even pressure and protect points with V-prongs.",
+   "ids": [
+    "gem-durability",
+    "fragile-stones",
+    "fancy-shape-setting"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "The casting is full of tiny holes",
+   "why": "Gas porosity: metal too hot, or investment not fully burned out. Shrinkage holes come from thin sprues.",
+   "fix": "Use the right metal and flask temperatures, finish the burnout, and use thicker sprues on heavy parts.",
+   "ids": [
+    "casting-defects",
+    "investing-burnout",
+    "wax-trees"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Parts of the casting are missing",
+   "why": "Short fill: metal or flask too cold, sprue too thin, or no vents.",
+   "fix": "Raise temperatures slightly, thicken the sprue and add vents to thin ends.",
+   "ids": [
+    "casting-defects",
+    "cuttlebone-casting",
+    "vacuum-casting"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Little metal balls on the surface",
+   "why": "Air bubbles stuck to the wax when investing.",
+   "fix": "Use a debubbliser, and vacuum the investment before and after pouring.",
+   "ids": [
+    "investing-burnout"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Fins of metal along the casting",
+   "why": "The investment cracked, from heating too fast or a cold flask.",
+   "fix": "Follow the burnout schedule and don't drop a hot flask into a cold place.",
+   "ids": [
+    "investing-burnout",
+    "casting-cleanup"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Polishing washed out my edges",
+   "why": "Too much pressure, or too coarse a compound held in one place.",
+   "fix": "Pre-finish with files and paper first. Polish lightly, keep the piece moving and below the wheel's centre.",
+   "ids": [
+    "polishing-motor",
+    "filing-finishing"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Scratches keep coming back",
+   "why": "A grit was skipped, or the last direction wasn't removed.",
+   "fix": "Work through every grit, changing direction each time until the old scratches are gone.",
+   "ids": [
+    "filing-finishing",
+    "satin-finishes"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "The patina is blotchy",
+   "why": "Grease or fingerprints on the metal.",
+   "fix": "Degrease with detergent and pumice until water sheets off, and handle with gloves.",
+   "ids": [
+    "patina",
+    "flame-patina"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Enamel cracked or popped off",
+   "why": "Too thick, no counter-enamel, or the metal was dirty.",
+   "fix": "Clean the metal, use thin coats and counter-enamel the back.",
+   "ids": [
+    "enamel-basics",
+    "sifted-enamel"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Enamel looks sugary or rough",
+   "why": "Underfired.",
+   "fix": "Fire again until it's glossy all over.",
+   "ids": [
+    "enamel-basics",
+    "torch-fired-enamel"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Colours look cloudy",
+   "why": "Grains weren't washed, or it was overfired.",
+   "fix": "Wash grains until the water is clear and fire just to gloss.",
+   "ids": [
+    "wet-packing",
+    "enamel-test-tiles"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "Chain links soldered together",
+   "why": "Too much solder, or the whole chain was heated.",
+   "fix": "Use tiny pallions, protect the neighbouring links, and heat just the link you're closing.",
+   "ids": [
+    "cable-chain",
+    "chain-repair"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "Jump rings open on their own",
+   "why": "They were pulled apart, or the ends don't meet.",
+   "fix": "Open by twisting sideways, close past the join and back, or solder them.",
+   "ids": [
+    "jump-rings",
+    "clasps-findings"
+   ]
+  }
+ ]
+}

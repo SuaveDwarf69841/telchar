@@ -88,6 +88,8 @@ const views = {
       <p class="muted small" style="margin:0">Every technique of metal and stone, from the first hammered gold to today. Learn it at the bench.</p></div>
       <div class="plate" style="--accent:var(--ember)"><div class="row">${ring(m / n)}<div><div class="eb" style="--accent:var(--ember)">Mastery</div>
       <h3 style="font-size:19px">${m} / ${C.techniques.length} techniques</h3><div class="lab">${P.marked.size} marked · ${C.eras.length} ages</div></div></div></div>
+      ${(C.fixes || []).length ? `<a class="plate" style="--accent:var(--rose)" href="#fix"><div class="row"><div class="hex" style="--accent:var(--rose);width:44px;height:44px;font-size:18px">?!</div>
+      <div class="grow"><h3>Something went wrong?</h3><div class="lab">Fix it: ${C.fixes.length} common problems, what causes them and how to fix them</div></div></div></a>` : ''}
       ${(C.paths || []).length ? `<div class="sec"><div class="eb">Guided curriculum</div><h2>Learning paths</h2></div>` + C.paths.map(p => {
         const done = p.steps.filter(id => P.mastered.has(id)).length, next = tech(p.steps.find(id => !P.mastered.has(id)));
         return `<a class="plate" style="--accent:${p.accent}" href="#p-${p.id}"><div class="row"><div class="hex" style="--accent:${p.accent};width:44px;height:44px;font-size:13px">${esc(p.glyph)}</div>
@@ -99,6 +101,15 @@ const views = {
         <h3 style="margin-top:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(d.name)}</h3><div class="lab">${l.filter(t => P.mastered.has(t.id)).length} / ${l.length} learned</div></a>`; }).join('')}</div>
       ${today ? `<div class="sec"><div class="eb" style="--accent:var(--gold)">Daily technique</div><h2>Today at the bench</h2></div>${techRow(today)}` : ''}
       ${marked.length ? `<div class="sec"><div class="eb" style="--accent:var(--rose)">Your queue</div><h2>Marked to study</h2></div>${marked.map(techRow).join('')}` : ''}`;
+  },
+  fix() {
+    const groups = [...new Set(C.fixes.map(f => f.group))];
+    return header('Fix it', 'What went wrong, why, and what to do', '#FF7A9A', true) +
+      `<p class="muted small" style="padding:0 20px">Find what you can see on the bench. Tap it for the cause and the fix, then open the guide.</p>` +
+      groups.map(g => `<div class="sec"><div class="eb" style="--accent:var(--rose)">${esc(g)}</div></div>` +
+        C.fixes.filter(f => f.group === g).map(f => `<details class="fixit"><summary>${esc(f.sym)}</summary>
+          <p><b>Why:</b> ${esc(f.why)}</p><p><b>Fix:</b> ${esc(f.fix)}</p>
+          <div>${f.ids.map(tech).filter(Boolean).map(t => `<a class="chip" href="#t-${t.id}">${esc(t.title)}</a>`).join('')}</div></details>`).join('')).join('');
   },
   codex() {
     return header('The Codex', `${C.techniques.length} techniques · ${C.disciplines.length} disciplines`, '#5FE3D6', false, `<a class="icon" href="#search" aria-label="Search">${ICON.search}</a>`) +

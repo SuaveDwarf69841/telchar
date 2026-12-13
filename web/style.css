@@ -262,3 +262,9 @@ select{font:16px var(--body);color:var(--ink);background:var(--panel);border:1px
 .phview{position:fixed;inset:0;z-index:60;background:rgba(2,4,8,.85);display:flex;align-items:center;justify-content:center;padding:16px}
 .phview .syswin{max-width:520px;width:100%;margin:0}.phview img{width:100%;max-height:60vh;object-fit:contain}
 .phview textarea{width:100%;box-sizing:border-box;margin:10px 0;min-height:60px;background:var(--deep,#0B1016);color:var(--text);border:1px solid var(--line);padding:8px;font:inherit}
+.fixit{margin:0 16px 8px;border:1px solid var(--line);background:color-mix(in srgb,var(--rose) 5%,transparent);padding:0}
+.fixit summary{cursor:pointer;padding:12px 14px;font-weight:600;list-style:none;position:relative;padding-right:34px}
+.fixit summary::after{content:"+";position:absolute;right:14px;top:10px;color:var(--rose);font:18px var(--mono)}
+.fixit[open] summary::after{content:"−"}
+.fixit p{margin:0 14px 8px;font-size:14px;line-height:1.5}
+.fixit div{padding:0 14px 12px}

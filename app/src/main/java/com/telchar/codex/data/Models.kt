@@ -102,6 +102,7 @@ data class Codex(
     val tables: List<RefTable>,
     val glossary: List<Term> = emptyList(),
     val tree: SkillTree? = null,
+    val fixes: List<Fix> = emptyList(),
 ) {
     private val techById = techniques.associateBy { it.id }
     private val eraById = eras.associateBy { it.id }
@@ -118,3 +119,6 @@ data class Codex(
 
 /** A video worth watching for a guide. */
 data class Video(val title: String, val url: String, val by: String = "")
+
+/** A common bench problem: what you see, why it happens, how to fix it, and the guides that teach the fix. */
+data class Fix(val group: String, val symptom: String, val why: String, val fix: String, val ids: List<String>)
