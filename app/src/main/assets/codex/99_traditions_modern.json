@@ -170,6 +170,102 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad kundan: thin foil burnished tight around each stone until it's held all round. Loose foil leaves gaps and the stone falls out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tight",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ loose",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        56,
+        78,
+        52,
+        44
+       ],
+       "f": "red",
+       "o": 0.7
+      },
+      {
+       "r": [
+        52,
+        74,
+        60,
+        52
+       ],
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "foil hugs the stone",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        212,
+        78,
+        52,
+        44
+       ],
+       "f": "red",
+       "o": 0.7
+      },
+      {
+       "p": "M206,70 L270,72 L270,128 L206,126 Z",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "loose foil: gaps",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "kundan setting"
@@ -562,6 +658,165 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad over guilloché: thin, clear transparent enamel lets the pattern sparkle. Thick or opaque enamel hides it completely.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ transparent",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ hidden",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M30,84 L38,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "p": "M38,84 L46,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "p": "M46,84 L54,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "p": "M54,84 L62,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "p": "M62,84 L70,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "p": "M70,84 L78,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "p": "M78,84 L86,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "p": "M86,84 L94,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "p": "M94,84 L102,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "p": "M102,84 L110,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "p": "M110,84 L118,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "p": "M118,84 L126,120",
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "blue",
+       "o": 0.35
+      },
+      {
+       "t": "pattern shows through",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "blue",
+       "o": 0.95
+      },
+      {
+       "t": "too thick: hidden",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "guilloche enamel"
@@ -772,6 +1027,86 @@
        "c": "muted",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad knotwork: the line goes strictly over, under, over, under all the way round. One missed crossing breaks the knot.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ alternating",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ broken",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,100 C50,70 114,130 114,100 C114,70 50,130 50,100 Z",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "over, under, over",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,100 C206,70 270,130 270,100 C270,70 206,130 206,100 Z",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        238,
+        100,
+        6
+       ],
+       "f": "red",
+       "o": 0.6
+      },
+      {
+       "t": "crossing broken",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -996,6 +1331,137 @@
        "c": "ember",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad resin: measured exactly, mixed slowly, warmed to clear bubbles, poured a little high and sanded flush. Guessed ratios stay sticky.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ measured",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ guessed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        86,
+        104,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        50,
+        92,
+        64,
+        18
+       ],
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "t": "clear, flush",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        86,
+        104,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        206,
+        96,
+        64,
+        14
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "c": [
+        216,
+        102,
+        2
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        232,
+        102,
+        2
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        250,
+        102,
+        2
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        262,
+        102,
+        2
+       ],
+       "f": "text"
+      },
+      {
+       "t": "bubbles, low, sticky",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -1238,6 +1704,101 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad anodising: degreased and etched titanium, voltage set and held. Fingerprints give blotchy colour; jumping the voltage mixes colours.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ blotchy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        32
+       ],
+       "f": "#4060C0"
+      },
+      {
+       "t": "even blue",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        32
+       ],
+       "f": "#4060C0"
+      },
+      {
+       "c": [
+        214,
+        98,
+        9
+       ],
+       "f": "#C0A040"
+      },
+      {
+       "c": [
+        256,
+        104,
+        7
+       ],
+       "f": "#B060A0"
+      },
+      {
+       "t": "blotchy colour",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "anodizing titanium niobium jewelry"
@@ -1416,6 +1977,101 @@
        "c": "mith",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad metal clay: dried completely, then fired at the full temperature and time. Moisture blows it apart; under-firing leaves it weak and crumbly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ fired fully",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ under-fired",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        24
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "fully sintered",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        24
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M216,96 l10,2 l6,8 l10,-2 l8,6",
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "p": "M232,80 l2,10 l-4,6",
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "c": [
+        250,
+        112,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "t": "under-fired: cracked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }

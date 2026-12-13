@@ -442,6 +442,97 @@
        "f": "mith"
       }
      ]
+    },
+    {
+     "cap": "Good vs bad seam: edges filed straight and meeting along the full length before soldering. A seam that only touches at the ends opens up when it's shaped.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tight",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,60 L114,60 L114,130 L50,130 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        82,
+        60,
+        82,
+        130
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "t": "full-length contact",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,60 L270,60 L270,130 L206,130 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M238,60 L234,95 L238,130",
+       "s": "void",
+       "w": 3
+      },
+      {
+       "p": "M238,60 L242,95 L238,130",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "gap in the middle",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Seamed cylinders and cones jewelry tutorial"
@@ -604,6 +695,93 @@
        "c": "muted",
        "a": "s",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad spoon: bowl and handle forged from one bar, the neck kept thick enough. A neck forged too thin bends the first time it's used.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ strong",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thin",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,100 Q40,80 64,80 Q84,80 84,100 Q84,118 64,118 Q40,118 40,100 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M84,98 L130,94 L130,102 L84,102 Z",
+       "f": "silver"
+      },
+      {
+       "t": "strong neck",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,100 Q196,80 220,80 Q240,80 240,100 Q240,118 220,118 Q196,118 196,100 Z",
+       "f": "silver"
+      },
+      {
+       "l": [
+        240,
+        100,
+        256,
+        99
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M256,96 L290,94 L290,102 L256,102 Z",
+       "f": "silver"
+      },
+      {
+       "t": "thin neck: bends",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -835,6 +1013,155 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad links: every link the same size, made on the same mandrel and checked on a gauge. Mixed links look uneven and hang crooked.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ mixed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        34,
+        90,
+        22,
+        20
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 6
+      },
+      {
+       "r": [
+        60,
+        90,
+        22,
+        20
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 6
+      },
+      {
+       "r": [
+        86,
+        90,
+        22,
+        20
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 6
+      },
+      {
+       "r": [
+        112,
+        90,
+        22,
+        20
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 6
+      },
+      {
+       "t": "all the same",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        190,
+        90,
+        22,
+        20
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 6
+      },
+      {
+       "r": [
+        216,
+        86,
+        28,
+        28
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 6
+      },
+      {
+       "r": [
+        248,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 6
+      },
+      {
+       "r": [
+        270,
+        88,
+        22,
+        24
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 6
+      },
+      {
+       "t": "mixed sizes",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Link bracelets jewelry tutorial"
@@ -1014,6 +1341,91 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad clip: the hinge springs closed with firm, comfortable pressure, the pad smooth. Too strong pinches; too weak falls off.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ balanced",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ too tight",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,70 Q90,70 100,100 Q90,130 50,130",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        50,
+        100,
+        10
+       ],
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "t": "firm, comfortable",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,70 Q246,70 256,100 Q246,130 206,130",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M206,96 L222,96 L222,104 L206,104",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "pinches or falls off",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Clip and omega earring backs jewelry tutorial"
@@ -1184,6 +1596,103 @@
        "c": "ink",
        "a": "m",
        "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad fancy shapes: V-prongs protect pear and marquise points, the seat traced to the stone's outline. Round claws at the points leave them bare and they chip.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ protected",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ chipped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,100 Q82,64 124,100 Q82,136 40,100 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M32,92 L42,100 L32,108 M132,92 L122,100 L132,108",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "V-prongs on points",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,100 Q238,64 280,100 Q238,136 196,100 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        226,
+        80,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        250,
+        120,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M196,100 l6,-3 l-2,6",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "bare points: chipped",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
       }
      ]
     }
@@ -1710,6 +2219,283 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad micro pavé: tiny beads raised and pushed over each girdle under a microscope, stones in neat rows. By eye, beads miss and stones fall out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ secure",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lost stones",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        44,
+        92,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        44,
+        108,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        60,
+        92,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        60,
+        108,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        76,
+        92,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        76,
+        108,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        92,
+        92,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        92,
+        108,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        108,
+        92,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        108,
+        108,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        124,
+        92,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        124,
+        108,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "neat rows, beaded",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        200,
+        92,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        200,
+        108,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        216,
+        92,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        216,
+        108,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        232,
+        108,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        248,
+        92,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        248,
+        108,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        264,
+        92,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        280,
+        92,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        280,
+        108,
+        6
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        232,
+        92,
+        6
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        264,
+        108,
+        6
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "missing stones",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "micro pave setting"
@@ -2039,6 +2825,141 @@
        "w": 1
       }
      ]
+    },
+    {
+     "cap": "Good vs bad commission: a signed sketch, written price, deposit and deadline before you start. A handshake brief leads to arguments over what was agreed.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ written",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ verbal",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        50,
+        54,
+        64,
+        76
+       ],
+       "s": "text",
+       "w": 2
+      },
+      {
+       "l": [
+        58,
+        68,
+        106,
+        68
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        58,
+        80,
+        106,
+        80
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        58,
+        92,
+        106,
+        92
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        58,
+        104,
+        106,
+        104
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M60,120 Q70,112 80,120 Q90,128 100,118",
+       "s": "blue",
+       "w": 1.5
+      },
+      {
+       "t": "signed brief",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        206,
+        54,
+        64,
+        76
+       ],
+       "s": "muted",
+       "w": 2,
+       "o": 0.5
+      },
+      {
+       "t": "?",
+       "x": 238,
+       "y": 100,
+       "c": "red",
+       "a": "m",
+       "z": 28
+      },
+      {
+       "t": "verbal only",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "jewelry commission process client"
@@ -2255,6 +3176,135 @@
        "w": 1
       }
      ]
+    },
+    {
+     "cap": "Good vs bad pricing: metal, stones, every hour at your rate, overheads and margin. Pricing by gut forgets hours and loses money on every piece.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ costed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ guessed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        120,
+        84,
+        18
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        40,
+        100,
+        84,
+        18
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "r": [
+        40,
+        80,
+        84,
+        18
+       ],
+       "f": "gold",
+       "o": 0.7
+      },
+      {
+       "r": [
+        40,
+        60,
+        84,
+        18
+       ],
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "t": "every cost covered",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        120,
+        84,
+        18
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        196,
+        100,
+        84,
+        18
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "hours?",
+       "x": 238,
+       "y": 80,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "labour forgotten",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "how to price handmade jewelry"
@@ -2441,6 +3491,112 @@
        "t": "camera",
        "x": 160,
        "y": 178,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Good vs bad photo: soft, even light from a light tent, a plain background, sharp focus. Direct flash gives harsh glare and lost detail.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ soft",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ glare",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        60,
+        84,
+        70
+       ],
+       "f": "#E8E8EC",
+       "o": 0.25
+      },
+      {
+       "c": [
+        82,
+        100,
+        18
+       ],
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "soft, even light",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        60,
+        84,
+        70
+       ],
+       "f": "#3A3A44"
+      },
+      {
+       "c": [
+        238,
+        100,
+        18
+       ],
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "c": [
+        246,
+        92,
+        6
+       ],
+       "f": "#FFFFFF"
+      },
+      {
+       "t": "flash glare",
+       "x": 238,
+       "y": 150,
        "c": "muted",
        "a": "m",
        "z": 9
