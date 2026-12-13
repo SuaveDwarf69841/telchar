@@ -209,7 +209,7 @@
    "group": "Casting",
    "sym": "Little metal balls on the surface",
    "why": "Air bubbles stuck to the wax when investing.",
-   "fix": "Use a debubbliser, and vacuum the investment before and after pouring.",
+   "fix": "Use a debubbliser, and vacuum the investment after mixing and again once it's poured into the flask.",
    "ids": [
     "investing-burnout"
    ]
@@ -218,7 +218,7 @@
    "group": "Casting",
    "sym": "Fins of metal along the casting",
    "why": "The investment cracked, from heating too fast or a cold flask.",
-   "fix": "Follow the burnout schedule and don't drop a hot flask into a cold place.",
+   "fix": "Follow the burnout schedule and don't move a hot flask somewhere cold.",
    "ids": [
     "investing-burnout",
     "casting-cleanup"
@@ -469,7 +469,7 @@
    "group": "Casting",
    "sym": "Wax models won't cast thin parts",
    "why": "Walls are under about 0.6 mm or sprued at the wrong end.",
-   "fix": "Thicken walls and sprue to the thickest part so metal feeds the thin areas last.",
+   "fix": "Thicken walls to at least 0.6 mm, and sprue into the thickest part so it keeps being fed as it shrinks.",
    "ids": [
     "wax-building",
     "wax-trees"
