@@ -55,6 +55,8 @@ Open the sidebar in the 3D view (`N`) and pick the **Telchar** tab, or use *Add 
 
 **Render studio.** True-to-alloy metal materials (yellow, rose and white golds, platinum, palladium, silver, copper, brass, titanium) in polished, satin, brushed, sandblast and hammered finishes, gem materials with dispersion and colour by depth, three lighting rigs (Softbox, Catalogue white, Forge dark) built from a procedural light tent, a seamless floor, a 100 mm macro camera framed on the piece, draft, preview and final quality, and a turntable.
 
+**Pieces from the app.** In the Telchar app, a ring or setting guide's design sheet can send a `.tpiece` file. *Open app piece* (Add > Telchar, or the Print & Cast panel) builds it here: the shank at the same size, profile, widths, thicknesses, metal and finish, plus the stone in its prongs or bezel when there is one. The format is described in the main README.
+
 **Print and cast.** Watertight binary STL in millimetres, scaled up for casting shrinkage, with the same header as the app. STL import for files from the app or any other CAD.
 
 ## Files

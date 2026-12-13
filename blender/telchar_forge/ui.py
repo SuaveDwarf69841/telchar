@@ -342,6 +342,7 @@ class TELCHAR_PT_export(_P, bpy.types.Panel):
         L.prop(st, "shrink")
         L.operator("telchar.export_stl", icon="EXPORT")
         L.operator("telchar.import_stl", icon="IMPORT")
+        L.operator("telchar.open_piece", icon="FILE_TICK")
 
 
 class TELCHAR_MT_add(bpy.types.Menu):
@@ -350,6 +351,8 @@ class TELCHAR_MT_add(bpy.types.Menu):
 
     def draw(self, context):
         L = self.layout
+        L.operator("telchar.open_piece", text="Piece from the app…", icon="FILE_TICK")
+        L.separator()
         L.operator("telchar.add_shank", icon="MESH_TORUS")
         L.operator("telchar.add_bangle", text="Bangle", icon="MESH_CIRCLE")
         L.operator("telchar.add_bangle", text="Open cuff", icon="MESH_CIRCLE").cuff = True

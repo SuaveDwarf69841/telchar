@@ -1194,7 +1194,104 @@ class TELCHAR_OT_chain(bpy.types.Operator):
         return {"FINISHED"}
 
 
-CLASSES = (TELCHAR_OT_add_bangle, TELCHAR_OT_add_bail, TELCHAR_OT_add_post, TELCHAR_OT_chain,
+SHAPE_PRESET = {
+    "round": "round_brilliant", "oval": "oval_brilliant", "pear": "pear_brilliant", "marquise": "marquise_brilliant",
+    "cushion": "cushion_brilliant", "princess": "princess", "trillion": "trillion", "emerald": "emerald_step",
+    "asscher": "asscher", "baguette": "baguette", "cabochon": "cabochon", "single": "single_cut", "rose": "rose_cut",
+}
+
+
+def _index_by_name(table, name, fallback):
+    key = (name or "").strip().lower()
+    for i, row in enumerate(table):
+        if row[0].lower() == key:
+            return i
+    return fallback
+
+
+def open_piece(context, piece, report=lambda *a: None):
+    """Build a piece described by a Telchar app .tpiece dict. Returns (shank, gem or None)."""
+    if piece.get("telchar_piece") != 1:
+        raise ValueError("Not a Telchar piece file (telchar_piece must be 1)")
+    sh = piece.get("shank") or {}
+    profile = sh.get("profile", "COMFORT")
+    if profile not in {p[0] for p in props.PROFILES}:
+        report({"WARNING"}, f"Unknown profile {profile}, using comfort")
+        profile = "COMFORT"
+    metal = _index_by_name(data.METALS, sh.get("metal"), 4)
+    if sh.get("metal") and data.METALS[metal][0].lower() != str(sh.get("metal")).lower():
+        report({"WARNING"}, f"Unknown metal {sh.get('metal')}, using 18k yellow")
+    finish = sh.get("finish", "POLISHED")
+    if finish not in {f[0] for f in props.FINISHES}:
+        finish = "POLISHED"
+    for o in context.selected_objects:
+        o.select_set(False)
+    bpy.ops.telchar.add_shank(us=float(sh.get("us", 7.0)), profile=profile)
+    shank = context.active_object
+    t = shank.telchar
+    props._busy.add(shank.name)
+    try:
+        for k in ("width_top", "width_bottom", "thick_top", "thick_bottom"):
+            if sh.get(k) is not None:
+                setattr(t, k, float(sh[k]))
+        t.metal = str(metal)
+        t.finish = finish
+    finally:
+        props._busy.discard(shank.name)
+    props.rebuild(shank)
+    studio.assign_metal(shank, metal, finish)
+    title = (piece.get("from") or {}).get("title")
+    if title:
+        shank.name = f"{title} · shank"
+    st = piece.get("stone")
+    gem = None
+    if st:
+        sc = context.scene.telchar
+        shape = st.get("shape", "round")
+        sc.preset = SHAPE_PRESET.get(shape, "round_brilliant")
+        gi = _index_by_name(data.GEMS, st.get("gem"), 0)
+        sc.new_gem = str(gi)
+        sc.new_size = float(st.get("size", 6.5))
+        head = st.get("head", "PRONGS")
+        if head not in ("PRONGS", "BEZEL", "NONE"):
+            head = "PRONGS"
+        context.view_layer.objects.active = shank
+        bpy.ops.telchar.add_gem(head=head)
+        gem = context.active_object
+        ratio = float(st.get("ratio") or 1.0)
+        if shape not in ("round",) and ratio >= 1.0 and abs(gem.telchar.ratio - ratio) > 1e-6:
+            gem.telchar.ratio = ratio
+        for o in bpy.data.objects:
+            if o.telchar.kind in ("PRONGS", "BEZEL") and o.telchar.target == gem:
+                props._busy.add(o.name)
+                o.telchar.metal, o.telchar.finish = str(metal), finish
+                props._busy.discard(o.name)
+                studio.assign_metal(o, metal, finish)
+    _select_only(context, shank)
+    return shank, gem
+
+
+class TELCHAR_OT_open_piece(bpy.types.Operator, ImportHelper):
+    bl_idname = "telchar.open_piece"
+    bl_label = "Open app piece"
+    bl_description = "Build a ring sent from the Telchar app (.tpiece): shank, stone and its setting"
+    bl_options = {"REGISTER", "UNDO"}
+    filename_ext = ".tpiece"
+    filter_glob: StringProperty(default="*.tpiece;*.json", options={"HIDDEN"})
+
+    def execute(self, context):
+        try:
+            with open(self.filepath, encoding="utf-8") as fh:
+                piece = json.load(fh)
+            shank, gem = open_piece(context, piece, self.report)
+        except (OSError, ValueError) as exc:
+            self.report({"ERROR"}, str(exc))
+            return {"CANCELLED"}
+        self.report({"INFO"}, f"Opened {shank.name}" + (f" with {gem.name}" if gem else ""))
+        return {"FINISHED"}
+
+
+CLASSES = (TELCHAR_OT_open_piece, TELCHAR_OT_add_bangle, TELCHAR_OT_add_bail, TELCHAR_OT_add_post, TELCHAR_OT_chain,
            TELCHAR_OT_check_walls, TELCHAR_OT_check_stones, TELCHAR_OT_engrave, TELCHAR_OT_setup_scene, TELCHAR_OT_apply_theme, TELCHAR_OT_add_shank, TELCHAR_OT_add_gem,
            TELCHAR_OT_load_preset, TELCHAR_OT_tier_edit, TELCHAR_OT_export_diagram, TELCHAR_OT_design_io,
            TELCHAR_OT_light_return, TELCHAR_OT_optimise, TELCHAR_OT_add_setting, TELCHAR_OT_cut_seats,
