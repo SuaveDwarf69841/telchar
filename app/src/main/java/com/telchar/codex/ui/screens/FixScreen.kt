@@ -12,11 +12,14 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import kotlinx.coroutines.launch
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.SpanStyle
@@ -40,8 +43,12 @@ fun FixScreen(nav: Nav) {
     val codex = LocalCodex.current
     val open = remember { mutableStateListOf<String>() }
     val groups = codex.fixes.groupBy { it.group }
+    val list = rememberLazyListState()
+    val scope = rememberCoroutineScope()
+    // Header, intro and chips come first; each group is then one title item plus its problems.
+    val groupStart = groups.keys.runningFold(3) { at, g -> at + 1 + groups.getValue(g).size }
     ScreenBox {
-        LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
+        LazyColumn(state = list, contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header("Fix it", "What went wrong, why, and what to do", accent = Forge.Rose, onBack = { nav.back() }) }
             item {
                 Text(
@@ -50,6 +57,22 @@ fun FixScreen(nav: Nav) {
                     color = Forge.Muted,
                     modifier = Modifier.padding(horizontal = 20.dp, vertical = 6.dp),
                 )
+            }
+            item {
+                FlowRow(Modifier.padding(horizontal = 20.dp)) {
+                    groups.keys.forEachIndexed { i, g ->
+                        Text(
+                            "$g · ${groups.getValue(g).size}",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = Forge.Rose,
+                            modifier = Modifier
+                                .padding(end = 6.dp, top = 6.dp)
+                                .border(1.dp, Forge.Line, PlateShape)
+                                .clickable { scope.launch { list.animateScrollToItem(groupStart[i]) } }
+                                .padding(horizontal = 8.dp, vertical = 5.dp),
+                        )
+                    }
+                }
             }
             groups.forEach { (group, fixes) ->
                 item(key = "g-$group") {
