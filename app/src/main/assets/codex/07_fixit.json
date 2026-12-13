@@ -1149,6 +1149,27 @@
     "fragile-stones",
     "gem-durability"
    ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Flattened filigree wire looks dull instead of sparkly",
+   "why": "The twisted wire was rolled too flat, which wipes out the twist, or it was not annealed and cracked.",
+   "fix": "Anneal the twisted wire, then roll it only lightly so the twist still shows as a bead along each edge; test a short length first.",
+   "ids": [
+    "filigree-wire",
+    "filigree-basics"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "Remelted gold scrap came out brittle",
+   "why": "Soft solder, steel, emery or other dirt in the scrap contaminated the melt.",
+   "fix": "Pick out anything with soft solder, pull steel out with a magnet, use clean scrap with fresh flux in a clean crucible, and mix in some new metal. Send doubtful scrap to a refiner.",
+   "ids": [
+    "lemel-and-refining",
+    "karat-alloying",
+    "crucible-melting"
+   ]
   }
  ]
 }
