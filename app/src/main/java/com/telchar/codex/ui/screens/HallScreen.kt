@@ -120,6 +120,20 @@ fun HallScreen(nav: Nav) {
             }
             item { RecallPlate(nav) }
             item {
+                val attempts by com.telchar.codex.ui.LocalPractice.current.attempts
+                Plate(Modifier.padding(horizontal = 16.dp).padding(top = 12.dp).testTag("practice-log"), accent = Forge.Silver, onClick = { nav.practiceLog() }) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) {
+                            Eyebrow("Practice log", color = Forge.Silver)
+                            Spacer(Modifier.height(4.dp))
+                            Text(if (attempts.isEmpty()) "Log your first attempt" else "${attempts.size} attempts logged", style = MaterialTheme.typography.titleLarge, color = Forge.Text)
+                            Text("Grade your pieces against each guide's checks", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
+                        }
+                        Text("Open ›", style = MaterialTheme.typography.labelLarge, color = Forge.Silver)
+                    }
+                }
+            }
+            item {
                 Plate(Modifier.padding(horizontal = 16.dp).padding(top = 12.dp).testTag("troubles"), accent = Forge.Ember, onClick = { nav.troubleshooter() }) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {

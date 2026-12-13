@@ -12,6 +12,7 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 - **Recall:** spaced-repetition drills built from the codex. Every spec, temperature and warning in a guide becomes a four-choice card, and cards come back just as they start to fade (1, 3, 7, 14, 30, 60 days). Your deck grows from the guides you read, mark, practise and master; "Drill ›" on a guide tests you on that guide alone.
 - **Troubleshooter:** "What went wrong?" 30 bench problems (firescale, porosity, solder that won't flow, loose stones, cracked enamel and more) with what you see, likely causes most common first, the fix for each, how to avoid it next time and the guides that teach the cure. Guides list the problems they cure.
 - **Styles atlas:** 21 styles from Etruscan granulation and Byzantine cloisonné to Art Deco, Retro and Brutalist, each with what to look for on a piece, a bench note, its age and the techniques that made it, plus an "Identify the style" quiz on the same spaced schedule as Recall.
+- **Practice log:** log an attempt at any guide's practice exercises, tick the self-checks your piece passes, add time and notes. Each attempt is graded (Keep at it, Getting it, Nearly there, Bench-proven) and lists the checks to aim for next time; a fully passed attempt offers to mark the technique mastered. The hall keeps your bench record.
 - **Search** across every technique and age.
 
 ## Install

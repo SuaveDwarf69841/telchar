@@ -89,6 +89,17 @@ class SmokeTest {
         scrollTo("Next skills"); tap("Next skills"); sees("Your route"); tap("Abandon"); sees("Core skills"); shot("09-next-skills")
     }
 
+    @Test fun practiceLog() {
+        tap("Codex"); tap("Silversmithing"); rule.waitForIdle()
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Annealing", substring = true))
+        rule.onAllNodesWithText("Annealing", substring = true).onFirst().performClick()
+        rule.waitForIdle()
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Log a practice attempt"))
+        tap("Log a practice attempt"); sees("Practice log", substring = true)
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Save ›"))
+        tap("Save ›"); sees("Logged"); shot("13-practice")
+    }
+
     @Test fun recall() {
         // a fresh install has studied nothing, so the deck starts from the first learning path
         sees("Recall · spaced repetition"); tap("Review ›"); sees("Card 1 of", substring = true)

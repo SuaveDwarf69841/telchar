@@ -44,6 +44,7 @@ import com.telchar.codex.ui.theme.Forge
 val LocalCodex = staticCompositionLocalOf<Codex> { error("Codex not loaded") }
 val LocalProgress = staticCompositionLocalOf<ProgressStore> { error("Progress not loaded") }
 val LocalJournal = staticCompositionLocalOf<com.telchar.codex.data.JournalStore> { error("Journal not loaded") }
+val LocalPractice = staticCompositionLocalOf<com.telchar.codex.data.PracticeStore> { error("Practice not loaded") }
 val LocalRecall = staticCompositionLocalOf<com.telchar.codex.data.RecallStore> { error("Recall not loaded") }
 
 private data class Tab(val route: String, val label: String, val icon: ImageVector)
@@ -67,6 +68,8 @@ class Nav(private val c: NavHostController) {
     fun level(n: Int) = c.navigate("level/$n")
     fun achievements() = c.navigate("achievements")
     /** "due" for today's review, or a technique id to drill that guide. */
+    fun practice(id: String) = c.navigate("practice/$id")
+    fun practiceLog() = c.navigate("practice-log")
     fun styles() = c.navigate("styles")
     fun style(id: String) = c.navigate("style/$id")
     fun troubleshooter() = c.navigate("troubles")
@@ -86,12 +89,13 @@ fun TelcharApp() {
     val progress = remember { ProgressStore(context.applicationContext) }
     val journal = remember { com.telchar.codex.data.JournalStore(context.applicationContext) }
     val recall = remember { com.telchar.codex.data.RecallStore(context.applicationContext) }
+    val practice = remember { com.telchar.codex.data.PracticeStore(context.applicationContext) }
     val controller = rememberNavController()
     val nav = remember(controller) { Nav(controller) }
     val backStack by controller.currentBackStackEntryAsState()
     val current = backStack?.destination?.route
 
-    CompositionLocalProvider(LocalCodex provides codex, LocalProgress provides progress, LocalJournal provides journal, LocalRecall provides recall) {
+    CompositionLocalProvider(LocalCodex provides codex, LocalProgress provides progress, LocalJournal provides journal, LocalRecall provides recall, LocalPractice provides practice) {
         Scaffold(
             containerColor = Forge.Void,
             bottomBar = {
@@ -126,6 +130,8 @@ fun TelcharApp() {
                 composable("era/{id}") { EraScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("path/{id}") { PathScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("level/{n}") { com.telchar.codex.ui.screens.LevelScreen(nav, it.arguments?.getString("n")?.toIntOrNull() ?: 1) }
+                composable("practice/{id}") { com.telchar.codex.ui.screens.PracticeScreen(nav, it.arguments?.getString("id").orEmpty()) }
+                composable("practice-log") { com.telchar.codex.ui.screens.PracticeLogScreen(nav) }
                 composable("styles") { com.telchar.codex.ui.screens.StylesScreen(nav) }
                 composable("style/{id}") { com.telchar.codex.ui.screens.StyleScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("troubles") { com.telchar.codex.ui.screens.TroubleshooterScreen(nav) }
