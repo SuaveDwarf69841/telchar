@@ -1231,6 +1231,25 @@
     "script-engraving",
     "polishing-motor"
    ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Byzantine weave won't lock or is floppy",
+   "why": "The rings have the wrong aspect ratio (inside diameter divided by wire thickness) for the weave.",
+   "fix": "Aim for an aspect ratio of about 3.3 to 3.6 for Byzantine. If it is floppy, use a smaller mandrel; if it will not close up, use a slightly larger one. Make a short test section first.",
+   "ids": [
+    "byzantine-chain",
+    "jump-rings"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "A cabochon looks lopsided or flat-topped",
+   "why": "The dome was ground more on one side, or the top was left flat while shaping the sides.",
+   "fix": "Keep turning the dop stick as you grind, check the profile against the light from two directions, and blend the top into the sides with light, rolling strokes.",
+   "ids": [
+    "cabochon-cutting"
+   ]
   }
  ]
 }
