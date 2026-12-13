@@ -106,7 +106,8 @@ const views = {
     const groups = [...new Set(C.fixes.map(f => f.group))];
     return header('Fix it', 'What went wrong, why, and what to do', '#FF7A9A', true) +
       `<p class="muted small" style="padding:0 20px">Find what you can see on the bench. Tap it for the cause and the fix, then open the guide.</p>` +
-      groups.map(g => `<div class="sec"><div class="eb" style="--accent:var(--rose)">${esc(g)}</div></div>` +
+      `<div style="padding:0 20px 4px">${groups.map((g, i) => `<button class="chip" data-jump="fg-${i}" style="background:none;cursor:pointer">${esc(g)} · ${C.fixes.filter(f => f.group === g).length}</button>`).join('')}</div>` +
+      groups.map((g, i) => `<div class="sec" id="fg-${i}"><div class="eb" style="--accent:var(--rose)">${esc(g)}</div></div>` +
         C.fixes.filter(f => f.group === g).map(f => fixCard(f)).join('')).join('');
   },
   codex() {
@@ -680,6 +681,8 @@ function route(keepScroll) {
 }
 window.addEventListener('hashchange', () => { hist.push(location.hash); route(false); });
 S.addEventListener('click', ev => {
+  const jb = ev.target.closest('[data-jump]');
+  if (jb) { const el = document.getElementById(jb.dataset.jump); if (el) S.scrollTop += el.getBoundingClientRect().top - S.getBoundingClientRect().top - 8; return; }
   const b = ev.target.closest('[data-roll],[data-timer],[data-timerstop],[data-title],[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel],[data-goal],[data-project],[data-gototree]');
   if (!b) return;
   if (b.dataset.treeview) { TREE.view = b.dataset.treeview; store.set('treeView', TREE.view); route(true); return; }
