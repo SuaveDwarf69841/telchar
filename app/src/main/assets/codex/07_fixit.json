@@ -1129,6 +1129,26 @@
     "graver-sharpening",
     "hand-engraving"
    ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Wrapped wire is kinked and marked",
+   "why": "The wire was gripped too hard with toothed or bare steel pliers, or bent back over itself.",
+   "fix": "Use smooth-jawed or nylon-coated pliers, plan each bend so you never have to undo it, and straighten new wire by pulling it through a cloth or nylon pliers first.",
+   "ids": [
+    "wire-wrapping",
+    "work-hardening"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "An opal developed fine surface cracks",
+   "why": "Crazing: the opal lost water after a sudden change of temperature or humidity, or it was an unstable stone.",
+   "fix": "Buy opals from sellers who have held them for months, keep them away from heat, bright sun and ultrasonic cleaners, and never soak them in oil or harsh liquids.",
+   "ids": [
+    "fragile-stones",
+    "gem-durability"
+   ]
   }
  ]
 }
