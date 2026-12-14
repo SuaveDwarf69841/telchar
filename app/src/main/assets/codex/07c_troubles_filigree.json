@@ -1,0 +1,306 @@
+{
+ "troubles": [
+  {
+   "id": "filigree-falls-out",
+   "area": "Filigree and granulation",
+   "symptom": "Filigree infill falls out after soldering",
+   "sign": "Scrolls drop out when the panel is pickled, tapped or domed, leaving empty cells or gaps along the frame.",
+   "causes": [
+    {
+     "c": "The motifs were loose in the frame, so there was nothing for the solder to join.",
+     "fix": "Refit with motifs that need a slight push to seat. Turn the panel over and tap it before fluxing; anything that moves must be remade."
+    },
+    {
+     "c": "Flux boiled and lifted the motifs as it dried, so they were soldered out of place or not at all.",
+     "fix": "Thin the flux with up to a third alcohol or let it dry slowly away from the flame before heating."
+    },
+    {
+     "c": "Too little solder, or the heat came off before the powder flashed.",
+     "fix": "Add a pinch of powder to the bare joints and heat until the powder turns from grainy to mirror-bright."
+    },
+    {
+     "c": "The frame was lower than the fill ribbon, so motifs only touched the frame at an edge.",
+     "fix": "Make frames at least as tall as the fill ribbon is wide."
+    }
+   ],
+   "prevent": [
+    "Tap test every panel before flux.",
+    "Make cells no wider than about 10 mm."
+   ],
+   "see": [
+    "filigree-basics",
+    "filigree-scrolls",
+    "filigree-soldering",
+    "filigree-frames"
+   ]
+  },
+  {
+   "id": "filigree-flooded",
+   "area": "Filigree and granulation",
+   "symptom": "Solder floods the filigree lace",
+   "sign": "Openings fill with solder, the twist pattern disappears under a smooth skin, and the piece looks heavy.",
+   "causes": [
+    {
+     "c": "Too much powder sprinkled over the panel.",
+     "fix": "Use a light, even dusting; you should still see bare metal between the grains. Remove floods with a fine graver or a needle file only where they show."
+    },
+    {
+     "c": "Powder sprinkled after the flux was already hot, so it clumped in pools.",
+     "fix": "Dust the powder onto dry, cold flux, then heat."
+    },
+    {
+     "c": "The piece was held at temperature after the flash, so solder kept running into the openings.",
+     "fix": "Take the flame off the moment the flash crosses the panel."
+    }
+   ],
+   "prevent": [
+    "Use a salt shaker or folded paper for an even dusting.",
+    "Do a test panel to learn how much powder your mix needs."
+   ],
+   "see": [
+    "filigree-soldering",
+    "filigree-basics",
+    "applied-filigree"
+   ]
+  },
+  {
+   "id": "powder-balls",
+   "area": "Filigree and granulation",
+   "symptom": "Powder solder balls up instead of flowing",
+   "sign": "Shiny little balls sit on the wires or roll off into the corners, and the joints are still open.",
+   "causes": [
+    {
+     "c": "The wires weren't hot enough. The flame melted the solder before the metal round it reached flow temperature.",
+     "fix": "Heat the frame and the whole panel first, from below, and let the solder follow the heat."
+    },
+    {
+     "c": "The flux was exhausted or the metal was dirty.",
+     "fix": "Pickle, rinse and reflux. Clean wire with a brass brush and soapy water before assembly."
+    },
+    {
+     "c": "Coarse filings, too big for the joints.",
+     "fix": "Sieve the filings and use only the fine fraction for filigree."
+    }
+   ],
+   "prevent": [
+    "Pickle between every firing.",
+    "Keep powder in a closed, labelled jar."
+   ],
+   "see": [
+    "filigree-soldering",
+    "solder-troubleshooting"
+   ]
+  },
+  {
+   "id": "flux-lifts-wires",
+   "area": "Filigree and granulation",
+   "symptom": "Wires jump out of place as the flux heats",
+   "sign": "Scrolls tip up, lift off a backing or pop out of the frame in the first few seconds of heating.",
+   "causes": [
+    {
+     "c": "Wet flux boiled under the wires.",
+     "fix": "Dry the flux slowly at a distance with a soft flame, or thin it with alcohol and burn the alcohol off first, standing back."
+    },
+    {
+     "c": "Glue that hadn't dried trapped water under the wire.",
+     "fix": "Let gum tragacanth or glue dry fully before heating."
+    },
+    {
+     "c": "Borax swelled as it lost its water.",
+     "fix": "Use a liquid flux rather than a thick borax paste for fine wire, or pre-fuse the borax and grind it."
+    }
+   ],
+   "prevent": [
+    "Start heating from far away and come in slowly."
+   ],
+   "see": [
+    "filigree-soldering",
+    "applied-filigree"
+   ]
+  },
+  {
+   "id": "twist-snaps",
+   "area": "Filigree and granulation",
+   "symptom": "Twisted wire snaps or twists unevenly",
+   "sign": "The wire breaks near the vice or the hook while twisting, or the finished twist has loose and tight sections.",
+   "causes": [
+    {
+     "c": "The wire wasn't fully annealed before twisting.",
+     "fix": "Anneal it to a dull glow and quench before twisting. A break in the first 15–20 turns almost always means hard wire."
+    },
+    {
+     "c": "Over-twisting work-hardened it until it cracked.",
+     "fix": "Stop as soon as the twist is tight and even; anneal before twisting further."
+    },
+    {
+     "c": "Slack in the wire while turning.",
+     "fix": "Keep it taut throughout and keep the tension on as you unhook it. Anneal and pull it gently straight to even it out."
+    }
+   ],
+   "prevent": [
+    "Count drill turns so every batch matches."
+   ],
+   "see": [
+    "twisted-wire",
+    "filigree-wire"
+   ]
+  },
+  {
+   "id": "ribbon-splits",
+   "area": "Filigree and granulation",
+   "symptom": "Flattened filigree ribbon splits or varies in width",
+   "sign": "The rolled twist opens along the seam between strands, or the ribbon is wide in places and narrow in others.",
+   "causes": [
+    {
+     "c": "Rolled too thin in one pass.",
+     "fix": "Roll in two or three passes, closing the rolls a little each time, and stop at about 0.2–0.25 mm thick."
+    },
+    {
+     "c": "Uneven twist going into the mill.",
+     "fix": "Anneal and stretch the twist straight before rolling; a tight spot rolls narrow, a loose one wide."
+    },
+    {
+     "c": "The twist was hard from twisting.",
+     "fix": "Anneal between twisting and rolling."
+    }
+   ],
+   "prevent": [
+    "Run a short test piece first and measure it."
+   ],
+   "see": [
+    "filigree-wire",
+    "rolling-mill"
+   ]
+  },
+  {
+   "id": "filigree-panel-warps",
+   "area": "Filigree and granulation",
+   "symptom": "Filigree panel warps when soldered",
+   "sign": "A flat panel comes out of the fire curled, rocking on the bench or bowed in the middle.",
+   "causes": [
+    {
+     "c": "Uneven heat: one side reached temperature long before the other.",
+     "fix": "Heat the whole panel from below on a mesh, moving the flame in circles."
+    },
+    {
+     "c": "The frame wasn't flat before filling.",
+     "fix": "Flatten and check the frame on a steel block before the fill goes in."
+    },
+    {
+     "c": "Fill packed tighter on one side than the other, so it pushed the frame out of shape.",
+     "fix": "Pack evenly. Tap a warped panel flat with a rawhide mallet on a wooden block after annealing."
+    }
+   ],
+   "prevent": [
+    "Lay a flat frame on a flat surface for soldering."
+   ],
+   "see": [
+    "filigree-frames",
+    "filigree-soldering"
+   ]
+  },
+  {
+   "id": "filigree-cracks-forming",
+   "area": "Filigree and granulation",
+   "symptom": "Filigree joints crack when domed or bent",
+   "sign": "Joints click open, scrolls separate from the frame or the panel tears when it's domed or bent round a mandrel.",
+   "causes": [
+    {
+     "c": "Not annealed before forming.",
+     "fix": "Anneal to a dull glow and quench before every forming stage."
+    },
+    {
+     "c": "Formed too far in one go.",
+     "fix": "Start in a wide, shallow depression and go deeper a little at a time with wooden punches."
+    },
+    {
+     "c": "Joints that never took, hidden by flux glass.",
+     "fix": "Pickle and check against a light before forming, and resolder any open joints first."
+    }
+   ],
+   "prevent": [
+    "Solder a heavier ring round panels that will be domed deep."
+   ],
+   "see": [
+    "filigree-doming",
+    "filigree-beads",
+    "filigree-ring"
+   ]
+  },
+  {
+   "id": "filigree-dull-crevices",
+   "area": "Filigree and granulation",
+   "symptom": "Filigree stays dull or grey in the crevices",
+   "sign": "After pickling the high points brighten, but the gaps between wires stay grey, glassy or crusty.",
+   "causes": [
+    {
+     "c": "Flux glass trapped between the wires.",
+     "fix": "Leave it longer in warm pickle, then scrub with a brass brush and soapy water. Boiling in pickle on a hotplate shifts stubborn flux."
+    },
+    {
+     "c": "Firescale on a sterling frame.",
+     "fix": "Bring up a fine silver skin by repeated heating and pickling, or use fine silver fill and protect the frame with flux."
+    },
+    {
+     "c": "Residue from the soldering board or glue.",
+     "fix": "Rinse well and brush between firings."
+    }
+   ],
+   "prevent": [
+    "Pickle between every firing.",
+    "Use fine silver fill where you can."
+   ],
+   "see": [
+    "filigree-soldering",
+    "pickling"
+   ]
+  },
+  {
+   "id": "filigree-snags-polishing",
+   "area": "Filigree and granulation",
+   "symptom": "Polishing mop catches and tears the filigree",
+   "sign": "The piece is snatched from your hands, or scrolls are bent, torn out or flattened on the mop.",
+   "causes": [
+    {
+     "c": "Fine open work on a spinning mop.",
+     "fix": "Never mop open filigree. Brush it with a brass brush and soapy water, tumble it briefly in steel shot, or burnish the high points by hand."
+    },
+    {
+     "c": "Polishing compound packed into the openings.",
+     "fix": "Clean it out ultrasonically; if you must polish, use a soft brush on a backed piece at low speed."
+    }
+   ],
+   "prevent": [
+    "Finish filigree by brushing, tumbling and burnishing."
+   ],
+   "see": [
+    "filigree-ring",
+    "filigree-doming",
+    "filigree-repair"
+   ]
+  },
+  {
+   "id": "frame-joint-reopens",
+   "area": "Filigree and granulation",
+   "symptom": "Frame joints open while soldering the infill",
+   "sign": "The frame springs open at its join, or dividers come loose, during the powder firing.",
+   "causes": [
+    {
+     "c": "The frame was closed with the same or a lower solder than the infill powder.",
+     "fix": "Close frames and dividers with hard solder and fire the fill with medium or easy powder."
+    },
+    {
+     "c": "The frame join was held closed only by tension, not a full fit.",
+     "fix": "File the joint ends to meet with no light showing before soldering."
+    }
+   ],
+   "prevent": [
+    "Use a solder sequence: hard for frames, medium for fill, easy for assembly."
+   ],
+   "see": [
+    "filigree-frames",
+    "filigree-soldering"
+   ]
+  }
+ ]
+}
