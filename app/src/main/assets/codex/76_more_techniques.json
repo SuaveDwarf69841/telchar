@@ -653,7 +653,7 @@
     },
     {
      "t": "Make or buy powder",
-     "d": "Buy filigree solder powder, or file a stick of solder into fine filings and mix them with a little powdered flux.",
+     "d": "Buy filigree solder powder, or file a clean stick of hard or medium solder with a coarse file over clean paper, sieve it, and mix it with roughly its own volume of powdered borax. Makers adjust the mix by eye.",
      "f": 0
     },
     {
@@ -661,25 +661,29 @@
      "d": "Pack the frame and fill so every wire touches its neighbours. Solder can't bridge gaps; loose pieces fall out later."
     },
     {
-     "t": "Flux",
-     "d": "Brush or spray liquid flux over the whole piece, or dip it, and let it dry a little."
+     "t": "Flux and dry slowly",
+     "d": "Brush or spray liquid flux over the whole piece, or dip it. Thin the flux with up to a third alcohol, or warm it from a distance, so it dries without boiling and lifting the wires."
     },
     {
      "t": "Sprinkle the solder",
-     "d": "Sprinkle the powder lightly and evenly over the surface from a salt shaker or folded paper. A little goes a long way; too much blobs and fills the openings.",
+     "d": "Sprinkle the powder lightly and evenly over the surface from a salt shaker or folded paper. A little goes a long way; too much blobs and fills the openings. Pre-mixed paste can be painted onto each joint instead.",
      "f": 0
     },
     {
+     "t": "Set up the flame",
+     "d": "Use propane and air with a large tip. Turn the air down until the blue cone disappears, then add it back until the cone just begins to form: a soft, bushy flame."
+    },
+    {
      "t": "Heat from below",
-     "d": "Put the piece on a mesh tripod and heat evenly from underneath with a soft, bushy flame, so the whole piece comes up to temperature together."
+     "d": "Put the piece on a mesh tripod, a charcoal block or a hard soldering board, and heat evenly from underneath, so the frame comes up first and the fine wires last. Move the flame in circles; the wire draws heat away from any one joint."
     },
     {
      "t": "Watch for the flash",
-     "d": "The solder flows in a quick bright flash across the piece. Remove the heat immediately; fine wires melt seconds later."
+     "d": "The grainy powder turns shiny and mirror-like in a quick bright flash across the piece. Remove the heat immediately; fine wires melt seconds later."
     },
     {
      "t": "Clean and check",
-     "d": "Pickle, rinse, and check every wire is attached by tapping gently. Resolder loose areas with a touch more powder."
+     "d": "Pickle, rinse, and check every wire is attached by tapping gently. Resolder loose areas with a touch more powder, pickling between firings."
     }
    ],
    "specs": [
@@ -694,19 +698,43 @@
     [
      "Coverage",
      "Light, even dusting"
+    ],
+    [
+     "Powder",
+     "Filed hard or medium solder + borax"
+    ],
+    [
+     "Flux",
+     "Liquid, thinned up to ⅓ with alcohol"
+    ],
+    [
+     "Surface",
+     "Mesh, charcoal or hard board"
+    ],
+    [
+     "Flash",
+     "Grainy powder turns mirror-bright"
     ]
    ],
    "pitfalls": [
     "Too much powder floods the fine spaces and the lace look is lost.",
     "Uneven heat melts thin wires before the solder flows on thick ones.",
-    "Bubbling flux lifts the wires out of place: dry it slowly."
+    "Bubbling flux lifts the wires out of place: dry it slowly.",
+    "Pulling the flame away before the powder turns from grainy to mirror-bright.",
+    "Mixing paste solder with tap water, which can stop the flux working.",
+    "Magnesia blocks bubble and warp under long heats and tip the work."
    ],
    "tips": [
     "Fill the frame tightly so wires touch everywhere; solder bridges contacts but can't fill gaps.",
-    "Fine silver wire is more forgiving to heat than sterling."
+    "Fine silver wire is more forgiving to heat than sterling.",
+    "Store powder in a closed jar; borax in an open jar crystallises.",
+    "Pickle between firings; old flux glass hides joints and stops new solder flowing.",
+    "Point the flame towards the heavier frame wire so the frame, not the fill, sets the pace."
    ],
    "safety": [
-    "Wear a dust mask when filing solder; cadmium-free solder only."
+    "Wear a dust mask when filing solder; cadmium-free solder only.",
+    "Use cadmium-free solder only; old solder of unknown make may contain cadmium.",
+    "Ventilate: borax and paste binders smoke as they burn off."
    ],
    "eras": [
     "etruscan",
@@ -723,11 +751,14 @@
    ],
    "practice": [
     "Solder a filigree panel using powdered solder.",
-    "Solder a domed filigree panel."
+    "Solder a domed filigree panel.",
+    "Fire the same 25 mm panel three times with fresh powder each time and note when joints start to reopen."
    ],
    "checks": [
     "Every contact point is joined.",
-    "No solder floods between the wires."
+    "No solder floods between the wires.",
+    "No fine wire is balled, thinned or sagging.",
+    "The piece survives a second, gentle firing without anything moving."
    ],
    "figs": [
     {
@@ -1123,7 +1154,29 @@
      ]
     }
    ],
-   "vq": "soldering filigree powder solder"
+   "vq": "soldering filigree powder solder",
+   "heat": [
+    [
+     "Medium solder flows",
+     735,
+     "ember"
+    ],
+    [
+     "Borax melts to glass",
+     743,
+     "gold"
+    ],
+    [
+     "Hard solder flows",
+     765,
+     "flame"
+    ],
+    [
+     "Fine silver melts",
+     962,
+     "rose"
+    ]
+   ]
   },
   {
    "id": "basse-taille",
