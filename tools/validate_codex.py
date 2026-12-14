@@ -129,6 +129,8 @@ for g in data["glossary"]:
     if g.get("term", "").lower() in seen_terms:
         errors.append(f"glossary term repeated: {g['term']}")
     seen_terms.add(g.get("term", "").lower())
+    if any(ch in g.get("term", "") for ch in ",;=:"):
+        errors.append(f"glossary term {g['term']!r}: no , ; = or : (they break the Recall store)")
     for r in g.get("see", []):
         if r not in tech:
             errors.append(f"glossary {g.get('term')}: technique '{r}' not found")

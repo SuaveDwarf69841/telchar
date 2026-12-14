@@ -646,8 +646,8 @@ const hist = [];
 function route(keepScroll) {
   if (!C) return;
   const h = location.hash.slice(1) || 'hall';
-  const m = h.match(/^([dtep])-(.+)$/);
-  const tab = m ? { d: 'codex', t: 'codex', e: 'ages', p: 'hall' }[m[1]] : h;
+  const m = h.match(/^(d|t|e|p|tr|st|rc)-(.+)$/);
+  const tab = m ? { d: 'codex', t: 'codex', e: 'ages', p: 'hall', tr: 'hall', st: 'ages', rc: 'hall' }[m[1]] : ({ troubles: 'hall', styles: 'ages', glossary: 'codex' }[h] || h);
   if (m && m[1] === 't') logEvent('o', m[2]);
   const html = m ? views[m[1]](m[2]) : (views[h] || views.hall)();
   const top = S.scrollTop;
@@ -677,6 +677,195 @@ S.addEventListener('click', ev => {
   if (b.dataset.step) { const adding = !P.steps.has(b.dataset.step); toggle(P.steps, b.dataset.step); if (adding) { expPop(ev.clientX, ev.clientY, '+10 EXP'); logEvent('s', b.dataset.step.split('#')[0]); } }
   if (b.dataset.reset) { [...P.steps].filter(s => s.startsWith(b.dataset.reset + '#')).forEach(s => P.steps.delete(s)); save(); }
   route(true);
+});
+
+// Telchar web preview: the learning tools from the Android app.
+// Recall (spaced repetition), the troubleshooter, the styles atlas and the glossary.
+// Shares this file's scope (C, views, store, header, techRow, tech, era, esc, S, route).
+
+// ---- Recall: four-choice cards from specs, heat marks, pitfalls, styles, words and troubles ----
+const RC_DAYS = [0, 1, 3, 7, 14, 30, 60];
+const RC = store.get('recall', {});                      // card id -> [box, due day]
+const rcToday = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
+const rcSave = () => store.set('recall', RC);
+function rcAnswer(id, ok) {
+  const box = ok ? Math.min((RC[id]?.[0] ?? 0) + 1, RC_DAYS.length - 1) : 1;
+  RC[id] = [box, rcToday() + RC_DAYS[box]]; rcSave();
+}
+const fold = s => String(s).normalize('NFD').replace(/\p{M}+/gu, '').toLowerCase();
+function seeded(seed) { let h = 2166136261; for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0; return () => ((h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0) / 4294967296); }
+function shuffle(arr, rnd) { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function mkCard(id, tid, kind, prompt, answer, pools, extra = {}) {
+  const rnd = seeded(id), wrong = [];
+  for (const pool of pools) for (const v of shuffle([...new Set(pool)], rnd)) {
+    if (wrong.length === 3) break;
+    if (!v || fold(v) === fold(answer) || wrong.some(w => fold(w) === fold(v))) continue;
+    wrong.push(v);
+  }
+  return wrong.length < 3 ? null : { id, tid, kind, prompt, answer, options: shuffle([...wrong, answer], rnd), ...extra };
+}
+function cardsForTech(t) {
+  const out = [], others = C.techniques.filter(o => o.id !== t.id);
+  (t.specs || []).forEach(([k, v], i) => { if (!v || v.length > 90) return;
+    out.push(mkCard(`${t.id}:s:${i}`, t.id, 'Spec', `${k}?`, v, [others.flatMap(o => (o.specs || []).filter(s => s[0].toLowerCase() === k.toLowerCase()).map(s => s[1])),
+      others.filter(o => o.discipline === t.discipline).flatMap(o => (o.specs || []).map(s => s[1])), others.flatMap(o => (o.specs || []).map(s => s[1]))])); });
+  (t.heat || []).forEach(([label, temp], i) => {
+    const temps = [...new Set(C.techniques.flatMap(o => (o.heat || []).map(h => h[1])))].filter(x => Math.abs(x - temp) >= 30).sort((a, b) => Math.abs(a - temp) - Math.abs(b - temp)).slice(0, 6);
+    out.push(mkCard(`${t.id}:h:${i}`, t.id, 'Heat', `At what temperature: ${label}?`, `${temp} °C`, [temps.map(x => `${x} °C`), [temp - 150, temp - 80, temp + 80, temp + 150].filter(x => x > 0).map(x => `${x} °C`)])); });
+  (t.pitfalls || []).forEach((p, i) => { if (p.length > 160) return;
+    out.push(mkCard(`${t.id}:p:${i}`, t.id, 'Warning', 'Which of these mistakes does this guide warn you about?', p, [C.techniques.filter(o => o.discipline !== t.discipline).flatMap(o => o.pitfalls || []).filter(x => x.length <= 160)])); });
+  return out.filter(Boolean);
+}
+function cardsForStyle(st) {
+  const unlike = (C.styles || []).filter(o => o.id !== st.id && o.era !== st.era && !o.techniques.some(x => st.techniques.includes(x))).map(o => o.name);
+  const others = (C.styles || []).filter(o => o.id !== st.id).map(o => o.name);
+  return st.recognise.map((f, i) => mkCard(`style.${st.id}:r:${i}`, '', 'Identify the style', `Which style shows this? ${f.replace(/\.$/, '')}.`, st.name, [unlike, others], { sid: st.id })).filter(Boolean);
+}
+const wordCard = w => fold(w.def).includes(fold(w.term)) ? null : mkCard(`word.${w.term}:d`, (w.see || [])[0] || '', 'Bench word', `Which bench word means: ${w.def.replace(/\.$/, '')}?`, w.term, [(C.glossary || []).filter(o => o.term !== w.term).map(o => o.term)]);
+const troubleCard = tr => mkCard(`trouble.${tr.id}:c`, (tr.see || [])[0] || '', 'Troubleshoot', `${tr.symptom}. What most often causes it?`, tr.causes[0].c, [(C.troubles || []).filter(o => o.area !== tr.area).map(o => o.causes[0].c)]);
+function cardById(id) {
+  const src = id.split(':')[0];
+  if (src.startsWith('style.')) { const st = (C.styles || []).find(s => s.id === src.slice(6)); return st && cardsForStyle(st).find(c => c.id === id); }
+  if (src.startsWith('word.')) { const w = (C.glossary || []).find(g => g.term === src.slice(5)); return w && wordCard(w); }
+  if (src.startsWith('trouble.')) { const tr = (C.troubles || []).find(x => x.id === src.slice(8)); return tr && troubleCard(tr); }
+  const t = tech(src); return t && cardsForTech(t).find(c => c.id === id);
+}
+function studied() {
+  const ids = new Set([...P.mastered, ...P.marked, ...[...P.steps].map(s => s.split('#')[0])]);
+  if (!ids.size && C.paths?.length) C.paths[0].steps.slice(0, 3).forEach(id => ids.add(id));
+  return [...ids].filter(tech);
+}
+function rcSession(scope) {
+  const today = rcToday();
+  if (tech(scope)) return cardsForTech(tech(scope));
+  if (scope === 'styles') { const all = (C.styles || []).flatMap(cardsForStyle);
+    return [...all.filter(c => RC[c.id] && RC[c.id][1] <= today), ...shuffle(all.filter(c => !RC[c.id]), seeded('d' + today))].slice(0, 12); }
+  const due = Object.entries(RC).filter(([, e]) => e[1] <= today).sort((a, b) => a[1][1] - b[1][1]).map(([id]) => cardById(id)).filter(Boolean);
+  const st = new Set(studied());
+  const fresh = [...[...st].flatMap(id => cardsForTech(tech(id))),
+    ...(C.glossary || []).filter(w => (w.see || []).some(x => st.has(x))).map(wordCard),
+    ...(C.troubles || []).filter(tr => (tr.see || []).some(x => st.has(x))).map(troubleCard)].filter(c => c && !RC[c.id]);
+  const groups = Object.values(fresh.reduce((g, c) => ((g[c.tid] ||= []).push(c), g), {})), spread = [];
+  for (let i = 0; spread.length < fresh.length; i++) groups.forEach(g => g[i] && spread.push(g[i]));
+  return [...due, ...spread.slice(0, 8)].slice(0, 20);
+}
+const RS = { scope: null, queue: [], i: 0, chosen: null, right: 0, seen: new Set(), total: 0 };
+views.rc = scope => {
+  if (RS.scope !== scope) Object.assign(RS, { scope, queue: rcSession(scope), i: 0, chosen: null, right: 0, seen: new Set() }, {}), RS.total = RS.queue.length;
+  const t = tech(scope), title = t ? t.title : scope === 'styles' ? 'Identify the style' : 'Recall';
+  const head = header(title, t ? 'Drill · every card in this guide' : 'Spaced repetition', '#5FE3D6', true);
+  const c = RS.queue[RS.i];
+  if (!RS.total) return head + `<div class="plate"><div class="eb">All caught up</div><p>Nothing is due. Read, mark or master guides and their cards join your deck.</p></div>`;
+  if (!c) { const sc = RS.scope; RS.scope = null;
+    return head + `<div class="plate" style="--accent:var(--gold)"><div class="eb" style="--accent:var(--gold)">Session complete</div><h3>${RS.right} of ${RS.total} right first time</h3>
+      <p class="muted small">Missed cards come back tomorrow.</p><a class="chip" href="#rc-${esc(sc)}" onclick="RS.scope=null">Go again</a></div>`; }
+  const ct = tech(c.tid);
+  return head + `<div class="lab pad">Card ${RS.i + 1} of ${RS.queue.length}</div><div class="bar" style="margin:0 16px"><i style="width:${RS.i / RS.queue.length * 100}%"></i></div>
+    <div class="plate"><div class="eb">${esc(c.kind)}${ct && c.kind !== 'Bench word' && c.kind !== 'Troubleshoot' ? ' · ' + esc(ct.title) : ''}</div><h3 style="font-size:19px">${esc(c.prompt)}</h3></div>` +
+    c.options.map((o, i) => { const st = RS.chosen == null ? '' : o === c.answer ? 'right' : o === RS.chosen ? 'wrong' : 'dim';
+      return `<button class="rcopt ${st}" data-rcopt="${i}" ${RS.chosen != null ? 'disabled' : ''}><b>${'ABCD'[i]}</b><span>${esc(o)}</span></button>`; }).join('') +
+    (RS.chosen != null ? `<p class="pad" style="color:${RS.chosen === c.answer ? 'var(--mith)' : 'var(--rose)'}">${RS.chosen === c.answer ? 'Right. It sticks harder each time you pull it back out.' : 'Not quite. This card comes round again before you finish.'}</p>
+      <div class="tags pad">${ct ? `<a class="chip" href="#t-${ct.id}">Open guide</a>` : ''}${c.sid ? `<a class="chip" href="#st-${c.sid}">Open style</a>` : ''}<button class="chip" data-rcnext>Next ›</button></div>` : '');
+};
+S.addEventListener('click', ev => {
+  const o = ev.target.closest('[data-rcopt]'), n = ev.target.closest('[data-rcnext]');
+  if (o && RS.chosen == null) { const c = RS.queue[RS.i]; RS.chosen = c.options[+o.dataset.rcopt]; const ok = RS.chosen === c.answer;
+    if (!RS.seen.has(c.id)) { RS.seen.add(c.id); rcAnswer(c.id, ok); if (ok) RS.right++; }
+    if (!ok && RS.queue.filter(x => x.id === c.id).length < 2) RS.queue.push(c); route(true); }
+  if (n) { RS.chosen = null; RS.i++; route(false); }
+});
+
+// ---- Troubleshooter ----
+let trQ = '', trArea = '';
+const trMatch = (tr, q) => { const w = fold(q).split(/\s+/).filter(Boolean), h = fold([tr.symptom, tr.sign, tr.area, ...tr.causes.flatMap(c => [c.c, c.fix]), ...(tr.prevent || [])].join(' ')); return w.every(x => h.includes(x)); };
+views.troubles = () => {
+  const areas = [...new Set((C.troubles || []).map(t => t.area))];
+  const shown = (C.troubles || []).filter(t => (!trArea || t.area === trArea) && trMatch(t, trQ));
+  const groups = shown.reduce((g, t) => ((g[t.area] ||= []).push(t), g), {});
+  return header('What went wrong?', `Troubleshooter · ${(C.troubles || []).length} problems`, '#FF9A3D', true) +
+    `<input class="field" id="trq" type="search" placeholder="Describe it, e.g. pits, grey, loose, cracked" value="${esc(trQ)}">
+    <div class="tags pad">${['', ...areas].map(a => `<button class="tag" style="--c:${a === trArea ? 'var(--ember)' : 'var(--muted)'}" data-trarea="${esc(a)}">${esc(a || 'All')}</button>`).join('')}</div>` +
+    (shown.length ? '' : '<p class="empty">Nothing matches. Try one word for what you see.</p>') +
+    Object.entries(groups).map(([a, l]) => `<div class="sec" style="--accent:var(--ember)"><div class="eb">${esc(a)} · ${l.length}</div></div>` +
+      l.map(t => `<a class="plate" style="--accent:var(--ember)" href="#tr-${t.id}"><h3>${esc(t.symptom)}</h3><div class="muted small">${esc(t.sign)}</div></a>`).join('')).join('');
+};
+views.tr = id => {
+  const t = (C.troubles || []).find(x => x.id === id); if (!t) return views.troubles();
+  return header(t.symptom, `Troubleshooter · ${t.area}`, '#FF9A3D', true) +
+    `<div class="plate" style="--accent:var(--silver)"><div class="eb" style="--accent:var(--silver)">What you see</div><p>${esc(t.sign)}</p></div>
+    <div class="sec" style="--accent:var(--ember)"><div class="eb">Likely causes, most common first</div></div>` +
+    t.causes.map((c, i) => `<div class="plate" style="--accent:var(--ember)"><div class="row" style="align-items:flex-start"><h2 style="color:var(--ember);margin:0 12px 0 0">${i + 1}</h2>
+      <div class="grow"><p style="margin:0">${esc(c.c)}</p><div class="eb" style="--accent:var(--mith);margin-top:8px">Fix</div><p class="small" style="margin:4px 0 0">${esc(c.fix)}</p></div></div></div>`).join('') +
+    (t.prevent?.length ? `<div class="plate" style="--accent:var(--mith)"><div class="eb">Next time</div><ul class="pts" style="--c:var(--mith)">${t.prevent.map(x => `<li data-m="▸">${esc(x)}</li>`).join('')}</ul></div>` : '') +
+    `<div class="sec"><div class="eb">Guides that teach the cure</div></div>${(t.see || []).map(tech).filter(Boolean).map(techRow).join('')}`;
+};
+
+// ---- Styles atlas ----
+const styleRow = s => `<a class="plate" style="--accent:var(--gold)" href="#st-${s.id}"><div class="lab" style="color:var(--gold)">${esc(s.period)} · ${esc(s.region)}</div><h3>${esc(s.name)}</h3>
+  <div class="muted small" style="display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden">${esc(s.look)}</div></a>`;
+views.styles = () => {
+  const order = C.eras.map(e => e.id), list = [...(C.styles || [])].sort((a, b) => order.indexOf(a.era) - order.indexOf(b.era));
+  return header('Styles atlas', `${list.length} styles · learn to see them`, '#E8C46A', true) +
+    `<a class="plate" style="--accent:var(--mith)" href="#rc-styles" onclick="RS.scope=null"><div class="eb">Train your eye</div><h3>Identify the style ›</h3><div class="lab">Name the style from what you see on the piece</div></a>` +
+    list.map(styleRow).join('');
+};
+views.st = id => {
+  const s = (C.styles || []).find(x => x.id === id); if (!s) return views.styles();
+  const e = era(s.era);
+  return header(s.name, `${s.period} · ${s.region}`, '#E8C46A', true) + `<p class="pad">${esc(s.look)}</p>
+    <div class="plate" style="--accent:var(--gold)"><div class="eb" style="--accent:var(--gold)">What to look for</div><ul class="pts" style="--c:var(--gold)">${s.recognise.map(x => `<li data-m="◆">${esc(x)}</li>`).join('')}</ul></div>
+    <div class="plate"><div class="eb">Bench note</div><p class="small">${esc(s.note)}</p></div>` +
+    (e ? `<a class="plate" style="--accent:var(--gold)" href="#e-${e.id}"><div class="eb" style="--accent:var(--gold)">Age</div><h3>${esc(e.name)} ›</h3></a>` : '') +
+    `<div class="sec" style="--accent:var(--gold)"><div class="eb">How it was made</div></div>${s.techniques.map(tech).filter(Boolean).map(techRow).join('')}`;
+};
+
+// ---- Glossary ----
+let glQ = '';
+const termPlate = w => `<div class="plate" style="--accent:var(--silver)"><h3>${esc(w.term)}</h3><p class="small" style="margin:4px 0">${esc(w.def)}</p>
+  <div class="tags">${(w.see || []).map(tech).filter(Boolean).map(t => `<a class="tag" style="--c:var(--silver)" href="#t-${t.id}">${esc(t.title)}</a>`).join('')}</div></div>`;
+const glSearch = q => { const w = fold(q).split(/\s+/).filter(Boolean); return (C.glossary || []).filter(g => w.every(x => fold(g.term + ' ' + g.def).includes(x))); };
+views.glossary = () => header('Glossary', `${(C.glossary || []).length} bench words`, '#D9E2EA', true) +
+  `<input class="field" id="glq" type="search" placeholder="Look up a word, e.g. girdle, pickle, sprue" value="${esc(glQ)}"><div id="glres">${glSearch(glQ).map(termPlate).join('')}</div>`;
+function termsIn(t) {
+  const hay = fold([t.summary, ...t.steps.flatMap(s => [s.t, s.d]), ...(t.specs || []).flat(), ...(t.tools || []), ...(t.materials || []), ...(t.pitfalls || []), ...(t.tips || []), ...(t.safety || []), ...(t.practice || []), ...(t.checks || [])].join('\n'));
+  return (C.glossary || []).map(g => { const m = new RegExp(`(?<![\\p{L}\\p{N}])${fold(g.term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:s|es)?(?![\\p{L}\\p{N}])`, 'u').exec(hay); return m && fold(g.term) !== fold(t.title) ? [m.index, g] : null; })
+    .filter(Boolean).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+}
+
+// ---- Wire the new screens into the existing ones ----
+const plate = (href, accent, eb, title, sub, go) => `<a class="plate" style="--accent:${accent}" href="${href}"${href.startsWith('#rc-') ? ' onclick="RS.scope=null"' : ''}><div class="row"><div class="grow"><div class="eb" style="--accent:${accent}">${eb}</div><h3 style="font-size:19px">${title}</h3><div class="lab">${sub}</div></div><span class="lab" style="color:${accent}">${go}</span></div></a>`;
+const _hall = views.hall, _codex = views.codex, _ages = views.ages, _t = views.t, _e = views.e;
+views.hall = () => {
+  const due = Object.values(RC).filter(e => e[1] <= rcToday()).length;
+  const extra = plate('#rc-due', 'var(--mith)', 'Recall · spaced repetition', due ? `${due} card${due > 1 ? 's' : ''} due` : 'Review your deck', `${Object.keys(RC).length} in your deck`, 'Review ›') +
+    plate('#troubles', 'var(--ember)', 'Troubleshooter', 'What went wrong?', `${(C.troubles || []).length} bench problems, causes and fixes`, 'Diagnose ›');
+  const html = _hall(), at = html.indexOf('<div class="sec">');
+  return at < 0 ? html + extra : html.slice(0, at) + extra + html.slice(at);
+};
+views.codex = () => { const html = _codex(), at = html.indexOf('<a class="plate"');
+  const ref = `<div class="sec" style="--accent:var(--silver)"><div class="eb">Reference</div></div><div class="tags pad"><a class="tag" style="--c:var(--silver)" href="#glossary">Glossary · ${(C.glossary || []).length} words</a>
+    <a class="tag" style="--c:var(--ember)" href="#troubles">Troubleshooter · ${(C.troubles || []).length}</a><a class="tag" style="--c:var(--gold)" href="#styles">Styles atlas · ${(C.styles || []).length}</a></div>`;
+  return at < 0 ? html + ref : html.slice(0, at) + ref + html.slice(at); };
+views.ages = () => { const html = _ages(), at = html.indexOf('<div class="tl">');
+  const p = plate('#styles', 'var(--gold)', 'Styles atlas', 'Learn to see a style', `${(C.styles || []).length} styles, how to recognise them and how they were made`, 'Open ›');
+  return at < 0 ? html + p : html.slice(0, at) + p + html.slice(at); };
+views.e = id => { const sts = (C.styles || []).filter(s => s.era === id);
+  return _e(id) + (sts.length ? `<div class="sec" style="--accent:var(--gold)"><div class="eb">Styles of this age</div></div>${sts.map(styleRow).join('')}` : ''); };
+views.t = id => {
+  const t = tech(id), html = _t(id); if (!t) return html;
+  const words = termsIn(t), probs = (C.troubles || []).filter(x => (x.see || []).includes(id));
+  return html + `<div class="sec"><div class="eb">Drill</div></div><a class="plate" style="--accent:var(--mith)" href="#rc-${id}" onclick="RS.scope=null"><h3>Drill this guide ›</h3><div class="lab">Every spec, temperature and warning as a quiz</div></a>` +
+    (probs.length ? `<div class="sec" style="--accent:var(--ember)"><div class="eb">If it goes wrong</div></div><div class="tags pad">${probs.map(p => `<a class="tag" style="--c:var(--ember)" href="#tr-${p.id}">${esc(p.symptom)}</a>`).join('')}</div>` : '') +
+    (words.length ? `<div class="sec" style="--accent:var(--silver)"><div class="eb">Words in this guide · tap to define</div></div><div class="tags pad">${words.map(w => `<button class="tag" style="--c:var(--silver)" data-word="${esc(w.term)}">${esc(w.term)}</button>`).join('')}</div><div id="worddef"></div>` : '');
+};
+S.addEventListener('click', ev => {
+  const w = ev.target.closest('[data-word]'), a = ev.target.closest('[data-trarea]');
+  if (w) { const g = (C.glossary || []).find(x => x.term === w.dataset.word), box = document.getElementById('worddef'); if (g && box) box.innerHTML = box.dataset.open === g.term ? '' : termPlate(g); if (box) box.dataset.open = box.dataset.open === g.term ? '' : g.term; }
+  if (a) { trArea = a.dataset.trarea; route(true); }
+});
+S.addEventListener('input', ev => {
+  if (ev.target.id === 'trq') { trQ = ev.target.value; const pos = ev.target.selectionStart; route(true); const f = document.getElementById('trq'); f.focus(); f.setSelectionRange(pos, pos); }
+  if (ev.target.id === 'glq') { glQ = ev.target.value; document.getElementById('glres').innerHTML = glSearch(glQ).map(termPlate).join(''); }
 });
 
 fetch('codex.json').then(r => r.json()).then(data => {

@@ -23,7 +23,7 @@ data class RecallCard(
     /** For a style card, the style it describes; empty for technique cards. */
     val styleId: String = "",
 ) {
-    enum class Kind(val label: String) { Spec("Spec"), Heat("Heat"), Pitfall("Warning"), Style("Identify the style") }
+    enum class Kind(val label: String) { Spec("Spec"), Heat("Heat"), Pitfall("Warning"), Style("Identify the style"), Word("Bench word"), Trouble("Troubleshoot") }
 }
 
 object Recall {
@@ -80,13 +80,41 @@ object Recall {
         }
     }
 
-    /** Finds a card by its id, technique or style. */
+    /** Prefixes for glossary and troubleshooter card ids, e.g. "word.Sprue:d", "trouble.loose-stone:c". */
+    const val WORD = "word."
+    const val TROUBLE = "trouble."
+
+    /** "Which bench word means…?" Skipped when the definition gives the word away. */
+    fun cardFor(term: Term, codex: Codex): RecallCard? {
+        if (Glossary.fold(term.term) in Glossary.fold(term.definition)) return null
+        val others = codex.glossary.filter { it.term != term.term }.map { it.term }
+        val first = term.see.firstOrNull()?.let(codex::technique)
+        return card("$WORD${term.term}:d", first, RecallCard.Kind.Word, "Which bench word means: ${term.definition.trimEnd('.')}?", term.term, listOf(others))
+    }
+
+    /** "What most often causes…?" The wrong choices are top causes of problems in other areas. */
+    fun cardFor(tr: Trouble, codex: Codex): RecallCard? {
+        val answer = tr.causes.firstOrNull()?.cause ?: return null
+        val others = codex.troubles.filter { it.area != tr.area }.mapNotNull { it.causes.firstOrNull()?.cause }
+        val first = tr.see.firstOrNull()?.let(codex::technique)
+        return card("$TROUBLE${tr.id}:c", first, RecallCard.Kind.Trouble, "${tr.symptom}. What most often causes it?", answer, listOf(others))
+    }
+
+    /** Finds a card by its id: technique, style, word or trouble. */
     fun cardById(id: String, codex: Codex): RecallCard? {
         val source = id.substringBefore(':')
-        val cards = if (source.startsWith(STYLE)) codex.style(source.removePrefix(STYLE))?.let { cardsFor(it, codex) }
-        else codex.technique(source)?.let { cardsFor(it, codex) }
-        return cards?.firstOrNull { it.id == id }
+        return when {
+            source.startsWith(STYLE) -> codex.style(source.removePrefix(STYLE))?.let { cardsFor(it, codex) }?.firstOrNull { it.id == id }
+            source.startsWith(WORD) -> codex.glossary.firstOrNull { it.term == source.removePrefix(WORD) }?.let { cardFor(it, codex) }?.takeIf { it.id == id }
+            source.startsWith(TROUBLE) -> codex.trouble(source.removePrefix(TROUBLE))?.let { cardFor(it, codex) }?.takeIf { it.id == id }
+            else -> codex.technique(source)?.let { cardsFor(it, codex) }?.firstOrNull { it.id == id }
+        }
     }
+
+    /** Word and troubleshooting cards that belong with the guides you have studied. */
+    fun extrasFor(studied: Set<String>, codex: Codex): List<RecallCard> =
+        codex.glossary.filter { t -> t.see.any { it in studied } }.mapNotNull { cardFor(it, codex) } +
+            codex.troubles.filter { t -> t.see.any { it in studied } }.mapNotNull { cardFor(it, codex) }
 
     /** "Identify the period": style cards that are due first, then new ones, shuffled by day. */
     fun styleDrill(codex: Codex, entries: Map<String, Entry>, today: Long, limit: Int = 12): List<RecallCard> {
@@ -129,7 +157,8 @@ object Recall {
     ): List<RecallCard> {
         val due = entries.filter { it.value.due <= today }.entries.sortedWith(compareBy({ it.value.due }, { it.value.box })).map { it.key }
         val dueCards = due.mapNotNull { cardById(it, codex) }
-        val fresh = studied.distinct().mapNotNull(codex::technique).flatMap { cardsFor(it, codex) }.filter { it.id !in entries }
+        val fresh = (studied.distinct().mapNotNull(codex::technique).flatMap { cardsFor(it, codex) } + extrasFor(studied.toSet(), codex))
+            .filter { it.id !in entries }
         // spread new cards across techniques rather than taking every card of the first one
         val spread = fresh.groupBy { it.techniqueId }.values.let { groups ->
             val out = mutableListOf<RecallCard>()
