@@ -530,6 +530,14 @@
     [
      "Finished parts",
      "Harden by hammering or tumbling"
+    ],
+    [
+     "Argentium heat-hardening",
+     "205–300 °C, at least 10 min"
+    ],
+    [
+     "Sterling age-hardening",
+     "Quench from ≈ 745 °C, then ≈ 300 °C for 30–60 min"
     ]
    ],
    "pitfalls": [
@@ -538,7 +546,9 @@
    ],
    "tips": [
     "Learn the feel of soft metal with your hands; it's the best guide.",
-    "Tumbling with steel shot hardens pieces evenly."
+    "Tumbling with steel shot hardens pieces evenly.",
+    "Sterling and Argentium can also be hardened by heat, not just by hammering. It suits ear wires, pins and fused chain that must stay springy.",
+    "Burnishing hardens only the surface; tumbling in steel shot for an hour hardens thin parts right through."
    ],
    "safety": [
     "Annealing involves a torch; follow torch safety."
@@ -698,6 +708,14 @@
     {
      "t": "Pits in the joint",
      "d": "Overheated solder can boil off its zinc and leave pits. Heat just until it flows, then stop."
+    },
+    {
+     "t": "Solder runs across the surface",
+     "d": "Too much flux, spread too widely, gives solder a path to follow. Flux only the joint, and paint yellow ochre, a graphite pencil line or a commercial solder stop round earlier joints and areas you want kept clean."
+    },
+    {
+     "t": "Solder sits but the joint is weak",
+     "d": "If a joint snaps cleanly along the solder line, the solder only bridged the surface. Heat the whole piece until the solder shows on both sides of the seam, and check the fit: solder in a gap is weaker than silver."
     }
    ],
    "specs": [
@@ -712,6 +730,14 @@
     [
      "Order",
      "Hard, then medium, then easy"
+    ],
+    [
+     "Solder stop",
+     "Yellow ochre, graphite or commercial stop-off"
+    ],
+    [
+     "Flux sign",
+     "Clear and glassy ≈ 600 °C; brown or black = exhausted"
     ]
    ],
    "pitfalls": [
@@ -720,7 +746,8 @@
    ],
    "tips": [
     "Watch the flux: when it goes glassy and clear, the solder is close to flowing.",
-    "Practice joints are cheap. Make lots."
+    "Practice joints are cheap. Make lots.",
+    "Swap solder brands one at a time and test them: flow points vary between makers."
    ],
    "safety": [
     "Ventilate the soldering area.",
