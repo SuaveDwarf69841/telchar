@@ -265,6 +265,10 @@
      "f": 0
     },
     {
+     "t": "Work out the cone angle",
+     "d": "For a cone with base radius r and slant height s, the flat pattern is a sector of a circle of radius s, with an angle of 360° × r ÷ s. For a truncated cone (a beaker or a cone bezel), draw two arcs, one for the top and one for the bottom slant heights, and cut between them."
+    },
+    {
      "t": "Cut and file",
      "d": "Cut the shape out and file the seam edges straight and square, so they'll meet perfectly."
     },
@@ -284,6 +288,10 @@
     {
      "t": "True it",
      "d": "Round it on a mandrel, then sand top and bottom flat on sandpaper on a flat surface."
+    },
+    {
+     "t": "Solder in a base",
+     "d": "Stand the trued form on an oversize base sheet. Flux, place paillons of medium solder inside along the joint and heat the base until the solder runs round the whole seam. Then saw off the extra base and file it flush."
     }
    ],
    "specs": [
@@ -298,16 +306,28 @@
     [
      "Solder",
      "Hard"
+    ],
+    [
+     "Cone sector angle",
+     "360° × base radius ÷ slant height"
+    ],
+    [
+     "Base solder",
+     "Medium, after a hard-soldered seam"
     ]
    ],
    "pitfalls": [
     "A gappy seam that leaves a solder line.",
     "Using the outside diameter, so the size is wrong.",
-    "Forms that end up oval because they weren't trued."
+    "Forms that end up oval because they weren't trued.",
+    "Seam edges that aren't square to the sheet: the seam spirals and the top won't sit level.",
+    "Bending sheet that wasn't annealed: it springs back and won't close tight."
    ],
    "tips": [
     "Make a paper pattern first, especially for cones.",
-    "Solder a base in with medium solder afterwards."
+    "Solder a base in with medium solder afterwards.",
+    "Eighteenth-century tankards and coffee pots were often seamed, not raised. Big seams were cut as interlocking dovetails, a 'cramp seam', for strength under the hammer.",
+    "Planishing a seamed cylinder over a matching stake hardens it and hides the seam completely."
    ],
    "safety": [
     "Larger forms need lots of heat; use an enclosed soldering area."
@@ -433,7 +453,7 @@
     },
     {
      "t": "Sink the bowl",
-     "d": "Anneal, then sink the bowl into a hollow in a wooden stump or a lead block with a doming hammer, working from the edges inward."
+     "d": "Anneal, then sink the bowl into a hollow in a hardwood stump or a block of pitch with a doming hammer, working from the edges inward. Never use a lead block: traces of lead left on the silver eat holes into it the next time it is heated."
     },
     {
      "t": "Bend the neck",
@@ -457,16 +477,31 @@
     [
      "Anneal",
      "Often while forging"
+    ],
+    [
+     "Teaspoon length",
+     "≈ 130–150 mm"
+    ],
+    [
+     "Bowl thickness",
+     "≈ 1–1.5 mm after forging"
+    ],
+    [
+     "Sinking support",
+     "Hardwood or pitch, never lead"
     ]
    ],
    "pitfalls": [
     "Cracks from forging work-hardened metal.",
     "A bowl thinned too much at the tip.",
-    "A handle that twists while forging."
+    "A handle that twists while forging.",
+    "Sinking a silver bowl on lead: traces of lead burn holes in the silver when it's next heated."
    ],
    "tips": [
     "Forge a copper spoon first.",
-    "Check the balance on your finger as you work."
+    "Check the balance on your finger as you work.",
+    "Old English spoon finials such as apostles and seal tops were cast separately and joined to the stem, with a V-joint in London and often a lap joint in the provinces: a clue for dating them.",
+    "Weigh the bar before you start and the spoon at the end. Forging loses almost nothing; a big loss means too much filing."
    ],
    "safety": [
     "Wear eye protection and ear protection."
@@ -474,7 +509,8 @@
    "eras": [
     "medieval",
     "arts-crafts",
-    "modern"
+    "modern",
+    "renaissance"
    ],
    "related": [
     "forging-silver",
