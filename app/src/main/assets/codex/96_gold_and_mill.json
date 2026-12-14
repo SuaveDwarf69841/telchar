@@ -235,7 +235,7 @@
     },
     {
      "t": "Draw wire",
-     "d": "For wire, roll the square ingot in the square grooves, then draw it through a draw plate, lubricated, one hole at a time, annealing as needed."
+     "d": "For wire, roll the square ingot in the square grooves, then draw it through a draw plate, lubricated, one hole at a time, annealing as needed. Each hole reduces the area by roughly 10 to 15%; anneal after about five to eight holes, or as soon as the wire feels springy."
     },
     {
      "t": "Check for flaws",
@@ -250,6 +250,14 @@
     [
      "Rolling",
      "Small passes, anneal often"
+    ],
+    [
+     "Draw plate reduction",
+     "≈ 10–15% area per hole"
+    ],
+    [
+     "Anneal yellow gold",
+     "≈ 650 °C, dull red"
     ]
    ],
    "pitfalls": [
@@ -279,7 +287,8 @@
    ],
    "practice": [
     "Make 1 mm sheet and 1 mm round wire from a 9 ct ingot.",
-    "Make a short length of tube from your own sheet."
+    "Make a short length of tube from your own sheet.",
+    "Pull a short length of 0.6 mm wire from 1.5 mm and note how many holes you went through between anneals."
    ],
    "checks": [
     "The sheet has no cracks or splits.",
@@ -420,7 +429,14 @@
      ]
     }
    ],
-   "vq": "Making your own gold sheet and wire jewelry tutorial"
+   "vq": "Making your own gold sheet and wire jewelry tutorial",
+   "heat": [
+    [
+     "Anneal yellow gold stock",
+     650,
+     "muted"
+    ]
+   ]
   },
   {
    "id": "gold-testing",
@@ -455,7 +471,7 @@
     },
     {
      "t": "Apply acid",
-     "d": "Put a drop of testing acid for the karat you suspect across the streaks. If the item's streak dissolves while the needle's stays, it's lower than that karat; if it stays, it's at least that karat.",
+     "d": "Put a drop of testing acid for the karat you suspect across the streaks. If the item's streak dissolves while the needle's stays, it's lower than that karat; if it stays, it's at least that karat. Work up from the lowest acid (10k) to the highest, and read the result within about 20 to 30 seconds.",
      "f": 0
     },
     {
@@ -473,6 +489,10 @@
     {
      "t": "Send it out",
      "d": "For valuable or doubtful items, use an XRF analyser or an assay office, which give exact compositions."
+    },
+    {
+     "t": "Check specific gravity",
+     "d": "Weigh the piece in air, then hanging in water on a thread. Specific gravity = weight in air ÷ (weight in air − weight in water). About 11.2 suggests 9k, 13.1 for 14k, 15.5 for 18k yellow and 19.3 for fine gold. Hollow or stone-set pieces will mislead, so use it on solid metal."
     }
    ],
    "specs": [
@@ -483,12 +503,29 @@
     [
      "Notch",
      "Hidden spot, to check for plating"
+    ],
+    [
+     "SG 14k",
+     "≈ 13.1"
+    ],
+    [
+     "SG 18k yellow",
+     "≈ 15.5"
+    ],
+    [
+     "SG fine gold",
+     "19.32"
+    ],
+    [
+     "Acid order",
+     "Lowest karat first, upwards"
     ]
    ],
    "pitfalls": [
     "Trusting a stamp without testing.",
     "Testing only the surface of a plated or gold-filled piece.",
-    "Contaminated or old acids that give wrong results."
+    "Contaminated or old acids that give wrong results.",
+    "Using specific gravity on hollow or stone-set pieces, which gives a false low reading."
    ],
    "tips": [
     "Replace acids regularly and keep them capped.",
@@ -511,12 +548,14 @@
    ],
    "practice": [
     "Test five unknown pieces and check against their hallmarks.",
-    "Identify a gold-plated piece by filing a notch."
+    "Identify a gold-plated piece by filing a notch.",
+    "Weigh a known 18k piece in air and water and work out its specific gravity."
    ],
    "checks": [
     "Your results match the known needles.",
     "Plated pieces are correctly identified.",
-    "Results are recorded."
+    "Results are recorded.",
+    "Your specific gravity figure for a known piece is within 0.3 of the expected value."
    ],
    "figs": [
     {
@@ -641,7 +680,8 @@
      ]
     }
    ],
-   "vq": "testing gold acid touchstone"
+   "vq": "testing gold acid touchstone",
+   "heat": null
   },
   {
    "id": "rose-gold",

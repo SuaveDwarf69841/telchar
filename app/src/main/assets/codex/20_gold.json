@@ -1060,7 +1060,7 @@
    "steps": [
     {
      "t": "Know the metal",
-     "d": "Platinum is dense (about 21.4 g/cm³), very white, doesn't tarnish, and melts at about 1768 °C. Bench alloys are usually Pt950 with ruthenium, iridium or cobalt. It is tough and gummy rather than hard.",
+     "d": "Platinum is dense (about 21.4 g/cm³), very white, doesn't tarnish, and melts at about 1768 °C. Bench alloys are usually Pt950 with ruthenium (hard, good for hand fabrication), iridium (soft to medium, the classic setting alloy) or cobalt (made for casting). It is tough and gummy rather than hard: it drags on files and clogs abrasives, so use sharp tools and light, quick strokes.",
      "f": 0
     },
     {
@@ -1077,7 +1077,7 @@
     },
     {
      "t": "Solder or weld",
-     "d": "Platinum solders flow at very high temperatures (about 1000 to 1700 °C, by grade). No flux is used. Many joints are welded with platinum filler, by torch or laser."
+     "d": "Platinum solders flow at very high temperatures (about 1000 to 1700 °C, by grade). No flux is used. Many joints are welded with platinum filler, by torch or laser. Use the highest-melting solder the job allows: the 1000 to 1200 grades are greyer and can show, so most seams are done with 1500 or higher, and gold solder is used only to join platinum to gold."
     },
     {
      "t": "No pickle needed",
@@ -1085,7 +1085,7 @@
     },
     {
      "t": "Polish with care",
-     "d": "Platinum takes longer to polish. Use separate mops and compounds made for platinum, through several grades."
+     "d": "Platinum takes longer to polish. Use separate mops and compounds made for platinum, through several grades. Pre-polish by sanding finer than for gold (to 1200 grit or finer), because platinum smears scratches rather than cutting them out; burnishing first closes the surface and saves hours."
     },
     {
      "t": "Collect every bit",
@@ -1116,6 +1116,18 @@
     [
      "Hallmark",
      "950 / PT950"
+    ],
+    [
+     "Pt950 alloys",
+     "Ruthenium (fabrication), iridium (setting), cobalt (casting)"
+    ],
+    [
+     "Weight vs 18k yellow",
+     "≈ 1.4 × heavier"
+    ],
+    [
+     "Fluxes",
+     "None used"
     ]
    ],
    "heat": [
@@ -1143,11 +1155,14 @@
    "pitfalls": [
     "Contamination from shared tools leads to cracks and grey spots.",
     "Standard didymium glasses do not protect against platinum's glare.",
-    "Under-heating platinum solder leaves cold, weak joints."
+    "Under-heating platinum solder leaves cold, weak joints.",
+    "Using low-grade platinum solder on visible seams: it is greyer and shows.",
+    "Coarse sanding on platinum: it smears scratches instead of cutting them away."
    ],
    "tips": [
     "Platinum heads are often fitted on gold shanks for diamond rings: weld or solder the head first, then join to the gold with a gold solder.",
-    "Platinum holds prongs extremely well: metal moves rather than snapping."
+    "Platinum holds prongs extremely well: metal moves rather than snapping.",
+    "Edwardian platinum lace work (garlands, millegrain, knife-edge bars) shows what platinum's strength allows in thin sections."
    ],
    "safety": [
     "Wear shade 5 (or platinum-rated) eye protection; the white glow damages eyes.",
@@ -1165,10 +1180,12 @@
     "gold-soldering"
    ],
    "practice": [
-    "Weld or solder a platinum band closed."
+    "Weld or solder a platinum band closed.",
+    "Make a knife-edge platinum bar or a four-claw head and compare how the claws move against 18k ones."
    ],
    "checks": [
-    "The joint is invisible and the band is round."
+    "The joint is invisible and the band is round.",
+    "No grey line or pit shows at the seam after polishing."
    ],
    "figs": [
     {
@@ -1318,7 +1335,7 @@
     },
     {
      "t": "Heat to oxidise",
-     "d": "Heat the piece evenly with a soft flame to a dull red, in dim light, until the surface darkens with copper oxide. Don't go hotter; the aim is to oxidise the copper in the surface, not to melt anything.",
+     "d": "Heat the piece evenly with a soft flame to a dull red, in dim light, until the surface darkens with copper oxide. Don't go hotter; the aim is to oxidise the copper in the surface, not to melt anything. Alloys with plenty of copper (tumbaga, 9k and 10k) respond well; high-karat yellow has too little copper to change much.",
      "f": 0
     },
     {
@@ -1327,7 +1344,7 @@
     },
     {
      "t": "Repeat 6–15 times",
-     "d": "Repeat heating and pickling. Each cycle removes more copper and leaves a slightly thicker layer rich in gold. With each cycle the surface looks more golden and less red."
+     "d": "Repeat heating and pickling. Each cycle removes more copper and leaves a slightly thicker layer rich in gold. With each cycle the surface looks more golden and less red. Pre-Columbian smiths in Colombia and Peru also used plant juices and mineral salts as the 'pickle', and some pastes containing salt and iron sulphate even dissolved silver, deepening the colour further."
     },
     {
      "t": "Brush and burnish",
@@ -1354,14 +1371,24 @@
     [
      "Classic alloy",
      "Tumbaga"
+    ],
+    [
+     "Works on",
+     "Copper-rich golds: tumbaga, 9k, 10k"
+    ],
+    [
+     "Historic makers",
+     "Moche, Sicán, Muisca and other Andean cultures"
     ]
    ],
    "pitfalls": [
     "Heavy filing or polishing afterwards cuts through the thin enriched layer.",
-    "Too much heat can melt filigree detail."
+    "Too much heat can melt filigree detail.",
+    "Trying it on 18k or higher, which has too little copper to change much."
    ],
    "tips": [
-    "The same idea on sterling (depletion silvering) builds fine silver on the surface, which helps keum-boo and reduces firescale."
+    "The same idea on sterling (depletion silvering) builds fine silver on the surface, which helps keum-boo and reduces firescale.",
+    "The Moche and Sicán metalworkers of Peru made objects of tumbaga and gilded silver-copper that look solid gold but are mostly copper."
    ],
    "safety": [
     "See pickling safety."
@@ -1468,9 +1495,11 @@
    ],
    "checks": [
     "The surface colour is an even rich gold.",
-    "Burnishing gives a bright, high-karat colour."
+    "Burnishing gives a bright, high-karat colour.",
+    "A tiny scratch in a hidden place shows the redder alloy below the gold skin."
    ],
-   "vq": "depletion gilding"
+   "vq": "depletion gilding",
+   "heat": null
   },
   {
    "id": "keum-boo",
@@ -1501,7 +1530,7 @@
     },
     {
      "t": "Heat the silver",
-     "d": "Place the piece on a hot plate until it reaches about 370–480 °C (thicker pieces need the hotter end). Pre-burnish one spot to check the foil bonds.",
+     "d": "Place the piece on a hot plate until it reaches about 370–480 °C (thicker pieces need the hotter end). Pre-burnish one spot to check the foil bonds. On a hot plate with no thermometer, a scrap of paper laid on the silver should scorch brown within a few seconds; if it doesn't, it's too cool.",
      "f": 0
     },
     {
@@ -1529,14 +1558,24 @@
     [
      "Depletion cycles",
      "5–8"
+    ],
+    [
+     "Foil thickness",
+     "≈ 0.025 mm, or two layers of 23k leaf"
+    ],
+    [
+     "Burnisher",
+     "Agate or polished steel, kept damp"
     ]
    ],
    "pitfalls": [
     "Foil won't stick to sterling copper oxide; depletion silver first.",
-    "Dragging the burnisher tears the foil."
+    "Dragging the burnisher tears the foil.",
+    "Using gold leaf on its own: too thin, it vanishes into the silver; double it up or use foil."
    ],
    "tips": [
-    "Patinate with liver of sulphur after keum-boo: silver darkens, gold stays bright, a striking contrast."
+    "Patinate with liver of sulphur after keum-boo: silver darkens, gold stays bright, a striking contrast.",
+    "Keum-boo (Korean for 'attached gold') was used on Korean silver and bronze ornaments, and gold-foil bonding was known in ancient China and Korea."
    ],
    "safety": [
     "Hot plate surfaces cause serious burns; work with tweezers."
@@ -1643,7 +1682,19 @@
     "The gold surface is smooth with no bubbles.",
     "Burnishing the edges doesn't lift the foil."
    ],
-   "vq": "keum boo tutorial"
+   "vq": "keum boo tutorial",
+   "heat": [
+    [
+     "Keum-boo bond (lower end)",
+     370,
+     "muted"
+    ],
+    [
+     "Keum-boo bond (upper end)",
+     480,
+     "gold"
+    ]
+   ]
   }
  ]
 }

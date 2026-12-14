@@ -343,7 +343,7 @@
     },
     {
      "t": "Melt",
-     "d": "Melt the metal in a crucible kept for that metal, with a pinch of borax flux. Heat until it forms one bright, spinning pool, and stir with a carbon rod to bring it together."
+     "d": "Melt the metal in a crucible kept for that metal, with a pinch of borax flux. Heat until it forms one bright, spinning pool, and stir with a carbon rod to bring it together. For karat gold pour at about 50 to 100 °C above its melting range; for sterling about 1000 to 1050 °C."
     },
     {
      "t": "Pour",
@@ -374,12 +374,17 @@
     [
      "Reductions",
      "Small, annealing often"
+    ],
+    [
+     "Pour temperature",
+     "≈ 50–100 °C above liquidus"
     ]
    ],
    "pitfalls": [
     "Dirty scrap (solder, steel, filings with emery) makes brittle, cracking ingots.",
     "A cold mould gives cold shuts and cracks.",
-    "Rolling an unforged ingot can split along hidden porosity."
+    "Rolling an unforged ingot can split along hidden porosity.",
+    "Pouring too hot: gas porosity and burnt-off zinc."
    ],
    "tips": [
     "Keep each alloy's scrap separate and labelled.",
@@ -488,7 +493,8 @@
      ]
     }
    ],
-   "vq": "pouring ingot rolling mill"
+   "vq": "pouring ingot rolling mill",
+   "heat": null
   },
   {
    "id": "high-karat-gold",
