@@ -127,7 +127,7 @@ class SmokeTest {
         sees("Your next move"); shot("15-next-move")
         rule.onAllNodes(hasContentDescription("Comfort settings")).onFirst().performClick()
         sees("Larger text"); shot("16-comfort")
-        tap("Plain background"); back()
+        tap("Plain background"); tap("Plain background"); back()
         tap("Codex"); tap("Silversmithing"); rule.waitForIdle()
         rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Annealing", substring = true))
         rule.onAllNodesWithText("Annealing", substring = true).onFirst().performClick()
