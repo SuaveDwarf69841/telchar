@@ -69,16 +69,28 @@
     [
      "Must come out",
      "Emerald, opal, pearl, tanzanite, filled stones"
+    ],
+    [
+     "Re-tip when a claw is worn to",
+     "About half its original thickness"
+    ],
+    [
+     "Fire coat",
+     "Boric acid in alcohol, burnt off"
     ]
    ],
    "pitfalls": [
     "Heating a diamond without a boric coat can burn and cloud its surface.",
     "Fracture-filled and glass-filled stones are ruined by torch heat; check before you start.",
-    "Low-karat solder on a high-karat claw leaves a visible yellow or grey line."
+    "Low-karat solder on a high-karat claw leaves a visible yellow or grey line.",
+    "Quenching the ring with the diamond still hot: the thermal shock can crack it.",
+    "Building a new tip without filing back to bright metal: the solder joint is porous and snaps."
    ],
    "tips": [
     "Many workshops now re-tip with a laser or pulse arc welder, which keeps heat away from the stone.",
-    "Re-tip every worn claw at once: one new claw beside three thin ones still leaves the stone at risk."
+    "Re-tip every worn claw at once: one new claw beside three thin ones still leaves the stone at risk.",
+    "Platinum claws are re-tipped with platinum welding or platinum solder; ordinary gold solder leaves a weak, discoloured joint.",
+    "Let a ring with a stone in it cool slowly in air, then pickle; only quench once it is cool enough to touch."
    ],
    "safety": [
     "Boric acid and alcohol flare when lit: keep the bottle well away from the flame.",
@@ -102,7 +114,9 @@
     "Re-tip a worn claw on a scrap ring, protecting the stone."
    ],
    "checks": [
-    "The new tip is rounded and the same size as the other claws."
+    "The new tip is rounded and the same size as the other claws.",
+    "The stone is level and every claw touches the crown after re-setting.",
+    "No grey or yellow solder line shows at the joint."
    ],
    "figs": [
     {
@@ -172,7 +186,14 @@
      ]
     }
    ],
-   "vq": "retipping prongs jewelry repair"
+   "vq": "retipping prongs jewelry repair",
+   "heat": [
+    [
+     "Diamond surface begins to burn in air without a fire coat",
+     700,
+     "ember"
+    ]
+   ]
   },
   {
    "id": "chain-repair",
