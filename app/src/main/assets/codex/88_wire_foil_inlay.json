@@ -1125,7 +1125,7 @@
     },
     {
      "t": "Form it",
-     "d": "Palladium is soft when annealed and forms well. Anneal it with a hot, clean flame, and keep it on a clean block; it doesn't need pickling for oxide like silver does."
+     "d": "Palladium is soft when annealed and forms well. Anneal it with a hot, clean flame, and keep it on a clean block; it doesn't need pickling for oxide like silver does. Between about 400 and 800 °C it can take on a blue or purple oxide film; heating through that range quickly, or polishing the film away afterwards, leaves it bright."
     },
     {
      "t": "Join it",
@@ -1156,16 +1156,30 @@
     [
      "Plating",
      "Not needed; naturally white"
+    ],
+    [
+     "Density Pd950",
+     "≈ 12 g/cm³ (platinum ≈ 21)"
+    ],
+    [
+     "Eye protection",
+     "Shade 4–6"
+    ],
+    [
+     "Best joint",
+     "Laser or pulse-arc weld"
     ]
    ],
    "pitfalls": [
     "Contamination from other metals' filings causes cracks when heated.",
     "Heating at certain temperatures can leave a blue oxide film; it polishes off.",
-    "Ordinary gold solders don't suit it."
+    "Ordinary gold solders don't suit it.",
+    "A reducing, sooty flame: palladium soaks up hydrogen and blisters."
    ],
    "tips": [
     "Palladium is a good choice for anyone allergic to nickel white gold.",
-    "It's lighter than platinum, which makes bigger pieces more comfortable."
+    "It's lighter than platinum, which makes bigger pieces more comfortable.",
+    "Palladium solder colours vary; test one on scrap and check it under daylight before using it on a seam that shows."
    ],
    "safety": [
     "Use dark eye protection when heating to platinum-group temperatures."
@@ -1186,7 +1200,8 @@
     "Make a palladium band."
    ],
    "checks": [
-    "The band is solid and the joint invisible."
+    "The band is solid and the joint invisible.",
+    "No blisters or dark spots show after heating."
    ],
    "figs": [
     {
@@ -1309,7 +1324,8 @@
      ]
     }
    ],
-   "vq": "palladium jewelry working"
+   "vq": "palladium jewelry working",
+   "heat": null
   }
  ]
 }

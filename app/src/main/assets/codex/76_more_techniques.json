@@ -413,7 +413,7 @@
    "steps": [
     {
      "t": "Know the two types",
-     "d": "White gold is gold alloyed with whitening metals. Nickel white golds are hard, springy and whiter; palladium white golds are softer, more malleable and kinder to skin, but cost more. Many people react to nickel, and it's restricted in some countries.",
+     "d": "White gold is gold alloyed with whitening metals. Nickel white golds are hard, springy and whiter; palladium white golds are softer, more malleable and kinder to skin, but cost more. Annealed 18k nickel white is about 220 HV against about 135 HV for 18k yellow, which is why it springs back and cracks. In the EU and UK, items in prolonged skin contact must release under 0.5 µg of nickel per cm² per week, and many nickel whites can't meet it.",
      "f": 0
     },
     {
@@ -422,15 +422,15 @@
     },
     {
      "t": "Anneal correctly",
-     "d": "Nickel white gold is hard and can crack. Anneal it to a dull red, hold briefly and quench once the glow fades; don't work it while it's hard. Palladium white golds anneal like yellow gold."
+     "d": "Nickel white gold is hard and can crack. Anneal it at about 650 °C (cherry to dull red), hold briefly, then let it cool to black heat (below about 450 °C) before quenching: quenched from red it can crack. Don't work it while it's hard. Palladium white golds anneal like yellow gold."
     },
     {
      "t": "Use white solder",
-     "d": "Use white gold solder of the same carat. Nickel white solders flow higher and less easily, so heat the whole piece well and flux generously."
+     "d": "Use white gold solder of the same carat. Nickel white solders flow higher and less easily: 18k white easy melts at roughly 800–835 °C and hard at 890–900 °C, close to the metal itself. Heat the whole piece well, flux generously and keep the work in the flame's reducing zone."
     },
     {
      "t": "Watch for cracks",
-     "d": "Nickel white gold can crack in pickle or when soldered under stress. Anneal before soldering anything heavily worked, and inspect joints with a loupe."
+     "d": "Nickel white gold can crack in pickle or when soldered under stress (stress-corrosion or 'season' cracking). Anneal before soldering anything heavily worked, give a stress-relief anneal before the final pickle, and inspect joints with a loupe."
     },
     {
      "t": "Polish separately",
@@ -448,7 +448,7 @@
    "specs": [
     [
      "Anneal",
-     "Dull red, then quench at once"
+     "≈ 650 °C, cool to black heat, then quench"
     ],
     [
      "Solder",
@@ -457,19 +457,43 @@
     [
      "Finish",
      "Usually rhodium plated"
+    ],
+    [
+     "Hardness annealed",
+     "18k Ni white ≈ 220 HV; 18k yellow ≈ 135 HV"
+    ],
+    [
+     "18k Ni white melts",
+     "≈ 930–960 °C"
+    ],
+    [
+     "18k white hard solder",
+     "≈ 890–900 °C"
+    ],
+    [
+     "Rhodium plate",
+     "≈ 0.1–0.25 µm, re-plate every 1–2 years on rings"
+    ],
+    [
+     "EU nickel limit",
+     "0.5 µg/cm²/week (0.2 for piercing posts)"
     ]
    ],
    "pitfalls": [
-    "Slow cooling after annealing leaves nickel white gold brittle.",
+    "Quenching nickel white gold while it still glows, which can crack it.",
     "Yellow solder lines show clearly once the rhodium wears.",
-    "Nickel white gold in contact with skin can cause allergic reactions."
+    "Nickel white gold in contact with skin can cause allergic reactions.",
+    "Pickling heavily worked nickel white gold without a stress-relief anneal: it can crack in the pickle.",
+    "Expecting nickel white solder to flow like yellow: it needs more heat and a cleaner joint."
    ],
    "tips": [
     "Palladium white gold is the better choice for anyone with a nickel allergy.",
-    "When sizing a plated ring, re-plate the whole ring so the colour matches."
+    "When sizing a plated ring, re-plate the whole ring so the colour matches.",
+    "Sizing up a nickel white ring? Add metal rather than stretching it; stretched nickel white cracks."
    ],
    "safety": [
-    "Use ventilation when melting nickel alloys; the fumes are harmful."
+    "Use ventilation when melting nickel alloys; the fumes are harmful.",
+    "Label nickel content clearly; it must not go into fresh piercings or posts in the EU and UK if it releases nickel."
    ],
    "eras": [
     "art-deco",
@@ -484,11 +508,13 @@
     "gold-soldering"
    ],
    "practice": [
-    "Make a white gold band and rhodium plate it."
+    "Make a white gold band and rhodium plate it.",
+    "Anneal two strips of nickel white: quench one from red and let the other reach black heat first, then bend both and compare under the loupe."
    ],
    "checks": [
     "The band has no cracks.",
-    "Rhodium plating is even."
+    "Rhodium plating is even.",
+    "Polished joints show no yellow or grey line before plating."
    ],
    "figs": [
     {
@@ -577,7 +603,29 @@
      ]
     }
    ],
-   "vq": "working white gold jewelry bench"
+   "vq": "working white gold jewelry bench",
+   "heat": [
+    [
+     "Anneal 18k nickel white",
+     650,
+     "muted"
+    ],
+    [
+     "Quench nickel white once below",
+     450,
+     "muted"
+    ],
+    [
+     "18k white hard solder flows",
+     900,
+     "flame"
+    ],
+    [
+     "18k nickel white starts to melt",
+     930,
+     "red"
+    ]
+   ]
   },
   {
    "id": "filigree-soldering",
