@@ -343,7 +343,7 @@
     },
     {
      "t": "Melt",
-     "d": "Melt the metal in a crucible kept for that metal, with a pinch of borax flux. Heat until it forms one bright, spinning pool, and stir with a carbon rod to bring it together."
+     "d": "Melt the metal in a crucible kept for that metal, with a pinch of borax flux. Heat until it forms one bright, spinning pool, and stir with a carbon rod to bring it together. For karat gold pour at about 50 to 100 °C above its melting range; for sterling about 1000 to 1050 °C."
     },
     {
      "t": "Pour",
@@ -374,12 +374,17 @@
     [
      "Reductions",
      "Small, annealing often"
+    ],
+    [
+     "Pour temperature",
+     "≈ 50–100 °C above liquidus"
     ]
    ],
    "pitfalls": [
     "Dirty scrap (solder, steel, filings with emery) makes brittle, cracking ingots.",
     "A cold mould gives cold shuts and cracks.",
-    "Rolling an unforged ingot can split along hidden porosity."
+    "Rolling an unforged ingot can split along hidden porosity.",
+    "Pouring too hot: gas porosity and burnt-off zinc."
    ],
    "tips": [
     "Keep each alloy's scrap separate and labelled.",
@@ -488,7 +493,8 @@
      ]
     }
    ],
-   "vq": "pouring ingot rolling mill"
+   "vq": "pouring ingot rolling mill",
+   "heat": null
   },
   {
    "id": "high-karat-gold",
@@ -511,7 +517,7 @@
    "steps": [
     {
      "t": "Know the metal",
-     "d": "22 ct (91.6%) and 24 ct (99.9%) gold are very soft, a rich deep yellow, and don't tarnish. They're traditional in South Asian, Middle Eastern and ancient jewellery, and fuse beautifully.",
+     "d": "22 ct (91.6%) and 24 ct (99.9%) gold are very soft, a rich deep yellow, and don't tarnish. They're traditional in South Asian, Middle Eastern and ancient jewellery, and fuse beautifully. Fine gold anneals itself at room temperature after light work, so it never stays hard for long; 22k holds some hardness.",
      "f": 0
     },
     {
@@ -528,7 +534,7 @@
     },
     {
      "t": "Watch the heat",
-     "d": "22 ct gold starts to melt at roughly 960 to 1000 °C and fine 24 ct at 1064 °C, with little warning. Use a soft flame and watch for the surface to go shiny."
+     "d": "22 ct gold starts to melt at roughly 970 to 1020 °C, depending on its alloy, and fine 24 ct melts at 1064 °C, with little warning. Use a soft flame and watch for the surface to go shiny and liquid-looking: that flash is your last moment before the edge slumps."
     },
     {
      "t": "Keep it clean",
@@ -555,16 +561,30 @@
     [
      "Joining",
      "Fusing (24k) or 22k solder"
+    ],
+    [
+     "22k melting range",
+     "≈ 970–1020 °C"
+    ],
+    [
+     "24k melts",
+     "1064 °C"
+    ],
+    [
+     "22k solder",
+     "≈ 850–960 °C, by maker"
     ]
    ],
    "pitfalls": [
     "Steel tools leave dents and scratches at the lightest touch.",
     "Heavy buffing removes precious metal quickly.",
-    "Thin, soft parts like claws bend in wear: keep them heavier."
+    "Thin, soft parts like claws bend in wear: keep them heavier.",
+    "Using 18k solder on 22k work: the seam shows paler and the piece falls below 22k."
    ],
    "tips": [
     "Hold high-karat work on leather or a wooden bench pin to avoid marks.",
-    "Collect polishing dust; at these karats it's worth refining."
+    "Collect polishing dust; at these karats it's worth refining.",
+    "Indian goldsmiths traditionally test 22k and 24k work on a touchstone at the counter; it's worth learning for buying scrap."
    ],
    "safety": [
     "Use extraction when polishing to catch dust."
@@ -739,7 +759,24 @@
      ]
     }
    ],
-   "vq": "22k gold jewelry making"
+   "vq": "22k gold jewelry making",
+   "heat": [
+    [
+     "22k solder flows (typical)",
+     880,
+     "gold"
+    ],
+    [
+     "22k starts to melt",
+     970,
+     "ember"
+    ],
+    [
+     "Fine gold melts",
+     1064,
+     "red"
+    ]
+   ]
   },
   {
    "id": "sgraffito-enamel",

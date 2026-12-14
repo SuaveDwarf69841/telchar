@@ -867,7 +867,7 @@
     },
     {
      "t": "Alloy them",
-     "d": "Melt and alloy carefully by weight, pour ingots, and roll them out, annealing often. Shakudo is about 95 to 97% copper with 3 to 5% gold; shibuichi typically 75% copper, 25% silver."
+     "d": "Melt and alloy carefully by weight, pour ingots, and roll them out, annealing often. Shakudo is about 95 to 97% copper with 3 to 5% gold; shibuichi typically 75% copper, 25% silver ('shibuichi' means 'one fourth'), though lighter grades run up to about 60% copper. Use a reducing flame and borax, and stir: gold sinks in copper, and an unmixed melt colours in streaks."
     },
     {
      "t": "Work them like copper",
@@ -907,6 +907,14 @@
     [
      "Patina",
      "Rokushō, simmered"
+    ],
+    [
+     "Shibuichi name",
+     "'One fourth' (silver)"
+    ],
+    [
+     "Copper melts",
+     "1085 °C"
     ]
    ],
    "pitfalls": [
@@ -916,7 +924,8 @@
    ],
    "tips": [
     "Shakudo, shibuichi and copper together make strong contrast in mokume-gane.",
-    "Test the patina on offcuts first; colour depends on alloy and finish."
+    "Test the patina on offcuts first; colour depends on alloy and finish.",
+    "Edo-period sword fittings (tsuba, menuki, fuchi-kashira) are the great showcase for shakudo and shibuichi with gold inlay."
    ],
    "safety": [
     "Patina chemicals are toxic: gloves, goggles and ventilation.",
@@ -1043,7 +1052,14 @@
      ]
     }
    ],
-   "vq": "shakudo shibuichi"
+   "vq": "shakudo shibuichi",
+   "heat": [
+    [
+     "Copper melts",
+     1085,
+     "red"
+    ]
+   ]
   }
  ]
 }
