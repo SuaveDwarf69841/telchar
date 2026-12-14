@@ -14,7 +14,7 @@ out = codex / "06_tree.json"
 
 CORE = ["workshop-safety", "bench-setup", "measuring-marking", "metals-and-alloys", "jewellery-math",
         "piercing-saw", "filing-finishing", "annealing", "pickling", "drilling", "silver-soldering", "jewellery-drawing"]
-ORDER = ["silver", "finishing", "casting", "setting", "gold", "filigree", "enamel", "surface"]
+ORDER = ["silver", "finishing", "casting", "setting", "gold", "filigree", "enamel", "surface", "lapidary"]
 # Ready-made goals: a project and the skills it needs. The tree routes through everything they build on.
 PROJECTS = [
     {"name": "Bezel-set pendant", "goal": ["bezel-setting", "pendant-bails"]},
@@ -45,6 +45,8 @@ PROJECTS = [
     {"name": "Engraved inscription locket", "goal": ["locket-making", "script-engraving"]},
     {"name": "Platinum solitaire ring", "goal": ["platinum-setting", "ring-head-assembly"]},
     {"name": "Cast gold ring", "goal": ["gold-casting", "casting-cleanup"]},
+    {"name": "Cabochon pendant from your own rough", "goal": ["cabochon-cutting", "stone-polishing", "bezel-setting", "pendant-bails"]},
+    {"name": "Your first faceted gem", "goal": ["faceting"]},
     {"name": "Bench jeweller's repair kit", "goal": ["shank-repair", "retipping-claws", "chain-repair", "ring-sizing"]},
 ]
 RANKS = [

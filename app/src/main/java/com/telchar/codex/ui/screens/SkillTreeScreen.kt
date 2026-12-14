@@ -79,6 +79,7 @@ import kotlin.math.sqrt
 private val SHORT = mapOf(
     "silver" to "SILVER", "gold" to "GOLD", "setting" to "SETTING", "filigree" to "FILIGREE",
     "enamel" to "ENAMEL", "surface" to "SURFACE", "casting" to "CASTING", "finishing" to "FINISHING",
+    "lapidary" to "LAPIDARY",
 )
 
 /** Hexagon grid of every skill, from the core at the centre to each discipline's masterwork at the edge. */
@@ -109,7 +110,7 @@ fun SkillTreeScreen(nav: Nav) {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp), userScrollEnabled = true) {
             item { Header("Skill tree", "From novice to master artisan", accent = Forge.Ember) }
             item {
-                val abbr = mapOf("silver" to "SIL", "gold" to "GLD", "setting" to "SET", "filigree" to "FIL", "enamel" to "ENM", "surface" to "SRF", "casting" to "CST", "finishing" to "FIN")
+                val abbr = mapOf("silver" to "SIL", "gold" to "GLD", "setting" to "SET", "filigree" to "FIL", "enamel" to "ENM", "surface" to "SRF", "casting" to "CST", "finishing" to "FIN", "lapidary" to "LAP")
                 SystemWindow("Status", Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         RankHex(standing.rank.letter)
@@ -121,7 +122,7 @@ fun SkillTreeScreen(nav: Nav) {
                         }
                     }
                     Spacer(Modifier.height(12.dp))
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp), maxItemsInEachRow = 4) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp), maxItemsInEachRow = 3) {
                         codex.disciplines.forEach { d ->
                             val n = tree.nodes.count { it.id !in tree.core && it.id in mastered && codex.technique(it.id)?.discipline == d.id }
                             Row(

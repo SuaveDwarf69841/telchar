@@ -196,7 +196,7 @@ select{font:16px var(--body);color:var(--ink);background:var(--panel);border:1px
 .rankhex::before{content:"";position:absolute;inset:3px;clip-path:inherit;border:0;background:transparent;box-shadow:inset 0 0 14px rgba(255,154,61,.7)}
 .rankhex b{font:600 40px/1 var(--head);color:#FFD9A8;text-shadow:0 0 6px #FF9A3D,0 0 18px #FF6B3D}
 .rankhex i{font:500 9px var(--mono);letter-spacing:2px;color:var(--ember);text-transform:uppercase;font-style:normal}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:14px 0 10px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:14px 0 10px}
 .stat{display:flex;justify-content:space-between;padding:5px 8px;border:1px solid rgba(95,227,214,.2);background:rgba(95,227,214,.04);font:500 12px var(--mono)}
 .stat b{color:#fff}
 .exp{display:flex;justify-content:space-between;font:500 11px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:var(--mith);margin-top:6px}

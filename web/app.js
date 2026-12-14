@@ -207,7 +207,7 @@ function goalRoute(goal) {
 const setGoal = (ids, project = null) => { TREE.goal = ids && ids.length ? ids : null; TREE.project = TREE.goal ? project : null; store.set('goal', TREE.goal); store.set('goalProject', TREE.project); };
 const isGoal = id => !!TREE.goal && TREE.goal.includes(id);
 const SQ3 = Math.sqrt(3);
-const SHORT = { silver: 'SILVER', gold: 'GOLD', setting: 'SETTING', filigree: 'FILIGREE', enamel: 'ENAMEL', surface: 'SURFACE', casting: 'CASTING', finishing: 'FINISHING' };
+const SHORT = { silver: 'SILVER', gold: 'GOLD', setting: 'SETTING', filigree: 'FILIGREE', enamel: 'ENAMEL', surface: 'SURFACE', casting: 'CASTING', finishing: 'FINISHING', lapidary: 'LAPIDARY' };
 const hxy = n => [SQ3 * (n.q + n.r / 2), 1.5 * n.r];
 const nodeOf = id => C.tree.nodes.find(n => n.id === id);
 function skillState(id) {
@@ -339,7 +339,7 @@ function goalBanner() {
 }
 views.tree = function () {
   const R = rankInfo(), T = C.tree;
-  const ABBR = { silver: 'SIL', gold: 'GLD', setting: 'SET', filigree: 'FIL', enamel: 'ENM', surface: 'SRF', casting: 'CST', finishing: 'FIN' };
+  const ABBR = { silver: 'SIL', gold: 'GLD', setting: 'SET', filigree: 'FIL', enamel: 'ENM', surface: 'SRF', casting: 'CST', finishing: 'FIN', lapidary: 'LAP' };
   const stats = C.disciplines.map(d => `<div class="stat"><span style="color:${d.accent}">${ABBR[d.id] || d.glyph}</span><b>${T.nodes.filter(n => !T.core.includes(n.id) && tech(n.id)?.discipline === d.id && P.mastered.has(n.id)).length}</b></div>`).join('');
   const rankBox = `<div class="syswin"><div class="sys-h"><span>Status</span></div>
     <div class="row" style="gap:14px"><div class="rankhex"><b>${esc(R.rank.letter || '')}</b><i>rank</i></div>
