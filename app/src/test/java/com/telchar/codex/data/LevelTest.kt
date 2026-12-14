@@ -3,6 +3,7 @@ package com.telchar.codex.data
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import java.io.File
 
 class LevelTest {
     @Test fun levelsStartFastAndStretchOut() {
@@ -54,7 +55,7 @@ class WeeklyTest {
 
 class BossTest {
     @Test fun bossHpFallsWithTickedStepsAndCountsTheSeal() {
-        val dir = listOf("src/main/assets/codex", "app/src/main/assets/codex").map(::java.io.File).first { it.isDirectory }
+        val dir = listOf("src/main/assets/codex", "app/src/main/assets/codex").map(::File).first { it.isDirectory }
         val codex = CodexRepository.parse(dir.listFiles()!!.filter { it.name.endsWith(".json") }.sortedBy { it.name }.map { it.readText() })
         val tree = codex.tree ?: return
         val boss = Forge.boss(tree, codex, emptySet(), emptySet())!!
