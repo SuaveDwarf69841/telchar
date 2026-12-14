@@ -147,6 +147,38 @@ fun WeeklyQuests(modifier: Modifier = Modifier) {
     }
 }
 
+/** The nearest masterwork, faced as a boss with an HP bar that falls as you tick its steps. */
+@Composable
+fun BossWindow(onFight: (String) -> Unit, onRoute: (String) -> Unit, modifier: Modifier = Modifier) {
+    val codex = LocalCodex.current
+    val progress = LocalProgress.current
+    val tree = codex.tree ?: return
+    val mastered by progress.mastered
+    val steps by progress.stepChecks
+    val boss = Rules.boss(tree, codex, mastered, steps) ?: return
+    val t = codex.technique(boss.id) ?: return
+    val red = Color(0xFFFF5A4E)
+    SystemWindow(if (boss.sealed > 0) "Boss · sealed" else "Boss", modifier, accent = red) {
+        Text(t.title, style = MaterialTheme.typography.titleLarge, color = Forge.Text)
+        Text("MASTERWORK · BOUNTY +${Rules.BOSS_EXP} EXP AND A TITLE", style = MaterialTheme.typography.labelSmall, color = red)
+        Spacer(Modifier.height(10.dp))
+        Row(Modifier.fillMaxWidth()) {
+            Text("HP", color = red, fontSize = 11.sp, letterSpacing = 2.sp, modifier = Modifier.weight(1f))
+            Text("${boss.left} / ${boss.hp}", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+        }
+        Spacer(Modifier.height(4.dp))
+        GlowBar(boss.left / boss.hp.toFloat(), red)
+        Spacer(Modifier.height(10.dp))
+        Text(
+            if (boss.sealed > 0) "Sealed. Master ${boss.sealed} more skill${if (boss.sealed == 1) "" else "s"} on its route to break the seal."
+            else "Each step you tick strikes for 10. Mastering it lands the final blow.",
+            style = MaterialTheme.typography.bodyMedium, color = Forge.Body,
+        )
+        Spacer(Modifier.height(10.dp))
+        Tag(if (boss.sealed > 0) "⚑ Take the route" else "⚔ Fight ›", red) { if (boss.sealed > 0) onRoute(boss.id) else onFight(boss.id) }
+    }
+}
+
 /** The attribute sheet: four bench strengths that grow with the disciplines you train. */
 @Composable
 fun AttributeSheet(modifier: Modifier = Modifier) {

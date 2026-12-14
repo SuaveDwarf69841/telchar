@@ -166,6 +166,13 @@ fun SkillTreeScreen(nav: Nav) {
                     }
                 }
             }
+            item(key = "boss") {
+                com.telchar.codex.ui.components.BossWindow(
+                    onFight = { nav.technique(it) },
+                    onRoute = { id -> progress.setGoal(listOf(id)); selected = id; showWhole() },
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 6.dp),
+                )
+            }
             item(key = "weekly") { com.telchar.codex.ui.components.WeeklyQuests(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             item(key = "attributes") { com.telchar.codex.ui.components.AttributeSheet(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             item(key = "daily") {
