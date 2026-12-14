@@ -12,7 +12,36 @@ object Forge {
     data class Achievement(val name: String, val description: String, val glyph: String, val test: (Stats) -> Boolean)
     data class Stats(val steps: Int, val mastered: Int, val core: Boolean, val caps: Int, val allDisciplines: Boolean, val daily: Int, val streak: Int, val night: Boolean, val early: Boolean, val quests: Int, val sessions: Int = 0)
 
-    fun exp(steps: Int, mastered: Int, daily: Int, sessionMinutes: Int = 0) = steps * 10 + mastered * 100 + daily * 50 + sessionMinutes
+    fun exp(steps: Int, mastered: Int, daily: Int, sessionMinutes: Int = 0, weekly: Int = 0, bonus: Int = 0) =
+        steps * 10 + mastered * 100 + daily * 50 + sessionMinutes + weekly * WEEKLY_EXP + bonus
+
+    const val WEEKLY_EXP = 200
+    const val SUDDEN_EXP = 30
+    /** Steps to tick during one forge-timer session to clear its sudden quest. */
+    const val SUDDEN_STEPS = 3
+
+    /** The Monday that starts the week holding this day, as "yyyy-MM-dd". */
+    fun weekOf(day: String): String {
+        val fmt = SimpleDateFormat("yyyy-MM-dd", Locale.US)
+        val cal = Calendar.getInstance().apply { time = fmt.parse(day) ?: return day }
+        while (cal.get(Calendar.DAY_OF_WEEK) != Calendar.MONDAY) cal.add(Calendar.DAY_OF_YEAR, -1)
+        return fmt.format(cal.time)
+    }
+
+    /**
+     * This week's four quests, Monday to Sunday. Sized for a hobbyist's week: three days at the
+     * bench, not seven, so missing a day never makes the week feel lost.
+     */
+    fun weeklyQuests(log: Map<String, DayLog>, day: String = today()): List<Quest> {
+        val week = weekOf(day)
+        val days = log.filterKeys { weekOf(it) == week }.values
+        return listOf(
+            Quest("Work at the bench on 3 days", minOf(days.count { it.active }, 3), 3),
+            Quest("Check off 30 steps", minOf(days.sumOf { it.steps }, 30), 30),
+            Quest("Master a skill", minOf(days.sumOf { it.mastered }, 1), 1),
+            Quest("Finish 2 forge timer sessions", minOf(days.sumOf { it.timers }, 2), 2),
+        )
+    }
 
     /** Where a total of EXP puts you: your level, EXP earned inside it, and EXP the next level needs. */
     data class Level(val level: Int, val into: Int, val need: Int) {

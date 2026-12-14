@@ -139,7 +139,7 @@ fun SkillTreeScreen(nav: Nav) {
                     val achieved by progress.achievements
                     Spacer(Modifier.height(10.dp))
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-                        Text("EXP ${com.telchar.codex.data.Forge.exp(steps.size, mastered.size, daily.size, progress.sessions.value.sum())}", style = MaterialTheme.typography.labelMedium, color = Forge.Text)
+                        Text("EXP ${com.telchar.codex.ui.components.rememberExp()}", style = MaterialTheme.typography.labelMedium, color = Forge.Text)
                         Text("🔥 ${com.telchar.codex.data.Forge.streak(log)} day streak", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
                         Text(
                             "Achievements ${achieved.size}/${com.telchar.codex.data.Forge.achievements.size}", style = MaterialTheme.typography.labelMedium, color = Forge.Gold,
@@ -165,6 +165,7 @@ fun SkillTreeScreen(nav: Nav) {
                     }
                 }
             }
+            item(key = "weekly") { com.telchar.codex.ui.components.WeeklyQuests(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             item(key = "attributes") { com.telchar.codex.ui.components.AttributeSheet(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             item(key = "daily") {
                 val log by progress.log

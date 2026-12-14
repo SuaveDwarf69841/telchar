@@ -38,7 +38,9 @@ fun rememberExp(): Int {
     val mastered by progress.mastered
     val daily by progress.daily
     val sessions by progress.sessions
-    return Rules.exp(steps.size, mastered.size, daily.size, sessions.sum())
+    val weekly by progress.weekly
+    val bonus by progress.bonus
+    return Rules.exp(steps.size, mastered.size, daily.size, sessions.sum(), weekly.size, bonus)
 }
 
 /** "LV. 7" with a glowing EXP bar and the numbers toward the next level. */
@@ -111,6 +113,37 @@ fun SmithStrip(onOpen: () -> Unit, modifier: Modifier = Modifier) {
                 style = MaterialTheme.typography.labelMedium, color = if (done == quests.size) Forge.Mithril else Forge.Ember,
             )
         }
+    }
+}
+
+/** This week's quests, with the bonus for clearing all of them. */
+@Composable
+fun WeeklyQuests(modifier: Modifier = Modifier) {
+    val progress = LocalProgress.current
+    val log by progress.log
+    val weekly by progress.weekly
+    val quests = Rules.weeklyQuests(log)
+    val cleared = Rules.weekOf(com.telchar.codex.data.today()) in weekly
+    SystemWindow("Weekly quests", modifier, accent = Forge.Mithril) {
+        quests.forEach { q ->
+            Row(Modifier.fillMaxWidth().padding(vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.size(18.dp).border(1.dp, Forge.Mithril).background(if (q.done) Forge.Mithril else Color.Transparent), contentAlignment = Alignment.Center) {
+                    if (q.done) Text("✓", color = Forge.Void, style = MaterialTheme.typography.labelSmall)
+                }
+                Spacer(Modifier.width(10.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(q.text, style = MaterialTheme.typography.bodyMedium, color = if (q.done) Forge.Muted else Forge.Text)
+                    if (!q.done && q.need > 1) GlowBar(q.progress / q.need.toFloat(), Forge.Mithril, Modifier.padding(top = 4.dp))
+                }
+                Spacer(Modifier.width(10.dp))
+                Text("${q.progress}/${q.need}", style = MaterialTheme.typography.labelMedium, color = Forge.Mithril)
+            }
+        }
+        Spacer(Modifier.height(4.dp))
+        Text(
+            (if (cleared) "Week cleared · +${Rules.WEEKLY_EXP} EXP earned" else "Clear all four by Sunday for +${Rules.WEEKLY_EXP} EXP").uppercase(),
+            style = MaterialTheme.typography.labelSmall, color = if (cleared) Forge.Mithril else Forge.Muted,
+        )
     }
 }
 

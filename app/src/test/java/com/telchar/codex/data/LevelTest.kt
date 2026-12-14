@@ -28,3 +28,26 @@ class LevelTest {
         Forge.attributes(empty, emptySet(), emptySet()).forEach { assertEquals(10, it.value) }
     }
 }
+
+class WeeklyTest {
+    @Test fun weeksStartOnMonday() {
+        assertEquals("2026-12-14", Forge.weekOf("2026-12-14")) // a Monday
+        assertEquals("2026-12-14", Forge.weekOf("2026-12-20")) // the Sunday after
+        assertEquals("2026-12-21", Forge.weekOf("2026-12-21"))
+    }
+
+    @Test fun weeklyQuestsCountOnlyThisWeek() {
+        val log = mapOf(
+            "2026-12-13" to DayLog(steps = 50, mastered = 2, timers = 3), // last week's Sunday
+            "2026-12-15" to DayLog(steps = 12, timers = 1),
+            "2026-12-16" to DayLog(steps = 20, mastered = 1),
+        )
+        val q = Forge.weeklyQuests(log, "2026-12-17")
+        assertEquals(listOf(2, 30, 1, 1), q.map { it.progress })
+        assertEquals(listOf(false, true, true, false), q.map { it.done })
+    }
+
+    @Test fun expAddsWeeklyAndBonus() {
+        assertEquals(10 + 100 + 50 + 5 + Forge.WEEKLY_EXP + 30, Forge.exp(1, 1, 1, 5, weekly = 1, bonus = 30))
+    }
+}

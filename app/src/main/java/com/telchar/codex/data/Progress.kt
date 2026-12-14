@@ -96,6 +96,16 @@ class ProgressStore(context: Context) {
     fun setTodaySkillQuest(id: String) = update { it.copy(quest = id) }
     fun claimDaily(day: String) { _daily.value = _daily.value + day; prefs.edit().putStringSet("daily", _daily.value).apply() }
     fun unlock(name: String) { _achievements.value = _achievements.value + name; prefs.edit().putStringSet("ach", _achievements.value).apply() }
+    private val _weekly = mutableStateOf(prefs.getStringSet("weekly", emptySet())!!.toSet())
+    /** Weeks (their Monday, "yyyy-MM-dd") whose weekly quests were all cleared. */
+    val weekly: State<Set<String>> = _weekly
+    fun claimWeekly(week: String) { _weekly.value = _weekly.value + week; prefs.edit().putStringSet("weekly", _weekly.value).apply() }
+
+    private val _bonus = mutableStateOf(prefs.getInt("bonusExp", 0))
+    /** EXP from one-off rewards such as sudden quests. */
+    val bonus: State<Int> = _bonus
+    fun addBonus(exp: Int) { _bonus.value += exp; prefs.edit().putInt("bonusExp", _bonus.value).apply() }
+
     fun questFinished() { _questsDone.value += 1; prefs.edit().putInt("questsDone", _questsDone.value).apply() }
 
     private fun logEvent(kind: Char, id: String) {

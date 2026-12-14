@@ -126,9 +126,11 @@ object ForgeTimer {
     var isBreak by androidx.compose.runtime.mutableStateOf(false)
     /** Minutes of work just finished, while a break is being offered; 0 when none is. */
     var offerBreak by androidx.compose.runtime.mutableIntStateOf(0)
+    /** Steps ticked when this work session began, while its sudden quest is open; -1 when none is. */
+    var suddenBase by androidx.compose.runtime.mutableIntStateOf(-1)
     fun start(m: Int) { offerBreak = 0; isBreak = false; minutes = m; endsAt = System.currentTimeMillis() + m * 60_000L }
     fun startBreak(m: Int) { start(m); isBreak = true }
-    fun stop() { endsAt = 0L; minutes = 0; isBreak = false }
+    fun stop() { endsAt = 0L; minutes = 0; isBreak = false; suddenBase = -1 }
     /** A short rest scaled to the work: five minutes after up to 25, ten after longer. */
     fun breakFor(workMinutes: Int) = if (workMinutes > 25) 10 else 5
 }
@@ -187,6 +189,28 @@ fun BoxScope.SystemAlerts() {
     LaunchedEffect(steps.size) {
         if (steps.size > lastSteps) { expPop++ }
         lastSteps = steps.size
+        val base = ForgeTimer.suddenBase
+        if (ForgeTimer.running && base >= 0 && steps.size - base >= com.telchar.codex.data.Forge.SUDDEN_STEPS) {
+            ForgeTimer.suddenBase = -1
+            progress.addBonus(com.telchar.codex.data.Forge.SUDDEN_EXP)
+            queue += "Sudden quest cleared" to "+${com.telchar.codex.data.Forge.SUDDEN_EXP} EXP · the iron was hot"
+        }
+    }
+    // a work session opens a sudden quest: a small, concrete target with a clock on it
+    LaunchedEffect(ForgeTimer.endsAt) {
+        if (ForgeTimer.running && !ForgeTimer.isBreak) {
+            ForgeTimer.suddenBase = steps.size
+            queue += "Sudden quest" to "tick ${com.telchar.codex.data.Forge.SUDDEN_STEPS} steps before the timer ends · +${com.telchar.codex.data.Forge.SUDDEN_EXP} EXP"
+        }
+    }
+    // weekly quests: claimed once, the moment the fourth clears
+    val weeklyClaimed by progress.weekly
+    LaunchedEffect(log, weeklyClaimed) {
+        val week = com.telchar.codex.data.Forge.weekOf(com.telchar.codex.data.today())
+        if (week !in weeklyClaimed && com.telchar.codex.data.Forge.weeklyQuests(log).all { it.done }) {
+            progress.claimWeekly(week)
+            queue += "Weekly quests cleared" to "+${com.telchar.codex.data.Forge.WEEKLY_EXP} EXP bonus"
+        }
     }
     // level-ups: frequent early on, each one announced, so progress is felt session by session
     val exp = rememberExp()
@@ -245,7 +269,12 @@ fun BoxScope.SystemAlerts() {
         ) {
             Text(if (resting) "☕" else "🔥".repeat(1 + (done * 4).toInt()), modifier = Modifier.width(78.dp))
             Column(Modifier.weight(1f)) {
-                Text((if (resting) "BREAK · " else "FORGE TIMER · ") + "%d:%02d".format(left / 60000, (left / 1000) % 60), color = tint, style = MaterialTheme.typography.labelMedium)
+                val sudden = ForgeTimer.suddenBase
+                Text(
+                    (if (resting) "BREAK · " else "FORGE TIMER · ") + "%d:%02d".format(left / 60000, (left / 1000) % 60) +
+                        if (!resting && sudden >= 0) "  ·  QUEST ${(steps.size - sudden).coerceIn(0, com.telchar.codex.data.Forge.SUDDEN_STEPS)}/${com.telchar.codex.data.Forge.SUDDEN_STEPS}" else "",
+                    color = tint, style = MaterialTheme.typography.labelMedium,
+                )
                 Spacer(Modifier.height(4.dp))
                 Box(Modifier.fillMaxWidth().height(4.dp).background(Forge.Line)) {
                     Box(Modifier.fillMaxWidth(done).height(4.dp).background(if (resting) Brush.horizontalGradient(listOf(Forge.MithrilDim, Forge.Mithril)) else Brush.horizontalGradient(listOf(Forge.Ember, Color(0xFFFFD9A8)))))
