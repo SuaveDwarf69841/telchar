@@ -529,7 +529,7 @@
     },
     {
      "t": "Watch melting points",
-     "d": "Silver melts below most golds, so heat both together. Point the flame at the silver base and let the heat reach the gold. Use hard silver solder; gold solder flows too close to sterling's melting point."
+     "d": "Silver melts below most golds, so heat both together. Point the flame at the silver base and let the heat reach the gold. Use hard silver solder; gold solder flows too close to sterling's melting point (sterling starts to melt at about 802 °C, 18k hard solder at about 800 °C)."
     },
     {
      "t": "Clean the contact",
@@ -564,16 +564,26 @@
     [
      "Heat",
      "Mainly into the silver"
+    ],
+    [
+     "Sterling starts to melt",
+     "≈ 802 °C"
+    ],
+    [
+     "Contrast trick",
+     "Oxidise silver after, gold stays bright"
     ]
    ],
    "pitfalls": [
     "Heating the small gold part first overheats it while the silver is still cold.",
     "Gaps under the bezel fill with solder and show.",
-    "Silver solder can stain the gold if overused."
+    "Silver solder can stain the gold if overused.",
+    "Using gold solder on sterling: it flows almost where the sterling starts to melt."
    ],
    "tips": [
     "22k bezels are soft and easy to set over a stone.",
-    "Silver and gold scraps must be kept apart for refining."
+    "Silver and gold scraps must be kept apart for refining.",
+    "Arts and Crafts and modern studio jewellers often set stones in 18k or 22k bezels on silver for warmth around the stone."
    ],
    "safety": [
     "Ventilate when soldering."
@@ -702,7 +712,8 @@
      ]
     }
    ],
-   "vq": "Gold details on silver jewelry tutorial"
+   "vq": "Gold details on silver jewelry tutorial",
+   "heat": null
   },
   {
    "id": "vacuum-casting",

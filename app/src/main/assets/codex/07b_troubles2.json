@@ -1,0 +1,599 @@
+{
+ "troubles": [
+  {
+   "id": "jump-ring-gaps",
+   "area": "Chains and findings",
+   "symptom": "Jump rings gape or pull open",
+   "sign": "Light shows through the joins, or rings open under load and the chain falls apart.",
+   "causes": [
+    {
+     "c": "The ends weren't brought together by twisting sideways, so the ring was pulled open and became oval.",
+     "fix": "Open and close rings by twisting the ends front to back, never pulling them apart. Push slightly past closed and back so they meet under tension."
+    },
+    {
+     "c": "Soft, annealed wire, or wire too thin for the ring's inside diameter.",
+     "fix": "Use half-hard wire, or work-harden rings in a tumbler; keep the aspect ratio (inside diameter over wire thickness) suitable for the weave."
+    },
+    {
+     "c": "Saw-cut ends weren't flush.",
+     "fix": "Saw rather than pinch-cut, and close until the ends sit flush with no step."
+    }
+   ],
+   "prevent": [
+    "Solder rings that carry weight, such as clasp rings and the first and last links."
+   ],
+   "see": [
+    "jump-rings",
+    "chain-repair",
+    "cable-chain"
+   ]
+  },
+  {
+   "id": "chain-kinks",
+   "area": "Chains and findings",
+   "symptom": "Chain kinks or won't hang straight",
+   "sign": "Links twist, lock up or the chain kinks into a knot that won't relax.",
+   "causes": [
+    {
+     "c": "Uneven links: different sizes or a ring closed out of round.",
+     "fix": "Make links on one mandrel from one coil, and check each joint is round before soldering."
+    },
+    {
+     "c": "Soldering joined two links together.",
+     "fix": "Solder with links separated and joints facing up, using tiny paillons; flex the chain after each section."
+    },
+    {
+     "c": "Not stretched or drawn after soldering.",
+     "fix": "Draw woven chains through a wooden draw plate, or pull firmly over a smooth edge, to even them out."
+    }
+   ],
+   "prevent": [
+    "Keep solder off neighbouring links with a little yellow ochre."
+   ],
+   "see": [
+    "cable-chain",
+    "loop-in-loop",
+    "viking-knit",
+    "byzantine-chain"
+   ]
+  },
+  {
+   "id": "clasp-weak",
+   "area": "Chains and findings",
+   "symptom": "Clasp springs open or won't catch",
+   "sign": "A box clasp tongue slides out, a lobster's lever sticks, or a hook lets go when worn.",
+   "causes": [
+    {
+     "c": "The box clasp tongue has lost its spring.",
+     "fix": "Gently lift the tongue with a thin knife blade so it springs back; if it's annealed, rework it in hard metal."
+    },
+    {
+     "c": "The hook or catch was made from soft annealed wire.",
+     "fix": "Work-harden it by planishing or twisting, or make it from heavier, harder stock."
+    },
+    {
+     "c": "The catch doesn't overlap enough.",
+     "fix": "Lengthen the catch or deepen the hook's return."
+    }
+   ],
+   "prevent": [
+    "Test every clasp by tugging it a dozen times before you finish the piece."
+   ],
+   "see": [
+    "box-clasp",
+    "toggle-clasp",
+    "clasps-findings",
+    "sister-hook"
+   ]
+  },
+  {
+   "id": "earpost-loose",
+   "area": "Chains and findings",
+   "symptom": "Ear post bends or comes off",
+   "sign": "The post bends, wobbles at the joint or breaks away from the earring.",
+   "causes": [
+    {
+     "c": "The post was annealed by soldering heat and is now soft.",
+     "fix": "Harden the post after soldering by twisting it a few turns with pliers or by tumbling."
+    },
+    {
+     "c": "Too little contact area at the joint.",
+     "fix": "Drill a shallow hole or file a seat for the post, then solder it so it is supported."
+    }
+   ],
+   "prevent": [
+    "Use hard, heavier post wire (0.8 to 0.9 mm) and solder it last with easy solder."
+   ],
+   "see": [
+    "earring-making",
+    "pick-soldering"
+   ]
+  },
+  {
+   "id": "wax-cracks",
+   "area": "Wax and moulds",
+   "symptom": "Wax cracks or breaks while carving",
+   "sign": "The wax chips, cracks along a thin wall or snaps.",
+   "causes": [
+    {
+     "c": "Wrong wax: a hard green carving wax used for thin, flexible parts.",
+     "fix": "Use a softer, tougher wax (blue or purple) for thin walls and fine details."
+    },
+    {
+     "c": "The wax was too cold or shocked by a hot tool.",
+     "fix": "Work at room temperature and warm tools gently."
+    },
+    {
+     "c": "Walls carved too thin for casting.",
+     "fix": "Keep walls at least about 0.6 mm and check thickness with calipers."
+    }
+   ],
+   "prevent": [
+    "Plan the carving from the inside out: bore the finger hole first."
+   ],
+   "see": [
+    "wax-carving",
+    "wax-building"
+   ]
+  },
+  {
+   "id": "rubber-mould-tears",
+   "area": "Wax and moulds",
+   "symptom": "Rubber mould tears or waxes come out flawed",
+   "sign": "The mould rips when cut open, or waxes have flash, bubbles or missing parts.",
+   "causes": [
+    {
+     "c": "Not enough cuts or a poor parting line, so the wax tears as it comes out.",
+     "fix": "Cut the mould with locking keys and plan where it opens so the wax can lift out freely."
+    },
+    {
+     "c": "Wax injected too hot or too cold, or at the wrong pressure.",
+     "fix": "Adjust wax temperature and pressure to the maker's guide; dust the mould with talc or release spray."
+    },
+    {
+     "c": "Trapped air.",
+     "fix": "Add small vent cuts at high points."
+    }
+   ],
+   "prevent": [
+    "Keep a log of injection settings that work for each mould."
+   ],
+   "see": [
+    "rubber-moulding",
+    "rtv-moulds",
+    "wax-injection"
+   ]
+  },
+  {
+   "id": "plating-peels",
+   "area": "Plating",
+   "symptom": "Plating is patchy or peels",
+   "sign": "Rhodium or gold plating looks blotchy, stained or flakes off.",
+   "causes": [
+    {
+     "c": "Grease or polishing compound left on the surface.",
+     "fix": "Ultrasonic clean, steam, then electroclean before plating. Handle with gloves after cleaning."
+    },
+    {
+     "c": "Wrong current or a worn-out bath.",
+     "fix": "Plate at the solution maker's voltage and temperature; replace a contaminated or exhausted bath."
+    },
+    {
+     "c": "Plating straight onto a metal that needs a barrier layer.",
+     "fix": "Plate a nickel-free barrier or the recommended strike first, especially on silver and brass."
+    }
+   ],
+   "prevent": [
+    "Polish to the final finish before plating: plating shows every scratch."
+   ],
+   "see": [
+    "rhodium-plating",
+    "electroplating"
+   ]
+  },
+  {
+   "id": "mokume-delaminates",
+   "area": "Surface",
+   "symptom": "Mokume layers split apart",
+   "sign": "Layers separate at the edge or open up as you forge or roll the billet.",
+   "causes": [
+    {
+     "c": "The billet didn't bond: surfaces weren't clean or flat, or temperature was too low.",
+     "fix": "Clean and flatten every layer, clamp tightly, and fire to the bonding temperature for the metals until you see the sweat."
+    },
+    {
+     "c": "Forging too hard or rolling too much in one go after bonding.",
+     "fix": "Forge the first passes gently while hot and anneal often."
+    }
+   ],
+   "prevent": [
+    "Test bonds by cutting a slice from the edge before patterning."
+   ],
+   "see": [
+    "mokume-gane"
+   ]
+  },
+  {
+   "id": "fold-form-tears",
+   "area": "Forming",
+   "symptom": "Fold-forming tears along the fold",
+   "sign": "The sheet cracks along the fold line when hammered or opened.",
+   "causes": [
+    {
+     "c": "Metal not annealed before folding or before opening.",
+     "fix": "Anneal before you fold and again before you open the fold."
+    },
+    {
+     "c": "The fold was hammered too hard over too sharp an edge.",
+     "fix": "Hammer the fold firmly but evenly; open it with a wooden wedge, not a knife."
+    }
+   ],
+   "prevent": [
+    "Copper is forgiving for practice before working silver."
+   ],
+   "see": [
+    "fold-forming",
+    "annealing"
+   ]
+  },
+  {
+   "id": "stone-damaged-heat",
+   "area": "Setting",
+   "symptom": "A stone changed colour or cracked from heat",
+   "sign": "A stone went cloudy, changed colour or crazed after soldering near it.",
+   "causes": [
+    {
+     "c": "The stone can't take heat: emerald, opal, pearl, tanzanite, topaz, peridot and many treated stones.",
+     "fix": "Unset heat-sensitive stones before any soldering; there is often no fix once damaged."
+    },
+    {
+     "c": "Quenching with the stone still hot, so it cracked from thermal shock.",
+     "fix": "Let work with a stone in it cool slowly in air; never quench."
+    }
+   ],
+   "prevent": [
+    "Only diamonds, rubies and sapphires (untreated) take moderate heat, and even then with care.",
+    "Check treatments: fracture-filled and oiled stones are damaged by heat and ultrasonic cleaning."
+   ],
+   "see": [
+    "gem-durability",
+    "fragile-stones",
+    "stone-in-place-casting"
+   ]
+  },
+  {
+   "id": "stone-cloudy-cleaning",
+   "area": "Setting",
+   "symptom": "A stone looks dull after cleaning",
+   "sign": "A once-bright stone has a film, or an emerald suddenly shows fractures.",
+   "causes": [
+    {
+     "c": "Ultrasonic or steam cleaning removed oil or filler from a treated stone.",
+     "fix": "Re-oiling or refilling is a gem-lab job; avoid ultrasonic and steam for emerald, opal, pearl, turquoise and treated stones."
+    },
+    {
+     "c": "Grease or polishing compound trapped under the stone.",
+     "fix": "Clean with warm soapy water and a soft brush from the back of the setting."
+    }
+   ],
+   "prevent": [
+    "Know the stone and its treatments before cleaning."
+   ],
+   "see": [
+    "jewellery-cleaning",
+    "gem-durability"
+   ]
+  },
+  {
+   "id": "ring-shank-thin",
+   "area": "Repair",
+   "symptom": "Ring shank worn thin or cracked at the back",
+   "sign": "The back of the band is thin, bent out of round, or has a hairline crack.",
+   "causes": [
+    {
+     "c": "Years of wear thin the underside of a ring.",
+     "fix": "Fit a half shank: cut out the worn section and solder in new metal of matching alloy."
+    },
+    {
+     "c": "A crack from resizing too often.",
+     "fix": "Cut out the crack and add new metal rather than soldering over it."
+    }
+   ],
+   "prevent": [
+    "Check the thickness at the back of every ring that comes in for repair."
+   ],
+   "see": [
+    "shank-repair",
+    "ring-sizing",
+    "repair-intake"
+   ]
+  },
+  {
+   "id": "solder-colour-shows",
+   "area": "Soldering",
+   "symptom": "A solder line shows in gold",
+   "sign": "A pale or grey line shows at a seam in coloured gold.",
+   "causes": [
+    {
+     "c": "Solder of the wrong colour or karat for the alloy.",
+     "fix": "Use solder matched to the gold colour and karat, at the lowest grade that will hold."
+    },
+    {
+     "c": "A gap in the seam filled with solder.",
+     "fix": "Fit seams tightly so only a hairline of solder is needed."
+    }
+   ],
+   "prevent": [
+    "Keep matched solders for each of your golds."
+   ],
+   "see": [
+    "solder-colour-matching",
+    "gold-soldering"
+   ]
+  },
+  {
+   "id": "reticulation-flat",
+   "area": "Surface",
+   "symptom": "Reticulation won't ripple",
+   "sign": "The surface melts or stays flat instead of forming ridges.",
+   "causes": [
+    {
+     "c": "Not enough fine silver at the surface.",
+     "fix": "Depletion-gild the sheet five or more times so a fine silver skin forms over the copper-rich core."
+    },
+    {
+     "c": "Wrong alloy: sterling reticulates poorly compared with 800 silver.",
+     "fix": "Use reticulation silver (about 80% silver)."
+    },
+    {
+     "c": "The flame stayed still or was too hot.",
+     "fix": "Keep the flame moving and pull back as the surface just begins to move."
+    }
+   ],
+   "prevent": [
+    "Practise on scrap of the same alloy."
+   ],
+   "see": [
+    "reticulation",
+    "depletion-gilding"
+   ]
+  },
+  {
+   "id": "keumboo-lifts",
+   "area": "Gold",
+   "symptom": "Keum-boo gold doesn't stick",
+   "sign": "Gold foil bubbles or lifts after burnishing.",
+   "causes": [
+    {
+     "c": "The silver wasn't depletion-gilded, so there is no fine-silver surface to bond to.",
+     "fix": "Raise fine silver by heating and pickling several times before applying gold."
+    },
+    {
+     "c": "The piece wasn't hot enough while burnishing.",
+     "fix": "Keep the work on a hotplate at about 370 to 480 °C (the thicker the piece, the hotter) and burnish firmly with an agate or steel burnisher."
+    }
+   ],
+   "prevent": [
+    "Keep foil and silver perfectly clean."
+   ],
+   "see": [
+    "keum-boo",
+    "depletion-gilding"
+   ]
+  },
+  {
+   "id": "engraving-chatter",
+   "area": "Surface",
+   "symptom": "Engraved line chatters or wobbles",
+   "sign": "A cut line has a wavy edge or tiny steps along it.",
+   "causes": [
+    {
+     "c": "Pushing with hand tension instead of a steady push from the shoulder.",
+     "fix": "Brace the hands together and turn the work into the cut, not the graver."
+    },
+    {
+     "c": "The work is moving in the vice or ball.",
+     "fix": "Hold it firmly in an engraver's ball or a shellac stick."
+    }
+   ],
+   "prevent": [
+    "Practise straight lines and curves on copper before precious metal."
+   ],
+   "see": [
+    "hand-engraving",
+    "engraving-layout"
+   ]
+  },
+  {
+   "id": "enamel-pull-edges",
+   "area": "Enamel",
+   "symptom": "Enamel pulls back from edges",
+   "sign": "Enamel thins and leaves bare metal around rims and edges.",
+   "causes": [
+    {
+     "c": "Enamel laid too thin at the edges, or overfired so it flowed away.",
+     "fix": "Pack a little more enamel to the edges and fire just to gloss."
+    },
+    {
+     "c": "The edges weren't roughened or cleaned.",
+     "fix": "Lightly texture and clean edges so enamel wets them."
+    }
+   ],
+   "prevent": [
+    "Stone back the surface flat, then refire to gloss."
+   ],
+   "see": [
+    "wet-packing",
+    "enamel-stoning",
+    "champleve"
+   ]
+  },
+  {
+   "id": "plique-holes",
+   "area": "Enamel",
+   "symptom": "Plique-à-jour cells won't fill",
+   "sign": "Cells stay open or the enamel falls through when fired.",
+   "causes": [
+    {
+     "c": "Cells too large for surface tension to hold the enamel.",
+     "fix": "Keep cells small (about 4 mm or less) when learning."
+    },
+    {
+     "c": "Enamel too dry when packed, or fired on a backing it stuck to.",
+     "fix": "Pack wet enamel and fire on mica or a release backing that is removed after."
+    }
+   ],
+   "prevent": [
+    "Build up in several thin firings."
+   ],
+   "see": [
+    "plique-a-jour"
+   ]
+  },
+  {
+   "id": "tarnish-fast",
+   "area": "Finishing",
+   "symptom": "Silver tarnishes very fast",
+   "sign": "Finished silver turns yellow or brown within weeks.",
+   "causes": [
+    {
+     "c": "Sulphur in the air or from rubber bands, wool or some packaging.",
+     "fix": "Store pieces in sealed bags with anti-tarnish strips and keep them away from rubber."
+    },
+    {
+     "c": "Firescale or base metal left on the surface.",
+     "fix": "Remove firescale; consider depletion gilding, argentium, or a protective coating for display stock."
+    }
+   ],
+   "prevent": [
+    "Give customers care cards and anti-tarnish pouches."
+   ],
+   "see": [
+    "jewellery-cleaning",
+    "protective-coatings",
+    "firescale"
+   ]
+  },
+  {
+   "id": "satin-uneven",
+   "area": "Finishing",
+   "symptom": "Satin finish is patchy",
+   "sign": "A brushed or satin surface shows streaks, swirls or shiny patches.",
+   "causes": [
+    {
+     "c": "Changing direction or pressure while brushing.",
+     "fix": "Brush in one direction with even, overlapping strokes."
+    },
+    {
+     "c": "The surface wasn't pre-finished evenly.",
+     "fix": "Bring the whole surface to the same grit first; satin finishing shows every dent."
+    }
+   ],
+   "prevent": [
+    "Satin is a last step: do it after all soldering and polishing."
+   ],
+   "see": [
+    "satin-finishes",
+    "filing-finishing"
+   ]
+  },
+  {
+   "id": "dapping-creases",
+   "area": "Forming",
+   "symptom": "Domes crease or go lopsided",
+   "sign": "A domed disc forms pleats, splits or an off-centre peak.",
+   "causes": [
+    {
+     "c": "Moving to a much smaller hollow too quickly.",
+     "fix": "Work down one hollow at a time, rotating the punch as you strike."
+    },
+    {
+     "c": "Metal too thick or not annealed.",
+     "fix": "Anneal between steps and use thinner sheet for deep domes."
+    }
+   ],
+   "prevent": [
+    "Use a punch slightly smaller than the hollow."
+   ],
+   "see": [
+    "doming-dapping",
+    "annealing"
+   ]
+  },
+  {
+   "id": "casting-shrink-cracks",
+   "area": "Casting",
+   "symptom": "Hot tears in a casting",
+   "sign": "Jagged cracks, usually where a thin part meets a thick one.",
+   "causes": [
+    {
+     "c": "The thin and thick parts cooled at different rates and pulled apart.",
+     "fix": "Even out wall thickness where possible and add fillets where sections change."
+    },
+    {
+     "c": "The flask was quenched too soon after casting.",
+     "fix": "Wait for the button to lose its red glow before quenching, as the investment maker advises."
+    }
+   ],
+   "prevent": [
+    "Design with gradual changes of thickness."
+   ],
+   "see": [
+    "casting-defects",
+    "wax-carving"
+   ]
+  },
+  {
+   "id": "bezel-too-short",
+   "area": "Setting",
+   "symptom": "The bezel is too short to hold the stone",
+   "sign": "The bezel barely reaches over the stone's edge, or the stone is loose after setting.",
+   "causes": [
+    {
+     "c": "Bezel height chosen without measuring the stone's girdle height.",
+     "fix": "Rebuild with a taller bezel, or add a step bearing inside to raise the stone."
+    },
+    {
+     "c": "The bearing sits too high.",
+     "fix": "File the bearing lower so more bezel wraps over the stone."
+    }
+   ],
+   "prevent": [
+    "Measure the stone and allow enough wall to cover the curve of the edge."
+   ],
+   "see": [
+    "bezel-setting",
+    "stone-gauging"
+   ]
+  },
+  {
+   "id": "hinge-stiff",
+   "area": "Chains and findings",
+   "symptom": "Hinge is stiff, loose or crooked",
+   "sign": "A locket or bangle hinge binds, wobbles or the halves don't line up.",
+   "causes": [
+    {
+     "c": "Knuckles not aligned or not cut square.",
+     "fix": "Solder knuckles on a straight pin or a steel rod and file the joints square."
+    },
+    {
+     "c": "Solder flowed into the hinge.",
+     "fix": "Keep a little graphite or anti-flux on the pin and inner knuckles."
+    },
+    {
+     "c": "The pin is too small for the tube.",
+     "fix": "Use a pin that fits the bore closely and rivet its ends."
+    }
+   ],
+   "prevent": [
+    "Make the tube first, then fit everything else to it."
+   ],
+   "see": [
+    "hinge-making",
+    "locket-making",
+    "hinged-bangle",
+    "tube-making"
+   ]
+  }
+ ]
+}

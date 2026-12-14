@@ -216,7 +216,7 @@
     },
     {
      "t": "Know the melting points",
-     "d": "Approximate melting points: fine silver 961 °C, sterling about 890 °C (it starts to soften lower), copper 1085 °C, fine gold 1064 °C, karat golds lower than fine gold, palladium about 1555 °C, platinum about 1768 °C. Solders melt below the metal they join: always check the solder maker's figures."
+     "d": "Approximate melting points: fine silver 961 °C, sterling about 893 °C (it starts to melt at about 802 °C, which is why it slumps before it runs), copper 1085 °C, fine gold 1064 °C. Karat golds melt over a range below fine gold: 18k yellow roughly 870 to 905 °C, 18k nickel white 930 to 960 °C. Palladium melts at about 1555 °C and platinum at about 1768 °C. Solders melt below the metal they join: always check the solder maker's figures."
     },
     {
      "t": "Know the weights",
@@ -224,7 +224,7 @@
     },
     {
      "t": "Know how they behave",
-     "d": "Copper and fine silver are soft and forgiving. Sterling work-hardens and gets firescale. Karat golds vary: yellow is easy, white (nickel) gold is hard and springy, rose gold should be quenched promptly once its red glow fades: cooled slowly it goes brittle, and quenched while still glowing it can crack. Platinum is dense and tough but needs very high heat."
+     "d": "Copper and fine silver are soft and forgiving. Sterling work-hardens and gets firescale. Karat golds vary: annealed 18k yellow is about as hard as half-hard sterling (around 135 HV) and can be rolled thinner by more than half before it needs annealing again; 18k nickel white starts at about 220 HV and fights back. Rose gold should be quenched promptly once its red glow fades: cooled slowly it goes brittle, and quenched while still glowing it can crack. Platinum is dense and tough but needs very high heat."
     },
     {
      "t": "Know colour and alloys",
@@ -251,16 +251,42 @@
     [
      "Fine gold melts",
      "1064 °C"
+    ],
+    [
+     "9k gold",
+     "375"
+    ],
+    [
+     "14k gold",
+     "585"
+    ],
+    [
+     "22k gold",
+     "916"
+    ],
+    [
+     "Platinum (usual)",
+     "950"
+    ],
+    [
+     "Sterling starts to melt",
+     "≈ 802 °C"
+    ],
+    [
+     "18k yellow density",
+     "≈ 15.3–15.5 g/cm³"
     ]
    ],
    "pitfalls": [
     "Using silver solder on gold, which shows as a grey line.",
     "Quenching rose gold while still glowing (it can crack), or letting it cool slowly (it goes brittle).",
-    "Mixing scrap of different metals."
+    "Mixing scrap of different metals.",
+    "Assuming every 18k behaves alike: nickel white, palladium white, yellow and red 18k all anneal and solder differently."
    ],
    "tips": [
     "Make a sample board of each metal you use, labelled with fineness and weight.",
-    "Weigh pieces before and after to understand how much metal you remove in finishing."
+    "Weigh pieces before and after to understand how much metal you remove in finishing.",
+    "Gold weight from a silver model: multiply the silver weight by about 1.5 for 18k yellow, 1.25 for 14k and 1.07 for 9k."
    ],
    "safety": [
     "Some white golds contain nickel, which many people are allergic to. Check what your alloy contains."
@@ -279,7 +305,8 @@
    ],
    "checks": [
     "You can name the fineness of sterling and 9k, 14k and 18k gold without looking.",
-    "You can predict which of two same-sized pieces will be heavier."
+    "You can predict which of two same-sized pieces will be heavier.",
+    "You can say roughly where sterling, 18k yellow and fine gold start to melt."
    ],
    "prereqs": [
     "work-hardening"
@@ -449,7 +476,29 @@
      ]
     }
    ],
-   "vq": "jewelry metals explained sterling gold karat"
+   "vq": "jewelry metals explained sterling gold karat",
+   "heat": [
+    [
+     "Sterling starts to melt",
+     802,
+     "ember"
+    ],
+    [
+     "Fine silver melts",
+     961,
+     "red"
+    ],
+    [
+     "Fine gold melts",
+     1064,
+     "red"
+    ],
+    [
+     "Copper melts",
+     1085,
+     "red"
+    ]
+   ]
   },
   {
    "id": "jewellery-math",

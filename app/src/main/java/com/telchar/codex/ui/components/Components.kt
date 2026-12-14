@@ -71,7 +71,7 @@ fun Plate(
         )
         .border(1.dp, Brush.linearGradient(listOf(accent.copy(alpha = 0.55f), Forge.Line, Forge.Line)), PlateShape)
     Column(
-        modifier = (if (onClick != null) base.clickable(onClick = onClick) else base).padding(padding),
+        modifier = (if (onClick != null) base.clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick) else base).padding(padding),
         content = content,
     )
 }

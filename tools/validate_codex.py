@@ -5,7 +5,7 @@ import json, pathlib, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/codex"
 tree = None
-data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": []}
+data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": [], "troubles": [], "styles": []}
 errors, warnings = [], []
 for f in sorted(root.glob("*.json")):
     try:
@@ -59,6 +59,46 @@ for t in data["techniques"]:
     for e in t.get("eras", []):
         if e not in eras:
             warnings.append(f"{where}: era '{e}' not found")
+troubles = ids("troubles")
+for tr in data["troubles"]:
+    where = f"{tr['_file']}:{tr['id']}"
+    for k in ("area", "symptom", "sign"):
+        if not tr.get(k):
+            errors.append(f"{where}: trouble needs '{k}'")
+    if len(tr.get("causes", [])) < 2:
+        errors.append(f"{where}: trouble needs at least two causes")
+    for c in tr.get("causes", []):
+        if not c.get("c") or not c.get("fix"):
+            errors.append(f"{where}: every cause needs 'c' and 'fix'")
+    if not tr.get("see"):
+        errors.append(f"{where}: trouble must link at least one technique")
+    for r in tr.get("see", []):
+        if r not in tech:
+            errors.append(f"{where}: technique '{r}' not found")
+styles = ids("styles")
+for st in data["styles"]:
+    where = f"{st['_file']}:{st['id']}"
+    for k in ("name", "period", "look", "note"):
+        if not st.get(k):
+            errors.append(f"{where}: style needs '{k}'")
+    if st.get("era") not in eras:
+        errors.append(f"{where}: era '{st.get('era')}' not found")
+    if len(st.get("recognise", [])) < 3:
+        errors.append(f"{where}: style needs at least three features to recognise it by")
+    for r in st.get("techniques", []):
+        if r not in tech:
+            errors.append(f"{where}: technique '{r}' not found")
+seen_terms = set()
+for gl in data["glossary"]:
+    where = f"{gl['_file']}:{gl.get('term')}"
+    if not gl.get("term") or not gl.get("def"):
+        errors.append(f"{where}: glossary entry needs 'term' and 'def'")
+    if gl.get("term", "").lower() in seen_terms:
+        errors.append(f"{where}: duplicate glossary term")
+    seen_terms.add(gl.get("term", "").lower())
+    for r in gl.get("see", []):
+        if r not in tech:
+            errors.append(f"{where}: technique '{r}' not found")
 prereq = {t["id"]: t.get("prereqs", []) for t in data["techniques"]}
 def loop(n, stack):
     if n in stack:
@@ -89,6 +129,8 @@ for g in data["glossary"]:
     if g.get("term", "").lower() in seen_terms:
         errors.append(f"glossary term repeated: {g['term']}")
     seen_terms.add(g.get("term", "").lower())
+    if any(ch in g.get("term", "") for ch in ",;=:"):
+        errors.append(f"glossary term {g['term']!r}: no , ; = or : (they break the Recall store)")
     for r in g.get("see", []):
         if r not in tech:
             errors.append(f"glossary {g.get('term')}: technique '{r}' not found")
@@ -118,6 +160,6 @@ for w in warnings:
     print("warning:", w)
 for e in errors:
     print("ERROR:", e)
-print(f"{len(paths)} paths, {len(disc)} disciplines, {len(tech)} techniques, {len(eras)} eras, {len(tables)} tables; "
+print(f"{len(paths)} paths, {len(disc)} disciplines, {len(tech)} techniques, {len(eras)} eras, {len(tables)} tables, {len(data['troubles'])} troubles, {len(data['styles'])} styles, {len(data['glossary'])} terms; "
       f"{len(errors)} errors, {len(warnings)} warnings")
 sys.exit(1 if errors or (strict and warnings) else 0)

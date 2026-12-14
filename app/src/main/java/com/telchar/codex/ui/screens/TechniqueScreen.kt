@@ -132,7 +132,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
             if (freeFigs.isNotEmpty()) {
                 item { Section("Visual guide", color) }
                 freeFigs.forEachIndexed { i, f ->
-                    item(key = "fig$i") { FigureView(f, Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
+                    item(key = "fig$i") { FigureView(f, Modifier.padding(horizontal = 16.dp, vertical = 6.dp), playable = true) }
                 }
             }
             if (t.heat.isNotEmpty()) {
@@ -215,6 +215,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
                         Eyebrow("Bench procedure", color = color, modifier = Modifier.weight(1f))
+                        Text("Drill ›", style = MaterialTheme.typography.labelLarge, color = color, modifier = Modifier.clickable { nav.recall(t.id) }.padding(end = 14.dp))
                         Text("Bench mode ›", style = MaterialTheme.typography.labelLarge, color = color, modifier = Modifier.clickable { nav.bench(t.id) }.padding(end = 14.dp))
                         Text(
                             "$doneSteps/${t.steps.size}" + if (doneSteps > 0) "  ↺" else "",
@@ -261,7 +262,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                             Text(s.detail, style = MaterialTheme.typography.bodyMedium, color = Forge.Text.copy(alpha = 0.78f))
                             t.figures.getOrNull(s.figure)?.let { fig ->
                                 Spacer(Modifier.height(10.dp))
-                                FigureView(fig)
+                                FigureView(fig, playable = true)
                             }
                         }
                     }
@@ -269,7 +270,23 @@ fun TechniqueScreen(nav: Nav, id: String) {
             }
             if (t.practice.isNotEmpty()) item { Callout("Practice exercises", t.practice, Forge.Mithril, "▸") }
             if (t.checks.isNotEmpty()) item { Callout("Check your work", t.checks, Forge.Silver, "✓") }
+            item(key = "words") { WordsInGuide(t, nav, color, Modifier.padding(horizontal = 16.dp, vertical = 10.dp)) }
+            item(key = "practice") { PracticeEntry(nav, t, color, Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             if (t.pitfalls.isNotEmpty()) item { Callout("Common failures", t.pitfalls, Forge.Ember, "✕") }
+            val problems = codex.troublesFor(t.id)
+            if (problems.isNotEmpty()) item(key = "troubles") {
+                Column(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) {
+                    Eyebrow("If it goes wrong", Forge.Ember, Modifier.padding(start = 4.dp, bottom = 6.dp))
+                    problems.forEach { tr ->
+                        Text(
+                            "▸ ${tr.symptom}",
+                            style = MaterialTheme.typography.bodyLarge,
+                            color = Forge.Ember,
+                            modifier = Modifier.fillMaxWidth().clickable { nav.trouble(tr.id) }.padding(horizontal = 4.dp, vertical = 6.dp),
+                        )
+                    }
+                }
+            }
             if (t.tips.isNotEmpty()) item { Callout("Master's notes", t.tips, Forge.Gold, "✦") }
             if (t.safety.isNotEmpty()) item { Callout("Safety", t.safety, Forge.Rose, "!") }
             item(key = "watch") {

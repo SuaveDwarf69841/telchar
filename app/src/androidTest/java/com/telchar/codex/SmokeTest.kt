@@ -63,7 +63,8 @@ class SmokeTest {
     private fun back() { rule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() } }
 
     @Test fun hall() {
-        sees("TELCHAR"); sees("Learning paths"); shot("01-hall")
+        // the recall, practice log and troubleshooter plates sit above the paths: scroll them into view
+        sees("TELCHAR"); shot("01-hall"); scrollTo("Learning paths"); sees("Learning paths")
     }
 
     @Test fun techniqueAndBenchMode() {
@@ -87,6 +88,39 @@ class SmokeTest {
         scrollTo("Choose a quest")
         tap("Wedding band"); sees("Objectives", substring = true); shot("08-goal-route")
         scrollTo("Next skills"); tap("Next skills"); sees("Your route"); tap("Abandon"); sees("Core skills"); shot("09-next-skills")
+    }
+
+    @Test fun practiceLog() {
+        tap("Codex"); tap("Silversmithing"); rule.waitForIdle()
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Annealing", substring = true))
+        rule.onAllNodesWithText("Annealing", substring = true).onFirst().performClick()
+        rule.waitForIdle()
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Log a practice attempt"))
+        tap("Log a practice attempt"); sees("Practice log", substring = true)
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Save ›"))
+        tap("Save ›"); sees("Logged"); shot("13-practice")
+    }
+
+    @Test fun glossary() {
+        tap("Codex"); sees("Glossary ·", substring = true)
+        rule.onAllNodesWithText("Glossary ·", substring = true).onFirst().performClick()
+        sees("bench words", substring = true); sees("Alloy"); shot("14-glossary")
+    }
+
+    @Test fun recall() {
+        // a fresh install has studied nothing, so the deck starts from the first learning path
+        sees("Recall · spaced repetition"); tap("Review ›"); sees("Card 1 of", substring = true)
+        rule.onNodeWithTag("option-0").performClick(); sees("Next ›"); shot("10-recall")
+    }
+
+    @Test fun troubleshooter() {
+        scrollTo("Diagnose ›"); tap("Diagnose ›"); sees("What went wrong?")
+        tap("Solder won't flow"); sees("Likely causes", substring = true); shot("11-troubleshooter")
+    }
+
+    @Test fun stylesAtlas() {
+        tap("Ages"); tap("Open ›"); sees("Identify the style"); shot("12-styles")
+        tap("Quiz ›"); sees("Card 1 of", substring = true); rule.onNodeWithTag("option-0").performClick(); sees("Open style")
     }
 
     @Test fun agesAndSearch() {

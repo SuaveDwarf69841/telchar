@@ -58,6 +58,12 @@ fun CodexScreen(nav: Nav) {
                         item { Tag("${levelName(lv)} · ${codex.techniques.count { it.level == lv }}", Forge.Mithril) { nav.level(lv) } }
                     }
                 }
+                Eyebrow("Reference", Forge.Silver, Modifier.padding(start = 20.dp, top = 14.dp, bottom = 6.dp))
+                LazyRow(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    item { Tag("Glossary · ${codex.glossary.size} words", Forge.Silver) { nav.glossary() } }
+                    item { Tag("Troubleshooter · ${codex.troubles.size}", Forge.Ember) { nav.troubleshooter() } }
+                    item { Tag("Styles atlas · ${codex.styles.size}", Forge.Gold) { nav.styles() } }
+                }
                 Eyebrow("Disciplines", Forge.Mithril, Modifier.padding(start = 20.dp, top = 14.dp, bottom = 2.dp))
             }
             items(codex.disciplines) { d ->
