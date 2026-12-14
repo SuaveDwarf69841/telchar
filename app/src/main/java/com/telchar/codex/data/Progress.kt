@@ -101,6 +101,11 @@ class ProgressStore(context: Context) {
     val weekly: State<Set<String>> = _weekly
     fun claimWeekly(week: String) { _weekly.value = _weekly.value + week; prefs.edit().putStringSet("weekly", _weekly.value).apply() }
 
+    private val _bosses = mutableStateOf(prefs.getStringSet("bosses", emptySet())!!.toSet())
+    /** Masterwork skills defeated as bosses, so each pays its bounty once. */
+    val bosses: State<Set<String>> = _bosses
+    fun bossDefeated(id: String) { _bosses.value = _bosses.value + id; prefs.edit().putStringSet("bosses", _bosses.value).apply() }
+
     private val _bonus = mutableStateOf(prefs.getInt("bonusExp", 0))
     /** EXP from one-off rewards such as sudden quests. */
     val bonus: State<Int> = _bonus

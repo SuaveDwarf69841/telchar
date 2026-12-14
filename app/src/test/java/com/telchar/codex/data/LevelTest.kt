@@ -51,3 +51,17 @@ class WeeklyTest {
         assertEquals(10 + 100 + 50 + 5 + Forge.WEEKLY_EXP + 30, Forge.exp(1, 1, 1, 5, weekly = 1, bonus = 30))
     }
 }
+
+class BossTest {
+    @Test fun bossHpFallsWithTickedStepsAndCountsTheSeal() {
+        val dir = listOf("src/main/assets/codex", "app/src/main/assets/codex").map(::java.io.File).first { it.isDirectory }
+        val codex = CodexRepository.parse(dir.listFiles()!!.filter { it.name.endsWith(".json") }.sortedBy { it.name }.map { it.readText() })
+        val tree = codex.tree ?: return
+        val boss = Forge.boss(tree, codex, emptySet(), emptySet())!!
+        assertEquals(boss.hp, boss.left)
+        assertTrue(boss.sealed >= 0)
+        val hit = Forge.boss(tree, codex, emptySet(), setOf("${boss.id}#0"))!!
+        assertEquals(boss.hp - 10, hit.left)
+        assertEquals(null, Forge.boss(tree, codex, tree.capstones.toSet(), emptySet()))
+    }
+}

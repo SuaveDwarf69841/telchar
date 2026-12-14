@@ -20,6 +20,25 @@ object Forge {
     /** Steps to tick during one forge-timer session to clear its sudden quest. */
     const val SUDDEN_STEPS = 3
 
+    const val BOSS_EXP = 300
+
+    /** A masterwork skill faced as a boss: its HP falls as you tick its steps, and mastering it lands the final blow. */
+    data class Boss(val id: String, val hp: Int, val damage: Int, val sealed: Int) {
+        val left get() = (hp - damage).coerceAtLeast(0)
+    }
+
+    /**
+     * The next boss: of the masterworks not yet mastered, the one with the fewest skills left on its
+     * route, so the boss in front of you is always the nearest one. Null once every masterwork falls.
+     */
+    fun boss(tree: SkillTree, codex: Codex, mastered: Set<String>, steps: Set<String>): Boss? {
+        val id = tree.capstones.filter { it !in mastered && codex.technique(it) != null }
+            .minByOrNull { c -> tree.route(listOf(c)).count { it !in mastered } } ?: return null
+        val t = codex.technique(id) ?: return null
+        val hits = t.steps.indices.count { "$id#$it" in steps }
+        return Boss(id, t.steps.size * 10 + 50, hits * 10, tree.route(listOf(id)).count { it !in mastered && it != id })
+    }
+
     /** The Monday that starts the week holding this day, as "yyyy-MM-dd". */
     fun weekOf(day: String): String {
         val fmt = SimpleDateFormat("yyyy-MM-dd", Locale.US)

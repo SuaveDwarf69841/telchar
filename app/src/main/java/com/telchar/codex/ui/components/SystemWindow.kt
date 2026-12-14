@@ -183,6 +183,10 @@ fun BoxScope.SystemAlerts() {
         val after = standing(mastered)
         queue += "Skill mastered · ${codex.technique(id)?.title ?: id}" to "+100 EXP · ${after.mastered} of ${after.total} skills on the grid"
         com.telchar.codex.data.Forge.rollLoot(id, id in tree.capstones, progress.loot.value)?.let { progress.addLoot(it); queue += "Loot dropped · Title: $it" to "Equipped. Change it on the Achievements page" }
+        if (id in tree.capstones && id !in progress.bosses.value) {
+            progress.bossDefeated(id); progress.addBonus(com.telchar.codex.data.Forge.BOSS_EXP)
+            queue += "Boss defeated · ${codex.technique(id)?.title ?: id}" to "+${com.telchar.codex.data.Forge.BOSS_EXP} EXP bounty"
+        }
         if (after.index > before.index) rankUp = after
         if (id in goal && tree.route(goal).all { it in mastered }) progress.questFinished()
     }
