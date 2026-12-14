@@ -22,11 +22,11 @@
    "steps": [
     {
      "t": "What frames do",
-     "d": "In filigree, the frame is the strong outline that holds the fine fill wires. Dividers are heavier wires inside the frame that split it into cells. Together they carry the piece's strength."
+     "d": "In filigree, the frame is the strong outline that holds the fine fill wires. Dividers are heavier wires inside the frame that split it into cells. Together they carry the piece's strength, which is why Portuguese makers call it the skeleton."
     },
     {
      "t": "Choose the wire",
-     "d": "Use a heavier, usually plain or square wire for frames, about two to three times the thickness of the fill. Twisted and flattened wire is often used for inner dividers."
+     "d": "Use a heavier wire for frames, about two to three times the thickness of the fill: round 0.8–1.2 mm rolled to an oval, or square about 1 mm. Make the frame at least as tall as the fill ribbon is wide, so the fill sits flush or just below."
     },
     {
      "t": "Draw the design",
@@ -35,15 +35,15 @@
     },
     {
      "t": "Bend the frame",
-     "d": "Bend the frame wire to the drawing with flat and round-nose pliers, starting from a corner. Check it against the drawing as you go."
+     "d": "Bend the frame wire to the drawing with flat and round-nose pliers, starting from a corner or the point of a heart. Check it against the drawing as you go."
     },
     {
      "t": "Solder the frame",
-     "d": "Close the frame and solder the join with hard solder. File it flat on both faces on a flat file so everything sits level."
+     "d": "Close the frame and solder the join with hard solder, which has to survive every firing that follows. File it flat on both faces so everything sits level."
     },
     {
      "t": "Fit dividers",
-     "d": "Cut and bend each divider to touch the frame snugly at both ends, then solder them in with medium solder.",
+     "d": "Cut and bend each divider to touch the frame snugly at both ends, then solder them in with hard or medium solder. Each divider end should spring lightly into place.",
      "f": 0
     },
     {
@@ -67,16 +67,32 @@
     [
      "Infill",
      "Tight, every piece touching"
+    ],
+    [
+     "Frame height",
+     "At least the width of the fill ribbon"
+    ],
+    [
+     "Divider joints",
+     "Hard or medium solder"
+    ],
+    [
+     "Cell size",
+     "No wider than about 10 mm"
     ]
    ],
    "pitfalls": [
     "A thin frame bends and the infill falls out.",
     "Loose infill can't be soldered: gaps stay gaps.",
-    "Cells too large make the filigree sag."
+    "Cells too large make the filigree sag.",
+    "A frame lower than the fill ribbon, so the fill stands proud and takes all the wear.",
+    "Easy solder on frame joints, which reopen when the fill is soldered."
    ],
    "tips": [
     "Make the frame slightly concave by doming it after soldering for a lively surface.",
-    "Keep scraps of each scroll shape as a pattern library."
+    "Keep scraps of each scroll shape as a pattern library.",
+    "Sterling or 18k frames with fine silver fill is the usual pairing: the frame stays stiff while the fill fuses easily.",
+    "Indian and Indonesian makers often build big open frames first and fill whole panels; work cell by cell when you start."
    ],
    "safety": [
     "Wear eye protection when bending springy wire."
@@ -101,7 +117,8 @@
    ],
    "checks": [
     "Frames are symmetrical and joints invisible.",
-    "Scrolls fill the frame with even spacing."
+    "Scrolls fill the frame with even spacing.",
+    "Every frame and divider joint survived a second firing without opening."
    ],
    "figs": [
     {
@@ -156,7 +173,19 @@
      ]
     }
    ],
-   "vq": "Filigree frames and dividers jewelry tutorial"
+   "vq": "Filigree frames and dividers jewelry tutorial",
+   "heat": [
+    [
+     "Hard solder flows",
+     765,
+     "flame"
+    ],
+    [
+     "Sterling solidus",
+     802,
+     "red"
+    ]
+   ]
   },
   {
    "id": "filigree-scrolls",
@@ -164,7 +193,7 @@
    "title": "Coils, scrolls and S-shapes",
    "level": 2,
    "time": "Practice skill",
-   "summary": "Forming the small motifs that make up filigree infill: tight coils, open scrolls, S and C shapes and teardrops, all from flattened twisted wire. Even, repeatable motifs are what make filigree look like lace.",
+   "summary": "Forming the small motifs that make up filigree infill: tight coils, open scrolls, S and C shapes, teardrops, hearts and zigzags, all from flattened twisted wire. Even, repeatable motifs are what make filigree look like lace, and each tradition has its own favourites: Portuguese snails, Maltese rosettes, Indian vines.",
    "tools": [
     "Fine round-nose pliers",
     "Tweezers",
@@ -177,11 +206,11 @@
    "steps": [
     {
      "t": "Prepare the wire",
-     "d": "Twist two fine wires (about 0.3 mm) tightly together, anneal them, then flatten them lightly in the rolling mill or with a planishing hammer. The flattened twist looks like a row of beads."
+     "d": "Twist two fine wires (about 0.3 mm) tightly together, anneal them, then flatten them lightly in the rolling mill or with a planishing hammer. The flattened twist looks like a row of beads. Anneal again before forming."
     },
     {
      "t": "Start a coil",
-     "d": "Grip one end in fine tweezers and wind the wire round itself into a tight spiral, turning the tweezers rather than pulling the wire."
+     "d": "Grip the very end of the ribbon in fine tweezers, flat side down, and wind it round itself into a tight spiral, turning the tweezers rather than pulling the wire. The first turn sets the size of the eye, so keep it tiny."
     },
     {
      "t": "Make scrolls",
@@ -189,12 +218,20 @@
      "f": 0
     },
     {
-     "t": "Make teardrops and loops",
-     "d": "Wrap the wire round a fine mandrel and pinch one end to a point for a teardrop, or leave it round for a loop."
+     "t": "Make teardrops, loops and hearts",
+     "d": "Wrap the ribbon round a fine mandrel or a needle and pinch one end to a point for a teardrop, or leave it round for a loop. Two scrolls back to back make a heart."
+    },
+    {
+     "t": "Make zigzag and ladder fill",
+     "d": "For long narrow cells, bend the ribbon into a tight zigzag over a row of pins or with fine flat pliers, so each fold touches the frame on both sides."
     },
     {
      "t": "Make sets",
-     "d": "Make each shape many times, laying them side by side to check that they match in size and shape before you fill a frame."
+     "d": "Make each shape many times, laying them side by side on a card to check size and shape. Cut the ribbon to a length gauge first so every motif starts the same."
+    },
+    {
+     "t": "Test the fit",
+     "d": "Try motifs in the frame before you make them all. Each should need a slight push to go in; if it drops in, it is too small."
     },
     {
      "t": "Fit them tightly",
@@ -213,16 +250,29 @@
     [
      "Key",
      "Even, repeatable size"
+    ],
+    [
+     "Motif length",
+     "Cut ribbon to a gauge so every motif matches"
+    ],
+    [
+     "Fit",
+     "A slight push to seat each motif"
     ]
    ],
    "pitfalls": [
     "Uneven motifs leave gaps and look untidy.",
     "Work-hardened wire springs open: anneal often.",
-    "Over-flattened wire loses the twisted texture."
+    "Over-flattened wire loses the twisted texture.",
+    "Winding by pulling the wire instead of turning the tweezers, which flattens the twist and opens gaps.",
+    "Making every motif before test-fitting one, then finding they are all too small."
    ],
    "tips": [
     "Make a small gauge from card with notches for each motif size.",
-    "Fine silver is softer and fuses more readily than sterling."
+    "Fine silver is softer and fuses more readily than sterling.",
+    "Portuguese fillers name their motifs: snails (caramujos), spirals and scales are the staples of the Viana heart.",
+    "Bend motifs in the order you will fill the frame and lay them out on a card in that order.",
+    "Old filigree makers kept a tray of pattern pieces for every motif size as a reference."
    ],
    "safety": [
     "Keep fine wire ends away from eyes."
@@ -243,11 +293,13 @@
    ],
    "practice": [
     "Bend 20 scrolls of the same size and shape.",
-    "Make a set of S-scrolls and C-scrolls and fit them into a frame."
+    "Make a set of S-scrolls and C-scrolls and fit them into a frame.",
+    "Fill a 20 mm circle with matching S-scrolls, then a 10 × 30 mm oval with a zigzag."
    ],
    "checks": [
     "The scrolls are evenly curved and the same size when laid side by side.",
-    "The wire's twist is intact, with no kinks or flat spots."
+    "The wire's twist is intact, with no kinks or flat spots.",
+    "Each motif needs a slight push to seat and stays in when the frame is turned over."
    ],
    "figs": [
     {

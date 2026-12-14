@@ -28,11 +28,11 @@
     },
     {
      "t": "Make the wires",
-     "d": "Draw round wire for the frames, about 0.8 to 1.0 mm. For the filling, twist two fine wires of about 0.3 mm tightly together, anneal, and roll or hammer them flat so the twist shows as a bead pattern."
+     "d": "Draw round wire for the frames, about 1.0 to 1.2 mm. For the filling, twist two fine wires of about 0.3 mm tightly together, anneal, and roll or hammer them flat so the twist shows as a bead pattern."
     },
     {
      "t": "Build the frame",
-     "d": "Bend the frame wire into the outline of the band or panels, solder the joins with hard solder and flatten it on a steel block."
+     "d": "Bend the frame wire into the outline of the band, with cross bars every 5–8 mm so no cell is too long. Solder the joins with hard solder and flatten it on a steel block."
     },
     {
      "t": "Coil the fill",
@@ -44,12 +44,12 @@
     },
     {
      "t": "Solder with powder",
-     "d": "Sprinkle filigree solder powder over the flat assembly after fluxing, and heat evenly from underneath on a mesh so the whole panel reaches flow at once.",
+     "d": "Sprinkle filigree solder powder over the flat assembly after fluxing, and heat evenly from underneath on a mesh so the whole panel reaches flow at once. Use medium powder so the frame joints hold.",
      "f": 0
     },
     {
      "t": "Form the ring",
-     "d": "Anneal and carefully bend the panel around a ring mandrel with a rawhide mallet, keeping it flat across the width. Solder the shank closed with a lower-temperature solder."
+     "d": "Anneal and carefully bend the panel around a ring mandrel with a rawhide mallet, keeping it flat across the width. Bend it a little at a time from both ends towards the middle so the strain spreads. Solder the shank closed with easy solder."
     },
     {
      "t": "Clean and finish",
@@ -68,16 +68,28 @@
     [
      "Close",
      "Easy solder on a frame bar"
+    ],
+    [
+     "Cross bars",
+     "Every 5–8 mm along the band"
+    ],
+    [
+     "Fill solder",
+     "Medium powder"
     ]
    ],
    "pitfalls": [
     "Loose filling drops out when heated.",
     "Bending without annealing cracks solder joints.",
-    "Too much solder fills the lace and looks heavy."
+    "Too much solder fills the lace and looks heavy.",
+    "Long cells with no cross bars, which flatten when the band is bent round.",
+    "Bending the panel from one end only, so the strain tears one end open."
    ],
    "tips": [
     "Keep the filling slightly below the frame's top so the edges take the wear.",
-    "A plain inner liner makes it more comfortable to wear."
+    "A plain inner liner makes it more comfortable to wear.",
+    "Make the band a quarter size larger than usual if it has no liner; open bands feel tighter.",
+    "A practice band in copper shows you where the panel wants to crack before you use silver."
    ],
    "safety": [
     "Ventilate when soldering."
@@ -99,7 +111,8 @@
    ],
    "checks": [
     "The ring is round and the filling is secure.",
-    "It is the right size."
+    "It is the right size.",
+    "Pressed between two fingers, the band doesn't flex or click."
    ],
    "figs": [
     {
@@ -194,7 +207,24 @@
      ]
     }
    ],
-   "vq": "Filigree rings jewelry tutorial"
+   "vq": "Filigree rings jewelry tutorial",
+   "heat": [
+    [
+     "Easy solder flows",
+     712,
+     "gold"
+    ],
+    [
+     "Medium solder flows",
+     735,
+     "ember"
+    ],
+    [
+     "Hard solder flows",
+     765,
+     "flame"
+    ]
+   ]
   },
   {
    "id": "sifted-enamel",

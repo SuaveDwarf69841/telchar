@@ -6,7 +6,7 @@
    "title": "Filigree: frames and scrolls",
    "level": 3,
    "time": "4–20 h",
-   "summary": "Filigree builds open lace from fine twisted and flattened wire fitted inside a heavier frame and soldered with powdered solder. It flourished in Etruscan, Byzantine, Indian, Portuguese (Viana) and Mexican work and is still practised by masters worldwide.",
+   "summary": "Filigree builds open lace from fine twisted and flattened wire fitted inside a heavier frame and soldered with powdered solder. It flourished in Etruscan, Byzantine, Indian, Portuguese (Viana), Maltese, Scandinavian, Indonesian and Latin American work and is still practised by masters worldwide. In Portugal the work is split three ways: one maker builds the frame, a filler (enchedeira) packs it, and a third solders and finishes.",
    "tools": [
     "Fine round-nose and flat tweezers",
     "Rolling mill",
@@ -24,11 +24,11 @@
    "steps": [
     {
      "t": "Make the frame",
-     "d": "Bend the outer frame from heavier wire and solder it closed with hard solder. Flatten it on a steel block so it lies dead flat."
+     "d": "Bend the outer frame from heavier wire, about 0.8–1.0 mm, and solder it closed with hard solder. Flatten it on a steel block so it lies dead flat."
     },
     {
      "t": "Prepare the infill",
-     "d": "Anneal fine wire, twist two strands tightly in a hand drill, anneal again and roll lightly flat. The twist gives the classic beaded look.",
+     "d": "Anneal fine wire about 0.3 mm, twist two strands tightly in a hand drill, anneal again and roll lightly flat to a ribbon about 1 mm wide. The twist gives the classic beaded look.",
      "f": 1
     },
     {
@@ -41,12 +41,20 @@
      "f": 0
     },
     {
+     "t": "Check before flux",
+     "d": "Turn the panel over and tap it on the bench. Anything that moves will fall out in the fire; refit it now."
+    },
+    {
      "t": "Apply powdered solder",
-     "d": "Paint flux over the panel and sift a light dusting of filigree solder powder over it. The powder lodges at the contact points."
+     "d": "Paint thinned flux over the panel and let it dry slowly, then sift a light dusting of filigree solder powder over it. The powder lodges at the contact points."
     },
     {
      "t": "Flash solder",
-     "d": "Heat the whole panel evenly from below or with a broad flame until the solder flashes. Stop immediately; fine wire melts fast."
+     "d": "Heat the whole panel evenly from below or with a broad, soft flame until the solder flashes bright across it. Stop immediately; fine wire melts fast."
+    },
+    {
+     "t": "Pickle and check",
+     "d": "Pickle, rinse and look at it against the light. Reflux and add a pinch of powder only where a joint has not taken."
     },
     {
      "t": "Dome or assemble",
@@ -69,16 +77,28 @@
     [
      "Solder",
      "Powdered, easy–medium"
+    ],
+    [
+     "Ribbon",
+     "About 1 mm wide, rolled from a 0.3 mm pair"
+    ],
+    [
+     "Flame",
+     "Large, soft, bushy"
     ]
    ],
    "pitfalls": [
     "Loose motifs fall out or leave gaps that solder cannot bridge.",
     "Too much solder powder floods the lace and fills the openings.",
-    "Localised heat melts the fine wire instantly; heat broadly."
+    "Localised heat melts the fine wire instantly; heat broadly.",
+    "Flux that boils as it dries lifts motifs out of the frame.",
+    "Easy solder on the frame, which reopens when the infill is soldered."
    ],
    "tips": [
     "Fine silver is softer and does not firescale, which is why most filigree uses it.",
-    "Oaxaca and Portuguese filigree often use pre-made solder filings mixed with borax."
+    "Oaxaca and Portuguese filigree often use pre-made solder filings mixed with borax.",
+    "Do one panel of 20–30 mm before anything larger; small panels heat evenly.",
+    "Many traditions fire the main panel with hard or medium powder and keep easy solder for joining finished panels."
    ],
    "safety": [
     "Ventilate flux fumes.",
@@ -422,9 +442,27 @@
    "checks": [
     "All scrolls are joined and nothing falls out when you shake it.",
     "The solder has flowed without filling the spaces.",
-    "The panel is flat and even."
+    "The panel is flat and even.",
+    "Held to the light, every contact point shows a small bright fillet and the openings are clear."
    ],
-   "vq": "filigree jewelry making tutorial"
+   "vq": "filigree jewelry making tutorial",
+   "heat": [
+    [
+     "Easy solder flows",
+     712,
+     "gold"
+    ],
+    [
+     "Hard solder flows",
+     765,
+     "flame"
+    ],
+    [
+     "Fine silver melts",
+     962,
+     "rose"
+    ]
+   ]
   },
   {
    "id": "granulation",
@@ -999,7 +1037,7 @@
    "steps": [
     {
      "t": "Anneal and fold",
-     "d": "Anneal a length of round wire about three times as long as you need, because twisting shortens it. Fold it in half."
+     "d": "Anneal a length of round wire about three times as long as you need, because doubling halves it and twisting shortens it by about a fifth. Fold it in half."
     },
     {
      "t": "Clamp and hook",
@@ -1011,11 +1049,15 @@
     },
     {
      "t": "Stop at the right twist",
-     "d": "Watch the twist tighten. Stop when it is tight and even along the whole length. Going too far makes the wire brittle and it can snap."
+     "d": "Watch the twist tighten. Stop when the strands lie at a steep, even angle along the whole length. Going further work-hardens the wire until it snaps, usually near the vice."
+    },
+    {
+     "t": "Release without kinking",
+     "d": "Keep the tension on while you unhook the loop. Letting go first lets the twist spring back and tangle."
     },
     {
      "t": "Try variations",
-     "d": "Twist two twisted pairs together in the opposite direction (a reverse twist) for a herringbone look, or twist a single square wire for a sharp spiral.",
+     "d": "Twist two twisted pairs together in the opposite direction (a reverse twist) for a herringbone look, twist a single square wire for a sharp spiral, or twist three strands for a fuller rope.",
      "f": 0
     },
     {
@@ -1024,7 +1066,7 @@
     },
     {
      "t": "Anneal before use",
-     "d": "Twisted wire is very work-hardened. Anneal it before bending it into bezels, borders or scrolls, and cut off the ends that were in the vice and drill."
+     "d": "Twisted wire is very work-hardened. Anneal it before bending it into bezels, borders or scrolls, and cut off the ends that were in the vice and drill, which are crushed."
     }
    ],
    "specs": [
@@ -1039,17 +1081,31 @@
     [
      "Twist count",
      "Tight & even"
+    ],
+    [
+     "Length",
+     "About 3× the finished length"
+    ],
+    [
+     "Strands",
+     "2 for rope, 3 for a fuller rope, 2 pairs for herringbone"
     ]
    ],
    "pitfalls": [
     "Uneven twist from inconsistent tension.",
-    "Over-twisting breaks wires near the vice."
+    "Over-twisting breaks wires near the vice.",
+    "Letting go of the tension before unhooking, so the twist springs and tangles.",
+    "Bending twisted wire without annealing it, which cracks the strands at the bend."
    ],
    "tips": [
-    "Mix copper and silver strands for a bi-colour rope."
+    "Mix copper and silver strands for a bi-colour rope.",
+    "Twist pairs in opposite directions and lay them side by side for a herringbone or 'wheat' border.",
+    "Viking and Norse smiths twisted and plaited heavy silver rods for arm rings; the same method scales up to 2–3 mm wire.",
+    "Twisted wire soldered round a bezel base hides the seam and frames the stone."
    ],
    "safety": [
-    "Wear eye protection: a snapped wire under tension whips back."
+    "Wear eye protection: a snapped wire under tension whips back.",
+    "Keep your face out of line with the wire: a snapped strand under tension whips back."
    ],
    "eras": [
     "viking",
@@ -1852,7 +1908,19 @@
     "The wire is still sound after twisting, with no cracks.",
     "Soldered ends are neat and the pattern carries across the joint."
    ],
-   "vq": "Twisted and patterned wire jewelry tutorial"
+   "vq": "Twisted and patterned wire jewelry tutorial",
+   "heat": [
+    [
+     "Fine silver anneal",
+     600,
+     "gold"
+    ],
+    [
+     "Sterling anneal (dull red)",
+     650,
+     "ember"
+    ]
+   ]
   }
  ]
 }
