@@ -214,10 +214,14 @@ fun BoxScope.SystemAlerts() {
     }
     // level-ups: frequent early on, each one announced, so progress is felt session by session
     val exp = rememberExp()
+    var levelUp by remember { mutableStateOf(0) }
     var lastLevel by remember { mutableStateOf(com.telchar.codex.data.Forge.level(exp).level) }
     LaunchedEffect(exp) {
         val lv = com.telchar.codex.data.Forge.level(exp)
-        if (lv.level > lastLevel) queue += "Level up · Lv. ${lv.level}" to "${lv.need} EXP to the next level"
+        if (lv.level > lastLevel) {
+            queue += "Level up · Lv. ${lv.level}" to "${lv.need} EXP to the next level"
+            levelUp = lv.level
+        }
         lastLevel = lv.level
     }
     // once a day the System greets you and points at today's quests
@@ -338,6 +342,30 @@ fun BoxScope.SystemAlerts() {
             Spacer(Modifier.height(8.dp))
             Text(t.first, color = Forge.Text, style = MaterialTheme.typography.bodyLarge)
             Text(t.second.uppercase(), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+        }
+    }
+    // a brief level-up flash in the middle of the screen: big enough to feel, gone in under two seconds
+    if (levelUp > 0 && rankUp == null && com.telchar.codex.data.Comfort.rewards.value) {
+        val shown = levelUp
+        val a = remember(shown) { Animatable(if (still) 1f else 0f) }
+        LaunchedEffect(shown) {
+            if (!still) a.animateTo(1f, androidx.compose.animation.core.tween(260))
+            delay(1400)
+            if (!still) a.animateTo(0f, androidx.compose.animation.core.tween(300))
+            levelUp = 0
+        }
+        Column(
+            Modifier.align(Alignment.Center).alpha(a.value).scale(0.92f + 0.08f * a.value)
+                .background(Brush.radialGradient(listOf(Color(0xE60A2A2E), Color(0x00070E14))))
+                .clickable(remember { MutableInteractionSource() }, null) { levelUp = 0 }
+                .padding(horizontal = 48.dp, vertical = 36.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            Text("LEVEL UP", color = Forge.Mithril, letterSpacing = 8.sp, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            Text(
+                "Lv. $shown", color = Forge.Text, fontSize = 56.sp, fontWeight = FontWeight.SemiBold,
+                style = MaterialTheme.typography.displayLarge.copy(shadow = androidx.compose.ui.graphics.Shadow(Forge.Mithril, blurRadius = 40f)),
+            )
         }
     }
     if (!com.telchar.codex.data.Comfort.rewards.value) rankUp = null
