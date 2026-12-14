@@ -354,11 +354,20 @@
     {
      "c": "Metal is too hard or too springy to stay where it is pushed.",
      "fix": "Anneal the setting before the stone goes in, where the stone can't take heat later."
+    },
+    {
+     "c": "Prong tips or bezel edge were filed or polished thin after setting.",
+     "fix": "Re-tip worn prongs or rebuild the bezel edge; file and polish before the final push, not after."
+    },
+    {
+     "c": "The stone is a fraction smaller than the seat it was cut for.",
+     "fix": "Gauge the stone, then either close the metal further or fit the correct size."
     }
    ],
    "prevent": [
     "Gauge the stone and the seat before you cut.",
-    "Check from the side with a loupe: the girdle should sit in the seat all round."
+    "Check from the side with a loupe: the girdle should sit in the seat all round.",
+    "Push on the stone with a pin under magnification before it leaves the bench."
    ],
    "see": [
     "prong-setting",
@@ -384,11 +393,16 @@
     {
      "c": "A brittle or cleaved stone such as emerald, opal, tanzanite or fluorite.",
      "fix": "Know the stone's durability before you start; use a bezel with soft pressure and don't use a hammer handpiece on fragile stones."
+    },
+    {
+     "c": "Too much power on a hammer handpiece, or the tip touched the stone.",
+     "fix": "Start at the lowest power, angle the tip onto the metal and never strike near a point or corner."
     }
    ],
    "prevent": [
     "Check the gem's hardness, toughness and cleavage first.",
-    "Never heat a stone you aren't sure about."
+    "Never heat a stone you aren't sure about.",
+    "Tape the table of soft stones while pushing."
    ],
    "see": [
     "gem-durability",
@@ -414,6 +428,10 @@
     {
      "c": "The bezel was too thick or hard.",
      "fix": "Use fine silver or thin bezel wire, and anneal before setting."
+    },
+    {
+     "c": "The stone isn't centred, so one side of the bezel has more metal to fold.",
+     "fix": "Centre the stone, then push north, south, east and west lightly before closing further."
     }
    ],
    "prevent": [
@@ -438,6 +456,10 @@
     {
      "c": "A worn or thin prong has bent open.",
      "fix": "Push it back carefully; if it's thin, retip it before the stone falls out."
+    },
+    {
+     "c": "Prong tips left standing above the table.",
+     "fix": "Trim and round the tips so they sit at about 75–85% of the table's height."
     }
    ],
    "prevent": [
@@ -462,6 +484,14 @@
     {
      "c": "Uneven layout: holes drilled off the grid.",
      "fix": "Lay out and drill to a measured grid; spacing between stones should be consistent."
+    },
+    {
+     "c": "Wrong beading tool size: too large flattens the bead, too small leaves it sharp.",
+     "fix": "Match the beading tool to the bead and use one size across the field."
+    },
+    {
+     "c": "A dull graver tore the metal instead of raising a curl.",
+     "fix": "Resharpen and polish the onglette before raising more beads."
     }
    ],
    "prevent": [

@@ -109,7 +109,7 @@ class SmokeTest {
 
     @Test fun recall() {
         // a fresh install has studied nothing, so the deck starts from the first learning path
-        sees("Recall · spaced repetition"); tap("Review ›"); sees("Card 1 of", substring = true)
+        sees("Recall"); tap("Review ›"); sees("Card 1 of", substring = true)
         rule.onNodeWithTag("option-0").performClick(); sees("Next ›"); shot("10-recall")
     }
 
@@ -121,6 +121,17 @@ class SmokeTest {
     @Test fun stylesAtlas() {
         tap("Ages"); tap("Open ›"); sees("Identify the style"); shot("12-styles")
         tap("Quiz ›"); sees("Card 1 of", substring = true); rule.onNodeWithTag("option-0").performClick(); sees("Open style")
+    }
+
+    @Test fun comfortAndFocus() {
+        sees("Your next move"); shot("15-next-move")
+        rule.onAllNodes(hasContentDescription("Comfort settings")).onFirst().performClick()
+        sees("Larger text"); shot("16-comfort")
+        tap("Plain background"); tap("Plain background"); back()
+        tap("Codex"); tap("Silversmithing"); rule.waitForIdle()
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Annealing", substring = true))
+        rule.onAllNodesWithText("Annealing", substring = true).onFirst().performClick()
+        tap("◎ Focus mode"); sees("Tools, steps and safety only"); shot("17-focus-mode")
     }
 
     @Test fun agesAndSearch() {

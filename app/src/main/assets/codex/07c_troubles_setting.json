@@ -1,0 +1,214 @@
+{
+ "troubles": [
+  {
+   "id": "stone-tilted",
+   "area": "Setting",
+   "symptom": "The stone sits crooked or tilted",
+   "sign": "Seen side-on, the table isn't parallel to the setting, or one prong or bezel wall shows more metal than the others.",
+   "causes": [
+    {
+     "c": "Seats cut at different heights, so one side of the girdle sits higher.",
+     "fix": "Unset, scribe one height on every prong with dividers and deepen only the high seats until the stone sits level before closing."
+    },
+    {
+     "c": "Prongs or walls pushed in sequence round the stone, dragging it over.",
+     "fix": "Lift the last prongs a touch, re-level the stone, then close in opposite pairs: north and south, east and west, then diagonals."
+    },
+    {
+     "c": "The head itself is tilted on the shank.",
+     "fix": "Check the head from the front, side and end before setting; re-solder it square if it leans."
+    },
+    {
+     "c": "The culet or a pavilion facet is touching metal below the seat.",
+     "fix": "Clear the space under the stone with a ball bur so only the girdle and crown bear on metal."
+    }
+   ],
+   "prevent": [
+    "Test-fit the stone after every cut and look at it side-on under a loupe.",
+    "Close settings in opposite pairs, a little at a time."
+   ],
+   "see": [
+    "prong-setting",
+    "bur-seats",
+    "ring-head-assembly",
+    "fancy-shape-setting"
+   ]
+  },
+  {
+   "id": "prong-cracked",
+   "area": "Setting",
+   "symptom": "A prong cracked or snapped while being pushed",
+   "sign": "A prong breaks at the notch or cracks across its base as you close it.",
+   "causes": [
+    {
+     "c": "The seat was cut too deep, leaving too little metal at the notch.",
+     "fix": "Re-tip or replace the prong; keep the notch to about 40–50% of the prong's thickness at most."
+    },
+    {
+     "c": "Old, work-hardened or porous cast metal.",
+     "fix": "Anneal the head before the stone goes in where you can; on a worn ring, re-tip rather than bend old claws far."
+    },
+    {
+     "c": "The prong was bent sideways or twisted instead of straight down onto the crown.",
+     "fix": "Push straight towards the centre of the stone with pliers or a pusher seated square on the prong."
+    }
+   ],
+   "prevent": [
+    "Inspect cast heads for porosity under a loupe before cutting seats.",
+    "Measure notch depth against prong thickness."
+   ],
+   "see": [
+    "prong-setting",
+    "retipping-claws",
+    "platinum-setting",
+    "casting-cleanup"
+   ]
+  },
+  {
+   "id": "flush-stone-height",
+   "area": "Setting",
+   "symptom": "A flush-set stone sits too low or too high",
+   "sign": "The table is below the metal and looks dark, or the girdle stands proud and catches.",
+   "causes": [
+    {
+     "c": "The seat was cut too deep.",
+     "fix": "There's no adding metal back: unset and move up a stone size, or recut the seat larger for a slightly bigger stone."
+    },
+    {
+     "c": "The seat was too shallow, so the girdle never dropped below the surface.",
+     "fix": "Take the stone out and deepen the seat with the same bur in short bursts, trying the stone each time."
+    },
+    {
+     "c": "The pilot hole wasn't upright, so the seat is tilted.",
+     "fix": "Recut the seat with the handpiece held square, checking from two sides; a badly tilted hole needs a larger stone."
+    }
+   ],
+   "prevent": [
+    "Stop cutting when the girdle sits just below the surface, about 0.1–0.2 mm.",
+    "Drill the pilot square to the surface."
+   ],
+   "see": [
+    "flush-setting",
+    "bur-seats",
+    "star-setting"
+   ]
+  },
+  {
+   "id": "channel-stones-loose",
+   "area": "Setting",
+   "symptom": "Channel stones rattle or one has fallen out",
+   "sign": "A stone in a channel or bar row moves, clicks when tapped, or has gone.",
+   "causes": [
+    {
+     "c": "One stone is smaller than its neighbours, so the walls never gripped it.",
+     "fix": "Gauge the stones; replace the small one with a matched stone, or close the walls a little more over just that stone."
+    },
+    {
+     "c": "The walls were closed unevenly or have been bent outward by knocks.",
+     "fix": "Close the walls again gently, alternating sides from the middle out; rebuild thin walls."
+    },
+    {
+     "c": "Nothing stops the end stones sliding out of the channel.",
+     "fix": "Add a closing bar, a small prong or tighten the end wall."
+    }
+   ],
+   "prevent": [
+    "Match stones to about 0.05 mm before setting.",
+    "Keep channel walls at least 0.8 mm thick."
+   ],
+   "see": [
+    "channel-setting",
+    "bar-setting",
+    "stone-gauging"
+   ]
+  },
+  {
+   "id": "bur-chatter",
+   "area": "Setting",
+   "symptom": "The bur chatters and leaves a rough seat",
+   "sign": "The seat is ridged or torn, the bur jumps, or the stone won't sit cleanly.",
+   "causes": [
+    {
+     "c": "The bur is dull or clogged.",
+     "fix": "Replace it; a bur that has chattered once rarely cuts clean again. Clean clogged burs in a brass brush."
+    },
+    {
+     "c": "Running too fast or dry.",
+     "fix": "Slow to moderate speed, use cutting lubricant and cut in short bursts."
+    },
+    {
+     "c": "The work or the hand isn't braced.",
+     "fix": "Hold the piece in a ring clamp or block against the bench pin and rest your hand so the bur can't wander."
+    }
+   ],
+   "prevent": [
+    "Keep a labelled set of sharp setting burs and retire old ones to rough work.",
+    "Lubricate every cut, especially in platinum."
+   ],
+   "see": [
+    "bur-seats",
+    "platinum-setting",
+    "prong-setting"
+   ]
+  },
+  {
+   "id": "bead-graver-tears",
+   "area": "Setting",
+   "symptom": "The graver tears instead of raising a clean bead",
+   "sign": "Beads come up ragged, split, or the bright-cut looks dull and torn.",
+   "causes": [
+    {
+     "c": "The graver face or heel isn't sharp and polished.",
+     "fix": "Re-sharpen the face and polish the heel on fine abrasive until it reflects a clean line."
+    },
+    {
+     "c": "Entering too steeply or too close to the stone.",
+     "fix": "Enter at a low angle about 0.3–0.5 mm from the seat, then lift the handle as you push forward."
+    },
+    {
+     "c": "Soft, gummy metal such as fine silver or annealed gold dragging on the tool.",
+     "fix": "Use a touch of lubricant on the graver and keep it very sharp; work-harden thin areas by burnishing first."
+    }
+   ],
+   "prevent": [
+    "Practise beads on copper until each one comes up clean.",
+    "Check graver sharpness on a thumbnail: it should bite, not skid."
+   ],
+   "see": [
+    "bead-setting",
+    "pave-setting",
+    "micro-pave",
+    "star-setting"
+   ]
+  },
+  {
+   "id": "stone-looks-dark",
+   "area": "Setting",
+   "symptom": "The stone looks dark or lifeless once set",
+   "sign": "A stone that sparkled loose looks dull or dark in the piece.",
+   "causes": [
+    {
+     "c": "It is set too deep, so the metal shades the crown.",
+     "fix": "Reset higher: the girdle only needs to sit just under the closing metal."
+    },
+    {
+     "c": "It is tilted, so light leaks out of the pavilion instead of coming back.",
+     "fix": "Level the stone; check side-on under a loupe."
+    },
+    {
+     "c": "The back is closed or packed with dirt and polish, so no light reaches the pavilion.",
+     "fix": "Clean from behind; open a window or drill through under each stone in new work."
+    }
+   ],
+   "prevent": [
+    "Drill through under small stones and open galleries under large ones."
+   ],
+   "see": [
+    "tube-setting",
+    "bead-setting",
+    "cluster-setting",
+    "faceted-bezel"
+   ]
+  }
+ ]
+}

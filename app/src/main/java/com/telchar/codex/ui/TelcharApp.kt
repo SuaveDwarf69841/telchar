@@ -1,6 +1,10 @@
 package com.telchar.codex.ui
 
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.ui.unit.dp
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.AccountTree
 import androidx.compose.material.icons.outlined.AutoStories
@@ -56,6 +60,24 @@ private val tabs = listOf(
     Tab("ages", "Ages", Icons.Outlined.HistoryEdu),
 )
 
+/**
+ * Which bottom tab a screen belongs to, so the bar still says where you are three screens deep.
+ * Screens reached from several places (a technique, search) keep the tab you came from.
+ */
+private var lastTab = "hall"
+internal fun tabFor(route: String?): String {
+    val r = route ?: return lastTab
+    val tab = when {
+        r == "hall" || r == "comfort" || r == "practice-log" || r.startsWith("troubles") || r.startsWith("trouble/") -> "hall"
+        r == "tree" || r == "achievements" || r.startsWith("level/") -> "tree"
+        r == "codex" || r.startsWith("discipline/") || r == "glossary" -> "codex"
+        r == "ages" || r.startsWith("era/") || r == "styles" || r.startsWith("style/") -> "ages"
+        else -> null
+    }
+    if (tab != null) lastTab = tab
+    return tab ?: lastTab
+}
+
 /** Navigation actions shared by every screen. */
 class Nav(private val c: NavHostController) {
     fun back() = c.popBackStack()
@@ -71,6 +93,7 @@ class Nav(private val c: NavHostController) {
     fun practice(id: String) = c.navigate("practice/$id")
     fun practiceLog() = c.navigate("practice-log")
     fun glossary() = c.navigate("glossary")
+    fun comfort() = c.navigate("comfort")
     fun styles() = c.navigate("styles")
     fun style(id: String) = c.navigate("style/$id")
     fun troubleshooter() = c.navigate("troubles")
@@ -100,22 +123,27 @@ fun TelcharApp() {
         Scaffold(
             containerColor = Forge.Void,
             bottomBar = {
+                // a hairline above the bar separates it from content without a heavy shadow
+                androidx.compose.foundation.layout.Column {
+                androidx.compose.foundation.layout.Box(Modifier.fillMaxWidth().height(1.dp).background(androidx.compose.ui.graphics.Brush.horizontalGradient(listOf(Forge.Line, Forge.Mithril.copy(alpha = 0.35f), Forge.Line))))
                 NavigationBar(containerColor = Forge.Deep, tonalElevation = androidx.compose.ui.unit.Dp(0f)) {
                     tabs.forEach { tab ->
                         NavigationBarItem(
-                            selected = current == tab.route,
+                            selected = tabFor(current) == tab.route,
                             onClick = { nav.tab(tab.route) },
                             icon = { Icon(tab.icon, contentDescription = tab.label) },
                             label = { Text(tab.label) },
+                            // a soft tinted pill instead of a solid bright one: clear where you are, without glare
                             colors = NavigationBarItemDefaults.colors(
-                                selectedIconColor = Forge.Void,
+                                selectedIconColor = Forge.Mithril,
                                 selectedTextColor = Forge.Mithril,
-                                indicatorColor = Forge.Mithril,
+                                indicatorColor = Forge.Mithril.copy(alpha = 0.16f),
                                 unselectedIconColor = Forge.Muted,
                                 unselectedTextColor = Forge.Muted,
                             ),
                         )
                     }
+                }
                 }
             },
         ) { padding ->
@@ -133,6 +161,7 @@ fun TelcharApp() {
                 composable("level/{n}") { com.telchar.codex.ui.screens.LevelScreen(nav, it.arguments?.getString("n")?.toIntOrNull() ?: 1) }
                 composable("practice/{id}") { com.telchar.codex.ui.screens.PracticeScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("practice-log") { com.telchar.codex.ui.screens.PracticeLogScreen(nav) }
+                composable("comfort") { com.telchar.codex.ui.screens.ComfortScreen(nav) }
                 composable("glossary") { com.telchar.codex.ui.screens.GlossaryScreen(nav) }
                 composable("styles") { com.telchar.codex.ui.screens.StylesScreen(nav) }
                 composable("style/{id}") { com.telchar.codex.ui.screens.StyleScreen(nav, it.arguments?.getString("id").orEmpty()) }
