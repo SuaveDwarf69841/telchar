@@ -72,6 +72,14 @@ fun TechniqueScreen(nav: Nav, id: String) {
     androidx.compose.runtime.LaunchedEffect(t.id) { journal.viewed(t.id); progress.opened(t.discipline) }
 
     val list = androidx.compose.foundation.lazy.rememberLazyListState()
+    // Focus mode strips a guide down to what you need at the bench: tools, steps and safety
+    var focus by androidx.compose.runtime.saveable.rememberSaveable(t.id) { androidx.compose.runtime.mutableStateOf(false) }
+    val readMins = remember(t.id) {
+        com.telchar.codex.data.Comfort.readMinutes(com.telchar.codex.data.Comfort.wordCount(
+            listOf(t.summary) + t.steps.flatMap { listOf(it.title, it.detail) } + t.tips + t.pitfalls + t.safety + t.practice + t.checks,
+        ))
+    }
+    val ctx = androidx.compose.ui.platform.LocalContext.current
     val scope = androidx.compose.runtime.rememberCoroutineScope()
     // where each outline entry sits in the list, filled in as the list is built below
     val anchors = remember(t.id) { mutableMapOf<String, Int>() }
@@ -117,11 +125,25 @@ fun TechniqueScreen(nav: Nav, id: String) {
                         Text(levelName(t.level).uppercase(), style = MaterialTheme.typography.labelSmall, color = Forge.Ember)
                         Spacer(Modifier.width(12.dp))
                         if (t.time.isNotBlank()) Text("⏱ ${t.time}", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        Spacer(Modifier.width(12.dp))
+                        // how long the reading takes, as against the bench time: helps decide "now, or later?"
+                        Text("◷ ${readMins} min read", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                     }
                     Spacer(Modifier.height(12.dp))
                     Text(t.summary, style = MaterialTheme.typography.bodyLarge, color = Forge.Text)
+                    if (t.steps.isNotEmpty()) {
+                        Spacer(Modifier.height(12.dp))
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            com.telchar.codex.ui.components.Tag(if (focus) "◉ Focus on · show everything" else "◎ Focus mode", if (focus) color else Forge.Muted) { focus = !focus }
+                            if (focus) {
+                                Spacer(Modifier.width(10.dp))
+                                Text("Tools, steps and safety only", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                            }
+                        }
+                    }
                 }
             }
+            if (!focus) {
             one(key = "outline") {
                 // the page's outline up front: jump straight to the part you need instead of scrolling through all of it
                 val entries = listOf("Steps", "Specs", "Tools", "Failures", "Safety", "Watch", "Related").filter { it in anchors }
@@ -224,6 +246,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                 }
             }
+            } // focus
             if (t.tools.isNotEmpty() || t.materials.isNotEmpty()) anchor("Tools")
             if (t.tools.isNotEmpty()) {
                 one {
@@ -289,7 +312,10 @@ fun TechniqueScreen(nav: Nav, id: String) {
                             .padding(horizontal = 16.dp, vertical = 4.dp)
                             .border(if (now) 1.5.dp else 1.dp, when { now -> color; done -> color.copy(alpha = 0.35f); else -> Forge.Line }, PlateShape)
                             .background(when { now -> color.copy(alpha = 0.10f); done -> Forge.Deep; else -> Forge.Panel }, PlateShape)
-                            .clickable(role = androidx.compose.ui.semantics.Role.Checkbox, onClickLabel = if (done) "Untick step" else "Tick step") { progress.toggleStep(t.id, i) }
+                            .clickable(role = androidx.compose.ui.semantics.Role.Checkbox, onClickLabel = if (done) "Untick step" else "Tick step") {
+                                if (!done) com.telchar.codex.ui.components.buzz(ctx, long = false)
+                                progress.toggleStep(t.id, i)
+                            }
                             .padding(14.dp),
                     ) {
                         Box(
@@ -329,6 +355,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                 }
             }
             n += t.steps.size
+            if (!focus) {
             if (t.practice.isNotEmpty()) one { Callout("Practice exercises", t.practice, Forge.Mithril, "▸") }
             if (t.checks.isNotEmpty()) one { Callout("Check your work", t.checks, Forge.Silver, "✓") }
             one("words") { WordsInGuide(t, nav, color, Modifier.padding(horizontal = 16.dp, vertical = 10.dp)) }
@@ -350,8 +377,10 @@ fun TechniqueScreen(nav: Nav, id: String) {
                 }
             }
             if (t.tips.isNotEmpty()) one { Callout("Master's notes", t.tips, Forge.Gold, "✦") }
+            } // focus
             if (t.safety.isNotEmpty()) anchor("Safety")
             if (t.safety.isNotEmpty()) one { Callout("Safety", t.safety, Forge.Rose, "!") }
+            if (!focus) {
             anchor("Watch")
             one("watch") {
                 val ctx = androidx.compose.ui.platform.LocalContext.current
@@ -434,6 +463,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                 }
             }
+            } // focus
         }
         com.telchar.codex.ui.components.ReadingProgress(list, color, Modifier.align(Alignment.TopCenter).statusBarsPadding())
     }

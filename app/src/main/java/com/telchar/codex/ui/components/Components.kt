@@ -177,7 +177,7 @@ fun ScreenBox(content: @Composable BoxScope.() -> Unit) {
         Modifier
             .fillMaxSize()
             .background(Forge.Void)
-            .blueprintGrid(),
+            .then(if (com.telchar.codex.data.Comfort.plainBackground.value) Modifier else Modifier.blueprintGrid()),
         content = content,
     )
 }

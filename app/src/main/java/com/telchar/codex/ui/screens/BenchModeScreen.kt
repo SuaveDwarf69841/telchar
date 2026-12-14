@@ -106,6 +106,7 @@ fun BenchModeScreen(nav: Nav, id: String) {
             }
             Plate(Modifier.weight(2f), accent = color, onClick = {
                 if ("${t.id}#$i" !in checks) progress.toggleStep(t.id, i)
+                com.telchar.codex.ui.components.buzz(view.context, long = false)
                 i++
             }) { Text(if (i + 1 < t.steps.size) "Done, next ›" else "Done ✓", style = MaterialTheme.typography.titleLarge, color = color) }
         }

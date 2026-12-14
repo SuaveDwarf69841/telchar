@@ -68,7 +68,7 @@ private var lastTab = "hall"
 internal fun tabFor(route: String?): String {
     val r = route ?: return lastTab
     val tab = when {
-        r == "hall" || r == "practice-log" || r.startsWith("troubles") || r.startsWith("trouble/") -> "hall"
+        r == "hall" || r == "comfort" || r == "practice-log" || r.startsWith("troubles") || r.startsWith("trouble/") -> "hall"
         r == "tree" || r == "achievements" || r.startsWith("level/") -> "tree"
         r == "codex" || r.startsWith("discipline/") || r == "glossary" -> "codex"
         r == "ages" || r.startsWith("era/") || r == "styles" || r.startsWith("style/") -> "ages"
@@ -93,6 +93,7 @@ class Nav(private val c: NavHostController) {
     fun practice(id: String) = c.navigate("practice/$id")
     fun practiceLog() = c.navigate("practice-log")
     fun glossary() = c.navigate("glossary")
+    fun comfort() = c.navigate("comfort")
     fun styles() = c.navigate("styles")
     fun style(id: String) = c.navigate("style/$id")
     fun troubleshooter() = c.navigate("troubles")
@@ -160,6 +161,7 @@ fun TelcharApp() {
                 composable("level/{n}") { com.telchar.codex.ui.screens.LevelScreen(nav, it.arguments?.getString("n")?.toIntOrNull() ?: 1) }
                 composable("practice/{id}") { com.telchar.codex.ui.screens.PracticeScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("practice-log") { com.telchar.codex.ui.screens.PracticeLogScreen(nav) }
+                composable("comfort") { com.telchar.codex.ui.screens.ComfortScreen(nav) }
                 composable("glossary") { com.telchar.codex.ui.screens.GlossaryScreen(nav) }
                 composable("styles") { com.telchar.codex.ui.screens.StylesScreen(nav) }
                 composable("style/{id}") { com.telchar.codex.ui.screens.StyleScreen(nav, it.arguments?.getString("id").orEmpty()) }

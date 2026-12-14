@@ -4,6 +4,8 @@
     <!-- checks GitHub for a newer release and installs it when you tap Update -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <!-- a short buzz when a forge timer ends or a step is ticked (can be switched off in Comfort) -->
+    <uses-permission android:name="android.permission.VIBRATE" />
 
     <application
         android:allowBackup="true"

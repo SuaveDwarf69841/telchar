@@ -22,6 +22,7 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Search
+import androidx.compose.material.icons.outlined.Tune
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -87,7 +88,15 @@ fun HallScreen(nav: Nav) {
                         }
                         Box(
                             Modifier
-                                .size(46.dp)
+                                .size(48.dp)
+                                .border(1.dp, Forge.Line, PlateShape)
+                                .clickable { nav.comfort() },
+                            contentAlignment = Alignment.Center,
+                        ) { Icon(androidx.compose.material.icons.Icons.Outlined.Tune, "Comfort settings", tint = Forge.Muted) }
+                        Spacer(Modifier.width(8.dp))
+                        Box(
+                            Modifier
+                                .size(48.dp)
                                 .border(1.dp, Forge.Line, PlateShape)
                                 .clickable { nav.search() },
                             contentAlignment = Alignment.Center,

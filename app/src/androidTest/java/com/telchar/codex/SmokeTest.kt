@@ -123,6 +123,17 @@ class SmokeTest {
         tap("Quiz ›"); sees("Card 1 of", substring = true); rule.onNodeWithTag("option-0").performClick(); sees("Open style")
     }
 
+    @Test fun comfortAndFocus() {
+        sees("Your next move"); shot("15-next-move")
+        rule.onAllNodes(hasContentDescription("Comfort settings")).onFirst().performClick()
+        sees("Larger text"); shot("16-comfort")
+        tap("Plain background"); back()
+        tap("Codex"); tap("Silversmithing"); rule.waitForIdle()
+        rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Annealing", substring = true))
+        rule.onAllNodesWithText("Annealing", substring = true).onFirst().performClick()
+        tap("◎ Focus mode"); sees("Tools, steps and safety only"); shot("17-focus-mode")
+    }
+
     @Test fun agesAndSearch() {
         tap("Ages"); rule.waitForIdle(); shot("05-ages")
         tap("Hall"); rule.onAllNodes(hasText("Search") or hasContentDescription("Search")).onFirst().performClick()

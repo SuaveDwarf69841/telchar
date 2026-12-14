@@ -55,9 +55,10 @@ object Space {
 @Composable
 fun rememberReduceMotion(): Boolean {
     val ctx = LocalContext.current
-    return remember(ctx) {
+    val system = remember(ctx) {
         runCatching { Settings.Global.getFloat(ctx.contentResolver, Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f }.getOrDefault(false)
     }
+    return system || com.telchar.codex.data.Comfort.stillMotion.value
 }
 
 val Mono = FontFamily.Monospace
@@ -99,5 +100,12 @@ private val TelcharColors = darkColorScheme(
 
 @Composable
 fun TelcharTheme(content: @Composable () -> Unit) {
-    MaterialTheme(colorScheme = TelcharColors, typography = TelcharTypography, content = content)
+    // "Larger text" scales every sp on top of the phone's own font size setting
+    val density = androidx.compose.ui.platform.LocalDensity.current
+    val scale = if (com.telchar.codex.data.Comfort.largeText.value) 1.15f else 1f
+    androidx.compose.runtime.CompositionLocalProvider(
+        androidx.compose.ui.platform.LocalDensity provides androidx.compose.ui.unit.Density(density.density, density.fontScale * scale),
+    ) {
+        MaterialTheme(colorScheme = TelcharColors, typography = TelcharTypography, content = content)
+    }
 }
