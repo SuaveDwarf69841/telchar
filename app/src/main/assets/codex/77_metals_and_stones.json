@@ -530,84 +530,124 @@
   },
   {
    "id": "cabochon-cutting",
-   "discipline": "setting",
+   "discipline": "lapidary",
    "title": "Cutting a cabochon",
-   "level": 3,
+   "level": 2,
    "time": "1–3 hours",
-   "summary": "Shaping rough stone into a smooth domed cabochon on grinding and polishing wheels. Cutting your own stones lets you match them to your settings and use stones you can't buy ready-cut.",
+   "summary": "A cabochon is a stone with a smooth domed top and a flat back, the oldest and most useful cut in jewellery. This guide takes a slab to a finished, calibrated cab: marking with a template, grinding the outline, forming the dome by 'peeling the apple', sanding through the grits and polishing. Cutting your own lets you match stones to your settings and use material no one sells ready-cut.",
    "tools": [
-    "Cabbing machine with diamond wheels (80 to 3000 grit or finer)",
+    "Cabbing machine with diamond wheels (80 or 100 to 14,000 grit) or a flat lap",
     "Trim saw",
     "Dop sticks and dop wax",
-    "Template and aluminium pencil",
-    "Polishing pad with oxide or diamond paste"
+    "Cabochon template and aluminium or brass pencil",
+    "Vernier caliper",
+    "Polishing pad (leather, felt or canvas)",
+    "10× loupe"
    ],
    "materials": [
-    "Rough slab, 4–8 mm thick",
-    "Water for cooling"
+    "Slab, 5–8 mm thick",
+    "Water with rust inhibitor",
+    "Cerium oxide, aluminium oxide or diamond paste"
    ],
    "steps": [
     {
      "t": "Choose the rough",
-     "d": "Pick a stone of hardness about 5 to 7 with no big cracks: agate, jasper, chrysoprase and quartz are ideal to learn on. Wet it to see the pattern and cracks clearly."
+     "d": "Learn on agate, jasper or chalcedony: hard enough (Mohs 6.5–7) to take a lasting polish and cheap enough to practise on. Wet the slab and look through it against the light to find cracks and the best pattern."
     },
     {
-     "t": "Slab and mark",
-     "d": "Saw a slab about 4 to 6 mm thick on a trim saw. Draw the outline on the best part with an aluminium or brass pencil and a template.",
+     "t": "Mark the outline",
+     "d": "Lay a template over the best part of the slab and draw round the hole with an aluminium or brass pencil. Don't use ink or graphite: porous stones soak it up. Use calibrated sizes, such as 18 × 13 mm or 25 × 18 mm ovals, so bought bezel cups and findings fit.",
      "f": 0
     },
     {
-     "t": "Trim",
-     "d": "Trim off the waste close to the line with the saw, making straight cuts at angles to the outline."
+     "t": "Trim close",
+     "d": "On the trim saw, make straight cuts tangent to the line from several angles, getting within about 1 mm. Every millimetre removed by saw is one less to grind."
     },
     {
      "t": "Grind the outline",
-     "d": "On a coarse wheel (80 to 220 grit) with plenty of water, grind to the line, keeping the sides square. Then grind a small bevel, about 10 to 15 degrees, round the bottom edge to protect it from chipping."
+     "d": "On the coarsest wheel (80 to 220 grit) with water flowing, grind to the line, keeping the sides square to the back. Use the lower front quarter of the wheel, below its centre, so the wheel pulls the stone down rather than throwing it up. Leave the line just visible, about 0.5 mm, for the finer grits."
+    },
+    {
+     "t": "Bevel the back edge",
+     "d": "Grind a small 30 to 45 degree bevel, under 1 mm wide, around the bottom edge. It stops the edge chipping during grinding and setting, and gives room for the bezel's solder seam."
     },
     {
      "t": "Dop it",
-     "d": "Warm the stone and attach it to a wooden dop stick with dop wax, centred and upright."
+     "d": "Dop the blank on a stick slightly smaller than the stone, centred and upright, with the wax collar below the girdle line."
     },
     {
-     "t": "Shape the dome",
-     "d": "Grind the dome on the coarse wheel, rolling the dop as you go. Start at the edge and work up toward the top, keeping it symmetrical from every side.",
-     "f": 0
+     "t": "Leave a girdle wall",
+     "d": "Before shaping the dome, mark a line about 1 to 1.5 mm up the side all round. Below that line the side stays vertical: this is the wall the bezel grips. Grinding the dome down to the back leaves the bezel nothing to hold.",
+     "f": 1
+    },
+    {
+     "t": "Peel the apple",
+     "d": "Grind a bevel round the stone at about 45 degrees from the girdle line up toward the centre, rolling the dop as you go. Then a steeper ring of about 60 degrees above it, and so on, until the bevels meet at the top. You now have a faceted dome. Typical dome height is about a third of the stone's width."
+    },
+    {
+     "t": "Round the dome",
+     "d": "Rock the stone across the wheel in one smooth motion from girdle to top and back, turning it a little each pass, until the bevels blend. Check the profile from both ends and both sides against the light. Fix every flat spot and lump now, on the coarse wheel; they will not sand out later."
     },
     {
      "t": "Sand through the grits",
-     "d": "Move through finer wheels or belts, typically 280, 600, 1200 and 3000, removing all scratches from the previous grit before moving on. Check under a loupe with the stone dry."
+     "d": "Work through the finer wheels, typically 280, 600, 1200 and 3000 diamond, then pre-polish on 8000 and 14,000. Before moving on, dry the stone and look under a loupe: every scratch from the previous grit must be gone. Rinse the stone and your hands between grits so no coarse grit travels up."
     },
     {
      "t": "Polish",
-     "d": "Polish on a leather or felt pad with cerium oxide or diamond paste until it's glassy. Remove it from the dop by chilling it in the freezer."
+     "d": "Polish on a leather, felt or canvas pad with the right compound: cerium oxide for quartz, agate and opal; aluminium oxide on suede for most stones; chromium oxide on leather for jade; diamond paste (50,000 or finer) for corundum and hard stones. Keep the pad damp, not wet, and keep the stone cool."
+    },
+    {
+     "t": "Finish the back",
+     "d": "Release the stone from the dop. Lap the back flat on a fine wheel or a sheet of 600 grit and give it a quick pre-polish so the setting sits on a clean surface, or a full polish for an open-backed or translucent stone."
     }
    ],
    "specs": [
     [
      "Slab",
-     "4–8 mm"
+     "5–8 mm"
     ],
     [
-     "Girdle edge",
-     "About 1 mm vertical, for the bezel to grip"
+     "Outline left for fine grits",
+     "About 0.5 mm"
     ],
     [
-     "Grits",
-     "80 → 220 → 600 → 1200 → 3000 → polish"
+     "Back edge bevel",
+     "30–45°, under 1 mm wide"
+    ],
+    [
+     "Girdle wall",
+     "1–1.5 mm vertical, for the bezel"
+    ],
+    [
+     "Dome height",
+     "About ⅓ of width"
+    ],
+    [
+     "Diamond grits",
+     "80/220 → 280 → 600 → 1200 → 3000 → 8000 → 14,000 → polish"
+    ],
+    [
+     "Calibrated ovals (mm)",
+     "10×8, 14×10, 16×12, 18×13, 25×18, 30×22, 40×30"
     ]
    ],
    "pitfalls": [
-    "Grinding dry overheats the stone and cracks it.",
-    "Skipping a grit leaves scratches that show after polishing.",
-    "No vertical girdle edge means the bezel has nothing to hold."
+    "Grinding dry: the stone overheats and cracks, and silica dust gets into the air.",
+    "Leaving a flat spot on top of the dome; it shows as a dull patch after polishing.",
+    "Skipping a grit, so coarse scratches reappear under the polish.",
+    "Grinding the dome right down to the back, so a bezel has nothing to grip.",
+    "Using the top half of the wheel, which can snatch the stone."
    ],
    "tips": [
-    "Use calibrated templates (such as 18 × 13 mm ovals) so ready-made bezel cups fit.",
-    "Look through the slab against the light to place the best pattern in the dome."
+    "Wet the stone and look at it under the light at each stage: a wet surface shows how it will look polished.",
+    "Hold the dop like a pencil with your elbows braced on the splash pan.",
+    "Keep a separate, well-worn 600 grit belt or wheel just for pre-polishing.",
+    "Cut pairs for earrings together, checking them against each other at each grit."
    ],
    "safety": [
-    "Always grind wet; stone dust, especially silica, is harmful to breathe.",
-    "Keep fingers clear of the trim saw blade and wear eye protection."
+    "Always grind wet; silica dust causes silicosis.",
+    "Keep fingers clear of the trim saw blade and wear eye protection.",
+    "Stay below the wheel's centre line so the stone isn't thrown."
    ],
    "eras": [
     "roman",
@@ -616,85 +656,164 @@
    ],
    "related": [
     "bezel-setting",
-    "filing-finishing"
+    "cabochon-claw-setting",
+    "irregular-bezel",
+    "stone-polishing",
+    "stone-orientation"
    ],
    "prereqs": [
-    "bench-setup"
+    "slabbing",
+    "dopping"
    ],
    "practice": [
     "Cut three cabochons from cheap agate: round, oval and freeform.",
+    "Cut an 18 × 13 mm calibrated oval and check it drops into a bought bezel cup.",
     "Cut a pair of matching cabochons for earrings."
    ],
    "checks": [
-    "The dome is smooth and symmetrical, with no flat spots.",
-    "The girdle edge is even all round and slightly bevelled.",
-    "The polish shows a sharp reflection with no scratches."
+    "The dome is smooth and symmetrical from every side, with no flat spots.",
+    "The girdle wall is vertical and even all round.",
+    "Under a loupe the polish shows no scratches or orange peel.",
+    "The stone measures within 0.2 mm of its calibrated size."
    ],
    "figs": [
     {
-     "cap": "A cabochon: a smooth dome over a flat back, with a small bevel at the bottom edge. Grind the dome from the edge up, rolling the stone.",
+     "cap": "Marking a slab: choose the best pattern, then draw round a template with an aluminium pencil.",
      "w": 320,
      "h": 180,
      "items": [
       {
-       "p": "M60,130 C60,50 260,50 260,130 Z",
-       "f": "mith",
-       "o": 0.5,
-       "s": "mith"
+       "p": "M30,30 L290,24 L300,150 L20,160 Z",
+       "f": "rose",
+       "o": 0.35,
+       "s": "rose",
+       "w": 1.5
       },
       {
-       "p": "M60,130 L66,138 L254,138 L260,130",
-       "f": "mith",
-       "o": 0.3,
-       "s": "mith"
+       "p": "M60,90 C60,60 120,60 120,90 C120,120 60,120 60,90 Z",
+       "s": "ink",
+       "w": 1.5,
+       "d": true
       },
       {
-       "t": "dome",
-       "x": 160,
-       "y": 90,
-       "c": "ink",
+       "p": "M150,90 C150,55 230,55 230,90 C230,125 150,125 150,90 Z",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "t": "template line",
+       "x": 190,
+       "y": 145,
+       "c": "silver",
        "a": "m",
-       "z": 11
-      },
-      {
-       "t": "small bevel",
-       "x": 280,
-       "y": 146,
-       "c": "ember",
-       "a": "e",
        "z": 10
       },
       {
+       "p": "M240,40 L280,10",
+       "s": "metal",
+       "w": 5
+      },
+      {
+       "t": "aluminium pencil",
+       "x": 250,
+       "y": 54,
+       "c": "metal",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "p": "M160,70 C180,80 200,80 220,70 M158,90 C180,100 200,100 222,90",
+       "s": "faint",
+       "w": 1
+      }
+     ]
+    },
+    {
+     "cap": "Profile of a cab: a vertical girdle wall for the bezel to grip, a small bevel at the back, and an even dome.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
        "l": [
-        254,
-        136,
-        270,
-        140
+        40,
+        150,
+        280,
+        150
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "p": "M50,150 L46,146 L46,128 C46,40 274,40 274,128 L274,146 L270,150 Z",
+       "f": "blue",
+       "o": 0.55,
+       "s": "ink",
+       "w": 1.5
+      },
+      {
+       "l": [
+        30,
+        128,
+        46,
+        128
        ],
        "s": "ember",
        "w": 1
       },
       {
-       "r": [
-        150,
-        138,
-        20,
-        36
+       "l": [
+        30,
+        146,
+        46,
+        146
        ],
-       "f": "wood"
+       "s": "ember",
+       "w": 1
       },
       {
-       "t": "dop",
-       "x": 186,
-       "y": 166,
-       "c": "wood",
+       "t": "wall 1–1.5 mm",
+       "x": 22,
+       "y": 140,
+       "c": "ember",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "l": [
+        160,
+        58,
+        160,
+        150
+       ],
+       "s": "mith",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "dome ≈ ⅓ width",
+       "x": 168,
+       "y": 100,
+       "c": "mith",
        "a": "s",
-       "z": 10
+       "z": 9
+      },
+      {
+       "t": "bevel",
+       "x": 285,
+       "y": 160,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "p": "M150,62 L160,58 L170,62",
+       "s": "gold",
+       "w": 1.5
       }
      ]
     }
    ],
-   "vq": "Cutting a cabochon jewelry tutorial"
+   "vq": "how to cut a cabochon step by step"
   },
   {
    "id": "wire-wrapping",

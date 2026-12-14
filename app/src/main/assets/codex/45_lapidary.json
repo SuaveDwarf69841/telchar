@@ -1,0 +1,2890 @@
+{
+ "techniques": [
+  {
+   "id": "lapidary-workshop",
+   "discipline": "lapidary",
+   "title": "Setting up a safe lapidary bench",
+   "level": 1,
+   "time": "An afternoon to set up",
+   "summary": "Lapidary work is cutting and polishing stone, and almost all of it is done wet. This guide covers where the machines go, how water, power and dust are managed, and the protective gear that keeps silica out of your lungs and stone chips out of your eyes. Get this right once and every later guide is safer.",
+   "tools": [
+    "Cabbing machine or flat lap",
+    "Trim saw",
+    "RCD (GFCI) protected sockets",
+    "Safety glasses or face shield",
+    "P100 / FFP3 half-mask respirator for dry jobs",
+    "Apron and splash guard",
+    "Buckets for settling swarf",
+    "Good task light"
+   ],
+   "materials": [
+    "Water with rust inhibitor",
+    "Plastic sheeting or a tray",
+    "Paper towels",
+    "Hand soap and nail brush"
+   ],
+   "steps": [
+    {
+     "t": "Pick a space that can get wet",
+     "d": "Cabbing and sawing throw a fine grey spray of water and stone mud (swarf). A garage, shed or utility room with a washable floor is ideal; a carpeted room is not. Keep lapidary machines away from your metal bench so grit never reaches your polishing mops.",
+     "f": 0
+    },
+    {
+     "t": "Protect every socket",
+     "d": "Water and mains power meet on a lapidary bench, so every machine must run from an RCD (GFCI) protected socket. Keep cords off the floor and route them above the splash zone. Test the RCD's button monthly."
+    },
+    {
+     "t": "Plan the water",
+     "d": "Most cabbing machines drip water from a reservoir onto each wheel. Add the maker's rust inhibitor unless the machine is stainless. Water should keep the wheel surface wet at all times: a dry wheel heats the stone and turns swarf into breathable dust."
+    },
+    {
+     "t": "Understand the dust hazard",
+     "d": "Quartz, agate, jasper, chalcedony, tiger's eye and opal are mostly silica. Breathing fine crystalline silica dust causes silicosis, an incurable scarring of the lungs. Wet work is the main control. A paper dust mask is not a respirator: for any dry grinding, carving or cleaning up dried swarf, wear a fitted P100 (FFP3) respirator."
+    },
+    {
+     "t": "Know the toxic stones",
+     "d": "Some minerals are poisonous as dust or slurry: malachite, azurite and chrysocolla (copper), cinnabar (mercury), realgar and orpiment (arsenic), vanadinite, galena and crocoite (lead), and serpentine or tremolite that may contain asbestos fibres. Cut them only wet, wear gloves, never sand them dry, and wash hands before eating."
+    },
+    {
+     "t": "Guard eyes and ears",
+     "d": "Wear safety glasses with side shields for every job, and a full face shield at the saw. Large saws and some grinders are loud enough to need ear defenders over long sessions."
+    },
+    {
+     "t": "Deal with swarf properly",
+     "d": "Let dirty water settle in a bucket, pour off the clear water and bag the sludge for the bin. Never pour grit or swarf down a sink: it sets like concrete in the trap. Wipe surfaces wet; never sweep dried mud, which puts silica back in the air."
+    },
+    {
+     "t": "Set the working height",
+     "d": "Sit so your forearms rest on the splash pan edge and the stone meets the wheel below its centre line. Good light from the front and side lets you read the stone's surface as it changes."
+    }
+   ],
+   "specs": [
+    [
+     "Power",
+     "RCD (GFCI) on every wet machine"
+    ],
+    [
+     "Respirator for dry work",
+     "P100 / FFP3, fitted, not a paper mask"
+    ],
+    [
+     "Coolant",
+     "Water plus rust inhibitor, always flowing"
+    ],
+    [
+     "Swarf",
+     "Settle and bin, never down the drain"
+    ]
+   ],
+   "pitfalls": [
+    "Letting a wheel run dry while you look at the stone.",
+    "Sweeping dried swarf off the floor.",
+    "Using the same mops and compounds for stone and metal, so grit scratches your silver.",
+    "Plugging a wet machine into an unprotected extension lead."
+   ],
+   "tips": [
+    "Keep a spray bottle on the bench to wet the stone and see the true colour and any cracks.",
+    "Hang a towel on the splash guard for drying hands and stone between grits.",
+    "Label each bucket and pad by grit so nothing crosses over."
+   ],
+   "safety": [
+    "Crystalline silica dust causes silicosis: grind wet, clean wet, and wear a P100 respirator for any dry job.",
+    "RCD (GFCI) protection on every wet machine.",
+    "Malachite, cinnabar, realgar, galena and asbestos-bearing stones are toxic: wet only, gloves, wash hands."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "lapidary-rough",
+    "slabbing",
+    "cabochon-cutting",
+    "rock-tumbling"
+   ],
+   "prereqs": [
+    "workshop-safety"
+   ],
+   "practice": [
+    "Draw a plan of your lapidary corner showing water, power, light and where swarf goes.",
+    "Make a list of the stones you own and mark any that are toxic or heat-sensitive."
+   ],
+   "checks": [
+    "Every wet machine runs through an RCD and you have tested it.",
+    "You can explain why a paper mask is not enough for dry stone dust.",
+    "Your swarf goes into a settling bucket, not a drain."
+   ],
+   "figs": [
+    {
+     "cap": "A wet bench: water drips onto the wheel, swarf settles in a bucket, and the machine runs through an RCD.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        110,
+        200,
+        40
+       ],
+       "f": "panel"
+      },
+      {
+       "c": [
+        130,
+        80,
+        40
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "c": [
+        130,
+        80,
+        6
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        130,
+        20,
+        130,
+        40
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "p": "M126,20 L134,20 L134,10 L126,10 Z",
+       "f": "blue"
+      },
+      {
+       "t": "water drip",
+       "x": 150,
+       "y": 22,
+       "c": "blue",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M250,120 L290,120 L286,165 L254,165 Z",
+       "s": "muted",
+       "w": 2
+      },
+      {
+       "p": "M256,150 L284,150 L284,163 L256,163 Z",
+       "f": "muted",
+       "o": 0.6
+      },
+      {
+       "t": "swarf bucket",
+       "x": 270,
+       "y": 112,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        40,
+        155,
+        30,
+        16
+       ],
+       "f": "green"
+      },
+      {
+       "t": "RCD",
+       "x": 55,
+       "y": 178,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M70,163 C100,170 120,160 130,150",
+       "s": "line",
+       "w": 2
+      },
+      {
+       "t": "wheel",
+       "x": 130,
+       "y": 140,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "lapidary workshop setup safety silica"
+  },
+  {
+   "id": "lapidary-rough",
+   "discipline": "lapidary",
+   "title": "Choosing rough: hardness, toughness and cleavage",
+   "level": 1,
+   "time": "Reference",
+   "summary": "Rough is uncut stone. Before you saw or grind anything, you need to know three things about it: how hard it is, how tough it is, and whether it splits along flat planes. This guide teaches you to read rough the way a cutter does, so you choose material that will finish well and avoid stones that will crack, undercut or fight you.",
+   "tools": [
+    "Spray bottle of water",
+    "Strong torch",
+    "10× loupe",
+    "Mohs hardness points or reference stones",
+    "Notebook"
+   ],
+   "materials": [
+    "Mixed rough: agate, jasper, chalcedony, quartz, obsidian"
+   ],
+   "steps": [
+    {
+     "t": "Hardness: resisting scratches",
+     "d": "Mohs hardness ranks scratch resistance from 1 (talc) to 10 (diamond). For cabbing, 6 to 7 is the sweet spot: agate, jasper, chalcedony, quartz and jade all sit here and take a lasting polish. Below 5, such as turquoise, malachite and rhodochrosite, stones scratch in wear and need gentle grits. Corundum at 9 needs diamond at every step.",
+     "f": 0
+    },
+    {
+     "t": "Toughness: resisting breaking",
+     "d": "Toughness is a different property. Nephrite jade is only 6 to 6.5 hard but is the toughest common gem because its fibres interlock; diamond is the hardest but can shatter with a knock. Tough stones forgive heavy grinding and thin edges; brittle ones like opal, fluorite and some garnets chip at the girdle."
+    },
+    {
+     "t": "Cleavage: flat planes of weakness",
+     "d": "Some minerals split cleanly along planes in the crystal. Topaz has one perfect cleavage, feldspars such as moonstone and labradorite have two, fluorite has four and kyanite splits easily one way. Find the cleavage (look for flat, mirror-like breaks or rainbow flashes inside) and never put a girdle or a thin edge parallel to it."
+    },
+    {
+     "t": "Read the rough wet",
+     "d": "Spray the rough with water. Wetting shows the colour and pattern you'll get after polishing and makes cracks stand out as dark lines. Shine a torch through translucent material: fractures light up as bright planes."
+    },
+    {
+     "t": "Look for problems",
+     "d": "Reject or plan around: cracks that run through the piece, vugs (hollow pockets), soft inclusions of other minerals, and rinds of weathered material. A crack that is hidden in the rough is the commonest reason a finished cab breaks."
+    },
+    {
+     "t": "Mixed hardness means undercutting",
+     "d": "Rocks made of minerals of different hardness, such as lapis (lazurite with pyrite and calcite), rhodonite, unakite and some jaspers, wear unevenly. The soft parts dish out and leave an orange-peel surface. Use hard backed laps and diamond, and move through the grits quickly."
+    },
+    {
+     "t": "Heat sensitivity",
+     "d": "Opal, fluorite, topaz, peridot, amethyst (its colour fades), and anything with liquid inclusions can crack or change with heat. Know these before you reach for hot dop wax."
+    },
+    {
+     "t": "Start with forgiving stones",
+     "d": "Learn on agate, jasper, chalcedony, aventurine and obsidian. They are cheap, hard enough to polish well, have no cleavage and are tolerant of mistakes. Save opal, turquoise and cleavable stones until you can cut a clean cab."
+    }
+   ],
+   "specs": [
+    [
+     "Best learner hardness",
+     "Mohs 6–7"
+    ],
+    [
+     "Quartz family",
+     "Mohs 7, no cleavage"
+    ],
+    [
+     "Nephrite jade",
+     "Mohs 6–6.5, toughest common gem"
+    ],
+    [
+     "Topaz",
+     "Mohs 8, one perfect cleavage"
+    ],
+    [
+     "Opal",
+     "Mohs 5.5–6.5, brittle, heat-sensitive"
+    ],
+    [
+     "Lapis lazuli",
+     "Mohs 5–5.5, undercuts"
+    ]
+   ],
+   "pitfalls": [
+    "Buying rough dry and only seeing the cracks after you've slabbed it.",
+    "Cutting a thin edge along a cleavage plane.",
+    "Treating a soft stone like agate and grinding it away on an 80 grit wheel."
+   ],
+   "tips": [
+    "Ask dealers to wet a piece before you buy it.",
+    "Keep a hardness card by the machine listing the stones you cut most often.",
+    "Buy one slab first before investing in a whole pound of new material."
+   ],
+   "safety": [
+    "Check every new material against the toxic list before cutting it."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "gem-durability",
+    "gem-identification",
+    "stone-orientation",
+    "slabbing"
+   ],
+   "prereqs": [
+    "lapidary-workshop"
+   ],
+   "practice": [
+    "Sort ten pieces of rough into learner, careful and avoid piles, noting hardness, toughness and cleavage for each.",
+    "Wet five pieces and map their cracks with a marker before slabbing."
+   ],
+   "checks": [
+    "You can say why nephrite is tougher than diamond is.",
+    "You can name three stones with cleavage and say how it changes the cut.",
+    "Your crack maps matched what the saw revealed."
+   ],
+   "figs": [
+    {
+     "cap": "Hardness, toughness and cleavage are three different things: a stone can be hard but brittle, or soft but tough.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        20,
+        60,
+        300,
+        60
+       ],
+       "s": "line",
+       "w": 2
+      },
+      {
+       "c": [
+        52,
+        60,
+        5
+       ],
+       "f": "muted"
+      },
+      {
+       "t": "talc 1",
+       "x": 52,
+       "y": 45,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        112,
+        60,
+        5
+       ],
+       "f": "green"
+      },
+      {
+       "t": "turquoise 5",
+       "x": 112,
+       "y": 45,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        172,
+        60,
+        5
+       ],
+       "f": "mith"
+      },
+      {
+       "t": "quartz 7",
+       "x": 172,
+       "y": 45,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        232,
+        60,
+        5
+       ],
+       "f": "red"
+      },
+      {
+       "t": "corundum 9",
+       "x": 232,
+       "y": 45,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        288,
+        60,
+        5
+       ],
+       "f": "ink"
+      },
+      {
+       "t": "diamond 10",
+       "x": 288,
+       "y": 45,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "Mohs hardness",
+       "x": 160,
+       "y": 20,
+       "c": "ink",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,100 L100,100 L110,150 L30,150 Z",
+       "f": "green",
+       "o": 0.5
+      },
+      {
+       "t": "tough: jade",
+       "x": 70,
+       "y": 168,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M140,100 L200,100 L210,150 L130,150 Z",
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "l": [
+        136,
+        140,
+        206,
+        108
+       ],
+       "s": "ember",
+       "w": 2,
+       "d": true
+      },
+      {
+       "t": "cleavage: topaz",
+       "x": 170,
+       "y": 168,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M240,100 L300,100 L310,150 L230,150 Z",
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "p": "M250,110 L262,128 L256,140",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "crack: reject",
+       "x": 270,
+       "y": 168,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "choosing lapidary rough hardness cleavage"
+  },
+  {
+   "id": "slabbing",
+   "discipline": "lapidary",
+   "title": "Slabbing and trim sawing",
+   "level": 2,
+   "time": "30 min to several hours per cut",
+   "summary": "Most cabochons start as a slab: a flat slice of stone sawn from a larger rock. A slab saw with a diamond blade running in oil cuts big rough into slices; a smaller trim saw running in water cuts slabs into blanks close to the outline. Good sawing saves material, time on the grinder and blades.",
+   "tools": [
+    "Slab saw with vice and gravity or power feed",
+    "Trim saw (6–10 in blade)",
+    "Notched rim (sintered) blade for slabbing",
+    "Thin continuous rim blade for trimming",
+    "Blade dressing stick",
+    "Face shield"
+   ],
+   "materials": [
+    "Lapidary saw oil (for the slab saw)",
+    "Water with rust inhibitor (for the trim saw)",
+    "Rough stone",
+    "Wooden wedges or shims"
+   ],
+   "steps": [
+    {
+     "t": "Plan the cut",
+     "d": "Wet the rough and decide where the best pattern lies. Cut perpendicular to banding in agate to get eyes and rings, parallel to it for stripes. Plan the first cut to give a flat face to clamp on, and aim slabs at 5 to 8 mm (about 1/4 to 3/8 in) for cabochons.",
+     "f": 0
+    },
+    {
+     "t": "Clamp it solid",
+     "d": "Lock the rock in the slab saw vice so it can't shift even slightly. Pack gaps with wooden wedges. A rock that moves will pinch, bend or dish the blade."
+    },
+    {
+     "t": "Check the coolant",
+     "d": "Slab saws run with the lower blade edge in lapidary saw oil: it cools, lubricates and stops rust. Never use water, petrol or diesel in a slab saw. Trim saws normally run in water with rust inhibitor. The blade must carry coolant into the cut all the time."
+    },
+    {
+     "t": "Feed slowly",
+     "d": "Let the blade cut at its own pace with a light feed. Forcing it heats the blade, glazes the diamonds and bends the rim, which gives curved or wedge-shaped slabs. A hard agate the size of a fist can take half an hour; that is normal."
+    },
+    {
+     "t": "Finish the cut cleanly",
+     "d": "As the cut nears the end, ease off so the last few millimetres don't snap and leave a ragged lip. Some cutters stop a few millimetres short and tap the slab free with a wedge, then grind the lip flat."
+    },
+    {
+     "t": "Trim to a blank",
+     "d": "On the trim saw, mark the outline on the slab with an aluminium or brass pencil and a template. Make straight cuts that come close to the line from several angles, so the grinder only has a little to remove. Keep fingers well back and feed with steady, light pressure."
+    },
+    {
+     "t": "Dress the blade",
+     "d": "If cutting slows or the blade squeals, the diamonds have glazed over with metal. Make a few cuts into a dressing stick (aluminium oxide or silicon carbide) to expose fresh diamond."
+    },
+    {
+     "t": "Clean up",
+     "d": "Wipe slabs to remove oil, then wash them in warm water with washing-up liquid. Porous stones can soak up oil; degrease them in whiting or detergent before you polish. Let the saw oil settle and skim the sludge."
+    }
+   ],
+   "specs": [
+    [
+     "Cabochon slab",
+     "5–8 mm (1/4–3/8 in)"
+    ],
+    [
+     "Slab saw coolant",
+     "Lapidary saw oil, never water or fuel"
+    ],
+    [
+     "Trim saw coolant",
+     "Water plus rust inhibitor"
+    ],
+    [
+     "Slabbing blade",
+     "Notched or segmented rim"
+    ],
+    [
+     "Trim blade",
+     "Thin continuous rim"
+    ],
+    [
+     "Blade speed",
+     "As marked on the blade"
+    ]
+   ],
+   "pitfalls": [
+    "Clamping a rock loosely so it shifts mid-cut.",
+    "Pushing the feed so the blade dishes and the slab comes out wedge-shaped.",
+    "Running a slab saw in water, which rusts the machine and cools poorly.",
+    "Freehand trimming of tiny pieces with fingers near the blade."
+   ],
+   "tips": [
+    "Mark each slab with the rough's name and source before cleaning, because many agates look alike once cut.",
+    "A slow, sharp blade is faster overall than a forced one.",
+    "Save the end pieces: heels make good tumbling or carving stock."
+   ],
+   "safety": [
+    "Keep the lid closed while a slab saw runs; oil mist is flammable and an open saw throws spray.",
+    "Face shield at the trim saw; never reach over a turning blade.",
+    "Most saws need an auto shut-off; check it works before an unattended cut."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "cabochon-cutting",
+    "lapidary-rough",
+    "stone-orientation"
+   ],
+   "prereqs": [
+    "lapidary-workshop",
+    "lapidary-rough"
+   ],
+   "practice": [
+    "Slab a fist-sized agate into four parallel 6 mm slabs and measure each at four corners.",
+    "Trim three blanks to within 1 mm of an oval template line."
+   ],
+   "checks": [
+    "Slabs are flat and within 0.5 mm thickness across their face.",
+    "Trim cuts finish within 1 mm of the line without chips at the edge.",
+    "The blade still cuts at its normal speed afterwards."
+   ],
+   "figs": [
+    {
+     "cap": "Slabbing: the rock is clamped in a vice and fed slowly into a diamond blade running in oil.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        120,
+        100,
+        60
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "c": [
+        120,
+        100,
+        8
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M60,140 L180,140 L180,168 L60,168 Z",
+       "f": "gold",
+       "o": 0.3
+      },
+      {
+       "t": "saw oil",
+       "x": 120,
+       "y": 178,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M190,70 L250,62 L270,96 L240,128 L195,122 Z",
+       "f": "rose",
+       "o": 0.7
+      },
+      {
+       "l": [
+        182,
+        60,
+        182,
+        130
+       ],
+       "s": "ember",
+       "w": 2,
+       "d": true
+      },
+      {
+       "r": [
+        262,
+        60,
+        34,
+        70
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "vice",
+       "x": 279,
+       "y": 145,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M300,95 L316,95 M308,89 L316,95 L308,101",
+       "s": "ink",
+       "w": 2
+      },
+      {
+       "t": "slow feed",
+       "x": 300,
+       "y": 50,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "notched rim blade",
+       "x": 120,
+       "y": 25,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "lapidary slab saw trim saw how to"
+  },
+  {
+   "id": "dopping",
+   "discipline": "lapidary",
+   "title": "Dopping stones",
+   "level": 1,
+   "time": "5–20 min",
+   "summary": "A dop is a stick or metal pin glued to the back of a stone so you can hold it against a wheel or lap safely and accurately. Cabochons are usually dopped with wax; faceted stones with wax, cyanoacrylate glue or epoxy, then moved from one dop to another with a transfer jig. A good dop is centred, straight and strong enough not to let go mid-polish.",
+   "tools": [
+    "Wooden dowels or aluminium dop sticks",
+    "Faceting dops (cone, flat and V)",
+    "Dop pot or alcohol lamp",
+    "Transfer jig (faceting)",
+    "Tweezers"
+   ],
+   "materials": [
+    "Dop wax (green or brown lapidary wax)",
+    "Cyanoacrylate glue (thin and gel)",
+    "5-minute and slow-set epoxy",
+    "Acetone or denatured alcohol",
+    "Ice or freezer"
+   ],
+   "steps": [
+    {
+     "t": "Choose the dop",
+     "d": "For cabs, use a dowel or dop stick a little smaller than the stone's width so it doesn't hit the wheel at the girdle. For faceting, use a flat dop for the table side, a cone dop for the pavilion point, and a V dop for long stones.",
+     "f": 0
+    },
+    {
+     "t": "Clean the stone",
+     "d": "Wipe the back of the stone and the dop end with alcohol. Oil from the saw or your fingers is the main reason dops let go."
+    },
+    {
+     "t": "Warm, don't cook (wax)",
+     "d": "Warm the stone gently, on the dop pot lid or a warming plate, until it is too hot to hold comfortably. Melt the wax until it's soft and tacky; if it smokes it's too hot. A cold stone in hot wax makes a weak joint; a stone heated too fast can crack."
+    },
+    {
+     "t": "Build a collar",
+     "d": "Press a blob of wax onto the warm dop, shape it into a cone, then press the stone onto it. Push wax up around the back of the stone to make a collar, but keep it well below the girdle line so you can grind the edge."
+    },
+    {
+     "t": "Centre and straighten",
+     "d": "While the wax is soft, look down the stick from the end and from the side and nudge the stone until it is centred and square. Let it cool slowly in air; don't quench it."
+    },
+    {
+     "t": "Cold dopping (glue)",
+     "d": "For heat-sensitive stones (opal, fluorite, topaz, peridot) and for faceting, glue instead. Cyanoacrylate is quick and releases with acetone; epoxy is stronger and suits large stones. Let glue cure fully, at least overnight for slow epoxy, before heavy cutting."
+    },
+    {
+     "t": "Transfer (faceting)",
+     "d": "When the pavilion is finished, put its dop in one side of the transfer jig, glue a flat dop to the table side on the other, and let it cure. Then release the first dop. The jig keeps both dops on one axis so the crown lines up with the pavilion."
+    },
+    {
+     "t": "Take it off",
+     "d": "For wax, put the dopped stone in the freezer for 10 to 20 minutes: the wax shrinks more than the stone and pops off. For glue, soak in acetone. Never lever a stone off; you'll chip the girdle."
+    }
+   ],
+   "specs": [
+    [
+     "Dop size",
+     "Slightly smaller than the stone"
+    ],
+    [
+     "Wax",
+     "Soft and tacky, never smoking"
+    ],
+    [
+     "Heat-sensitive stones",
+     "Glue, not hot wax"
+    ],
+    [
+     "Wax release",
+     "Freezer, 10–20 min"
+    ],
+    [
+     "Glue release",
+     "Acetone soak"
+    ]
+   ],
+   "pitfalls": [
+    "Putting a cold stone onto hot wax, so the joint fails.",
+    "Heating opal or topaz on the dop pot and cracking it.",
+    "Wax collar too high, so it gums up the wheel at the girdle.",
+    "Using epoxy before it has fully cured."
+   ],
+   "tips": [
+    "Keep a row of dops of each size so you never have to share one.",
+    "Mark the stone's top or best direction on the dop with a pencil.",
+    "A drop of thin CA wicked into a wax joint strengthens a stubborn dop."
+   ],
+   "safety": [
+    "Hot wax burns stick to skin; keep a bowl of cold water nearby.",
+    "Use acetone and alcohol away from flames, and never on a lit alcohol lamp."
+   ],
+   "eras": [
+    "renaissance",
+    "modern"
+   ],
+   "related": [
+    "cabochon-cutting",
+    "faceting",
+    "opal-cutting"
+   ],
+   "prereqs": [
+    "lapidary-workshop"
+   ],
+   "practice": [
+    "Dop five cab blanks with wax and check each from the end and side for centring.",
+    "Glue-dop and transfer a cheap glass preform with a transfer jig."
+   ],
+   "checks": [
+    "Every stone sits centred within about 0.5 mm and square to the stick.",
+    "No dop came off during grinding.",
+    "Stones released without chips."
+   ],
+   "figs": [
+    {
+     "cap": "A cab on a dop: the stone is centred on the stick with a wax collar that stops below the girdle.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        148,
+        100,
+        24,
+        70
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M140,100 L180,100 L172,84 L148,84 Z",
+       "f": "green",
+       "o": 0.9
+      },
+      {
+       "t": "wax collar",
+       "x": 205,
+       "y": 98,
+       "c": "green",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M110,84 C110,40 210,40 210,84 Z",
+       "f": "blue",
+       "o": 0.6,
+       "s": "ink",
+       "w": 1.5
+      },
+      {
+       "t": "stone",
+       "x": 160,
+       "y": 30,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        100,
+        84,
+        220,
+        84
+       ],
+       "s": "ember",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "girdle",
+       "x": 240,
+       "y": 84,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "dop stick",
+       "x": 160,
+       "y": 178,
+       "c": "wood",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        20,
+        160,
+        175
+       ],
+       "s": "mith",
+       "w": 1,
+       "d": true
+      }
+     ]
+    }
+   ],
+   "vq": "how to dop a cabochon dop wax"
+  },
+  {
+   "id": "stone-polishing",
+   "discipline": "lapidary",
+   "title": "Sanding and polishing stone: grits, laps and compounds",
+   "level": 2,
+   "time": "Reference and practice",
+   "summary": "A polish is not something you add at the end; it is the last step of removing ever-finer scratches until they are smaller than light can see. This guide explains abrasives (diamond, silicon carbide, aluminium oxide, cerium and chromium oxide), how grit numbers work, which backing to use, and how to match compound to stone. It is the knowledge behind every cab, carving and facet.",
+   "tools": [
+    "Diamond wheels, belts or discs (80 to 50,000)",
+    "Silicon carbide belts or loose grit",
+    "Flat lap or cabbing machine",
+    "Leather, felt, canvas and suede pads",
+    "Resin and hard-backed laps",
+    "10× loupe",
+    "Spray bottle"
+   ],
+   "materials": [
+    "Cerium oxide",
+    "Aluminium oxide (fine, e.g. 0.3 micron)",
+    "Chromium oxide",
+    "Tin oxide",
+    "Diamond paste 14,000–100,000",
+    "Distilled water"
+   ],
+   "steps": [
+    {
+     "t": "How grit numbers work",
+     "d": "Grit (mesh) numbers rise as particles get finer. 80 grit particles are about 180 microns; 600 about 25; 1200 about 15; 3000 about 6; 8000 about 3; 14,000 about 1 to 2; 50,000 about 0.5 micron. Each step removes the scratches of the step before.",
+     "f": 0
+    },
+    {
+     "t": "Diamond or silicon carbide",
+     "d": "Diamond (hardness 10) cuts everything, lasts long and runs cool; it is standard for modern cabbing wheels and faceting laps. Silicon carbide (about 9.5) is cheaper and is the grit used in tumblers and on older belt sanders. It is too soft to cut corundum well."
+    },
+    {
+     "t": "Never jump more than double",
+     "d": "As a rule, don't more than double or triple the grit number at each step on the wheel (220 to 600 to 1200 to 3000). Big jumps leave deep scratches the finer grit can't reach, and they show up the moment the stone is polished."
+    },
+    {
+     "t": "Check dry, under a loupe",
+     "d": "A wet stone hides scratches. Dry it on a towel and look at it under a loupe in raking light before every grit change. Work on any patch that still shows the previous grit's scratches."
+    },
+    {
+     "t": "Backing changes everything",
+     "d": "Soft backings (felt, leather, foam-backed wheels) follow a dome and polish curves but can dish soft areas. Hard backings (resin, ceramic, metal laps) keep surfaces flat and edges crisp and stop undercutting. Use hard laps for flat faces and facets, soft pads for domes."
+    },
+    {
+     "t": "Match compound to stone",
+     "d": "Cerium oxide: quartz, agate, chalcedony, glass and opal. Aluminium oxide: a general polish for most cabs, on suede or leather. Chromium oxide on leather: jade and other tough, fibrous stones. Tin oxide: carbonates and softer stones on felt or tin laps. Diamond: corundum, chrysoberyl, spinel and anything hard."
+    },
+    {
+     "t": "Heat and pressure",
+     "d": "Polishing works best with light pressure and just enough water to make a paste. A little warmth helps jade and some quartz polish, but too much cracks opal and heat-sensitive stones. If the stone gets uncomfortable to hold, stop and let it cool."
+    },
+    {
+     "t": "Keep compounds apart",
+     "d": "Each compound needs its own pad, labelled and stored covered. One grain of 600 grit on a polishing pad will scratch every stone you polish on it."
+    }
+   ],
+   "specs": [
+    [
+     "80 grit",
+     "≈ 180 µm"
+    ],
+    [
+     "600 grit",
+     "≈ 25 µm"
+    ],
+    [
+     "1200 grit",
+     "≈ 15 µm"
+    ],
+    [
+     "3000 grit",
+     "≈ 6 µm"
+    ],
+    [
+     "14,000 grit",
+     "≈ 1–2 µm"
+    ],
+    [
+     "50,000 grit",
+     "≈ 0.5 µm"
+    ],
+    [
+     "Quartz polish",
+     "Cerium oxide"
+    ],
+    [
+     "Jade polish",
+     "Chromium oxide on leather"
+    ],
+    [
+     "Corundum polish",
+     "Diamond"
+    ]
+   ],
+   "pitfalls": [
+    "Big jumps between grits.",
+    "Judging the surface while it's wet.",
+    "Sharing pads between compounds.",
+    "Polishing soft, mixed stones on soft pads, which dishes the soft parts."
+   ],
+   "tips": [
+    "Make a grit ladder: a strip of agate sanded in bands from 80 to polish, to compare against.",
+    "Store pads in labelled zip bags.",
+    "If a polish won't come, go back one or two grits, not on to the polish for longer."
+   ],
+   "safety": [
+    "Chromium oxide and fine polishing powders are irritants as dust: mix them wet and don't blow them off pads.",
+    "Wear a respirator if you sand or clean pads dry."
+   ],
+   "eras": [
+    "roman",
+    "modern"
+   ],
+   "related": [
+    "cabochon-cutting",
+    "faceting",
+    "polishing-motor",
+    "stone-carving"
+   ],
+   "prereqs": [
+    "cabochon-cutting"
+   ],
+   "practice": [
+    "Make a grit ladder on an agate slab, one band per grit, and polish the last band.",
+    "Polish the same jasper cab on a soft and a hard backing and compare the surface for orange peel."
+   ],
+   "checks": [
+    "Under a loupe in raking light, each band of your ladder shows only its own scratches.",
+    "Your finished polish reflects a straight window frame line without waves.",
+    "You can name the right compound for quartz, jade and sapphire."
+   ],
+   "figs": [
+    {
+     "cap": "Grit ladder: each step removes the scratches of the step before until they are too small to see.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        60,
+        46,
+        70
+       ],
+       "f": "muted"
+      },
+      {
+       "p": "M24,70 L60,120 M34,66 L62,104 M22,90 L50,126",
+       "s": "void",
+       "w": 3
+      },
+      {
+       "r": [
+        70,
+        60,
+        46,
+        70
+       ],
+       "f": "muted",
+       "o": 0.8
+      },
+      {
+       "p": "M74,80 L110,116 M80,66 L112,96",
+       "s": "void",
+       "w": 1.8
+      },
+      {
+       "r": [
+        120,
+        60,
+        46,
+        70
+       ],
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "p": "M126,82 L160,110",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "r": [
+        170,
+        60,
+        46,
+        70
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M178,90 L204,108",
+       "s": "void",
+       "w": 0.5
+      },
+      {
+       "r": [
+        220,
+        60,
+        46,
+        70
+       ],
+       "f": "mith",
+       "o": 0.9
+      },
+      {
+       "r": [
+        270,
+        60,
+        30,
+        70
+       ],
+       "f": "ink"
+      },
+      {
+       "t": "80",
+       "x": 43,
+       "y": 148,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "600",
+       "x": 93,
+       "y": 148,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "1200",
+       "x": 143,
+       "y": 148,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "3000",
+       "x": 193,
+       "y": 148,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "14k",
+       "x": 243,
+       "y": 148,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "polish",
+       "x": 285,
+       "y": 148,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "scratches get smaller at every step",
+       "x": 160,
+       "y": 30,
+       "c": "ink",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    }
+   ],
+   "vq": "lapidary polishing compounds cerium oxide grit sequence"
+  },
+  {
+   "id": "rock-tumbling",
+   "discipline": "lapidary",
+   "title": "Tumble polishing rough stone",
+   "level": 1,
+   "time": "4–6 weeks of tumbling",
+   "summary": "A rotary tumbler slowly grinds and polishes rough stones in a turning barrel of grit and water, the way a river does over thousands of years. It's the easiest way into lapidary, makes beads and inlay chips, and teaches you how stones respond to each grit. This guide covers the four classic stages, how to load the barrel and how to avoid dull or chipped results.",
+   "tools": [
+    "Rotary tumbler (rubber-lined barrel)",
+    "Colander and plastic bucket",
+    "Old toothbrush",
+    "Kitchen scale",
+    "Measuring tablespoon"
+   ],
+   "materials": [
+    "Rough of similar hardness (agate, jasper, quartz)",
+    "60/90 silicon carbide grit",
+    "120/220 or 150/220 silicon carbide grit",
+    "500 or 600 silicon carbide or aluminium oxide pre-polish",
+    "Aluminium oxide or cerium oxide polish",
+    "Ceramic media or plastic pellets",
+    "Grated soap (for burnishing)"
+   ],
+   "steps": [
+    {
+     "t": "Sort the rough",
+     "d": "Tumble stones of the same hardness together, ideally the same type. Mohs 6 to 7 stones such as agate, jasper and quartz are easiest. Softer stones mixed in will be ground away or bruised. Pick pieces from about 6 mm to 40 mm, and set aside any with deep cracks or soft pockets.",
+     "f": 0
+    },
+    {
+     "t": "Load the barrel",
+     "d": "Fill the barrel between half and two thirds full of rock, with a mix of sizes so small pieces fill the gaps. Top up with ceramic media if you're short of small stones. Add water to just below the top of the rocks."
+    },
+    {
+     "t": "Stage 1: coarse grind",
+     "d": "Add about two level tablespoons of 60/90 silicon carbide per pound (450 g) of rock. Run for about 7 days. Open the barrel every couple of days to let gas out. Repeat this stage until the stones have the shape you want: this is the only stage that changes shape."
+    },
+    {
+     "t": "Wash everything",
+     "d": "Rinse the stones in a colander over a bucket, never the sink. Scrub the barrel, lid and stones with a toothbrush. One grain of coarse grit carried into a later stage will scratch the whole batch."
+    },
+    {
+     "t": "Stage 2: medium grind",
+     "d": "Same load, two level tablespoons per pound of 120/220 or 150/220 silicon carbide, about 7 days. This removes the pits and coarse scratches. Wash everything again."
+    },
+    {
+     "t": "Stage 3: pre-polish",
+     "d": "Two tablespoons per pound of 500 or 600 grit, about 7 days. Stones should come out smooth and satiny with no pits when dry. If you can see pits, go back to stage 2."
+    },
+    {
+     "t": "Stage 4: polish",
+     "d": "Use a separate barrel kept only for polish if you can. Two tablespoons per pound of aluminium oxide (or cerium oxide for quartz) and plastic pellets to cushion, about 7 days."
+    },
+    {
+     "t": "Burnish",
+     "d": "If stones look hazy, run them for an hour or two in warm water with about half a tablespoon of grated plain soap per pound. Then rinse and dry."
+    },
+    {
+     "t": "Get rid of the slurry",
+     "d": "Let the bucket settle, pour off the water and bin the sludge. Grit slurry sets hard in pipes."
+    }
+   ],
+   "specs": [
+    [
+     "Fill",
+     "½–⅔ of the barrel"
+    ],
+    [
+     "Water",
+     "Just below the top of the rocks"
+    ],
+    [
+     "Grit",
+     "2 level tbsp per lb (450 g) per stage"
+    ],
+    [
+     "Stage 1",
+     "60/90 SiC, ~7 days (repeat to shape)"
+    ],
+    [
+     "Stage 2",
+     "120/220 or 150/220 SiC, ~7 days"
+    ],
+    [
+     "Stage 3",
+     "500–600, ~7 days"
+    ],
+    [
+     "Stage 4",
+     "Aluminium or cerium oxide, ~7 days"
+    ]
+   ],
+   "pitfalls": [
+    "Too few rocks in the barrel, so they bang together and bruise.",
+    "Mixing soft and hard stones.",
+    "Carrying grit from one stage to the next.",
+    "Moving on from stage 1 before the stones are shaped."
+   ],
+   "tips": [
+    "Keep a log for each batch: material, weight, dates and grit.",
+    "Vibratory tumblers keep stones' shape and finish faster, in days rather than weeks; they suit pre-shaped cabs and preforms.",
+    "Old toothbrush and a dedicated colander per stage save a lot of grief."
+   ],
+   "safety": [
+    "Never pour grit slurry down a drain.",
+    "Vent the barrel every couple of days: gas can build up, especially with stones containing metal sulphides."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "tumble-finishing",
+    "lapidary-rough",
+    "stone-drilling"
+   ],
+   "prereqs": [
+    "lapidary-rough"
+   ],
+   "practice": [
+    "Tumble a 1 kg batch of mixed agate through all four stages and keep a log.",
+    "Pull three stones after each stage and keep them in a labelled box to compare."
+   ],
+   "checks": [
+    "Finished stones show a glassy polish when dry, not only when wet.",
+    "No pits or frosted patches under a loupe.",
+    "Your batch log notes each stage's dates and grit."
+   ],
+   "figs": [
+    {
+     "cap": "A rotary barrel: rock half to two thirds full, water just below the top, the load tumbling as the barrel turns.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        140,
+        95,
+        70
+       ],
+       "s": "steel",
+       "w": 4
+      },
+      {
+       "p": "M76,120 C100,165 180,165 204,120 C180,108 100,108 76,120 Z",
+       "f": "rose",
+       "o": 0.6
+      },
+      {
+       "c": [
+        100,
+        125,
+        9
+       ],
+       "f": "green"
+      },
+      {
+       "c": [
+        125,
+        138,
+        11
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        155,
+        140,
+        8
+       ],
+       "f": "rose"
+      },
+      {
+       "c": [
+        178,
+        126,
+        10
+       ],
+       "f": "blue"
+      },
+      {
+       "c": [
+        140,
+        120,
+        7
+       ],
+       "f": "green"
+      },
+      {
+       "l": [
+        72,
+        108,
+        208,
+        108
+       ],
+       "s": "blue",
+       "w": 1.5,
+       "d": true
+      },
+      {
+       "t": "water",
+       "x": 222,
+       "y": 110,
+       "c": "blue",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "p": "M140,10 C190,12 218,40 222,70 M214,62 L222,72 L228,60",
+       "s": "ink",
+       "w": 1.5
+      },
+      {
+       "t": "turns slowly",
+       "x": 245,
+       "y": 30,
+       "c": "ink",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "rocks ½–⅔ full",
+       "x": 140,
+       "y": 178,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "rotary rock tumbler four stages instructions"
+  },
+  {
+   "id": "stone-drilling",
+   "discipline": "lapidary",
+   "title": "Drilling stone and making beads",
+   "level": 2,
+   "time": "5–30 min per hole",
+   "summary": "Stone is too hard for steel drills. Holes for beads, pendants and rivets are ground with diamond core drills or diamond-tipped bits, under water, with light pecking pressure. This guide covers choosing the drill, starting the hole without skating, drilling from both sides to avoid blow-out, and shaping simple stone beads.",
+   "tools": [
+    "Drill press or flex shaft in a drill stand",
+    "Diamond core drills (hollow, 1–3 mm)",
+    "Solid diamond-tipped bits",
+    "Shallow tray",
+    "Plasticine or putty dam",
+    "Wooden or glass backing block"
+   ],
+   "materials": [
+    "Water",
+    "Masking tape",
+    "Fine marker",
+    "Stone pieces, cabs or tumbled stones"
+   ],
+   "steps": [
+    {
+     "t": "Choose the drill",
+     "d": "Core drills are hollow tubes coated with diamond; they cut a ring and leave a small core, so they are fast and cool. Solid diamond-tipped or sintered bits are better for very small holes under about 1 mm. Buy a few spares: drills are consumables."
+    },
+    {
+     "t": "Hold it under water",
+     "d": "Set the stone in a shallow tray of water, or build a ring of plasticine round the spot and fill it with water. Water must cover the cutting point the whole time, both for cooling and to carry away the swarf.",
+     "f": 0
+    },
+    {
+     "t": "Mark and start",
+     "d": "Put masking tape on the stone and mark the centre. Start with the drill tilted at about 45 degrees so the edge bites a small notch without skating, then bring it upright slowly as the notch forms."
+    },
+    {
+     "t": "Peck, don't push",
+     "d": "Use moderate speed and very light pressure. Lift the drill out every few seconds to let water flush the hole. Pushing glazes the diamonds, overheats the drill and can crack the stone."
+    },
+    {
+     "t": "Drill from both sides",
+     "d": "When the hole is about halfway, turn the stone over, find the exact opposite point and drill from that side to meet it. If you must go straight through, back the stone with wood or glass and ease right off at the end. Otherwise the exit edge blows out in a chip."
+    },
+    {
+     "t": "Making beads",
+     "d": "Cut cubes or slices on the trim saw, drill the hole first while the piece is easy to hold, then shape it on the cabbing wheel threaded on a wire, or tumble a batch to round the edges and polish. Drill before shaping: a hole in a finished bead is harder to place and more likely to chip it."
+    },
+    {
+     "t": "Clean the hole",
+     "d": "Run a fine diamond bead reamer or a wire with diamond paste through the hole to smooth and widen it, so stringing material isn't cut."
+    }
+   ],
+   "specs": [
+    [
+     "Drill",
+     "Diamond core drill 1–3 mm"
+    ],
+    [
+     "Coolant",
+     "Water over the point at all times"
+    ],
+    [
+     "Start angle",
+     "About 45°, then upright"
+    ],
+    [
+     "Pressure",
+     "Light, pecking"
+    ],
+    [
+     "Through holes",
+     "Halfway from each side"
+    ]
+   ],
+   "pitfalls": [
+    "Drilling dry: the drill burns out in seconds.",
+    "Pressing hard, which glazes the drill and cracks the stone.",
+    "Going straight through without a backing, so the exit chips.",
+    "Shaping the bead before drilling it."
+   ],
+   "tips": [
+    "A drop of water held on the spot with a plasticine dam works for stones too big for a tray.",
+    "Spin the core out of a core drill with a fine wire between holes.",
+    "Drill slightly undersize and ream to fit a rivet or tube."
+   ],
+   "safety": [
+    "Keep the flex shaft motor and electrics well away from the water, and use an RCD.",
+    "Hold small stones in a clamp or jig, never with fingers near the drill."
+   ],
+   "eras": [
+    "mesopotamia",
+    "pre-columbian",
+    "modern"
+   ],
+   "related": [
+    "drilling",
+    "pearl-drilling",
+    "rock-tumbling",
+    "stone-carving"
+   ],
+   "prereqs": [
+    "lapidary-workshop",
+    "drilling"
+   ],
+   "practice": [
+    "Drill five holes through 5 mm agate slices, from both sides, and check that the halves meet.",
+    "Make six matching stone beads from one slab."
+   ],
+   "checks": [
+    "No chips round the hole at either side.",
+    "The two halves meet without a visible step.",
+    "Beads are matched in size within 0.5 mm."
+   ],
+   "figs": [
+    {
+     "cap": "Drilling under water: start at an angle, stand the drill up, then drill halfway from each side.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,150 L290,150 L290,170 L30,170 Z",
+       "f": "wood",
+       "o": 0.6
+      },
+      {
+       "p": "M40,110 L280,110 L280,150 L40,150 Z",
+       "f": "blue",
+       "o": 0.25
+      },
+      {
+       "p": "M90,128 L230,128 L230,150 L90,150 Z",
+       "f": "rose",
+       "o": 0.7
+      },
+      {
+       "r": [
+        154,
+        40,
+        12,
+        88
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        156,
+        126,
+        8,
+        8
+       ],
+       "f": "mith"
+      },
+      {
+       "p": "M60,40 L100,110",
+       "s": "steel",
+       "w": 6,
+       "o": 0.4
+      },
+      {
+       "t": "start at 45°",
+       "x": 70,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        160,
+        140,
+        160,
+        150
+       ],
+       "s": "ember",
+       "w": 2,
+       "d": true
+      },
+      {
+       "t": "water over the point",
+       "x": 250,
+       "y": 100,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "core drill",
+       "x": 160,
+       "y": 25,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "how to drill stone diamond core drill water"
+  },
+  {
+   "id": "stone-orientation",
+   "discipline": "lapidary",
+   "title": "Orienting rough: colour, pleochroism, stars and eyes",
+   "level": 3,
+   "time": "15–60 min of study per stone",
+   "summary": "Where you put the top of a stone decides how it looks. Many gems show different colours along different crystal directions, and stars, cat's eyes and moonstone sheen appear only when the dome sits the right way on the crystal. This guide teaches you to find those directions in rough and plan the cut around them.",
+   "tools": [
+    "Strong single light (pen torch)",
+    "Dichroscope",
+    "Polariscope",
+    "10× loupe",
+    "Marker",
+    "Spray bottle"
+   ],
+   "materials": [
+    "Tourmaline or iolite crystal",
+    "Star rose quartz or star garnet",
+    "Tiger's eye or chrysoberyl",
+    "Moonstone"
+   ],
+   "steps": [
+    {
+     "t": "Find the c-axis",
+     "d": "Many gem crystals have one main optical direction, the c-axis, usually along the length of a prism such as tourmaline or aquamarine. Look for crystal faces and growth striations; in a polariscope, a stone viewed down its optic axis stays dark or shows an interference figure as you turn it."
+    },
+    {
+     "t": "Colour and pleochroism",
+     "d": "Pleochroic stones show two or three colours along different directions. Tourmaline is often much darker looking down the c-axis. With dark tourmaline, put the table or dome parallel to the c-axis (look at the side of the crystal); with pale material, put the table across the c-axis to deepen the colour. Iolite shows violet-blue one way and pale yellowish grey another, so cut it with the blue face-up.",
+     "f": 0
+    },
+    {
+     "t": "Colour zoning",
+     "d": "Sapphire, amethyst and ametrine often grow in colour bands. Place the colour low in the stone, near the culet or the back of the cab, so it spreads through the stone by reflection instead of showing as a stripe."
+    },
+    {
+     "t": "Chatoyancy: cat's eyes",
+     "d": "A cat's eye is light reflected from many parallel fibres or needles. Lay the base of the cab parallel to the fibres, and run the long axis of an oval across them, so the eye is a sharp line along the length. A higher dome gives a sharper eye. Tiger's eye and chrysoberyl are classic."
+    },
+    {
+     "t": "Asterism: stars",
+     "d": "A star forms where two or three sets of needles cross. In star sapphire, star rose quartz and star garnet, the dome's top must sit on the axis the needles are arranged around (the c-axis for corundum and quartz). Shine a single light on the rough: the star's centre shows as a bright point; that point goes at the top of the dome."
+    },
+    {
+     "t": "Sheen and play of colour",
+     "d": "Moonstone's blue sheen (adularescence) and labradorite's flash (labradorescence) appear only at certain angles. Rock the rough under a single light, find where the flash is strongest face-up, and mark that direction. For opal, follow the colour bar and keep the brightest colour face-up."
+    },
+    {
+     "t": "Weigh yield against beauty",
+     "d": "The best orientation sometimes wastes more rough. Decide whether the stone's value comes from size or from colour and phenomenon; for stars, eyes and fine colour, beauty wins."
+    }
+   ],
+   "specs": [
+    [
+     "Dark tourmaline",
+     "Table parallel to the c-axis"
+    ],
+    [
+     "Pale tourmaline",
+     "Table across the c-axis"
+    ],
+    [
+     "Cat's eye",
+     "Base parallel to fibres, long axis across them"
+    ],
+    [
+     "Star",
+     "Dome centred on the needles' axis"
+    ],
+    [
+     "Colour zoning",
+     "Colour low in the stone"
+    ]
+   ],
+   "pitfalls": [
+    "Cutting a star stone off-axis, so the star sits to one side.",
+    "Putting the dark c-axis face-up in already-dark tourmaline, so the stone looks black.",
+    "Showing a colour band as a stripe across the table."
+   ],
+   "tips": [
+    "Mark the chosen direction on the rough with an arrow before sawing.",
+    "A single bright light shows phenomena better than diffuse light.",
+    "Check cut, half-finished stones under the same light to confirm before polishing."
+   ],
+   "safety": [],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "cabochon-cutting",
+    "faceting",
+    "gem-identification",
+    "lapidary-rough"
+   ],
+   "prereqs": [
+    "cabochon-cutting"
+   ],
+   "practice": [
+    "Cut two tiger's eye cabs, one with fibres oriented correctly and one wrongly, and compare the eye.",
+    "Look at a tourmaline crystal along and across its length with a dichroscope and record the colours."
+   ],
+   "checks": [
+    "The eye or star is centred on the dome.",
+    "The face-up colour is the best the rough offers.",
+    "You can explain why you chose the orientation for each stone."
+   ],
+   "figs": [
+    {
+     "cap": "Pleochroism in tourmaline: looking down the c-axis shows a darker colour than looking from the side.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M100,30 L160,20 L180,50 L180,150 L160,170 L100,160 L80,140 L80,40 Z",
+       "f": "green",
+       "o": 0.5,
+       "s": "green",
+       "w": 1.5
+      },
+      {
+       "l": [
+        130,
+        5,
+        130,
+        178
+       ],
+       "s": "ember",
+       "w": 1.5,
+       "d": true
+      },
+      {
+       "t": "c-axis",
+       "x": 138,
+       "y": 12,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "c": [
+        250,
+        60,
+        22
+       ],
+       "f": "green"
+      },
+      {
+       "c": [
+        250,
+        60,
+        22
+       ],
+       "f": "void",
+       "o": 0.55
+      },
+      {
+       "t": "down the axis: dark",
+       "x": 250,
+       "y": 96,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        250,
+        135,
+        22
+       ],
+       "f": "green",
+       "o": 0.8
+      },
+      {
+       "t": "from the side: lighter",
+       "x": 250,
+       "y": 172,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M190,60 L222,60",
+       "s": "ink",
+       "w": 1
+      },
+      {
+       "p": "M190,135 L222,135",
+       "s": "ink",
+       "w": 1
+      }
+     ]
+    }
+   ],
+   "vq": "orienting gem rough pleochroism star cat's eye cabochon"
+  },
+  {
+   "id": "opal-cutting",
+   "discipline": "lapidary",
+   "title": "Cutting opal, doublets and triplets",
+   "level": 3,
+   "time": "1–4 hours",
+   "summary": "Opal is the most rewarding and most nerve-wracking stone to cut. It is soft, brittle, full of water and sensitive to heat, and its value depends on following a thin layer of colour inside common grey or brown opal (potch) or ironstone. This guide covers rubbing opal by hand and on soft wheels, finding the colour bar, and making doublets and triplets from thin colour.",
+   "tools": [
+    "Cabbing machine with soft resin diamond wheels (220 upward)",
+    "Fine trim saw blade",
+    "Dops and cold dopping glue",
+    "Single bright light",
+    "Flat glass plate for lapping backs"
+   ],
+   "materials": [
+    "Opal rough (boulder, seam or Ethiopian)",
+    "Black epoxy or black-pigmented opticon",
+    "Black potch, glass or ironstone backing",
+    "Clear quartz or glass cabochon caps",
+    "Cerium oxide",
+    "Water"
+   ],
+   "steps": [
+    {
+     "t": "Know your opal",
+     "d": "Opal is amorphous silica holding several percent water, hardness 5.5 to 6.5. Australian sedimentary opal is stable. Some Ethiopian (Welo) opal is hydrophane: it soaks up water, can turn clear while wet and may crack as it dries, so keep it out of oil and dyes and dry it slowly."
+    },
+    {
+     "t": "Find the colour bar",
+     "d": "Wet the rough and turn it under a single light. The colour lies in a layer, the bar. Mark the face of the bar and its direction; the finished face should sit parallel to it, with the brightest colour showing face-up.",
+     "f": 0
+    },
+    {
+     "t": "Remove potch carefully",
+     "d": "Grind away overlying potch and sand on soft 220 or 280 grit wheels with lots of water, not 80. Stop often and wet the surface: colour can be just under the surface or a fraction of a millimetre thick, and one pass too many takes it away."
+    },
+    {
+     "t": "Shape gently",
+     "d": "Opal is usually cut as a low dome or freeform following the bar, to keep weight and colour. Keep a small bevel at the back edge; opal's girdle chips more readily than agate's."
+    },
+    {
+     "t": "Cold dop",
+     "d": "Use glue or low-melting wax with the stone barely warm. Heat from a hot dop pot can craze or crack opal, especially hydrophane."
+    },
+    {
+     "t": "Sand and polish cool",
+     "d": "Go 600, 1200, 3000 and on to 8000 or 14,000, then polish with cerium oxide on leather or felt, damp. Opal heats fast: if it feels warm, stop."
+    },
+    {
+     "t": "Doublets",
+     "d": "When colour is too thin to cut solid, lap the back of the colour layer flat on glass, lap a backing (black potch, black glass or ironstone) flat too, and glue them together with black epoxy. Cure fully, then shape and polish as one stone. Doublets must be sold as doublets.",
+     "f": 1
+    },
+    {
+     "t": "Triplets",
+     "d": "For very thin colour, glue it between a black backing and a clear dome of quartz or glass, which protects it and magnifies the colour. Triplets don't like soaking in water, which can get into the glue layers."
+    }
+   ],
+   "specs": [
+    [
+     "Hardness",
+     "Mohs 5.5–6.5"
+    ],
+    [
+     "Starting grit",
+     "220–280, soft wheels"
+    ],
+    [
+     "Polish",
+     "Cerium oxide on leather or felt"
+    ],
+    [
+     "Dopping",
+     "Cold: glue or low-melt wax"
+    ],
+    [
+     "Doublet",
+     "Opal + black backing, black epoxy"
+    ],
+    [
+     "Triplet",
+     "Clear cap + opal + black backing"
+    ]
+   ],
+   "pitfalls": [
+    "Grinding through the colour bar on a coarse wheel.",
+    "Hot dopping or polishing until it's warm, so the stone crazes.",
+    "Selling a doublet or triplet without saying so.",
+    "Soaking hydrophane opal in oil or dye."
+   ],
+   "tips": [
+    "Wet the stone after every few seconds on the wheel; the colour can vanish fast.",
+    "Keep the stone in shade and cool; opal does better with slow changes of temperature.",
+    "Save the colour chips for inlay."
+   ],
+   "safety": [
+    "Grind opal wet; it is silica and its dust is harmful.",
+    "Epoxy and opticon: gloves and ventilation."
+   ],
+   "eras": [
+    "art-nouveau",
+    "modern"
+   ],
+   "related": [
+    "cabochon-cutting",
+    "stone-orientation",
+    "fragile-stones",
+    "inlay"
+   ],
+   "prereqs": [
+    "stone-polishing",
+    "dopping"
+   ],
+   "practice": [
+    "Cut a solid cab from cheap potch with a thin colour line, keeping the line face-up.",
+    "Make a doublet from a thin colour slice and black glass."
+   ],
+   "checks": [
+    "The best colour is face-up across the whole dome.",
+    "No crazing under a loupe after a week.",
+    "The doublet's glue line is thin, black and even."
+   ],
+   "figs": [
+    {
+     "cap": "Opal rough: a thin bar of colour runs through grey potch; cut so the face sits parallel to the bar.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,40 L290,30 L300,150 L20,160 Z",
+       "f": "muted",
+       "o": 0.5
+      },
+      {
+       "p": "M32,92 C100,84 200,96 296,86 L297,98 C200,108 100,96 31,104 Z",
+       "f": "blue"
+      },
+      {
+       "p": "M80,93 L110,92 M150,95 L170,96 M220,94 L250,92",
+       "s": "green",
+       "w": 2
+      },
+      {
+       "p": "M120,94 L140,95 M190,96 L210,95",
+       "s": "rose",
+       "w": 2
+      },
+      {
+       "t": "colour bar",
+       "x": 160,
+       "y": 75,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "potch",
+       "x": 160,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        20,
+        86,
+        300,
+        78
+       ],
+       "s": "ember",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "finished face",
+       "x": 300,
+       "y": 70,
+       "c": "ember",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Doublet and triplet: a thin opal layer glued to a black backing, with a clear cap in a triplet.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,120 L130,120 L130,140 L30,140 Z",
+       "f": "void",
+       "s": "line",
+       "w": 1
+      },
+      {
+       "p": "M30,110 L130,110 L130,120 L30,120 Z",
+       "f": "blue"
+      },
+      {
+       "p": "M30,110 C30,70 130,70 130,110",
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "t": "doublet",
+       "x": 80,
+       "y": 160,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M190,130 L290,130 L290,144 L190,144 Z",
+       "f": "void",
+       "s": "line",
+       "w": 1
+      },
+      {
+       "p": "M190,124 L290,124 L290,130 L190,130 Z",
+       "f": "blue"
+      },
+      {
+       "p": "M190,124 C190,64 290,64 290,124 Z",
+       "f": "panel",
+       "o": 0.5,
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "triplet",
+       "x": 240,
+       "y": 160,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "clear cap",
+       "x": 240,
+       "y": 60,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "how to cut opal colour bar doublet"
+  },
+  {
+   "id": "stone-carving",
+   "discipline": "lapidary",
+   "title": "Carving stone: cameos, intaglios and small sculpture",
+   "level": 4,
+   "time": "Days to weeks per piece",
+   "summary": "Gem carving shapes stone with diamond burrs, points and wheels instead of flat cuts: leaves and flowers, animals, cameos raised in relief and intaglios sunk into the surface as seals. It joins lapidary with drawing. This guide covers materials, setting up wet rotary carving, roughing, detailing, undercuts and polishing a carving.",
+   "tools": [
+    "Flex shaft or micromotor with a water-safe setup",
+    "Sintered and electroplated diamond burrs (balls, cylinders, cones, wheels)",
+    "Squeeze bottle or drip feed",
+    "Wooden and felt polishing points",
+    "Magnification",
+    "Modelling wax or plasticine for impressions",
+    "Dop or carving vice"
+   ],
+   "materials": [
+    "Carving stone: agate, onyx, jade, serpentine, jet, alabaster",
+    "Diamond paste 3000–50,000",
+    "Cerium oxide",
+    "Water"
+   ],
+   "steps": [
+    {
+     "t": "Choose the material",
+     "d": "Learners do well with serpentine or alabaster (soft and fast) and then agate or jade (hard and slow but with a beautiful polish). Banded agate and sardonyx, with a pale layer over a dark one, are the classic cameo stones: the pale layer becomes the figure, the dark one the ground. Beware soapstone: some talc contains asbestos, so buy from known sources and carve it wet."
+    },
+    {
+     "t": "Cameo or intaglio",
+     "d": "A cameo is carved in relief, standing up from its ground. An intaglio is cut into the surface, reversed, so it prints a raised image when pressed into wax: the form of seal stones from Mesopotamia to the Romans and the Renaissance.",
+     "f": 0
+    },
+    {
+     "t": "Draw and plan",
+     "d": "Draw the design on the stone with an aluminium pencil and on paper at full size. For layered stone, grind a test spot at the edge to find how thick the pale layer is: that thickness limits your relief."
+    },
+    {
+     "t": "Set up wet",
+     "d": "Carving makes very fine silica dust, so work wet: a slow drip on the burr from a squeeze bottle, or carve with the stone just under a film of water. Keep the motor high and dry, the handpiece cord out of the water, and the power on an RCD."
+    },
+    {
+     "t": "Rough out",
+     "d": "Remove the waste with coarse sintered burrs and small saw wheels, working all over the piece rather than finishing one area. Keep checking the profile from the side."
+    },
+    {
+     "t": "Model the forms",
+     "d": "Switch to finer burrs to model curves, then small points for detail. Keep the burr moving and let it cut; pressing overheats the stone and polishes the diamonds smooth."
+    },
+    {
+     "t": "Undercuts and depth",
+     "d": "Small undercuts make leaves and petals stand free and throw shadows, but they also trap swarf and weaken edges. Keep thin edges thicker than you think until the end."
+    },
+    {
+     "t": "Check an intaglio",
+     "d": "Press the intaglio into warm wax or plasticine every so often. The impression shows the design the right way round and reveals depth and detail much better than looking at the stone."
+    },
+    {
+     "t": "Smooth and polish",
+     "d": "Smooth with fine diamond burrs and rubber points, then polish with diamond paste on wooden or felt points: 3000, 14,000 then 50,000, cleaning the stone between each. Hard-to-reach hollows can stay softly satin for contrast."
+    }
+   ],
+   "specs": [
+    [
+     "Learner stones",
+     "Serpentine, alabaster, then agate or jade"
+    ],
+    [
+     "Cameo stone",
+     "Layered agate, sardonyx, onyx"
+    ],
+    [
+     "Coolant",
+     "Constant water drip"
+    ],
+    [
+     "Polish",
+     "Diamond paste on wood or felt points, 3000 → 50,000"
+    ]
+   ],
+   "pitfalls": [
+    "Carving dry, even 'just for a moment'.",
+    "Finishing one area before roughing the whole.",
+    "Thin petals or tails that snap during polishing.",
+    "Running through the pale layer of a cameo into the ground."
+   ],
+   "tips": [
+    "Keep a sketchbook of the burr shapes and what marks they make.",
+    "Use a bright raking light to read shallow relief.",
+    "Make a plasticine model first for anything three-dimensional."
+   ],
+   "safety": [
+    "Wet carving only: rotary carving makes the finest and most harmful dust.",
+    "RCD on the flex shaft, motor above the water, cord kept dry.",
+    "Eye protection: burrs can shatter and fling stone."
+   ],
+   "eras": [
+    "mesopotamia",
+    "roman",
+    "renaissance",
+    "pre-columbian"
+   ],
+   "related": [
+    "stone-polishing",
+    "flex-shaft",
+    "wax-carving",
+    "stone-drilling",
+    "inlay"
+   ],
+   "prereqs": [
+    "stone-polishing",
+    "flex-shaft"
+   ],
+   "practice": [
+    "Carve a simple leaf in serpentine, then the same leaf in agate.",
+    "Cut a small intaglio initial and take wax impressions as you go."
+   ],
+   "checks": [
+    "Forms read clearly from arm's length.",
+    "Edges are crisp but not fragile.",
+    "Polished areas show no burr marks under a loupe.",
+    "The intaglio prints a clean, readable image."
+   ],
+   "figs": [
+    {
+     "cap": "Cameo and intaglio: a cameo stands up from its ground; an intaglio is cut into the stone and prints a raised image.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,120 L140,120 L140,150 L20,150 Z",
+       "f": "wood",
+       "o": 0.8
+      },
+      {
+       "p": "M40,120 C50,80 70,70 80,70 C100,72 115,90 120,120 Z",
+       "f": "silver"
+      },
+      {
+       "t": "cameo (relief)",
+       "x": 80,
+       "y": 168,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M180,100 L300,100 L300,150 L180,150 Z",
+       "f": "red",
+       "o": 0.6
+      },
+      {
+       "p": "M200,100 C210,128 230,134 240,134 C260,132 276,122 280,100 Z",
+       "f": "void"
+      },
+      {
+       "t": "intaglio (sunk)",
+       "x": 240,
+       "y": 168,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M240,30 L240,85 M232,77 L240,87 L248,77",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "prints a raised image",
+       "x": 240,
+       "y": 22,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "gem carving cameo intaglio diamond burrs"
+  },
+  {
+   "id": "faceting",
+   "discipline": "lapidary",
+   "title": "Faceting a round brilliant",
+   "level": 4,
+   "time": "4–10 hours for a first stone",
+   "summary": "Faceting cuts a transparent gem into flat, polished faces at precise angles so light that enters the top reflects off the back facets and returns to the eye. A faceting machine holds the stone on a dop at an exact angle and rotation over a spinning lap. This guide walks through a standard round brilliant in quartz, 57 facets, from preform to transfer to crown, and explains why the angles matter.",
+   "tools": [
+    "Faceting machine with angle readout and 96-tooth index gear",
+    "Cutting laps: 260 or 325, 600, 1200 diamond",
+    "Pre-polish lap: 3000 diamond",
+    "Polishing lap: ceramic or polyester with cerium oxide, or 60,000 diamond",
+    "Dops (cone and flat) and transfer jig",
+    "10× loupe and good light",
+    "Caliper"
+   ],
+   "materials": [
+    "Clean quartz rough (citrine, amethyst, smoky quartz) about 10–12 mm",
+    "Cyanoacrylate or epoxy",
+    "Cerium oxide",
+    "Water",
+    "Acetone"
+   ],
+   "steps": [
+    {
+     "t": "Why angles matter",
+     "d": "Light inside a gem reflects back off a facet only if it meets it more steeply than the critical angle, which depends on the refractive index (RI). For quartz (RI 1.54) the critical angle is about 40.4 degrees. Pavilion mains cut at 43 degrees keep light reflecting back to the eye; cut shallower and light leaks out the back, leaving a see-through 'window'.",
+     "f": 0
+    },
+    {
+     "t": "Read the design",
+     "d": "Faceting designs give each facet group an angle and a set of index positions. On a 96-tooth gear, an 8-fold round brilliant uses mains at 96-12-24-36-48-60-72-84, breaks and girdle at 03-09-15-...-93 (16 positions), and stars at 06-18-30-...-90. Learn to read these before you touch the machine."
+    },
+    {
+     "t": "Preform and dop",
+     "d": "Grind the rough to a rough cone on the coarse lap or a cabbing wheel, removing cracks and inclusions. Glue it on a cone dop with the table direction toward the dop, so the pavilion is cut first."
+    },
+    {
+     "t": "Cut the pavilion",
+     "d": "On the 260 or 325 lap, cut the pavilion breaks at 45 degrees at the 16 break indexes to a temporary centre point, then the girdle at 90 degrees at the same indexes, then the 8 pavilion mains at 43 degrees until they meet the breaks and girdle. Re-cut on the 600 lap, then 1200, bringing every facet to its meetpoint.",
+     "f": 1
+    },
+    {
+     "t": "Polish the pavilion",
+     "d": "Polish each facet in the same order on the polishing lap. Quartz polishes well with cerium oxide on a polyester or ceramic lap, or with 60,000 diamond. Use light pressure and check each facet under the loupe for scratches before moving on."
+    },
+    {
+     "t": "Transfer",
+     "d": "Clamp the pavilion dop in the transfer jig, glue a flat dop to the girdle side where the table will be, and let it cure fully. Release the first dop with acetone. The jig keeps the stone on the same axis so crown facets line up with pavilion facets."
+    },
+    {
+     "t": "Cut the crown",
+     "d": "Cut the crown breaks at 47 degrees at the 16 break indexes to set an even girdle thickness, then the crown mains at 42 degrees at the 8 main indexes, then the 8 stars at 27 degrees at 06-18-30 and so on, then the table at 0 degrees using a 45 degree adapter or table lap. Work through 600, 1200, then polish."
+    },
+    {
+     "t": "Hit the meetpoints",
+     "d": "Every facet corner should meet its neighbours at a single point. Cut a facet a little at a time and check the meetpoints under the loupe. A tiny turn of the cheater (fine index adjustment) corrects small errors in rotation; a fine change of angle corrects the height."
+    },
+    {
+     "t": "Release and inspect",
+     "d": "Soak off the dop in acetone. Look at the stone face-up against a white card and a dark background: it should be bright across the table with no window in the middle and no dead dark ring."
+    }
+   ],
+   "specs": [
+    [
+     "Quartz RI",
+     "1.54"
+    ],
+    [
+     "Quartz critical angle",
+     "≈ 40.4°"
+    ],
+    [
+     "Pavilion breaks",
+     "45° at 03-09-15… (16)"
+    ],
+    [
+     "Girdle",
+     "90° at 03-09-15… (16)"
+    ],
+    [
+     "Pavilion mains",
+     "43° at 96-12-24… (8)"
+    ],
+    [
+     "Crown breaks",
+     "47° at 03-09-15… (16)"
+    ],
+    [
+     "Crown mains",
+     "42° at 96-12-24… (8)"
+    ],
+    [
+     "Stars",
+     "27° at 06-18-30… (8)"
+    ],
+    [
+     "Table",
+     "0°"
+    ],
+    [
+     "Total facets",
+     "57 (plus girdle facets)"
+    ]
+   ],
+   "pitfalls": [
+    "Cutting pavilion mains below the critical angle, so the stone windows.",
+    "Moving to a finer lap before every facet has met its points.",
+    "Rushing the transfer before the glue cures, so the crown is out of line with the pavilion.",
+    "Contaminating the polishing lap with cutting grit."
+   ],
+   "tips": [
+    "Learn on synthetic quartz or cubic zirconia: cheap, clean and consistent.",
+    "Keep a cutting log of angles and indexes as you go.",
+    "Clean the stone and dop with alcohol before every lap change.",
+    "Faceting guilds publish thousands of free tested designs."
+   ],
+   "safety": [
+    "Laps are heavy and sharp-edged; keep fingers clear and lap guards on.",
+    "Acetone and CA glue: ventilation, no flames, and don't glue your fingers to the dop."
+   ],
+   "eras": [
+    "renaissance",
+    "georgian",
+    "modern"
+   ],
+   "related": [
+    "stone-orientation",
+    "faceting-fancy",
+    "prong-setting",
+    "gem-identification"
+   ],
+   "prereqs": [
+    "stone-polishing",
+    "dopping",
+    "stone-orientation"
+   ],
+   "practice": [
+    "Cut a standard round brilliant in synthetic quartz and photograph it face-up.",
+    "Cut the same design twice, once with mains at 43° and once at 40°, and compare the window."
+   ],
+   "checks": [
+    "Meetpoints are crisp: no gaps or overcuts at facet corners.",
+    "The girdle is even in thickness all round.",
+    "Face-up the stone is bright with no window.",
+    "Polished facets show no scratches under a loupe."
+   ],
+   "figs": [
+    {
+     "cap": "Critical angle: light meeting the pavilion more steeply than about 40° reflects back up; shallower, it escapes through the back.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,60 L280,60 L160,170 Z",
+       "f": "mith",
+       "o": 0.25,
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "p": "M70,60 L100,40 L220,40 L250,60",
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "p": "M140,10 L140,60 L105,108 L210,108 L180,60 L180,10",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "light returns",
+       "x": 250,
+       "y": 20,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M30,120 L84,140",
+       "s": "red",
+       "w": 1.5,
+       "d": true
+      },
+      {
+       "t": "window: light lost",
+       "x": 30,
+       "y": 158,
+       "c": "red",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "table",
+       "x": 160,
+       "y": 50,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "pavilion 43°",
+       "x": 225,
+       "y": 125,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Pavilion of a round brilliant on a 96 index: 8 mains and 16 breaks meeting at the culet.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        75
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "p": "M160,90 L160,15 M160,90 L213,37 M160,90 L235,90 M160,90 L213,143 M160,90 L160,165 M160,90 L107,143 M160,90 L85,90 M160,90 L107,37",
+       "s": "mith",
+       "w": 1.2
+      },
+      {
+       "p": "M160,15 L188,30 L213,37 L230,62 L235,90 L230,118 L213,143 L188,158 L160,165 L132,158 L107,143 L90,118 L85,90 L90,62 L107,37 L132,22 Z",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "96",
+       "x": 160,
+       "y": 8,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "12",
+       "x": 222,
+       "y": 32,
+       "c": "ink",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "24",
+       "x": 240,
+       "y": 93,
+       "c": "ink",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "mains 43°",
+       "x": 280,
+       "y": 150,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "breaks 45°",
+       "x": 40,
+       "y": 150,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "faceting a standard round brilliant step by step"
+  },
+  {
+   "id": "faceting-fancy",
+   "discipline": "lapidary",
+   "title": "Fancy faceting: ovals, emerald cuts and angles for each gem",
+   "level": 5,
+   "time": "8–20 hours per stone",
+   "summary": "Once you can cut a round brilliant, the real craft is choosing and adapting designs to the rough in front of you: ovals and cushions that keep weight from long crystals, step cuts that show off clean colour, and angles matched to each gem's refractive index. This is the masterwork of the lapidary path, where yield, orientation, optics and precision all meet.",
+   "tools": [
+    "Faceting machine with cheater and fine angle control",
+    "Cam or template for ovals (optional)",
+    "Full set of cutting and polishing laps",
+    "Faceting design software (optional)",
+    "Refractometer",
+    "Caliper and carat scale"
+   ],
+   "materials": [
+    "Oriented rough: beryl, tourmaline, garnet or synthetic corundum",
+    "Glue for dopping",
+    "Polishes to suit each gem"
+   ],
+   "steps": [
+    {
+     "t": "Start from the rough",
+     "d": "Measure the clean rough in three directions, decide on orientation for colour, and choose a design whose length-to-width ratio fits. A long tourmaline crystal suits an emerald cut or long oval; a flat piece suits a shallow design. Yield (finished weight as a share of rough) of 20 to 30 percent is normal for good faceted stones."
+    },
+    {
+     "t": "Match angles to RI",
+     "d": "Measure or look up the RI. As a guide, pavilion mains at about 43 degrees suit gems with RI under about 1.6 (quartz, beryl), about 42 degrees suit most gems, and about 41 degrees suit very high RI material near 2 (CZ, zircon). Crown angles of 37 to 42 degrees are common. Always use the angles printed on the design you are following.",
+     "f": 0
+    },
+    {
+     "t": "Preform the outline",
+     "d": "Ovals, cushions and pears need their girdle outline cut first and accurately. Use the design's girdle indexes with a preform angle, or a cam, and check against the design's L/W ratio with calipers before cutting the pavilion."
+    },
+    {
+     "t": "Step cuts",
+     "d": "Emerald and step cuts have rows of long parallel facets. They show colour and clarity rather than sparkle, so choose clean material. Errors in the row lines show at once: cut each tier evenly all round before going lower."
+    },
+    {
+     "t": "Meetpoint cutting",
+     "d": "Fancy shapes have facets of different sizes, so 'cut to depth' doesn't work. Use meetpoint faceting: each new facet is cut until it meets two existing points exactly. Cut the facet that sets the points first, as the design's notes say."
+    },
+    {
+     "t": "Polish to suit the gem",
+     "d": "Corundum polishes with 50,000 to 100,000 diamond on ceramic or tin. Beryl and tourmaline polish with fine diamond or cerium oxide. Garnet can be prone to scratches on cerium; use fine diamond. Soft or heat-sensitive gems need light pressure and slow laps."
+    },
+    {
+     "t": "Judge the result",
+     "d": "Look face-up for windows (see-through areas), extinction (dark areas that don't light up) and even brightness as you tilt the stone. Compare finished weight and dimensions against the design's prediction."
+    }
+   ],
+   "specs": [
+    [
+     "Pavilion, RI under 1.6",
+     "≈ 43°"
+    ],
+    [
+     "Pavilion, most gems",
+     "≈ 42°"
+    ],
+    [
+     "Pavilion, RI near 2",
+     "≈ 41°"
+    ],
+    [
+     "Crown",
+     "Usually 37–42°"
+    ],
+    [
+     "Typical yield",
+     "20–30% of clean rough"
+    ],
+    [
+     "Corundum polish",
+     "50,000–100,000 diamond"
+    ]
+   ],
+   "pitfalls": [
+    "Choosing a design that doesn't fit the rough and wasting half of it.",
+    "Cutting fancy shapes by depth rather than by meetpoints.",
+    "Using quartz angles on a low-RI design for a different gem without checking.",
+    "Step-cutting included material, so every flaw shows."
+   ],
+   "tips": [
+    "Faceting software lets you test angles and see a stone's brightness before cutting.",
+    "Photograph and weigh rough before and after: your own yield records are the best guide to pricing.",
+    "Keep a binder of designs you've cut with notes on what you'd change."
+   ],
+   "safety": [
+    "Synthetic and natural corundum laps run with fine diamond: avoid getting paste in eyes and wash hands."
+   ],
+   "eras": [
+    "art-deco",
+    "modern"
+   ],
+   "related": [
+    "faceting",
+    "stone-orientation",
+    "fancy-shape-setting",
+    "gem-identification",
+    "pricing-work"
+   ],
+   "prereqs": [
+    "faceting"
+   ],
+   "practice": [
+    "Cut an oval and an emerald cut from the same synthetic sapphire boule.",
+    "Plan three designs for one piece of rough and record the predicted yield of each."
+   ],
+   "checks": [
+    "Outline matches the design's L/W ratio within 2%.",
+    "Meetpoints are crisp on every tier.",
+    "No window or dead areas face-up.",
+    "Actual yield is close to the plan."
+   ],
+   "figs": [
+    {
+     "cap": "Fancy shapes: an oval brilliant sparkles; an emerald (step) cut shows colour in long parallel rows.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M30,90 C30,40 130,40 130,90 C130,140 30,140 30,90 Z",
+       "s": "green",
+       "w": 2,
+       "f": "green",
+       "o": 0.25
+      },
+      {
+       "p": "M55,90 C55,68 105,68 105,90 C105,112 55,112 55,90 Z",
+       "s": "green",
+       "w": 1
+      },
+      {
+       "p": "M30,90 L55,90 M130,90 L105,90 M80,48 L80,69 M80,132 L80,111 M45,58 L62,74 M115,58 L98,74 M45,122 L62,106 M115,122 L98,106",
+       "s": "green",
+       "w": 1
+      },
+      {
+       "t": "oval brilliant",
+       "x": 80,
+       "y": 162,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M190,40 L280,40 L295,55 L295,125 L280,140 L190,140 L175,125 L175,55 Z",
+       "s": "blue",
+       "w": 2,
+       "f": "blue",
+       "o": 0.25
+      },
+      {
+       "p": "M198,52 L272,52 L283,63 L283,117 L272,128 L198,128 L187,117 L187,63 Z",
+       "s": "blue",
+       "w": 1
+      },
+      {
+       "p": "M206,64 L264,64 L271,71 L271,109 L264,116 L206,116 L199,109 L199,71 Z",
+       "s": "blue",
+       "w": 1
+      },
+      {
+       "t": "emerald cut",
+       "x": 235,
+       "y": 162,
+       "c": "ink",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "faceting oval emerald cut meetpoint design"
+  },
+  {
+   "id": "stone-repair",
+   "discipline": "lapidary",
+   "title": "Repolishing and recutting damaged stones",
+   "level": 3,
+   "time": "30 min to several hours",
+   "summary": "Customers bring in stones with scratched tables, abraded facet edges, chipped girdles and dull cabochons. A cutter can often restore them on the same equipment used for new work, for less than the cost of replacing them. This guide covers assessing damage, getting consent for weight loss, dopping set-free stones safely and repolishing cabs and facets.",
+   "tools": [
+    "Faceting machine and cabbing machine",
+    "Fine laps and wheels (1200 upward)",
+    "Dops and cold dopping glue",
+    "Loupe and microscope if available",
+    "Carat scale and caliper",
+    "Camera"
+   ],
+   "materials": [
+    "Polishes to suit the stone",
+    "Acetone",
+    "Job envelope or record card"
+   ],
+   "steps": [
+    {
+     "t": "Identify and record",
+     "d": "Identify the stone, and look for treatments: fracture-filled diamonds and emeralds, oiled emeralds, coated topaz and dyed stones can be ruined by heat, solvent or polishing. Weigh, measure and photograph the stone before you start, and note every chip."
+    },
+    {
+     "t": "Explain the trade-off",
+     "d": "Repolishing removes material. Tell the customer how much weight and size the stone may lose, whether it will still fit its setting, and the risks for fragile or treated stones. Get their agreement in writing before you cut."
+    },
+    {
+     "t": "Take it out",
+     "d": "Most repairs need the stone out of its setting. Remove it carefully, protecting claws and bezel for re-setting."
+    },
+    {
+     "t": "Repolish a cabochon",
+     "d": "Most worn cabs only need the top refreshed: start at the finest grit that removes the scratches (often 600 or 1200), then 3000, 8000 or 14,000, then polish. Keep the girdle wall untouched so the stone still fits its bezel.",
+     "f": 0
+    },
+    {
+     "t": "Repolish a table or crown",
+     "d": "For a scratched table, dop the stone on a flat dop and polish the table alone at 0 degrees with fine laps. If facet junctions are abraded (common on old quartz and garnet in rings), find each facet's angle and index by 'indexing' it on the machine: adjust until the facet sits perfectly flat on a lap with the motor off, then repolish each group in turn."
+    },
+    {
+     "t": "Fix a chipped girdle",
+     "d": "Small chips can be removed by re-cutting the girdle slightly smaller and re-polishing the touching crown and pavilion breaks. Larger chips may need the whole stone re-cut to a smaller size or a different shape."
+    },
+    {
+     "t": "Hand it back",
+     "d": "Weigh and measure the stone again and give the customer the before and after figures with photos. Re-set it, checking that the seat suits any change in size."
+    }
+   ],
+   "specs": [
+    [
+     "Before work",
+     "Identify, weigh, measure, photograph"
+    ],
+    [
+     "Consent",
+     "Written, with expected weight loss"
+    ],
+    [
+     "Worn cab",
+     "Start 600–1200, keep girdle wall"
+    ],
+    [
+     "Treated stones",
+     "Cold dop, no heat, no solvent soaks on fillers"
+    ]
+   ],
+   "pitfalls": [
+    "Polishing a fracture-filled or oiled stone and bringing out the cracks.",
+    "Not getting consent before losing weight.",
+    "Recutting a cab's girdle so it no longer fits its bezel.",
+    "Hot dopping a stone that is heat-sensitive or treated."
+   ],
+   "tips": [
+    "Offer repolishing at the same time as ring repairs: worn stones are a common reason a ring looks tired.",
+    "Keep a price list by stone type and job, based on your own timed jobs.",
+    "For valuable stones, send them to a specialist recutter and say so."
+   ],
+   "safety": [
+    "Acetone dissolves some fillers and coatings: don't use it on treated stones without knowing what they are."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "unsetting-stones",
+    "gem-identification",
+    "gem-durability",
+    "repair-intake",
+    "faceting",
+    "cabochon-cutting"
+   ],
+   "prereqs": [
+    "stone-polishing",
+    "unsetting-stones"
+   ],
+   "practice": [
+    "Repolish three scratched glass or quartz cabs without changing their outline.",
+    "Find the angle and index of a facet on an old cut stone using the 'flat on the lap' method."
+   ],
+   "checks": [
+    "Before and after weights and photos are recorded.",
+    "The repaired stone fits its original setting.",
+    "No new scratches under a loupe."
+   ],
+   "figs": [
+    {
+     "cap": "Repolishing a worn cab: take off only the scratched top; leave the girdle wall alone so it fits its bezel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M60,150 L60,120 C60,40 260,40 260,120 L260,150 Z",
+       "f": "green",
+       "o": 0.5,
+       "s": "ink",
+       "w": 1.5
+      },
+      {
+       "p": "M110,60 L120,70 M150,50 L158,62 M190,52 L200,58 M220,66 L228,74",
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "p": "M86,74 C120,46 200,46 234,74",
+       "s": "ember",
+       "w": 1.5,
+       "d": true
+      },
+      {
+       "t": "remove only this layer",
+       "x": 160,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "l": [
+        50,
+        120,
+        50,
+        150
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "keep",
+       "x": 44,
+       "y": 136,
+       "c": "mith",
+       "a": "e",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "repolishing gemstones chipped girdle recutting"
+  }
+ ],
+ "paths": [
+  {
+   "id": "lapidary-path",
+   "name": "The lapidary",
+   "glyph": "L",
+   "accent": "#B48CFF",
+   "blurb": "From rough rock to cut gem: a safe wet bench, reading rough, sawing, dopping and cutting cabochons, then tumbling, drilling, carving and faceting. Ends with fancy faceting, the masterwork of the stone cutter.",
+   "steps": [
+    "lapidary-workshop",
+    "lapidary-rough",
+    "slabbing",
+    "dopping",
+    "cabochon-cutting",
+    "stone-polishing",
+    "rock-tumbling",
+    "stone-drilling",
+    "stone-orientation",
+    "opal-cutting",
+    "stone-carving",
+    "stone-repair",
+    "faceting",
+    "faceting-fancy"
+   ]
+  }
+ ]
+}
