@@ -126,9 +126,11 @@ object ForgeTimer {
     var isBreak by androidx.compose.runtime.mutableStateOf(false)
     /** Minutes of work just finished, while a break is being offered; 0 when none is. */
     var offerBreak by androidx.compose.runtime.mutableIntStateOf(0)
+    /** Steps ticked when this work session began, while its sudden quest is open; -1 when none is. */
+    var suddenBase by androidx.compose.runtime.mutableIntStateOf(-1)
     fun start(m: Int) { offerBreak = 0; isBreak = false; minutes = m; endsAt = System.currentTimeMillis() + m * 60_000L }
     fun startBreak(m: Int) { start(m); isBreak = true }
-    fun stop() { endsAt = 0L; minutes = 0; isBreak = false }
+    fun stop() { endsAt = 0L; minutes = 0; isBreak = false; suddenBase = -1 }
     /** A short rest scaled to the work: five minutes after up to 25, ten after longer. */
     fun breakFor(workMinutes: Int) = if (workMinutes > 25) 10 else 5
 }
@@ -179,7 +181,7 @@ fun BoxScope.SystemAlerts() {
         last = mastered
         val id = added.firstOrNull() ?: return@LaunchedEffect
         val after = standing(mastered)
-        queue += "Skill mastered · ${codex.technique(id)?.title ?: id}" to "Lv. ${before.mastered} → Lv. ${after.mastered} · +100 EXP"
+        queue += "Skill mastered · ${codex.technique(id)?.title ?: id}" to "+100 EXP · ${after.mastered} of ${after.total} skills on the grid"
         com.telchar.codex.data.Forge.rollLoot(id, id in tree.capstones, progress.loot.value)?.let { progress.addLoot(it); queue += "Loot dropped · Title: $it" to "Equipped. Change it on the Achievements page" }
         if (after.index > before.index) rankUp = after
         if (id in goal && tree.route(goal).all { it in mastered }) progress.questFinished()
@@ -187,6 +189,52 @@ fun BoxScope.SystemAlerts() {
     LaunchedEffect(steps.size) {
         if (steps.size > lastSteps) { expPop++ }
         lastSteps = steps.size
+        val base = ForgeTimer.suddenBase
+        if (ForgeTimer.running && base >= 0 && steps.size - base >= com.telchar.codex.data.Forge.SUDDEN_STEPS) {
+            ForgeTimer.suddenBase = -1
+            progress.addBonus(com.telchar.codex.data.Forge.SUDDEN_EXP)
+            queue += "Sudden quest cleared" to "+${com.telchar.codex.data.Forge.SUDDEN_EXP} EXP · the iron was hot"
+        }
+    }
+    // a work session opens a sudden quest: a small, concrete target with a clock on it
+    LaunchedEffect(ForgeTimer.endsAt) {
+        if (ForgeTimer.running && !ForgeTimer.isBreak) {
+            ForgeTimer.suddenBase = steps.size
+            queue += "Sudden quest" to "tick ${com.telchar.codex.data.Forge.SUDDEN_STEPS} steps before the timer ends · +${com.telchar.codex.data.Forge.SUDDEN_EXP} EXP"
+        }
+    }
+    // weekly quests: claimed once, the moment the fourth clears
+    val weeklyClaimed by progress.weekly
+    LaunchedEffect(log, weeklyClaimed) {
+        val week = com.telchar.codex.data.Forge.weekOf(com.telchar.codex.data.today())
+        if (week !in weeklyClaimed && com.telchar.codex.data.Forge.weeklyQuests(log).all { it.done }) {
+            progress.claimWeekly(week)
+            queue += "Weekly quests cleared" to "+${com.telchar.codex.data.Forge.WEEKLY_EXP} EXP bonus"
+        }
+    }
+    // level-ups: frequent early on, each one announced, so progress is felt session by session
+    val exp = rememberExp()
+    var levelUp by remember { mutableStateOf(0) }
+    var lastLevel by remember { mutableStateOf(com.telchar.codex.data.Forge.level(exp).level) }
+    LaunchedEffect(exp) {
+        val lv = com.telchar.codex.data.Forge.level(exp)
+        if (lv.level > lastLevel) {
+            queue += "Level up · Lv. ${lv.level}" to "${lv.need} EXP to the next level"
+            levelUp = lv.level
+        }
+        lastLevel = lv.level
+    }
+    // once a day the System greets you and points at today's quests
+    LaunchedEffect(Unit) {
+        val prefs = ctx.getSharedPreferences("telchar_system", android.content.Context.MODE_PRIVATE)
+        val day = com.telchar.codex.data.today()
+        if (prefs.getString("greeted", null) != day) {
+            prefs.edit().putString("greeted", day).apply()
+            delay(1200)
+            val away = com.telchar.codex.data.Forge.daysAway(log)
+            queue += (if (away >= 3) "Welcome back, Smith" else "Daily quests have arrived") to
+                (if (away >= 3) "the forge kept warm · your streak resumes today" else "three quests on the Tree tab · +50 EXP for all three")
+        }
     }
     // Daily bonus and achievements, checked whenever anything changes.
     // Forge timer: tick, embers and the finish reward.
@@ -225,7 +273,12 @@ fun BoxScope.SystemAlerts() {
         ) {
             Text(if (resting) "☕" else "🔥".repeat(1 + (done * 4).toInt()), modifier = Modifier.width(78.dp))
             Column(Modifier.weight(1f)) {
-                Text((if (resting) "BREAK · " else "FORGE TIMER · ") + "%d:%02d".format(left / 60000, (left / 1000) % 60), color = tint, style = MaterialTheme.typography.labelMedium)
+                val sudden = ForgeTimer.suddenBase
+                Text(
+                    (if (resting) "BREAK · " else "FORGE TIMER · ") + "%d:%02d".format(left / 60000, (left / 1000) % 60) +
+                        if (!resting && sudden >= 0) "  ·  QUEST ${(steps.size - sudden).coerceIn(0, com.telchar.codex.data.Forge.SUDDEN_STEPS)}/${com.telchar.codex.data.Forge.SUDDEN_STEPS}" else "",
+                    color = tint, style = MaterialTheme.typography.labelMedium,
+                )
                 Spacer(Modifier.height(4.dp))
                 Box(Modifier.fillMaxWidth().height(4.dp).background(Forge.Line)) {
                     Box(Modifier.fillMaxWidth(done).height(4.dp).background(if (resting) Brush.horizontalGradient(listOf(Forge.MithrilDim, Forge.Mithril)) else Brush.horizontalGradient(listOf(Forge.Ember, Color(0xFFFFD9A8)))))
@@ -289,6 +342,30 @@ fun BoxScope.SystemAlerts() {
             Spacer(Modifier.height(8.dp))
             Text(t.first, color = Forge.Text, style = MaterialTheme.typography.bodyLarge)
             Text(t.second.uppercase(), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+        }
+    }
+    // a brief level-up flash in the middle of the screen: big enough to feel, gone in under two seconds
+    if (levelUp > 0 && rankUp == null && com.telchar.codex.data.Comfort.rewards.value) {
+        val shown = levelUp
+        val a = remember(shown) { Animatable(if (still) 1f else 0f) }
+        LaunchedEffect(shown) {
+            if (!still) a.animateTo(1f, androidx.compose.animation.core.tween(260))
+            delay(1400)
+            if (!still) a.animateTo(0f, androidx.compose.animation.core.tween(300))
+            levelUp = 0
+        }
+        Column(
+            Modifier.align(Alignment.Center).alpha(a.value).scale(0.92f + 0.08f * a.value)
+                .background(Brush.radialGradient(listOf(Color(0xE60A2A2E), Color(0x00070E14))))
+                .clickable(remember { MutableInteractionSource() }, null) { levelUp = 0 }
+                .padding(horizontal = 48.dp, vertical = 36.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            Text("LEVEL UP", color = Forge.Mithril, letterSpacing = 8.sp, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+            Text(
+                "Lv. $shown", color = Forge.Text, fontSize = 56.sp, fontWeight = FontWeight.SemiBold,
+                style = MaterialTheme.typography.displayLarge.copy(shadow = androidx.compose.ui.graphics.Shadow(Forge.Mithril, blurRadius = 40f)),
+            )
         }
     }
     if (!com.telchar.codex.data.Comfort.rewards.value) rankUp = null

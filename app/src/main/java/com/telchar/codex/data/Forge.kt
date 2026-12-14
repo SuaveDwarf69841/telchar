@@ -12,7 +12,82 @@ object Forge {
     data class Achievement(val name: String, val description: String, val glyph: String, val test: (Stats) -> Boolean)
     data class Stats(val steps: Int, val mastered: Int, val core: Boolean, val caps: Int, val allDisciplines: Boolean, val daily: Int, val streak: Int, val night: Boolean, val early: Boolean, val quests: Int, val sessions: Int = 0)
 
-    fun exp(steps: Int, mastered: Int, daily: Int, sessionMinutes: Int = 0) = steps * 10 + mastered * 100 + daily * 50 + sessionMinutes
+    fun exp(steps: Int, mastered: Int, daily: Int, sessionMinutes: Int = 0, weekly: Int = 0, bonus: Int = 0) =
+        steps * 10 + mastered * 100 + daily * 50 + sessionMinutes + weekly * WEEKLY_EXP + bonus
+
+    const val WEEKLY_EXP = 200
+    const val SUDDEN_EXP = 30
+    /** Steps to tick during one forge-timer session to clear its sudden quest. */
+    const val SUDDEN_STEPS = 3
+
+    /** The Monday that starts the week holding this day, as "yyyy-MM-dd". */
+    fun weekOf(day: String): String {
+        val fmt = SimpleDateFormat("yyyy-MM-dd", Locale.US)
+        val cal = Calendar.getInstance().apply { time = fmt.parse(day) ?: return day }
+        while (cal.get(Calendar.DAY_OF_WEEK) != Calendar.MONDAY) cal.add(Calendar.DAY_OF_YEAR, -1)
+        return fmt.format(cal.time)
+    }
+
+    /**
+     * This week's four quests, Monday to Sunday. Sized for a hobbyist's week: three days at the
+     * bench, not seven, so missing a day never makes the week feel lost.
+     */
+    fun weeklyQuests(log: Map<String, DayLog>, day: String = today()): List<Quest> {
+        val week = weekOf(day)
+        val days = log.filterKeys { weekOf(it) == week }.values
+        return listOf(
+            Quest("Work at the bench on 3 days", minOf(days.count { it.active }, 3), 3),
+            Quest("Check off 30 steps", minOf(days.sumOf { it.steps }, 30), 30),
+            Quest("Master a skill", minOf(days.sumOf { it.mastered }, 1), 1),
+            Quest("Finish 2 forge timer sessions", minOf(days.sumOf { it.timers }, 2), 2),
+        )
+    }
+
+    /** Where a total of EXP puts you: your level, EXP earned inside it, and EXP the next level needs. */
+    data class Level(val level: Int, val into: Int, val need: Int) {
+        val fraction get() = if (need == 0) 0f else into.toFloat() / need
+    }
+
+    /**
+     * Level from EXP. Early levels come fast (100 EXP, then 40 more each level) so the first
+     * sessions are full of level-ups, and later ones stretch out without ever stalling.
+     */
+    fun level(exp: Int): Level {
+        var lv = 1; var left = exp.coerceAtLeast(0)
+        while (true) {
+            val need = 100 + 40 * (lv - 1)
+            if (left < need) return Level(lv, left, need)
+            left -= need; lv++
+        }
+    }
+
+    /** A smith's attribute: a bench strength fed by the disciplines that train it. */
+    data class Attribute(val name: String, val glyph: String, val blurb: String, val disciplines: Set<String>, val value: Int = 0)
+
+    /** The four attributes. A discipline not named here (a new one) trains Touch until it gets a home. */
+    val attributeKinds = listOf(
+        Attribute("Hammer", "⚒", "Forming, raising and surface work", setOf("silver", "surface")),
+        Attribute("Flame", "🜂", "Heat: soldering, casting, gold and enamel", setOf("gold", "casting", "enamel")),
+        Attribute("Eye", "◈", "Stones: cutting, judging and setting", setOf("setting", "lapidary")),
+        Attribute("Touch", "✧", "Fine work: wire, granules, finish and polish", setOf("filigree", "finishing")),
+    )
+
+    /**
+     * Attribute values from what you've actually done: each ticked step is worth 1, each mastered
+     * skill 5, and every attribute starts at 10 so the sheet never reads as empty.
+     */
+    fun attributes(codex: Codex, steps: Set<String>, mastered: Set<String>): List<Attribute> {
+        val home = attributeKinds.flatMap { a -> a.disciplines.map { it to a.name } }.toMap()
+        val score = attributeKinds.associate { it.name to 10 }.toMutableMap()
+        fun credit(techniqueId: String, points: Int) {
+            val d = codex.technique(techniqueId)?.discipline ?: return
+            val a = home[d] ?: "Touch"
+            score[a] = score.getValue(a) + points
+        }
+        steps.forEach { credit(it.substringBefore('#'), 1) }
+        mastered.forEach { credit(it, 5) }
+        return attributeKinds.map { it.copy(value = score.getValue(it.name)) }
+    }
 
     private fun seedPick(size: Int, seed: String): Int {
         var h = 7L
