@@ -12,6 +12,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -121,8 +122,26 @@ object ForgeTimer {
     var minutes by androidx.compose.runtime.mutableIntStateOf(0)
     var endsAt by androidx.compose.runtime.mutableLongStateOf(0L)
     val running get() = endsAt > 0L
-    fun start(m: Int) { minutes = m; endsAt = System.currentTimeMillis() + m * 60_000L }
-    fun stop() { endsAt = 0L; minutes = 0 }
+    /** True while the running timer is a rest, not a work session. */
+    var isBreak by androidx.compose.runtime.mutableStateOf(false)
+    /** Minutes of work just finished, while a break is being offered; 0 when none is. */
+    var offerBreak by androidx.compose.runtime.mutableIntStateOf(0)
+    fun start(m: Int) { offerBreak = 0; isBreak = false; minutes = m; endsAt = System.currentTimeMillis() + m * 60_000L }
+    fun startBreak(m: Int) { start(m); isBreak = true }
+    fun stop() { endsAt = 0L; minutes = 0; isBreak = false }
+    /** A short rest scaled to the work: five minutes after up to 25, ten after longer. */
+    fun breakFor(workMinutes: Int) = if (workMinutes > 25) 10 else 5
+}
+
+/** A short double buzz, so a timer ending is noticed even mid-task with eyes on the bench. */
+fun buzz(context: android.content.Context, long: Boolean = true) {
+    if (!com.telchar.codex.data.Comfort.haptics.value) return
+    runCatching {
+        @Suppress("DEPRECATION")
+        val v = context.getSystemService(android.content.Context.VIBRATOR_SERVICE) as? android.os.Vibrator ?: return
+        if (long) v.vibrate(android.os.VibrationEffect.createWaveform(longArrayOf(0, 180, 120, 180), -1))
+        else v.vibrate(android.os.VibrationEffect.createOneShot(30, android.os.VibrationEffect.DEFAULT_AMPLITUDE))
+    }
 }
 
 /** Small row of focus-session buttons. */
@@ -138,6 +157,7 @@ fun TimerChips(color: Color = Forge.Ember) {
 fun BoxScope.SystemAlerts() {
     val codex = LocalCodex.current
     val progress = LocalProgress.current
+    val ctx = androidx.compose.ui.platform.LocalContext.current
     val mastered by progress.mastered
     val tree = codex.tree ?: return
     val discIds = remember(codex) { codex.disciplines.map { it.id } }
@@ -177,8 +197,16 @@ fun BoxScope.SystemAlerts() {
                 now = System.currentTimeMillis()
                 if (now >= ForgeTimer.endsAt) {
                     val m = ForgeTimer.minutes
-                    ForgeTimer.stop(); progress.sessionDone(m)
-                    queue += "Forge session complete · $m min" to "+$m EXP · the fire held"
+                    val wasBreak = ForgeTimer.isBreak
+                    ForgeTimer.stop()
+                    buzz(ctx)
+                    if (wasBreak) {
+                        queue += "Break over" to "the bench is waiting when you are"
+                    } else {
+                        progress.sessionDone(m)
+                        queue += "Forge session complete · $m min" to "+$m EXP · the fire held"
+                        if (com.telchar.codex.data.Comfort.breakNudges.value) ForgeTimer.offerBreak = m
+                    }
                     break
                 }
                 delay(1000)
@@ -187,20 +215,38 @@ fun BoxScope.SystemAlerts() {
         val total = ForgeTimer.minutes * 60_000f
         val left = (ForgeTimer.endsAt - now).coerceAtLeast(0)
         val done = (1f - left / total).coerceIn(0f, 1f)
+        val resting = ForgeTimer.isBreak
+        val tint = if (resting) Forge.Mithril else Forge.Ember
         Row(
             Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(horizontal = 12.dp, vertical = 76.dp)
-                .background(Color(0xF0120A06)).border(1.dp, Forge.Ember).padding(horizontal = 12.dp, vertical = 8.dp),
+                .background(if (resting) Color(0xF0061214) else Color(0xF0120A06)).border(1.dp, tint).padding(horizontal = 12.dp, vertical = 8.dp)
+                .semantics(mergeDescendants = true) {},
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            Text("🔥".repeat(1 + (done * 4).toInt()), modifier = Modifier.width(78.dp))
+            Text(if (resting) "☕" else "🔥".repeat(1 + (done * 4).toInt()), modifier = Modifier.width(78.dp))
             Column(Modifier.weight(1f)) {
-                Text("FORGE TIMER · %d:%02d".format(left / 60000, (left / 1000) % 60), color = Forge.Ember, style = MaterialTheme.typography.labelMedium)
+                Text((if (resting) "BREAK · " else "FORGE TIMER · ") + "%d:%02d".format(left / 60000, (left / 1000) % 60), color = tint, style = MaterialTheme.typography.labelMedium)
                 Spacer(Modifier.height(4.dp))
                 Box(Modifier.fillMaxWidth().height(4.dp).background(Forge.Line)) {
-                    Box(Modifier.fillMaxWidth(done).height(4.dp).background(Brush.horizontalGradient(listOf(Forge.Ember, Color(0xFFFFD9A8)))))
+                    Box(Modifier.fillMaxWidth(done).height(4.dp).background(if (resting) Brush.horizontalGradient(listOf(Forge.MithrilDim, Forge.Mithril)) else Brush.horizontalGradient(listOf(Forge.Ember, Color(0xFFFFD9A8)))))
                 }
             }
-            Text("✕", color = Forge.Muted, modifier = Modifier.clickable { ForgeTimer.stop() }.padding(start = 12.dp, top = 4.dp, bottom = 4.dp, end = 4.dp))
+            Text("✕", color = Forge.Muted, modifier = Modifier.clickable(onClickLabel = "Stop timer") { ForgeTimer.stop() }.padding(12.dp))
+        }
+    }
+    // after a work session: a nudge to rest, since hyperfocus rarely stops by itself
+    if (!ForgeTimer.running && ForgeTimer.offerBreak > 0) {
+        val mins = ForgeTimer.breakFor(ForgeTimer.offerBreak)
+        Column(
+            Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(horizontal = 12.dp, vertical = 76.dp)
+                .background(Color(0xF0061214)).border(1.dp, Forge.Mithril).padding(horizontal = 14.dp, vertical = 12.dp),
+        ) {
+            Text("Good session. Rest your eyes and hands?", color = Forge.Text, style = MaterialTheme.typography.bodyMedium)
+            Spacer(Modifier.height(8.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Tag("☕ $mins min break", Forge.Mithril) { ForgeTimer.startBreak(mins) }
+                Tag("Skip", Forge.Muted) { ForgeTimer.offerBreak = 0 }
+            }
         }
     }
     LaunchedEffect(mastered, steps.size, log, progress.questsDone.value) {
@@ -215,13 +261,17 @@ fun BoxScope.SystemAlerts() {
     }
     LaunchedEffect(queue.size, toast) {
         if (toast == null && queue.isNotEmpty()) {
-            toast = queue.removeAt(0)
+            val next = queue.removeAt(0)
+            // with rewards off, only the timer still speaks up: progress is counted quietly
+            if (!com.telchar.codex.data.Comfort.rewards.value && !next.first.startsWith("Forge") && !next.first.startsWith("Break")) return@LaunchedEffect
+            toast = next
             delay(2600)
             toast = null
             delay(300)
         }
     }
-    if (expPop > 0) {
+    val still = com.telchar.codex.ui.theme.rememberReduceMotion()
+    if (expPop > 0 && !still && com.telchar.codex.data.Comfort.rewards.value) {
         val a = remember(expPop) { Animatable(0f) }
         LaunchedEffect(expPop) { a.animateTo(1f, androidx.compose.animation.core.tween(1000)) }
         if (a.value < 1f) Text(
@@ -241,9 +291,10 @@ fun BoxScope.SystemAlerts() {
             Text(t.second.uppercase(), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
         }
     }
+    if (!com.telchar.codex.data.Comfort.rewards.value) rankUp = null
     rankUp?.let { s ->
         val pop = remember(s) { Animatable(0.3f) }
-        LaunchedEffect(s) { pop.animateTo(1f, spring(dampingRatio = 0.45f, stiffness = Spring.StiffnessLow)) }
+        LaunchedEffect(s) { if (still) pop.snapTo(1f) else pop.animateTo(1f, spring(dampingRatio = 0.45f, stiffness = Spring.StiffnessLow)) }
         Column(
             Modifier.fillMaxSize()
                 .background(Brush.radialGradient(listOf(Color(0xF23C1808), Color(0xF7040609))))

@@ -24,6 +24,8 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
@@ -70,10 +72,19 @@ fun Plate(
             PlateShape,
         )
         .border(1.dp, Brush.linearGradient(listOf(accent.copy(alpha = 0.55f), Forge.Line, Forge.Line)), PlateShape)
+        .hudCorner(accent)
     Column(
         modifier = (if (onClick != null) base.clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick) else base).padding(padding),
         content = content,
     )
+}
+
+/** A short HUD bracket in the plate's top-left corner: a quiet cue of which colour, and so which craft, a card belongs to. */
+private fun Modifier.hudCorner(accent: Color) = drawBehind {
+    val len = 14.dp.toPx()
+    val w = 2.dp.toPx()
+    drawRect(accent, Offset.Zero, androidx.compose.ui.geometry.Size(len, w))
+    drawRect(accent, Offset.Zero, androidx.compose.ui.geometry.Size(w, len * 0.6f))
 }
 
 /** Small mono label with a leading tick, e.g. "// TOOLS". */
@@ -104,8 +115,8 @@ fun Tag(text: String, color: Color = Forge.Mithril, onClick: (() -> Unit)? = nul
         text,
         style = MaterialTheme.typography.labelMedium,
         color = color,
-        modifier = (if (onClick != null) m.clickable(onClick = onClick) else m)
-            .padding(horizontal = 10.dp, vertical = 5.dp),
+        modifier = (if (onClick != null) m.clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick) else m)
+            .padding(horizontal = 12.dp, vertical = if (onClick != null) 9.dp else 6.dp),
     )
 }
 
@@ -166,15 +177,67 @@ fun ScreenBox(content: @Composable BoxScope.() -> Unit) {
         Modifier
             .fillMaxSize()
             .background(Forge.Void)
-            .blueprintGrid(),
+            .then(if (com.telchar.codex.data.Comfort.plainBackground.value) Modifier else Modifier.blueprintGrid()),
         content = content,
     )
 }
 
 @Composable
 fun Bullet(text: String, color: Color = Forge.Mithril, mark: String = "▸") {
-    Row(Modifier.padding(vertical = 3.dp)) {
-        Text(mark, color = color, style = MaterialTheme.typography.bodyMedium, modifier = Modifier.width(18.dp))
-        Text(text, color = Forge.Text, style = MaterialTheme.typography.bodyMedium)
+    Row(Modifier.padding(vertical = 5.dp)) {
+        Text(mark, color = color, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold, modifier = Modifier.width(22.dp))
+        Text(text, color = Forge.Body, style = MaterialTheme.typography.bodyMedium)
+    }
+}
+
+/**
+ * A titled block that starts folded when it holds a lot, so a long page shows its outline first and
+ * you open only the part you need. The header always shows how many entries wait inside.
+ */
+@Composable
+fun Foldable(
+    title: String,
+    count: Int,
+    color: Color,
+    modifier: Modifier = Modifier,
+    startOpen: Boolean = count <= 3,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    var open by androidx.compose.runtime.saveable.rememberSaveable(title) { androidx.compose.runtime.mutableStateOf(startOpen) }
+    Column(modifier.fillMaxWidth()) {
+        Row(
+            Modifier
+                .fillMaxWidth()
+                .clickable(role = androidx.compose.ui.semantics.Role.Button, onClickLabel = if (open) "Fold" else "Open") { open = !open }
+                .padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 10.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Eyebrow(title, color = color, modifier = Modifier.weight(1f))
+            Text(
+                if (open) "$count  ▴" else "$count  ▾",
+                style = MaterialTheme.typography.labelLarge,
+                color = if (open) Forge.Muted else color,
+            )
+        }
+        androidx.compose.animation.AnimatedVisibility(open) { Column(content = content) }
+    }
+}
+
+/** A hairline that fills as you scroll down a long page, so you always know how far through you are. */
+@Composable
+fun ReadingProgress(state: androidx.compose.foundation.lazy.LazyListState, color: Color, modifier: Modifier = Modifier) {
+    val fraction by androidx.compose.runtime.remember(state) {
+        androidx.compose.runtime.derivedStateOf {
+            val info = state.layoutInfo
+            val total = info.totalItemsCount
+            if (total <= 1) 0f else {
+                val last = info.visibleItemsInfo.lastOrNull()
+                val atEnd = last != null && last.index == total - 1 && last.offset + last.size <= info.viewportEndOffset
+                if (atEnd) 1f else (state.firstVisibleItemIndex.toFloat() / (total - 1)).coerceIn(0f, 1f)
+            }
+        }
+    }
+    Box(modifier.fillMaxWidth().height(2.dp).background(Forge.Line.copy(alpha = 0.6f))) {
+        Box(Modifier.fillMaxWidth(fraction).height(2.dp).background(Brush.horizontalGradient(listOf(color.copy(alpha = 0.5f), color))))
     }
 }
