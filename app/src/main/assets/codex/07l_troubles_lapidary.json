@@ -1,0 +1,336 @@
+{
+ "troubles": [
+  {
+   "id": "cab-flat-spots",
+   "area": "Lapidary",
+   "symptom": "Cabochon dome has flat spots or a lumpy outline",
+   "sign": "Against the light the profile isn't a smooth curve, or a dull patch on top won't polish.",
+   "causes": [
+    {
+     "c": "The dome was left faceted from 'peeling the apple' and the bevels were never fully blended.",
+     "fix": "Go back to the coarse wheel and rock the stone in one smooth motion from girdle to top, turning it a little each pass, until the profile is a smooth curve from every side."
+    },
+    {
+     "c": "The stone was held still against the wheel in one place.",
+     "fix": "Keep the stone rolling on the dop and moving across the wheel all the time."
+    },
+    {
+     "c": "The shape was 'fixed' on fine grits, which can't change shape.",
+     "fix": "Shape only on 80–220. Fine grits only smooth; if the shape is wrong, go back down."
+    }
+   ],
+   "prevent": [
+    "Check the profile from both ends and both sides before leaving the coarse wheel."
+   ],
+   "see": [
+    "cabochon-cutting"
+   ]
+  },
+  {
+   "id": "scratches-after-polish",
+   "area": "Lapidary",
+   "symptom": "Scratches appear after polishing a stone",
+   "sign": "Fine lines show in the polish, often only once the stone is dry or under a loupe.",
+   "causes": [
+    {
+     "c": "A grit was skipped or cut short, so deeper scratches from an earlier grit were never removed.",
+     "fix": "Go back to the grit that matches the scratch size and work forward again, checking dry under a loupe at every step."
+    },
+    {
+     "c": "Coarse grit carried over on the stone, hands or a pad.",
+     "fix": "Wash stone, dop and hands between grits; keep each pad covered and labelled; replace a contaminated polishing pad."
+    },
+    {
+     "c": "Judging the surface while it was wet, which hides scratches.",
+     "fix": "Dry the stone on a towel and look in raking light before changing grits."
+    }
+   ],
+   "prevent": [
+    "Never more than double or triple the grit number in one step.",
+    "One pad per compound, stored covered."
+   ],
+   "see": [
+    "stone-polishing",
+    "cabochon-cutting"
+   ]
+  },
+  {
+   "id": "orange-peel",
+   "area": "Lapidary",
+   "symptom": "Polish looks like orange peel or the stone won't take a polish",
+   "sign": "The surface is dimpled, wavy or patchy, with soft areas dull and hard areas bright.",
+   "causes": [
+    {
+     "c": "Undercutting: the stone has minerals of different hardness, and soft areas wore away faster.",
+     "fix": "Use hard-backed wheels or laps and diamond, light pressure and short times on each grit. Don't linger on soft backings."
+    },
+    {
+     "c": "Pre-polish was too coarse, so the polish couldn't reach the bottom of the scratches.",
+     "fix": "Go back to 3000 or 8000 and pre-polish properly before polishing again."
+    },
+    {
+     "c": "Wrong compound for the stone.",
+     "fix": "Cerium for quartz, chromium oxide for jade, diamond for corundum; try a test patch with a different compound."
+    }
+   ],
+   "prevent": [
+    "Know which stones undercut (lapis, rhodonite, unakite, some jaspers) and use hard laps for them."
+   ],
+   "see": [
+    "stone-polishing",
+    "lapidary-rough"
+   ]
+  },
+  {
+   "id": "dop-lets-go",
+   "area": "Lapidary",
+   "symptom": "Stone comes off the dop while cutting",
+   "sign": "The stone flies off the wheel or snaps off the wax, often during heavy grinding.",
+   "causes": [
+    {
+     "c": "Oil or dirt on the stone or dop.",
+     "fix": "Clean both with alcohol before dopping, especially after the slab saw."
+    },
+    {
+     "c": "The stone was cold when the hot wax touched it.",
+     "fix": "Warm the stone until it's uncomfortable to hold, then dop; let it cool slowly."
+    },
+    {
+     "c": "Glue hadn't fully cured, or the joint was too small.",
+     "fix": "Let epoxy cure overnight and build a wax collar round the back of the stone."
+    },
+    {
+     "c": "Working above the wheel's centre line, which snatches the stone.",
+     "fix": "Work on the lower front quarter of the wheel."
+    }
+   ],
+   "prevent": [
+    "Pull test every dop gently before grinding."
+   ],
+   "see": [
+    "dopping"
+   ]
+  },
+  {
+   "id": "stone-cracks-heat",
+   "area": "Lapidary",
+   "symptom": "Stone cracks while dopping, grinding or polishing",
+   "sign": "A new crack appears, sometimes with a click, or a stone splits in two.",
+   "causes": [
+    {
+     "c": "Thermal shock from hot wax, a dry wheel or friction during polishing.",
+     "fix": "Use cold dopping for heat-sensitive stones, keep water flowing, and stop when a stone feels warm."
+    },
+    {
+     "c": "A hidden fracture opened under pressure.",
+     "fix": "Inspect rough wet and with a torch before cutting; grind away cracks early, and reject badly cracked rough."
+    },
+    {
+     "c": "Cleavage: the stone split along a plane of weakness.",
+     "fix": "Find the cleavage before cutting, avoid thin edges parallel to it, and use light pressure on topaz, feldspars and fluorite."
+    }
+   ],
+   "prevent": [
+    "Know which stones are heat-sensitive or cleave before you start."
+   ],
+   "see": [
+    "dopping",
+    "lapidary-rough",
+    "opal-cutting"
+   ]
+  },
+  {
+   "id": "saw-cut-wanders",
+   "area": "Lapidary",
+   "symptom": "Saw cut wanders or the blade stops cutting",
+   "sign": "Slabs come out wedge-shaped or curved, the blade squeals, or cuts take far longer than usual.",
+   "causes": [
+    {
+     "c": "Feeding too hard, so the blade bent or dished.",
+     "fix": "Lighten the feed and let the blade cut at its own pace. A dished blade must be straightened or replaced."
+    },
+    {
+     "c": "The diamonds glazed over.",
+     "fix": "Dress the blade with a few cuts into a dressing stick."
+    },
+    {
+     "c": "The rock moved in the vice.",
+     "fix": "Clamp solidly and pack with wedges."
+    },
+    {
+     "c": "Not enough coolant reaching the cut.",
+     "fix": "Check the oil or water level so the blade carries coolant into the cut."
+    }
+   ],
+   "prevent": [
+    "Dress blades regularly and never force a cut."
+   ],
+   "see": [
+    "slabbing"
+   ]
+  },
+  {
+   "id": "tumble-dull",
+   "area": "Lapidary",
+   "symptom": "Tumbled stones come out dull or hazy",
+   "sign": "Stones look shiny wet but cloudy or frosted when dry.",
+   "causes": [
+    {
+     "c": "Pits and scratches from earlier stages weren't removed.",
+     "fix": "Return the batch to the medium or pre-polish stage until the stones are smooth and pit-free when dry."
+    },
+    {
+     "c": "Grit carried into the polish stage.",
+     "fix": "Scrub barrel, lid and stones and use a separate polish barrel."
+    },
+    {
+     "c": "Polish too thick or too thin, or not enough cushioning.",
+     "fix": "Use about two tablespoons per pound with water just below the top of the load and add plastic pellets."
+    },
+    {
+     "c": "A residue film on the stones.",
+     "fix": "Burnish for an hour or two in warm soapy water."
+    }
+   ],
+   "prevent": [
+    "Pull a few stones and check them dry before moving on each stage."
+   ],
+   "see": [
+    "rock-tumbling"
+   ]
+  },
+  {
+   "id": "tumble-bruised",
+   "area": "Lapidary",
+   "symptom": "Tumbled stones are chipped or bruised",
+   "sign": "White crescent marks, chips on edges or frosted patches on quartz.",
+   "causes": [
+    {
+     "c": "The barrel was too empty, so stones fell and hit each other.",
+     "fix": "Fill to between half and two thirds with rock and media."
+    },
+    {
+     "c": "Soft and hard stones together, or large heavy pieces with small fragile ones.",
+     "fix": "Batch by hardness and size."
+    },
+    {
+     "c": "No cushioning in the polish stage.",
+     "fix": "Add ceramic media or plastic pellets."
+    }
+   ],
+   "prevent": [
+    "Load fragile quartz with plenty of media."
+   ],
+   "see": [
+    "rock-tumbling"
+   ]
+  },
+  {
+   "id": "faceted-window",
+   "area": "Lapidary",
+   "symptom": "Faceted stone looks see-through in the middle or has dark dead areas",
+   "sign": "You can read print through the table (a window), or parts of the stone stay dark when tilted (extinction).",
+   "causes": [
+    {
+     "c": "Pavilion angles too shallow, below the gem's critical angle, so light escapes through the back.",
+     "fix": "Recut the pavilion steeper, to the design's angle for the gem's RI (about 43° for quartz)."
+    },
+    {
+     "c": "Pavilion too steep, so light reflects out the side and leaves dark areas.",
+     "fix": "Check the design's angles; recut slightly shallower."
+    },
+    {
+     "c": "Design meant for a different RI.",
+     "fix": "Use a design with angles for your gem's RI."
+    }
+   ],
+   "prevent": [
+    "Check the angle readout before every facet group and match the design to the gem."
+   ],
+   "see": [
+    "faceting",
+    "faceting-fancy"
+   ]
+  },
+  {
+   "id": "meetpoints-off",
+   "area": "Lapidary",
+   "symptom": "Facets don't meet: corners are open or overcut",
+   "sign": "Under a loupe, facet corners leave gaps or run past each other, and the girdle varies in thickness.",
+   "causes": [
+    {
+     "c": "Cutting too much at once on the coarse lap.",
+     "fix": "Cut in short touches and check after each one; bring facets to their points on the finer laps."
+    },
+    {
+     "c": "Index or angle slightly off, or play in the mast.",
+     "fix": "Use the cheater to correct rotation, re-check the angle stop, and tighten the machine."
+    },
+    {
+     "c": "Transfer out of line, so crown and pavilion don't match.",
+     "fix": "Let the glue cure fully in the transfer jig before releasing the first dop."
+    }
+   ],
+   "prevent": [
+    "Follow the design's cutting order and meetpoint notes."
+   ],
+   "see": [
+    "faceting",
+    "dopping"
+   ]
+  },
+  {
+   "id": "cab-edge-chips",
+   "area": "Lapidary",
+   "symptom": "Cabochon edge chips while grinding or setting",
+   "sign": "Small shell-shaped chips round the base or girdle of the stone.",
+   "causes": [
+    {
+     "c": "The back edge was left sharp.",
+     "fix": "Grind a small 30–45° bevel round the back edge before shaping."
+    },
+    {
+     "c": "Bezel pushed against a sharp or thin girdle.",
+     "fix": "Leave a 1–1.5 mm vertical girdle wall and set with even, gentle pressure."
+    },
+    {
+     "c": "Brittle stone ground on too coarse a wheel.",
+     "fix": "Start brittle stones such as opal on 220 or 280."
+    }
+   ],
+   "prevent": [
+    "Always bevel the back edge."
+   ],
+   "see": [
+    "cabochon-cutting",
+    "bezel-setting"
+   ]
+  },
+  {
+   "id": "opal-crazing",
+   "area": "Lapidary",
+   "symptom": "Opal crazes or cracks",
+   "sign": "A web of fine cracks appears across the surface, sometimes days after cutting.",
+   "causes": [
+    {
+     "c": "Heat from dopping, grinding or polishing.",
+     "fix": "Cold dop, keep the wheel wet and stop when the stone feels warm."
+    },
+    {
+     "c": "Unstable opal drying out, often hydrophane or some volcanic opal.",
+     "fix": "Let new rough rest for weeks before cutting and dry hydrophane opal slowly."
+    },
+    {
+     "c": "Sudden temperature change.",
+     "fix": "Avoid moving opal straight from cold water to a warm lamp."
+    }
+   ],
+   "prevent": [
+    "Buy stable opal from known fields and test-cut a piece."
+   ],
+   "see": [
+    "opal-cutting"
+   ]
+  }
+ ]
+}
