@@ -15,7 +15,6 @@ Telchar covers silversmithing, goldsmithing, stone setting, filigree and granula
 - **Practice log:** log an attempt at any guide's practice exercises, tick the self-checks your piece passes, add time and notes. Each attempt is graded (Keep at it, Getting it, Nearly there, Bench-proven) and lists the checks to aim for next time; a fully passed attempt offers to mark the technique mastered. The hall keeps your bench record.
 - **Glossary:** 113 bench words from alloy to yellow ochre, each with the guides that teach it. Every guide lists the glossary words it uses; tap one for its definition. Search finds words too.
 - **Motion diagrams:** every guide diagram has ▶ Play, which redraws it stroke by stroke in the order it was drawn, so a procedure unfolds as it would at the bench (also in bench mode).
-- **Design in the Forge:** ring and setting guides (15 of them) open a design sheet: ring size, metal, profile, width, thickness and, for settings, the stone and its setting, with a live shank weight. Send it as a `.tpiece` file to open in Telchar Forge for Blender.
 - **Search** across every technique, word and age.
 
 ## Install
@@ -42,20 +41,6 @@ Requires JDK 17 and the Android SDK (API 35).
 | `web/` | Browser preview of the app, built from the same content |
 | `tools/validate_codex.py` | Content validator (runs in CI, strict) |
 | `tools/build_web.py` | Builds the browser preview into `web/dist` |
-
-## The .tpiece format
-
-A small JSON file the app sends to the Blender add-on. Units are mm, sizes US; names match the add-on's own lists.
-
-```json
-{ "telchar_piece": 1,
-  "from": { "id": "prong-setting", "title": "Prong setting" },
-  "shank": { "us": 7, "profile": "COMFORT", "width_top": 2.6, "width_bottom": 2.0,
-             "thick_top": 1.8, "thick_bottom": 1.5, "metal": "14k yellow", "finish": "POLISHED" },
-  "stone": { "gem": "Diamond", "shape": "round", "size": 6.5, "ratio": 1, "head": "PRONGS" } }
-```
-
-`stone` is `null` for a plain band. `profile` is one of D, COMFORT, COURT, FLAT, FLAT_COURT, KNIFE; `head` is PRONGS, BEZEL or NONE.
 
 ## Roadmap
 

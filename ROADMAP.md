@@ -18,7 +18,6 @@ Each cycle is one pull request to `main` that keeps CI green (content validator,
 3. **Teach you to see styles.** History is a list of eras; a learner also needs to recognise a style on sight and know which techniques made it.
 4. **Close the loop on practice.** Exercises and self-checks exist, but there is no place to log an attempt, grade it against the checks and see progress over time.
 5. **Show motion.** Static diagrams can't show a hammer angle, a torch path or a graver rock.
-6. **Connect learning to designing.** Going from a guide (a bezel, a claw setting) to a design in the Blender Forge should be one tap.
 
 Existing hobby apps in this space are mostly beading pattern libraries and shallow DIY tutorials; none goes deep on metalsmithing, setting and historical technique, which is Telchar's lane.
 
@@ -32,7 +31,7 @@ Existing hobby apps in this space are mostly beading pattern libraries and shall
 | 4 | **Practice log** ✓ | Log an attempt at any practice exercise with photos, grade it against the guide's self-checks, see attempts over time. Mastery can require a passing logged attempt, so it is earned, not ticked. |
 | 5 | **Glossary everywhere** ✓ | 113 bench terms with "see technique" links; every guide lists the words it uses, tap for the definition; glossary in search. |
 | 6 | **Motion diagrams** ✓ | Animate the existing vector figures step by step (draw-on paths, moving torch and hammer marks) so procedures play like a demonstration. |
-| 7 | **Design in the Forge** ✓ app side (add-on importer to follow in the Blender PR) | From a setting or construction guide, export a parameter file the Blender add-on opens as a starting design (stone size, bezel wall, prong count, metal). Keeps CAD in Blender, where it was moved. |
+| 7 | **Design in the Forge** (dropped) | Built, then removed at your request: no CAD in the app, not even a hand-off to Blender. |
 | 8 | **Polish and accessibility** ✓ Android pass done; web preview parity still to do | Bring Recall and later features to the browser preview; accessibility pass (TalkBack labels, large text), performance on low-end phones. |
 
-Cycles 2 to 5 are content-heavy and can be researched in parallel; 6 and 7 depend on nothing else.
+Cycles 2 to 5 are content-heavy and can be researched in parallel; 6 depends on nothing else.

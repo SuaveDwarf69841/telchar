@@ -271,7 +271,6 @@ fun TechniqueScreen(nav: Nav, id: String) {
             if (t.practice.isNotEmpty()) item { Callout("Practice exercises", t.practice, Forge.Mithril, "▸") }
             if (t.checks.isNotEmpty()) item { Callout("Check your work", t.checks, Forge.Silver, "✓") }
             item(key = "words") { WordsInGuide(t, nav, color, Modifier.padding(horizontal = 16.dp, vertical = 10.dp)) }
-            item(key = "design") { DesignEntry(nav, t, color, Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             item(key = "practice") { PracticeEntry(nav, t, color, Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             if (t.pitfalls.isNotEmpty()) item { Callout("Common failures", t.pitfalls, Forge.Ember, "✕") }
             val problems = codex.troublesFor(t.id)
