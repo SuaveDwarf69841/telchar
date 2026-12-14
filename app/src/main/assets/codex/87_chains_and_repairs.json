@@ -766,7 +766,7 @@
     },
     {
      "t": "Solder",
-     "d": "Solder one side, check the size and shape, then solder the other. Use a solder grade below the original joins.",
+     "d": "Solder one side, check the size and shape, then solder the other. Use a solder grade below the original joins: on 18k, medium for the first join and easy for the second is typical. Keep the head in a wet heat-sink or heat paste and heat from the bottom of the shank up.",
      "f": 0
     },
     {
@@ -790,12 +790,17 @@
     [
      "Cut",
      "Where the shank is still full thickness"
+    ],
+    [
+     "Replace when",
+     "Thinner than ≈ 1 mm at the back"
     ]
    ],
    "pitfalls": [
     "Mismatched alloy shows as a colour band.",
     "Heat reaching the head loosens or damages stones.",
-    "Joints with gaps crack later in wear."
+    "Joints with gaps crack later in wear.",
+    "Soldering a white gold repair with yellow solder: it shows as soon as the rhodium wears."
    ],
    "tips": [
     "Resize at the same time as replacing the shank if needed.",
@@ -891,7 +896,8 @@
      ]
     }
    ],
-   "vq": "Replacing a worn ring shank jewelry tutorial"
+   "vq": "Replacing a worn ring shank jewelry tutorial",
+   "heat": null
   },
   {
    "id": "cold-enamel",

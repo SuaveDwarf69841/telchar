@@ -580,7 +580,7 @@
    "steps": [
     {
      "t": "What it is",
-     "d": "Gold-filled (or rolled gold) is a thick layer of gold, at least 1/20 of the total weight in the US standard, bonded to a brass or copper core. It wears far longer than plating and is much cheaper than solid gold.",
+     "d": "Gold-filled (or rolled gold) is a thick layer of gold, at least 10k and at least 1/20 of the total weight in the US standard, mechanically bonded to a brass or copper core. A 14/20 marking means 1/20 of the weight is 14k gold. Gold overlay or rolled gold plate carries less, from 1/40 up to just under 1/20. It wears far longer than plating and is much cheaper than solid gold.",
      "f": 0
     },
     {
@@ -624,6 +624,22 @@
     [
      "Core",
      "Usually brass"
+    ],
+    [
+     "Gold overlay / RGP",
+     "1/40 to under 1/20 by weight"
+    ],
+    [
+     "Minimum karat",
+     "10k (US)"
+    ],
+    [
+     "Gold plate (US)",
+     "≥ 0.175 µm"
+    ],
+    [
+     "Vermeil (US)",
+     "≥ 2.5 µm gold over sterling"
     ]
    ],
    "pitfalls": [
@@ -633,7 +649,8 @@
    ],
    "tips": [
     "Ideal for wire-wrapped and chain work at a lower price point.",
-    "Rolled gold is a similar idea with a thinner gold layer."
+    "Rolled gold is a similar idea with a thinner gold layer.",
+    "'Rolled gold' marks on Victorian and Edwardian pieces often mean very thin layers; test before quoting a repair."
    ],
    "safety": [
     "Ventilate when soldering; the brass core contains zinc."
@@ -725,7 +742,8 @@
      ]
     }
    ],
-   "vq": "Working with gold-filled and rolled gold jewelry tutorial"
+   "vq": "Working with gold-filled and rolled gold jewelry tutorial",
+   "heat": null
   },
   {
    "id": "laser-welding",

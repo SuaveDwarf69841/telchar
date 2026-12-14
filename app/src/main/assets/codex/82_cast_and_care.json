@@ -381,7 +381,7 @@
     },
     {
      "t": "How the mercury was driven off",
-     "d": "The piece was heated over a charcoal fire so the mercury evaporated, leaving a matt layer of gold bonded to the surface. The mercury fumes poisoned many gilders."
+     "d": "The piece was heated over a charcoal fire so the mercury evaporated (mercury boils at 357 °C), leaving a matt layer of gold bonded to the surface. The mercury fumes poisoned many gilders: the bronze-maker Ravrio left money in 1814 for a prize for a safer gilding workshop, won by the chemist d'Arcet with a ventilated furnace."
     },
     {
      "t": "How it was finished",
@@ -404,6 +404,18 @@
     [
      "In use",
      "Antiquity to the 19th century"
+    ],
+    [
+     "Mercury boils",
+     "357 °C"
+    ],
+    [
+     "Layer",
+     "Several µm, thicker than plate"
+    ],
+    [
+     "Modern stand-in",
+     "Vermeil or keum-boo"
     ]
    ],
    "pitfalls": [
@@ -412,7 +424,8 @@
    ],
    "tips": [
     "For a gold finish today, use electroplating (vermeil) or keum-boo.",
-    "When repairing old gilded pieces, avoid heat near the gilding and ask a conservator."
+    "When repairing old gilded pieces, avoid heat near the gilding and ask a conservator.",
+    "Ormolu (French gilt bronze) furniture mounts and Byzantine and medieval altar silver are classic fire-gilded work."
    ],
    "safety": [
     "Never attempt mercury gilding.",
@@ -478,7 +491,14 @@
      ]
     }
    ],
-   "vq": "fire gilding mercury history"
+   "vq": "fire gilding mercury history",
+   "heat": [
+    [
+     "Mercury boils off",
+     357,
+     "muted"
+    ]
+   ]
   },
   {
    "id": "organic-casting",
