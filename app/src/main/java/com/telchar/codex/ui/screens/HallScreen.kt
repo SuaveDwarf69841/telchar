@@ -27,6 +27,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -48,6 +49,7 @@ import com.telchar.codex.ui.components.Plate
 import com.telchar.codex.ui.components.PlateShape
 import com.telchar.codex.ui.components.ScreenBox
 import com.telchar.codex.ui.components.SectionTitle
+import com.telchar.codex.ui.components.levelName
 import com.telchar.codex.ui.theme.Forge
 import java.time.LocalDate
 
@@ -65,6 +67,9 @@ fun HallScreen(nav: Nav) {
         val list = codex.techniques
         if (list.isEmpty()) null else list[(LocalDate.now().toEpochDay() % list.size).toInt()]
     }
+
+    var showAllPaths by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
+    var showAllMarked by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
 
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
@@ -96,8 +101,9 @@ fun HallScreen(nav: Nav) {
                     )
                 }
             }
+            item(key = "next-move") { NextMove(nav, featured) }
             item {
-                Plate(Modifier.padding(horizontal = 16.dp), accent = Forge.Ember) {
+                Plate(Modifier.padding(horizontal = 16.dp).padding(top = 12.dp), accent = Forge.Ember) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         MasteryRing(ratio, Modifier.size(92.dp))
                         Spacer(Modifier.width(18.dp))
@@ -118,32 +124,16 @@ fun HallScreen(nav: Nav) {
                     }
                 }
             }
-            item { RecallPlate(nav) }
-            item {
+            item(key = "tools") {
+                // three bench tools side by side: one glance, one tap, instead of three tall cards to scroll past
                 val attempts by com.telchar.codex.ui.LocalPractice.current.attempts
-                Plate(Modifier.padding(horizontal = 16.dp).padding(top = 12.dp).testTag("practice-log"), accent = Forge.Silver, onClick = { nav.practiceLog() }) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Column(Modifier.weight(1f)) {
-                            Eyebrow("Practice log", color = Forge.Silver)
-                            Spacer(Modifier.height(4.dp))
-                            Text(if (attempts.isEmpty()) "Log your first attempt" else "${attempts.size} attempts logged", style = MaterialTheme.typography.titleLarge, color = Forge.Text)
-                            Text("Grade your pieces against each guide's checks", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
-                        }
-                        Text("Open ›", style = MaterialTheme.typography.labelLarge, color = Forge.Silver)
-                    }
-                }
-            }
-            item {
-                Plate(Modifier.padding(horizontal = 16.dp).padding(top = 12.dp).testTag("troubles"), accent = Forge.Ember, onClick = { nav.troubleshooter() }) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Column(Modifier.weight(1f)) {
-                            Eyebrow("Troubleshooter", color = Forge.Ember)
-                            Spacer(Modifier.height(4.dp))
-                            Text("What went wrong?", style = MaterialTheme.typography.titleLarge, color = Forge.Text)
-                            Text("${codex.troubles.size} bench problems, causes and fixes", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
-                        }
-                        Text("Diagnose ›", style = MaterialTheme.typography.labelLarge, color = Forge.Ember)
-                    }
+                Row(Modifier.padding(horizontal = 16.dp).padding(top = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    RecallTile(nav, Modifier.weight(1f))
+                    ToolTile(
+                        "Practice", if (attempts.isEmpty()) "—" else "${attempts.size}", if (attempts.isEmpty()) "Log a first piece" else "attempts logged",
+                        "Log ›", Forge.Silver, Modifier.weight(1f).testTag("practice-log"),
+                    ) { nav.practiceLog() }
+                    ToolTile("Troubles", "${codex.troubles.size}", "What went wrong?", "Diagnose ›", Forge.Ember, Modifier.weight(1f).testTag("troubles")) { nav.troubleshooter() }
                 }
             }
             val recentList = recent.mapNotNull { codex.technique(it) }.take(3)
@@ -161,7 +151,9 @@ fun HallScreen(nav: Nav) {
                         SectionTitle("Learning paths", "Guided curriculum", accent = Forge.Mithril)
                     }
                 }
-                items(codex.paths) { p ->
+                val ordered = codex.paths.sortedByDescending { p -> val d = p.steps.count { it in mastered }; if (d in 1 until p.steps.size) 1 else 0 }
+                val shown = if (showAllPaths || ordered.size <= 5) ordered else ordered.take(4)
+                items(shown, key = { "path-" + it.id }) { p ->
                     val color = Color(p.accent)
                     val done = p.steps.count { it in mastered }
                     val next = p.steps.firstOrNull { it !in mastered }?.let { codex.technique(it) }
@@ -186,6 +178,9 @@ fun HallScreen(nav: Nav) {
                         )
                     }
                 }
+            }
+            if (codex.paths.size > 5) item(key = "paths-more") {
+                MoreToggle(showAllPaths, codex.paths.size - 4, "paths") { showAllPaths = !showAllPaths }
             }
             item {
                 Column(Modifier.padding(start = 20.dp, top = 22.dp, bottom = 8.dp)) {
@@ -223,8 +218,11 @@ fun HallScreen(nav: Nav) {
                         SectionTitle("Marked to study", "Your queue", accent = Forge.Rose)
                     }
                 }
-                items(markedList) { t ->
+                items(if (showAllMarked) markedList else markedList.take(3), key = { "marked-" + it.id }) { t ->
                     TechniqueRow(t, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp))
+                }
+                if (markedList.size > 3) item(key = "marked-more") {
+                    MoreToggle(showAllMarked, markedList.size - 3, "marked") { showAllMarked = !showAllMarked }
                 }
             }
         }
@@ -292,9 +290,37 @@ internal fun MasteryRing(ratio: Float, modifier: Modifier) {
 }
 
 
-/** Today's spaced-repetition review: how many cards are due and how many new ones wait. */
+/** "Show N more" under a list that is cut short so the page stays scannable. */
 @Composable
-private fun RecallPlate(nav: Nav) {
+private fun MoreToggle(open: Boolean, hidden: Int, what: String, toggle: () -> Unit) {
+    Text(
+        if (open) "Show fewer ▴" else "Show $hidden more $what ▾",
+        style = MaterialTheme.typography.labelLarge,
+        color = Forge.Mithril,
+        modifier = Modifier
+            .padding(horizontal = 16.dp, vertical = 4.dp)
+            .fillMaxWidth()
+            .clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = toggle)
+            .padding(horizontal = 4.dp, vertical = 12.dp),
+    )
+}
+
+/** One compact tool card: a name, one big number, a short line and the action. */
+@Composable
+private fun ToolTile(name: String, big: String, line: String, action: String, color: Color, modifier: Modifier, onClick: () -> Unit) {
+    Plate(modifier, accent = color, onClick = onClick, padding = 12.dp) {
+        Text(name.uppercase(), style = MaterialTheme.typography.labelSmall, color = color, maxLines = 1)
+        Spacer(Modifier.height(6.dp))
+        Text(big, style = MaterialTheme.typography.headlineMedium, color = Forge.Text, maxLines = 1)
+        Text(line, style = MaterialTheme.typography.labelSmall, color = Forge.Muted, maxLines = 2, minLines = 2)
+        Spacer(Modifier.height(8.dp))
+        Text(action, style = MaterialTheme.typography.labelLarge, color = color, maxLines = 1)
+    }
+}
+
+/** Today's spaced-repetition review as a tile: how many cards are due, or how many new ones wait. */
+@Composable
+private fun RecallTile(nav: Nav, modifier: Modifier) {
     val codex = LocalCodex.current
     val entries by com.telchar.codex.ui.LocalRecall.current.entries
     val studied = studiedTechniques()
@@ -303,28 +329,79 @@ private fun RecallPlate(nav: Nav) {
     val fresh = remember(studied, entries) {
         studied.mapNotNull(codex::technique).sumOf { t -> com.telchar.codex.data.Recall.cardsFor(t, codex).count { it.id !in entries } }
     }
-    val learned = entries.values.count { it.box >= com.telchar.codex.data.Recall.LEARNED_BOX }
-    Plate(Modifier.padding(horizontal = 16.dp).padding(top = 12.dp).testTag("recall"), accent = Forge.Mithril, onClick = { nav.recall() }) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Column(Modifier.weight(1f)) {
-                Eyebrow("Recall · spaced repetition", color = Forge.Mithril)
-                Spacer(Modifier.height(4.dp))
-                Text(
-                    when {
-                        due > 0 -> "$due card${if (due == 1) "" else "s"} due"
-                        fresh > 0 -> "${minOf(fresh, 8)} new cards ready"
-                        else -> "All caught up"
-                    },
-                    style = MaterialTheme.typography.titleLarge,
-                    color = Forge.Text,
-                )
-                Text(
-                    "${entries.size} in your deck · $learned held long-term",
-                    style = MaterialTheme.typography.labelMedium,
-                    color = Forge.Muted,
-                )
-            }
-            Text("Review ›", style = MaterialTheme.typography.labelLarge, color = Forge.Mithril)
+    val (big, line) = when {
+        due > 0 -> "$due" to "card${if (due == 1) "" else "s"} due today"
+        fresh > 0 -> "${minOf(fresh, 8)}" to "new cards ready"
+        else -> "✓" to "All caught up"
+    }
+    ToolTile("Recall", big, line, "Review ›", Forge.Mithril, modifier.testTag("recall")) { nav.recall() }
+}
+
+private class Move(val why: String, val title: String, val detail: String, val action: String, val color: Color, val fraction: Float?, val go: () -> Unit)
+
+/**
+ * The single most useful thing to do now, chosen for you: finish the guide you were halfway
+ * through, else clear today's recall cards, else take the next step on a learning path.
+ * One clear action at the top beats a page of equal choices when it's hard to get started.
+ */
+@Composable
+private fun NextMove(nav: Nav, featured: com.telchar.codex.data.Technique?) {
+    val codex = LocalCodex.current
+    val progress = LocalProgress.current
+    val mastered by progress.mastered
+    val checks by progress.stepChecks
+    val recent by com.telchar.codex.ui.LocalJournal.current.recent
+    val entries by com.telchar.codex.ui.LocalRecall.current.entries
+    val due = com.telchar.codex.data.Recall.dueCount(entries, com.telchar.codex.data.RecallStore.epochDay())
+
+    val halfway = recent.mapNotNull(codex::technique).firstOrNull { t ->
+        t.id !in mastered && t.steps.isNotEmpty() && t.steps.indices.any { "${t.id}#$it" in checks } && t.steps.indices.any { "${t.id}#$it" !in checks }
+    }
+    val pathStep = codex.paths.firstNotNullOfOrNull { p ->
+        val done = p.steps.count { it in mastered }
+        if (done in 1 until p.steps.size) p.steps.firstOrNull { it !in mastered }?.let(codex::technique)?.let { p to it } else null
+    } ?: codex.paths.firstOrNull()?.let { p -> p.steps.firstOrNull { it !in mastered }?.let(codex::technique)?.let { p to it } }
+
+    val move = when {
+        halfway != null -> {
+            val done = halfway.steps.indices.count { "${halfway.id}#$it" in checks }
+            val color = codex.discipline(halfway.discipline)?.let { Color(it.accent) } ?: Forge.Mithril
+            Move("Pick up where you stopped", halfway.title, "Step ${done + 1} of ${halfway.steps.size} is next", "Back to the bench ›", color, done / halfway.steps.size.toFloat()) { nav.bench(halfway.id) }
         }
+        due > 0 -> Move("Keep it fresh", "$due recall card${if (due == 1) "" else "s"} due", "About ${maxOf(1, due / 4)} min · short and done", "Start review ›", Forge.Mithril, null) { nav.recall() }
+        pathStep != null -> {
+            val (p, t) = pathStep
+            Move("Next on ${p.name}", t.title, listOf(t.time, levelName(t.level)).filter { it.isNotBlank() }.joinToString(" · "), "Open the guide ›", Color(p.accent), p.steps.count { it in mastered } / p.steps.size.coerceAtLeast(1).toFloat()) { nav.technique(t.id) }
+        }
+        featured != null -> Move("Today at the bench", featured.title, featured.time, "Open the guide ›", Forge.Gold, null) { nav.technique(featured.id) }
+        else -> null
+    } ?: return
+
+    Plate(Modifier.padding(horizontal = 16.dp).testTag("next-move"), accent = move.color, onClick = move.go, padding = 18.dp) {
+        Eyebrow("Your next move", color = move.color)
+        Spacer(Modifier.height(10.dp))
+        Text(move.why, style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
+        Spacer(Modifier.height(2.dp))
+        Text(move.title, style = MaterialTheme.typography.headlineSmall, color = Forge.Text, maxLines = 2)
+        if (move.detail.isNotBlank()) {
+            Spacer(Modifier.height(4.dp))
+            Text(move.detail, style = MaterialTheme.typography.bodyMedium, color = Forge.Body)
+        }
+        move.fraction?.let { f ->
+            Spacer(Modifier.height(12.dp))
+            androidx.compose.material3.LinearProgressIndicator(
+                progress = { f }, modifier = Modifier.fillMaxWidth().height(4.dp),
+                color = move.color, trackColor = Forge.Line, drawStopIndicator = {},
+            )
+        }
+        Spacer(Modifier.height(14.dp))
+        Box(
+            Modifier
+                .fillMaxWidth()
+                .background(move.color.copy(alpha = 0.16f), com.telchar.codex.ui.components.SmallPlate)
+                .border(1.dp, move.color.copy(alpha = 0.7f), com.telchar.codex.ui.components.SmallPlate)
+                .padding(vertical = 12.dp),
+            contentAlignment = Alignment.Center,
+        ) { Text(move.action, style = MaterialTheme.typography.labelLarge, color = move.color, fontWeight = FontWeight.SemiBold) }
     }
 }

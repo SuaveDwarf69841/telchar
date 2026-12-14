@@ -109,7 +109,7 @@ class SmokeTest {
 
     @Test fun recall() {
         // a fresh install has studied nothing, so the deck starts from the first learning path
-        sees("Recall · spaced repetition"); tap("Review ›"); sees("Card 1 of", substring = true)
+        sees("Recall"); tap("Review ›"); sees("Card 1 of", substring = true)
         rule.onNodeWithTag("option-0").performClick(); sees("Next ›"); shot("10-recall")
     }
 

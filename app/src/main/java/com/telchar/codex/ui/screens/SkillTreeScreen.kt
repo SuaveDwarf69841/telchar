@@ -390,9 +390,12 @@ private fun TreeMap(
     val extent = remember(tree) { tree.nodes.maxOf { hypot(it.x, it.y) } + 4f }
     var width by remember { mutableFloatStateOf(1f) }
     val coreView = 6.5f
-    val pulse by androidx.compose.animation.core.rememberInfiniteTransition(label = "ready").animateFloat(
-        0.2f, 1f, androidx.compose.animation.core.infiniteRepeatable(androidx.compose.animation.core.tween(1300), androidx.compose.animation.core.RepeatMode.Reverse), label = "pulse",
+    // the ready-to-learn pulse is a slow breathe, not a blink, and holds still under "Remove animations"
+    val still = com.telchar.codex.ui.theme.rememberReduceMotion()
+    val breathe by androidx.compose.animation.core.rememberInfiniteTransition(label = "ready").animateFloat(
+        0.35f, 1f, androidx.compose.animation.core.infiniteRepeatable(androidx.compose.animation.core.tween(2200), androidx.compose.animation.core.RepeatMode.Reverse), label = "pulse",
     )
+    val pulse = if (still) 0.8f else breathe
     fun minPpu() = width / (2 * extent * 1.1f)
     Box(
         Modifier

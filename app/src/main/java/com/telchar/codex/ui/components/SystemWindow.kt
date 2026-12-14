@@ -221,7 +221,8 @@ fun BoxScope.SystemAlerts() {
             delay(300)
         }
     }
-    if (expPop > 0) {
+    val still = com.telchar.codex.ui.theme.rememberReduceMotion()
+    if (expPop > 0 && !still) {
         val a = remember(expPop) { Animatable(0f) }
         LaunchedEffect(expPop) { a.animateTo(1f, androidx.compose.animation.core.tween(1000)) }
         if (a.value < 1f) Text(
@@ -243,7 +244,7 @@ fun BoxScope.SystemAlerts() {
     }
     rankUp?.let { s ->
         val pop = remember(s) { Animatable(0.3f) }
-        LaunchedEffect(s) { pop.animateTo(1f, spring(dampingRatio = 0.45f, stiffness = Spring.StiffnessLow)) }
+        LaunchedEffect(s) { if (still) pop.snapTo(1f) else pop.animateTo(1f, spring(dampingRatio = 0.45f, stiffness = Spring.StiffnessLow)) }
         Column(
             Modifier.fillMaxSize()
                 .background(Brush.radialGradient(listOf(Color(0xF23C1808), Color(0xF7040609))))
