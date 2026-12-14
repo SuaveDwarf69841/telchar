@@ -115,7 +115,7 @@ fun SkillTreeScreen(nav: Nav) {
                         RankHex(standing.rank.letter)
                         Spacer(Modifier.width(14.dp))
                         Column {
-                            Eyebrow("Smith · Lv. ${standing.mastered}", color = Forge.Mithril)
+                            Eyebrow("Smith · Lv. ${com.telchar.codex.data.Forge.level(com.telchar.codex.ui.components.rememberExp()).level}", color = Forge.Mithril)
                             Text(standing.rank.name, style = MaterialTheme.typography.headlineSmall, color = Forge.Text)
                             Text("Rank ${standing.rank.letter} · ${standing.mastered} / ${standing.total} skills".uppercase(), style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                         }
@@ -147,6 +147,8 @@ fun SkillTreeScreen(nav: Nav) {
                         )
                     }
                     progress.title.value?.let { Text("TITLE · ${it.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Forge.Gold) }
+                    Spacer(Modifier.height(8.dp))
+                    com.telchar.codex.ui.components.LevelLine(com.telchar.codex.ui.components.rememberExp())
                     val next = standing.next
                     Spacer(Modifier.height(8.dp))
                     if (next != null) {
@@ -163,6 +165,7 @@ fun SkillTreeScreen(nav: Nav) {
                     }
                 }
             }
+            item(key = "attributes") { com.telchar.codex.ui.components.AttributeSheet(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             item(key = "daily") {
                 val log by progress.log
                 val daily by progress.daily

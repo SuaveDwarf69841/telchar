@@ -110,6 +110,7 @@ fun HallScreen(nav: Nav) {
                     )
                 }
             }
+            item(key = "status") { com.telchar.codex.ui.components.SmithStrip({ nav.tab("tree") }, Modifier.padding(horizontal = 16.dp).padding(bottom = 12.dp)) }
             item(key = "next-move") { NextMove(nav, featured) }
             item {
                 Plate(Modifier.padding(horizontal = 16.dp).padding(top = 12.dp), accent = Forge.Ember) {

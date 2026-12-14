@@ -179,7 +179,7 @@ fun BoxScope.SystemAlerts() {
         last = mastered
         val id = added.firstOrNull() ?: return@LaunchedEffect
         val after = standing(mastered)
-        queue += "Skill mastered · ${codex.technique(id)?.title ?: id}" to "Lv. ${before.mastered} → Lv. ${after.mastered} · +100 EXP"
+        queue += "Skill mastered · ${codex.technique(id)?.title ?: id}" to "+100 EXP · ${after.mastered} of ${after.total} skills on the grid"
         com.telchar.codex.data.Forge.rollLoot(id, id in tree.capstones, progress.loot.value)?.let { progress.addLoot(it); queue += "Loot dropped · Title: $it" to "Equipped. Change it on the Achievements page" }
         if (after.index > before.index) rankUp = after
         if (id in goal && tree.route(goal).all { it in mastered }) progress.questFinished()
@@ -187,6 +187,26 @@ fun BoxScope.SystemAlerts() {
     LaunchedEffect(steps.size) {
         if (steps.size > lastSteps) { expPop++ }
         lastSteps = steps.size
+    }
+    // level-ups: frequent early on, each one announced, so progress is felt session by session
+    val exp = rememberExp()
+    var lastLevel by remember { mutableStateOf(com.telchar.codex.data.Forge.level(exp).level) }
+    LaunchedEffect(exp) {
+        val lv = com.telchar.codex.data.Forge.level(exp)
+        if (lv.level > lastLevel) queue += "Level up · Lv. ${lv.level}" to "${lv.need} EXP to the next level"
+        lastLevel = lv.level
+    }
+    // once a day the System greets you and points at today's quests
+    LaunchedEffect(Unit) {
+        val prefs = ctx.getSharedPreferences("telchar_system", android.content.Context.MODE_PRIVATE)
+        val day = com.telchar.codex.data.today()
+        if (prefs.getString("greeted", null) != day) {
+            prefs.edit().putString("greeted", day).apply()
+            delay(1200)
+            val away = com.telchar.codex.data.Forge.daysAway(log)
+            queue += (if (away >= 3) "Welcome back, Smith" else "Daily quests have arrived") to
+                (if (away >= 3) "the forge kept warm · your streak resumes today" else "three quests on the Tree tab · +50 EXP for all three")
+        }
     }
     // Daily bonus and achievements, checked whenever anything changes.
     // Forge timer: tick, embers and the finish reward.
