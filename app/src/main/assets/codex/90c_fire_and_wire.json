@@ -23,11 +23,11 @@
    "steps": [
     {
      "t": "What it is",
-     "d": "Cannetille is a 19th-century filigree style using tightly coiled wire springs, spirals and granules, built up into raised, lacy gold work. It was popular in Georgian and early Victorian jewellery."
+     "d": "Cannetille is a 19th-century filigree style using tightly coiled wire springs, spirals and granules, built up into raised, lacy gold work. It was popular in late Georgian and early Victorian jewellery, roughly 1815 to 1840, and the word comes from the French for coiled gold thread used in embroidery."
     },
     {
      "t": "Make coils",
-     "d": "Wind fine gold or silver wire, about 0.25 to 0.4 mm, tightly round a thin steel mandrel to make long springs. Slide them off and anneal.",
+     "d": "Wind fine gold or silver wire, about 0.25 to 0.4 mm, tightly round a thin steel mandrel or a needle to make long springs. Slide them off and anneal.",
      "f": 0
     },
     {
@@ -36,20 +36,24 @@
     },
     {
      "t": "Make granules and wire spirals",
-     "d": "Make small granules by melting snippets, and flat spirals of round wire to sit between the coils."
+     "d": "Make small granules by melting equal snippets on charcoal, and flat spirals of round wire to sit between the coils."
     },
     {
      "t": "Build on a frame",
-     "d": "Make a frame or a domed base plate. Arrange coils, spirals and granules in tight patterns so each piece touches its neighbours.",
+     "d": "Make a frame or a domed base plate of 0.4–0.5 mm sheet. Arrange coils, spirals and granules in tight patterns so each piece touches its neighbours.",
      "f": 0
     },
     {
      "t": "Solder",
-     "d": "Flux, dust with filigree solder powder or use paillons, and heat evenly from below until the solder runs. Keep heat even; coils melt fast."
+     "d": "Flux, dust with filigree solder powder or use tiny paillons, and heat the base evenly from below until the solder runs. The solder is drawn up into the coils; keep the flame off them."
     },
     {
      "t": "Build in layers",
-     "d": "Cannetille is often built in tiers, with a rosette on top of a ring of coils. Solder each tier with a lower-melting solder."
+     "d": "Cannetille is often built in tiers, with a rosette on top of a ring of coils. Solder each tier with a lower-melting solder, hard first, then medium, then easy."
+    },
+    {
+     "t": "Set the stones",
+     "d": "Stones sit in raised collets soldered on last, with the coils packed round their bases."
     },
     {
      "t": "Finish",
@@ -68,16 +72,28 @@
     [
      "Period",
      "Late Georgian, ~1820–1840"
+    ],
+    [
+     "Tiers",
+     "Hard, then medium, then easy solder"
+    ],
+    [
+     "Base",
+     "0.4–0.5 mm sheet, often domed"
     ]
    ],
    "pitfalls": [
     "Too much solder floods the coils and loses the texture.",
     "Loose coils spring apart when heated; wind them tight.",
-    "Fine wire melts quickly if the flame is aimed at it."
+    "Fine wire melts quickly if the flame is aimed at it.",
+    "Soldering every tier with the same solder, so the lower tiers slump.",
+    "Coils wound on a mandrel too thick, so they look like springs rather than lace."
    ],
    "tips": [
     "Heat the backing, not the wire; let the solder be drawn up into the coils.",
-    "Practise with silver before using gold."
+    "Practise with silver before using gold.",
+    "Real cannetille is surprisingly light for its size; weigh a pendant when buying antiques.",
+    "Look at the back: period work is usually closed with a thin plate, not left open."
    ],
    "safety": [
     "Use a lamp and magnifier; the work is very fine and strains the eyes."
@@ -100,7 +116,8 @@
    ],
    "checks": [
     "Coils are tight and even.",
-    "Solder holds every coil without filling it."
+    "Solder holds every coil without filling it.",
+    "Each tier is crisp and no lower coil has filled with solder."
    ],
    "figs": [
     {
@@ -267,7 +284,19 @@
      ]
     }
    ],
-   "vq": "cannetille filigree"
+   "vq": "cannetille filigree",
+   "heat": [
+    [
+     "18k Y medium flows",
+     760,
+     "ember"
+    ],
+    [
+     "18k Y hard flows",
+     800,
+     "flame"
+    ]
+   ]
   },
   {
    "id": "grisaille",
