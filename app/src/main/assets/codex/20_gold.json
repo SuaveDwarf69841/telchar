@@ -24,29 +24,33 @@
    "steps": [
     {
      "t": "Calculate the charge",
-     "d": "For a target karat K and total weight W: fine gold needed = W × K ÷ 24, alloy = W − gold. To alloy down existing 24k of weight G: alloy to add = G × (24 ÷ K − 1). Example: 10 g of 18k needs 7.50 g fine gold + 2.50 g alloy.",
+     "d": "For a target karat K and total weight W: fine gold needed = W × K ÷ 24, alloy = W − gold. To alloy down existing 24k of weight G: alloy to add = G × (24 ÷ K − 1). Example: 10 g of 18k needs 7.50 g fine gold + 2.50 g alloy. To change the karat of scrap, work in fine-gold content, not karats: 6 g of 14k holds 6 × 0.585 = 3.51 g of gold, and to bring it up to 18k you need F grams of fine gold where (3.51 + F) ÷ (6 + F) = 0.75, so F = 3.96 g.",
      "f": 0
     },
     {
      "t": "Weigh everything",
-     "d": "Weigh to 0.01 g. Add a few hundredths extra gold (e.g. aim for 750.5 parts per thousand) so tiny losses never put the metal under the legal fineness."
+     "d": "Weigh to 0.01 g. Add a few hundredths extra gold (e.g. aim for 750.5 parts per thousand) so tiny losses never put the metal under the legal fineness. UK hallmarking allows no shortfall at all; the US FTC allows 3 parts per thousand under on solid gold and 7 on soldered work, so a margin above the line is cheap insurance."
     },
     {
      "t": "Prepare crucible and mould",
      "d": "Glaze the crucible with borax. Warm the ingot mould with the torch (to roughly 100–200 °C) and coat it lightly with oil or soot so the ingot releases and does not crack."
     },
     {
-     "t": "Melt alloy first, then gold",
-     "d": "Melt the lower-melting alloy or add everything together with a pinch of borax. Heat with a reducing (slightly fuel-rich) flame to avoid oxidising the copper."
+     "t": "Load and melt the charge",
+     "d": "Put the master alloy in the bottom of the crucible and the fine gold on top, so the gold shields the alloy from the flame and its zinc doesn't boil off. Add a small pinch of borax, no more: excess flux ends up as glassy specks in the ingot. Heat with a big, soft, slightly fuel-rich (reducing) flame that covers the whole crucible, so the copper isn't oxidised."
     },
     {
      "t": "Stir and pour",
-     "d": "When the metal is fully liquid, spinning and mirror-bright, stir with a graphite or carbon rod and pour in one smooth stream into the mould without removing the flame from the crucible lip.",
+     "d": "When the metal is fully liquid, spinning and mirror-bright, stir with a graphite or carbon rod and pour in one smooth stream into the mould without removing the flame from the crucible lip. Pour at about 50 to 100 °C above the alloy's liquidus: for 18k yellow that is around 1000 °C. Too cold and the ingot has cold shuts and laps; much hotter and it picks up gas and burns off zinc.",
      "f": 1
     },
     {
      "t": "Anneal, then roll gradually",
-     "d": "Quench the ingot, anneal, and roll in small reductions (about 10% per pass), annealing every few passes. Check edges for cracks and file them out immediately."
+     "d": "Quench the ingot, anneal, and roll in small reductions (about 10% per pass). Forge a fresh ingot lightly on all faces first to close any surface porosity. Most 18k yellow will take 50% or more reduction before it needs annealing, but anneal earlier on a new ingot and on rose or white alloys. Anneal yellow at about 650 °C (dull red in dim light) for a few minutes and quench once the glow has gone. Check edges for cracks and file them out immediately."
+    },
+    {
+     "t": "Weigh and record",
+     "d": "Weigh the finished ingot against the charge. A clean melt loses only a few hundredths of a gram; more means spatter, metal left glazed in the crucible or zinc burnt off. Tag the stock with karat, colour, recipe and date: once rolled, 14k and 18k yellow look the same."
     }
    ],
    "specs": [
@@ -81,6 +85,26 @@
     [
      "Pour above liquidus",
      "≈ +100 °C"
+    ],
+    [
+     "Tolerance (UK)",
+     "No shortfall allowed"
+    ],
+    [
+     "Tolerance (US FTC)",
+     "−3 ‰ solid, −7 ‰ with solder"
+    ],
+    [
+     "Fine gold in 10 g of 14k",
+     "5.85 g"
+    ],
+    [
+     "18k yellow melting range",
+     "≈ 870–905 °C"
+    ],
+    [
+     "Reduction between anneals",
+     "Up to ≈ 50–70% (18k yellow)"
     ]
    ],
    "heat": [
@@ -103,25 +127,36 @@
      "Fine gold melts",
      1064,
      "red"
+    ],
+    [
+     "Quench yellow gold once below",
+     500,
+     "muted"
     ]
    ],
    "pitfalls": [
     "Porous ingots from oxidised copper, dirty scrap or a cold mould.",
     "Cracks from rolling too much per pass or rolling an unannealed ingot.",
-    "Mixing unknown scrap (solder, white gold, filled metal) into a fresh alloy contaminates it permanently."
+    "Mixing unknown scrap (solder, white gold, filled metal) into a fresh alloy contaminates it permanently.",
+    "Overheating the melt: zinc burns off, the colour shifts and the ingot gasses up.",
+    "Too much borax in the crucible, trapped as glassy specks in the ingot."
    ],
    "tips": [
     "Buy master alloys from a refiner; they are deoxidised and give reliable colour and workability.",
     "Keep gold scrap of each karat and colour in labelled jars.",
-    "Red and rose golds should be quenched straight from annealing; slow cooling can leave them brittle."
+    "Red and rose golds should be quenched straight from annealing; slow cooling can leave them brittle.",
+    "To change the karat of scrap, add up the fine gold it holds first, then solve for the gold or alloy to add.",
+    "Keep a melting log: date, charge weights, ingot weight, karat and any problems. It shows which recipes and habits work."
    ],
    "safety": [
     "Wear eye protection and closed shoes when pouring; molten metal spatters on damp moulds.",
-    "Never pour into a cold, wet or rusty mould."
+    "Never pour into a cold, wet or rusty mould.",
+    "Zinc-bearing alloys give off white zinc oxide fume when overheated: ventilate and don't breathe it."
    ],
    "eras": [
     "ancient-egypt",
-    "pre-columbian"
+    "pre-columbian",
+    "bronze-age"
    ],
    "related": [
     "gold-soldering",
@@ -465,11 +500,13 @@
    ],
    "practice": [
     "Calculate and alloy 5 g of 14k gold, then check the weight before and after melting.",
-    "Roll your alloy into a strip and make a band."
+    "Roll your alloy into a strip and make a band.",
+    "Raise 5 g of 9k scrap to 14k with fine gold: calculate the addition, alloy it and check the result by weight."
    ],
    "checks": [
     "Your calculation is right: fine gold weight divided by total weight matches the karat.",
-    "The metal works without cracking."
+    "The metal works without cracking.",
+    "The ingot weighs within a few hundredths of a gram of the charge."
    ],
    "vq": "alloying karat gold melting"
   },
@@ -494,24 +531,24 @@
    "steps": [
     {
      "t": "Use karat solders",
-     "d": "Gold is joined with gold solder of the same karat and colour, so the joint matches and the piece can be hallmarked. Solders come in hard, medium and easy grades for each karat.",
+     "d": "Gold is joined with gold solder of the same karat and colour (plumb solder), so the joint matches and the piece can be hallmarked. Solders come in hard, medium and easy grades for each karat, and some makers add extra easy for repairs. The solder's liquidus must sit at least 20 to 50 °C below the solidus of the gold it joins.",
      "f": 0
     },
     {
      "t": "Know the temperatures",
-     "d": "Gold solders flow at higher temperatures than silver solders and closer to the gold's own melting point. 18 ct yellow solders flow at roughly 720 °C (easy) to 800 °C (hard), with the gold itself starting to melt at about 895 °C."
+     "d": "Gold solders flow at higher temperatures than silver solders and closer to the gold's own melting point. Typical cadmium-free 18k yellow solders melt over about 726–750 °C (easy), 765–781 °C (medium) and 797–804 °C (hard); 14k yellow over 685–728, 757–774 and 795–807 °C. 18k yellow itself starts to melt at about 870 °C, so even hard solder leaves you only 60 or 70 degrees of headroom."
     },
     {
      "t": "Fit tightly",
-     "d": "Gold solder doesn't fill gaps well. Make joints perfectly tight."
+     "d": "Gold solder doesn't fill gaps well. Make joints perfectly tight: hold the seam up to a window and file until no light shows. Solder runs by capillary action into a close joint; a gap fills with a fat line of a slightly different colour that later shows as a pit or a stripe."
     },
     {
      "t": "Flux well",
-     "d": "Flux the joint and the solder. Low-karat golds oxidise; good flux keeps the joint clean."
+     "d": "Flux the joint and the solder. Low-karat golds oxidise; good flux keeps the joint clean. A fluoride paste flux lasts through a long heat; for work that will be heated several times, dip or spray the whole piece with a firecoat (boric acid in alcohol) first."
     },
     {
      "t": "Heat evenly",
-     "d": "Gold conducts heat less than silver, so heat builds locally. Heat the whole area evenly with a softer flame, then concentrate on the joint."
+     "d": "Gold conducts heat far less than silver, so heat builds locally and a corner can melt while the rest is still dark. Heat the whole area evenly with a softer flame, then concentrate on the joint, drawing the solder through from the far side: solder runs towards the hottest metal."
     },
     {
      "t": "Place small pallions",
@@ -520,29 +557,33 @@
     },
     {
      "t": "Pickle and quench",
-     "d": "Quench and pickle as the alloy needs; red and rose golds should be quenched promptly."
+     "d": "Quench and pickle as the alloy needs. Yellow and rose golds go into water as soon as the glow has gone; nickel white gold should cool to black heat (below about 450 °C) first, as quenching it from red can crack it. Warm safety pickle (sodium bisulphate) or citric acid both clean gold."
     },
     {
      "t": "Avoid contamination",
-     "d": "Keep gold away from silver solder, steel and lead. Contamination makes gold brittle."
+     "d": "Keep gold away from silver solder, steel and lead. Even a speck of lead or tin, from old soft solder, pewter or a lead dapping block, makes gold crumble like biscuit when it gets hot. Keep a separate, clean soldering area and block for gold."
+    },
+    {
+     "t": "Plan the solder order",
+     "d": "Write the joints down before you light the torch. Use hard for the first and structural joints (ring seams, collets), medium next, and easy last or for repairs near stones. Many 18k jobs need only hard and medium; keep extra easy for repairs to finished work."
     }
    ],
    "specs": [
     [
-     "18k Y hard flow",
-     "≈ 800 °C"
+     "18k Y hard",
+     "≈ 797–804 °C"
     ],
     [
      "18k Y medium",
-     "≈ 760 °C"
+     "≈ 765–781 °C"
     ],
     [
      "18k Y easy",
-     "≈ 720 °C"
+     "≈ 726–750 °C"
     ],
     [
      "14k Y hard",
-     "≈ 765 °C"
+     "≈ 795–807 °C"
     ],
     [
      "Paillon size",
@@ -551,44 +592,61 @@
     [
      "Joint gap",
      "< 0.05 mm"
+    ],
+    [
+     "14k Y easy",
+     "≈ 685–728 °C"
+    ],
+    [
+     "Solder liquidus",
+     "≥ 20–50 °C below the metal's solidus"
+    ],
+    [
+     "18k yellow starts to melt",
+     "≈ 870 °C"
     ]
    ],
    "heat": [
     [
      "14k Y easy flows",
-     705,
+     730,
      "gold"
     ],
     [
      "18k Y easy flows",
-     720,
+     750,
      "gold"
     ],
     [
      "18k Y medium flows",
-     760,
+     780,
      "ember"
     ],
     [
      "18k Y hard flows",
-     800,
+     805,
      "flame"
     ],
     [
      "18k Y solidus",
-     895,
+     870,
      "red"
     ]
    ],
    "pitfalls": [
     "Using silver solder on gold: grey line, fails assay.",
     "Overheating nickel white gold makes it crack; keep heat even and avoid fast local heating.",
-    "Solder pits caused by zinc boiling out of overheated easy solder."
+    "Solder pits caused by zinc boiling out of overheated easy solder.",
+    "Lead or tin contamination: the gold cracks and crumbles as it heats.",
+    "Using solder of a lower karat than the piece, so it can't be hallmarked at its stamped fineness.",
+    "Quenching nickel white gold from red heat, which can crack it."
    ],
    "tips": [
     "Solder flow temperatures vary by maker; the figures here are typical. Check your supplier's data sheet.",
     "Plumb (karat-correct) solder is required in many hallmarking systems.",
-    "For platinum use platinum solders or fusion welding instead."
+    "For platinum use platinum solders or fusion welding instead.",
+    "Paint yellow ochre or a firecoat over earlier joints so they don't reflow.",
+    "Flow a test paillon on scrap of the same alloy before soldering a valuable job; makers' grades differ by tens of degrees."
    ],
    "safety": [
     "Cadmium-free solders only.",
@@ -609,11 +667,13 @@
    ],
    "practice": [
     "Solder a 9k or 14k gold ring closed with matching solder.",
-    "Solder a sequence of joints with hard, medium and easy gold solder."
+    "Solder a sequence of joints with hard, medium and easy gold solder.",
+    "Build a three-joint piece with hard, medium and easy gold solder in order, and check no earlier joint moved."
    ],
    "checks": [
     "The joint is invisible and the colour matches.",
-    "The joint is full and doesn't show a pit."
+    "The joint is full and doesn't show a pit.",
+    "Earlier joints stayed put through the later heats."
    ],
    "figs": [
     {
@@ -760,24 +820,28 @@
    "steps": [
     {
      "t": "Learn the triangle",
-     "d": "Within the gold–silver–copper system, more silver moves toward green-yellow, more copper toward rose and red. Equal silver and copper gives classic yellow.",
+     "d": "Within the gold–silver–copper system, more silver moves toward green-yellow, more copper toward rose and red. Equal silver and copper gives classic yellow. Copper also hardens the alloy and silver softens it; a few percent of zinc lightens the colour and deoxidises the melt; palladium or nickel bleach it white.",
      "f": 0
     },
     {
      "t": "Typical 18k recipes",
-     "d": "Yellow: 75 Au / 12.5 Ag / 12.5 Cu. Rose: 75 Au / 3–5 Ag / 20–22 Cu. Red: 75 Au / 25 Cu. Green: 75 Au / 25 Ag. White: 75 Au + palladium (and silver), or nickel-based master alloy."
+     "d": "Yellow: 75 Au / 12.5 Ag / 12.5 Cu. Rose: 75 Au / 3–5 Ag / 20–22 Cu. Red: 75 Au / 25 Cu. Green: 75 Au / 25 Ag, which is a pale greenish yellow rather than a true green. White: 75 Au with about 10–15% palladium (and silver), or a nickel-based master alloy. At lower karats the same logic holds, but with more alloy the colours shift further: 9k rose is distinctly pink, 9k yellow pale."
     },
     {
      "t": "Plan heat for mixed colours",
-     "d": "When joining different colours, use the solder of the colour you most need hidden, and solder the highest-melting colour first."
+     "d": "When joining different colours, use the solder of the colour you most need hidden, and solder the highest-melting colour first. Nickel white golds melt highest (about 930–960 °C at 18k) and need white solders that flow higher than yellow ones, so white parts are joined first."
     },
     {
      "t": "Rhodium or not",
-     "d": "Many white golds are faintly yellow and are rhodium plated for a bright white. Palladium white golds are whiter and hypoallergenic; nickel whites are harder and springier but can trigger allergies."
+     "d": "Many white golds are faintly yellow and are rhodium plated for a bright white. Palladium white golds (about 10–15% Pd at 18k) are greyer-white, softer and nickel-free; nickel whites are harder and springier but can trigger allergies."
     },
     {
      "t": "Test and record",
      "d": "Melt small test buttons, roll them flat, polish, and keep them as a colour library with the recipe stamped or noted."
+    },
+    {
+     "t": "Build colour by construction",
+     "d": "Multicolour work is made from separate parts, not one alloy: soldered appliqué leaves, inlaid wire, overlaid sheet, or laminated mokume. Keep the contrast strong: yellow against rose or white reads clearly, yellow against green barely does under warm light."
     }
    ],
    "specs": [
@@ -804,23 +868,40 @@
     [
      "Purple gold",
      "AuAl₂ ≈ 19k, brittle"
+    ],
+    [
+     "Blue gold",
+     "AuIn₂ ≈ 46% Au, brittle"
+    ],
+    [
+     "18k nickel white melts",
+     "≈ 930–960 °C"
+    ],
+    [
+     "18k palladium white",
+     "≈ 10–15% Pd"
     ]
    ],
    "pitfalls": [
     "Red and rose golds become brittle if cooled slowly after annealing (ordering). Quench them.",
     "Nickel white golds crack when stressed or overheated; anneal more often.",
-    "Intermetallic 'purple' and 'blue' golds cannot be formed, only cast and cut or set as inlays."
+    "Intermetallic 'purple' and 'blue' golds cannot be formed, only cast and cut or set as inlays.",
+    "Expecting 18k green gold to look green: it is a pale greenish yellow."
    ],
    "tips": [
     "Russian or 'trinity' rings combine three interlocked bands of white, yellow and rose gold.",
-    "Victorian and American 'Black Hills' gold uses green and rose leaves on yellow."
+    "Victorian and American 'Black Hills' gold uses green and rose leaves on yellow.",
+    "Judge colours in daylight on polished, unplated samples; warm bench light flatters rose and hides green.",
+    "Paris snuffbox makers of the 1750s and 1760s chased boxes in four colours of gold (quatre-couleurs), the high point of colour work.",
+    "Cartier's three-band Trinity ring of 1924 made the white, yellow and rose 'Russian' ring famous."
    ],
    "safety": [
     "Nickel is a common skin allergen: label nickel white gold clearly for customers."
    ],
    "eras": [
     "victorian",
-    "art-deco"
+    "art-deco",
+    "georgian"
    ],
    "related": [
     "karat-alloying",
@@ -955,7 +1036,8 @@
     "Colours are even and match your reference samples.",
     "Each alloy works without cracking."
    ],
-   "vq": "colored gold alloys rose green white"
+   "vq": "colored gold alloys rose green white",
+   "heat": null
   },
   {
    "id": "platinum",

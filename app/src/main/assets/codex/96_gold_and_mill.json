@@ -673,7 +673,7 @@
     },
     {
      "t": "Anneal and quench",
-     "d": "Heat it to a dull red and quench it in water as soon as the glow fades. High-copper golds harden and can turn brittle if left to cool slowly, so don't air-cool them."
+     "d": "Heat it to a dull red (about 650 °C) and quench it in water as soon as the glow fades. Below about 400 °C the gold and copper atoms in copper-rich golds arrange themselves into an ordered lattice that is hard and brittle; this is the 'ordering' that makes slowly cooled red gold crack. Quenching from above that range freezes the soft, disordered state. Don't air-cool it, and don't quench it while it still glows red either."
     },
     {
      "t": "Watch for cracking",
@@ -685,7 +685,7 @@
     },
     {
      "t": "Pickle and clean",
-     "d": "Pickle after every heating. Copper in rose gold forms dark oxide that can leave a pink-brown stain; it polishes away but is easier to prevent with flux."
+     "d": "Pickle after every heating. Copper in rose gold forms dark oxide that can leave a pink-brown stain; it polishes away but is easier to prevent with flux. Many heat-and-pickle cycles also strip copper from the skin (depletion), leaving a blotchy, yellower surface: sand back to the true colour before final polishing."
     },
     {
      "t": "Mix carefully",
@@ -704,16 +704,31 @@
     [
      "Solder",
      "Rose gold solder, same karat"
+    ],
+    [
+     "Ordering range",
+     "Below ≈ 400 °C if cooled slowly"
+    ],
+    [
+     "18k rose",
+     "Au 75 / Cu ≈ 20–22 / Ag ≈ 3–5"
+    ],
+    [
+     "18k red",
+     "Au 75 / Cu 25"
     ]
    ],
    "pitfalls": [
     "Air-cooling after annealing, which makes it brittle.",
     "Yellow solder lines on rose work.",
-    "Cracks from working too hard between anneals."
+    "Cracks from working too hard between anneals.",
+    "Quenching rose gold while it still glows red, which can crack it.",
+    "A blotchy, yellow surface from repeated pickling, mistaken for bad alloy."
    ],
    "tips": [
     "Mark rose gold scrap clearly; it looks like copper when dirty.",
-    "Rose gold in low karats is harder and harder to set stones in."
+    "Rose gold in low karats is harder and harder to set stones in.",
+    "Rose alloys with a few percent silver or zinc order less than pure gold–copper red; ask your refiner for a 'workable' rose."
    ],
    "safety": [
     "Ventilate when soldering; fluxes give off fumes."
@@ -879,7 +894,19 @@
      ]
     }
    ],
-   "vq": "Working rose and red gold jewelry tutorial"
+   "vq": "Working rose and red gold jewelry tutorial",
+   "heat": [
+    [
+     "Anneal 18k rose",
+     650,
+     "muted"
+    ],
+    [
+     "Red gold orders (hardens) below",
+     400,
+     "muted"
+    ]
+   ]
   },
   {
    "id": "solder-colour-matching",
@@ -904,7 +931,7 @@
     },
     {
      "t": "Know the grades",
-     "d": "Solders come in grades by melting point: hard, medium, easy and extra easy for silver, or by carat and grade for gold. Lower-melting silver solders contain more zinc (old ones contained cadmium instead) and are often slightly yellower.",
+     "d": "Solders come in grades by melting point: hard, medium, easy and extra easy for silver, or by carat and grade for gold. Lower-melting silver solders contain more zinc (old ones contained cadmium instead) and are often slightly yellower. Gold solders get their lower melting points from zinc, indium or tin, which also pale the colour, so easy gold solder is the hardest to hide.",
      "f": 0
     },
     {
@@ -925,7 +952,7 @@
     },
     {
      "t": "Check in daylight",
-     "d": "Look at the joint under daylight or a daylight lamp after polishing; warm bench lights hide colour differences."
+     "d": "Look at the joint under daylight or a daylight lamp (around 5000 to 6500 K) after polishing; warm bench lights hide colour differences, especially yellow lines in white gold."
     },
     {
      "t": "Fix a mismatch",
@@ -944,16 +971,30 @@
     [
      "Colour",
      "Matched to the alloy"
+    ],
+    [
+     "18k Y solder ranges",
+     "Easy ≈ 726–750, medium ≈ 765–781, hard ≈ 797–804 °C"
+    ],
+    [
+     "14k Y solder ranges",
+     "Easy ≈ 685–728, medium ≈ 757–774, hard ≈ 795–807 °C"
+    ],
+    [
+     "Plumb solder",
+     "Same karat as the piece: hallmarkable"
     ]
    ],
    "pitfalls": [
     "Using silver solder on gold.",
     "Low-karat solder on a high-karat piece.",
-    "Using easy solder first and having nothing lower left."
+    "Using easy solder first and having nothing lower left.",
+    "Judging colour under a warm bench light, which hides yellow lines in white gold."
    ],
    "tips": [
     "Cut solder into labelled pallions in advance.",
-    "Paint a colour dot on solder strips to tell them apart."
+    "Paint a colour dot on solder strips to tell them apart.",
+    "For a redder solder, a maker raises copper; for a paler one, more silver or zinc. Ask for solder made for your alloy's colour."
    ],
    "safety": [
     "Avoid cadmium-bearing solders; choose cadmium-free."
@@ -976,7 +1017,8 @@
    "checks": [
     "Joints can't be seen.",
     "No earlier joint reflowed.",
-    "Every solder is labelled."
+    "Every solder is labelled.",
+    "Under a daylight lamp no seam line shows at arm's length or under the loupe."
    ],
    "figs": [
     {
@@ -1125,7 +1167,8 @@
      ]
     }
    ],
-   "vq": "Matching solder to metal jewelry tutorial"
+   "vq": "Matching solder to metal jewelry tutorial",
+   "heat": null
   }
  ]
 }
