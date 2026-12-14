@@ -1,0 +1,228 @@
+{
+ "troubles": [
+  {
+   "id": "gold-cracks-rolling",
+   "area": "Gold",
+   "symptom": "Gold cracks at the edges when rolled",
+   "sign": "Splits open along the edges of sheet or wire, or a crack runs across the strip after a few passes.",
+   "causes": [
+    {
+     "c": "Too much reduction since the last anneal, so the metal is work-hardened past its limit.",
+     "fix": "Cut out the crack, anneal at about 650 °C, and roll in passes of about 10%, annealing again as it stiffens."
+    },
+    {
+     "c": "Hidden porosity in the ingot opens up under the rollers.",
+     "fix": "Forge a fresh ingot on all faces before rolling. If cracks keep coming from inside, remelt with clean metal and a hotter mould."
+    },
+    {
+     "c": "Contamination: lead, tin, silicon from emery, or solder in the scrap.",
+     "fix": "Contaminated gold can't be saved at the bench. Send it to a refiner and start again with fresh grain and clean scrap."
+    },
+    {
+     "c": "Red, rose or nickel white alloy cooled the wrong way, so it hardened while cooling.",
+     "fix": "Quench red and rose as soon as the glow has gone; cool nickel white to black heat, then quench."
+    }
+   ],
+   "prevent": [
+    "Forge every new ingot before rolling.",
+    "Never melt lemel or unknown scrap into a working alloy."
+   ],
+   "see": [
+    "karat-alloying",
+    "ingot-making",
+    "gold-stock",
+    "rose-gold"
+   ]
+  },
+  {
+   "id": "red-gold-brittle",
+   "area": "Gold",
+   "symptom": "Rose or red gold snaps after heating",
+   "sign": "A piece that bent nicely before soldering now springs, cracks at a bend, or snaps with a grainy break.",
+   "causes": [
+    {
+     "c": "It cooled slowly through the ordering range below about 400 °C, so the gold–copper lattice ordered and went hard and brittle.",
+     "fix": "Re-anneal to a dull red and quench in water as soon as the red glow has gone."
+    },
+    {
+     "c": "It was quenched while still glowing red, which cracks copper-rich gold from thermal shock.",
+     "fix": "Let the glow fade first. Check for fine cracks with a loupe and cut them out or remake the part."
+    },
+    {
+     "c": "Worked too hard between anneals.",
+     "fix": "Anneal more often than you would for yellow gold, and always before a tight bend or soldering."
+    }
+   ],
+   "prevent": [
+    "Treat every rose and red gold heat as 'wait for the glow to go, then quench'."
+   ],
+   "see": [
+    "rose-gold",
+    "coloured-gold"
+   ]
+  },
+  {
+   "id": "white-gold-cracks",
+   "area": "Gold",
+   "symptom": "Nickel white gold cracks after soldering or pickling",
+   "sign": "Hairline cracks appear near joints, at bends or across a claw, sometimes only after the piece has sat in pickle.",
+   "causes": [
+    {
+     "c": "Locked-in stress from forming or sizing, which nickel white releases as cracks when heated or pickled (stress-corrosion cracking).",
+     "fix": "Give a full anneal before soldering any worked area, and a stress-relief anneal before the final pickle."
+    },
+    {
+     "c": "Quenched from red heat.",
+     "fix": "Let nickel white cool to black heat, below about 450 °C, before quenching."
+    },
+    {
+     "c": "Heated fast and locally with a sharp flame.",
+     "fix": "Bring the whole piece up with a soft, bushy flame, then concentrate on the joint."
+    }
+   ],
+   "prevent": [
+    "Add metal when sizing nickel white up rather than stretching it.",
+    "Use palladium white gold where the design needs a lot of forming."
+   ],
+   "see": [
+    "white-gold",
+    "gold-soldering"
+   ]
+  },
+  {
+   "id": "gold-crumbles",
+   "area": "Gold",
+   "symptom": "Gold crumbles or cracks like biscuit when heated",
+   "sign": "The metal goes grainy and falls apart along the grain, often near one spot, as it reaches soldering heat.",
+   "causes": [
+    {
+     "c": "Lead or tin contamination from soft solder, pewter, a lead block or a shared file.",
+     "fix": "Cut away well past the affected area; the gold that's left can only be trusted after refining."
+    },
+    {
+     "c": "Silicon or sulphur in the melt from emery-laden lemel or a dirty crucible.",
+     "fix": "Refine the metal. Keep a crucible for each gold alloy and melt only clean scrap."
+    }
+   ],
+   "prevent": [
+    "Keep lead, pewter and soft solder off the bench where gold is worked.",
+    "Check every repair for old soft-solder joints before it meets the torch."
+   ],
+   "see": [
+    "gold-soldering",
+    "lemel-and-refining",
+    "karat-alloying"
+   ]
+  },
+  {
+   "id": "gold-colour-wrong",
+   "area": "Gold",
+   "symptom": "Alloyed gold came out the wrong colour",
+   "sign": "A fresh alloy looks redder, greener or paler than the sample it should match.",
+   "causes": [
+    {
+     "c": "A weighing slip in the copper or silver: small changes shift colour a lot.",
+     "fix": "Recheck the recipe sheet and weights; remelt with a correction calculated from the fine-gold content."
+    },
+    {
+     "c": "Zinc or copper burnt off in a long, oxidising melt.",
+     "fix": "Melt fast under a reducing flame with a little borax, and pour as soon as the metal spins."
+    },
+    {
+     "c": "Mixed scrap: a little white or rose gold in a yellow melt.",
+     "fix": "Keep scrap jars by karat and colour. Mixed metal is best sent to the refiner."
+    },
+    {
+     "c": "Judged under warm light, or on a pickled, depleted surface.",
+     "fix": "Compare polished samples in daylight against your colour library."
+    }
+   ],
+   "prevent": [
+    "Keep a labelled sample button of every alloy you make."
+   ],
+   "see": [
+    "coloured-gold",
+    "karat-alloying",
+    "rose-gold"
+   ]
+  },
+  {
+   "id": "gold-under-karat",
+   "area": "Gold",
+   "symptom": "Gold tests under its stamped karat",
+   "sign": "An acid or XRF test, or the assay office, finds the piece below the fineness you stamped.",
+   "causes": [
+    {
+     "c": "Lower-karat or silver solder used on the joints.",
+     "fix": "Re-solder with plumb solder of the same karat, or stamp the piece at the lower fineness."
+    },
+    {
+     "c": "Charge weighed with no margin, then losses in melting.",
+     "fix": "Alloy a few parts per thousand over the standard (for example 750.5 for 18k)."
+    },
+    {
+     "c": "Unknown scrap of a lower karat went into the melt.",
+     "fix": "Test every piece of bought scrap before it goes into a working alloy."
+    }
+   ],
+   "prevent": [
+    "Use plumb solder throughout on work for hallmarking."
+   ],
+   "see": [
+    "solder-colour-matching",
+    "karat-alloying",
+    "gold-testing"
+   ]
+  },
+  {
+   "id": "white-gold-yellowing",
+   "area": "Gold",
+   "symptom": "White gold looks yellow",
+   "sign": "A white gold ring has turned creamy or yellowish, often first on the palm side of the shank.",
+   "causes": [
+    {
+     "c": "The rhodium plating has worn through to the white gold, which is naturally slightly yellow.",
+     "fix": "Clean, polish and re-plate with rhodium; on rings expect to do this every year or two."
+    },
+    {
+     "c": "A yellow solder was used on a repair and shows as the plating wears.",
+     "fix": "Remake the joint with white solder of the same karat before re-plating."
+    }
+   ],
+   "prevent": [
+    "Tell customers at sale that white gold is plated and will need re-plating.",
+    "Offer palladium white or platinum for anyone who wants a white that doesn't need plating."
+   ],
+   "see": [
+    "white-gold",
+    "electroplating"
+   ]
+  },
+  {
+   "id": "platinum-joint-grey",
+   "area": "Gold",
+   "symptom": "Platinum joint is grey or pitted",
+   "sign": "A seam on platinum shows as a darker grey line, or as small pits after polishing.",
+   "causes": [
+    {
+     "c": "A low-grade platinum solder (around 1000 to 1200) used where it shows.",
+     "fix": "Re-join with a higher-grade solder (1500 or above) or weld with platinum filler."
+    },
+    {
+     "c": "Contamination from gold or steel picked up from shared tools or blocks.",
+     "fix": "Cut out the dirty area and remake it with clean tools kept for platinum."
+    },
+    {
+     "c": "The solder was underheated, leaving a cold joint.",
+     "fix": "Heat the joint fully with an oxygen torch until the solder flows; wear shade 5 glasses so you can see it."
+    }
+   ],
+   "prevent": [
+    "Keep separate blocks, tweezers, files and mops for platinum."
+   ],
+   "see": [
+    "platinum"
+   ]
+  }
+ ]
+}

@@ -701,7 +701,7 @@
     },
     {
      "t": "Drill the holes",
-     "d": "Drill the stringing holes in the top of each half before soldering. They also act as vents: air trapped in a closed bead expands when heated and can blow the joint apart."
+     "d": "Drill the stringing holes in the top of each half before soldering. They also act as vents: air trapped in a closed bead expands when heated and can blow the joint apart. A 1 mm hole is enough for most beads."
     },
     {
      "t": "Solder",
@@ -729,6 +729,14 @@
     [
      "Vent",
      "Drill before soldering"
+    ],
+    [
+     "Vent hole",
+     "≈ 1 mm"
+    ],
+    [
+     "Bead diameter",
+     "≈ 0.6–0.7 × disc diameter"
     ]
    ],
    "pitfalls": [
@@ -738,7 +746,8 @@
    ],
    "tips": [
     "Add granules or wire at the seam to hide it and add decoration.",
-    "Rinse beads in water with baking soda after pickling to neutralise trapped pickle."
+    "Rinse beads in water with baking soda after pickling to neutralise trapped pickle.",
+    "Ancient hollow beads were often joined by fusing or colloidal soldering, not filled with solder, which is why their seams are so fine."
    ],
    "safety": [
     "Ventilate when soldering."
@@ -837,7 +846,8 @@
      ]
     }
    ],
-   "vq": "Hollow gold beads jewelry tutorial"
+   "vq": "Hollow gold beads jewelry tutorial",
+   "heat": null
   },
   {
    "id": "lemel-and-refining",
@@ -883,7 +893,7 @@
     },
     {
      "t": "Send to a refiner",
-     "d": "When you have enough, send each type to a refiner. They assay it and pay or credit you for the metal, minus a fee. Ask for the assay report.",
+     "d": "When you have enough, send each type to a refiner. They assay it and pay or credit you for the metal, minus a fee. Ask for the assay report, the minimum lot size and the fee schedule first: many refiners charge a flat fee for small lots, so saving up and sending once or twice a year usually pays better.",
      "f": 0
     },
     {
@@ -903,6 +913,14 @@
     [
      "Clean scrap",
      "Can often be reused"
+    ],
+    [
+     "Lot",
+     "Save up: small lots carry flat fees"
+    ],
+    [
+     "Polishing dust",
+     "Collect: often the richest sweep"
     ]
    ],
    "pitfalls": [
@@ -912,7 +930,8 @@
    ],
    "tips": [
     "Some jewellers keep their bench sweepings and floor mats for years before refining.",
-    "Don't reuse very dirty filings in castings; send them to the refiner instead."
+    "Don't reuse very dirty filings in castings; send them to the refiner instead.",
+    "Keep used sandpaper, polishing mops and vacuum bags in a lidded tub; refiners recover metal from them too."
    ],
    "safety": [
     "Polishing dust is fine; wear a dust mask when emptying the motor's dust collector."
@@ -1089,7 +1108,8 @@
      ]
     }
    ],
-   "vq": "jewelry scrap lemel refining"
+   "vq": "jewelry scrap lemel refining",
+   "heat": null
   },
   {
    "id": "toggle-clasp",
