@@ -42,6 +42,10 @@
      "d": "Flux the base sheet and the soldered back, then put the top piece in place, solder side down."
     },
     {
+     "t": "Hold it down",
+     "d": "Weight the overlay with a clean steel offcut, or pin it with cotter pins or a third hand, so it can't float or slide when the solder melts. Large overlays can also be bound with binding wire, removed before pickling."
+    },
+    {
      "t": "Heat the base",
      "d": "Heat the base sheet, not the top piece, until the heat soaks up through it. Watch for a thin, bright line of solder appearing all round the edge of the top piece.",
      "f": 0
@@ -67,16 +71,28 @@
     [
      "Heat",
      "From below the base"
+    ],
+    [
+     "Solder grade",
+     "Medium or easy if earlier joins exist; hard if more follow"
+    ],
+    [
+     "Typical stack",
+     "0.5–0.8 mm overlay on 0.8–1 mm base"
     ]
    ],
    "pitfalls": [
     "Too much solder runs out round the edges and has to be filed away.",
     "Heating from above melts the thin overlay before the base is hot.",
-    "A warped overlay leaves gaps where it doesn't touch the base."
+    "A warped overlay leaves gaps where it doesn't touch the base.",
+    "A hairline gap at the edge wicks pickle underneath, which weeps out later. Rinse in baking soda water.",
+    "Too thick a base soaks up the heat, so the edges of the overlay never reach flow."
    ],
    "tips": [
     "Flatten both pieces with a mallet before soldering so they touch everywhere.",
-    "Oxidise and then polish the top: the recessed base stays dark and the overlay shines."
+    "Oxidise and then polish the top: the recessed base stays dark and the overlay shines.",
+    "Huguenot silversmiths' cut-card work, shaped sheet soldered flat onto cups and covers, is sweat soldering on a grand scale.",
+    "Run a thin line of graphite pencil or yellow ochre round the outside of the overlay to stop solder spreading onto the base."
    ],
    "safety": [
     "Use tweezers or a pick, never fingers, to steady hot work."
@@ -96,11 +112,13 @@
    ],
    "practice": [
     "Sweat-solder a pierced shape onto a base plate.",
-    "Sweat-solder a raised letter onto a disc."
+    "Sweat-solder a raised letter onto a disc.",
+    "Sweat-solder a sawn initial onto a 25 mm square, then oxidise and polish it so only a hairline shows."
    ],
    "checks": [
     "The top piece is fully bonded with no gaps visible from the side.",
-    "No excess solder runs out round the edges."
+    "No excess solder runs out round the edges.",
+    "Tap the overlay with a fingernail all over: a dull, solid sound everywhere; a hollow click means a gap."
    ],
    "figs": [
     {
