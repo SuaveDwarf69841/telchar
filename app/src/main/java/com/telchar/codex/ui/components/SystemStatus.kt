@@ -98,15 +98,15 @@ fun SmithStrip(onOpen: () -> Unit, modifier: Modifier = Modifier) {
             RankHex(standing.rank.letter, Modifier.size(52.dp, 60.dp))
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
-                Text(standing.rank.name, style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
-                title?.let { Text("“$it”", style = MaterialTheme.typography.labelSmall, color = Forge.Gold, maxLines = 1) }
+                Text(standing.rank.name, style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+                title?.let { Text("“$it”", style = MaterialTheme.typography.labelSmall, color = Forge.Gold, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis) }
                 Spacer(Modifier.height(4.dp))
                 LevelLine(exp)
             }
         }
         Spacer(Modifier.height(10.dp))
-        Row(Modifier.fillMaxWidth()) {
-            Text("🔥 ${Rules.streak(log)} day streak", style = MaterialTheme.typography.labelMedium, color = Forge.Muted, modifier = Modifier.weight(1f))
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Text("🔥 ${Rules.streak(log)} day streak", style = MaterialTheme.typography.labelMedium, color = Forge.Muted, modifier = Modifier.weight(1f).padding(end = 8.dp))
             val done = quests.count { it.done }
             Text(
                 if (done == quests.size) "DAILY QUESTS CLEAR ✓" else "DAILY QUESTS $done/${quests.size} ›",
