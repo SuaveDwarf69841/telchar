@@ -43,9 +43,17 @@ fun Header(
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             if (onBack != null) {
-                IconButton(onClick = onBack) {
+                // the back button sits in a small tinted hex, so it reads as a control at a glance
+                IconButton(
+                    onClick = onBack,
+                    modifier = Modifier.background(accent.copy(alpha = 0.12f), androidx.compose.foundation.shape.GenericShape { sz, _ ->
+                        moveTo(sz.width * .25f, sz.height * .04f); lineTo(sz.width * .75f, sz.height * .04f); lineTo(sz.width * .98f, sz.height / 2)
+                        lineTo(sz.width * .75f, sz.height * .96f); lineTo(sz.width * .25f, sz.height * .96f); lineTo(sz.width * .02f, sz.height / 2); close()
+                    }),
+                ) {
                     Icon(Icons.AutoMirrored.Outlined.ArrowBack, contentDescription = "Back", tint = accent)
                 }
+                Spacer(Modifier.width(6.dp))
             } else {
                 Spacer(Modifier.width(12.dp))
             }
@@ -64,5 +72,11 @@ fun Header(
             }
             actions()
         }
+        // a hairline in the page's colour that fades out at both ends
+        Spacer(Modifier.height(6.dp))
+        androidx.compose.foundation.layout.Box(
+            Modifier.fillMaxWidth().height(1.dp)
+                .background(Brush.horizontalGradient(listOf(Color.Transparent, accent.copy(alpha = 0.7f), Color.Transparent))),
+        )
     }
 }

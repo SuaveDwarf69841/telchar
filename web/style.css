@@ -408,3 +408,65 @@ button.chip.on.shine{color:#1a1206;font-weight:600;border-color:#f5d77f;backgrou
 .rankhex i{font:600 9px var(--mono);letter-spacing:2.5px;color:#f5d77f;margin-top:2px}
 .rankhex .foil{z-index:2;opacity:.38}
 .rankhex .foil::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.45),transparent 45%);mix-blend-mode:overlay}
+
+/* ---------- Spiffy pass: every surface gets the same craftsmanship as the holo cards ---------- */
+/* headers: a frosted strip with a glowing hairline beneath, the back button in a small hex frame */
+.hdr{position:sticky;top:0;z-index:5;background:linear-gradient(180deg,rgba(11,16,22,.92),rgba(11,16,22,.72));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hdr::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent,var(--mith)) 70%,transparent),transparent)}
+.hdr h2{text-shadow:0 0 18px color-mix(in srgb,var(--accent,var(--mith)) 25%,transparent)}
+.back{clip-path:polygon(25% 4%,75% 4%,98% 50%,75% 96%,25% 96%,2% 50%);background:color-mix(in srgb,var(--accent,var(--mith)) 12%,transparent);transition:background .2s}
+.back:hover{background:color-mix(in srgb,var(--accent,var(--mith)) 24%,transparent)}
+.icon{border-radius:10px;transition:background .2s}.icon:hover{background:rgba(95,227,214,.1)}
+
+/* eyebrows: a small glowing gem instead of a dash */
+.eb::before{width:6px;height:6px;transform:rotate(45deg);box-shadow:0 0 8px currentColor}
+
+/* plates: the cut corner holds a lit accent wedge, and the card lifts a little under the pointer */
+.plate::after{content:"";position:absolute;top:0;right:0;width:14px;height:14px;pointer-events:none;
+  background:linear-gradient(225deg,var(--accent,var(--mith)) 0 50%,transparent 50%);opacity:.85;filter:drop-shadow(0 0 4px var(--accent,var(--mith)))}
+a.plate:hover,button.plate:hover{transform:translateY(-1px);filter:brightness(1.14)}
+
+/* hex badges: a metal rim in the badge's own colour, a bright bevel and a soft inner glow */
+.hex{background:radial-gradient(circle at 50% 35%,color-mix(in srgb,var(--accent) 32%,transparent),color-mix(in srgb,var(--accent) 6%,#070a0e) 70%)}
+.hex::after{background:linear-gradient(135deg,#fff 0%,var(--accent) 30%,color-mix(in srgb,var(--accent) 45%,#000) 60%,var(--accent) 100%)}
+
+/* progress: glowing bars with a bright leading edge */
+.bar{height:4px;border-radius:2px;overflow:hidden;background:rgba(34,48,64,.8)}
+.bar i{border-radius:2px;background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 45%,transparent),var(--accent));box-shadow:0 0 8px var(--accent);position:relative}
+.bar i::after{content:"";position:absolute;right:0;top:0;bottom:0;width:6px;background:#fff;opacity:.7;filter:blur(2px)}
+.pips i.on{background:linear-gradient(180deg,#ffc38a,var(--ember));box-shadow:0 0 6px rgba(255,154,61,.7)}
+
+/* tags and chips: lit glass, with a top highlight */
+.tag{background:linear-gradient(180deg,color-mix(in srgb,var(--c,var(--mith)) 14%,transparent),color-mix(in srgb,var(--c,var(--mith)) 4%,transparent));
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+button.tag:hover,a.tag:hover{background:color-mix(in srgb,var(--c,var(--mith)) 20%,transparent)}
+.seg button{clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px));background:linear-gradient(180deg,#131c26,#0d141b)}
+.seg button.on{background:linear-gradient(180deg,rgba(255,154,61,.22),rgba(255,154,61,.06));box-shadow:inset 0 1px 0 rgba(255,214,170,.3);text-shadow:0 0 8px rgba(255,154,61,.6)}
+
+/* fields: glass with a lit edge when focused */
+.field{background:linear-gradient(180deg,#0e151d,#0b1117);border-color:var(--linehi);border-radius:10px;box-shadow:inset 0 1px 0 rgba(255,255,255,.04);transition:border-color .2s,box-shadow .2s}
+.field:focus{box-shadow:0 0 0 3px rgba(95,227,214,.15),0 0 18px rgba(95,227,214,.18)}
+
+/* bench steps: chamfered plates, the number in a small lit hex */
+.step{clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));border:0;background:linear-gradient(135deg,#131c26,var(--panel));
+  box-shadow:inset 0 0 0 1px var(--line),inset 0 1px 0 rgba(255,255,255,.05)}
+.step .n{border:0;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);width:32px;height:36px;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 30%,transparent),color-mix(in srgb,var(--accent) 8%,transparent));text-shadow:0 0 6px var(--accent)}
+.step.done{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 45%,transparent)}
+.step.done .n{background:linear-gradient(135deg,#fff,var(--accent) 40%);text-shadow:none}
+
+/* the ages timeline: a glowing gem on a gold thread */
+.rail::before{border-left:2px solid transparent;border-image:linear-gradient(var(--gold),color-mix(in srgb,var(--gold) 20%,transparent)) 1}
+.rail::after{border:0;border-radius:0;width:14px;height:14px;transform:rotate(45deg);background:linear-gradient(135deg,#fff1b8,var(--gold) 45%,#8a6a24);box-shadow:0 0 10px rgba(232,196,106,.7)}
+
+/* system windows: a slow scan of light down the glass */
+.syswin{overflow:hidden}
+.syswin>.sys-h{position:relative}
+@keyframes scan{0%{transform:translateY(-100%)}100%{transform:translateY(900%)}}
+.syswin .sys-h::after{content:"";position:absolute;left:-16px;right:-16px;top:0;height:40px;pointer-events:none;
+  background:linear-gradient(180deg,transparent,rgba(95,227,214,.06),transparent);animation:scan 6s linear infinite}
+
+/* video and link rows: a lit marker on hover */
+.vid{transition:background .2s,padding .2s}.vid:hover{background:linear-gradient(90deg,rgba(255,154,61,.08),transparent);padding-left:6px}
+
+@media(prefers-reduced-motion:reduce){.syswin .sys-h::after{animation:none;display:none}a.plate:hover,button.plate:hover{transform:none}}
