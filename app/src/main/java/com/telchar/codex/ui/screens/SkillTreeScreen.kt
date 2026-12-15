@@ -606,21 +606,20 @@ fun AchievementsScreen(nav: Nav) {
     val achieved by progress.achievements
     val log by progress.log
     val all = com.telchar.codex.data.Forge.achievements
+    val tilt = com.telchar.codex.ui.components.rememberPhoneTilt()
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header("Achievements", "${achieved.size} of ${all.size} unlocked", accent = Forge.Gold, onBack = { nav.back() }) }
-            items(all.chunked(2)) { pair ->
-                Row(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    pair.forEach { a ->
-                        val on = a.name in achieved
-                        Column(
-                            Modifier.weight(1f).border(1.dp, if (on) Forge.Gold.copy(alpha = 0.6f) else Forge.Line).background(Forge.Panel).padding(12.dp),
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                        ) {
-                            Text(if (on) a.glyph else "?", style = MaterialTheme.typography.headlineSmall, color = if (on) Color(0xFFFFD9A8) else Forge.Faint)
-                            Text(if (on) a.name else "Locked", style = MaterialTheme.typography.titleSmall, color = if (on) Forge.Text else Forge.Muted)
-                            Text(a.description, style = MaterialTheme.typography.bodySmall, color = Forge.Muted, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
-                        }
+            // each achievement is a trading card: unlocked ones are holo foils that tilt under your finger or as you tip the phone
+            items(all.withIndex().toList().chunked(2)) { pair ->
+                Row(Modifier.padding(horizontal = 16.dp, vertical = 7.dp), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                    pair.forEach { (i, a) ->
+                        com.telchar.codex.ui.components.HoloCard(
+                            glyph = a.glyph, name = a.name, description = a.description,
+                            number = "%02d / %d".format(i + 1, all.size),
+                            unlocked = a.name in achieved, tilt = tilt,
+                            modifier = Modifier.weight(1f),
+                        )
                     }
                     if (pair.size == 1) Spacer(Modifier.weight(1f))
                 }
