@@ -30,6 +30,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -78,6 +79,7 @@ fun Plate(
             PlateShape,
         )
         .machinedEdge()
+        .cornerWedge(accent)
         .border(1.dp, Brush.linearGradient(listOf(accent.copy(alpha = 0.55f), Forge.Line, Forge.Line)), PlateShape)
         .hudCorner(accent)
     Column(
@@ -95,6 +97,15 @@ private fun Modifier.machinedEdge() = drawBehind {
     drawRect(Color.Black.copy(alpha = 0.35f), Offset(cut, size.height - px), androidx.compose.ui.geometry.Size(size.width - cut, px))
 }
 
+/** The plate's cut top-right corner holds a small lit wedge of its colour, like an inlaid enamel chip. */
+private fun Modifier.cornerWedge(accent: Color) = drawWithContent {
+    drawContent()
+    val c = 14.dp.toPx()
+    val tri = androidx.compose.ui.graphics.Path().apply { moveTo(size.width - c, 0f); lineTo(size.width, 0f); lineTo(size.width, c); close() }
+    // the plate's shape cuts this corner away; the wedge fills the gap with a lit chip of colour
+    drawPath(tri, accent.copy(alpha = 0.85f))
+}
+
 /** A short HUD bracket in the plate's top-left corner: a quiet cue of which colour, and so which craft, a card belongs to. */
 private fun Modifier.hudCorner(accent: Color) = drawBehind {
     val len = 14.dp.toPx()
@@ -107,7 +118,13 @@ private fun Modifier.hudCorner(accent: Color) = drawBehind {
 @Composable
 fun Eyebrow(text: String, color: Color = Forge.Mithril, modifier: Modifier = Modifier) {
     Row(modifier, verticalAlignment = Alignment.CenterVertically) {
-        Box(Modifier.size(width = 10.dp, height = 2.dp).background(color))
+        // a small glowing gem, cut on the diagonal
+        Canvas(Modifier.size(8.dp)) {
+            val h = size.width / 2
+            val gem = androidx.compose.ui.graphics.Path().apply { moveTo(h, 0f); lineTo(size.width, h); lineTo(h, size.height); lineTo(0f, h); close() }
+            drawCircle(color.copy(alpha = 0.25f), radius = size.width * 0.9f)
+            drawPath(gem, color)
+        }
         Spacer(Modifier.width(8.dp))
         Text(text.uppercase(), style = MaterialTheme.typography.labelMedium, color = color)
     }
@@ -131,7 +148,9 @@ fun SectionTitle(title: String, sub: String? = null, accent: Color = Forge.Mithr
 fun Tag(text: String, color: Color = Forge.Mithril, onClick: (() -> Unit)? = null) {
     val m = Modifier
         .border(1.dp, color.copy(alpha = 0.5f), SmallPlate)
-        .background(color.copy(alpha = 0.08f), SmallPlate)
+        // lit glass: brighter at the top, with a one-pixel highlight along the upper edge
+        .background(Brush.verticalGradient(listOf(color.copy(alpha = 0.15f), color.copy(alpha = 0.04f))), SmallPlate)
+        .drawBehind { drawRect(Color.White.copy(alpha = 0.07f), Offset(0f, 1f), androidx.compose.ui.geometry.Size(size.width - 8.dp.toPx(), 1.dp.toPx())) }
     Text(
         text,
         style = MaterialTheme.typography.labelMedium,
@@ -158,7 +177,7 @@ fun LevelPips(level: Int, color: Color = Forge.Ember) {
             Box(
                 Modifier
                     .size(width = 12.dp, height = 5.dp)
-                    .background(if (i < level) color else Forge.Line, RoundedCornerShape(1.dp)),
+                    .background(if (i < level) Brush.verticalGradient(listOf(androidx.compose.ui.graphics.lerp(color, Color.White, 0.35f), color)) else Brush.verticalGradient(listOf(Forge.Line, Forge.Line)), RoundedCornerShape(1.dp)),
             )
         }
     }
@@ -186,8 +205,9 @@ fun HexBadge(glyph: String, color: Color, size: Dp = 46.dp) {
                 if (i == 0) path.moveTo(p.x, p.y) else path.lineTo(p.x, p.y)
             }
             path.close()
-            drawPath(path, color.copy(alpha = 0.12f))
-            drawPath(path, color, style = androidx.compose.ui.graphics.drawscope.Stroke(width = 1.5.dp.toPx()))
+            // a glowing face and a metal rim in the badge's own colour, bright at the top-left bevel
+            drawPath(path, Brush.radialGradient(listOf(color.copy(alpha = 0.32f), color.copy(alpha = 0.05f)), center = Offset(c.x, c.y - r * 0.3f), radius = r * 1.2f))
+            drawPath(path, Brush.linearGradient(listOf(Color.White, color, androidx.compose.ui.graphics.lerp(color, Color.Black, 0.55f), color), Offset.Zero, Offset(this.size.width, this.size.height)), style = androidx.compose.ui.graphics.drawscope.Stroke(width = 1.8.dp.toPx()))
         }
         Text(glyph, color = color, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
     }

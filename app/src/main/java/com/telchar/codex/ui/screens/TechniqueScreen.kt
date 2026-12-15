@@ -325,11 +325,19 @@ fun TechniqueScreen(nav: Nav, id: String) {
                             }
                             .padding(14.dp),
                     ) {
+                        // the step number in a small lit hex; a ticked step's hex is filled bright
+                        val hex = androidx.compose.foundation.shape.GenericShape { sz, _ ->
+                            moveTo(sz.width / 2, 0f); lineTo(sz.width, sz.height * .25f); lineTo(sz.width, sz.height * .75f)
+                            lineTo(sz.width / 2, sz.height); lineTo(0f, sz.height * .75f); lineTo(0f, sz.height * .25f); close()
+                        }
                         Box(
                             Modifier
-                                .size(30.dp)
-                                .border(1.dp, color, SmallPlate)
-                                .background(if (done) color else Color.Transparent, SmallPlate),
+                                .size(32.dp, 36.dp)
+                                .background(
+                                    if (done) androidx.compose.ui.graphics.Brush.linearGradient(listOf(Color.White, color))
+                                    else androidx.compose.ui.graphics.Brush.linearGradient(listOf(color.copy(alpha = 0.3f), color.copy(alpha = 0.08f))),
+                                    hex,
+                                ),
                             contentAlignment = Alignment.Center,
                         ) {
                             Text(
