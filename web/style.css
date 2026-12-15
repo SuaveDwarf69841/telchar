@@ -388,3 +388,23 @@ button.chip:hover{background:rgba(255,154,61,.1);border-color:var(--ember)}
 button.chip.on.shine{color:#1a1206;font-weight:600;border-color:#f5d77f;background:linear-gradient(135deg,#f5d77f,#c99a3a 45%,#fff1b8 60%,#b88a2e)}
 .plate.foiled{background:linear-gradient(135deg,rgba(232,196,106,.18),var(--panel) 55%);box-shadow:inset 0 1px 0 rgba(255,241,184,.25),0 0 20px rgba(232,196,106,.12)}
 @media(prefers-reduced-motion:reduce){.tilt,.tilt .foil,.rk-card,.shine::after{animation:none!important;transition:none}}
+
+/* ---------- Rank token: a struck gold-rimmed hex token with an engraved face and a holo foil ---------- */
+.rankhex{width:80px;height:92px;box-shadow:none;filter:drop-shadow(0 6px 14px rgba(0,0,0,.55)) drop-shadow(0 0 16px rgba(255,154,61,.35));
+  background:linear-gradient(135deg,#f5d77f,#8a6a24 32%,#fff1b8 52%,#a17d2c 76%,#f5d77f)}
+/* the face: dark ember enamel with sunburst engraving, set inside a thin dark bevel */
+.rankhex::before{inset:4px;box-shadow:inset 0 0 0 1.5px rgba(26,14,4,.9),inset 0 0 18px rgba(255,154,61,.55);
+  background:
+    radial-gradient(circle at 50% 42%,rgba(255,170,90,.28),transparent 58%),
+    repeating-conic-gradient(from 0deg at 50% 46%,rgba(255,210,150,.07) 0 4deg,transparent 4deg 12deg),
+    radial-gradient(circle at 50% 40%,#5a240a,#1a0904 72%)}
+/* an inner engraved ring between face and letter */
+.rankhex::after{content:"";position:absolute;inset:11px;clip-path:inherit;pointer-events:none;
+  background:linear-gradient(135deg,rgba(255,241,184,.55),rgba(138,106,36,.25) 50%,rgba(255,241,184,.4));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;padding:1px}
+.rankhex b,.rankhex i{position:relative;z-index:1}
+.rankhex b{font:700 40px/1 var(--head);background:linear-gradient(180deg,#fffaf0 0%,#ffe0a8 45%,#d99a42 60%,#fff1c9 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  text-shadow:none;filter:drop-shadow(0 0 6px rgba(255,154,61,.9)) drop-shadow(0 1px 0 rgba(0,0,0,.6))}
+.rankhex i{font:600 9px var(--mono);letter-spacing:2.5px;color:#f5d77f;margin-top:2px}
+.rankhex .foil{z-index:2;opacity:.38}
+.rankhex .foil::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.45),transparent 45%);mix-blend-mode:overlay}

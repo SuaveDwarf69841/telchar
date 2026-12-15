@@ -50,6 +50,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.clipPath
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -99,7 +100,7 @@ fun SystemTitle(title: String, accent: Color = Forge.Mithril) {
     }
 }
 
-/** The rank letter, glowing like hot metal inside a hexagon. */
+/** The rank token: a gold-rimmed hex with an engraved ember face and a metal letter, finished in holo foil. */
 @Composable
 fun RankHex(letter: String, modifier: Modifier = Modifier.size(74.dp, 84.dp)) {
     // a holo badge: it leans with the phone and a foil band slides across it
@@ -121,15 +122,39 @@ fun RankHex(letter: String, modifier: Modifier = Modifier.size(74.dp, 84.dp)) {
     ) {
         Canvas(Modifier.fillMaxSize()) {
             val w = size.width; val h = size.height
-            val p = Path().apply { moveTo(w / 2, 0f); lineTo(w, h * .25f); lineTo(w, h * .75f); lineTo(w / 2, h); lineTo(0f, h * .75f); lineTo(0f, h * .25f); close() }
-            drawPath(p, Brush.radialGradient(listOf(Color(0xFF4A1D08), Color(0xFF140804)), center = Offset(w / 2, h * .4f), radius = w * .7f))
-            drawPath(p, Forge.Ember.copy(alpha = 0.35f), style = Stroke(6.dp.toPx()))
-            drawPath(p, Forge.Ember, style = Stroke(2.dp.toPx()))
+            fun hexPath(inset: Float) = Path().apply {
+                val iw = w - inset * 2; val ih = h - inset * 2
+                moveTo(inset + iw / 2, inset); lineTo(inset + iw, inset + ih * .25f); lineTo(inset + iw, inset + ih * .75f)
+                lineTo(inset + iw / 2, inset + ih); lineTo(inset, inset + ih * .75f); lineTo(inset, inset + ih * .25f); close()
+            }
+            // the rim: polished gold, light and dark bands like a struck coin's edge
+            drawPath(hexPath(0f), Brush.linearGradient(listOf(Color(0xFFF5D77F), Color(0xFF8A6A24), Color(0xFFFFF1B8), Color(0xFFA17D2C), Color(0xFFF5D77F)), Offset.Zero, Offset(w, h)))
+            // the face: dark ember enamel set inside a thin dark bevel
+            val rim = 4.dp.toPx()
+            val face = hexPath(rim)
+            drawPath(face, Brush.radialGradient(listOf(Color(0xFF5A240A), Color(0xFF1A0904)), center = Offset(w / 2, h * .4f), radius = w * .75f))
+            // sunburst engraving radiating from behind the letter
+            clipPath(face) {
+                val c = Offset(w / 2, h * .46f)
+                for (i in 0 until 30) {
+                    val a = Math.toRadians(i * 12.0)
+                    drawLine(Color(0x14FFD296), c, Offset(c.x + w * Math.cos(a).toFloat(), c.y + w * Math.sin(a).toFloat()), strokeWidth = 1.2.dp.toPx())
+                }
+                drawRect(Brush.radialGradient(listOf(Color(0x47FFAA5A), Color.Transparent), center = Offset(w / 2, h * .42f), radius = w * .45f))
+            }
+            drawPath(face, Color(0xE61A0E04), style = Stroke(1.5.dp.toPx()))
+            // an engraved inner ring between face and letter
+            drawPath(hexPath(rim + 6.dp.toPx()), Brush.linearGradient(listOf(Color(0x8CFFF1B8), Color(0x408A6A24), Color(0x66FFF1B8)), Offset.Zero, Offset(w, h)), style = Stroke(1.dp.toPx()))
         }
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-            Text(letter, color = Color(0xFFFFD9A8), fontSize = 40.sp, fontWeight = FontWeight.SemiBold,
-                style = MaterialTheme.typography.headlineLarge.copy(shadow = androidx.compose.ui.graphics.Shadow(Forge.Ember, blurRadius = 18f)))
-            Text("RANK", color = Forge.Ember, fontSize = 10.sp, letterSpacing = 2.sp)
+            Text(
+                letter, fontSize = 38.sp, fontWeight = FontWeight.Bold,
+                style = MaterialTheme.typography.headlineLarge.copy(
+                    brush = Brush.verticalGradient(0f to Color(0xFFFFFAF0), 0.45f to Color(0xFFFFE0A8), 0.6f to Color(0xFFD99A42), 1f to Color(0xFFFFF1C9)),
+                    shadow = androidx.compose.ui.graphics.Shadow(Forge.Ember, blurRadius = 18f),
+                ),
+            )
+            Text("RANK", color = Color(0xFFF5D77F), fontSize = 10.sp, letterSpacing = 2.5.sp, fontWeight = FontWeight.SemiBold)
         }
     }
 }
