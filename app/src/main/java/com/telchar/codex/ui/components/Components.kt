@@ -68,10 +68,16 @@ fun Plate(
 ) {
     val base = modifier
         .fillMaxWidth()
+        // a faint wash of the plate's own colour, fading into the panel: cards read by craft at a glance
         .background(
-            Brush.linearGradient(listOf(Forge.PanelHi, Forge.Panel)),
+            Brush.linearGradient(
+                0f to androidx.compose.ui.graphics.lerp(Forge.PanelHi, accent, 0.09f),
+                0.55f to Forge.Panel,
+                1f to androidx.compose.ui.graphics.lerp(Forge.Panel, Forge.Void, 0.4f),
+            ),
             PlateShape,
         )
+        .machinedEdge()
         .border(1.dp, Brush.linearGradient(listOf(accent.copy(alpha = 0.55f), Forge.Line, Forge.Line)), PlateShape)
         .hudCorner(accent)
     Column(
@@ -79,6 +85,14 @@ fun Plate(
         modifier = (if (onClick != null) base.clip(PlateShape).clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick) else base).padding(padding),
         content = content,
     )
+}
+
+/** A one-pixel highlight along the top edge and a shade along the bottom, like light catching machined steel. */
+private fun Modifier.machinedEdge() = drawBehind {
+    val px = 1.dp.toPx()
+    val cut = 14.dp.toPx()
+    drawRect(Color.White.copy(alpha = 0.06f), Offset(0f, 0f), androidx.compose.ui.geometry.Size(size.width - cut, px))
+    drawRect(Color.Black.copy(alpha = 0.35f), Offset(cut, size.height - px), androidx.compose.ui.geometry.Size(size.width - cut, px))
 }
 
 /** A short HUD bracket in the plate's top-left corner: a quiet cue of which colour, and so which craft, a card belongs to. */
@@ -104,7 +118,12 @@ fun SectionTitle(title: String, sub: String? = null, accent: Color = Forge.Mithr
     Column(Modifier.padding(top = 8.dp, bottom = 6.dp)) {
         Eyebrow(sub ?: "", color = accent)
         Spacer(Modifier.height(4.dp))
-        Text(title, style = MaterialTheme.typography.headlineSmall, color = Forge.Text)
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(title, style = MaterialTheme.typography.headlineSmall, color = Forge.Text)
+            Spacer(Modifier.width(12.dp))
+            // a hairline that trails off to the right, so each section reads as a ruled heading
+            Box(Modifier.weight(1f).padding(end = 16.dp).height(1.dp).background(Brush.horizontalGradient(listOf(Forge.Line, Color.Transparent))))
+        }
     }
 }
 
@@ -180,10 +199,26 @@ fun ScreenBox(content: @Composable BoxScope.() -> Unit) {
         Modifier
             .fillMaxSize()
             .background(Forge.Void)
-            .then(if (com.telchar.codex.data.Comfort.plainBackground.value) Modifier else Modifier.blueprintGrid()),
+            .then(if (com.telchar.codex.data.Comfort.plainBackground.value) Modifier else Modifier.blueprintGrid())
+            .forgeLight(),
         content = content,
     )
 }
+
+/**
+ * The page is lit from above by the forge: a warm ember glow top-left and a cool mithril one
+ * top-right. Kept faint, so it sets the mood without lowering text contrast.
+ */
+fun Modifier.forgeLight() = drawBehind {
+    val r = size.width * 1.1f
+    drawRect(Brush.radialGradient(listOf(Forge.Ember.copy(alpha = 0.12f), Color.Transparent), center = Offset(size.width * 0.08f, -r * 0.15f), radius = r * 0.75f))
+    drawRect(Brush.radialGradient(listOf(Forge.Mithril.copy(alpha = 0.09f), Color.Transparent), center = Offset(size.width * 1.05f, 0f), radius = r * 0.7f))
+}
+
+/** Brushed-metal fill for the wordmark: bright at the top, a darker band through the middle, bright again below. */
+val MetalBrush = Brush.verticalGradient(
+    0f to Color(0xFFF6F9FC), 0.42f to Color(0xFFD3DCE4), 0.58f to Color(0xFF93A1AE), 1f to Color(0xFFE3EAF0),
+)
 
 @Composable
 fun Bullet(text: String, color: Color = Forge.Mithril, mark: String = "▸") {

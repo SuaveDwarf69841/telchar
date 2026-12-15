@@ -85,7 +85,16 @@ fun HallScreen(nav: Nav) {
                         Column(Modifier.weight(1f)) {
                             Eyebrow("The Smith's Codex", color = Forge.Ember)
                             Spacer(Modifier.height(6.dp))
-                            Text("TELCHAR", style = MaterialTheme.typography.displaySmall, color = Forge.Silver, fontWeight = FontWeight.Light)
+                            // struck-metal wordmark with a faint mithril glow
+                            Text(
+                                "TELCHAR",
+                                style = MaterialTheme.typography.displaySmall.copy(
+                                    brush = com.telchar.codex.ui.components.MetalBrush,
+                                    fontWeight = FontWeight.Medium,
+                                    letterSpacing = androidx.compose.ui.unit.TextUnit(5f, androidx.compose.ui.unit.TextUnitType.Sp),
+                                    shadow = androidx.compose.ui.graphics.Shadow(Forge.Mithril.copy(alpha = 0.35f), blurRadius = 24f),
+                                ),
+                            )
                         }
                         Box(
                             Modifier
