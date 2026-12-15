@@ -150,7 +150,7 @@ fun FigureView(fig: Figure, modifier: Modifier = Modifier, playable: Boolean = f
                         color = Forge.Mithril,
                         modifier = Modifier
                             .testTag("play-figure")
-                            .clickable {
+                            .clickable(role = androidx.compose.ui.semantics.Role.Button) {
                                 scope.launch {
                                     if (head.isRunning) head.snapTo(n)
                                     else {
@@ -159,7 +159,7 @@ fun FigureView(fig: Figure, modifier: Modifier = Modifier, playable: Boolean = f
                                     }
                                 }
                             }
-                            .padding(start = 12.dp, top = 2.dp, bottom = 2.dp),
+                            .padding(start = 16.dp, end = 4.dp, top = 12.dp, bottom = 12.dp),
                     )
                 }
             }

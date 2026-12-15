@@ -25,6 +25,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.semantics
@@ -190,7 +191,8 @@ private fun Button(text: String, color: Color, modifier: Modifier = Modifier, on
         modifier
             .border(1.dp, color.copy(alpha = 0.7f), SmallPlate)
             .background(color.copy(alpha = 0.1f), SmallPlate)
-            .clickable(onClick = onClick)
+            .clip(SmallPlate)
+            .clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick)
             .padding(vertical = 12.dp),
         contentAlignment = Alignment.Center,
     ) { Text(text, style = MaterialTheme.typography.labelLarge, color = color) }
@@ -223,7 +225,7 @@ private fun Summary(nav: Nav, right: Int, total: Int, missed: List<Pair<String, 
             style = MaterialTheme.typography.bodyMedium, color = Forge.Muted,
         )
         missed.forEach { (id, title) ->
-            Text("▸ $title", style = MaterialTheme.typography.bodyLarge, color = Forge.Mithril, modifier = Modifier.clickable { nav.technique(id) }.padding(vertical = 6.dp))
+            Text("▸ $title", style = MaterialTheme.typography.bodyLarge, color = Forge.Mithril, modifier = Modifier.fillMaxWidth().clickable(role = androidx.compose.ui.semantics.Role.Button) { nav.technique(id) }.padding(vertical = 10.dp))
         }
         Spacer(Modifier.height(14.dp))
         Button("Done", Forge.Gold) { nav.back() }

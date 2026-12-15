@@ -28,6 +28,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
@@ -74,7 +75,8 @@ fun Plate(
         .border(1.dp, Brush.linearGradient(listOf(accent.copy(alpha = 0.55f), Forge.Line, Forge.Line)), PlateShape)
         .hudCorner(accent)
     Column(
-        modifier = (if (onClick != null) base.clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick) else base).padding(padding),
+        // clipped first, so the press ripple follows the chamfered corners instead of spilling past them
+        modifier = (if (onClick != null) base.clip(PlateShape).clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick) else base).padding(padding),
         content = content,
     )
 }
@@ -115,8 +117,9 @@ fun Tag(text: String, color: Color = Forge.Mithril, onClick: (() -> Unit)? = nul
         text,
         style = MaterialTheme.typography.labelMedium,
         color = color,
-        modifier = (if (onClick != null) m.clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick) else m)
-            .padding(horizontal = 12.dp, vertical = if (onClick != null) 9.dp else 6.dp),
+        modifier = (if (onClick != null) m.clip(SmallPlate).clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick) else m)
+            // a tappable tag is about 40dp tall, so it is easy to hit with a gloved or dusty finger
+            .padding(horizontal = 12.dp, vertical = if (onClick != null) 12.dp else 6.dp),
     )
 }
 

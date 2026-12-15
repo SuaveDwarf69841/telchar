@@ -178,14 +178,14 @@ private fun SavedPlate(nav: Nav, t: Technique, a: Attempt, isMastered: Boolean, 
             Text("Every check passed. That is the standard a workshop would sign off.", style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
             if (!isMastered) {
                 Spacer(Modifier.height(10.dp))
-                Text("Mark as mastered ›", style = MaterialTheme.typography.labelLarge, color = Forge.Mithril, modifier = Modifier.clickable(onClick = master).padding(vertical = 6.dp))
+                Text("Mark as mastered ›", style = MaterialTheme.typography.labelLarge, color = Forge.Mithril, modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = master).padding(vertical = 12.dp))
             }
         } else {
             Text("Aim for these next time:", style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
             missed.forEach { Text("▸ $it", style = MaterialTheme.typography.bodyMedium, color = Forge.Ember, modifier = Modifier.padding(top = 4.dp)) }
             if (t.pitfalls.isNotEmpty() || LocalCodex.current.troublesFor(t.id).isNotEmpty()) {
                 Spacer(Modifier.height(10.dp))
-                Text("Read the guide's common failures ›", style = MaterialTheme.typography.labelLarge, color = Forge.Ember, modifier = Modifier.clickable { nav.technique(t.id) }.padding(vertical = 6.dp))
+                Text("Read the guide's common failures ›", style = MaterialTheme.typography.labelLarge, color = Forge.Ember, modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button) { nav.technique(t.id) }.padding(vertical = 12.dp))
             }
         }
     }
@@ -205,8 +205,23 @@ private fun AttemptRow(a: Attempt, t: Technique, modifier: Modifier = Modifier, 
         }
         Spacer(Modifier.height(8.dp))
         GradeBar(g)
-        if (a.note.isNotBlank()) Text(a.note, style = MaterialTheme.typography.bodyMedium, color = Forge.Text.copy(alpha = 0.8f), modifier = Modifier.padding(top = 8.dp))
-        if (onDelete != null) Text("Delete", style = MaterialTheme.typography.labelSmall, color = Forge.Faint, modifier = Modifier.padding(top = 6.dp).clickable(onClick = onDelete))
+        if (a.note.isNotBlank()) Text(a.note, style = MaterialTheme.typography.bodyMedium, color = Forge.Body, modifier = Modifier.padding(top = 8.dp))
+        if (onDelete != null) {
+            // two taps to delete: a logged attempt can't be brought back, so one stray tap mustn't lose it
+            var armed by remember(a.id) { mutableStateOf(false) }
+            Text(
+                if (armed) "Tap again to delete" else "Delete",
+                style = MaterialTheme.typography.labelMedium,
+                color = if (armed) Forge.Rose else Forge.Faint,
+                modifier = Modifier
+                    .padding(top = 4.dp)
+                    .clickable(role = androidx.compose.ui.semantics.Role.Button, onClickLabel = if (armed) "Delete this attempt" else "Ask to delete") {
+                        if (armed) onDelete() else armed = true
+                    }
+                    .padding(vertical = 12.dp, horizontal = 2.dp),
+            )
+            if (armed) androidx.compose.runtime.LaunchedEffect(a.id) { kotlinx.coroutines.delay(4000); armed = false }
+        }
     }
 }
 
