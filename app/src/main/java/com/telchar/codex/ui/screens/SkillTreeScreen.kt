@@ -600,6 +600,7 @@ private fun TreeMap(
 }
 
 /** Every achievement, unlocked or not. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun AchievementsScreen(nav: Nav) {
     val progress = LocalProgress.current
@@ -632,7 +633,13 @@ fun AchievementsScreen(nav: Nav) {
                     else {
                         Text("Tap a title to wear it.", style = MaterialTheme.typography.bodySmall, color = Forge.Muted)
                         Spacer(Modifier.height(6.dp))
-                        com.telchar.codex.ui.components.TagRow(loot.map { if (it == title) "★ $it" else it }, Forge.Gold) { progress.equip(it.removePrefix("★ ")) }
+                        // the title you wear is a gold foil plate; the rest wait as plain tags
+                        androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            loot.forEach { tl ->
+                                if (tl == title) com.telchar.codex.ui.components.GoldTitle(tl) { progress.equip(tl) }
+                                else com.telchar.codex.ui.components.Tag(tl, Forge.Gold) { progress.equip(tl) }
+                            }
+                        }
                     }
                 }
             }

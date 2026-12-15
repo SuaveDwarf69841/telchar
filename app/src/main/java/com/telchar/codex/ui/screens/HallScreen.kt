@@ -52,6 +52,7 @@ import com.telchar.codex.ui.components.PlateShape
 import com.telchar.codex.ui.components.ScreenBox
 import com.telchar.codex.ui.components.SectionTitle
 import com.telchar.codex.ui.components.levelName
+import com.telchar.codex.ui.components.shineSweep
 import com.telchar.codex.ui.theme.Forge
 import java.time.LocalDate
 
@@ -176,12 +177,14 @@ fun HallScreen(nav: Nav) {
                 val ordered = codex.paths.sortedByDescending { p -> val d = p.steps.count { it in mastered }; if (d in 1 until p.steps.size) 1 else 0 }
                 val shown = if (showAllPaths || ordered.size <= 5) ordered else ordered.take(4)
                 items(shown, key = { "path-" + it.id }) { p ->
-                    val color = Color(p.accent)
                     val done = p.steps.count { it in mastered }
+                    // a finished path turns gold, and its badge catches the light now and then
+                    val full = p.steps.isNotEmpty() && done == p.steps.size
+                    val color = if (full) Forge.Gold else Color(p.accent)
                     val next = p.steps.firstOrNull { it !in mastered }?.let { codex.technique(it) }
                     Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = color, onClick = { nav.path(p.id) }) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
-                            HexBadge(p.glyph, color, 44.dp)
+                            Box(if (full) Modifier.shineSweep() else Modifier) { HexBadge(p.glyph, color, 44.dp) }
                             Spacer(Modifier.width(12.dp))
                             Column(Modifier.weight(1f)) {
                                 Text(p.name, style = MaterialTheme.typography.titleMedium, color = Forge.Text)

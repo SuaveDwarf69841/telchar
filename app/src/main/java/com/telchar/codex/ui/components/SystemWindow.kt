@@ -42,6 +42,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.scale
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -99,7 +101,23 @@ fun SystemTitle(title: String, accent: Color = Forge.Mithril) {
 /** The rank letter, glowing like hot metal inside a hexagon. */
 @Composable
 fun RankHex(letter: String, modifier: Modifier = Modifier.size(74.dp, 84.dp)) {
-    Box(modifier, contentAlignment = Alignment.Center) {
+    // a holo badge: it leans with the phone and a foil band slides across it
+    val tilt = rememberPhoneTilt()
+    val light = rememberFoilLight(tilt)
+    val hex = androidx.compose.foundation.shape.GenericShape { sz, _ ->
+        moveTo(sz.width / 2, 0f); lineTo(sz.width, sz.height * .25f); lineTo(sz.width, sz.height * .75f)
+        lineTo(sz.width / 2, sz.height); lineTo(0f, sz.height * .75f); lineTo(0f, sz.height * .25f); close()
+    }
+    Box(
+        modifier
+            .graphicsLayer {
+                rotationY = tilt.x * 18f; rotationX = -tilt.y * 14f
+                cameraDistance = 10f * density
+            }
+            .clip(hex)
+            .holoFoil(light.x, light.y, strength = 0.26f),
+        contentAlignment = Alignment.Center,
+    ) {
         Canvas(Modifier.fillMaxSize()) {
             val w = size.width; val h = size.height
             val p = Path().apply { moveTo(w / 2, 0f); lineTo(w, h * .25f); lineTo(w, h * .75f); lineTo(w / 2, h); lineTo(0f, h * .75f); lineTo(0f, h * .25f); close() }
@@ -388,10 +406,34 @@ fun BoxScope.SystemAlerts() {
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
         ) {
             Text("RANK UP", color = Forge.Mithril, letterSpacing = 8.sp, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
-            Text(
-                s.rank.letter, color = Color(0xFFFFE2B8), fontSize = 120.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.scale(pop.value),
-                style = MaterialTheme.typography.displayLarge.copy(shadow = androidx.compose.ui.graphics.Shadow(Color(0xFFFF6B3D), blurRadius = 60f)),
-            )
+            // the new rank on a gold-rimmed holo card that sways until you dismiss it
+            val tilt = rememberPhoneTilt()
+            val light = rememberFoilLight(tilt)
+            val sway = if (still) 0f else androidx.compose.animation.core.rememberInfiniteTransition(label = "sway").animateFloat(
+                -1f, 1f, androidx.compose.animation.core.infiniteRepeatable(androidx.compose.animation.core.tween(2500, easing = androidx.compose.animation.core.FastOutSlowInEasing), androidx.compose.animation.core.RepeatMode.Reverse), label = "sway",
+            ).value
+            val card = androidx.compose.foundation.shape.RoundedCornerShape(14.dp)
+            Box(
+                Modifier
+                    .padding(vertical = 14.dp)
+                    .scale(pop.value)
+                    .graphicsLayer {
+                        rotationY = sway * 10f + tilt.x * 16f; rotationX = sway * -4f - tilt.y * 12f
+                        cameraDistance = 12f * density
+                        shadowElevation = 24f * density; shape = card; clip = true
+                        ambientShadowColor = Forge.Ember; spotShadowColor = Forge.Ember
+                    }
+                    .size(150.dp, 200.dp)
+                    .background(Brush.linearGradient(listOf(Color(0xFF3A1A08), Color(0xFF120804))), card)
+                    .border(2.dp, Brush.linearGradient(listOf(Color(0xFFF5D77F), Color(0xFF8A6A24), Color(0xFFFFF1B8), Color(0xFFA17D2C), Color(0xFFF5D77F))), card)
+                    .holoFoil((light.x + sway * 0.25f).coerceIn(0f, 1f), light.y, strength = 0.32f),
+                contentAlignment = Alignment.Center,
+            ) {
+                Text(
+                    s.rank.letter, color = Color(0xFFFFE2B8), fontSize = 110.sp, fontWeight = FontWeight.SemiBold,
+                    style = MaterialTheme.typography.displayLarge.copy(shadow = androidx.compose.ui.graphics.Shadow(Color(0xFFFF6B3D), blurRadius = 60f)),
+                )
+            }
             Text(s.rank.name, color = Forge.Text, style = MaterialTheme.typography.headlineSmall)
             Text(s.next?.let { "Next: Rank ${it.letter} · ${it.name}" } ?: "The grid is complete.", color = Forge.Muted, style = MaterialTheme.typography.bodyMedium, textAlign = TextAlign.Center)
             Spacer(Modifier.height(24.dp))
