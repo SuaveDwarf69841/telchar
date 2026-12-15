@@ -272,3 +272,63 @@ select{font:16px var(--body);color:var(--ink);background:var(--panel);border:1px
 .rcopt.wrong { border-color: var(--rose); background: rgba(240, 139, 160, .12); }
 .rcopt.wrong b { color: var(--rose); }
 .rcopt.dim { opacity: .5; }
+
+/* ---------- Aesthetic pass: forge light, machined plates, quieter chrome ---------- */
+/* the page is lit from above by the forge: a warm ember glow top-left, a cool mithril one top-right,
+   and the blueprint grid fades out as you read down so it frames the header without fighting the text */
+.screen{background-color:var(--void);
+  background-image:
+    radial-gradient(520px 300px at 8% -60px,rgba(255,154,61,.13),transparent 70%),
+    radial-gradient(520px 320px at 105% 0,rgba(95,227,214,.10),transparent 70%),
+    linear-gradient(rgba(47,67,87,.30) 1px,transparent 1px),linear-gradient(90deg,rgba(47,67,87,.30) 1px,transparent 1px);
+  background-size:auto,auto,28px 28px,28px 28px;background-repeat:no-repeat,no-repeat,repeat,repeat;background-attachment:local}
+.screen::before{content:"";position:sticky;top:0;display:block;height:0}
+
+/* hall hero: a struck-metal wordmark with a glowing anvil seal behind it */
+.hero{position:relative;padding:28px 20px 18px;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-46px;top:46px;width:180px;height:180px;pointer-events:none;opacity:.32;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Cpath d='M54,6 L95.6,30 L95.6,78 L54,102 L12.4,78 L12.4,30 Z' fill='none' stroke='%235FE3D6' stroke-opacity='.35' stroke-width='1'/%3E%3Cpath d='M54,22 L81.7,38 L81.7,70 L54,86 L26.3,70 L26.3,38 Z' fill='none' stroke='%235FE3D6' stroke-opacity='.6' stroke-width='1.4'/%3E%3Cpath d='M33,46 L70,46 C74,46 77,48 80,51 L72,51 C69,51 67,53 66,55 L62,58 L62,63 L67,63 L69,68 L39,68 L41,63 L46,63 L46,58 C40,57 36,53 33,46 Z' fill='%23D9E2EA' fill-opacity='.22'/%3E%3Cpath d='M54,30 L59,36 L54,42 L49,36 Z' fill='%23FF9A3D'/%3E%3C/svg%3E") center/contain no-repeat;
+  filter:drop-shadow(0 0 18px rgba(95,227,214,.25))}
+.hero>*{position:relative;z-index:1}
+.hero h1{font:500 40px/1.05 var(--head);letter-spacing:6px;margin:8px 0 12px;
+  background:linear-gradient(180deg,#F6F9FC 0%,#D3DCE4 42%,#93A1AE 58%,#E3EAF0 100%);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 1px 0 rgba(0,0,0,.6)) drop-shadow(0 0 14px rgba(95,227,214,.18))}
+.hero .icon{border:1px solid var(--line);background:rgba(11,16,22,.7);backdrop-filter:blur(6px)}
+
+/* plates: a faint wash of their own colour and a machined top edge catch the light */
+.plate{background:
+    linear-gradient(135deg,color-mix(in srgb,var(--accent,var(--mith)) 9%,var(--panelhi)) 0%,var(--panel) 55%,color-mix(in srgb,var(--void) 40%,var(--panel)) 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06),inset 0 -1px 0 rgba(0,0,0,.35)}
+a.plate,button.plate{transition:transform .15s,filter .2s}
+a.plate:hover,button.plate:hover{filter:brightness(1.12)}
+.hex{filter:drop-shadow(0 0 8px color-mix(in srgb,var(--accent) 35%,transparent))}
+
+/* section titles: a touch larger, with a hairline that trails off to the right */
+.sec h2{font-size:23px;display:flex;align-items:center;gap:12px}
+.sec h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+
+/* tabs: frosted glass, and the selected tab glows instead of sitting in a solid bright pill */
+.tabs{background:rgba(11,16,22,.82);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);
+  border-top:1px solid transparent;border-image:linear-gradient(90deg,var(--line),rgba(95,227,214,.45),var(--line)) 1;position:relative}
+.tabs a{position:relative;transition:color .2s}
+.tabs a.on svg{background:rgba(95,227,214,.14);stroke:var(--mith);filter:drop-shadow(0 0 6px rgba(95,227,214,.55))}
+.tabs a.on::before{content:"";position:absolute;top:-7px;left:50%;width:28px;height:2px;margin-left:-14px;background:var(--mith);box-shadow:0 0 10px var(--mith)}
+
+/* buttons and chips: themed, never the browser's grey */
+.chip{background:transparent;cursor:pointer;transition:border-color .2s,color .2s,background .2s}
+button.chip{min-height:36px;padding:0 12px;border-color:color-mix(in srgb,var(--ember) 45%,var(--line));color:var(--ember);
+  clip-path:polygon(0 0,calc(100% - 7px) 0,100% 7px,100% 100%,7px 100%,0 calc(100% - 7px))}
+button.chip:hover{background:rgba(255,154,61,.1);border-color:var(--ember)}
+.btn{background:linear-gradient(180deg,color-mix(in srgb,var(--accent,var(--mith)) 100%,#fff 12%),color-mix(in srgb,var(--accent,var(--mith)) 85%,#000));
+  box-shadow:0 0 18px color-mix(in srgb,var(--accent,var(--mith)) 30%,transparent),inset 0 1px 0 rgba(255,255,255,.35);
+  clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px))}
+.btn.ghost{background:color-mix(in srgb,var(--accent,var(--mith)) 8%,transparent);box-shadow:none}
+
+/* "just do this": a lit strip, like a heated bar laid on the bench */
+.firststep{background:linear-gradient(90deg,rgba(255,154,61,.14),rgba(255,154,61,.03) 70%);border-left-width:3px}
+
+/* the phone frame on wide screens: brushed bezel and a softer glow */
+.phone{box-shadow:0 0 0 8px #0d1218,0 0 0 9px #2a3947,0 0 0 10px #0a0e12,0 30px 90px rgba(0,0,0,.65),0 0 140px rgba(95,227,214,.10),0 0 80px rgba(255,154,61,.05)}
+.brand h1{background:linear-gradient(180deg,#F6F9FC 0%,#D3DCE4 42%,#93A1AE 58%,#E3EAF0 100%);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:500}
+
+@media(prefers-reduced-motion:reduce){a.plate,button.plate,.chip,.tabs a{transition:none}}
