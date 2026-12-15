@@ -35,6 +35,8 @@ import androidx.compose.runtime.setValue
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
@@ -233,7 +235,8 @@ fun TechniqueScreen(nav: Nav, id: String) {
                         Modifier
                             .padding(horizontal = 16.dp, vertical = 8.dp)
                             .border(1.dp, Forge.Gold.copy(alpha = 0.6f), SmallPlate)
-                            .clickable { progress.setGoal(listOf(t.id)); nav.tab("tree") }
+                            .clip(SmallPlate)
+                            .clickable(role = androidx.compose.ui.semantics.Role.Button) { progress.setGoal(listOf(t.id)); nav.tab("tree") }
                             .padding(horizontal = 14.dp, vertical = 10.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
@@ -271,8 +274,8 @@ fun TechniqueScreen(nav: Nav, id: String) {
                                 style = MaterialTheme.typography.labelMedium,
                                 color = Forge.Muted,
                                 modifier = Modifier
-                                    .clickable(enabled = doneSteps > 0, onClickLabel = "Clear ticks") { progress.resetSteps(t.id) }
-                                    .padding(vertical = 8.dp, horizontal = 4.dp),
+                                    .clickable(enabled = doneSteps > 0, role = androidx.compose.ui.semantics.Role.Button, onClickLabel = "Clear ticks") { progress.resetSteps(t.id) }
+                                    .padding(vertical = 14.dp, horizontal = 8.dp),
                             )
                         }
                         androidx.compose.material3.LinearProgressIndicator(
@@ -287,6 +290,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                                     .weight(2f)
                                     .background(color.copy(alpha = 0.16f), SmallPlate)
                                     .border(1.dp, color.copy(alpha = 0.75f), SmallPlate)
+                                    .clip(SmallPlate)
                                     .clickable(role = androidx.compose.ui.semantics.Role.Button) { nav.bench(t.id) }
                                     .padding(vertical = 12.dp),
                                 contentAlignment = Alignment.Center,
@@ -295,6 +299,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                                 Modifier
                                     .weight(1f)
                                     .border(1.dp, Forge.Line, SmallPlate)
+                                    .clip(SmallPlate)
                                     .clickable(role = androidx.compose.ui.semantics.Role.Button) { nav.recall(t.id) }
                                     .padding(vertical = 12.dp),
                                 contentAlignment = Alignment.Center,
@@ -312,7 +317,9 @@ fun TechniqueScreen(nav: Nav, id: String) {
                             .padding(horizontal = 16.dp, vertical = 4.dp)
                             .border(if (now) 1.5.dp else 1.dp, when { now -> color; done -> color.copy(alpha = 0.35f); else -> Forge.Line }, PlateShape)
                             .background(when { now -> color.copy(alpha = 0.10f); done -> Forge.Deep; else -> Forge.Panel }, PlateShape)
-                            .clickable(role = androidx.compose.ui.semantics.Role.Checkbox, onClickLabel = if (done) "Untick step" else "Tick step") {
+                            .clip(PlateShape)
+                            // a real checkbox to TalkBack: it reads "ticked" or "not ticked", not just the step text
+                            .toggleable(value = done, role = androidx.compose.ui.semantics.Role.Checkbox) {
                                 if (!done) com.telchar.codex.ui.components.buzz(ctx, long = false)
                                 progress.toggleStep(t.id, i)
                             }
@@ -371,7 +378,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                             "▸ ${tr.symptom}",
                             style = MaterialTheme.typography.bodyLarge,
                             color = Forge.Ember,
-                            modifier = Modifier.fillMaxWidth().clickable { nav.trouble(tr.id) }.padding(horizontal = 4.dp, vertical = 6.dp),
+                            modifier = Modifier.fillMaxWidth().clickable(role = androidx.compose.ui.semantics.Role.Button) { nav.trouble(tr.id) }.padding(horizontal = 4.dp, vertical = 10.dp),
                         )
                     }
                 }
@@ -388,7 +395,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                 com.telchar.codex.ui.components.Foldable("Watch", t.videos.size + 1, color) {
                 Column(Modifier.padding(horizontal = 16.dp)) {
                     t.videos.forEach { v ->
-                        Row(Modifier.fillMaxWidth().clickable { open(v.url) }.padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Row(Modifier.fillMaxWidth().clickable(role = androidx.compose.ui.semantics.Role.Button) { open(v.url) }.padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
                             Text("▶", color = Forge.Ember, modifier = Modifier.width(26.dp))
                             Column(Modifier.weight(1f)) {
                                 Text(v.title, style = MaterialTheme.typography.bodyLarge, color = Forge.Text)
@@ -397,7 +404,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
                         }
                     }
                     val q = t.videoQuery.ifBlank { "${t.title} jewellery tutorial" }
-                    Row(Modifier.fillMaxWidth().clickable { open("https://www.youtube.com/results?search_query=" + android.net.Uri.encode(q)) }.padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Row(Modifier.fillMaxWidth().clickable(role = androidx.compose.ui.semantics.Role.Button) { open("https://www.youtube.com/results?search_query=" + android.net.Uri.encode(q)) }.padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
                         Text("⌕", color = Forge.Mithril, modifier = Modifier.width(26.dp))
                         Column(Modifier.weight(1f)) {
                             Text("Search YouTube: \"$q\"", style = MaterialTheme.typography.bodyLarge, color = Forge.Text)

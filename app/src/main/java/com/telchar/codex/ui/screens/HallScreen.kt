@@ -32,6 +32,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
@@ -90,7 +91,8 @@ fun HallScreen(nav: Nav) {
                             Modifier
                                 .size(48.dp)
                                 .border(1.dp, Forge.Line, PlateShape)
-                                .clickable { nav.comfort() },
+                                .clip(PlateShape)
+                                .clickable(role = androidx.compose.ui.semantics.Role.Button) { nav.comfort() },
                             contentAlignment = Alignment.Center,
                         ) { Icon(androidx.compose.material.icons.Icons.Outlined.Tune, "Comfort settings", tint = Forge.Muted) }
                         Spacer(Modifier.width(8.dp))
@@ -98,7 +100,8 @@ fun HallScreen(nav: Nav) {
                             Modifier
                                 .size(48.dp)
                                 .border(1.dp, Forge.Line, PlateShape)
-                                .clickable { nav.search() },
+                                .clip(PlateShape)
+                                .clickable(role = androidx.compose.ui.semantics.Role.Button) { nav.search() },
                             contentAlignment = Alignment.Center,
                         ) { Icon(Icons.Outlined.Search, "Search", tint = Forge.Mithril) }
                     }

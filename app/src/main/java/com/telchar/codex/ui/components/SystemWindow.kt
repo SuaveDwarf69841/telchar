@@ -24,6 +24,8 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -108,7 +110,7 @@ fun RankHex(letter: String, modifier: Modifier = Modifier.size(74.dp, 84.dp)) {
         Column(horizontalAlignment = Alignment.CenterHorizontally) {
             Text(letter, color = Color(0xFFFFD9A8), fontSize = 40.sp, fontWeight = FontWeight.SemiBold,
                 style = MaterialTheme.typography.headlineLarge.copy(shadow = androidx.compose.ui.graphics.Shadow(Forge.Ember, blurRadius = 18f)))
-            Text("RANK", color = Forge.Ember, fontSize = 9.sp, letterSpacing = 2.sp)
+            Text("RANK", color = Forge.Ember, fontSize = 10.sp, letterSpacing = 2.sp)
         }
     }
 }
@@ -270,7 +272,7 @@ fun BoxScope.SystemAlerts() {
         val resting = ForgeTimer.isBreak
         val tint = if (resting) Forge.Mithril else Forge.Ember
         Row(
-            Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(horizontal = 12.dp, vertical = 76.dp)
+            Modifier.align(Alignment.BottomCenter).fillMaxWidth().aboveTabBar()
                 .background(if (resting) Color(0xF0061214) else Color(0xF0120A06)).border(1.dp, tint).padding(horizontal = 12.dp, vertical = 8.dp)
                 .semantics(mergeDescendants = true) {},
             verticalAlignment = Alignment.CenterVertically,
@@ -288,14 +290,17 @@ fun BoxScope.SystemAlerts() {
                     Box(Modifier.fillMaxWidth(done).height(4.dp).background(if (resting) Brush.horizontalGradient(listOf(Forge.MithrilDim, Forge.Mithril)) else Brush.horizontalGradient(listOf(Forge.Ember, Color(0xFFFFD9A8)))))
                 }
             }
-            Text("✕", color = Forge.Muted, modifier = Modifier.clickable(onClickLabel = "Stop timer") { ForgeTimer.stop() }.padding(12.dp))
+            Box(
+                Modifier.size(48.dp).clickable(role = androidx.compose.ui.semantics.Role.Button, onClickLabel = "Stop timer") { ForgeTimer.stop() },
+                contentAlignment = Alignment.Center,
+            ) { Text("✕", color = Forge.Muted, style = MaterialTheme.typography.titleMedium) }
         }
     }
     // after a work session: a nudge to rest, since hyperfocus rarely stops by itself
     if (!ForgeTimer.running && ForgeTimer.offerBreak > 0) {
         val mins = ForgeTimer.breakFor(ForgeTimer.offerBreak)
         Column(
-            Modifier.align(Alignment.BottomCenter).fillMaxWidth().padding(horizontal = 12.dp, vertical = 76.dp)
+            Modifier.align(Alignment.BottomCenter).fillMaxWidth().aboveTabBar()
                 .background(Color(0xF0061214)).border(1.dp, Forge.Mithril).padding(horizontal = 14.dp, vertical = 12.dp),
         ) {
             Text("Good session. Rest your eyes and hands?", color = Forge.Text, style = MaterialTheme.typography.bodyMedium)
@@ -333,11 +338,11 @@ fun BoxScope.SystemAlerts() {
         LaunchedEffect(expPop) { a.animateTo(1f, androidx.compose.animation.core.tween(1000)) }
         if (a.value < 1f) Text(
             "+10 EXP", color = Forge.Mithril, fontWeight = FontWeight.SemiBold,
-            modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = (110 + 60 * a.value).dp).graphicsLayerAlpha(1f - a.value),
+            modifier = Modifier.align(Alignment.BottomCenter).navigationBarsPadding().padding(bottom = (110 + 60 * a.value).dp).graphicsLayerAlpha(1f - a.value),
         )
     }
     AnimatedVisibility(
-        toast != null, Modifier.align(Alignment.TopCenter).padding(horizontal = 20.dp, vertical = 48.dp),
+        toast != null, Modifier.align(Alignment.TopCenter).statusBarsPadding().padding(horizontal = 20.dp, vertical = 12.dp),
         enter = fadeIn() + slideInVertically { -it / 3 }, exit = fadeOut() + slideOutVertically { -it / 3 },
     ) {
         val t = toast ?: ("" to "")
@@ -396,3 +401,9 @@ fun BoxScope.SystemAlerts() {
 }
 
 private fun Modifier.graphicsLayerAlpha(alpha: Float) = this.alpha(alpha.coerceIn(0f, 1f))
+
+/**
+ * Lifts a floating bar clear of the bottom tabs. The overlay covers the whole window, so it adds the
+ * system navigation inset as well as the tab bar's own 80dp, then a small gap.
+ */
+private fun Modifier.aboveTabBar() = this.navigationBarsPadding().padding(start = 12.dp, end = 12.dp, bottom = 92.dp)

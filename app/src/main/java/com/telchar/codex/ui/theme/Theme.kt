@@ -73,6 +73,8 @@ private val TelcharTypography = Typography(
     // reading text: generous line height (about 1.5x) keeps the eye on the line it is reading
     bodyLarge = TextStyle(fontFamily = FontFamily.SansSerif, fontSize = 17.sp, lineHeight = 26.sp, letterSpacing = 0.15.sp),
     bodyMedium = TextStyle(fontFamily = FontFamily.SansSerif, fontSize = 15.sp, lineHeight = 23.sp, letterSpacing = 0.15.sp),
+    // small print (update notes, achievement blurbs): set here so it matches the ramp instead of Material's 12sp default
+    bodySmall = TextStyle(fontFamily = FontFamily.SansSerif, fontSize = 13.5.sp, lineHeight = 20.sp, letterSpacing = 0.2.sp),
     labelLarge = TextStyle(fontFamily = Mono, fontWeight = FontWeight.Medium, fontSize = 13.sp, letterSpacing = 0.5.sp),
     labelMedium = TextStyle(fontFamily = Mono, fontSize = 12.sp, letterSpacing = 0.5.sp),
     labelSmall = TextStyle(fontFamily = Mono, fontSize = 11.5.sp, lineHeight = 15.sp, letterSpacing = 0.6.sp),

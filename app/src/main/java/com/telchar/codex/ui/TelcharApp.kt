@@ -1,6 +1,7 @@
 package com.telchar.codex.ui
 
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -147,7 +148,17 @@ fun TelcharApp() {
                 }
             },
         ) { padding ->
-            NavHost(controller, startDestination = "hall", modifier = Modifier.padding(padding)) {
+            // while the forge timer or a break offer floats above the tabs, the page ends above it,
+            // so it never covers the last line of a list or bench mode's Done button
+            val timer = com.telchar.codex.ui.components.ForgeTimer
+            val floating = when {
+                timer.running -> 76.dp
+                timer.offerBreak > 0 -> 112.dp
+                else -> 0.dp
+            }
+            // the padding already holds the status bar, so mark it used: screens that ask for the status bar
+            // inset again would otherwise leave a second empty band above every header
+            NavHost(controller, startDestination = "hall", modifier = Modifier.padding(padding).consumeWindowInsets(padding).padding(bottom = floating)) {
                 composable("hall") { HallScreen(nav) }
                 composable("tree") { com.telchar.codex.ui.screens.SkillTreeScreen(nav) }
                 composable("achievements") { com.telchar.codex.ui.screens.AchievementsScreen(nav) }

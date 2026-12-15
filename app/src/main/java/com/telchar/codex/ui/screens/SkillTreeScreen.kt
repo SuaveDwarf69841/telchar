@@ -36,7 +36,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
@@ -144,7 +146,7 @@ fun SkillTreeScreen(nav: Nav) {
                         Text("🔥 ${com.telchar.codex.data.Forge.streak(log)} day streak", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
                         Text(
                             "Achievements ${achieved.size}/${com.telchar.codex.data.Forge.achievements.size}", style = MaterialTheme.typography.labelMedium, color = Forge.Gold,
-                            modifier = Modifier.clickable { nav.achievements() }.padding(vertical = 6.dp),
+                            modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button) { nav.achievements() }.padding(vertical = 14.dp),
                         )
                     }
                     progress.title.value?.let { Text("TITLE · ${it.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Forge.Gold) }
@@ -183,7 +185,7 @@ fun SkillTreeScreen(nav: Nav) {
                 SystemWindow("Daily quests", Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Ember) {
                     quests.forEach { q ->
                         Row(
-                            Modifier.fillMaxWidth().clickable {
+                            Modifier.fillMaxWidth().clickable(role = androidx.compose.ui.semantics.Role.Button) {
                                 q.technique?.let { nav.technique(it) } ?: q.discipline?.let { nav.discipline(it) }
                             }.padding(vertical = 8.dp),
                             verticalAlignment = Alignment.CenterVertically,
@@ -589,10 +591,10 @@ private fun TreeMap(
             }
         }
         Column(Modifier.align(Alignment.TopEnd).padding(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            MapButton("+") { camera.ppu = (camera.ppu * 1.4f).coerceAtMost(width / 3f) }
-            MapButton("−") { camera.ppu = (camera.ppu / 1.4f).coerceAtLeast(minPpu()) }
-            MapButton("⤢") { camera.cx = 0f; camera.cy = 0f; camera.ppu = minPpu() }
-            MapButton("◎") { camera.cx = 0f; camera.cy = 0f; camera.ppu = width / (2 * coreView) }
+            MapButton("+", "Zoom in") { camera.ppu = (camera.ppu * 1.4f).coerceAtMost(width / 3f) }
+            MapButton("−", "Zoom out") { camera.ppu = (camera.ppu / 1.4f).coerceAtLeast(minPpu()) }
+            MapButton("⤢", "Show the whole map") { camera.cx = 0f; camera.cy = 0f; camera.ppu = minPpu() }
+            MapButton("◎", "Centre on the core skills") { camera.cx = 0f; camera.cy = 0f; camera.ppu = width / (2 * coreView) }
         }
     }
 }
@@ -646,9 +648,12 @@ fun AchievementsScreen(nav: Nav) {
 }
 
 @Composable
-private fun MapButton(label: String, onClick: () -> Unit) {
+private fun MapButton(label: String, description: String, onClick: () -> Unit) {
+    // 48dp, the smallest target a thumb hits reliably; the symbol is named for TalkBack
     Box(
-        Modifier.size(40.dp).background(Forge.Deep.copy(alpha = 0.88f), HexShape).border(1.dp, Forge.LineHi, HexShape).clickable(onClick = onClick),
+        Modifier.size(48.dp).background(Forge.Deep.copy(alpha = 0.88f), HexShape).border(1.dp, Forge.LineHi, HexShape).clip(HexShape)
+            .clickable(role = androidx.compose.ui.semantics.Role.Button, onClickLabel = description, onClick = onClick)
+            .semantics { contentDescription = description },
         contentAlignment = Alignment.Center,
     ) { Text(label, color = Forge.Mithril, style = MaterialTheme.typography.titleMedium) }
 }
@@ -665,7 +670,9 @@ private fun Seg(label: String, on: Boolean, onClick: () -> Unit) {
         Modifier
             .border(1.dp, if (on) Forge.Ember else Forge.Line, SmallPlate)
             .background(if (on) Forge.Ember.copy(alpha = 0.1f) else Forge.Panel, SmallPlate)
-            .clickable(onClick = onClick)
+            .clip(SmallPlate)
+            // a tab to TalkBack, which then says which view is selected
+            .selectable(selected = on, role = androidx.compose.ui.semantics.Role.Tab, onClick = onClick)
             .padding(horizontal = 14.dp, vertical = 10.dp),
     ) { Text(label, style = MaterialTheme.typography.labelLarge, color = if (on) Forge.Ember else Forge.Muted) }
 }
@@ -676,7 +683,8 @@ private fun ActionButton(label: String, color: Color, filled: Boolean, onClick: 
         Modifier
             .border(1.dp, color, PlateShape)
             .background(if (filled) color else Color.Transparent, PlateShape)
-            .clickable(onClick = onClick)
+            .clip(PlateShape)
+            .clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick)
             .padding(horizontal = 14.dp, vertical = 10.dp),
     ) { Text(label, style = MaterialTheme.typography.labelLarge, color = if (filled) Forge.Void else color, maxLines = 1) }
 }
