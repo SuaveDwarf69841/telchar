@@ -6,10 +6,12 @@ import android.hardware.SensorEvent
 import android.hardware.SensorEventListener
 import android.hardware.SensorManager
 import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.spring
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.layout.Arrangement
@@ -245,4 +247,85 @@ fun HoloCard(
             )
         }
     }
+}
+
+/**
+ * A rainbow foil band that slides with the light, drawn over whatever the modifier sits on.
+ * [mx] and [my] say where the light falls, from 0 to 1 across the piece.
+ */
+fun Modifier.holoFoil(mx: Float, my: Float, strength: Float = 0.3f) = drawWithContent {
+    drawContent()
+    val w = size.width; val h = size.height
+    val shift = (mx - 0.5f) * w * 1.4f + (my - 0.5f) * h * 0.6f
+    drawRect(
+        Brush.linearGradient(
+            0f to Color.Transparent, 0.32f to Foil[0].copy(alpha = strength), 0.42f to Foil[1].copy(alpha = strength),
+            0.50f to Foil[2].copy(alpha = strength), 0.58f to Foil[3].copy(alpha = strength), 0.68f to Foil[4].copy(alpha = strength), 1f to Color.Transparent,
+            start = Offset(-w * 0.2f + shift, 0f), end = Offset(w * 0.9f + shift, h),
+        ),
+        blendMode = BlendMode.Screen,
+    )
+}
+
+/**
+ * Where the light falls on a small holo piece: it follows the phone's tilt, and with no tilt it
+ * drifts slowly by itself so the foil still looks alive. Centred and still when motion is reduced.
+ */
+@Composable
+fun rememberFoilLight(tilt: PhoneTilt): Offset {
+    val still = rememberReduceMotion()
+    if (still) return Offset(0.5f, 0.5f)
+    val drift by androidx.compose.animation.core.rememberInfiniteTransition(label = "foil").animateFloat(
+        initialValue = 0f, targetValue = 1f,
+        animationSpec = androidx.compose.animation.core.infiniteRepeatable(
+            androidx.compose.animation.core.tween(6000, easing = androidx.compose.animation.core.FastOutSlowInEasing),
+            androidx.compose.animation.core.RepeatMode.Reverse,
+        ),
+        label = "drift",
+    )
+    return Offset(
+        (0.2f + 0.6f * drift + tilt.x * 0.5f).coerceIn(0f, 1f),
+        (0.3f + 0.4f * drift + tilt.y * 0.5f).coerceIn(0f, 1f),
+    )
+}
+
+/** A bright streak that sweeps across now and then, like light catching polished gold. */
+@Composable
+fun Modifier.shineSweep(): Modifier {
+    if (rememberReduceMotion()) return this
+    val t by androidx.compose.animation.core.rememberInfiniteTransition(label = "shine").animateFloat(
+        initialValue = 0f, targetValue = 1f,
+        animationSpec = androidx.compose.animation.core.infiniteRepeatable(androidx.compose.animation.core.tween(4500, easing = androidx.compose.animation.core.LinearEasing)),
+        label = "sweep",
+    )
+    // the streak crosses in the last 45% of each cycle and rests off-piece the rest of the time
+    val p = ((t - 0.55f) / 0.45f).coerceIn(0f, 1f)
+    return drawWithContent {
+        drawContent()
+        if (p <= 0f || p >= 1f) return@drawWithContent
+        val w = size.width; val x = -w * 0.6f + p * w * 2.2f
+        drawRect(
+            Brush.linearGradient(
+                listOf(Color.Transparent, Color.White.copy(alpha = 0.55f), Color(0x4DFFF1B8), Color.Transparent),
+                start = Offset(x, 0f), end = Offset(x + w * 0.5f, size.height),
+            ),
+            blendMode = BlendMode.Screen,
+        )
+    }
+}
+
+/** A gold foil plate for the title you wear. */
+@Composable
+fun GoldTitle(text: String, onClick: () -> Unit) {
+    val shape = androidx.compose.foundation.shape.CutCornerShape(topEnd = 8.dp, bottomStart = 8.dp)
+    Text(
+        "★ $text",
+        style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.SemiBold, color = Color(0xFF1A1206),
+        modifier = Modifier
+            .clip(shape)
+            .background(Brush.linearGradient(listOf(Color(0xFFF5D77F), Color(0xFFC99A3A), Color(0xFFFFF1B8), Color(0xFFB88A2E))), shape)
+            .shineSweep()
+            .clickable(role = androidx.compose.ui.semantics.Role.Button, onClickLabel = "Wearing this title", onClick = onClick)
+            .padding(horizontal = 12.dp, vertical = 12.dp),
+    )
 }

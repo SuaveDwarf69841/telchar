@@ -90,7 +90,8 @@ const views = {
       <h3 style="font-size:19px">${m} / ${C.techniques.length} techniques</h3><div class="lab">${P.marked.size} marked · ${C.eras.length} ages</div></div></div></div>
       ${(C.paths || []).length ? `<div class="sec"><div class="eb">Guided curriculum</div><h2>Learning paths</h2></div>` + C.paths.map(p => {
         const done = p.steps.filter(id => P.mastered.has(id)).length, next = tech(p.steps.find(id => !P.mastered.has(id)));
-        return `<a class="plate" style="--accent:${p.accent}" href="#p-${p.id}"><div class="row"><div class="hex" style="--accent:${p.accent};width:44px;height:44px;font-size:13px">${esc(p.glyph)}</div>
+        const full = done === p.steps.length;
+        return `<a class="plate ${full ? 'foiled' : ''}" style="--accent:${full ? '#E8C46A' : p.accent}" href="#p-${p.id}"><div class="row"><div class="hex ${full ? 'shine' : ''}" style="--accent:${full ? '#E8C46A' : p.accent};width:44px;height:44px;font-size:13px">${esc(p.glyph)}</div>
           <div class="grow"><h3>${esc(p.name)}</h3><div class="lab" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${next ? 'Next: ' + esc(next.title) : 'Path complete'}</div></div>
           <span class="lab" style="color:${p.accent};font-size:13px">${done}/${p.steps.length}</span></div><div class="bar"><i style="width:${done / p.steps.length * 100}%"></i></div></a>`; }).join('') : ''}
       <div class="sec"><div class="eb">Choose a craft</div><h2>Disciplines</h2></div>
@@ -342,7 +343,7 @@ views.tree = function () {
   const ABBR = { silver: 'SIL', gold: 'GLD', setting: 'SET', filigree: 'FIL', enamel: 'ENM', surface: 'SRF', casting: 'CST', finishing: 'FIN', lapidary: 'LAP' };
   const stats = C.disciplines.map(d => `<div class="stat"><span style="color:${d.accent}">${ABBR[d.id] || d.glyph}</span><b>${T.nodes.filter(n => !T.core.includes(n.id) && tech(n.id)?.discipline === d.id && P.mastered.has(n.id)).length}</b></div>`).join('');
   const rankBox = `<div class="syswin"><div class="sys-h"><span>Status</span></div>
-    <div class="row" style="gap:14px"><div class="rankhex"><b>${esc(R.rank.letter || '')}</b><i>rank</i></div>
+    <div class="row" style="gap:14px"><div class="rankhex tilt"><b>${esc(R.rank.letter || '')}</b><i>rank</i><span class="foil"></span></div>
       <div class="grow"><div class="lab">Smith · Lv. ${R.got}</div><h3 class="sys-name">${esc(R.rank.name)}</h3>${TITLE ? `<div class="titletag">“${esc(TITLE)}”</div>` : ''}
       <div class="lab" style="color:var(--muted)">${R.got} / ${R.all} skills · core ${R.core}/${T.core.length} · masterworks ${R.caps}/${T.capstones.length}</div></div></div>
     <div class="stats">${stats}</div>
@@ -415,10 +416,11 @@ function sysAlert(id, before) {
     const o = document.createElement('div');
     o.className = 'rankup';
     o.innerHTML = after.level > before.level
-      ? `<div class="rk-flash"></div><div class="rk-label">Rank up</div><div class="rk-letter">${esc(after.rank.letter || '')}</div><div class="rk-name">${esc(after.rank.name)}</div><div class="rk-sub">${after.next ? `Next: Rank ${esc(after.next.letter || '')} · ${esc(after.next.name)}` : 'The grid is complete.'}</div><div class="rk-tap">Tap to continue</div>`
+      ? `<div class="rk-flash"></div><div class="rk-label">Rank up</div><div class="rk-card tilt"><div class="rk-letter">${esc(after.rank.letter || '')}</div><span class="foil"></span></div><div class="rk-name">${esc(after.rank.name)}</div><div class="rk-sub">${after.next ? `Next: Rank ${esc(after.next.letter || '')} · ${esc(after.next.name)}` : 'The grid is complete.'}</div><div class="rk-tap">Tap to continue</div>`
       : `<div class="rk-flash"></div><div class="rk-label">Quest complete</div><div class="rk-letter" style="font-size:64px">★</div><div class="rk-name">${esc(TREE.project || t?.title)}</div><div class="rk-sub">Every skill on the route is mastered.</div><div class="rk-tap">Tap to continue</div>`;
     o.addEventListener('click', () => o.remove());
     document.getElementById('phone').appendChild(o);
+    tiltWire(o);
   }
 }
 
@@ -596,9 +598,19 @@ views.ach = function () {
       ? `<div class="ach on" tabindex="0" aria-label="${esc(name)}: ${esc(desc)}"><div class="card"><div class="art"><div class="achhex">${glyph}</div></div><b>${esc(name)}</b><span>${esc(desc)}</span><i class="no">${no}</i><div class="holo"></div><div class="glare"></div></div></div>`
       : `<div class="ach" aria-label="Locked: ${esc(desc)}"><div class="card"><div class="art"><div class="achhex">?</div></div><b>Locked</b><span>${esc(desc)}</span><i class="no">${no}</i></div></div>`; }).join('')}</div>
     <div class="sec" style="--accent:var(--gold)"><div class="eb">Titles won</div></div>
-    <div class="projrow" style="margin:0 16px;flex-wrap:wrap">${LOOT.length ? LOOT.map(tl => `<button class="chip ${tl === TITLE ? 'on' : ''}" data-title="${esc(tl)}">${esc(tl)}</button>`).join('') : '<span class="muted small">Master skills to win titles. Masterworks always drop one.</span>'}</div>
+    <div class="projrow" style="margin:0 16px;flex-wrap:wrap">${LOOT.length ? LOOT.map(tl => `<button class="chip ${tl === TITLE ? 'on shine' : ''}" data-title="${esc(tl)}">${tl === TITLE ? '★ ' : ''}${esc(tl)}</button>`).join('') : '<span class="muted small">Master skills to win titles. Masterworks always drop one.</span>'}</div>
     <div class="muted small" style="margin:14px 18px">Streak: ${st.streak} day${st.streak === 1 ? '' : 's'}. Missing a single day won't break it; the forge stays warm for 48 hours.</div>`;
 };
+/** The same holo tilt for smaller pieces (the rank badge, the rank-up card): follows the pointer, springs back. */
+function tiltWire(root) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  root.querySelectorAll('.tilt').forEach(el => {
+    const zone = el.closest('.rankup') || el;   // on the rank-up screen the whole screen steers the card
+    const set = (x, y) => { el.style.setProperty('--rx', `${(0.5 - y) * 24}deg`); el.style.setProperty('--ry', `${(x - 0.5) * 28}deg`); el.style.setProperty('--mx', `${x * 100}%`); el.style.setProperty('--my', `${y * 100}%`); };
+    zone.addEventListener('pointermove', e => { const r = zone.getBoundingClientRect(); el.classList.add('live'); set(Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)), Math.min(1, Math.max(0, (e.clientY - r.top) / r.height))); });
+    zone.addEventListener('pointerleave', () => { el.classList.remove('live'); set(0.5, 0.5); });
+  });
+}
 /** Tilts a holo card toward the pointer and moves its foil and glare with it; springs back when you let go. */
 function holoWire() {
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -679,6 +691,7 @@ function route(keepScroll) {
   document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
   if (h === 'tree') treeWire();
   if (h === 'ach') holoWire();
+  tiltWire(S);
   if (m && m[1] === 't') photosWire();
   if (h === 'search') { const q = document.getElementById('q'); q.focus(); q.addEventListener('input', () => runSearch(q.value)); runSearch(q.value); }
 }
