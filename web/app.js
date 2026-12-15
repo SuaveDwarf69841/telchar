@@ -589,13 +589,36 @@ function dailyBox() {
 }
 views.ach = function () {
   const st = forgeStats();
-  return header('Achievements', `${ACHV.size} of ${ACH.length} unlocked`, '#E8C46A', true) + `<div class="achgrid">${ACH.map(([name, desc, glyph]) => {
-    const on = ACHV.has(name);
-    return `<div class="ach ${on ? 'on' : ''}"><div class="achhex">${on ? glyph : '?'}</div><b>${on ? esc(name) : 'Locked'}</b><span>${esc(desc)}</span></div>`; }).join('')}</div>
+  // each achievement is a trading card: unlocked ones are holo foils that tilt under your finger, locked ones lie face down
+  return header('Achievements', `${ACHV.size} of ${ACH.length} unlocked`, '#E8C46A', true) + `<div class="achgrid">${ACH.map(([name, desc, glyph], i) => {
+    const on = ACHV.has(name), no = `${String(i + 1).padStart(2, '0')} / ${ACH.length}`;
+    return on
+      ? `<div class="ach on" tabindex="0" aria-label="${esc(name)}: ${esc(desc)}"><div class="card"><div class="art"><div class="achhex">${glyph}</div></div><b>${esc(name)}</b><span>${esc(desc)}</span><i class="no">${no}</i><div class="holo"></div><div class="glare"></div></div></div>`
+      : `<div class="ach" aria-label="Locked: ${esc(desc)}"><div class="card"><div class="art"><div class="achhex">?</div></div><b>Locked</b><span>${esc(desc)}</span><i class="no">${no}</i></div></div>`; }).join('')}</div>
     <div class="sec" style="--accent:var(--gold)"><div class="eb">Titles won</div></div>
     <div class="projrow" style="margin:0 16px;flex-wrap:wrap">${LOOT.length ? LOOT.map(tl => `<button class="chip ${tl === TITLE ? 'on' : ''}" data-title="${esc(tl)}">${esc(tl)}</button>`).join('') : '<span class="muted small">Master skills to win titles. Masterworks always drop one.</span>'}</div>
     <div class="muted small" style="margin:14px 18px">Streak: ${st.streak} day${st.streak === 1 ? '' : 's'}. Missing a single day won't break it; the forge stays warm for 48 hours.</div>`;
 };
+/** Tilts a holo card toward the pointer and moves its foil and glare with it; springs back when you let go. */
+function holoWire() {
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  S.querySelectorAll('.ach.on').forEach(el => {
+    const set = (x, y) => {   // x, y from 0 to 1 across the card
+      el.style.setProperty('--rx', `${(0.5 - y) * (still ? 0 : 22)}deg`);
+      el.style.setProperty('--ry', `${(x - 0.5) * (still ? 0 : 26)}deg`);
+      el.style.setProperty('--mx', `${x * 100}%`); el.style.setProperty('--my', `${y * 100}%`);
+      el.style.setProperty('--hyp', Math.min(1, Math.hypot(x - 0.5, y - 0.5) * 2).toFixed(3));
+    };
+    const move = e => { const r = el.getBoundingClientRect(); set(Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)), Math.min(1, Math.max(0, (e.clientY - r.top) / r.height))); el.classList.add('live'); };
+    const rest = () => { el.classList.remove('live'); set(0.5, 0.5); };
+    el.addEventListener('pointermove', move);
+    el.addEventListener('pointerdown', move);
+    el.addEventListener('pointerleave', rest);
+    el.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') rest(); });
+    el.addEventListener('pointercancel', rest);
+    rest();
+  });
+}
 // ---- Watch: hand-picked videos plus an always-current search
 function watchBox(t, a) {
   const q = t.vq || `${t.title} jewellery tutorial`;
@@ -655,6 +678,7 @@ function route(keepScroll) {
   S.scrollTop = keepScroll ? top : 0;
   document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
   if (h === 'tree') treeWire();
+  if (h === 'ach') holoWire();
   if (m && m[1] === 't') photosWire();
   if (h === 'search') { const q = document.getElementById('q'); q.focus(); q.addEventListener('input', () => runSearch(q.value)); runSearch(q.value); }
 }

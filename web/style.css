@@ -33,7 +33,7 @@ button{font:inherit;color:inherit}
   .phone{width:100%;height:100dvh;min-height:0;border-radius:0;border:0;box-shadow:none}}
 
 /* tabs */
-.tabs{display:grid;grid-template-columns:repeat(5,1fr);background:var(--deep);border-top:1px solid var(--line);padding:6px 4px calc(8px + env(safe-area-inset-bottom))}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);background:var(--deep);border-top:1px solid var(--line);padding:6px 4px calc(8px + env(safe-area-inset-bottom))}
 .tabs a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;color:var(--muted);font:500 12px var(--body);min-height:44px}
 .tabs svg{width:46px;height:28px;padding:4px 12px;border-radius:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
 .tabs a.on{color:var(--mith)}
@@ -332,3 +332,37 @@ button.chip:hover{background:rgba(255,154,61,.1);border-color:var(--ember)}
 .brand h1{background:linear-gradient(180deg,#F6F9FC 0%,#D3DCE4 42%,#93A1AE 58%,#E3EAF0 100%);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:500}
 
 @media(prefers-reduced-motion:reduce){a.plate,button.plate,.chip,.tabs a{transition:none}}
+
+/* ---------- Achievement cards: holo foils you can tilt, like a trading card game ---------- */
+.achgrid{gap:14px;perspective:900px}
+.ach{display:block;padding:0;border:0;background:none;opacity:1;box-shadow:none;--rx:0deg;--ry:0deg;--mx:50%;--my:50%;--hyp:0;touch-action:pan-y}
+.ach .card{position:relative;aspect-ratio:5/7;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:10px 10px 22px;border-radius:12px;overflow:hidden;
+  background:linear-gradient(160deg,#121b25,#0a1016);border:1px solid var(--line);transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;transform-style:preserve-3d}
+.ach.live .card{transition:transform .06s linear,box-shadow .2s}
+.ach .art{width:100%;flex:1;min-height:0;display:grid;place-items:center;border-radius:8px;background:radial-gradient(circle at 50% 45%,#1d2a36,#0b1118 70%);border:1px solid rgba(255,255,255,.05)}
+.ach b{font:600 14px/1.2 var(--head);color:var(--muted)}
+.ach span{font:12px/1.35 var(--body);color:var(--faint)}
+.ach .no{position:absolute;bottom:6px;right:10px;font:10px var(--mono);font-style:normal;color:var(--faint);letter-spacing:.5px}
+.achhex{width:58px;height:66px;font-size:26px}
+/* locked: face down, a quiet card back */
+.ach:not(.on) .card{background:repeating-linear-gradient(45deg,#0d141b 0 6px,#0b1117 6px 12px);opacity:.7}
+.ach:not(.on) .art{background:transparent;border-style:dashed;border-color:var(--line)}
+/* unlocked: a gold-rimmed foil */
+.ach.on .card{border:1px solid transparent;background:linear-gradient(160deg,#16202b,#0b1118) padding-box,linear-gradient(135deg,#f5d77f,#8a6a24 35%,#fff1b8 55%,#a17d2c 80%,#f5d77f) border-box;
+  box-shadow:0 10px 24px rgba(0,0,0,.5),0 0 18px rgba(232,196,106,.18)}
+.ach.on.live .card{box-shadow:calc(var(--ry) * -1.2) calc(var(--rx) * 1.2 + 14px) 30px rgba(0,0,0,.55),0 0 26px rgba(232,196,106,.32)}
+.ach.on b{color:#fff}.ach.on span{color:var(--muted)}.ach.on .no{color:var(--gold)}
+.ach.on .art{background:radial-gradient(circle at 50% 45%,#3a2410,#0b1118 72%)}
+.ach.on .achhex{width:58px;height:66px;font-size:28px;filter:drop-shadow(0 0 12px rgba(255,154,61,.55))}
+/* the foil: a rainbow band and a fine diagonal etch that slide as the card turns */
+.ach .holo,.ach .glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none}
+.ach .holo{opacity:calc(.16 + var(--hyp) * .42);mix-blend-mode:color-dodge;
+  background:
+    repeating-linear-gradient(115deg,rgba(255,255,255,0) 0 6px,rgba(255,255,255,.06) 7px 8px),
+    linear-gradient(115deg,transparent 30%,rgba(255,90,138,.55) 38%,rgba(255,211,90,.55) 43%,rgba(90,255,176,.55) 48%,rgba(90,209,255,.55) 53%,rgba(179,90,255,.55) 58%,transparent 66%);
+  background-size:100% 100%,260% 260%;background-position:0 0,var(--mx) var(--my);transition:opacity .3s}
+.ach .glare{background:radial-gradient(circle at var(--mx) var(--my),rgba(255,255,255,.55),rgba(255,255,255,.08) 28%,transparent 55%);mix-blend-mode:overlay;opacity:calc(.35 + var(--hyp) * .5)}
+/* at rest the foil drifts slowly, so a card looks alive before you touch it */
+@keyframes foil{0%,100%{background-position:0 0,20% 30%}50%{background-position:0 0,80% 70%}}
+.ach.on:not(.live) .holo{animation:foil 7s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.ach .card{transition:none}.ach.on:not(.live) .holo{animation:none}}
