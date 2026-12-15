@@ -136,7 +136,6 @@ fun HoloCard(
     Box(
         modifier
             .fillMaxWidth()
-            .aspectRatio(5f / 7f)
             .semantics(mergeDescendants = true) { contentDescription = if (unlocked) "$name: $description" else "Locked: $description" }
             .then(
                 if (unlocked && !still) Modifier.pointerInput(Unit) {
@@ -204,7 +203,8 @@ fun HoloCard(
             },
     ) {
         Column(
-            Modifier.fillMaxSize().padding(start = 10.dp, end = 10.dp, top = 10.dp, bottom = 8.dp),
+            // the card grows with its text (large font sizes, long names) instead of clipping it
+            Modifier.fillMaxWidth().padding(start = 10.dp, end = 10.dp, top = 10.dp, bottom = 8.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(6.dp),
         ) {
@@ -212,7 +212,7 @@ fun HoloCard(
             Box(
                 Modifier
                     .fillMaxWidth()
-                    .weight(1f)
+                    .aspectRatio(1.15f)
                     .clip(RoundedCornerShape(8.dp))
                     .background(
                         if (unlocked) Brush.radialGradient(listOf(Color(0xFF3A2410), Color(0xFF0B1118)))
@@ -233,11 +233,11 @@ fun HoloCard(
             Text(
                 if (unlocked) name else "Locked",
                 style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold,
-                color = if (unlocked) Color.White else Forge.Muted, textAlign = TextAlign.Center, maxLines = 2,
+                color = if (unlocked) Color.White else Forge.Muted, textAlign = TextAlign.Center, minLines = 2,
             )
             Text(
                 description, style = MaterialTheme.typography.labelSmall,
-                color = if (unlocked) Forge.Muted else Forge.Faint, textAlign = TextAlign.Center, maxLines = 3,
+                color = if (unlocked) Forge.Muted else Forge.Faint, textAlign = TextAlign.Center, minLines = 2,
             )
             Spacer(Modifier.height(2.dp))
             Text(

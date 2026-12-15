@@ -100,17 +100,21 @@ fun SystemTitle(title: String, accent: Color = Forge.Mithril) {
     }
 }
 
-/** The rank token: a gold-rimmed hex with an engraved ember face and a metal letter, finished in holo foil. */
+/**
+ * The rank token: a gold-rimmed hex with an engraved ember face and a metal letter, finished in
+ * holo foil. Every part is sized from the token itself, so it reads the same on the Hall's small
+ * status strip as on the Tree's larger status window.
+ */
 @Composable
 fun RankHex(letter: String, modifier: Modifier = Modifier.size(74.dp, 84.dp)) {
-    // a holo badge: it leans with the phone and a foil band slides across it
+    // a holo token: it leans with the phone and a foil band slides across it
     val tilt = rememberPhoneTilt()
     val light = rememberFoilLight(tilt)
     val hex = androidx.compose.foundation.shape.GenericShape { sz, _ ->
         moveTo(sz.width / 2, 0f); lineTo(sz.width, sz.height * .25f); lineTo(sz.width, sz.height * .75f)
         lineTo(sz.width / 2, sz.height); lineTo(0f, sz.height * .75f); lineTo(0f, sz.height * .25f); close()
     }
-    Box(
+    androidx.compose.foundation.layout.BoxWithConstraints(
         modifier
             .graphicsLayer {
                 rotationY = tilt.x * 18f; rotationX = -tilt.y * 14f
@@ -120,41 +124,51 @@ fun RankHex(letter: String, modifier: Modifier = Modifier.size(74.dp, 84.dp)) {
             .holoFoil(light.x, light.y, strength = 0.26f),
         contentAlignment = Alignment.Center,
     ) {
+        val h = maxHeight
+        val showLabel = h >= 70.dp
         Canvas(Modifier.fillMaxSize()) {
-            val w = size.width; val h = size.height
+            val w = size.width; val hh = size.height
             fun hexPath(inset: Float) = Path().apply {
-                val iw = w - inset * 2; val ih = h - inset * 2
+                val iw = w - inset * 2; val ih = hh - inset * 2
                 moveTo(inset + iw / 2, inset); lineTo(inset + iw, inset + ih * .25f); lineTo(inset + iw, inset + ih * .75f)
                 lineTo(inset + iw / 2, inset + ih); lineTo(inset, inset + ih * .75f); lineTo(inset, inset + ih * .25f); close()
             }
             // the rim: polished gold, light and dark bands like a struck coin's edge
-            drawPath(hexPath(0f), Brush.linearGradient(listOf(Color(0xFFF5D77F), Color(0xFF8A6A24), Color(0xFFFFF1B8), Color(0xFFA17D2C), Color(0xFFF5D77F)), Offset.Zero, Offset(w, h)))
+            drawPath(hexPath(0f), Brush.linearGradient(listOf(Color(0xFFF5D77F), Color(0xFF8A6A24), Color(0xFFFFF1B8), Color(0xFFA17D2C), Color(0xFFF5D77F)), Offset.Zero, Offset(w, hh)))
             // the face: dark ember enamel set inside a thin dark bevel
-            val rim = 4.dp.toPx()
+            val rim = w * 0.055f
             val face = hexPath(rim)
-            drawPath(face, Brush.radialGradient(listOf(Color(0xFF5A240A), Color(0xFF1A0904)), center = Offset(w / 2, h * .4f), radius = w * .75f))
+            drawPath(face, Brush.radialGradient(listOf(Color(0xFF5A240A), Color(0xFF1A0904)), center = Offset(w / 2, hh * .4f), radius = w * .75f))
             // sunburst engraving radiating from behind the letter
             clipPath(face) {
-                val c = Offset(w / 2, h * .46f)
+                val c = Offset(w / 2, hh * .46f)
                 for (i in 0 until 30) {
                     val a = Math.toRadians(i * 12.0)
-                    drawLine(Color(0x14FFD296), c, Offset(c.x + w * Math.cos(a).toFloat(), c.y + w * Math.sin(a).toFloat()), strokeWidth = 1.2.dp.toPx())
+                    drawLine(Color(0x14FFD296), c, Offset(c.x + w * Math.cos(a).toFloat(), c.y + w * Math.sin(a).toFloat()), strokeWidth = w * 0.016f)
                 }
-                drawRect(Brush.radialGradient(listOf(Color(0x47FFAA5A), Color.Transparent), center = Offset(w / 2, h * .42f), radius = w * .45f))
+                drawRect(Brush.radialGradient(listOf(Color(0x47FFAA5A), Color.Transparent), center = Offset(w / 2, hh * .42f), radius = w * .45f))
             }
-            drawPath(face, Color(0xE61A0E04), style = Stroke(1.5.dp.toPx()))
-            // an engraved inner ring between face and letter
-            drawPath(hexPath(rim + 6.dp.toPx()), Brush.linearGradient(listOf(Color(0x8CFFF1B8), Color(0x408A6A24), Color(0x66FFF1B8)), Offset.Zero, Offset(w, h)), style = Stroke(1.dp.toPx()))
+            drawPath(face, Color(0xE61A0E04), style = Stroke(w * 0.02f))
+            // an engraved inner ring, kept clear of the letter
+            drawPath(hexPath(rim + w * 0.075f), Brush.linearGradient(listOf(Color(0x8CFFF1B8), Color(0x408A6A24), Color(0x66FFF1B8)), Offset.Zero, Offset(w, hh)), style = Stroke(w * 0.013f))
         }
-        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+        // the letter and label scale with the token; on a small token the label is left off so the letter has room
+        val density = androidx.compose.ui.platform.LocalDensity.current
+        val letterSp = with(density) { (h * if (showLabel) 0.42f else 0.5f).toSp() }
+        Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(top = if (showLabel) h * 0.04f else 0.dp)) {
             Text(
-                letter, fontSize = 38.sp, fontWeight = FontWeight.Bold,
+                letter, fontSize = letterSp, fontWeight = FontWeight.Bold, maxLines = 1, softWrap = false,
                 style = MaterialTheme.typography.headlineLarge.copy(
                     brush = Brush.verticalGradient(0f to Color(0xFFFFFAF0), 0.45f to Color(0xFFFFE0A8), 0.6f to Color(0xFFD99A42), 1f to Color(0xFFFFF1C9)),
                     shadow = androidx.compose.ui.graphics.Shadow(Forge.Ember, blurRadius = 18f),
+                    lineHeight = letterSp,
+                    platformStyle = androidx.compose.ui.text.PlatformTextStyle(includeFontPadding = false),
                 ),
             )
-            Text("RANK", color = Color(0xFFF5D77F), fontSize = 10.sp, letterSpacing = 2.5.sp, fontWeight = FontWeight.SemiBold)
+            if (showLabel) Text(
+                "RANK", color = Color(0xFFF5D77F), fontWeight = FontWeight.SemiBold, maxLines = 1, softWrap = false,
+                fontSize = with(density) { (h * 0.11f).toSp() }, letterSpacing = with(density) { (h * 0.025f).toSp() },
+            )
         }
     }
 }
@@ -390,11 +404,29 @@ fun BoxScope.SystemAlerts() {
         enter = fadeIn() + slideInVertically { -it / 3 }, exit = fadeOut() + slideOutVertically { -it / 3 },
     ) {
         val t = toast ?: ("" to "")
-        Column(Modifier.fillMaxWidth().background(Color(0xF5071016)).border(1.dp, Forge.Mithril).padding(horizontal = 14.dp, vertical = 12.dp)) {
-            SystemTitle("System")
-            Spacer(Modifier.height(8.dp))
-            Text(t.first, color = Forge.Text, style = MaterialTheme.typography.bodyLarge)
-            Text(t.second.uppercase(), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+        Column(Modifier.fillMaxWidth().background(Color(0xF5071016)).border(1.dp, Forge.Mithril).padding(start = 14.dp, end = 4.dp, top = 4.dp, bottom = 12.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.weight(1f)) { SystemTitle("System") }
+                // close this message now instead of waiting for it to fade
+                Box(
+                    Modifier.size(44.dp).clickable(role = androidx.compose.ui.semantics.Role.Button, onClickLabel = "Close message") { toast = null },
+                    contentAlignment = Alignment.Center,
+                ) { Text("✕", color = Forge.Muted, style = MaterialTheme.typography.titleMedium) }
+            }
+            Column(Modifier.padding(end = 10.dp)) {
+                Text(t.first, color = Forge.Text, style = MaterialTheme.typography.bodyLarge)
+                Text(t.second.uppercase(), color = Forge.Muted, style = MaterialTheme.typography.labelSmall)
+                if (queue.isNotEmpty()) {
+                    Text(
+                        "Close all · ${queue.size} more waiting",
+                        style = MaterialTheme.typography.labelMedium, color = Forge.Mithril,
+                        modifier = Modifier
+                            .padding(top = 6.dp)
+                            .clickable(role = androidx.compose.ui.semantics.Role.Button) { queue.clear(); toast = null }
+                            .padding(vertical = 10.dp),
+                    )
+                }
+            }
         }
     }
     // a brief level-up flash in the middle of the screen: big enough to feel, gone in under two seconds

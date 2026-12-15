@@ -222,7 +222,8 @@ fun HallScreen(nav: Nav) {
                         Plate(Modifier.width(168.dp), accent = color, onClick = { nav.discipline(d.id) }) {
                             HexBadge(d.glyph, color)
                             Spacer(Modifier.height(10.dp))
-                            Text(d.name, style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 1)
+                            // two lines, so "Filigree & Granulation" fits the card instead of being cut off
+                            Text(d.name, style = MaterialTheme.typography.titleMedium, color = Forge.Text, maxLines = 2, minLines = 2, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
                             Text("$done / $count learned", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                         }
                     }
@@ -334,12 +335,13 @@ private fun MoreToggle(open: Boolean, hidden: Int, what: String, toggle: () -> U
 @Composable
 private fun ToolTile(name: String, big: String, line: String, action: String, color: Color, modifier: Modifier, onClick: () -> Unit) {
     Plate(modifier, accent = color, onClick = onClick, padding = 12.dp) {
-        Text(name.uppercase(), style = MaterialTheme.typography.labelSmall, color = color, maxLines = 1)
+        Text(name.uppercase(), style = MaterialTheme.typography.labelSmall, color = color, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
         Spacer(Modifier.height(6.dp))
-        Text(big, style = MaterialTheme.typography.headlineMedium, color = Forge.Text, maxLines = 1)
-        Text(line, style = MaterialTheme.typography.labelSmall, color = Forge.Muted, maxLines = 2, minLines = 2)
+        Text(big, style = MaterialTheme.typography.headlineMedium, color = Forge.Text, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis)
+        Text(line, style = MaterialTheme.typography.labelSmall, color = Forge.Muted, maxLines = 3, minLines = 2)
         Spacer(Modifier.height(8.dp))
-        Text(action, style = MaterialTheme.typography.labelLarge, color = color, maxLines = 1)
+        // "Diagnose ›" is wider than a third of a small phone in large text, so it may take two lines
+        Text(action, style = MaterialTheme.typography.labelLarge, color = color, maxLines = 2)
     }
 }
 

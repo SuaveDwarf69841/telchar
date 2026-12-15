@@ -59,6 +59,7 @@ import com.telchar.codex.ui.components.levelName
 import com.telchar.codex.ui.theme.Forge
 import com.telchar.codex.ui.theme.Mono
 
+@OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
 fun TechniqueScreen(nav: Nav, id: String) {
     val codex = LocalCodex.current
@@ -121,13 +122,17 @@ fun TechniqueScreen(nav: Nav, id: String) {
             }
             one {
                 Column(Modifier.padding(horizontal = 20.dp)) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        LevelPips(t.level)
-                        Spacer(Modifier.width(10.dp))
-                        Text(levelName(t.level).uppercase(), style = MaterialTheme.typography.labelSmall, color = Forge.Ember)
-                        Spacer(Modifier.width(12.dp))
+                    // wraps onto a second line on a narrow phone instead of squeezing the last item
+                    androidx.compose.foundation.layout.FlowRow(
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                        verticalArrangement = Arrangement.spacedBy(6.dp),
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            LevelPips(t.level)
+                            Spacer(Modifier.width(10.dp))
+                            Text(levelName(t.level).uppercase(), style = MaterialTheme.typography.labelSmall, color = Forge.Ember)
+                        }
                         if (t.time.isNotBlank()) Text("⏱ ${t.time}", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
-                        Spacer(Modifier.width(12.dp))
                         // how long the reading takes, as against the bench time: helps decide "now, or later?"
                         Text("◷ ${readMins} min read", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                     }

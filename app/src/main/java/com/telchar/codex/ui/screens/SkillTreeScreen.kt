@@ -141,7 +141,8 @@ fun SkillTreeScreen(nav: Nav) {
                     val log by progress.log
                     val achieved by progress.achievements
                     Spacer(Modifier.height(10.dp))
-                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
+                    // three readings that wrap onto two lines on a narrow phone instead of running off the edge
+                    FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(14.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                         Text("EXP ${com.telchar.codex.ui.components.rememberExp()}", style = MaterialTheme.typography.labelMedium, color = Forge.Text)
                         Text("🔥 ${com.telchar.codex.data.Forge.streak(log)} day streak", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
                         Text(
@@ -156,7 +157,7 @@ fun SkillTreeScreen(nav: Nav) {
                     Spacer(Modifier.height(8.dp))
                     if (next != null) {
                         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                            Text("EXP TO RANK ${next.letter} · ${next.name.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Forge.Mithril)
+                            Text("EXP TO RANK ${next.letter} · ${next.name.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Forge.Mithril, modifier = Modifier.weight(1f).padding(end = 8.dp))
                             Text("${(standing.nextProgress * 100).toInt()}%", style = MaterialTheme.typography.labelSmall, color = Forge.Mithril)
                         }
                         Spacer(Modifier.height(6.dp))
