@@ -280,9 +280,205 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Solder each new join with a lower-melting grade than the last: hard, then medium, then easy. Start with easy and later heats undo the first joint.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        25,
+        136,
+        145,
+        136
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "r": [
+        33,
+        66,
+        28,
+        70
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "hard",
+       "x": 47,
+       "y": 60,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        73,
+        84,
+        28,
+        52
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "medium",
+       "x": 87,
+       "y": 78,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        113,
+        102,
+        28,
+        34
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "easy",
+       "x": 127,
+       "y": 96,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "1st → 3rd: each lower",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "old joints stay solid",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        195,
+        136,
+        315,
+        136
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "r": [
+        203,
+        102,
+        28,
+        34
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "t": "easy",
+       "x": 217,
+       "y": 96,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        243,
+        66,
+        28,
+        70
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "hard",
+       "x": 257,
+       "y": 60,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        283,
+        84,
+        28,
+        52
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "medium",
+       "x": 297,
+       "y": 78,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "easy used first",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "it re-flows next heat",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "step soldering hard medium easy solder jewelry"
+   "vq": "step soldering hard medium easy solder jewelry",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "multi-join-soldering",

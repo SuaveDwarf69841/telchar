@@ -805,7 +805,14 @@
     "Each cell is filled flush with the wire tops.",
     "No enamel colour runs into the next cell."
    ],
-   "vq": "cloisonne enamel tutorial"
+   "vq": "cloisonne enamel tutorial",
+   "why": "The cloisons divide the enamel into cells, so each colour stays exactly where it is packed and the wire line reads as crisp drawing. A fired base coat grips the wires as it softens, and repeated thin fillings fuse into a solid layer that can be stoned flat and level with the wire tops.",
+   "variations": [
+    "Fine silver or gold cloisons resist firescale; copper wires darken and give a softer line.",
+    "Shippo-style Japanese work hides the wires (musen) or removes them before the final firing.",
+    "Raise the cells over a domed base for beads and lockets.",
+    "Mix opaque and transparent enamels in neighbouring cells for depth."
+   ]
   },
   {
    "id": "champleve",
@@ -1055,7 +1062,14 @@
     "There are no bubbles, pits or low spots.",
     "Metal surfaces between the cells are clean and bright."
    ],
-   "vq": "champleve enamel"
+   "vq": "champleve enamel",
+   "why": "Enamel sits in recesses cut into the metal, so the metal walls frame each colour and protect its edges. With transparents, the floor of the recess shows through, which is why its depth and finish change the colour you see.",
+   "variations": [
+    "Etch recesses with ferric chloride on copper or ferric nitrate on silver instead of cutting them.",
+    "Cast champlevé blanks with the recesses already in the model.",
+    "Basse-taille: engrave the floor with a pattern that shimmers through transparent enamel.",
+    "Photo-etch resist gives very fine, repeatable recesses for production."
+   ]
   },
   {
    "id": "plique-a-jour",
@@ -1487,7 +1501,14 @@
     "Light passes evenly through every cell, with no cracks or cloudy patches.",
     "The metal frame is clean and bright on both sides, with no enamel on top of the wires."
    ],
-   "vq": "plique a jour enamel"
+   "vq": "plique a jour enamel",
+   "why": "Molten glass is held in each open cell by surface tension, the same pull that lets water bridge a small loop. Narrow cells and thin, frequent firings keep the glass from sagging, and enamel on both faces of the frame locks it in place.",
+   "variations": [
+    "Mica or copper-foil backing supports the enamel while firing, then is removed.",
+    "Capillary method: fill small cells without any backing, relying on surface tension alone.",
+    "Pierced-sheet frames suit bold cells; filigree frames give lacy, Russian-style work.",
+    "Use pale, clear colours where light passes through thin sections, deeper colours in larger cells."
+   ]
   },
   {
    "id": "repousse",
@@ -1759,7 +1780,14 @@
     "The outline is crisp.",
     "The back of the piece is clean, with no pitch left in the hollows."
    ],
-   "vq": "repousse metal tutorial"
+   "vq": "repousse metal tutorial",
+   "why": "Pitch holds the sheet firmly yet gives way under each blow, so the metal stretches into the pitch rather than bending. Working from the back pushes up volume; flipping and chasing from the front then sharpens the edges against the pitch's support.",
+   "variations": [
+    "Work over lead, wood or leather for quick, softer forms without pitch.",
+    "Raise very high relief by flipping many times and annealing between rounds.",
+    "Combine with piercing to make open repoussé panels.",
+    "Thin copper foil suits quick practice; heavier sheet holds deeper relief."
+   ]
   },
   {
    "id": "chasing",
@@ -2106,7 +2134,14 @@
     "The depth is even along each line.",
     "The background texture is even."
    ],
-   "vq": "chasing metal pitch tutorial"
+   "vq": "chasing metal pitch tutorial",
+   "why": "Chasing tools push metal rather than cut it. A smooth, polished face moves the surface down and sideways, and the pitch underneath supports the sheet so the push forms a crisp line or sunk ground instead of a dent all the way through.",
+   "variations": [
+    "Liners trace lines; planishers smooth; matting tools texture the background.",
+    "Walk a liner with the tool tilted slightly back for a continuous line.",
+    "Chase cast pieces to sharpen detail lost in casting.",
+    "Make your own tools from tool steel to get the profiles you need."
+   ]
   },
   {
    "id": "hand-engraving",
@@ -2365,7 +2400,14 @@
     "Line depth is even along the cut.",
     "Curves are smooth, with no stepping."
    ],
-   "vq": "hand engraving graver jewelry"
+   "vq": "hand engraving graver jewelry",
+   "why": "A graver is a tiny chisel with a polished face. At the right angle, it lifts a continuous curl of metal and leaves a polished cut wall that catches light. A sharp, correctly angled tip cuts; a dull or steep one skids or digs.",
+   "variations": [
+    "Power-assisted handpieces drive the graver with light, rapid blows for control on hard metals.",
+    "Bright-cut: angle the graver to leave a faceted, sparkling cut.",
+    "Use a flat graver to wriggle for zigzag texture.",
+    "Engrave inside rings with a curved graver and a ring vice."
+   ]
   },
   {
    "id": "etching",
