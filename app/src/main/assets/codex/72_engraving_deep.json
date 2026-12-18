@@ -1953,9 +1953,104 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Cut the channel only as wide as the wire and undercut its walls. Hammered in, annealed wire spreads into the undercuts and locks; in a wide straight groove it simply lifts out.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M20 76 L73 76 L69 86 L65 106 L105 106 L101 86 L97 76 L150 76 L150 136 L20 136 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "p": "M73 76 L69 86 L65 106 L105 106 L101 86 L97 76 Z",
+       "f": "gold"
+      },
+      {
+       "t": "undercut walls, wire",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "driven in: locked",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M190 76 L230 76 L230 106 L280 106 L280 76 L320 76 L320 136 L190 136 Z",
+       "f": "silver",
+       "o": 0.9
+      },
+      {
+       "c": [
+        255,
+        88,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M255 66 L255 56 M249 62 L255 56 L261 62",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "straight, too wide",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "nothing holds: it lifts",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "gold wire inlay engraving channel undercut"
+   "vq": "gold wire inlay engraving channel undercut",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "banners-borders",
