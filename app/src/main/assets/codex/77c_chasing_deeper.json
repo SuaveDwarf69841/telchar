@@ -912,7 +912,119 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Before flipping, fill every hollow with warm pitch so the form is supported from inside. Trapped air gives way and the relief caves in.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        106,
+        130,
+        30
+       ],
+       "f": "wood",
+       "o": 0.8
+      },
+      {
+       "p": "M20 106 L55 106 Q85 66 115 106 L150 106",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M55 106 Q85 68 115 106 Z",
+       "f": "wood",
+       "o": 0.8
+      },
+      {
+       "t": "hollow filled with pitch",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "form fully supported",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        190,
+        106,
+        130,
+        30
+       ],
+       "f": "wood",
+       "o": 0.8
+      },
+      {
+       "p": "M190 106 L225 106 Q241 78 247 88 Q255 96 263 88 Q269 78 285 106 L320 106",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        255,
+        96,
+        6
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "air left in the hollow",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "form collapses when struck",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
+   ],
+   "pf": [
+    1
    ]
   }
  ],

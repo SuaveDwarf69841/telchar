@@ -418,9 +418,214 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Carve or drill only part-way into the billet. Cutting through too many layers leaves a hole once the billet is rolled flat.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        66,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        20,
+        76,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "r": [
+        20,
+        86,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        20,
+        96,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "r": [
+        20,
+        106,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        20,
+        116,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "p": "M65 66 Q85 98 105 66 Z",
+       "f": "steel"
+      },
+      {
+       "t": "cut part-way through",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "layers show, sheet sound",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        190,
+        66,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        190,
+        76,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "r": [
+        190,
+        86,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        190,
+        96,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "r": [
+        190,
+        106,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        190,
+        116,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "p": "M235 66 L245 126 L265 126 L275 66 Z",
+       "f": "steel"
+      },
+      {
+       "c": [
+        255,
+        126,
+        6
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "cut through the billet",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "holes when rolled flat",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "mokume gane billet diffusion bonding pattern"
+   "vq": "mokume gane billet diffusion bonding pattern",
+   "pf": [
+    2
+   ]
   },
   {
    "id": "keum-boo-in-depth",
