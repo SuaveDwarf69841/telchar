@@ -262,9 +262,160 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Strike just above where the metal touches the stake, into the small gap. Hitting on the contact point squeezes metal against steel and thins it instead of compressing it.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M65 136 L65 108 Q85 86 105 108 L105 136 Z",
+       "f": "steel"
+      },
+      {
+       "l": [
+        85,
+        90,
+        145,
+        50
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "r": [
+        101,
+        56,
+        20,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "l": [
+        111,
+        66,
+        111,
+        74
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "c": [
+        111,
+        78,
+        3
+       ],
+       "f": "mith"
+      },
+      {
+       "t": "blow just above contact",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "metal compresses down",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M235 136 L235 108 Q255 86 275 108 L275 136 Z",
+       "f": "steel"
+      },
+      {
+       "l": [
+        255,
+        90,
+        315,
+        50
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "r": [
+        245,
+        68,
+        20,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "l": [
+        255,
+        78,
+        255,
+        86
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "c": [
+        257,
+        90,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "blow on the contact point",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "wall stretches thinner",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "silver raising vessel courses stake hammer technique"
+   "vq": "silver raising vessel courses stake hammer technique",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "sinking-and-blocking",
