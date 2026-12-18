@@ -1420,6 +1420,126 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Metal hardens as you work it. When it starts to spring back, anneal before going on, or the bends kink and crack.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        25,
+        126,
+        120,
+        8
+       ],
+       "f": "wood",
+       "o": 0.8
+      },
+      {
+       "p": "M45 126 Q45 76 85 72 Q125 76 125 126",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M75 56 Q85 48 95 56",
+       "s": "flame",
+       "w": 2
+      },
+      {
+       "t": "anneal when it stiffens",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "smooth, even curve",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        195,
+        126,
+        120,
+        8
+       ],
+       "f": "wood",
+       "o": 0.8
+      },
+      {
+       "p": "M215 126 L235 78 L255 96 L275 76 L295 126",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        232,
+        73,
+        238,
+        83
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "l": [
+        272,
+        71,
+        278,
+        81
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "kept bending hard metal",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "kinks crack at bends",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "work hardening annealing silver explained",
@@ -1428,6 +1548,9 @@
     "Harden finished ear wires and clasps by twisting them a few times, tumbling them, or hammering them lightly.",
     "Age-harden some sterling and gold alloys by gentle heating after forming.",
     "Keep parts soft deliberately when they must be shaped later, such as bezel wire."
+   ],
+   "pf": [
+    2
    ]
   },
   {

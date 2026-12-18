@@ -569,7 +569,14 @@
     "The metal works without cracking.",
     "The ingot is solid with no holes, pits or cracks when rolled."
    ],
-   "vq": "alloying karat gold melting"
+   "vq": "alloying karat gold melting",
+   "why": "Karat is a fraction by weight: 18k is 18 parts gold in 24. Because the gold content is fixed by weighing, the alloy you add only changes colour, hardness and melting range. A clean, fluxed melt and a warm mould stop oxides and gas from being trapped as the metal freezes.",
+   "variations": [
+    "Bought master alloys give reliable colour and casting behaviour; home mixes of silver and copper suit simple yellow golds.",
+    "Pour into an ingot mould for sheet and wire, or onto charcoal for a button to cast or forge.",
+    "To lower karat from scrap, weigh the scrap's gold content first and add alloy to reach the target.",
+    "Deoxidised master alloys (with a trace of silicon or zinc) reduce porosity in castings."
+   ]
   },
   {
    "id": "gold-soldering",
@@ -944,7 +951,14 @@
      ]
     }
    ],
-   "vq": "soldering gold jewelry karat solder"
+   "vq": "soldering gold jewelry karat solder",
+   "why": "A karat solder carries nearly as much gold as the metal, so the seam keeps the stamped fineness and colour. Its other alloying metals lower its melting point just enough to flow before the piece softens, and each step down in grade melts a little lower again.",
+   "variations": [
+    "Plumb solders are rated at the full karat so the piece can still be hallmarked.",
+    "White gold solders differ for nickel and palladium whites; match the family to avoid colour lines.",
+    "Laser or pulse-arc welding replaces solder for repairs near stones and for seamless sizing.",
+    "Pre-flowed solder (sweated onto one part) gives tidy seams on small findings."
+   ]
   },
   {
    "id": "coloured-gold",
@@ -1270,7 +1284,14 @@
     "Each alloy works without cracking.",
     "Joints between different colours are clean, with no solder visible at the seam."
    ],
-   "vq": "colored gold alloys rose green white"
+   "vq": "colored gold alloys rose green white",
+   "why": "Silver pulls gold toward green and pale yellow, copper pushes it toward pink and red, and nickel or palladium bleach it white. Each mix also forms a different crystal arrangement, which is why some colours harden, crack or turn brittle depending on how they are cooled.",
+   "variations": [
+    "Mokume-gane laminates several colours of gold into wood-grain patterns.",
+    "Inlay or overlay small panels of one colour into another for crisp two-tone work.",
+    "Rhodium plating gives yellowish white gold a cold white finish but wears off in time.",
+    "Palladium white golds are softer and nickel-free, better for allergies and setting."
+   ]
   },
   {
    "id": "platinum",
@@ -1642,7 +1663,14 @@
      ]
     }
    ],
-   "vq": "platinum jewelry bench work"
+   "vq": "platinum jewelry bench work",
+   "why": "Platinum melts far above silver and gold and barely oxidises, so it stays clean when hot and needs no pickle. Its density and toughness make it wear slowly, but they also make it smear rather than cut, which is why it needs sharp tools, lubricant and patient polishing.",
+   "variations": [
+    "Pt950/Ru is harder and polishes well; Pt950/Ir is softer and suits setting; Pt950/Co casts best.",
+    "Fusion-weld seams with no solder at all for invisible joins on bands.",
+    "Laser welding joins platinum near stones without heating the whole piece.",
+    "Use separate files, emery and polishing wheels so silver and gold dust never touch it."
+   ]
   },
   {
    "id": "depletion-gilding",
@@ -1934,7 +1962,14 @@
     "Burnishing gives a bright, high-karat colour.",
     "Scratching a hidden spot shows the base alloy colour just under a thin, even gold skin."
    ],
-   "vq": "depletion gilding"
+   "vq": "depletion gilding",
+   "why": "Heating oxidises the copper at the surface, and pickle dissolves that oxide away while leaving the gold. After many rounds, the surface holds far more gold than the core, and burnishing closes up the slightly spongy skin into a bright, golden face.",
+   "variations": [
+    "On sterling, the same process gives depletion silver, a skin of fine silver that resists firescale.",
+    "Cementation pastes of salt and brick dust were used in Europe and the Americas to speed the effect.",
+    "Stop at fewer cycles for a soft pale gold, more for a deep rich colour.",
+    "Combine with keum-boo, since gold foil bonds to a depleted fine silver surface."
+   ]
   },
   {
    "id": "keum-boo",
@@ -2212,7 +2247,14 @@
     "The gold surface is smooth with no bubbles.",
     "Burnishing the edges doesn't lift the foil."
    ],
-   "vq": "keum boo tutorial"
+   "vq": "keum boo tutorial",
+   "why": "Gold and silver atoms diffuse into each other at hot, clean contact points under pressure. A fine silver surface, held well below melting, lets the gold foil fuse in place without solder; the burnisher supplies the pressure that pushes the two together.",
+   "variations": [
+    "Use a hotplate for small pieces and steady heat; a torch suits larger work but is harder to hold steady.",
+    "Lay foil cut-outs with a fine sable brush, or punch shapes from foil folded in paper.",
+    "Oxidise the silver afterward so the gold glows against a dark ground.",
+    "Apply foil over textured or roll-printed silver, burnishing only the high points for a broken look."
+   ]
   }
  ]
 }
