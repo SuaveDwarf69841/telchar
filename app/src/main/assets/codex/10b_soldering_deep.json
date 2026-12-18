@@ -1526,9 +1526,138 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Hold the torch so the tip of the blue inner cone stops just short of the work. Pushed into the metal, the cone is cooler and leaves soot.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        25,
+        122,
+        120,
+        12
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M25 56 L45 76",
+       "s": "steel",
+       "w": 9
+      },
+      {
+       "p": "M42 70 L105 122 L85 122 L49 79 Z",
+       "f": "flame",
+       "o": 0.55
+      },
+      {
+       "p": "M44 73 L67 96 L50 78 Z",
+       "f": "blue",
+       "s": "blue",
+       "w": 3
+      },
+      {
+       "t": "cone tip clear of metal",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "even heat on joint",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        195,
+        122,
+        120,
+        12
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M225 78 L241 98",
+       "s": "steel",
+       "w": 9
+      },
+      {
+       "p": "M238 92 L285 122 L255 122 L245 101 Z",
+       "f": "flame",
+       "o": 0.55
+      },
+      {
+       "p": "M240 95 L265 122 L246 100 Z",
+       "f": "blue",
+       "s": "blue",
+       "w": 3
+      },
+      {
+       "c": [
+        263,
+        123,
+        4
+       ],
+       "f": "ink",
+       "o": 0.7
+      },
+      {
+       "t": "inner cone on metal",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "cold spot and soot",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "jewelry torch flame types neutral reducing oxidizing"
+   "vq": "jewelry torch flame types neutral reducing oxidizing",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "pickle-and-flux",

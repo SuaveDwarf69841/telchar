@@ -2733,7 +2733,14 @@
     "The depth is even across the piece.",
     "No unwanted pitting shows where the resist should have protected the metal."
    ],
-   "vq": "etching copper silver ferric chloride jewelry"
+   "vq": "etching copper silver ferric chloride jewelry",
+   "why": "An etchant dissolves metal only where it can reach it. The resist shields the design, so the bare ground is eaten away and the design is left standing. Floating the piece face down lets dissolved metal fall away from the surface instead of settling and slowing the bite.",
+   "variations": [
+    "Ferric chloride for copper and brass; ferric nitrate for silver. Both avoid the fumes of nitric acid.",
+    "Saltwater electro-etching uses a battery and a copper sulphate or salt bath for a cleaner, safer bite.",
+    "Toner-transfer or PnP film gives crisp printed resists; paint pens and stickers suit freehand work.",
+    "Etch deep recesses for champlevé enamel, or shallow ones for patina-filled pattern."
+   ]
   },
   {
    "id": "reticulation",
@@ -3000,7 +3007,14 @@
     "The piece hasn't melted through anywhere.",
     "The piece still bends slightly without cracking, showing the metal isn't brittle."
    ],
-   "vq": "reticulation silver"
+   "vq": "reticulation silver",
+   "why": "Repeated depletion leaves a skin of fine silver that melts higher than the sterling beneath it. When the core starts to melt and shrink, the solid skin wrinkles over it like the skin on hot milk, and the flame steers where the ridges form.",
+   "variations": [
+    "80/20 reticulation silver wrinkles more readily than sterling and gives bolder ridges.",
+    "Reticulate brass or bronze for coloured, rougher textures.",
+    "Roll or forge the wrinkled sheet lightly to soften the peaks.",
+    "Saw reticulated sheet into panels, then oxidise and polish the high points."
+   ]
   }
  ]
 }

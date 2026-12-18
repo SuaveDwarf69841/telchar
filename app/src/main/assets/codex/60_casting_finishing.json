@@ -519,7 +519,14 @@
     "Little porosity and smooth surfaces.",
     "The cast size matches the wax size."
    ],
-   "vq": "lost wax casting jewelry"
+   "vq": "lost wax casting jewelry",
+   "why": "Wax melts and burns out cleanly, leaving an exact hollow in heat-proof investment. Metal poured in under gravity, vacuum or spin fills every detail, and a well-placed sprue feeds the shrinking metal as it freezes so the piece is solid, not porous.",
+   "variations": [
+    "Vacuum casting pulls metal in from below; centrifugal casting flings it in by spin.",
+    "3D-printed castable resin replaces wax and needs a slower, longer burnout.",
+    "Organic models (twigs, seed pods, insects) can be burnt out directly.",
+    "Rubber moulds let you inject many waxes from one master for production."
+   ]
   },
   {
    "id": "cuttlebone-casting",
@@ -877,7 +884,14 @@
     "The cuttlebone's wavy texture shows clearly.",
     "There are no holes or bubbles inside when you cut through a test casting."
    ],
-   "vq": "cuttlefish bone casting"
+   "vq": "cuttlefish bone casting",
+   "why": "Cuttlebone is soft enough to carve with a fingernail but survives molten metal for a single pour. Its layered growth rings leave a ridged, organic texture, and the dry, porous bone lets air escape as the metal fills the cavity.",
+   "variations": [
+    "Press a model into the soft side instead of carving, to copy an existing shape.",
+    "Brush the cavity lightly to sharpen or soften the grain texture.",
+    "Combine two carved halves for a double-sided piece.",
+    "Use sand or delft clay casting for larger or more precise castings."
+   ]
   },
   {
    "id": "filing-finishing",
@@ -1237,7 +1251,14 @@
     "The polished surface reflects a straight line, such as a window frame, without waves.",
     "No compound remains in corners or crevices after cleaning."
    ],
-   "vq": "filing sanding polishing jewelry"
+   "vq": "filing sanding polishing jewelry",
+   "why": "Each grade of file or abrasive leaves scratches of a certain depth. The next finer grade only has to remove those, and so on down to the polish, which only smooths what is left. Skipping a step leaves deep scratches that no polish can reach.",
+   "variations": [
+    "Radial bristle discs and rubber wheels speed up sanding on curved surfaces.",
+    "A tumbler with steel shot burnishes and work-hardens instead of polishing.",
+    "Satin or brushed finishes stop at a chosen grit and brush in one direction.",
+    "Hand-polish tight areas with threads charged with compound."
+   ]
   },
   {
    "id": "patina",
@@ -1587,7 +1608,14 @@
     "High points are bright and recesses dark, giving depth.",
     "The patina doesn't rub off on a white cloth once sealed."
    ],
-   "vq": "liver of sulfur patina silver"
+   "vq": "liver of sulfur patina silver",
+   "why": "Sulphur reacts with silver and copper to form a thin film of sulphides. As the film thickens, it shows interference colours (gold, rose, blue) before turning black, so warmth and time control how far it goes. Relief stays dark while high points are polished bright.",
+   "variations": [
+    "Gel or chunk liver of sulphur keeps longer than liquid.",
+    "Ammonia and salt fumes give blue-green verdigris on copper.",
+    "Heat patinas on copper and steel give colour without chemicals.",
+    "Seal with Renaissance wax or lacquer to slow further darkening."
+   ]
   },
   {
    "id": "loop-in-loop",
