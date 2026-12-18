@@ -496,9 +496,136 @@
        "z": 11
       }
      ]
+    },
+    {
+     "cap": "Cut every seat at the same height so the emerald sits level. A low seat tips the stone and puts all the claw pressure on one corner, where it cracks.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50 76 L63 62 L107 62 L120 76 L85 118 Z",
+       "f": "green",
+       "o": 0.75
+      },
+      {
+       "p": "M45 136 L45 62",
+       "s": "gold",
+       "w": 7
+      },
+      {
+       "p": "M125 136 L125 62",
+       "s": "gold",
+       "w": 7
+      },
+      {
+       "l": [
+        35,
+        76,
+        135,
+        76
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "seats at one height",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "stone level, load shared",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M220 76 L233 62 L277 74 L290 88 L255 124 Z",
+       "f": "green",
+       "o": 0.75
+      },
+      {
+       "p": "M215 136 L215 62",
+       "s": "gold",
+       "w": 7
+      },
+      {
+       "p": "M295 136 L295 74",
+       "s": "gold",
+       "w": 7
+      },
+      {
+       "l": [
+        205,
+        76,
+        305,
+        76
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        222,
+        76,
+        5
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "one seat cut lower",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "tilted, corner takes load",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "how to set an emerald safely"
+   "vq": "how to set an emerald safely",
+   "pf": [
+    2
+   ]
   }
  ],
  "paths": [
