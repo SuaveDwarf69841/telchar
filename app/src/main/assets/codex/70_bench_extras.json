@@ -325,7 +325,14 @@
      ]
     }
    ],
-   "vq": "rivets cold connections jewelry"
+   "vq": "rivets cold connections jewelry",
+   "why": "A rivet holds by its two heads: the wire is spread on each side of the layers so it can't pull back through the hole. Soft, annealed wire mushrooms instead of splitting, and drilling one hole at a time lets each rivet lock the layers in line before you drill the next.",
+   "variations": [
+    "Tube rivets flare open with a centre punch and suit soft materials that would crack under hammering.",
+    "Nail-head rivets: ball or hammer one end first, then thread and set the other.",
+    "Tabs folded over from one layer hold a panel without any drilled holes.",
+    "Tiny screws and nuts make a removable join for parts you may swap later."
+   ]
   },
   {
    "id": "ring-sizing",
@@ -964,7 +971,14 @@
      ]
     }
    ],
-   "vq": "Making tube from sheet jewelry tutorial"
+   "vq": "Making tube from sheet jewelry tutorial",
+   "why": "A strip curls into a tube as it is pulled through a draw plate, because the shrinking hole forces its edges together. The strip's width sets the tube's circumference, which is why it is worked out from the outside diameter minus one wall, times pi.",
+   "variations": [
+    "Buy seamless tube when you need many identical knuckles or bezels.",
+    "Draw over a steel mandrel to control the inside diameter exactly.",
+    "Square and oval tubes come from shaped draw plates or forming over a mandrel.",
+    "Leave the seam unsoldered for split rings and spring clips."
+   ]
   },
   {
    "id": "hinge-making",
@@ -1320,7 +1334,14 @@
      ]
     }
    ],
-   "vq": "Knuckle hinges jewelry tutorial"
+   "vq": "Knuckle hinges jewelry tutorial",
+   "why": "Alternate knuckles fixed to opposite parts interlock along a single line, and a pin through them is the axis they turn on. Because every knuckle shares that axis, they must be cut square and lined up straight, or the hinge binds.",
+   "variations": [
+    "Use an odd number of knuckles so the outer two are on the same side for a balanced hinge.",
+    "Hidden hinges sit inside the edge of a box or locket for a clean outline.",
+    "Removable pins let the parts separate, as on some bracelets.",
+    "A spring in the knuckles holds a locket lid shut or open."
+   ]
   },
   {
    "id": "clasps-findings",
@@ -1590,7 +1611,14 @@
      ]
     }
    ],
-   "vq": "making clasps findings silver"
+   "vq": "making clasps findings silver",
+   "why": "A clasp has to stay shut under load and still open by hand, so it relies on springiness from work-hardened wire and on soldered rings that can't gape. The weakest link fails first, which is why every ring in the path of the load is soldered and every spring is kept hard.",
+   "variations": [
+    "Hook-and-eye clasps are simple and quick; toggles suit heavier chains; box clasps are most secure.",
+    "Lobster and spring-ring clasps can be bought and soldered to handmade chains.",
+    "Magnetic clasps help wearers with limited dexterity, but add a safety chain on valuable pieces.",
+    "Fold the end of a hook back on itself to make a smooth, comfortable tip."
+   ]
   },
   {
    "id": "stamping-texturing",
@@ -1866,7 +1894,14 @@
      ]
     }
    ],
-   "vq": "Stamping and roll-printing textures jewelry tutorial"
+   "vq": "Stamping and roll-printing textures jewelry tutorial",
+   "why": "A single sharp blow pushes the stamp's shape into the metal surface. Steel underneath stops the sheet from bending instead of taking the mark, and an annealed sheet takes a deep impression with less force.",
+   "variations": [
+    "Roll paper, fabric, leaves or brass texture plates through the mill for all-over pattern.",
+    "Make your own design stamps from tool steel rod.",
+    "Fill stamped letters with patina, then polish the surface.",
+    "Use a stamp holder or guide to keep long words straight."
+   ]
   },
   {
    "id": "wax-carving",
@@ -2133,7 +2168,14 @@
      ]
     }
    ],
-   "vq": "Carving a ring in wax jewelry tutorial"
+   "vq": "Carving a ring in wax jewelry tutorial",
+   "why": "Hard carving wax is firm enough to file and saw and burns out cleanly, so every cut becomes metal after casting. Because metal shrinks a little as it cools, the wax must be slightly larger, and walls thick enough for metal to flow through.",
+   "variations": [
+    "Soft and modelling waxes add organic forms by building up instead of carving away.",
+    "A wax pen (heated tool) adds and welds wax for fine detail.",
+    "Hollow out the inside of bulky signet rings to save metal and reduce porosity.",
+    "3D printing castable resin is the digital alternative to hand carving."
+   ]
   },
   {
    "id": "pearl-knotting",

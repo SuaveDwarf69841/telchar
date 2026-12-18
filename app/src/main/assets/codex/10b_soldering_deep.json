@@ -703,9 +703,147 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Heat the larger part and let the heat travel into the small one. Solder flows toward the hottest metal, so heating the small part pulls it away from the joint.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        25,
+        116,
+        120,
+        14
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "r": [
+        79,
+        76,
+        8,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M71 116 Q83 110 95 116 Z",
+       "f": "gold"
+      },
+      {
+       "p": "M25 88 L45 100",
+       "s": "steel",
+       "w": 7
+      },
+      {
+       "p": "M45 100 L63 130 L51 130 Z",
+       "f": "flame",
+       "o": 0.55
+      },
+      {
+       "t": "heat the big base",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "solder flows into joint",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        195,
+        116,
+        120,
+        14
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "r": [
+        249,
+        76,
+        8,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        253,
+        86,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M295 56 L275 70",
+       "s": "steel",
+       "w": 7
+      },
+      {
+       "p": "M275 70 L255 82 L261 90 Z",
+       "f": "flame",
+       "o": 0.55
+      },
+      {
+       "t": "heat on the small post",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "solder jumps up, joint dry",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "soldering multiple joints jewelry heat sink binding wire"
+   "vq": "soldering multiple joints jewelry heat sink binding wire",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "soldering-near-stones",
