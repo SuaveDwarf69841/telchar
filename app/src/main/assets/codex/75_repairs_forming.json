@@ -317,104 +317,16 @@
        "z": 10
       }
      ]
-    },
-    {
-     "cap": "Good vs bad retipping: the stone is removed, or protected and heat-safe, and new metal fused onto clean, filed claws. Heating near a heat-sensitive stone cracks or clouds it.",
-     "w": 320,
-     "h": 180,
-     "items": [
-      {
-       "r": [
-        8,
-        8,
-        148,
-        164
-       ],
-       "s": "green",
-       "w": 1.5,
-       "o": 0.9
-      },
-      {
-       "r": [
-        164,
-        8,
-        148,
-        164
-       ],
-       "s": "red",
-       "w": 1.5,
-       "o": 0.9
-      },
-      {
-       "t": "✓ stone out",
-       "x": 82,
-       "y": 26,
-       "c": "green",
-       "a": "m",
-       "z": 11
-      },
-      {
-       "t": "✗ stone cracked",
-       "x": 238,
-       "y": 26,
-       "c": "red",
-       "a": "m",
-       "z": 11
-      },
-      {
-       "p": "M50,110 L70,60 L76,60 L60,110 Z",
-       "f": "gold"
-      },
-      {
-       "c": [
-        73,
-        56,
-        5
-       ],
-       "f": "gold"
-      },
-      {
-       "t": "new tip, stone out",
-       "x": 82,
-       "y": 150,
-       "c": "muted",
-       "a": "m",
-       "z": 9
-      },
-      {
-       "p": "M206,110 L226,60 L232,60 L216,110 Z",
-       "f": "gold"
-      },
-      {
-       "c": [
-        229,
-        56,
-        5
-       ],
-       "f": "gold"
-      },
-      {
-       "p": "M236,80 L276,80 L266,96 L246,96 Z",
-       "f": "mith",
-       "o": 0.7
-      },
-      {
-       "p": "M248,82 l6,8 l4,-6",
-       "s": "red",
-       "w": 1.5
-      },
-      {
-       "t": "stone left in: cracked",
-       "x": 238,
-       "y": 150,
-       "c": "muted",
-       "a": "m",
-       "z": 9
-      }
-     ]
     }
    ],
-   "vq": "retipping prongs jewelry repair"
+   "vq": "retipping prongs jewelry repair",
+   "heat": [
+    [
+     "Diamond starts to burn",
+     700,
+     "ember"
+    ]
+   ]
   },
   {
    "id": "chain-repair",

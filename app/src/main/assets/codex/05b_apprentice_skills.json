@@ -994,7 +994,13 @@
      ]
     }
    ],
-   "vq": "jewelry ring blank length calculation"
+   "vq": "jewelry ring blank length calculation",
+   "why": "Metal is bought by weight and fitted by length, so a few simple formulas turn a drawing into a shopping list and a cutting list. Working it out before you cut means you buy the right amount, waste less and get the size right first time.",
+   "variations": [
+    "Use a ring blank chart instead of the formula for quick, common sizes.",
+    "Weigh a wax model and multiply by the metal's specific gravity instead of calculating volume.",
+    "Use a jewellery calculator app, then check its answer by hand once."
+   ]
   },
   {
    "id": "jewellery-drawing",
@@ -1286,7 +1292,13 @@
      ]
     }
    ],
-   "vq": "jewelry design drawing technical sketch"
+   "vq": "jewelry design drawing technical sketch",
+   "why": "A drawing lets you make your mistakes on paper, where they cost nothing. Drawing at actual size in three views shows depth, thickness and fit that a single sketch hides, so problems with stones, settings and proportions show up before any metal is cut.",
+   "variations": [
+    "Draw on graph paper with a fixed scale for quick, accurate layouts.",
+    "Make a paper or card model to check size and comfort on the body.",
+    "Draw digitally on a tablet with layers for the stones, metal and measurements."
+   ]
   },
   {
    "id": "gem-durability",
@@ -1669,7 +1681,13 @@
      ]
     }
    ],
-   "vq": "gemstone hardness toughness jeweler setting"
+   "vq": "gemstone hardness toughness jeweler setting",
+   "why": "Hardness, toughness and stability are three different things. A hard stone resists scratching but may still split along cleavage, and a stable stone can still be ruined by heat or chemicals if it has been treated. Knowing all three tells you which bench processes each stone can survive.",
+   "variations": [
+    "Keep a printed stone care chart by the bench and check it before every job.",
+    "Set fragile stones last, after all soldering and pickling are done.",
+    "Use a cold connection or a tube setting so a heat-sensitive stone never meets the torch."
+   ]
   },
   {
    "id": "tool-maintenance",
@@ -2333,7 +2351,13 @@
      ]
     }
    ],
-   "vq": "jeweler tool maintenance care"
+   "vq": "jeweler tool maintenance care",
+   "why": "Every mark on a tool is copied onto the metal. A polished hammer face leaves a polished surface, a nicked plier jaw leaves a nick, and a clogged file skates instead of cutting. Looking after tools is the quickest way to cut finishing time.",
+   "variations": [
+    "Keep a separate set of tools for platinum or gold to avoid contamination.",
+    "Use a file card and chalk to stop soft metals clogging files.",
+    "Send burs and saw blades for resharpening, or replace them on a schedule."
+   ]
   },
   {
    "id": "quality-control",
@@ -2743,7 +2767,13 @@
      ]
     }
    ],
-   "vq": "jewelry quality control check before delivery"
+   "vq": "jewelry quality control check before delivery",
+   "why": "It is far easier to fix a fault on the bench than after the customer finds it. A fixed checklist, worked through the same way every time, stops you seeing what you expect to see and makes it hard to miss a loose stone, a pit or a sharp edge.",
+   "variations": [
+    "Ask someone else to check your work with fresh eyes.",
+    "Photograph the piece under magnification and inspect the photo.",
+    "Use a checklist app or a printed card for each type of piece."
+   ]
   },
   {
    "id": "repair-intake",
@@ -3111,7 +3141,13 @@
      ]
     }
    ],
-   "vq": "jewelry repair intake taking in repairs jeweler"
+   "vq": "jewelry repair intake taking in repairs jeweler",
+   "why": "A repair goes wrong more often from a misunderstanding than from a bad solder joint. Recording the condition, the work agreed and the risks before you start protects both you and the customer, and makes the hand-back simple.",
+   "variations": [
+    "Use a numbered envelope and a tear-off ticket system for every job.",
+    "Take photos on a tablet and send a copy to the customer by email.",
+    "Use simple workshop software to track repairs and print job tags."
+   ]
   },
   {
    "id": "v-prong-setting",
