@@ -1219,9 +1219,147 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Use a punch a size smaller than the hollow so the metal has room between them. A punch that fills the hollow traps the rim and pinches or cuts it.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M25 96 L45 96 Q85 142 125 96 L145 96 L145 138 L25 138 Z",
+       "f": "steel"
+      },
+      {
+       "p": "M49 100 Q85 134 121 100",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        85,
+        100,
+        22
+       ],
+       "f": "wood"
+      },
+      {
+       "r": [
+        81,
+        46,
+        8,
+        32
+       ],
+       "f": "wood"
+      },
+      {
+       "t": "punch a size smaller",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "even dome, clean edge",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M195 96 L215 96 Q255 142 295 96 L315 96 L315 138 L195 138 Z",
+       "f": "steel"
+      },
+      {
+       "p": "M215 98 Q255 138 295 98",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        255,
+        92,
+        38
+       ],
+       "f": "wood"
+      },
+      {
+       "r": [
+        251,
+        36,
+        8,
+        20
+       ],
+       "f": "wood"
+      },
+      {
+       "c": [
+        217,
+        98,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "c": [
+        293,
+        98,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "punch fills the hollow",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "pinches and cuts the rim",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "synclastic forming doming sinking silversmith"
+   "vq": "synclastic forming doming sinking silversmith",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "press-die-forming",
