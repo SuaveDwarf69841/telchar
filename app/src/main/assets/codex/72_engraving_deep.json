@@ -1562,9 +1562,107 @@
        "z": 8
       }
      ]
+    },
+    {
+     "cap": "Rock the flat graver fully from corner to corner and move it the same distance each time. Short, uneven rocks give a dull, shaky line.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        71,
+        140,
+        50
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M25 88 L35 104 L45 88 L55 104 L65 88 L75 104 L85 88 L95 104 L105 88 L115 104 L125 88 L135 104 L145 88",
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "rock fully, even steps",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bright, regular zigzag",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        71,
+        140,
+        50
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M195 93 L201 104 L215 92 L219 105 L235 93 L249 103 L253 94 L267 104 L279 91 L283 102 L299 93 L315 104",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "shallow rock, uneven",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "shaky, dull line",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "wriggle cut engraving flat graver"
+   "vq": "wriggle cut engraving flat graver",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "ring-inside-engraving",
