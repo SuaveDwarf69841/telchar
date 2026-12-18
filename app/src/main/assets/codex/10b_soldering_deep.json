@@ -1449,9 +1449,154 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Fusing can't bridge a gap. File the joint until no light shows through it; any gap just melts back into balls on each side.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        88,
+        65,
+        16
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        85,
+        88,
+        65,
+        16
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        85,
+        88,
+        85,
+        104
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M75 80 Q85 72 95 80",
+       "s": "flame",
+       "w": 2
+      },
+      {
+       "t": "tight, gap-free seam",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "fuses into one piece",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        190,
+        88,
+        58,
+        16
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        262,
+        88,
+        58,
+        16
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        248,
+        96,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        262,
+        96,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        255,
+        84,
+        255,
+        108
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "gap left in the joint",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "edges ball up, pull back",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "fusing fine silver eutectic bonding jewelry"
+   "vq": "fusing fine silver eutectic bonding jewelry",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "torch-flame-chemistry",
