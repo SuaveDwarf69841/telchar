@@ -620,7 +620,117 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "The ring mandrel is tapered, so turn the band over every few blows. Worked from one side only, it takes on the taper and ends up conical.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M15 86 L155 76 L155 116 L15 106 Z",
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "r": [
+        69,
+        72,
+        30,
+        48
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        69,
+        66,
+        99,
+        66
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "flipped between blows",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "parallel band",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M185 86 L325 76 L325 116 L185 106 Z",
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "p": "M239 70 L269 62 L269 128 L239 120 Z",
+       "f": "silver"
+      },
+      {
+       "c": [
+        269,
+        62,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "worked from one side",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "band ends up conical",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
+   ],
+   "pf": [
+    1
    ]
   },
   {
