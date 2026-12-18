@@ -547,9 +547,132 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Keep the saw frame upright, square to the sheet. A tilted frame cuts at an angle, so the edge is bevelled and the piece won't fit.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        96,
+        62,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        93,
+        96,
+        62,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        85,
+        56,
+        85,
+        136
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "frame upright",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "square, straight edge",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M185 96 L241 96 L253 116 L185 116 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M257 96 L325 96 L325 116 L269 116 Z",
+       "f": "silver"
+      },
+      {
+       "l": [
+        233,
+        66,
+        277,
+        140
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "c": [
+        247,
+        106,
+        6
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "frame tilted",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "edge cut at a bevel",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "jewelers saw technique blade tension"
+   "vq": "jewelers saw technique blade tension",
+   "pf": [
+    2
+   ]
   },
   {
    "id": "file-mastery",
