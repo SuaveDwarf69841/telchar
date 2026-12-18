@@ -722,9 +722,171 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Sink the stone in water or wet sand and keep it topped up; once the water boils off, the heat reaches the stone and it can crack or cloud.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        35,
+        66,
+        40,
+        70
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "r": [
+        35,
+        72,
+        40,
+        64
+       ],
+       "f": "blue",
+       "o": 0.4
+      },
+      {
+       "c": [
+        55,
+        70,
+        10
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M49 82 L55 90 L61 82 Z",
+       "f": "rose"
+      },
+      {
+       "p": "M83 66 L109 60",
+       "s": "flame",
+       "w": 3
+      },
+      {
+       "c": [
+        111,
+        60,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "stone down, under water",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "only the joint is heated",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        205,
+        66,
+        40,
+        70
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "r": [
+        205,
+        118,
+        40,
+        18
+       ],
+       "f": "blue",
+       "o": 0.4
+      },
+      {
+       "c": [
+        225,
+        70,
+        10
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M219 82 L225 90 L231 82 Z",
+       "f": "rose"
+      },
+      {
+       "l": [
+        221,
+        84,
+        227,
+        88
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "p": "M253 66 L279 60",
+       "s": "flame",
+       "w": 3
+      },
+      {
+       "t": "water boiled away",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "stone exposed, cracks",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "soldering near stones jewelry repair protect gemstone"
+   "vq": "soldering near stones jewelry repair protect gemstone",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "eutectic-fusing-joints",
