@@ -1906,6 +1906,13 @@
      "url": "https://www.ganoksin.com/video/introduction-to-sawing-piercing/",
      "by": "Ganoksin · Pattie Parkhurst & Richard Sweetman · members"
     }
+   ],
+   "why": "A saw blade is a row of tiny chisels that cut only on the down stroke, toward the handle. Tension keeps that row straight so each tooth takes the same small bite; vertical, relaxed strokes let the teeth do the work instead of your wrist, so the cut stays square and the blade survives.",
+   "variations": [
+    "Spiral blades cut in every direction without turning the frame, useful for organic shapes, at the cost of a rougher edge.",
+    "For stacks of identical parts, tape two or three sheets together and saw them as one.",
+    "A deep-throat frame reaches the middle of wide sheet; an adjustable frame reuses broken blades.",
+    "Beeswax or cut lube on the blade reduces drag in thick or sticky metals such as fine silver and copper."
    ]
   },
   {
@@ -2386,6 +2393,13 @@
      "url": "https://www.gia.edu/bench-tip-how-to-use-the-conduction-soldering-technique",
      "by": "GIA jewelry manufacturing instructors"
     }
+   ],
+   "why": "Molten solder is pulled into a gap by capillary action, and it always runs toward heat. When the whole joint reaches flow temperature together, the solder wets both surfaces and is drawn through the seam. Each grade of solder melts lower than the last, so a later join never reaches the temperature of an earlier one.",
+   "variations": [
+    "Paste solder places itself and suits production, but it fumes and can leave more flux residue.",
+    "Stick feeding (touching wire solder to the hot joint) is quick for long seams on larger work.",
+    "Pick soldering: melt a chip into a ball on a probe and carry it to the joint for tiny parts.",
+    "Sweat soldering: flow solder onto one part first, then set it on the other and reheat to join flat layers."
    ]
   },
   {
@@ -2753,7 +2767,14 @@
     "The seam is invisible from inside and outside.",
     "The edges are square and smooth, and the inside is gently rounded for comfort."
    ],
-   "vq": "how to make a silver band ring to size"
+   "vq": "how to make a silver band ring to size",
+   "why": "A ring's size is set by its inside circumference, but a bent strip stretches on the outside and squeezes on the inside. Its true length runs along the middle of the thickness, which is why the blank length is the inner diameter plus one thickness, times pi.",
+   "variations": [
+    "Comfort-fit bands are domed inside as well as out; file and sand the inner edge before final polishing.",
+    "Wide bands need a half size larger because they grip more of the finger.",
+    "Forged bands start as a thicker blank, so taper or texture them before you bend them round.",
+    "For a hammered band, texture the strip flat first, then form it; texturing after forming stretches the ring."
+   ]
   },
   {
    "id": "forging-silver",
@@ -3144,7 +3165,14 @@
     "The taper is even and straight.",
     "Edges show no splitting."
    ],
-   "vq": "forging silver wire jewelry hammer"
+   "vq": "forging silver wire jewelry hammer",
+   "why": "A hammer blow squeezes metal sideways from under the face. A domed peen pushes it in one direction to spread it, a flat face moves it evenly to thin it. Every blow also hardens the metal, so annealing restores the soft grain that lets it keep moving without cracking.",
+   "variations": [
+    "Upsetting: strike the end of a bar to thicken and mushroom it, as for rivet heads or paddle ends.",
+    "Fold-forming: fold sheet, forge the fold, then open it for leaf and shell shapes.",
+    "Forge square wire and then twist it for a crisp, spiralled bar.",
+    "Hot forging brass and copper at a dull red lets them move further between anneals than cold work does."
+   ]
   },
   {
    "id": "wire-drawing",
@@ -3444,7 +3472,14 @@
     "The surface is smooth and bright, without scratches or flat spots.",
     "The wire is round in cross-section: check the calliper reading at two angles."
    ],
-   "vq": "drawing wire draw plate jewelry"
+   "vq": "drawing wire draw plate jewelry",
+   "why": "Pulling wire through a slightly smaller, polished hole squeezes it inward and stretches it longer, with the same volume and a smaller section. Each pass hardens the wire, which is why small steps and regular anneals keep it from snapping at the plate.",
+   "variations": [
+    "Shaped plates make half-round, square, triangle and oval wire from round stock.",
+    "A draw bench with a winch handles heavy gauges that you can't pull by hand.",
+    "Draw tube through a round plate over a mandrel to make even tubing for hinges.",
+    "Leave wire hard straight off the plate for ear wires and clasps; anneal it for weaving and wrapping."
+   ]
   },
   {
    "id": "raising",
@@ -3849,7 +3884,14 @@
     "The bowl is symmetrical.",
     "The rim is level all round when the bowl sits on a flat surface."
    ],
-   "vq": "silversmithing raising a vessel"
+   "vq": "silversmithing raising a vessel",
+   "why": "Each blow pushes metal down against the stake where it does not yet touch, compressing the circumference so the metal has nowhere to go but up. Courses work row by row because only a narrow band can be compressed at once before it work-hardens and has to be annealed.",
+   "variations": [
+    "Crimping (corrugating the disc first) moves the metal faster for steep forms.",
+    "Sinking into a wooden block makes shallow bowls without raising at all.",
+    "Angle raising on a T-stake suits tall beakers; side raising suits wide, low bowls.",
+    "Raise copper first to practise: it moves easily and costs less to scrap."
+   ]
   }
  ]
 }

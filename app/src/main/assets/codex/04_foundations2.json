@@ -523,6 +523,161 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Brace the hand that holds the handpiece on the bench pin or the work, so the bur can't run off and scar the surface.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        118,
+        130,
+        14
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M65 56 L89 112",
+       "s": "steel",
+       "w": 9
+      },
+      {
+       "l": [
+        89,
+        112,
+        93,
+        118
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        93,
+        118,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        57,
+        112,
+        6
+       ],
+       "f": "rose",
+       "o": 0.8
+      },
+      {
+       "l": [
+        57,
+        118,
+        75,
+        118
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "fingertip braced on work",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bur stays in its groove",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        190,
+        118,
+        130,
+        14
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M235 56 L259 112",
+       "s": "steel",
+       "w": 9
+      },
+      {
+       "l": [
+        259,
+        112,
+        263,
+        118
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        263,
+        118,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M263 120 Q285 124 313 119",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "hand floating, no brace",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bur skates: long scratch",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Using a flex shaft jewelry tutorial",
@@ -531,6 +686,9 @@
     "Use a micromotor for quieter, more precise speed at low revs, especially for setting.",
     "Switch to a hammer handpiece for setting and texturing instead of burs.",
     "Use a quick-change handpiece so you can swap burs and polishers without a chuck key."
+   ],
+   "pf": [
+    2
    ]
   },
   {
