@@ -409,7 +409,101 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Keep some vertical edge on a court band. Filing the curve right down to a knife edge leaves edges that bend and wear through.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M45 116 L45 96 Q45 70 85 70 Q125 70 125 96 L125 116 Q85 108 45 116 Z",
+       "f": "silver"
+      },
+      {
+       "t": "edges left thick",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "strong, wears well",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M211 116 Q215 72 255 70 Q295 72 299 116 Q255 108 211 116 Z",
+       "f": "silver"
+      },
+      {
+       "c": [
+        212,
+        114,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "c": [
+        298,
+        114,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "edges filed knife-thin",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "they bend and wear through",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
+   ],
+   "pf": [
+    1
    ]
   },
   {
