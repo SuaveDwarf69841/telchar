@@ -816,9 +816,128 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Keep the file level through the whole stroke, pressure on the forward push only. Rocking it rounds the edges, so a flat face ends up domed.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        35,
+        86,
+        100,
+        50
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        25,
+        76,
+        120,
+        8
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "file kept level",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "flat face, crisp edges",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M205 136 L205 98 Q205 86 225 86 L285 86 Q305 86 305 98 L305 136 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M195 92 L255 72",
+       "s": "steel",
+       "w": 8
+      },
+      {
+       "p": "M255 72 L315 92",
+       "s": "steel",
+       "w": 8,
+       "o": 0.4
+      },
+      {
+       "c": [
+        207,
+        92,
+        6
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "c": [
+        303,
+        92,
+        6
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "file rocked on stroke",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "rounded face and edges",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "needle file technique jewelry filing"
+   "vq": "needle file technique jewelry filing",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "flex-shaft-burs",

@@ -2078,7 +2078,14 @@
      ]
     }
    ],
-   "vq": "jewelry casting defects porosity"
+   "vq": "jewelry casting defects porosity",
+   "why": "Every defect leaves a signature: rough, jagged holes point to shrinkage as metal freezes; round, smooth holes point to gas; rounded, unfilled edges point to metal or flask that was too cold. Reading the signature tells you which one setting to change.",
+   "variations": [
+    "Section a scrap casting with a saw to look for hidden porosity.",
+    "Keep a casting log of metal, flask temperature and result.",
+    "Test one change at a time on a simple test tree.",
+    "Use fresh metal at half the charge to cut gas porosity."
+   ]
   }
  ]
 }
