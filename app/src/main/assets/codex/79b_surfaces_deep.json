@@ -865,9 +865,136 @@
        "z": 11
       }
      ]
+    },
+    {
+     "cap": "Deplete sterling several times to bring up a fine silver skin before laying foil. Copper at the surface stops the gold bonding, so it blisters off.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        96,
+        130,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        20,
+        94,
+        130,
+        3
+       ],
+       "f": "ink",
+       "o": 0.5
+      },
+      {
+       "r": [
+        55,
+        90,
+        60,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "fine silver skin brought up",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "foil bonds flat",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        190,
+        96,
+        130,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M225 94 L235 94 Q243 80 251 94 L261 94 Q269 82 277 94 L285 94 L285 90 L225 90 Z",
+       "f": "gold"
+      },
+      {
+       "c": [
+        243,
+        86,
+        6
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "c": [
+        269,
+        87,
+        6
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "sterling not depleted",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "foil blisters and lifts",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "keum boo technique hot plate gold foil silver"
+   "vq": "keum boo technique hot plate gold foil silver",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "reticulation-control",
