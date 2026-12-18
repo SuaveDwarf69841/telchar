@@ -1731,9 +1731,103 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Leave a generous margin of sheet around the die opening. A small margin wrinkles and gets dragged into the die instead of stretching cleanly.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        25,
+        56,
+        120,
+        84
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M65 82 Q85 70 105 82 Q117 98 105 114 Q85 126 65 114 Q53 98 65 82 Z",
+       "f": "steel"
+      },
+      {
+       "t": "wide margin round die",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "flat, clean form",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M223 72 L287 72 L293 98 L287 124 L223 124 L217 98 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M235 82 Q255 70 275 82 Q287 98 275 114 Q255 126 235 114 Q223 98 235 82 Z",
+       "f": "steel"
+      },
+      {
+       "p": "M219 86 L225 90 M219 106 L225 110 M285 86 L291 90 M285 106 L291 110",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "margin too small",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "wrinkles, pulls in",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "hydraulic press die forming jewelry silhouette die urethane"
+   "vq": "hydraulic press die forming jewelry silhouette die urethane",
+   "pf": [
+    1
+   ]
   }
  ]
 }
