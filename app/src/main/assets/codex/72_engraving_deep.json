@@ -391,9 +391,116 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Sharpen the face as one flat facet in a fixture. Freehand rocking rounds it over, and a rounded face rides on the metal instead of biting.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M15 86 L105 86 L105 106 L15 106 Z",
+       "f": "steel"
+      },
+      {
+       "p": "M105 86 L125 106 L105 106 Z",
+       "f": "steel"
+      },
+      {
+       "l": [
+        105,
+        86,
+        125,
+        106
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "c": [
+        125,
+        106,
+        3
+       ],
+       "f": "mith"
+      },
+      {
+       "t": "one flat face, sharp point",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bites and cuts clean",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M185 86 L275 86 L275 106 L185 106 Z",
+       "f": "steel"
+      },
+      {
+       "p": "M275 86 Q297 92 291 106 L275 106 Z",
+       "f": "steel"
+      },
+      {
+       "p": "M275 86 Q297 92 291 106",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "rocked, rounded face",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "skids instead of cutting",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "graver geometry point angle heel sharpening engraving"
+   "vq": "graver geometry point angle heel sharpening engraving",
+   "pf": [
+    2
+   ]
   },
   {
    "id": "engraving-shading",
