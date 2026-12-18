@@ -383,9 +383,133 @@
        "w": 0.6
       }
      ]
+    },
+    {
+     "cap": "Seat the stone so its girdle sits just below the surface. Set too high, the raised beads stop short of the girdle and can't hold it.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M15 86 L55 86 L63 92 L107 92 L115 86 L155 86 L155 136 L15 136 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M55 88 L67 76 L103 76 L115 88 L85 122 Z",
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "p": "M43 86 Q49 78 59 82",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "p": "M127 86 Q121 78 111 82",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "girdle just below surface",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "beads reach over the edge",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M185 86 L325 86 L325 136 L185 136 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M225 74 L237 62 L273 62 L285 74 L255 108 Z",
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "p": "M209 86 Q215 78 223 82",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "p": "M301 86 Q295 78 287 82",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "c": [
+        225,
+        74,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "c": [
+        285,
+        74,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "stone set too high",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "beads can't reach the girdle",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "bead setting raising beads graver tutorial"
+   "vq": "bead setting raising beads graver tutorial",
+   "pf": [
+    3
+   ]
   },
   {
    "id": "tension-setting",
