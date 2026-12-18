@@ -362,8 +362,16 @@
      "d": "Saw out a piece at the bottom of the shank equal to the difference in circumference, file the ends square, close and solder."
     },
     {
+     "t": "Compress plain bands",
+     "d": "Small reductions on plain bands can be made by pressing them down through the holes of a ring-reducing die or sizing machine after annealing, flipping often. Protect patterned surfaces with copper sleeves; two-metal bands can separate."
+    },
+    {
      "t": "Sizing up a little",
      "d": "For up to about one size, stretch the ring on a ring stretcher or by hammering on a mandrel, if the band is plain and thick enough."
+    },
+    {
+     "t": "Stretch properly",
+     "d": "Anneal first. Push the ring onto an oiled steel mandrel or ring stretcher and tap or crank it up a little at a time, flipping it often. Stretching thins and narrows the band, so keep it to plain bands of reasonable thickness, and to about a size at most."
     },
     {
      "t": "Sizing up more",
@@ -395,17 +403,27 @@
     [
      "Solder",
      "Hard, alloy-matched"
+    ],
+    [
+     "Blank change",
+     "≈ 2.55 mm per US size; ≈ 0.6 mm per quarter"
+    ],
+    [
+     "Cut",
+     "At the old seam or opposite the head; avoid hallmarks"
     ]
    ],
    "pitfalls": [
     "Stretching a stone-set or patterned band distorts it: cut and add instead.",
     "An open seam fills with solder and shows as a line.",
-    "Heating soft or treated stones (emerald, opal, pearl, tanzanite) ruins them: unset them first."
+    "Heating soft or treated stones (emerald, opal, pearl, tanzanite) ruins them: unset them first.",
+    "Cutting through a hallmark or engraving."
    ],
    "tips": [
     "Size at room temperature: fingers swell in heat and late in the day.",
     "Wide bands fit tighter: size up a quarter to a half for 6 mm and wider.",
-    "Mark the ring's old size inside before you start, so you can check the change on the mandrel."
+    "Mark the ring's old size inside before you start, so you can check the change on the mandrel.",
+    "For stone-set rings, see 'Resizing a ring with stones in' for heat protection and what can stay set."
    ],
    "safety": [
     "Pickle and ventilation precautions as for any soldering.",
@@ -417,7 +435,9 @@
    "related": [
     "ring-shank",
     "silver-soldering",
-    "gold-soldering"
+    "gold-soldering",
+    "resizing-set-rings",
+    "ring-size-systems"
    ],
    "prereqs": [
     "ring-shank",
@@ -609,6 +629,13 @@
      "url": "https://www.ganoksin.com/video/sizing-a-ring/",
      "by": "Ganoksin"
     }
+   ],
+   "why": "Adding or removing metal changes the circumference directly; stretching instead thins and spreads the metal that's already there, which is why it only works for small changes on plain, solid bands.",
+   "variations": [
+    "Sizing beads and bars for loose rings that must still pass a knuckle.",
+    "Laser sizing without a torch.",
+    "Re-shanking when the shank is also worn.",
+    "Sizing by inserting a sleeve inside a wide band."
    ]
   },
   {

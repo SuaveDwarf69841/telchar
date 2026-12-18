@@ -1187,8 +1187,16 @@
      "d": "Clean the area thoroughly. Dirt, oil and polishing compound make the weld spit and pit. Fit the parts closely, as with soldering."
     },
     {
+     "t": "Understand the three settings",
+     "d": "Energy depends on voltage and pulse length together; spot size decides how concentrated it is. A narrow spot cuts deep, a wide spot spreads and smooths. Ganoksin's laser teachers suggest adjusting pulse length first, then spot size, and voltage last. Typical machines range from about 190–450 V, 0.5–50 ms pulses and 0.2–2 mm spots."
+    },
+    {
      "t": "Set the parameters",
      "d": "Choose the power (voltage), pulse length and spot size for the metal and thickness. Start low on a test scrap of the same alloy and increase until the weld penetrates cleanly. Keep a written chart of settings that work for each metal."
+    },
+    {
+     "t": "Pulse-arc is different",
+     "d": "A pulse-arc welder (such as Orion or PUK types) uses a sharpened tungsten electrode and an arc under argon instead of a beam. It needs the work earthed with a clip, a sharp electrode (about 15° point with a tiny flat), and settings in power and milliseconds; a pulse-arc user's starting point for sterling claws was about 30–35 % power at 1.5–2.5 ms. It is cheaper than a laser but harder on stones right next to the weld."
     },
     {
      "t": "Turn on the argon",
@@ -1206,6 +1214,10 @@
     {
      "t": "Smooth and finish",
      "d": "Go over the weld with lower-power overlapping spots to smooth it, then file, sand and polish as usual. Check under magnification for pits or cracks."
+    },
+    {
+     "t": "Keep a settings log",
+     "d": "For every alloy and thickness you weld, write down the voltage or power, pulse length, spot size and the result. Your log becomes your best tool; no manufacturer chart matches your machine and alloys exactly."
     }
    ],
    "specs": [
@@ -1220,21 +1232,47 @@
     [
      "Filler",
      "Matching alloy wire"
+    ],
+    [
+     "Typical laser range",
+     "≈ 190–450 V, 0.5–50 ms, 0.2–2 mm spot"
+    ],
+    [
+     "Adjust order",
+     "Pulse length, then spot size, then voltage"
+    ],
+    [
+     "Argon",
+     "About 1.5 l/min, 99.997 % pure or better (pulse arc)"
+    ],
+    [
+     "Overlap",
+     "About half a spot per pulse"
+    ],
+    [
+     "Filler",
+     "Matching alloy; thin wire (about 0.25 mm) for most work"
     ]
    ],
    "pitfalls": [
     "Too much power blows holes in thin metal.",
     "Silver reflects and conducts heat away; it needs more power and a dark or rough surface.",
-    "Welding without argon leaves porous, oxidised welds."
+    "Welding without argon leaves porous, oxidised welds.",
+    "Welding over old solder, lacquer, plating or firescale, which spits and leaves voids.",
+    "Nickel white gold cracking under concentrated pulses; use lower energy and backfill."
    ],
    "tips": [
     "Excellent for repairs near stones and on hollow chains.",
     "Practise on scrap of each alloy and keep a settings chart.",
-    "Clean the joint area well; dirt and polishing compound cause pits in the weld."
+    "Clean the joint area well; dirt and polishing compound cause pits in the weld.",
+    "Sterling solder wire often welds silver more cleanly than sterling wire.",
+    "Palladium white gold filler welds with less porosity than nickel white gold."
    ],
    "safety": [
     "Never bypass the welder's eye protection; laser reflections damage eyes.",
-    "Pulse-arc welders need the supplied eye protection too."
+    "Pulse-arc welders need the supplied eye protection too.",
+    "Pulse-arc welders need an auto-darkening filter in the microscope; ordinary torch goggles are not enough.",
+    "Weld fumes contain metal vapour; use extraction."
    ],
    "eras": [
     "modern"
@@ -1242,7 +1280,9 @@
    "related": [
     "retipping-claws",
     "chain-repair",
-    "platinum"
+    "platinum",
+    "antique-safe-repair",
+    "resizing-set-rings"
    ],
    "prereqs": [
     "silver-soldering"
@@ -1621,7 +1661,14 @@
      ]
     }
    ],
-   "vq": "jewelry laser welder"
+   "vq": "jewelry laser welder",
+   "why": "A laser pulse delivers a lot of energy to a tiny spot for a few milliseconds, so the metal melts and solidifies before heat can travel far. That is why you can weld a claw next to an emerald. Argon pushes oxygen away from the molten pool, which keeps the weld clean and free of pores.",
+   "variations": [
+    "Laser re-tipping and full claw replacement.",
+    "Laser sizing and re-shanking of platinum.",
+    "Pulse-arc tacking of parts before torch soldering.",
+    "Laser repair of hollow chain and filigree."
+   ]
   }
  ]
 }

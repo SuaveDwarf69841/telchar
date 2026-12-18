@@ -1,0 +1,1769 @@
+{
+ "techniques": [
+  {
+   "id": "jewellery-rendering",
+   "discipline": "silver",
+   "title": "Rendering jewellery: metal, stones and light",
+   "level": 3,
+   "time": "2–3 hours per rendering",
+   "summary": "A good rendering shows a client, or you, exactly how a piece will look before any metal is cut. This guide covers the professional method: accurate views at true size or enlarged, toned paper, one light source, metal drawn as bands of light and dark, stones drawn facet by facet, and shadows that sit the piece on the page.",
+   "tools": [
+    "Toned paper (grey or buff)",
+    "Gouache in white, black, yellow ochre and a few colours",
+    "Fine round brushes (size 0–2)",
+    "Coloured pencils: white, grey, ochre, sienna",
+    "Ellipse and circle templates",
+    "Fine liner and a sharp HB pencil"
+   ],
+   "materials": [
+    "Tracing paper for the views",
+    "A reference photo or the real piece's metal"
+   ],
+   "steps": [
+    {
+     "t": "Draw the views first",
+     "d": "Draw the piece in plan (front), side and top view, lined up with each other, at actual size or enlarged two to three times for small work. Get the outline right before thinking about shading; rendering cannot rescue a wrong shape.",
+     "f": 0
+    },
+    {
+     "t": "Choose one light",
+     "d": "Light from the top left, at about 45 degrees, is the convention. Every highlight and shadow must agree with that one light, or the piece looks flat and confusing."
+    },
+    {
+     "t": "Use toned paper",
+     "d": "On mid-grey or buff paper, the paper itself is the middle tone. You only add the darks and the lights, which is faster and makes white highlights stand out like polish."
+    },
+    {
+     "t": "Render polished metal as bands",
+     "d": "Polished metal mirrors its surroundings, so it looks like sharp bands of very dark and very light next to each other, not a smooth gradient. Put the darkest dark right next to the brightest highlight on curved surfaces.",
+     "f": 0
+    },
+    {
+     "t": "Colour the metal",
+     "d": "Lay down the metal's base colour: ochre and sienna for yellow gold, a touch of pink for rose gold, cool greys for silver and white metals. Then add the dark and light bands over it."
+    },
+    {
+     "t": "Draw satin and textured finishes",
+     "d": "Satin and matte metal scatter light, so use softer, wider transitions and fewer hard highlights. Show hammered or textured surfaces with small, repeated marks that follow the form."
+    },
+    {
+     "t": "Render faceted stones",
+     "d": "Draw the outline, the table and the main facets with a template. Make the table and facets on the light side darker and the facets on the far side brighter, as light passes through and reflects back. Add one or two crisp white highlights and a few sparks.",
+     "f": 1
+    },
+    {
+     "t": "Render cabochons and pearls",
+     "d": "Cabochons get a soft highlight near the light and a glow of colour on the opposite lower edge. Pearls get a soft white highlight, a pale rim and a faint coloured overtone."
+    },
+    {
+     "t": "Add the shadow",
+     "d": "Draw a soft cast shadow below and to the right, away from the light. It anchors the piece to the page and shows its height."
+    },
+    {
+     "t": "Label and present",
+     "d": "Add the scale, the metal, stone sizes and any notes, and keep the views together on one sheet. This drawing can then become your working drawing."
+    }
+   ],
+   "specs": [
+    [
+     "Views",
+     "Front, side and top, lined up"
+    ],
+    [
+     "Scale",
+     "1:1, or 2–3× for small pieces"
+    ],
+    [
+     "Light",
+     "One source, top left, ~45°"
+    ],
+    [
+     "Paper",
+     "Mid-grey or buff toned"
+    ],
+    [
+     "Polished metal",
+     "Hard dark/light bands"
+    ],
+    [
+     "Shadow",
+     "Bottom right, away from light"
+    ]
+   ],
+   "pitfalls": [
+    "Shading metal as a smooth gradient, which makes it look like plastic.",
+    "Highlights coming from two directions.",
+    "Rendering before the outline and proportions are right.",
+    "Stones drawn with every facet the same tone, which look flat and lifeless."
+   ],
+   "tips": [
+    "Keep a small set of rendered swatches: gold, silver, rose gold, a round brilliant and a cabochon, and copy from them.",
+    "Squint at your rendering; if the dark and light bands do not jump out, push the contrast further.",
+    "Photograph a polished spoon or ring under one lamp to study how metal reflects.",
+    "Render on a scan or tablet over a printed line drawing to keep the outline crisp."
+   ],
+   "safety": [
+    "Gouache and pencils are low risk; avoid licking brushes, as some pigments contain heavy metals.",
+    "Work under good light and take breaks to rest your eyes."
+   ],
+   "eras": [
+    "victorian",
+    "art-deco",
+    "modern"
+   ],
+   "related": [
+    "jewellery-drawing",
+    "commissions",
+    "cutting-plans",
+    "proportion-wearability"
+   ],
+   "prereqs": [
+    "jewellery-drawing"
+   ],
+   "practice": [
+    "Render a plain polished ring in yellow gold and in silver on grey paper.",
+    "Render a round brilliant, an oval cabochon and a pearl at 3× size.",
+    "Render a commission design in three views with a shadow and labels."
+   ],
+   "checks": [
+    "Someone who has not seen the piece can tell the metal and the finish from your drawing.",
+    "All highlights come from one light.",
+    "Your stones look faceted, not flat."
+   ],
+   "figs": [
+    {
+     "cap": "Polished metal is drawn as hard bands of dark and light, with the darkest dark beside the brightest highlight, on toned paper.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        0,
+        0,
+        320,
+        180
+       ],
+       "f": "#6A6670",
+       "o": 0.5
+      },
+      {
+       "c": [
+        160,
+        90,
+        60
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        160,
+        90,
+        40
+       ],
+       "f": "#6A6670"
+      },
+      {
+       "p": "M110,60 C120,45 140,36 160,34",
+       "s": "#FFFFFF",
+       "w": 5
+      },
+      {
+       "p": "M106,90 C106,70 112,60 118,54",
+       "s": "#2A2018",
+       "w": 6
+      },
+      {
+       "p": "M212,110 C205,130 185,145 160,148",
+       "s": "#2A2018",
+       "w": 6
+      },
+      {
+       "p": "M218,90 C218,105 214,115 210,122",
+       "s": "#FFFFFF",
+       "w": 3
+      },
+      {
+       "p": "M175,165 C210,165 235,155 240,140",
+       "s": "void",
+       "w": 6,
+       "o": 0.4
+      },
+      {
+       "t": "light ↘",
+       "x": 30,
+       "y": 25,
+       "c": "ink",
+       "a": "s",
+       "z": 11
+      },
+      {
+       "t": "shadow",
+       "x": 270,
+       "y": 170,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong metal. Hard bands read as polish; a soft, even gradient reads as plastic.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ hard bands",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ soft gradient",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        60,
+        84,
+        70
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        40,
+        60,
+        84,
+        10
+       ],
+       "f": "#FFFFFF"
+      },
+      {
+       "r": [
+        40,
+        84,
+        84,
+        8
+       ],
+       "f": "#2A2018"
+      },
+      {
+       "r": [
+        40,
+        112,
+        84,
+        6
+       ],
+       "f": "#FFFFFF",
+       "o": 0.8
+      },
+      {
+       "r": [
+        196,
+        60,
+        84,
+        70
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        196,
+        60,
+        84,
+        23
+       ],
+       "f": "gold",
+       "o": 0.5
+      },
+      {
+       "r": [
+        196,
+        106,
+        84,
+        24
+       ],
+       "f": "#8A7040",
+       "o": 0.6
+      },
+      {
+       "t": "reads as polish",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "reads as plastic",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "jewelry rendering gouache metal gemstone",
+   "why": "Polished metal has almost no colour of its own in its highlights; it reflects its surroundings, which are a mix of bright light sources and dark surfaces. That is why it shows sharp jumps between dark and light. Faceted stones bounce light back from facets on the far side, so they are brightest away from the light. Drawing what light actually does is what makes a rendering convincing.",
+   "variations": [
+    "Digital rendering on a tablet over a scanned line drawing.",
+    "Photo-real CAD renders, which follow the same lighting rules.",
+    "Quick marker renderings for first ideas, before a full gouache drawing."
+   ]
+  },
+  {
+   "id": "proportion-wearability",
+   "discipline": "finishing",
+   "title": "Proportion and wearability",
+   "level": 3,
+   "time": "Reference, then applied to every design",
+   "summary": "A piece can be beautiful on the bench and wrong on the body: too heavy, catching on clothes, turning the wrong way or too thin to last. This guide covers proportion for the eye and for the body, standard sizes and lengths, weight and balance, edges and snag points, and the thicknesses that let a piece survive daily wear.",
+   "tools": [
+    "Ring sizer and mandrel",
+    "Neck and wrist measuring tape",
+    "Scales",
+    "Mirror",
+    "Calipers"
+   ],
+   "materials": [
+    "Paper or card mock-ups",
+    "Wax or copper test pieces"
+   ],
+   "steps": [
+    {
+     "t": "Design for the body",
+     "d": "Start from where the piece will sit and how it moves: a finger bends, a wrist turns, an earring swings, a pendant hangs from a chain. Hold a paper or card mock-up in place on a person before you commit to metal.",
+     "f": 0
+    },
+    {
+     "t": "Use proportion on purpose",
+     "d": "Simple ratios such as thirds or the golden ratio, about 1 : 1.6, give pleasing divisions of length and width. Use them to place a stone on a pendant or to split a bangle's decoration, but trust a mock-up on the body over any formula."
+    },
+    {
+     "t": "Know the standard lengths",
+     "d": "Necklaces: choker about 35–41 cm, princess about 43–48 cm, matinee about 50–60 cm, opera about 70–90 cm. Bracelets are usually the wrist plus about 1.5–2.5 cm. Bangles must pass over the compressed hand."
+    },
+    {
+     "t": "Size rings for their width",
+     "d": "Wide bands feel tighter than narrow ones at the same size. Bands over about 6 mm usually need a quarter to half a size larger, and comfort-fit inside curves help a wide ring slide over the knuckle."
+    },
+    {
+     "t": "Give it enough metal",
+     "d": "Thin metal bends, wears and breaks. As workshop guides: sterling ring shanks at least about 1.5 mm thick for daily wear, claws at least about 0.8 mm, and thin bands of 2.5 mm or less are better made in platinum or palladium than in soft gold or silver."
+    },
+    {
+     "t": "Watch the weight",
+     "d": "Earrings hang from a small piercing, so keep drops light; many makers aim for no more than about 5–6 g each for all-day wear and use larger nuts or clip supports for heavier pieces. Brooches and pendants should be balanced so they do not tip.",
+     "f": 1
+    },
+    {
+     "t": "Find the balance point",
+     "d": "Hang a pendant or earring from a pin at the planned bail or hook position. If it tips forward or turns, move the hanging point or add weight to the back until it hangs as designed."
+    },
+    {
+     "t": "Remove snag points",
+     "d": "Run every piece over a pair of tights or a silk scarf. Claw tips, sharp corners, open wire ends and gaps catch fibres; round them, close them or move them."
+    },
+    {
+     "t": "Think about the edges against skin",
+     "d": "Edges that touch skin should be rounded and polished. Ring insides, bangle edges and the backs of pendants are felt more than they are seen."
+    },
+    {
+     "t": "Test it on",
+     "d": "Wear the prototype or a copper version for a day. Note what catches, turns, pinches or tires, and change the design before making the final piece."
+    }
+   ],
+   "specs": [
+    [
+     "Necklace lengths",
+     "Choker 35–41, princess 43–48, matinee 50–60, opera 70–90 cm"
+    ],
+    [
+     "Bracelet",
+     "Wrist + ~1.5–2.5 cm"
+    ],
+    [
+     "Wide rings",
+     "> ~6 mm: + ¼–½ size"
+    ],
+    [
+     "Sterling shank",
+     "≥ ~1.5 mm thick (workshop rule)"
+    ],
+    [
+     "Claws",
+     "≥ ~0.8 mm (workshop rule)"
+    ],
+    [
+     "Earring drops",
+     "~5–6 g each or less for daily wear"
+    ]
+   ],
+   "pitfalls": [
+    "Designing only in drawings, never testing a mock-up on the body.",
+    "Heavy earrings that drag the piercing down.",
+    "Pendants with the bail away from the balance point, so they flip over.",
+    "Thin shanks and claws that look elegant but bend in weeks."
+   ],
+   "tips": [
+    "Make quick mock-ups in copper or card; they are cheap and show problems fast.",
+    "Ask a friend to wear the prototype and report what annoys them.",
+    "Keep a size and weight table of your best-selling designs to start new ones from.",
+    "Photograph mock-ups on the body; you see proportion better in a photo than in a mirror."
+   ],
+   "safety": [
+    "Avoid sharp points and open ends that can scratch skin or eyes, especially in children's jewellery.",
+    "Use nickel-free metals for anything in long skin contact."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "jewellery-drawing",
+    "ring-sizing",
+    "pendant-bails",
+    "earring-making",
+    "design-for-manufacture"
+   ],
+   "prereqs": [
+    "jewellery-drawing",
+    "ring-sizing"
+   ],
+   "practice": [
+    "Make card mock-ups of three pendant sizes and photograph them on someone at princess length.",
+    "Weigh five pairs of earrings you own and note which feel comfortable all day.",
+    "Find the balance point of an asymmetric pendant and place its bail there."
+   ],
+   "checks": [
+    "Your pendant hangs the way it was drawn.",
+    "Your test piece did not snag a scarf or tights.",
+    "Your shanks and claws meet the minimum thicknesses."
+   ],
+   "figs": [
+    {
+     "cap": "Standard necklace lengths on the body: choker, princess, matinee and opera.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        30,
+        18
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "l": [
+        150,
+        48,
+        150,
+        60
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "l": [
+        170,
+        48,
+        170,
+        60
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "p": "M100,70 C120,62 200,62 220,70 L230,175 L90,175 Z",
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "p": "M146,56 C150,62 170,62 174,56",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "choker 35–41",
+       "x": 250,
+       "y": 58,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M140,58 C145,82 175,82 180,58",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "princess 43–48",
+       "x": 250,
+       "y": 82,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M132,60 C138,110 182,110 188,60",
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "matinee 50–60",
+       "x": 250,
+       "y": 106,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M124,62 C130,165 190,165 196,62",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "opera 70–90",
+       "x": 250,
+       "y": 150,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong balance. A bail at the balance point hangs straight; a bail off-centre lets the pendant tip.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ at balance",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ off balance",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        82,
+        40,
+        82,
+        60
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "c": [
+        82,
+        64,
+        4
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M82,68 L112,140 L52,140 Z",
+       "f": "silver"
+      },
+      {
+       "c": [
+        82,
+        118,
+        2
+       ],
+       "f": "red"
+      },
+      {
+       "l": [
+        238,
+        40,
+        238,
+        60
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "c": [
+        238,
+        64,
+        4
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M238,68 L276,100 L220,150 Z",
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "tips over",
+       "x": 238,
+       "y": 165,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "straight",
+       "x": 82,
+       "y": 165,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "jewelry design wearability proportion comfort",
+   "why": "A piece of jewellery is a small structure that hangs, bends and rubs against a moving body. Gravity pulls it to hang below its balance point, fabric pulls on anything that sticks out, and daily knocks bend thin metal. Designing with those forces in mind, and testing on the body, is what makes a piece comfortable and long-lasting.",
+   "variations": [
+    "Adjustable designs: sliding knots, extender chains and open rings.",
+    "Hollow construction to make large pieces light.",
+    "Clip and magnetic fittings for wearers who cannot manage small clasps."
+   ]
+  },
+  {
+   "id": "bench-ergonomics",
+   "discipline": "finishing",
+   "title": "Bench ergonomics: posture, light and magnification",
+   "level": 2,
+   "time": "An afternoon to set up, then daily habits",
+   "summary": "Bench work means hours of fine, precise movement with your eyes close to the work, which wears out necks, backs, wrists and eyes. This guide covers setting the bench and pin to your body, sitting well, lighting the work, choosing magnification and the habits that let you keep working for decades.",
+   "tools": [
+    "Adjustable chair without wheels, with back support",
+    "Height-adjustable or replaceable bench pin",
+    "Two task lamps and good room light",
+    "Magnification: head loupe, binocular loupes or a stereo microscope",
+    "Footrest if needed"
+   ],
+   "materials": [
+    "Blocks or risers to raise the bench",
+    "Anti-fatigue mat for standing tasks"
+   ],
+   "steps": [
+    {
+     "t": "Fit the chair first",
+     "d": "Sit with your feet flat, thighs about level, hips and knees at roughly right angles and your back supported. Choose a firm, adjustable chair without wheels, so it does not roll when you push on the pin.",
+     "f": 0
+    },
+    {
+     "t": "Set the bench to the chair",
+     "d": "A jeweller's bench is higher than a desk so the work comes up toward your eyes. Adjust the bench or chair until the pin is roughly at mid-chest height and you can work with your back upright and your forearms supported."
+    },
+    {
+     "t": "Set the pin",
+     "d": "Shape and angle the pin to your work. A higher pin, or a pin raised on a block, cuts down on bending your neck; a slotted or angled pin supports sawing. Replace or re-cut it as it wears."
+    },
+    {
+     "t": "Keep the work close, not your head",
+     "d": "Bring the work up and toward you rather than leaning down to it. If you find yourself hunched, raise the work or the pin, or add magnification."
+    },
+    {
+     "t": "Light the work in layers",
+     "d": "Use about ten parts light on the pin, three parts on the bench top and one part in the room, a ratio that reduces eye strain. Two lamps, one each side, cut shadows from your hands. Daylight-white lamps with good colour rendering help you judge metal and stones.",
+     "f": 1
+    },
+    {
+     "t": "Choose magnification",
+     "d": "Head loupes and binocular loupes give 2–3.5 times enlargement for general work. Setting, engraving and fine repair go easier under a stereo microscope, which also lets you sit upright."
+    },
+    {
+     "t": "Protect your hands",
+     "d": "Use tools with comfortable grips, keep gravers and saws sharp so you push less, and let the flex shaft do the work rather than pressing hard. Vibration and constant grip are what lead to hand and wrist injuries."
+    },
+    {
+     "t": "Move and rest",
+     "d": "Change tasks often: alternate sawing, filing, soldering and finishing. Stand up, stretch and look into the distance regularly to rest your eyes and neck."
+    },
+    {
+     "t": "Listen to your body",
+     "d": "Pain, tingling or numbness are warnings. Change the set-up, the tool or the task at once, and see a health professional if it does not go away."
+    }
+   ],
+   "specs": [
+    [
+     "Pin height",
+     "About mid-chest when seated"
+    ],
+    [
+     "Chair",
+     "Firm, adjustable, no wheels"
+    ],
+    [
+     "Lighting ratio",
+     "~10 : 3 : 1 (pin : bench : room)"
+    ],
+    [
+     "Lamps",
+     "Two, one each side"
+    ],
+    [
+     "Loupes",
+     "~2–3.5× general work"
+    ],
+    [
+     "Microscope",
+     "Setting, engraving, fine repair"
+    ]
+   ],
+   "pitfalls": [
+    "A bench at desk height, which makes you bend over the work all day.",
+    "A wheeled office chair that slides back as you push on the pin.",
+    "One lamp, which throws your hand's shadow over the work.",
+    "Working through pain instead of changing the set-up."
+   ],
+   "tips": [
+    "Take a photo of yourself working from the side; it shows posture problems at once.",
+    "Raise the whole bench on blocks rather than lowering the chair too far.",
+    "Keep the tools you use most within arm's reach so you do not twist to get them.",
+    "Set a timer to stand and stretch every so often during long jobs."
+   ],
+   "safety": [
+    "Keep cables from lamps and flex shafts tidy so they cannot catch on the work or trip you.",
+    "Never let magnification lead you to put your face close to a torch flame or a spinning tool; wear eye protection under loupes."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "bench-setup",
+    "workshop-safety",
+    "flex-shaft",
+    "tool-maintenance"
+   ],
+   "prereqs": [
+    "bench-setup"
+   ],
+   "practice": [
+    "Adjust your chair and bench, then photograph your posture before and after.",
+    "Set up two lamps and compare how well you see a fine saw line.",
+    "Try a full hour of setting under loupes and then under a microscope, if you can borrow one, and compare how you feel."
+   ],
+   "checks": [
+    "You can work for an hour without leaning down to the work.",
+    "There are no hard shadows from your hands on the pin.",
+    "Your neck and back feel no worse at the end of the day than at the start."
+   ],
+   "figs": [
+    {
+     "cap": "A good bench set-up: feet flat, back upright, pin about mid-chest, forearms supported and light from both sides.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        120,
+        60,
+        8
+       ],
+       "f": "wood"
+      },
+      {
+       "l": [
+        70,
+        128,
+        70,
+        170
+       ],
+       "s": "wood",
+       "w": 3
+      },
+      {
+       "l": [
+        110,
+        128,
+        110,
+        170
+       ],
+       "s": "wood",
+       "w": 3
+      },
+      {
+       "l": [
+        118,
+        70,
+        118,
+        120
+       ],
+       "s": "wood",
+       "w": 3
+      },
+      {
+       "c": [
+        110,
+        40,
+        12
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "l": [
+        110,
+        52,
+        110,
+        115
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        110,
+        115,
+        150,
+        120
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        150,
+        120,
+        150,
+        168
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        110,
+        75,
+        170,
+        85
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        170,
+        82,
+        110,
+        8
+       ],
+       "f": "wood"
+      },
+      {
+       "r": [
+        170,
+        76,
+        30,
+        6
+       ],
+       "f": "wood",
+       "o": 0.8
+      },
+      {
+       "t": "pin ~ mid-chest",
+       "x": 230,
+       "y": 70,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        240,
+        90,
+        240,
+        168
+       ],
+       "s": "wood",
+       "w": 3
+      },
+      {
+       "l": [
+        280,
+        90,
+        280,
+        168
+       ],
+       "s": "wood",
+       "w": 3
+      },
+      {
+       "t": "☀",
+       "x": 215,
+       "y": 30,
+       "c": "gold",
+       "a": "m",
+       "z": 14
+      },
+      {
+       "t": "☀",
+       "x": 280,
+       "y": 30,
+       "c": "gold",
+       "a": "m",
+       "z": 14
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong posture. Bring the work up to you; don't bend your neck down to the work.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ work raised",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ hunched",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        60,
+        60,
+        10
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "l": [
+        60,
+        70,
+        60,
+        130
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        80,
+        90,
+        60,
+        6
+       ],
+       "f": "wood"
+      },
+      {
+       "l": [
+        60,
+        90,
+        90,
+        92
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        230,
+        80,
+        10
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M222,88 C210,100 205,115 205,140",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        220,
+        130,
+        70,
+        6
+       ],
+       "f": "wood"
+      },
+      {
+       "l": [
+        215,
+        110,
+        240,
+        128
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "upright",
+       "x": 82,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "neck bent",
+       "x": 238,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "jewelers bench ergonomics posture",
+   "why": "Your head is heavy, and every degree you lean it forward multiplies the load on your neck and upper back. Raising the work to your eyes keeps that weight balanced over your spine. Even, layered light lets the eye's pupil stay steady, and magnification lets you see detail without moving closer, so both reduce strain.",
+   "variations": [
+    "Standing benches or sit-stand set-ups for some tasks.",
+    "Video cameras and screens instead of loupes for very fine work.",
+    "Bench pins with clamps and ring holders that hold the work for you."
+   ]
+  },
+  {
+   "id": "design-for-manufacture",
+   "discipline": "finishing",
+   "title": "Designing for manufacture",
+   "level": 4,
+   "time": "Part of every design; 1–2 hours to review a design",
+   "summary": "The best designs are not only beautiful but also practical to make, repeat, set, polish and repair. This guide covers choosing standard stock, planning joins and solder order, leaving room for tools and polishing, designing for casting and CAD, and cutting time and cost without weakening the piece.",
+   "tools": [
+    "Working drawing or CAD file",
+    "Calipers",
+    "Stock lists from your suppliers",
+    "Calculator or the app's jewellery maths tools"
+   ],
+   "materials": [
+    "Standard sheet, wire and tube sizes",
+    "Bought findings where suitable"
+   ],
+   "steps": [
+    {
+     "t": "Ask how it will be made",
+     "d": "Before finishing a design, decide whether it will be fabricated, cast or both, how many will be made and who will set and polish it. The answer changes the best way to draw it.",
+     "f": 0
+    },
+    {
+     "t": "Use standard stock",
+     "d": "Design around sheet thicknesses, wire diameters and tube sizes you can buy. Custom sizes cost drawing and rolling time on every piece."
+    },
+    {
+     "t": "Reduce the joins",
+     "d": "Every solder join is a chance for a pit, a gap or a weak spot. Where you can, fold, forge or cast in one piece, and plan the solder order from hard to easy for the joins that remain."
+    },
+    {
+     "t": "Leave room for tools",
+     "d": "Make sure a saw, file, polishing mop and setting tool can reach every surface that needs them. Deep narrow gaps and enclosed areas that cannot be polished will look dirty forever."
+    },
+    {
+     "t": "Design for casting",
+     "d": "If casting, keep walls thick enough to fill, often at least 0.6–0.8 mm, avoid sudden changes from thick to thin, round internal corners and plan where the sprue will go so its mark is easy to clean.",
+     "f": 1
+    },
+    {
+     "t": "Design for setting",
+     "d": "Give setters seats they can reach, metal to push over the stone and room for the stone to be removed if it chips. Check the stone sizes against standard calibrated sizes."
+    },
+    {
+     "t": "Plan for repair",
+     "d": "Think about the future: can the ring be sized, the clasp replaced, the stone reset? Leave a plain section of shank for sizing and use replaceable findings where you can."
+    },
+    {
+     "t": "Use bought parts wisely",
+     "d": "Commercial clasps, posts and chains can save time and are often more reliable. Make your own where they are seen and part of the design."
+    },
+    {
+     "t": "Cost it",
+     "d": "Estimate metal, stones, findings and labour for each method. Often a small design change, such as a thicker gallery or a cast part instead of five soldered ones, saves more than any shortcut at the bench."
+    },
+    {
+     "t": "Make a prototype",
+     "d": "Make one, time each step and note what was hard. Change the design before making a batch."
+    }
+   ],
+   "specs": [
+    [
+     "Stock",
+     "Standard sheet, wire and tube"
+    ],
+    [
+     "Cast walls",
+     "≥ ~0.6–0.8 mm, no sudden thick-to-thin"
+    ],
+    [
+     "Solder order",
+     "Hard → medium → easy"
+    ],
+    [
+     "Sizing",
+     "Plain shank section for sizing"
+    ],
+    [
+     "Stones",
+     "Calibrated sizes where possible"
+    ],
+    [
+     "Prototype",
+     "One piece, timed, before a batch"
+    ]
+   ],
+   "pitfalls": [
+    "Surfaces that cannot be reached for polishing.",
+    "Many small soldered parts where one cast or forged part would do.",
+    "Ring designs with decoration all round, which cannot be sized.",
+    "Stone sizes that do not exist in calibrated stock."
+   ],
+   "tips": [
+    "Keep a list of the stock sizes you hold; design from it first.",
+    "Ask your setter and polisher to look at a design before you make it.",
+    "Write the order of operations on the drawing; it shows problems early.",
+    "When making more than five of a piece, consider casting the hardest part."
+   ],
+   "safety": [
+    "Designing out sharp edges and pinch points protects the wearer and the maker.",
+    "Avoid cadmium-bearing solders and nickel alloys for skin-contact parts when choosing materials."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "cutting-plans",
+    "proportion-wearability",
+    "pricing-work",
+    "lost-wax-casting",
+    "quality-control"
+   ],
+   "prereqs": [
+    "jewellery-drawing",
+    "pricing-work"
+   ],
+   "practice": [
+    "Take one of your designs and redraw it with half the solder joins.",
+    "Cost one design made by fabrication and by casting, and compare.",
+    "Make a prototype, time every step, and change one thing to save time."
+   ],
+   "checks": [
+    "Every surface of your design can be reached to finish it.",
+    "Your design uses standard stock or says why not.",
+    "Your second piece took less time than your prototype."
+   ],
+   "figs": [
+    {
+     "cap": "Design review checklist: method, stock, joins, tool access, casting, setting, repair, cost.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "✓ method chosen",
+       "x": 20,
+       "y": 30,
+       "c": "green",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "✓ standard stock",
+       "x": 20,
+       "y": 55,
+       "c": "green",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "✓ fewest joins",
+       "x": 20,
+       "y": 80,
+       "c": "green",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "✓ tools can reach",
+       "x": 20,
+       "y": 105,
+       "c": "green",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "✓ cast walls ≥ 0.6–0.8",
+       "x": 170,
+       "y": 30,
+       "c": "green",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "✓ setter can set",
+       "x": 170,
+       "y": 55,
+       "c": "green",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "✓ can be sized",
+       "x": 170,
+       "y": 80,
+       "c": "green",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "✓ costed + timed",
+       "x": 170,
+       "y": 105,
+       "c": "green",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "review before you cut metal",
+       "x": 160,
+       "y": 150,
+       "c": "gold",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong. Gradual changes of thickness fill and cool evenly; a thin web next to a thick block misruns or shrinks.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ gradual",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thick to thin",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,120 L60,80 L100,80 L130,120 Z",
+       "f": "silver"
+      },
+      {
+       "t": "even flow",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        190,
+        70,
+        40,
+        50
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        230,
+        104,
+        60,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        210,
+        95,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "t": "thin web misruns",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "design for manufacturing jewelry",
+   "why": "Every step in making a piece costs time and carries a risk of a fault. Designing around standard materials, fewer joins and good tool access removes steps and risks before they happen. Metal flows and cools best through even sections, which is why gradual changes in thickness cast and solder better than sudden ones.",
+   "variations": [
+    "Modular designs, where a few standard parts combine into many pieces.",
+    "Hybrid pieces: a cast centre with fabricated parts added.",
+    "CAD libraries of tested settings and shanks reused across designs."
+   ]
+  },
+  {
+   "id": "cutting-plans",
+   "discipline": "silver",
+   "title": "From sketch to cutting plan",
+   "level": 3,
+   "time": "1–2 hours per design",
+   "summary": "Turning an idea into a plan you can build from: a measured working drawing, a list of every part, flat blanks worked out for anything that will be bent or rolled, the parts laid out on the sheet to save metal, and an order of work and solder plan. With a cutting plan, the bench work becomes calm and predictable.",
+   "tools": [
+    "Pencil, ruler, compasses and templates",
+    "Calipers",
+    "Calculator or the app's jewellery maths tools",
+    "Scales"
+   ],
+   "materials": [
+    "Graph paper or tracing paper",
+    "Sheet, wire and tube stock lists"
+   ],
+   "steps": [
+    {
+     "t": "Fix the design",
+     "d": "Start from the agreed sketch or rendering. Make a working drawing in front, side and top view at true size, with every important measurement written on it.",
+     "f": 0
+    },
+    {
+     "t": "List every part",
+     "d": "Break the design into parts and give each a number: base plate, bezel strip, shank, bail, jump rings. Write down the metal, thickness or diameter and size of each. This is your parts list."
+    },
+    {
+     "t": "Work out the flat blanks",
+     "d": "Anything that will be bent needs its length worked out from the middle of its thickness. For a ring shank, length = (inside diameter + thickness) × π; for a bezel, length = (stone diameter + wall thickness) × π, plus a little to file.",
+     "f": 1
+    },
+    {
+     "t": "Allow for losses",
+     "d": "Add a little to blanks for the saw cut and for filing, typically about 0.5–1 mm to lengths you will true up, and leave any outline slightly outside the line to file back."
+    },
+    {
+     "t": "Nest the parts",
+     "d": "Lay all the flat parts on a drawing of the sheet, packed together with a saw-cut gap between them and starting from a straight edge. Good nesting can save a large share of the sheet and shows if you have enough metal.",
+     "f": 1
+    },
+    {
+     "t": "Estimate metal and cost",
+     "d": "Calculate each part's volume, multiply by the metal's density and add them up. Add a margin for waste, then price the metal, stones and findings."
+    },
+    {
+     "t": "Plan the order of work",
+     "d": "Write the steps in order: cut, form, solder, set, finish. Make sure each step does not block the next, such as polishing inside a bezel before it is closed in."
+    },
+    {
+     "t": "Plan the solder",
+     "d": "Mark each join with the grade of solder: hard first, then medium, then easy for the last joins and near stones or delicate parts."
+    },
+    {
+     "t": "Transfer and cut",
+     "d": "Glue a printout of the nested parts on the sheet, or scribe them, and cut. Check each part against the drawing as you go."
+    }
+   ],
+   "specs": [
+    [
+     "Ring blank",
+     "(ID + thickness) × π"
+    ],
+    [
+     "Bezel blank",
+     "(stone Ø + wall) × π + a little"
+    ],
+    [
+     "Allowance",
+     "~0.5–1 mm on lengths to true up"
+    ],
+    [
+     "Nesting gap",
+     "One saw cut"
+    ],
+    [
+     "Metal weight",
+     "Volume × density + waste margin"
+    ],
+    [
+     "Solder plan",
+     "Hard → medium → easy"
+    ]
+   ],
+   "pitfalls": [
+    "Measuring bent parts on the inside or outside instead of the middle, so rings and bezels come out the wrong size.",
+    "Cutting parts from the middle of a sheet and leaving useless offcuts.",
+    "No order of work, so a part must be removed to finish another.",
+    "Forgetting small parts like jump rings and tubes, and running out of the right stock."
+   ],
+   "tips": [
+    "Print parts at 1:1 from a drawing program and glue them on the metal with a glue stick.",
+    "Keep your parts list with the finished piece's photo; it becomes a recipe for the next one.",
+    "Weigh the finished piece and compare it with your estimate to improve your next plan.",
+    "Use the app's ring and bezel calculators to check your blanks."
+   ],
+   "safety": [
+    "Cutting is safer with a planned layout: shorter cuts and no awkward offcuts to hold.",
+    "Clamp sheet when cutting large parts on a bench shear or with a guillotine."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "jewellery-drawing",
+    "jewellery-math",
+    "measuring-marking",
+    "design-for-manufacture",
+    "pricing-work"
+   ],
+   "prereqs": [
+    "jewellery-drawing",
+    "jewellery-math",
+    "measuring-marking"
+   ],
+   "practice": [
+    "Make a full cutting plan for a bezel-set pendant with a bail.",
+    "Nest the parts of three earrings on a 50 × 50 mm sheet.",
+    "Estimate the metal weight of a ring and compare it with the finished piece."
+   ],
+   "checks": [
+    "Your blanks gave the right ring and bezel sizes first time.",
+    "Your offcuts are large, usable pieces.",
+    "Your metal estimate was within about 10% of the finished weight plus scrap."
+   ],
+   "figs": [
+    {
+     "cap": "Work out a bent blank from the middle of the metal: ring blank = (inside diameter + thickness) × π.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        80,
+        90,
+        45
+       ],
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "c": [
+        80,
+        90,
+        45
+       ],
+       "s": "gold",
+       "w": 1,
+       "o": 0.9
+      },
+      {
+       "l": [
+        35,
+        90,
+        125,
+        90
+       ],
+       "s": "muted",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "measure the middle",
+       "x": 80,
+       "y": 160,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        160,
+        86,
+        140,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "(ID + t) × π",
+       "x": 230,
+       "y": 70,
+       "c": "mith",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong nesting. Parts packed from a straight edge leave large usable offcuts; scattered parts waste the sheet.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ nested",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ scattered",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        50,
+        104,
+        100
+       ],
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "r": [
+        32,
+        52,
+        40,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        94,
+        67,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        32,
+        86,
+        80,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        32,
+        100,
+        60,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        186,
+        50,
+        104,
+        100
+       ],
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "r": [
+        220,
+        80,
+        40,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        270,
+        66,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        196,
+        130,
+        80,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        198,
+        56,
+        10,
+        60
+       ],
+       "f": "silver"
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "jewelry working drawing cutting plan ring blank",
+   "why": "When metal is bent, the outside stretches and the inside squashes, but the middle of the thickness stays the same length. Measuring there gives a blank that bends to the exact size. Planning every part on paper first turns many small decisions into one, so the bench work is about skill, not guesswork.",
+   "variations": [
+    "Using CAD to unfold parts and export a 1:1 cutting sheet.",
+    "Laser-cut or water-jet blanks for batch production.",
+    "Paper or copper templates kept for designs you make often."
+   ]
+  }
+ ]
+}

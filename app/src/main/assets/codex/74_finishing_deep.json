@@ -1,0 +1,2175 @@
+{
+ "techniques": [
+  {
+   "id": "polishing-by-metal",
+   "discipline": "finishing",
+   "title": "Polishing sequences by metal",
+   "level": 2,
+   "time": "15–60 minutes a piece",
+   "summary": "Every metal needs its own route from file marks to mirror. Soft silver and gold drag and smear, platinum is tough and needs fine sharp abrasives, and copper alloys need more cutting. This guide gives a sequence for each metal, which compounds to use, and how to keep compounds and mops from contaminating each other.",
+   "tools": [
+    "Needle files and a fine cut file",
+    "Sanding sticks and emery paper 240, 400, 600, 1200 (and 2000–3000 for platinum)",
+    "Radial bristle discs or rubber wheels (optional pre-polish)",
+    "Polishing motor with separate mops for each compound (stitched cotton for cutting, loose muslin or felt for finishing)",
+    "Threads and sticks for inside work",
+    "Ultrasonic cleaner or hot soapy water"
+   ],
+   "materials": [
+    "Tripoli (brown) or equivalent cutting compound",
+    "White diamond or similar medium compound",
+    "Rouge (red) for silver and gold",
+    "Platinum compound (white or blue) for platinum and palladium",
+    "Green chrome compound for hard metals and steel"
+   ],
+   "steps": [
+    {
+     "t": "Remove the deepest marks first",
+     "d": "File or sand away every tool mark, firescale and solder seam. Polishing does not remove marks; it only shines what is there. Check under a lamp from several angles.",
+     "f": 0
+    },
+    {
+     "t": "Sand up the grits",
+     "d": "Work through 400, 600 and 1200, changing the direction of sanding at each grit so you can see when the previous scratches are gone. Platinum goes on to 2000–3000 because it does not polish out deep scratches easily."
+    },
+    {
+     "t": "Silver and gold",
+     "d": "Tripoli on a stitched mop, clean, then rouge on a soft mop. Use light pressure: silver and high karat gold smear and drag, leaving orange-peel if you press hard. White gold that will be rhodium plated needs the same mirror before plating; plating shows every flaw.",
+     "f": 0
+    },
+    {
+     "t": "Platinum and palladium",
+     "d": "After fine sanding, pre-polish with a platinum pre-polish or tripoli, then a platinum or blue compound on muslin, with firm pressure. Platinum pushes metal around rather than cutting it, so more, finer sanding beforehand pays off."
+    },
+    {
+     "t": "Copper, brass and bronze",
+     "d": "These need more cutting: a black or brown compound, then white, then green or rouge. They tarnish fast, so seal them with lacquer or wax if they must stay bright."
+    },
+    {
+     "t": "Clean between every compound",
+     "d": "Wash in hot soapy water or the ultrasonic between compounds. One grain of tripoli carried onto the rouge mop puts scratches back into your mirror."
+    },
+    {
+     "t": "Inside and in corners",
+     "d": "Use threads (thrumming) and felt or wooden sticks with compound for openwork, inside rings and under settings. Keep separate threads for each compound."
+    },
+    {
+     "t": "Final clean and check",
+     "d": "Clean thoroughly, dry and inspect under a single bright lamp with a loupe. Re-polish any area that still shows haze or scratches."
+    }
+   ],
+   "specs": [
+    [
+     "Silver / gold",
+     "Sand to 1200, tripoli, then rouge; light pressure"
+    ],
+    [
+     "Platinum / palladium",
+     "Sand to 2000–3000, pre-polish, then platinum compound; firm pressure"
+    ],
+    [
+     "Copper / brass / bronze",
+     "Black or brown, white, then green or rouge"
+    ],
+    [
+     "Steel / titanium tools",
+     "Black, then green"
+    ],
+    [
+     "Mops",
+     "One per compound, labelled; stitched for cutting, loose for finishing"
+    ],
+    [
+     "Motor speed",
+     "About 2800–3450 rpm for 100–150 mm mops"
+    ]
+   ],
+   "pitfalls": [
+    "Skipping grits, so deep scratches show under the shine.",
+    "Mixing compounds on one mop.",
+    "Pressing hard on silver, which drags the surface and rounds edges.",
+    "Polishing away crisp edges, engraving and milgrain; mask or avoid them.",
+    "Polishing before soldering is finished, then having to do it all again."
+   ],
+   "tips": [
+    "Sand in a different direction at each grit to see when the last scratches are gone.",
+    "Pre-polish components before assembly where they will be hard to reach later.",
+    "Keep compound bars and mops in separate labelled bags.",
+    "Ultrasonic cleaning with ammonia-based solution lifts compound from crevices; check stones are safe first."
+   ],
+   "safety": [
+    "At the polishing motor: tie back hair, no gloves, loose sleeves or chains, eye protection on, and work on the lower front quarter of the mop so the wheel pulls the work away from you.",
+    "Wear a dust mask: polishing dust contains metal and abrasive particles.",
+    "Never polish chains on a motor without wrapping them on a board; they can be grabbed and whipped."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "filing-finishing",
+    "polishing-motor",
+    "thrumming",
+    "satin-textures",
+    "jewellery-cleaning"
+   ],
+   "prereqs": [
+    "filing-finishing"
+   ],
+   "practice": [
+    "Polish three identical copper squares, skipping 600 on one and 1200 on another, and compare them under a lamp.",
+    "Take a silver ring from file marks to mirror using only the sequence above.",
+    "Polish a scrap of platinum or palladium and note how its behaviour differs from silver."
+   ],
+   "checks": [
+    "No scratches, haze or orange-peel under a single bright lamp at 10×.",
+    "Edges and details are still crisp.",
+    "No compound left in corners or settings."
+   ],
+   "why": "Polishing is controlled abrasion: each compound leaves scratches smaller than the one before until they are too fine to scatter light, and the surface reflects like a mirror. Soft metals partly flow rather than cut, which is why they smear under pressure, while hard platinum must be cut back with very fine abrasives first.",
+   "variations": [
+    "Hand polishing with polishing papers and a burnisher for small pieces without a motor.",
+    "Pre-polishing with radial bristle discs and rubber wheels in a flex shaft.",
+    "Magnetic pin and barrel tumbling for burnished, high-shine production pieces.",
+    "Mirror polishing before rhodium or gold plating."
+   ],
+   "figs": [
+    {
+     "cap": "A polishing sequence is a ladder of ever finer scratches. Never skip more than one step, or the deeper scratches remain under the shine.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "Each step removes the scratches of the one before",
+       "x": 160,
+       "y": 16,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        14,
+        40,
+        36,
+        110
+       ],
+       "f": "#8A6A40",
+       "o": 0.85
+      },
+      {
+       "t": "file / 240",
+       "x": 32,
+       "y": 166,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        57,
+        54,
+        36,
+        96
+       ],
+       "f": "#9A7A50",
+       "o": 0.85
+      },
+      {
+       "t": "400",
+       "x": 75,
+       "y": 166,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        100,
+        68,
+        36,
+        82
+       ],
+       "f": "#B09060",
+       "o": 0.85
+      },
+      {
+       "t": "600",
+       "x": 118,
+       "y": 166,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        143,
+        82,
+        36,
+        68
+       ],
+       "f": "#C8A060",
+       "o": 0.85
+      },
+      {
+       "t": "1200",
+       "x": 161,
+       "y": 166,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        186,
+        96,
+        36,
+        54
+       ],
+       "f": "#B07850",
+       "o": 0.85
+      },
+      {
+       "t": "tripoli",
+       "x": 196,
+       "y": 166,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        229,
+        110,
+        36,
+        40
+       ],
+       "f": "#D8D8E0",
+       "o": 0.85
+      },
+      {
+       "t": "white / blue",
+       "x": 247,
+       "y": 166,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        272,
+        124,
+        36,
+        26
+       ],
+       "f": "#C04A30",
+       "o": 0.85
+      },
+      {
+       "t": "rouge",
+       "x": 290,
+       "y": 166,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "scratch depth",
+       "x": 30,
+       "y": 32,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "p": "M30,40 L290,130",
+       "s": "ember",
+       "w": 1,
+       "d": true
+      }
+     ]
+    }
+   ],
+   "vq": "jewellery polishing compounds sequence silver gold platinum"
+  },
+  {
+   "id": "satin-textures",
+   "discipline": "finishing",
+   "title": "Satin and brushed textures in depth",
+   "level": 2,
+   "time": "10–40 minutes a piece",
+   "summary": "Matte, satin and brushed finishes hide small scratches, contrast with polished areas and photograph well. Getting them even means choosing the right abrasive, keeping strokes in one direction, masking polished areas and finishing every surface the same way.",
+   "tools": [
+    "Abrasive pads (Scotch-Brite style) in fine and very fine",
+    "Emery paper and sanding sticks",
+    "Brass and steel brushes for the flex shaft or bench",
+    "Radial bristle discs",
+    "Glass brush",
+    "Bead blaster (optional)",
+    "Masking tape or liquid mask",
+    "Polishing motor with a satin wheel (optional)"
+   ],
+   "materials": [
+    "Soapy water (for brass brushing)",
+    "Fine pumice powder",
+    "Glass bead or aluminium oxide blasting media (optional)"
+   ],
+   "steps": [
+    {
+     "t": "Decide where satin goes",
+     "d": "Plan which surfaces are bright and which are textured. Contrast is the point: a polished edge against a satin face, or a satin band between bright rims."
+    },
+    {
+     "t": "Polish first, texture second",
+     "d": "Finish the piece fully, including any polishing. Satin hides small marks but not deep ones."
+    },
+    {
+     "t": "Mask the bright areas",
+     "d": "Cover polished edges and faces with tape or liquid mask."
+    },
+    {
+     "t": "Choose the texture",
+     "d": "Brushed: abrasive pad or paper drawn in one direction. Satin: a fine pad or a satin wheel gives soft, fine lines. Matte: glass brush, pumice or bead blasting gives a direction-free frost. Brass brush with soapy water gives a soft, slightly bright satin on silver.",
+     "f": 0
+    },
+    {
+     "t": "Stroke in one direction",
+     "d": "For brushed finishes, move only in one direction, usually along the length of the form or around a ring. Don't scrub back and forth at angles.",
+     "f": 0
+    },
+    {
+     "t": "Keep pressure and speed even",
+     "d": "Uneven pressure leaves patches of different brightness. Work across the whole surface in overlapping passes."
+    },
+    {
+     "t": "Clean and check",
+     "d": "Remove the mask, clean and look at the piece from several angles. Re-do any patch that reads differently."
+    },
+    {
+     "t": "Protect or plan for wear",
+     "d": "Satin wears toward polish where it rubs. Tell customers it can be refreshed with a fine pad, and seal copper alloys if needed."
+    }
+   ],
+   "specs": [
+    [
+     "Brushed",
+     "Abrasive pad or paper, one direction"
+    ],
+    [
+     "Satin",
+     "Fine pad or satin wheel"
+    ],
+    [
+     "Matte / frosted",
+     "Glass brush, pumice or bead blast"
+    ],
+    [
+     "Brass brush",
+     "With soapy water, on silver and gold"
+    ],
+    [
+     "Order",
+     "Polish, mask, then texture"
+    ]
+   ],
+   "pitfalls": [
+    "Strokes in different directions, which looks dirty.",
+    "Uneven patches from changing pressure.",
+    "Bead blasting without masking, frosting polished areas.",
+    "Brass brushing dry, which leaves a brassy tint on silver."
+   ],
+   "tips": [
+    "Use a straight edge or masking tape as a guide for crisp straight satin lines.",
+    "On a ring, rotate it against a fixed pad to keep lines perfectly circular.",
+    "Test each texture on a scrap first and keep labelled sample tiles.",
+    "A light rouge buff over satin gives a softer, silkier look."
+   ],
+   "safety": [
+    "At the polishing motor: tie back hair, no gloves, loose sleeves or chains, eye protection on, and work on the lower front quarter of the mop so the wheel pulls the work away from you.",
+    "Bead blasting needs a closed cabinet and a dust mask.",
+    "Wire brushes shed bristles at speed: wear eye protection."
+   ],
+   "eras": [
+    "modernist",
+    "modern"
+   ],
+   "related": [
+    "satin-finishes",
+    "polishing-by-metal",
+    "hammer-textures",
+    "florentine-finish"
+   ],
+   "prereqs": [
+    "satin-finishes"
+   ],
+   "practice": [
+    "Make a sample board of six textures on copper: brushed, satin, glass brush, pumice, brass brush and bead blast.",
+    "Make a ring with polished edges and a brushed centre band.",
+    "Satin one half of a polished pendant with a crisp masked line between them."
+   ],
+   "checks": [
+    "The texture looks even from every angle.",
+    "Lines all run in one direction.",
+    "Borders between bright and satin are crisp.",
+    "No textured scratches crossed onto polished areas."
+   ],
+   "why": "A satin surface is made of many tiny parallel scratches that scatter light in one plane, so it glows softly instead of reflecting. Because the scratches are already there, new small ones blend in, which is why satin finishes hide wear better than polish.",
+   "variations": [
+    "Florentine finish cut with a lining graver.",
+    "Hammer textures.",
+    "Sandblasted frost against bright polish, popular in modernist work.",
+    "Two-direction cross-brushing for a linen look."
+   ],
+   "figs": [
+    {
+     "cap": "Brushed finishes need every stroke in one direction, usually along the length of the form. Random crossing scratches read as wear, not satin.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        10,
+        30,
+        140,
+        110
+       ],
+       "s": "muted",
+       "w": 1,
+       "f": "#D8D8E0",
+       "o": 0.25
+      },
+      {
+       "r": [
+        170,
+        30,
+        140,
+        110
+       ],
+       "s": "muted",
+       "w": 1,
+       "f": "#D8D8E0",
+       "o": 0.25
+      },
+      {
+       "l": [
+        14,
+        34,
+        146,
+        34
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        39,
+        146,
+        39
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        44,
+        146,
+        44
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        49,
+        146,
+        49
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        54,
+        146,
+        54
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        59,
+        146,
+        59
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        64,
+        146,
+        64
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        69,
+        146,
+        69
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        74,
+        146,
+        74
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        79,
+        146,
+        79
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        84,
+        146,
+        84
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        89,
+        146,
+        89
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        94,
+        146,
+        94
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        99,
+        146,
+        99
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        104,
+        146,
+        104
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        109,
+        146,
+        109
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        114,
+        146,
+        114
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        119,
+        146,
+        119
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        124,
+        146,
+        124
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        129,
+        146,
+        129
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        134,
+        146,
+        134
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        14,
+        139,
+        146,
+        139
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        204.7,
+        44.5,
+        212.7,
+        43.9
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        194.1,
+        40.8,
+        202.1,
+        40.2
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        293.3,
+        115.6,
+        301.3,
+        117.2
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        202.9,
+        88.7,
+        210.9,
+        87.4
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        196.4,
+        44.8,
+        204.4,
+        43.1
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        294.6,
+        118.5,
+        302.6,
+        120.4
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        278.1,
+        53.7,
+        286.1,
+        52.6
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        255.5,
+        108.7,
+        263.5,
+        110.8
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        288.4,
+        42.8,
+        296.4,
+        43.5
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        261.3,
+        85.6,
+        269.3,
+        83.7
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        235.6,
+        43.1,
+        243.6,
+        45.7
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        286.5,
+        89.9,
+        294.5,
+        88.7
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        292.2,
+        92.4,
+        300.2,
+        94.7
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        284.2,
+        85.9,
+        292.2,
+        85.3
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        251.9,
+        78.0,
+        259.9,
+        75.9
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        213.7,
+        116.9,
+        221.7,
+        114.1
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        180.0,
+        97.9,
+        188.0,
+        96.6
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        243.5,
+        82.1,
+        251.5,
+        81.1
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        303.6,
+        53.9,
+        311.6,
+        53.4
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        200.3,
+        98.5,
+        208.3,
+        97.2
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        220.3,
+        110.2,
+        228.3,
+        109.1
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        246.6,
+        126.2,
+        254.6,
+        123.8
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        182.0,
+        57.3,
+        190.0,
+        58.9
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        254.0,
+        58.2,
+        262.0,
+        57.2
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        197.1,
+        80.8,
+        205.1,
+        78.1
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        264.6,
+        125.4,
+        272.6,
+        128.1
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        269.5,
+        131.9,
+        277.5,
+        129.0
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        211.6,
+        132.5,
+        219.6,
+        134.2
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        227.4,
+        130.2,
+        235.4,
+        130.9
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        280.3,
+        63.9,
+        288.3,
+        62.1
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        231.7,
+        47.9,
+        239.7,
+        47.2
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        299.0,
+        67.8,
+        307.0,
+        64.8
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        179.8,
+        51.3,
+        187.8,
+        53.0
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        221.2,
+        63.6,
+        229.2,
+        61.2
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        301.6,
+        77.2,
+        309.6,
+        75.5
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        181.7,
+        39.6,
+        189.7,
+        37.6
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        262.0,
+        49.3,
+        270.0,
+        46.5
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        237.8,
+        59.4,
+        245.8,
+        62.4
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        189.9,
+        88.0,
+        197.9,
+        89.6
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        227.2,
+        134.7,
+        235.2,
+        134.6
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        205.4,
+        75.9,
+        213.4,
+        73.1
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        228.8,
+        59.4,
+        236.8,
+        61.7
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        282.0,
+        84.9,
+        290.0,
+        82.0
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        207.1,
+        58.7,
+        215.1,
+        57.0
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        204.1,
+        122.7,
+        212.1,
+        120.6
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        180.7,
+        128.7,
+        188.7,
+        129.1
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        302.8,
+        75.1,
+        310.8,
+        77.5
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        259.0,
+        114.7,
+        267.0,
+        116.1
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        238.3,
+        43.5,
+        246.3,
+        41.7
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        287.6,
+        125.8,
+        295.6,
+        128.3
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        217.8,
+        101.0,
+        225.8,
+        102.8
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        257.5,
+        117.1,
+        265.5,
+        117.3
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        259.1,
+        104.0,
+        267.1,
+        102.6
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        294.0,
+        131.5,
+        302.0,
+        129.0
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        300.2,
+        132.1,
+        308.2,
+        133.1
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        179.8,
+        125.7,
+        187.8,
+        123.5
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        299.9,
+        102.1,
+        307.9,
+        99.4
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        195.7,
+        98.8,
+        203.7,
+        99.2
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        271.0,
+        128.6,
+        279.0,
+        126.9
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "l": [
+        174.4,
+        128.1,
+        182.4,
+        125.2
+       ],
+       "s": "silver",
+       "w": 0.6
+      },
+      {
+       "t": "✓ one direction, along the form",
+       "x": 86.7,
+       "y": 22,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✗ crossing scratches",
+       "x": 240,
+       "y": 22,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "brushed",
+       "x": 80,
+       "y": 156,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "looks dirty, not satin",
+       "x": 240,
+       "y": 156,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "Mask polished areas first, then texture",
+       "x": 160,
+       "y": 174,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "brushed satin finish jewellery how to"
+  },
+  {
+   "id": "patina-chemistry",
+   "discipline": "finishing",
+   "title": "Patinas in depth: liver of sulphur and beyond",
+   "level": 3,
+   "time": "Minutes to days, depending on the patina",
+   "summary": "Patinas are chemically grown surface films that colour metal. Liver of sulphur darkens silver and copper and can give rainbow colours; ammonia and salt grow blue-green on copper; ferric and cupric nitrates give browns and greens on bronze and brass. This guide explains how to control each one and how to make it last.",
+   "tools": [
+    "Glass or plastic containers (never ones used for food)",
+    "Copper or stainless tongs",
+    "Torch or hot plate for hot patinas",
+    "Spray bottle",
+    "Soft brushes",
+    "Airtight box for fuming",
+    "Polishing cloth, pumice and fine pads for highlighting"
+   ],
+   "materials": [
+    "Liver of sulphur (solid, gel or liquid)",
+    "Household ammonia",
+    "Sea salt",
+    "Ferric nitrate (for browns)",
+    "Cupric nitrate (for greens)",
+    "Baking soda (to neutralise)",
+    "Degreaser or pumice and washing-up liquid",
+    "Microcrystalline wax or lacquer"
+   ],
+   "steps": [
+    {
+     "t": "Clean perfectly",
+     "d": "Scrub the piece with pumice and washing-up liquid until water sheets off without beading. Any grease or fingerprint shows as a bare patch. Handle it by the edges or with gloves from now on."
+    },
+    {
+     "t": "Liver of sulphur: mix",
+     "d": "Dissolve a pea-sized lump in a cup of warm water (not boiling) to a pale yellow. Stronger and hotter solutions work faster but give a flakier, less controllable film."
+    },
+    {
+     "t": "Liver of sulphur: colour",
+     "d": "Warm the piece in hot water, then dip it in short bursts and rinse in cold water between dips. Colours develop in order: gold, rose, magenta, blue, purple, bronze, grey, black. Stop when you have the colour you want. A spoonful of ammonia in the solution gives brighter iridescent colours.",
+     "f": 0
+    },
+    {
+     "t": "Ammonia and salt (copper)",
+     "d": "For blue-green on copper or brass, mist the piece with salt water, then seal it in a box over a dish of ammonia (not touching it) for a few hours to a day. Fuming gives a soft, even blue; burying the piece in salt-damp sawdust gives spotted greens."
+    },
+    {
+     "t": "Nitrates (brass and bronze)",
+     "d": "For warm browns, brush a weak ferric nitrate solution onto the piece heated with a torch until it sizzles. For greens, use cupric nitrate the same way, building thin layers slowly."
+    },
+    {
+     "t": "Stop and neutralise",
+     "d": "Rinse thoroughly, then dip in a baking soda solution to stop any remaining chemistry. Dry completely, gently warming if needed."
+    },
+    {
+     "t": "Highlight",
+     "d": "Rub back high points with a polishing cloth, pumice or a fine pad if you want contrast. See the guide on oxidising recesses."
+    },
+    {
+     "t": "Seal",
+     "d": "Seal with a thin coat of microcrystalline wax, buffed, or with lacquer for pieces that will be handled. Unsealed colours keep changing and rub off."
+    }
+   ],
+   "specs": [
+    [
+     "LOS strength",
+     "Pea-sized lump per cup of warm water, pale yellow"
+    ],
+    [
+     "LOS colours",
+     "Gold, rose, magenta, blue, purple, bronze, grey, black"
+    ],
+    [
+     "Brighter LOS colours",
+     "Add about a tablespoon of ammonia"
+    ],
+    [
+     "Copper blue-green",
+     "Salt mist, then ammonia fumes in a closed box"
+    ],
+    [
+     "Bronze brown",
+     "Ferric nitrate, hot, brushed on"
+    ],
+    [
+     "Bronze green",
+     "Cupric nitrate, hot, built up in thin coats"
+    ],
+    [
+     "Stop",
+     "Cold rinse, then baking soda"
+    ],
+    [
+     "Seal",
+     "Microcrystalline wax or lacquer"
+    ]
+   ],
+   "pitfalls": [
+    "Greasy surfaces that leave bare patches.",
+    "Boiling-hot or strong LOS, which gives flaky black that rubs off.",
+    "Letting a fuming piece touch the ammonia liquid, which etches it.",
+    "Leaving patina unsealed and blaming it when it changes.",
+    "Patinating pieces with porous stones, pearls or glue joints that the chemicals will damage."
+   ],
+   "tips": [
+    "Liver of sulphur goes off in light, air and damp; keep it sealed and dark, or use the gel form.",
+    "Fine silver colours more evenly than sterling.",
+    "Keep a notebook of times, temperatures and results; patinas are hard to repeat without one.",
+    "Patinate before setting stones where possible."
+   ],
+   "safety": [
+    "Wear nitrile gloves and eye protection when handling patina and plating chemicals, and read each product's safety data sheet.",
+    "Work with good ventilation or outdoors; many patinas give off irritating or toxic fumes.",
+    "Liver of sulphur releases hydrogen sulphide (rotten egg smell), which is toxic in quantity; never mix it with acid.",
+    "Neutralise used solutions with baking soda and dispose of them as your local rules require; don't pour nitrates down the drain."
+   ],
+   "eras": [
+    "japan-edo",
+    "modern"
+   ],
+   "related": [
+    "patina",
+    "recess-oxidising",
+    "flame-patina",
+    "protective-coatings",
+    "shakudo-shibuichi"
+   ],
+   "prereqs": [
+    "patina"
+   ],
+   "practice": [
+    "Make a colour strip: dip eight silver tabs for increasing times in the same LOS bath and label them.",
+    "Fume three copper tabs with ammonia for 1, 4 and 12 hours and compare.",
+    "Patinate a bronze or brass tab brown with ferric nitrate and seal half of it, then compare them after a month."
+   ],
+   "checks": [
+    "Colour is even with no bare or blotchy patches.",
+    "The patina survives a gentle rub after sealing.",
+    "You can repeat the result from your notes."
+   ],
+   "why": "A patina is a thin layer of a new compound: silver or copper sulphide from liver of sulphur, copper chlorides and carbonates from salt and ammonia. Very thin films show colours from light interference, like oil on water, so colour depends on thickness, which grows with time, heat and strength.",
+   "variations": [
+    "Japanese niiro and rokusho patinas on shakudo and shibuichi.",
+    "Heat colouring copper with a torch.",
+    "Commercial selenium-based blackeners for quick, even black (follow their safety notes).",
+    "Boiled-egg sulphur fuming for a gentle, even grey on silver."
+   ],
+   "figs": [
+    {
+     "cap": "Sulphide film grows thicker with time, heat and strength, passing through interference colours before it turns grey and black.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "Liver of sulphur on silver: colours in order",
+       "x": 160,
+       "y": 16,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        12,
+        34,
+        34,
+        70
+       ],
+       "f": "#E0B050",
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "gold",
+       "x": 29,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        50,
+        34,
+        34,
+        70
+       ],
+       "f": "#D8A070",
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "rose",
+       "x": 67,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        88,
+        34,
+        34,
+        70
+       ],
+       "f": "#B05080",
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "magenta",
+       "x": 105,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        126,
+        34,
+        34,
+        70
+       ],
+       "f": "#3F5FB0",
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "blue",
+       "x": 143,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        164,
+        34,
+        34,
+        70
+       ],
+       "f": "#7A3F8A",
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "purple",
+       "x": 181,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        202,
+        34,
+        34,
+        70
+       ],
+       "f": "#8A6A40",
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "bronze",
+       "x": 219,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        240,
+        34,
+        34,
+        70
+       ],
+       "f": "#6A6670",
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "grey",
+       "x": 257,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "r": [
+        278,
+        34,
+        34,
+        70
+       ],
+       "f": "#202024",
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "black",
+       "x": 295,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "p": "M12,136 L308,136",
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "p": "M300,132 L308,136 L300,140",
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "t": "time, heat and strength move you along",
+       "x": 160,
+       "y": 154,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "cold rinse stops it; colours before black are thin and fragile",
+       "x": 160,
+       "y": 172,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      }
+     ]
+    }
+   ],
+   "vq": "liver of sulfur patina colours silver copper"
+  },
+  {
+   "id": "recess-oxidising",
+   "discipline": "finishing",
+   "title": "Oxidising recesses and highlighting",
+   "level": 2,
+   "time": "20–40 minutes",
+   "summary": "Darkening only the low areas of a piece, such as engraving, textures, stamped lettering and the backgrounds of chasing, so the design stands out. The usual way is to blacken everything, then remove it from the high points.",
+   "tools": [
+    "Small brushes or cotton swabs",
+    "Polishing cloth",
+    "Fine pumice powder or 3M-type fine pads",
+    "Brass brush",
+    "Polishing motor with a soft mop (optional)",
+    "Hot water"
+   ],
+   "materials": [
+    "Liver of sulphur or a commercial silver blackener",
+    "Baking soda",
+    "Wax or lacquer"
+   ],
+   "steps": [
+    {
+     "t": "Finish the piece first",
+     "d": "Complete all polishing, texturing and setting (or plan to protect sensitive stones). Oxidising comes last."
+    },
+    {
+     "t": "Clean",
+     "d": "Degrease with washing-up liquid and pumice so the blackener takes evenly."
+    },
+    {
+     "t": "Blacken",
+     "d": "Dip the whole piece in warm liver of sulphur until it is dark grey to black, or brush blackener into the recesses only for a piece with delicate stones.",
+     "f": 0
+    },
+    {
+     "t": "Rinse and neutralise",
+     "d": "Rinse in cold water and dip in baking soda solution. Dry."
+    },
+    {
+     "t": "Rub back the high points",
+     "d": "Rub the surface with a polishing cloth, a fine pad or pumice on a damp finger, so the high points come back bright while the recesses stay dark. Work flat so you don't dip into the hollows.",
+     "f": 0
+    },
+    {
+     "t": "Choose the contrast",
+     "d": "Stop when the contrast reads well from arm's length. For soft contrast, brass-brush with soapy water; for crisp contrast, polish the highs with a soft mop and rouge."
+    },
+    {
+     "t": "Seal",
+     "d": "Wax or lacquer the piece so the black stays in the recesses and does not rub onto skin."
+    }
+   ],
+   "specs": [
+    [
+     "Order",
+     "Polish, then blacken, then rub back, then seal"
+    ],
+    [
+     "Blackener",
+     "Liver of sulphur or commercial blackener"
+    ],
+    [
+     "Rub back with",
+     "Polishing cloth, fine pad or pumice"
+    ],
+    [
+     "Depth needed",
+     "Recesses at least about 0.2 mm deep hold black well"
+    ]
+   ],
+   "pitfalls": [
+    "Recesses too shallow, so the black rubs out too.",
+    "Rubbing back with a hard tool that dips into the hollows.",
+    "Blackening pearls, opals, turquoise or glued stones, which the chemicals stain or loosen.",
+    "Skipping the seal, so the black wears off in weeks."
+   ],
+   "tips": [
+    "Engrave or stamp a little deeper than usual on pieces you plan to oxidise.",
+    "Use a flat piece of hard felt or a fingertip wrapped in cloth to reach only the highs.",
+    "For stone-set pieces, brush the blackener into recesses with a fine brush instead of dipping.",
+    "Re-oxidise customers' pieces as a service when the contrast fades."
+   ],
+   "safety": [
+    "Wear nitrile gloves and eye protection when handling patina and plating chemicals, and read each product's safety data sheet.",
+    "Work with good ventilation or outdoors; many patinas give off irritating or toxic fumes.",
+    "Keep blackener off skin; selenium-based blackeners are toxic."
+   ],
+   "eras": [
+    "victorian",
+    "arts-crafts",
+    "modern"
+   ],
+   "related": [
+    "patina-chemistry",
+    "patina",
+    "hand-engraving",
+    "stamping-texturing",
+    "protective-coatings"
+   ],
+   "prereqs": [
+    "patina"
+   ],
+   "practice": [
+    "Stamp a word into a silver tag, oxidise it and rub back the surface so only the letters stay black.",
+    "Oxidise a textured ring and compare three contrasts: cloth, brass brush, and rouge mop."
+   ],
+   "checks": [
+    "The design reads clearly at arm's length.",
+    "Highs are clean and evenly bright.",
+    "Black is even in every recess and doesn't rub off on a white cloth after sealing."
+   ],
+   "why": "The rub-back tool can only reach the high points, so the dark film survives only where the surface is low. The eye reads dark as depth and bright as raised, which makes engraving and texture look deeper than it is.",
+   "variations": [
+    "Niello for permanent black in engraved lines.",
+    "Enamel in recesses (champlevé) for permanent colour.",
+    "Selective blackening with a brush around stones.",
+    "Partial oxidising of one area only for a two-tone piece."
+   ],
+   "figs": [
+    {
+     "cap": "Oxidising recesses: blacken the whole piece, then rub the high points back so dark stays only in the low areas, giving contrast and depth.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "1. blacken all",
+       "x": 55,
+       "y": 22,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "2. rub back highs",
+       "x": 160,
+       "y": 22,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "3. seal",
+       "x": 265,
+       "y": 22,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M10,110 L20,70 L35,90 L50,60 L65,95 L80,70 L95,110 Z",
+       "s": "#202024",
+       "w": 2,
+       "f": "#3A3A44"
+      },
+      {
+       "p": "M115,110 L125,70 L140,90 L155,60 L170,95 L185,70 L200,110 Z",
+       "s": "#3A3A44",
+       "w": 1,
+       "f": "#3A3A44"
+      },
+      {
+       "p": "M125,70 L131,78 M155,60 L161,68 M185,70 L190,78 M115,110 L200,110",
+       "s": "#F2F2F6",
+       "w": 3
+      },
+      {
+       "p": "M220,110 L230,70 L245,90 L260,60 L275,95 L290,70 L305,110 Z",
+       "s": "#3A3A44",
+       "w": 1,
+       "f": "#3A3A44"
+      },
+      {
+       "p": "M230,70 L236,78 M260,60 L266,68 M290,70 L295,78 M220,110 L305,110",
+       "s": "#F2F2F6",
+       "w": 3
+      },
+      {
+       "p": "M218,66 L232,56 L262,46 L292,56 L308,66",
+       "s": "mith",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "dark in hollows",
+       "x": 160,
+       "y": 136,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "wax or lacquer",
+       "x": 265,
+       "y": 136,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "pumice, 3M pad, polishing cloth",
+       "x": 160,
+       "y": 152,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      }
+     ]
+    }
+   ],
+   "vq": "oxidize silver recesses highlight polish"
+  },
+  {
+   "id": "gilding-plating-basics",
+   "discipline": "finishing",
+   "title": "Gilding and plating basics: choosing a method",
+   "level": 2,
+   "time": "Minutes (pen plating) to hours (heavy plating)",
+   "summary": "There are many ways to put gold on another metal: electroplating, brush or pen plating, keum-boo, depletion gilding, gold-filled and fire gilding. They differ in thickness, durability, cost and what the law lets you call them. This guide compares them and walks through pen plating gold accents, the easiest place to start.",
+   "tools": [
+    "Pen or brush plating rectifier with pens and tips",
+    "Electrocleaner set-up or degreaser",
+    "Stop-off lacquer or masking",
+    "Distilled water and rinse cups",
+    "Fine polishing tools"
+   ],
+   "materials": [
+    "Gold pen-plating solution (24 ct or chosen colour)",
+    "Electrocleaner",
+    "Copper or nickel strike if the maker requires one for your base metal",
+    "Lint-free wipes"
+   ],
+   "steps": [
+    {
+     "t": "Choose the method",
+     "d": "Electroplate for even all-over colour; pen plating for accents and touch-ups; keum-boo or depletion gilding for hand-made, bonded gold; gold-filled stock when you need a thick layer that lasts for years.",
+     "f": 0
+    },
+    {
+     "t": "Know the labels where you sell",
+     "d": "Australia: hallmarking is voluntary, but plated and rolled-gold jewellery should be marked and described as AS 2335-2008 sets out, fineness marks should follow AS 2140-2008, and any claim must not mislead buyers under the Australian Consumer Law. UK: gold-plated silver is hallmarked as silver only; you must say 'gold plated' next to the word silver (for example '18ct gold plated silver'), 'vermeil' only alongside those words, the plating must be at least 375 fine, and no gold fineness mark is allowed. US: 'gold electroplate' means at least 0.175 µm of 10 ct or better; 'heavy gold electroplate' and 'vermeil' (on sterling) need at least 2.5 µm. Flash plating is far thinner and wears quickly."
+    },
+    {
+     "t": "Finish the surface first",
+     "d": "Plating copies the surface exactly. Polish or texture the piece completely before plating."
+    },
+    {
+     "t": "Electroclean",
+     "d": "Clean the area in electrocleaner, then rinse in distilled water. From now on handle the piece only with gloves or tongs."
+    },
+    {
+     "t": "Mask",
+     "d": "Paint stop-off lacquer over areas that must stay silver, leaving clean edges."
+    },
+    {
+     "t": "Plate",
+     "d": "Connect the piece to the negative lead, wet the pen with solution and stroke it over the area with steady, overlapping passes at the voltage the solution maker gives. Keep the tip moving and wet."
+    },
+    {
+     "t": "Rinse and check",
+     "d": "Rinse in distilled water and check the colour. Repeat passes to build thickness; a thin pen-plated layer is decorative, not hard-wearing."
+    },
+    {
+     "t": "Remove mask and finish",
+     "d": "Peel or dissolve the mask, rinse and dry. Don't polish hard over plating, which wears it through."
+    }
+   ],
+   "specs": [
+    [
+     "Australia",
+     "Hallmarking voluntary; plated and rolled gold marking per AS 2335-2008; fineness marks per AS 2140-2008; Australian Consumer Law bans misleading claims"
+    ],
+    [
+     "UK",
+     "Gold-plated silver hallmarked as silver only; describe as 'gold plated silver'; plating ≥ 375 fine; no gold fineness mark"
+    ],
+    [
+     "Gold electroplate (US)",
+     "≥ 0.175 µm, ≥ 10 ct"
+    ],
+    [
+     "Heavy gold electroplate / vermeil (US)",
+     "≥ 2.5 µm, ≥ 10 ct; vermeil on sterling"
+    ],
+    [
+     "Gold-filled",
+     "Mechanically bonded layer, usually 1/20 of the weight"
+    ],
+    [
+     "Keum-boo",
+     "Pure gold foil diffusion-bonded to silver with heat and pressure"
+    ],
+    [
+     "Depletion gilding",
+     "Copper removed from the surface of a gold alloy by heating and pickling"
+    ],
+    [
+     "Fire gilding",
+     "Historic; mercury amalgam, not done at the bench today"
+    ]
+   ],
+   "pitfalls": [
+    "Plating over scratches and expecting it to hide them.",
+    "Poor cleaning, so plating peels or stains.",
+    "Selling thin flash plating as hard-wearing, or stamping a gold fineness mark on gold-plated silver.",
+    "Rhodium or gold solutions used at the wrong voltage, giving dark or burnt deposits.",
+    "Plating over porous castings that weep solution later."
+   ],
+   "tips": [
+    "Practise on copper first.",
+    "Keep separate pens for each solution.",
+    "Tell customers plating wears and offer replating.",
+    "For thick, lasting gold on silver, keum-boo or vermeil plating at 2.5 µm or more beats flash plating."
+   ],
+   "safety": [
+    "Wear nitrile gloves and eye protection when handling patina and plating chemicals, and read each product's safety data sheet.",
+    "Some plating solutions contain cyanide: use only cyanide-free solutions at a home bench, and never mix plating solutions with acid.",
+    "Work ventilated and dispose of spent solution through a hazardous waste service."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "electroplating",
+    "rhodium-plating",
+    "keum-boo",
+    "depletion-gilding",
+    "fire-gilding",
+    "gold-filled"
+   ],
+   "prereqs": [
+    "filing-finishing"
+   ],
+   "practice": [
+    "Pen-plate a gold stripe on a polished copper strip with a masked straight edge.",
+    "Plate three tabs with 1, 3 and 6 passes and compare them after rubbing with a cloth 100 times.",
+    "Compare a keum-boo tab and a pen-plated tab for colour and wear."
+   ],
+   "checks": [
+    "Colour is even, with no dark burns or bare spots.",
+    "Masked edges are crisp.",
+    "The plating survives a wipe with a cloth without rubbing through."
+   ],
+   "why": "Electroplating uses electric current to move gold ions from solution onto the piece, atom by atom, so the coating is as thin as the time and current allow. Mechanical and diffusion methods (gold-filled, keum-boo) bond much thicker gold, which is why they last longer.",
+   "variations": [
+    "Rhodium plating white gold.",
+    "Rose and green gold plating solutions.",
+    "Black rhodium or ruthenium accents.",
+    "Gold leaf with size on patinated copper (not wear-resistant)."
+   ],
+   "figs": [
+    {
+     "cap": "Coating thickness compared. Legal minimums for plating; keum-boo and gold-filled vary with foil and stock size. Wear life depends far more on thickness than on the word on the label.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "Gold coatings, thickness in microns (µm)",
+       "x": 160,
+       "y": 16,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "flash",
+       "x": 114,
+       "y": 44,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        120.3,
+        30,
+        2,
+        18
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "t": "0.05–0.1 µm",
+       "x": 123.7,
+       "y": 44,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "gold electroplate",
+       "x": 114,
+       "y": 65,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        121.2,
+        51,
+        2.2,
+        18
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "t": "0.175–0.5 µm",
+       "x": 126.5,
+       "y": 65,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "heavy / vermeil",
+       "x": 114,
+       "y": 86,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        137.3,
+        72,
+        3.5,
+        18
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "t": "2.5–3 µm",
+       "x": 143.8,
+       "y": 86,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "keum-boo (approx.)",
+       "x": 114,
+       "y": 107,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        126.9,
+        93,
+        27.7,
+        18
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "t": "1–5 µm",
+       "x": 157.6,
+       "y": 107,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "gold-filled (approx.)",
+       "x": 114,
+       "y": 128,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        154.6,
+        114,
+        138.5,
+        18
+       ],
+       "f": "gold",
+       "o": 0.85
+      },
+      {
+       "t": "5–25 µm",
+       "x": 151.6,
+       "y": 128,
+       "c": "muted",
+       "a": "e",
+       "z": 8
+      }
+     ]
+    }
+   ],
+   "vq": "pen plating gold jewelry"
+  }
+ ],
+ "paths": [
+  {
+   "id": "finishers-bench",
+   "name": "The finisher's bench",
+   "glyph": "✧",
+   "accent": "D9E2EA",
+   "blurb": "From file marks to mirror, satin, patina and plating: every surface a finished piece can have.",
+   "steps": [
+    "filing-finishing",
+    "polishing-by-metal",
+    "satin-textures",
+    "patina-chemistry",
+    "recess-oxidising",
+    "gilding-plating-basics"
+   ]
+  }
+ ]
+}

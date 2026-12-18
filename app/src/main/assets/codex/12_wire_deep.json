@@ -1,0 +1,843 @@
+{
+ "techniques": [
+  {
+   "id": "wire-drawing-in-depth",
+   "discipline": "silver",
+   "title": "Drawing wire in depth: plates, profiles and tube",
+   "level": 2,
+   "time": "1–3 h",
+   "summary": "Drawing your own wire lets you make any size and profile from scrap or ingot, harden or soften it as you need, and make tube. This guide covers draw plate types, how much to reduce per hole, when to anneal, drawing square, half-round and other profiles, using a draw bench, and drawing tube.",
+   "tools": [
+    "Draw plates: round, square, half-round, oval, triangle",
+    "Steel or tungsten carbide plate",
+    "Draw tongs",
+    "Draw bench (for heavy wire)",
+    "Vice",
+    "Rolling mill (for pointing)",
+    "Micrometer or calipers",
+    "Files",
+    "Torch"
+   ],
+   "materials": [
+    "Wire or rolled rod in silver, gold or copper",
+    "Beeswax or drawing lubricant",
+    "Pickle",
+    "Steel rod for tube mandrels"
+   ],
+   "steps": [
+    {
+     "t": "Choose the plate",
+     "d": "Hardened steel plates are cheap and fine for silver and copper. Tungsten carbide plates last far longer and give a better surface, and are worth it for gold or heavy use. Shaped plates (square, half-round, oval, triangle, star) make profiled wire."
+    },
+    {
+     "t": "Point the wire",
+     "d": "Taper the first 20–40 mm so it goes through the hole with enough sticking out to grip. File it, hammer it, or roll it in the mill in steps. Re-point when the tip gets too short or breaks."
+    },
+    {
+     "t": "Anneal and lubricate",
+     "d": "Start with annealed, pickled, dry wire. Coat it with beeswax or lubricant. Dry drawing tears the wire and wears the plate."
+    },
+    {
+     "t": "Enter from the back",
+     "d": "Fix the plate in a vice with the numbered side towards you. The tapered side of each hole faces the wire coming in. Feed the point in from the back, grip with draw tongs, and pull straight and steady.",
+     "f": 0
+    },
+    {
+     "t": "Reduce one hole at a time",
+     "d": "Start in the first hole that grips the wire, and step through each hole in turn. Each hole is a small reduction (typically about 0.05–0.1 mm). Skipping holes makes drawing hard and can break the wire."
+    },
+    {
+     "t": "Anneal when it stiffens",
+     "d": "Drawing work-hardens the wire. Anneal when it gets springy or hard to pull, roughly every three to five holes or after the cross-section has shrunk by about a third to a half. Pickle and re-wax before continuing."
+    },
+    {
+     "t": "Draw profiles",
+     "d": "To make square wire, start with round wire slightly bigger than the square and pull it through the square plate, first in a hole that only just touches the corners. Half-round and triangle work the same way. Keep the wire straight, without twisting, so the profile stays true."
+    },
+    {
+     "t": "Use a draw bench for heavy wire",
+     "d": "Above about 2 mm, hand pulling becomes hard. A draw bench uses a winch and belt to pull with steady force. Keep the plate square to the pull."
+    },
+    {
+     "t": "Draw tube",
+     "d": "Cut a strip whose width is about three times the tube's outside diameter, curl it into a U in a swage block, then pull it through the round plate with the seam up. The edges close. Solder the seam, then draw it further over a polished steel mandrel to size the inside."
+    },
+    {
+     "t": "Finish to the hardness you need",
+     "d": "Leave wire hard (the last few holes unannealed) for pins, ear wires and springs. Anneal it for filigree, bezels and wire you will form."
+    }
+   ],
+   "specs": [
+    [
+     "Reduction",
+     "One hole at a time, ≈ 0.05–0.1 mm"
+    ],
+    [
+     "Anneal",
+     "Every 3–5 holes, or when springy"
+    ],
+    [
+     "Lubricant",
+     "Beeswax or drawing lube"
+    ],
+    [
+     "Point",
+     "20–40 mm taper"
+    ],
+    [
+     "Plate",
+     "Steel; tungsten carbide for gold"
+    ],
+    [
+     "Tube strip width",
+     "≈ 3 × finished outside Ø"
+    ]
+   ],
+   "pitfalls": [
+    "Skipping holes: the wire breaks at the plate.",
+    "Drawing dry: scored wire and a damaged plate.",
+    "Pulling at an angle: oval wire and uneven wear.",
+    "Not annealing: cracks and breaks.",
+    "Wire twisting in a square plate: spiralled profile."
+   ],
+   "tips": [
+    "Mark the last hole used with a marker on the plate.",
+    "Measure every few holes; holes wear and change size.",
+    "Use the rolling mill's wire grooves to bring thick ingot down before drawing.",
+    "Hard drawn wire is ideal for ear wires and pin stems."
+   ],
+   "safety": [
+    "If the wire breaks, the tongs fly back: keep a clear space behind you.",
+    "Clamp the plate firmly.",
+    "Anneal with ventilation; pickle with eye protection."
+   ],
+   "eras": [
+    "ancient-egypt",
+    "viking",
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "wire-drawing",
+    "tube-making",
+    "rolling-mill",
+    "jump-rings-in-depth"
+   ],
+   "prereqs": [
+    "wire-drawing",
+    "annealing"
+   ],
+   "practice": [
+    "Draw 1.5 mm round wire down to 0.8 mm, annealing as needed.",
+    "Draw a square wire from round.",
+    "Make 30 mm of 3 mm tube from strip."
+   ],
+   "checks": [
+    "Wire is the right size within 0.02 mm.",
+    "The surface is bright and smooth, without scores.",
+    "Profiled wire is straight and true."
+   ],
+   "why": "Pulling wire through a hole slightly smaller than itself squeezes the metal inward and stretches it longer. The metal's crystals are crushed and elongated, which hardens it. Annealing lets new crystals grow, restoring softness for further drawing.",
+   "variations": [
+    "Shaped plates for square, half-round, triangle and star wire.",
+    "Drawing tube from strip.",
+    "Drawing filigree and Viking knit through wooden plates.",
+    "Drawing wire from your own ingot."
+   ],
+   "figs": [
+    {
+     "cap": "The hole is tapered. Feed the point from the tapered side and pull straight.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M140,40 L180,40 L180,140 L140,140 Z",
+       "f": "steel",
+       "o": 0.9
+      },
+      {
+       "p": "M140,72 L172,86 L180,86 L180,94 L172,94 L140,108 Z",
+       "f": "void"
+      },
+      {
+       "l": [
+        40,
+        90,
+        180,
+        90
+       ],
+       "s": "silver",
+       "w": 8
+      },
+      {
+       "l": [
+        180,
+        90,
+        260,
+        90
+       ],
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "p": "M260,82 L290,74 L290,106 L260,98 Z",
+       "f": "metal"
+      },
+      {
+       "t": "draw tongs",
+       "x": 275,
+       "y": 126,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "wire in",
+       "x": 80,
+       "y": 70,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "draw plate",
+       "x": 160,
+       "y": 156,
+       "c": "steel",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "pull →",
+       "x": 220,
+       "y": 76,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "how to draw wire through draw plate jewelry"
+  },
+  {
+   "id": "jump-rings-in-depth",
+   "discipline": "silver",
+   "title": "Jump rings in depth: sizing, cutting and closing",
+   "level": 2,
+   "time": "1–2 h",
+   "summary": "Jump rings join almost everything, and good chain depends on getting them exactly right. This guide covers aspect ratio (the key number), making coils, cutting with a saw or jig, flush closing, hardening, and soldering or fusing rings for strength.",
+   "tools": [
+    "Mandrels (steel rods or knitting needles)",
+    "Coiling tool or hand drill",
+    "Jeweller's saw with fine blades (2/0–4/0)",
+    "Ring-cutting jig or channel block",
+    "Two pairs of flat- or chain-nose pliers",
+    "Calipers",
+    "Tumbler with steel shot"
+   ],
+   "materials": [
+    "Annealed round wire",
+    "Masking tape",
+    "Wax for blades"
+   ],
+   "steps": [
+    {
+     "t": "Understand aspect ratio",
+     "d": "Aspect ratio (AR) is the inner diameter of a ring divided by its wire diameter. It decides which weaves are possible and how stiff the chain is. A ring of 1 mm wire with a 4 mm inner diameter has an AR of 4. Chain patterns specify an AR, and most work within about ±0.3 of it.",
+     "f": 0
+    },
+    {
+     "t": "Pick the AR for the weave",
+     "d": "Tight weaves like Byzantine need a low AR, around 3.5. European 4-in-1 works from about 3.3 up, and looser AR gives a more fluid chain. Weaves like Full Persian need much higher ARs. Check the weave's recommended AR before making rings."
+    },
+    {
+     "t": "Allow for springback",
+     "d": "Wire springs open slightly when it comes off the mandrel, so the coil's inner diameter ends up a little larger than the mandrel. Make a short test coil, measure it, and adjust the mandrel if needed. Harder wire springs back more."
+    },
+    {
+     "t": "Coil evenly",
+     "d": "Wind annealed wire tightly round the mandrel with each turn touching the last. Use a hand drill or coiling tool for long, even coils."
+    },
+    {
+     "t": "Cut cleanly",
+     "d": "Slide the coil onto a slotted holder or tape it, then saw along it with a fine blade. A thin saw blade gives a flush cut with little waste. Wire cutters leave pinched ends that never close flush."
+    },
+    {
+     "t": "Open and close sideways",
+     "d": "Always twist the ends sideways, never pull them apart, so the ring keeps its shape. Close by bringing the ends slightly past each other and back, so they spring together flush with a slight tension."
+    },
+    {
+     "t": "Harden rings",
+     "d": "Tumble finished rings or chain in steel shot for an hour or more. It work-hardens and polishes them so they don't open in use."
+    },
+    {
+     "t": "Solder or fuse for strength",
+     "d": "For heavy pieces and clasps, solder rings shut with a tiny piece of easy solder at the join, or fuse fine silver rings. Keep soldered and unsoldered rings separate as you build."
+    }
+   ],
+   "specs": [
+    [
+     "Aspect ratio",
+     "AR = inner Ø ÷ wire Ø"
+    ],
+    [
+     "Byzantine",
+     "AR ≈ 3.5"
+    ],
+    [
+     "European 4-in-1",
+     "AR ≈ 3.3 and up"
+    ],
+    [
+     "Tolerance",
+     "≈ ± 0.3 AR"
+    ],
+    [
+     "Saw blade",
+     "2/0–4/0"
+    ],
+    [
+     "Hardening",
+     "Tumble 1 h+"
+    ]
+   ],
+   "pitfalls": [
+    "Ignoring springback: rings too big for the weave.",
+    "Cutting with wire cutters: pinched ends and gaps.",
+    "Pulling rings open: distorted, oval rings.",
+    "Mixing ring sizes: uneven chain.",
+    "Leaving soft rings unhardened: they open in wear."
+   ],
+   "tips": [
+    "Write the mandrel size, wire size and measured AR on the bag.",
+    "Make 10% more rings than you think you need.",
+    "A drop of wax on the blade speeds cutting.",
+    "Fine silver rings fuse easily for strong chain."
+   ],
+   "safety": [
+    "Wire ends are sharp; cut coils over a tray.",
+    "Keep fingers clear of the saw stroke.",
+    "Wear eye protection when using a drill to coil."
+   ],
+   "eras": [
+    "roman",
+    "viking",
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "jump-rings",
+    "byzantine-chain",
+    "wire-drawing-in-depth",
+    "cable-chain"
+   ],
+   "prereqs": [
+    "jump-rings"
+   ],
+   "practice": [
+    "Make a coil, measure springback, and calculate the real AR.",
+    "Make 50 rings with flush closures.",
+    "Make 30 mm of Byzantine chain with AR ≈ 3.5 rings."
+   ],
+   "checks": [
+    "Ring ends meet flush with no gap or step.",
+    "Rings are all the same size.",
+    "Chain keeps its shape and rings don't open under tension."
+   ],
+   "why": "A weave fits together only if each ring has enough room inside for the rings that pass through it. The inner diameter sets that room, and the wire thickness sets how much room each passing ring takes. Their ratio, not either size alone, decides whether a weave works.",
+   "variations": [
+    "Round, square and oval rings for different looks.",
+    "Soldered rings for strength.",
+    "Fused fine silver rings.",
+    "Twisted wire rings for texture."
+   ],
+   "figs": [
+    {
+     "cap": "Aspect ratio = inner diameter ÷ wire diameter.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        110,
+        90,
+        48
+       ],
+       "s": "silver",
+       "w": 12
+      },
+      {
+       "l": [
+        68,
+        90,
+        152,
+        90
+       ],
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "t": "inner Ø",
+       "x": 110,
+       "y": 84,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        158,
+        90,
+        170,
+        90
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "wire Ø",
+       "x": 180,
+       "y": 94,
+       "c": "mith",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "ID 4 mm",
+       "x": 250,
+       "y": 60,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "wire 1 mm",
+       "x": 250,
+       "y": 80,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "AR = 4.0",
+       "x": 250,
+       "y": 106,
+       "c": "text",
+       "a": "m",
+       "z": 12
+      }
+     ]
+    }
+   ],
+   "vq": "jump ring aspect ratio chainmaille coil cut"
+  },
+  {
+   "id": "patterned-wire",
+   "discipline": "silver",
+   "title": "Twisted and patterned wire in depth",
+   "level": 2,
+   "time": "1–3 h",
+   "summary": "Twisting, combining, flattening and rolling wire gives dozens of patterned wires for bezels, borders, bangles and filigree. This guide covers controlling twist tightness, multi-strand and reverse twists, twisted square wire, rope, ladder and milled patterns.",
+   "tools": [
+    "Vice",
+    "Hand drill or cordless drill with a hook",
+    "Pliers",
+    "Rolling mill",
+    "Draw plate",
+    "Torch",
+    "Ruler and marker"
+   ],
+   "materials": [
+    "Round and square wire, silver, copper or gold",
+    "Pickle"
+   ],
+   "steps": [
+    {
+     "t": "Anneal and prepare",
+     "d": "Anneal the wire, pickle and dry it. Fold a length in half (for two-ply), or cut equal lengths and tie them together at one end."
+    },
+    {
+     "t": "Twist under tension",
+     "d": "Clamp the free ends in a vice and put the loop on a hook in a hand drill. Pull back gently to keep tension and turn the drill. Tension keeps the twist even and the wire straight.",
+     "f": 0
+    },
+    {
+     "t": "Control the tightness",
+     "d": "Count turns, or mark a length and count twists per centimetre. A loose twist shows the strands; a tight twist looks like a cord. Stop before the wire becomes very hard or it will snap. Anneal and continue for a tighter twist."
+    },
+    {
+     "t": "Make multi-strand twist",
+     "d": "Twist two two-ply twists together in the opposite direction for a rope-like four-ply. Twist them in the same direction for a tight cable."
+    },
+    {
+     "t": "Make a reverse twist",
+     "d": "Twist two wires one way, then twist a pair of those together in the opposite direction. The strands lie in a herringbone, a classic filigree and border pattern."
+    },
+    {
+     "t": "Twist square wire",
+     "d": "A single square wire twisted in a vice and drill makes a sparkly spiral. It needs frequent anneals; twist gently and evenly."
+    },
+    {
+     "t": "Flatten for ladder wire",
+     "d": "Roll a twisted wire through the mill or hammer it lightly. The twist flattens into a ladder or chain-like strip, ideal for bezels and edging."
+    },
+    {
+     "t": "Draw or roll to size",
+     "d": "Pull twisted wire through a draw plate to tighten it and smooth the surface. Or roll it flat in a mill for a different pattern."
+    },
+    {
+     "t": "Anneal before forming",
+     "d": "Twisted wire is very hard. Anneal it before bending it into rings, bezels or bangles."
+    }
+   ],
+   "specs": [
+    [
+     "Twist",
+     "Under tension, counted turns"
+    ],
+    [
+     "Two-ply",
+     "One wire folded in half"
+    ],
+    [
+     "Four-ply",
+     "Two twists twisted again"
+    ],
+    [
+     "Reverse twist",
+     "Opposite directions = herringbone"
+    ],
+    [
+     "Ladder",
+     "Roll or hammer twisted wire"
+    ],
+    [
+     "Anneal",
+     "Before and during, and before forming"
+    ]
+   ],
+   "pitfalls": [
+    "No tension: uneven, kinked twist.",
+    "Over-twisting: the wire snaps.",
+    "Forming twisted wire hard: cracks.",
+    "Uneven strand lengths: lopsided twists.",
+    "Drill speed too high: twist runs away."
+   ],
+   "tips": [
+    "Mark the drill chuck so you can count turns.",
+    "Twisted wire bezels hide uneven solder seams.",
+    "Combine silver and copper strands for colour contrast.",
+    "Solder the ends of twisted wire before cutting to stop unravelling."
+   ],
+   "safety": [
+    "Wear eye protection when twisting: a snapping wire whips back.",
+    "Keep hair and sleeves away from the drill.",
+    "Clamp the vice firmly."
+   ],
+   "eras": [
+    "celtic",
+    "viking",
+    "etruscan",
+    "modern"
+   ],
+   "related": [
+    "twisted-wire",
+    "filigree-wire",
+    "beaded-wire",
+    "wire-drawing-in-depth"
+   ],
+   "prereqs": [
+    "twisted-wire"
+   ],
+   "practice": [
+    "Twist wire at three tightnesses and compare.",
+    "Make a reverse-twist herringbone wire.",
+    "Roll a twisted wire into ladder wire and make a bezel from it."
+   ],
+   "checks": [
+    "The twist is even along its length.",
+    "The wire has no kinks or cracks.",
+    "Patterns are crisp after rolling or drawing."
+   ],
+   "why": "Twisting wraps strands around a common axis, and tension keeps the spiral even. Combining twists in the same or opposite direction changes how the strands lie, creating cables, ropes or herringbones. Rolling flattens the spiral into a pattern that shows on the surface.",
+   "variations": [
+    "Two-ply and multi-strand twists.",
+    "Reverse-twist herringbone.",
+    "Twisted square wire.",
+    "Ladder and milled wire.",
+    "Beaded wire."
+   ],
+   "figs": [
+    {
+     "cap": "Clamp the ends in a vice and twist under tension with a hand drill.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        70,
+        40,
+        40
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "vice",
+       "x": 40,
+       "y": 126,
+       "c": "steel",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M60,86 Q80,78 100,86 T140,86 T180,86 T220,86 T240,86",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M60,94 Q80,102 100,94 T140,94 T180,94 T220,94 T240,94",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        240,
+        90,
+        260,
+        90
+       ],
+       "s": "metal",
+       "w": 3
+      },
+      {
+       "r": [
+        260,
+        76,
+        40,
+        28
+       ],
+       "f": "metal"
+      },
+      {
+       "t": "drill + hook",
+       "x": 280,
+       "y": 126,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "keep tension ←→",
+       "x": 160,
+       "y": 60,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "twisted wire jewelry drill technique reverse twist"
+  },
+  {
+   "id": "viking-knit-in-depth",
+   "discipline": "silver",
+   "title": "Viking knit in depth: single, double and triple",
+   "level": 2,
+   "time": "4–10 h per chain",
+   "summary": "Viking knit (trichinopoly) is a chain woven from a single fine wire looped round a dowel, then drawn through a plate to make a smooth, flexible rope. This guide covers wire and dowel choice, single, double and triple knit, adding wire, drawing the chain down, and finishing the ends.",
+   "tools": [
+    "Dowel (8–15 mm) or pencil",
+    "Wooden draw plate with graded holes",
+    "Flat-nose pliers",
+    "Fine awl or bead reamer",
+    "Ruler"
+   ],
+   "materials": [
+    "Fine silver or sterling wire, 0.3–0.5 mm (28–24 ga)",
+    "Copper wire for practice",
+    "End caps",
+    "Solder or two-part epoxy"
+   ],
+   "steps": [
+    {
+     "t": "Choose the wire",
+     "d": "Fine silver at 0.3–0.4 mm (26–28 ga) is the classic: soft, easy to loop and bright. Sterling is stiffer and gives a firmer chain. Copper is good for practice. Thicker wire gives a bolder chain but is harder to knit."
+    },
+    {
+     "t": "Make the start",
+     "d": "Wrap the wire round the end of the dowel to make 5–7 petal loops, like a flower, and secure the base with tape or a wire wrap. The number of petals sets how dense the chain is."
+    },
+    {
+     "t": "Knit the first row",
+     "d": "Take the wire behind the crossing of two loops in the row above, from right to left, and pull it snug round the dowel. Leave a loop the same size as the petals. Move round the dowel, one loop per petal.",
+     "f": 0
+    },
+    {
+     "t": "Single, double or triple",
+     "d": "In single knit the wire goes behind the crossing of the row directly above. In double knit it goes behind the row two above. In triple knit, three above. Each step makes the chain denser and stiffer. Triple knit is ideal for bracelets."
+    },
+    {
+     "t": "Keep loops even",
+     "d": "Pull each loop to the same size; consistent tension makes a smooth chain. Slide the knit down the dowel as it grows."
+    },
+    {
+     "t": "Add more wire",
+     "d": "When the wire runs short, leave a 25 mm tail inside the knit, and start a new length by tucking its end into the tube from the same point. Carry on knitting; the tails are hidden and locked in."
+    },
+    {
+     "t": "Draw the chain",
+     "d": "Pull the finished knit off the dowel and draw it through a wooden plate, starting in a hole that only just squeezes it. Move hole by hole. Each pull lengthens and slims the chain and smooths the pattern. Draw from both ends to keep it even."
+    },
+    {
+     "t": "Stop at the right size",
+     "d": "Drawing down to about half the knitted diameter gives a firm, smooth chain. Further makes it thinner and stiffer."
+    },
+    {
+     "t": "Finish the ends",
+     "d": "Trim the ends cleanly and fit end caps. Solder caps on with easy solder after binding the ends, or glue with epoxy. Attach a clasp to the caps."
+    }
+   ],
+   "specs": [
+    [
+     "Wire",
+     "0.3–0.5 mm (28–24 ga)"
+    ],
+    [
+     "Classic",
+     "Fine silver 0.3–0.4 mm"
+    ],
+    [
+     "Dowel",
+     "8–15 mm"
+    ],
+    [
+     "Petals",
+     "5–7"
+    ],
+    [
+     "Single / double / triple",
+     "Loop behind row 1, 2 or 3 above"
+    ],
+    [
+     "Draw down",
+     "To ≈ ½ the knitted diameter"
+    ]
+   ],
+   "pitfalls": [
+    "Uneven loops: lumpy chain after drawing.",
+    "Kinked wire: breaks and weak spots.",
+    "Starting the draw in too small a hole: the knit jams and tears.",
+    "Drawing from one end only: one end thinner than the other.",
+    "Loose ends not tucked: snags."
+   ],
+   "tips": [
+    "Use a pencil as a dowel to start; it's the right size for most chains.",
+    "Keep the wire coiled on a spool to stop kinks.",
+    "Mark the start of each row with a twist tie.",
+    "Double knit gives the classic Viking chain look."
+   ],
+   "safety": [
+    "Fine wire ends are sharp; tuck them in as you go.",
+    "Wear eye protection when drawing: the chain can whip."
+   ],
+   "eras": [
+    "viking",
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "viking-knit",
+    "loop-in-loop",
+    "wire-drawing-in-depth",
+    "cord-ends"
+   ],
+   "prereqs": [
+    "viking-knit"
+   ],
+   "practice": [
+    "Knit 10 cm of single and double knit in copper and compare.",
+    "Draw a chain through ten holes and measure it after each.",
+    "Make a triple-knit bracelet with end caps."
+   ],
+   "checks": [
+    "The chain is even in diameter along its length.",
+    "Wire joins are invisible.",
+    "End caps are secure and neatly finished."
+   ],
+   "why": "Each loop interlocks with loops from earlier rows, so the chain is a tube of linked wire. Drawing it through a plate compresses and stretches the tube, closing gaps between loops and making the pattern regular and smooth.",
+   "variations": [
+    "Single, double and triple knit.",
+    "Two-colour knit with two wires.",
+    "Large-dowel open knit.",
+    "Loop-in-loop chain, a related ancient construction."
+   ],
+   "figs": [
+    {
+     "cap": "Loop the wire behind the crossing of the row above. Single uses the row directly above; double, the row two above.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        140,
+        20,
+        40,
+        150
+       ],
+       "f": "wood",
+       "o": 0.7
+      },
+      {
+       "t": "dowel",
+       "x": 200,
+       "y": 166,
+       "c": "wood",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "p": "M140,50 Q150,70 160,50 Q170,70 180,50",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M140,80 Q150,100 160,80 Q170,100 180,80",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M140,110 Q150,130 160,110 Q170,130 180,110",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        160,
+        80,
+        3
+       ],
+       "f": "ember"
+      },
+      {
+       "p": "M210,80 L166,80",
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "t": "behind the crossing",
+       "x": 214,
+       "y": 84,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "viking knit wire chain tutorial dowel draw plate"
+  }
+ ]
+}

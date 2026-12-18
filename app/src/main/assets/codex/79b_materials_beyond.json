@@ -1,0 +1,1568 @@
+{
+ "techniques": [
+  {
+   "id": "wood-in-jewellery",
+   "discipline": "surface",
+   "title": "Wood in jewellery",
+   "level": 3,
+   "time": "3–6 hours, plus finishing time",
+   "summary": "Wood brings warmth, colour and lightness to metal jewellery, but it moves with moisture, cannot take a torch and needs careful finishing. This guide covers choosing and stabilising wood, cutting and shaping it, setting it with cold connections or bezels, finishing it to last, and the dust and legal issues to know.",
+   "tools": [
+    "Jeweller's saw with coarser blades (2/0–3)",
+    "Files and abrasive papers to 600 grit or finer",
+    "Drill and drill bits",
+    "Bezel pusher and burnisher",
+    "Dust extraction and a fitted dust mask"
+   ],
+   "materials": [
+    "Dense hardwood offcuts or stabilised wood blanks",
+    "Two-part epoxy",
+    "Oil, wax or cyanoacrylate (CA) finish",
+    "Tube and wire for rivets"
+   ],
+   "steps": [
+    {
+     "t": "Choose the wood",
+     "d": "Dense, fine-grained hardwoods carve and polish best for small pieces. Stabilised wood, which has been filled with resin under vacuum, is harder, stays stable and takes a high polish, so it is ideal for rings and pieces near skin.",
+     "f": 0
+    },
+    {
+     "t": "Check the rules",
+     "d": "All Dalbergia rosewoods are listed by CITES, and Brazilian rosewood is on Appendix I, its highest protection. Buy from suppliers who can show legal sourcing, or use local hardwoods and reclaimed wood."
+    },
+    {
+     "t": "Allow for movement",
+     "d": "Wood swells and shrinks with humidity. Leave a small gap in tight bezels or cushion the wood, and avoid trapping thin wood across its grain in a closed frame where it can crack."
+    },
+    {
+     "t": "Cut and shape",
+     "d": "Cut with a coarser saw blade, file and sand with the grain, and keep tools sharp. Shape the metal parts first, and do all soldering before the wood goes in."
+    },
+    {
+     "t": "Fix it cold",
+     "d": "Wood cannot take heat, so set it with rivets, tube rivets, tabs, prongs or a bezel, or bond it with epoxy into a recess. Tube rivets spread less force into the wood than solid wire rivets.",
+     "f": 1
+    },
+    {
+     "t": "Glue oily woods carefully",
+     "d": "Oily woods such as cocobolo resist glue. Wipe the surfaces with acetone just before gluing and use epoxy."
+    },
+    {
+     "t": "Finish it",
+     "d": "Sand through to 600 grit or finer. Seal with oil and wax for a soft feel, or with thin CA glue built up and polished for a hard, glossy, water-resistant finish."
+    },
+    {
+     "t": "Protect it from water",
+     "d": "Tell the wearer to remove wooden pieces before washing or swimming. Rings need the toughest finish, such as stabilised wood or CA, or a metal liner inside."
+    }
+   ],
+   "specs": [
+    [
+     "Best choice",
+     "Dense hardwood or stabilised blanks"
+    ],
+    [
+     "Joining",
+     "Cold only: rivets, tabs, bezels, epoxy"
+    ],
+    [
+     "Sand to",
+     "600 grit or finer"
+    ],
+    [
+     "Finish",
+     "Oil and wax, or built-up CA"
+    ],
+    [
+     "Rosewoods",
+     "All Dalbergia on CITES; D. nigra Appendix I"
+    ]
+   ],
+   "pitfalls": [
+    "Soldering after the wood is in place, which scorches or burns it.",
+    "Wood trapped tightly across its grain, which cracks as humidity changes.",
+    "Solid rivets hammered hard into soft wood, which split it.",
+    "An unsealed finish on rings, which stains, swells and cracks."
+   ],
+   "tips": [
+    "Buy stabilised offcuts from knife-handle suppliers; they are sized well for jewellery.",
+    "Add a metal liner to wooden rings for strength and easy sizing.",
+    "Sand wood and metal flush together on a flat surface for a seamless join.",
+    "Keep a sample of each wood with its name; many look alike once finished."
+   ],
+   "safety": [
+    "Wood dust can irritate and sensitise; some exotic woods such as cocobolo are strong sensitisers. Use extraction and a fitted dust mask, and cover your skin.",
+    "Hardwood dust is a recognised cause of respiratory disease; never sand it without extraction.",
+    "CA glue bonds skin instantly and gives off irritating fumes; ventilate and wear gloves."
+   ],
+   "eras": [
+    "arts-crafts",
+    "modernist",
+    "modern"
+   ],
+   "related": [
+    "cold-connections",
+    "bezel-setting",
+    "resin-inlay-deep",
+    "horn-bone-antler"
+   ],
+   "prereqs": [
+    "cold-connections",
+    "piercing-saw"
+   ],
+   "practice": [
+    "Make a pendant with a wooden inlay held by two tube rivets.",
+    "Make a stabilised wood ring with a silver liner.",
+    "Finish three wood samples with oil, wax and CA and compare after a week of handling."
+   ],
+   "checks": [
+    "The wood shows no cracks or scorch marks.",
+    "The joins are tight and the wood cannot move.",
+    "The finish is smooth and resists a drop of water."
+   ],
+   "figs": [
+    {
+     "cap": "Wood is fixed cold: a tube rivet through wood and metal, with room left for the wood to move.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        70,
+        240,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        40,
+        84,
+        240,
+        26
+       ],
+       "f": "wood"
+      },
+      {
+       "r": [
+        156,
+        66,
+        3,
+        48
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        165,
+        66,
+        3,
+        48
+       ],
+       "f": "metal"
+      },
+      {
+       "t": "tube rivet",
+       "x": 160,
+       "y": 140,
+       "c": "metal",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "wood",
+       "x": 70,
+       "y": 101,
+       "c": "ink",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "metal",
+       "x": 70,
+       "y": 81,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "no heat after wood goes in",
+       "x": 160,
+       "y": 40,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong. A tube rivet spreads its load gently; a solid rivet hammered hard splits the wood.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tube rivet",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ split wood",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        22
+       ],
+       "f": "wood"
+      },
+      {
+       "r": [
+        78,
+        84,
+        3,
+        34
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        85,
+        84,
+        3,
+        34
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        22
+       ],
+       "f": "wood"
+      },
+      {
+       "r": [
+        234,
+        84,
+        8,
+        34
+       ],
+       "f": "metal"
+      },
+      {
+       "p": "M244,100 L270,96 L290,104",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "crack",
+       "x": 270,
+       "y": 130,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "wood and metal jewelry making cold connection",
+   "why": "Wood is a bundle of fibres that take up and lose water, so it swells across the grain and shrinks again. It burns long before metal is hot enough to solder, so every join must be cold. Stabilising fills the fibres with resin, which stops most of the movement and makes the surface hard enough to polish.",
+   "variations": [
+    "Bentwood bangles steamed and bent around a form.",
+    "Wood and resin hybrid blanks.",
+    "Wood inlaid into metal channels and sanded flush, like marquetry."
+   ]
+  },
+  {
+   "id": "horn-bone-antler",
+   "discipline": "surface",
+   "title": "Horn, bone and antler",
+   "level": 3,
+   "time": "3–6 hours, plus preparation and drying",
+   "summary": "Horn, bone and antler have been carved into jewellery for thousands of years. Each behaves differently: horn is a layered keratin that softens with heat, bone and antler are hard and mineral-rich. This guide covers legal and ethical sourcing, cleaning and preparing, cutting and shaping, forming horn, polishing and setting them in metal.",
+   "tools": [
+    "Jeweller's saw and fine-toothed hand saw",
+    "Files, diamond files and abrasives to 1200 grit or finer",
+    "Micro-mesh pads or a soft buff",
+    "Drill and drill bits",
+    "Dust extraction and a fitted dust mask"
+   ],
+   "materials": [
+    "Cow or buffalo horn, shed antler, or cleaned beef bone from legal sources",
+    "Hydrogen peroxide (for bone only)",
+    "Pumice and a fine polishing medium",
+    "Epoxy and tube for rivets"
+   ],
+   "steps": [
+    {
+     "t": "Source legally and ethically",
+     "d": "Use materials from food animals, such as cow and buffalo horn and beef bone, or naturally shed antler. Do not use ivory, tortoiseshell or protected species, which are banned or strictly controlled in many countries.",
+     "f": 0
+    },
+    {
+     "t": "Clean bone",
+     "d": "Remove the marrow, then boil bone briefly in water with a little washing powder to degrease it. Boiling too long makes it brittle. Let it dry slowly in a cool place."
+    },
+    {
+     "t": "Whiten bone if wanted",
+     "d": "Dab or soak dry bone in hydrogen peroxide, covered, until it is white, then rinse and dry slowly. Do not use bleach, which damages it, and keep peroxide off horn and antler."
+    },
+    {
+     "t": "Cut and shape",
+     "d": "Cut with a fine-toothed saw, slowly, so the material does not heat. File with fine metal or diamond files and sand with the grain. Let thick cut pieces dry slowly to avoid cracks."
+    },
+    {
+     "t": "Form horn with heat",
+     "d": "Horn is keratin and softens when heated, for example in very hot water, so it can be bent, flattened between warm plates or pressed into a shape and held until it cools. Bone and antler do not soften this way."
+    },
+    {
+     "t": "Polish",
+     "d": "Sand through fine grits, then polish with micro-mesh pads and water, or with pumice and a soft buff, keeping the work cool. Avoid coloured polishing compounds, which stain."
+    },
+    {
+     "t": "Fix it in metal",
+     "d": "Set with bezels, prongs, tube rivets or epoxy in a recess, after all soldering is done. Tube rivets are gentler than solid rivets on brittle bone.",
+     "f": 1
+    },
+    {
+     "t": "Stabilise if needed",
+     "d": "Brittle or porous pieces can be stabilised with thin epoxy or acrylic under vacuum before working."
+    },
+    {
+     "t": "Care",
+     "d": "Tell the wearer to keep pieces dry and away from heat, and to oil horn occasionally to stop it drying out."
+    }
+   ],
+   "specs": [
+    [
+     "Sources",
+     "Food-animal horn and bone, shed antler"
+    ],
+    [
+     "Never",
+     "Ivory, tortoiseshell, protected species"
+    ],
+    [
+     "Degrease bone",
+     "Short boil with washing powder"
+    ],
+    [
+     "Whiten bone",
+     "Hydrogen peroxide (not bleach)"
+    ],
+    [
+     "Form horn",
+     "Heat in very hot water, press, cool"
+    ],
+    [
+     "Joining",
+     "Cold: bezels, tube rivets, epoxy"
+    ]
+   ],
+   "pitfalls": [
+    "Overheating when sawing or polishing, which burns, cracks or discolours the material.",
+    "Bleaching bone with household bleach, which makes it chalky and weak.",
+    "Boiling bone too long, which makes it brittle.",
+    "Solid rivets hammered into bone, which split it."
+   ],
+   "tips": [
+    "Antler has a dense outer layer and a spongy core; plan your piece to show the dense part.",
+    "Thin horn sheets glow when backlit; use them in pendants with open backs.",
+    "Scrimshaw: scratch a fine design into polished bone and rub ink into it.",
+    "Keep offcuts for inlay and small beads."
+   ],
+   "safety": [
+    "Dust from horn, bone and antler is fine and irritating, and smells strongly when heated. Use extraction and a fitted dust mask.",
+    "Hydrogen peroxide can burn skin and eyes; wear gloves and eye protection and keep it labelled and closed.",
+    "Never heat horn over an open flame; it burns and gives off foul smoke."
+   ],
+   "eras": [
+    "bronze-age",
+    "viking",
+    "celtic",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "wood-in-jewellery",
+    "cold-connections",
+    "resin-inlay-deep",
+    "bezel-setting"
+   ],
+   "prereqs": [
+    "cold-connections",
+    "piercing-saw"
+   ],
+   "practice": [
+    "Clean, whiten and polish a section of beef bone.",
+    "Heat-flatten a piece of cow horn and cut a pendant from it.",
+    "Set a polished antler slice in a silver bezel."
+   ],
+   "checks": [
+    "Your bone is clean, white and not chalky.",
+    "Your horn piece is flat and has no cracks or scorch marks.",
+    "Your set piece is tight in its setting."
+   ],
+   "figs": [
+    {
+     "cap": "Horn is layered keratin that softens with heat; bone and antler are dense and mineral-rich and do not.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,140 C60,40 120,30 140,60 C120,60 80,80 50,140 Z",
+       "f": "#2A2018"
+      },
+      {
+       "p": "M30,130 C65,55 110,45 130,60",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "t": "horn: bends with heat",
+       "x": 80,
+       "y": 165,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        180,
+        60,
+        120,
+        30
+       ],
+       "f": "#E8E0CC"
+      },
+      {
+       "r": [
+        190,
+        68,
+        100,
+        14
+       ],
+       "f": "#B0A080",
+       "o": 0.6
+      },
+      {
+       "t": "bone: hard, no bend",
+       "x": 240,
+       "y": 120,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong polishing. Light pressure and coolness give a glassy surface; heat from hard buffing burns and cracks it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ cool polish",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ burnt",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        80,
+        84,
+        40
+       ],
+       "f": "#E8E0CC"
+      },
+      {
+       "p": "M50,86 L110,86",
+       "s": "#FFFFFF",
+       "w": 3
+      },
+      {
+       "r": [
+        196,
+        80,
+        84,
+        40
+       ],
+       "f": "#E8E0CC"
+      },
+      {
+       "c": [
+        240,
+        100,
+        12
+       ],
+       "f": "#5A3E2B",
+       "o": 0.8
+      },
+      {
+       "p": "M224,90 L256,110",
+       "s": "red",
+       "w": 1
+      },
+      {
+       "t": "glassy",
+       "x": 82,
+       "y": 145,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "scorched",
+       "x": 238,
+       "y": 145,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "carving bone antler horn jewelry",
+   "why": "Horn is made of keratin, the same protein as hair and nails, in layers that soften when warmed and set again when cool, so it can be formed. Bone and antler are made of collagen packed with mineral, which makes them hard but brittle and not mouldable by heat. That is why horn is bent and bone is carved.",
+   "variations": [
+    "Scrimshaw engraving on bone, inked to show the design.",
+    "Pressed horn, moulded into buttons and beads in heated dies.",
+    "Antler toggles and beads used in traditional Scandinavian and Celtic pieces."
+   ]
+  },
+  {
+   "id": "resin-inlay-deep",
+   "discipline": "surface",
+   "title": "Resin inlay in depth",
+   "level": 3,
+   "time": "2–3 hours plus curing (24 hours or more)",
+   "summary": "Taking resin inlay from a simple fill to a jewellery-grade finish: choosing the right resin, preparing a recess that holds, mixing exactly, removing bubbles, curing fully, adding stone or metal inclusions, and sanding and polishing to a glass-like surface.",
+   "tools": [
+    "Digital scales reading to 0.01 g",
+    "Mixing cups and sticks",
+    "Heat gun or torch kept moving, for surface bubbles",
+    "Pressure pot or vacuum chamber, if you have one",
+    "Wet-and-dry papers to 2000 grit and plastic polish",
+    "Nitrile gloves"
+   ],
+   "materials": [
+    "Jewellery or casting epoxy, or UV resin for thin layers",
+    "Pigments, mica or alcohol inks made for resin",
+    "Crushed stone, metal flakes or shell for inclusions",
+    "Tape and modelling clay for dams"
+   ],
+   "steps": [
+    {
+     "t": "Choose the resin",
+     "d": "Two-part epoxy is tough, clear and slow-curing, best for inlay and deeper fills. UV resin cures in minutes under a UV lamp but only in thin layers. Follow the maker's instructions for each.",
+     "f": 0
+    },
+    {
+     "t": "Make a recess that holds",
+     "d": "Resin grips best in a recess with a slightly roughened floor and a small undercut or drilled holes. A smooth, polished recess lets resin pop out."
+    },
+    {
+     "t": "Clean and seal",
+     "d": "Degrease the recess with alcohol. Seal porous materials such as wood first with a thin coat of resin, so they do not release bubbles into the main pour."
+    },
+    {
+     "t": "Measure exactly",
+     "d": "Weigh or measure both parts exactly at the maker's ratio and mix slowly for the full time, scraping the sides and bottom. Wrong ratios or poor mixing leave sticky, soft resin that never fully cures."
+    },
+    {
+     "t": "Add colour or inclusions",
+     "d": "Add only a little pigment, usually a few percent; too much stops the cure. For stone inlay, pack crushed stone into the recess and fill with thin resin or CA."
+    },
+    {
+     "t": "Fill slightly proud",
+     "d": "Pour or drip resin into the recess until it is slightly domed above the surface, so you can sand it flat after curing.",
+     "f": 1
+    },
+    {
+     "t": "Remove bubbles",
+     "d": "Pop surface bubbles by passing a heat gun quickly over the resin. For the clearest results, cure under pressure in a pressure pot, often around 1 bar, which shrinks remaining bubbles to invisible size."
+    },
+    {
+     "t": "Cure fully",
+     "d": "Cure level, covered from dust and at the temperature the maker gives, for the full time. Epoxy may feel hard in hours but needs a day or more to reach full hardness before sanding."
+    },
+    {
+     "t": "Sand and polish",
+     "d": "Sand flush with wet-and-dry paper and water, working through to 1200–2000 grit, then polish with a plastic polish on a soft cloth or mop with light pressure, keeping it cool."
+    }
+   ],
+   "specs": [
+    [
+     "Epoxy",
+     "Tough, clear, slow; deep fills"
+    ],
+    [
+     "UV resin",
+     "Thin layers only"
+    ],
+    [
+     "Pigment",
+     "A few percent at most"
+    ],
+    [
+     "Pressure pot",
+     "Often ~1 bar during cure"
+    ],
+    [
+     "Full cure",
+     "24 hours or more for epoxy"
+    ],
+    [
+     "Sand to",
+     "1200–2000 grit, then polish"
+    ]
+   ],
+   "pitfalls": [
+    "Guessing the mixing ratio, so the resin stays tacky.",
+    "Soldering or heating after inlaying, which softens, yellows or burns the resin.",
+    "Sanding before full cure, which drags and tears the surface.",
+    "Polishing hard on a fast mop, which heats the resin and clouds it."
+   ],
+   "tips": [
+    "Warm the resin bottles in warm water before mixing to make it thinner and release bubbles easily.",
+    "Mix more resin than you need; very small amounts are hard to measure exactly.",
+    "Fill deep recesses in two or three layers to avoid heat build-up and shrinkage.",
+    "Test colours on a scrap of the same metal; the metal behind changes how resin looks."
+   ],
+   "safety": [
+    "Uncured epoxy is a strong skin sensitiser; always wear nitrile gloves and avoid skin contact. Once sensitised, people react to small amounts for life.",
+    "Work in a ventilated room and wear a dust mask when sanding cured resin.",
+    "Pressure pots must be rated for the pressure used, with a working safety valve.",
+    "UV lamps can harm eyes; do not look into them."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "resin-inlay",
+    "cold-enamel",
+    "wood-in-jewellery",
+    "inlay"
+   ],
+   "prereqs": [
+    "resin-inlay"
+   ],
+   "practice": [
+    "Make three inlays from the same resin: clear, pigmented and with crushed stone.",
+    "Make two inlays, one cured under pressure and one without, and compare them for bubbles.",
+    "Sand and polish an inlay to a mirror finish with no visible edge."
+   ],
+   "checks": [
+    "Your resin is fully hard, not tacky, everywhere.",
+    "There are no visible bubbles at arm's length.",
+    "The surface is flush with the metal and polished to a gloss."
+   ],
+   "figs": [
+    {
+     "cap": "A recess that holds: a roughened floor and a small undercut key the resin in; fill slightly proud, then sand flush.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M40,80 L120,80 L116,84 L116,120 L204,120 L204,84 L200,80 L280,80 L280,140 L40,140 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M120,80 C150,70 170,70 200,80 L204,84 L204,120 L116,120 L116,84 Z",
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "t": "undercut",
+       "x": 100,
+       "y": 70,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "fill proud",
+       "x": 220,
+       "y": 65,
+       "c": "blue",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "rough floor",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong. Exact mixing and cure under pressure give clear, hard resin; a guessed ratio stays tacky and bubbly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ clear, hard",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ tacky, bubbly",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        80,
+        104,
+        30
+       ],
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "r": [
+        186,
+        80,
+        104,
+        30
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "c": [
+        210,
+        92,
+        3
+       ],
+       "f": "ink",
+       "o": 0.6
+      },
+      {
+       "c": [
+        230,
+        100,
+        2
+       ],
+       "f": "ink",
+       "o": 0.6
+      },
+      {
+       "c": [
+        250,
+        90,
+        3
+       ],
+       "f": "ink",
+       "o": 0.6
+      },
+      {
+       "c": [
+        270,
+        102,
+        2
+       ],
+       "f": "ink",
+       "o": 0.6
+      },
+      {
+       "t": "glass-like",
+       "x": 82,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "soft, cloudy",
+       "x": 238,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "resin inlay jewelry epoxy pressure pot",
+   "why": "Two-part epoxy hardens by a chemical reaction between resin and hardener in a fixed ratio. With too much or too little of either, some molecules are left unreacted and the resin stays soft. Under pressure, any trapped air bubbles are squeezed to a tiny size and stay that way as the resin sets.",
+   "variations": [
+    "Crushed stone inlay bonded with thin CA glue.",
+    "Layered resin with drawings or leaf embedded between layers.",
+    "Open-backed resin windows that let light through like plique-à-jour enamel."
+   ]
+  },
+  {
+   "id": "anodising-deep",
+   "discipline": "finishing",
+   "title": "Anodising titanium and niobium in depth",
+   "level": 4,
+   "time": "2–4 hours",
+   "summary": "Titanium and niobium can be coloured by growing a thin, clear oxide layer with electricity. The colour depends on the oxide thickness, which depends on the voltage. This guide covers the colour sequence, cleaning, safe set-up, bath and brush anodising, multi-colour work with masks and how to design pieces that cannot be soldered.",
+   "tools": [
+    "DC power supply or rectifier that reaches at least 100 V, with current limiting",
+    "Stainless steel cathode",
+    "Titanium or niobium wire hangers or clips",
+    "Plastic tub for the bath",
+    "Brush or felt applicator for brush anodising",
+    "Thick rubber gloves and eye protection"
+   ],
+   "materials": [
+    "Commercially pure titanium or niobium sheet and wire",
+    "Trisodium phosphate (TSP) or a commercial anodising electrolyte",
+    "Distilled water",
+    "Degreaser and the supplier's recommended cleaning solution",
+    "Anodising or plating tape, or nail polish for masks"
+   ],
+   "steps": [
+    {
+     "t": "Know how the colour forms",
+     "d": "The power supply grows a clear oxide on the metal. Light reflects off both the top of the oxide and the metal below it, and the two reflections interfere, giving colour. A higher voltage gives a thicker oxide and moves through the colours in order.",
+     "f": 0
+    },
+    {
+     "t": "Learn the sequence",
+     "d": "As the voltage rises, the colours pass roughly through gold and bronze, purple, deep blue, light blue, yellow, orange and pink, magenta, then turquoise and green near 100 V. Red and black cannot be made. Exact voltages vary with metal, cleaning and electrolyte, so always make a test strip.",
+     "f": 0
+    },
+    {
+     "t": "Make a test strip",
+     "d": "Anodise a strip of the same metal in steps, masking a section at each voltage from about 10 to 100 V, and label each colour. It is your chart for that metal and that bath."
+    },
+    {
+     "t": "Mix the bath",
+     "d": "Dissolve TSP or the supplier's electrolyte in distilled water, never tap water. A few percent by weight is typical; use a weaker solution, about 3% or less, for brush anodising at high voltage. Keep the bath below about 32 °C."
+    },
+    {
+     "t": "Clean thoroughly",
+     "d": "Any grease or fingerprint changes the colour. Degrease, then clean with the supplier's cleaning solution, rinse in distilled water and handle only with gloves or by the hanger from then on."
+    },
+    {
+     "t": "Connect safely",
+     "d": "Connect the workpiece to positive (anode) and the stainless steel to negative (cathode). Turn the supply off before putting work in or taking it out. Never touch both leads, and keep other metals out of the bath.",
+     "f": 1
+    },
+    {
+     "t": "Anodise",
+     "d": "Set the voltage, switch on, and hold for a few seconds until the current drops and the colour stops changing. Switch off, remove and rinse in distilled water."
+    },
+    {
+     "t": "Make patterns",
+     "d": "Mask with tape or nail polish. Anodise the highest-voltage colour first, then remove masks in order and anodise at lower voltages, cleaning between each step. A brush or felt applicator wetted with electrolyte lets you paint colours on."
+    },
+    {
+     "t": "Design without solder",
+     "d": "Titanium and niobium cannot be soldered with ordinary jewellery solders. Join them to precious metals with rivets, tabs, settings or threading, and fit the colours last."
+    },
+    {
+     "t": "Care",
+     "d": "The oxide is thin and can be scratched. Put anodised parts where they will not rub, and choose niobium for earring wires, as it is used for sensitive ears."
+    }
+   ],
+   "specs": [
+    [
+     "Power",
+     "DC, ≥ 100 V, current-limited"
+    ],
+    [
+     "Sequence",
+     "Gold/bronze → purple → blues → yellow → pinks → green"
+    ],
+    [
+     "No red or black",
+     "Not possible by anodising"
+    ],
+    [
+     "Electrolyte",
+     "TSP or commercial, in distilled water"
+    ],
+    [
+     "Brush work",
+     "~3% or weaker above ~70 V"
+    ],
+    [
+     "Bath temperature",
+     "Below ~32 °C"
+    ]
+   ],
+   "pitfalls": [
+    "Touching cleaned metal with bare fingers, which leaves patchy colour.",
+    "Using tap water, which gives uneven colour.",
+    "Anodising lower colours first, then trying to go to a higher voltage over a mask.",
+    "Overheating the electrolyte, which etches dull brown spots."
+   ],
+   "tips": [
+    "Keep a labelled test strip for each sheet you buy; batches vary.",
+    "Use hangers and clips of the same metal as the workpiece.",
+    "Niobium usually gives brighter, richer colours than titanium at the same voltage.",
+    "Strip a failed colour with the supplier's stripping product and start again."
+   ],
+   "safety": [
+    "Anodising uses up to 100 V or more of DC, which can kill. Use a proper anodising supply, never touch both leads, switch off before handling work and keep the bench dry.",
+    "Wear thick rubber gloves and eye protection; cleaning solutions are corrosive. Never use hydrofluoric acid at the bench.",
+    "Ventilate the area; electrolysis gives off small amounts of hydrogen."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "titanium-anodising",
+    "cold-connections",
+    "earring-making",
+    "electroplating"
+   ],
+   "prereqs": [
+    "titanium-anodising"
+   ],
+   "practice": [
+    "Make a labelled test strip in titanium and in niobium from 10 to 100 V.",
+    "Make a two-colour pendant with a mask.",
+    "Rivet an anodised niobium panel into a silver frame."
+   ],
+   "checks": [
+    "Your colours are even, with no blotches.",
+    "You can reproduce a colour from your test strip.",
+    "Your multi-colour piece has crisp edges between colours."
+   ],
+   "figs": [
+    {
+     "cap": "Colour comes from oxide thickness, which rises with voltage. The sequence repeats in higher orders; always check on a test strip.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        60,
+        28,
+        40
+       ],
+       "f": "#C0A040"
+      },
+      {
+       "r": [
+        50,
+        60,
+        28,
+        40
+       ],
+       "f": "#7A3F8A"
+      },
+      {
+       "r": [
+        80,
+        60,
+        28,
+        40
+       ],
+       "f": "#2F4FC0"
+      },
+      {
+       "r": [
+        110,
+        60,
+        28,
+        40
+       ],
+       "f": "#6FB0E0"
+      },
+      {
+       "r": [
+        140,
+        60,
+        28,
+        40
+       ],
+       "f": "#E0C070"
+      },
+      {
+       "r": [
+        170,
+        60,
+        28,
+        40
+       ],
+       "f": "#E0A080"
+      },
+      {
+       "r": [
+        200,
+        60,
+        28,
+        40
+       ],
+       "f": "#C0407A"
+      },
+      {
+       "r": [
+        230,
+        60,
+        28,
+        40
+       ],
+       "f": "#2FA090"
+      },
+      {
+       "r": [
+        260,
+        60,
+        28,
+        40
+       ],
+       "f": "#A0E0A0"
+      },
+      {
+       "l": [
+        20,
+        120,
+        288,
+        120
+       ],
+       "s": "line",
+       "w": 1.5
+      },
+      {
+       "t": "~10 V",
+       "x": 34,
+       "y": 138,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "~100 V",
+       "x": 274,
+       "y": 138,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "voltage →",
+       "x": 154,
+       "y": 138,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "check every batch on a test strip",
+       "x": 154,
+       "y": 40,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong. Clean, glove-handled metal colours evenly; a fingerprint shows as a blotch.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ fingerprint",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        70,
+        84,
+        50
+       ],
+       "f": "#2F4FC0"
+      },
+      {
+       "r": [
+        196,
+        70,
+        84,
+        50
+       ],
+       "f": "#2F4FC0"
+      },
+      {
+       "c": [
+        240,
+        95,
+        12
+       ],
+       "f": "#C0A040",
+       "o": 0.7
+      },
+      {
+       "c": [
+        240,
+        95,
+        7
+       ],
+       "s": "#7A3F8A",
+       "w": 1
+      },
+      {
+       "t": "even blue",
+       "x": 82,
+       "y": 145,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "patchy",
+       "x": 238,
+       "y": 145,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "anodizing titanium niobium jewelry colors voltage",
+   "why": "Colours on anodised titanium and niobium have no dye. Light reflects off both the top and the bottom of a transparent oxide layer, and the two reflections reinforce some colours and cancel others, like a soap bubble. Voltage sets the thickness of the layer, so it sets the colour.",
+   "variations": [
+    "Brush anodising to paint colours by hand.",
+    "Heat colouring titanium with a torch for softer, less even colours.",
+    "Anodised niobium wire for ear wires and coloured jump rings."
+   ]
+  },
+  {
+   "id": "copper-brass",
+   "discipline": "silver",
+   "title": "Copper and brass done well",
+   "level": 3,
+   "time": "Reference, then normal bench time",
+   "summary": "Copper, brass and bronze are affordable, colourful and fine materials for finished jewellery, not just practice metals. This guide covers choosing the right alloy, annealing and working them, soldering them so the joins do not show, controlling firescale and tarnish, sealing against green skin, and the alloys to avoid for skin contact.",
+   "tools": [
+    "Torch, soldering block and pickle",
+    "Brass brush and abrasive papers",
+    "Rolling mill and drawplate",
+    "Patina and sealing supplies"
+   ],
+   "materials": [
+    "Copper (pure, such as C110)",
+    "Brass: 70/30 cartridge brass or 85/15 red brass (often sold as 'jeweller's brass' or 'NuGold')",
+    "Commercial bronze 90/10 or jewellery bronze 87.5/12.5",
+    "Cadmium-free silver solder or yellow-tinted brass solder",
+    "Renaissance wax or a jewellery lacquer"
+   ],
+   "steps": [
+    {
+     "t": "Choose the alloy",
+     "d": "Copper is soft and reddish. High-copper brasses and bronzes of about 85–90% copper look closest to gold. 70/30 cartridge brass is a brighter yellow and very formable. All of these can be rolled, drawn, forged and raised at room temperature.",
+     "f": 0
+    },
+    {
+     "t": "Avoid the wrong alloys",
+     "d": "Do not use leaded free-machining brass for jewellery; UK and EU rules limit lead in jewellery to below 0.05%. Avoid nickel silver (German silver) for pieces that touch skin, because it contains nickel."
+    },
+    {
+     "t": "Anneal often",
+     "d": "Brass work-hardens faster than silver and cracks if pushed too far. Anneal copper and brass at a dull red, let them cool a little and quench. Do not overheat brass, which burns out zinc and leaves it pitted."
+    },
+    {
+     "t": "Solder without showing joins",
+     "d": "Silver solder works but shows as a pale line. Use yellow-tinted brass-colour solder or easy solder kept to a tiny amount, and file and polish the join flush. Plate or patina the piece afterwards to hide any line that remains."
+    },
+    {
+     "t": "Control firescale",
+     "d": "Copper alloys form dark oxide quickly. Coat with a barrier flux before heating, pickle after each heat and remove scale with a brass brush and pumice before polishing.",
+     "f": 1
+    },
+    {
+     "t": "Finish",
+     "d": "Copper and brass polish to a high shine and take hammered, brushed and satin finishes well. Brass looks especially good with a satin finish."
+    },
+    {
+     "t": "Colour it on purpose",
+     "d": "Use heat colouring, liver of sulphur, ammonia fuming or salt and vinegar patinas for a planned look, then seal it."
+    },
+    {
+     "t": "Seal against tarnish and green skin",
+     "d": "Copper reacts with skin and sweat to leave a harmless green mark. Seal surfaces that touch skin with a microcrystalline wax or lacquer, or coat ring insides, and tell customers how to care for the piece.",
+     "f": 1
+    },
+    {
+     "t": "Price and describe honestly",
+     "d": "Sell copper and brass work as what it is. Name the alloy, say whether it is plated or sealed, and explain care. Good design and finish make these metals valuable."
+    }
+   ],
+   "specs": [
+    [
+     "Gold-like colour",
+     "~85–90% copper brass or bronze"
+    ],
+    [
+     "Bright yellow",
+     "70/30 cartridge brass"
+    ],
+    [
+     "Anneal",
+     "Dull red, then quench"
+    ],
+    [
+     "Lead limit",
+     "< 0.05% in jewellery (UK/EU)"
+    ],
+    [
+     "Avoid on skin",
+     "Leaded brass, nickel silver"
+    ],
+    [
+     "Seal",
+     "Microcrystalline wax or lacquer"
+    ]
+   ],
+   "pitfalls": [
+    "Overheating brass, which loses zinc and turns pink and pitted.",
+    "Big silver solder seams that show as pale lines.",
+    "Leaving surfaces that touch skin unsealed, so customers complain of green marks.",
+    "Using unknown scrap brass that may contain lead."
+   ],
+   "tips": [
+    "Buy brass and bronze from jewellery suppliers who name the alloy.",
+    "Brass work-hardens quickly; use that to make springy findings, then seal them.",
+    "A brass brush and soapy water give copper and brass a warm, soft glow.",
+    "Make prototypes in copper or brass, then sell the best ones as finished pieces."
+   ],
+   "safety": [
+    "Heating brass gives off zinc oxide fumes, which cause metal fume fever; solder and anneal under extraction and never melt brass at the bench.",
+    "Pickle and patina chemicals are corrosive; wear gloves and eye protection and ventilate.",
+    "Never use cadmium-bearing solders; choose cadmium-free silver or brass solders."
+   ],
+   "eras": [
+    "bronze-age",
+    "arts-crafts",
+    "modern"
+   ],
+   "related": [
+    "annealing",
+    "silver-soldering",
+    "patina",
+    "protective-coatings",
+    "flame-patina",
+    "firescale"
+   ],
+   "prereqs": [
+    "annealing",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make the same small cuff in copper, 70/30 brass and 85/15 brass, and compare colour and work-hardening.",
+    "Solder a brass bezel with brass-colour solder and make the join invisible.",
+    "Patina and seal a copper pendant, then wear it for a week and check for green marks."
+   ],
+   "checks": [
+    "Your solder joins cannot be seen at arm's length.",
+    "Your piece has no pink, pitted patches from overheating.",
+    "The sealed surfaces leave no green mark on skin after a day."
+   ],
+   "figs": [
+    {
+     "cap": "Copper and its alloys: pure copper is reddish, 85–90% copper alloys look like gold, 70/30 brass is bright yellow.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        60,
+        80,
+        34
+       ],
+       "f": "#B87333"
+      },
+      {
+       "t": "copper",
+       "x": 60,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        160,
+        80,
+        34
+       ],
+       "f": "#D8A848"
+      },
+      {
+       "t": "85/15 brass",
+       "x": 160,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "c": [
+        260,
+        80,
+        34
+       ],
+       "f": "#E8C46A"
+      },
+      {
+       "t": "70/30 brass",
+       "x": 260,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "more zinc → more yellow",
+       "x": 160,
+       "y": 30,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Right vs wrong. A clean, sealed piece keeps its colour; an unsealed piece tarnishes and marks skin green.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ sealed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ unsealed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        95,
+        30
+       ],
+       "s": "#D8A848",
+       "w": 8
+      },
+      {
+       "c": [
+        238,
+        95,
+        30
+       ],
+       "s": "#8A6A40",
+       "w": 8
+      },
+      {
+       "p": "M215,120 C225,132 250,132 262,120",
+       "s": "green",
+       "w": 3,
+       "o": 0.7
+      },
+      {
+       "t": "stays bright",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "green on skin",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ],
+   "vq": "copper brass jewelry soldering finishing sealing",
+   "why": "Copper reacts readily with oxygen, sulphur and the salts in sweat, which forms dark tarnish on the metal and green copper compounds on skin. Zinc in brass changes its colour toward yellow but also boils off if overheated. Sealing keeps air and sweat off the surface, and careful heating keeps the alloy as it was made.",
+   "variations": [
+    "Mokume-gane laminates of copper, brass and silver.",
+    "Plating copper or brass with silver or gold for colour and wear.",
+    "Raised and chased copper forms in the Arts and Crafts tradition."
+   ]
+  }
+ ]
+}

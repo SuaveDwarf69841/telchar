@@ -1,0 +1,1419 @@
+{
+ "techniques": [
+  {
+   "id": "step-soldering",
+   "discipline": "silver",
+   "title": "Step soldering: planning the order of joins",
+   "level": 2,
+   "time": "Planning 15 min; practice 2–3 h",
+   "summary": "Making a piece with several joints means each new join must be made at a lower temperature than the ones before, or the earlier joints open up. This guide covers the solder grades and their real temperatures, how to plan a soldering order on paper, when to break the 'hard, medium, easy' rule, and how to protect finished joints.",
+   "tools": [
+    "Torch",
+    "Soldering block or charcoal",
+    "Third hand and tweezers",
+    "Notebook for the soldering plan",
+    "Marker or scribe to label solders"
+   ],
+   "materials": [
+    "Silver solder: hard, medium, easy (and IT, extra easy if needed)",
+    "Flux",
+    "Yellow ochre or anti-flux",
+    "Pickle"
+   ],
+   "steps": [
+    {
+     "t": "Know the grades",
+     "d": "Silver solders are alloys of silver, copper and zinc. More silver means a higher flow point. Typical flow temperatures: IT (enamelling) about 810 °C, hard about 774 °C, medium about 754 °C, easy about 718 °C, extra easy about 688 °C. Each step is only 20–40 °C apart, so even heating matters more than the grade.",
+     "f": 0
+    },
+    {
+     "t": "Know your metal's limit",
+     "d": "Sterling starts to melt at about 800 °C. IT solder flows above that, so it is only safe on fine silver and high-karat gold. Hard solder flows only about 25 °C below sterling's solidus, which is why overheating a hard-solder joint can melt the piece."
+    },
+    {
+     "t": "List every join",
+     "d": "Before you cut any metal, list every join in the piece: ring seam, bezel to back plate, bezel to shank, jump ring, findings. Number them in the order the piece must be built."
+    },
+    {
+     "t": "Assign grades",
+     "d": "Give the first and most important joins hard solder, the middle ones medium, and the last easy. Seams that will be bent, stretched or reheated many times (ring shanks, bezels) should be hard. Findings and jump rings go last with easy or extra easy."
+    },
+    {
+     "t": "Group joins that can share a firing",
+     "d": "Several joints at the same level can be soldered in one heat if they all reach temperature together. Fewer firings means less firescale and less risk to earlier joints."
+    },
+    {
+     "t": "Protect earlier joints",
+     "d": "Paint yellow ochre or anti-flux over finished joints near the area you're heating. Point the flame away from them and heat the part with the new joint first. Hold delicate parts away from the heat with a third hand."
+    },
+    {
+     "t": "Know when to reuse a grade",
+     "d": "Solder flows at its flow point, but once it has flowed, zinc burns out and it re-melts higher. You can often do two or three joins with hard if they're far apart, keeping medium and easy in reserve. Experienced makers do most of a piece in hard."
+    },
+    {
+     "t": "Keep solder labelled",
+     "d": "Mark sheet solder with H, M or E scratched on it, or cut each grade into a different shape. A mix-up is invisible until a joint opens."
+    },
+    {
+     "t": "Fix a reopened joint",
+     "d": "If an earlier joint opens, stop, cool, pickle, refit and resolder it with a lower grade than it had, then continue with even lower grades or let the next joins share it."
+    }
+   ],
+   "specs": [
+    [
+     "IT / enamelling",
+     "≈ 810 °C flow"
+    ],
+    [
+     "Hard",
+     "≈ 774 °C flow"
+    ],
+    [
+     "Medium",
+     "≈ 754 °C flow"
+    ],
+    [
+     "Easy",
+     "≈ 718 °C flow"
+    ],
+    [
+     "Extra easy",
+     "≈ 688 °C flow"
+    ],
+    [
+     "Sterling solidus",
+     "≈ 800 °C"
+    ]
+   ],
+   "heat": [
+    [
+     "IT / enamelling",
+     810,
+     "mith"
+    ],
+    [
+     "Hard",
+     774,
+     "red"
+    ],
+    [
+     "Medium",
+     754,
+     "ember"
+    ],
+    [
+     "Easy",
+     718,
+     "gold"
+    ],
+    [
+     "Extra easy",
+     688,
+     "rose"
+    ],
+    [
+     "Sterling solidus",
+     800,
+     "steel"
+    ]
+   ],
+   "pitfalls": [
+    "Using easy solder first: no lower grade is left for later joins.",
+    "Heating the whole piece to full temperature for a small finding: old joints re-flow and move.",
+    "Mixed-up solder grades.",
+    "Easy solder on ring shanks: it shows as a grey line and can crack when sized.",
+    "Cadmium-bearing solders: toxic fumes."
+   ],
+   "tips": [
+    "Write the plan on a sticky note by the block.",
+    "Easy solder is more visible (more zinc, greyer); keep it for hidden joints.",
+    "Wire or paste solder makes step soldering simpler on small findings.",
+    "When in doubt, use the harder grade and better heat control."
+   ],
+   "safety": [
+    "Use cadmium-free solders only.",
+    "Ventilate: flux fumes and zinc oxide fumes are irritants.",
+    "Keep a fire-proof surface around the soldering area."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "silver-soldering",
+    "multi-join-soldering",
+    "solder-troubleshooting",
+    "solder-colour-matching"
+   ],
+   "prereqs": [
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make a ring with a bezel and solder it in three steps with hard, medium and easy.",
+    "Solder three jump rings onto a plate in one firing.",
+    "Reheat a medium joint to the hard-solder flow point and watch it re-flow."
+   ],
+   "checks": [
+    "Earlier joints stay closed through later firings.",
+    "Joints are complete with small, neat fillets.",
+    "You have a written soldering order for each new design."
+   ],
+   "why": "Each grade of silver solder is a mixture of silver, copper and zinc. The more copper and zinc, the lower it melts. Once a joint has flowed, some zinc burns off and some silver from the metal diffuses in, so the joint re-melts a little higher than it first flowed. That margin, plus lower grades for later joins, is what keeps earlier work intact.",
+   "variations": [
+    "Doing most joins in hard, with excellent heat control.",
+    "Laser welding for the final joins near stones or finished parts.",
+    "Fusing fine silver for early joins, then soldering later ones.",
+    "Gold karat solders follow the same plan with their own grades."
+   ],
+   "figs": [
+    {
+     "cap": "Silver solder flow points. Each grade is only 20–40 °C below the last.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        20,
+        260,
+        16
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "IT · 810 °C · above sterling's solidus",
+       "x": 160,
+       "y": 32,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        30,
+        44,
+        240,
+        16
+       ],
+       "f": "red",
+       "o": 0.7
+      },
+      {
+       "t": "hard · 774 °C",
+       "x": 150,
+       "y": 56,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        30,
+        68,
+        225,
+        16
+       ],
+       "f": "ember",
+       "o": 0.7
+      },
+      {
+       "t": "medium · 754 °C",
+       "x": 142,
+       "y": 80,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        30,
+        92,
+        205,
+        16
+       ],
+       "f": "gold",
+       "o": 0.7
+      },
+      {
+       "t": "easy · 718 °C",
+       "x": 132,
+       "y": 104,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        30,
+        116,
+        185,
+        16
+       ],
+       "f": "rose",
+       "o": 0.7
+      },
+      {
+       "t": "extra easy · 688 °C",
+       "x": 122,
+       "y": 128,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        285,
+        16,
+        285,
+        140
+       ],
+       "s": "steel",
+       "w": 2,
+       "d": true
+      },
+      {
+       "t": "sterling starts to melt ≈ 800 °C",
+       "x": 300,
+       "y": 156,
+       "c": "steel",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "step soldering hard medium easy solder jewelry"
+  },
+  {
+   "id": "multi-join-soldering",
+   "discipline": "silver",
+   "title": "Soldering multi-join pieces",
+   "level": 3,
+   "time": "2–4 h",
+   "summary": "Pieces such as boxes, clusters, chandeliers and gallery settings have many joins close together. This guide covers holding everything still, managing heat across parts of different sizes, soldering several joints in one heat, and using heat sinks and anti-flux so finished parts stay put.",
+   "tools": [
+    "Torch with a range of tip sizes",
+    "Third hands and cross-lock tweezers",
+    "Soldering pins and honeycomb board",
+    "Charcoal block",
+    "Binding wire (stainless or iron)",
+    "Steel heat sinks or crocodile clips",
+    "Turntable (annealing pan or lazy Susan)"
+   ],
+   "materials": [
+    "Solders in several grades",
+    "Paste flux and liquid flux",
+    "Yellow ochre or anti-flux",
+    "Pickle"
+   ],
+   "steps": [
+    {
+     "t": "Build a soldering plan",
+     "d": "Draw the piece and mark each joint with its grade and order. Decide which parts must be fitted together before any heat, and which can be added later."
+    },
+    {
+     "t": "Make every joint fit",
+     "d": "Every joint must close with no light passing through. Solder bridges only tiny gaps. Fit is far more important on multi-join pieces, because you can't refit after the third firing without disturbing the others."
+    },
+    {
+     "t": "Hold parts still",
+     "d": "Use pins in a honeycomb board, a third hand, or binding wire to lock parts together. Binding wire expands less than silver and can cut into it when hot; add a little kink in each wire so it can stretch. Remove all binding wire before pickling.",
+     "f": 0
+    },
+    {
+     "t": "Balance the heat",
+     "d": "Large parts take longer to heat than small ones. Heat the biggest part first and let heat travel into the smaller ones. Solder flows towards the hottest metal, so the small part must not get hotter than the large one."
+    },
+    {
+     "t": "Use heat sinks on finished joints",
+     "d": "Clip a pair of crocodile clips or a steel block onto a finished part next to the joint you're soldering. They draw heat away so that part doesn't reach its solder's flow point."
+    },
+    {
+     "t": "Mask with anti-flux",
+     "d": "Paint yellow ochre or anti-flux over finished joints and areas where solder must not run. Keep it off the new joint, or the solder won't flow there."
+    },
+    {
+     "t": "Solder several joints in one heat",
+     "d": "Place solder on all the joints at one level, bring the whole piece up evenly, and move the flame from joint to joint as each flows. Use a turntable to turn the piece rather than moving the flame around it."
+    },
+    {
+     "t": "Clean between firings",
+     "d": "Pickle, rinse and check each joint between firings. Fill any pit before continuing; later firings won't fix it."
+    },
+    {
+     "t": "Do the delicate parts last",
+     "d": "Leave thin wires, jump rings, pin findings and anything near stones until the end, with the lowest grade."
+    }
+   ],
+   "specs": [
+    [
+     "Fit",
+     "No light through any joint"
+    ],
+    [
+     "Binding wire",
+     "Iron or stainless, kinked; remove before pickling"
+    ],
+    [
+     "Heat order",
+     "Biggest part first"
+    ],
+    [
+     "Heat sinks",
+     "Crocodile clips or steel blocks"
+    ],
+    [
+     "Mask",
+     "Yellow ochre or anti-flux"
+    ]
+   ],
+   "pitfalls": [
+    "Iron binding wire left on during pickling: it copper-plates the piece.",
+    "Overheating the small part first: the solder jumps to it and leaves the joint empty.",
+    "Anti-flux on the joint itself: solder won't flow.",
+    "Moving parts: joints out of line.",
+    "Too much solder: lumps to file off in hard-to-reach places."
+   ],
+   "tips": [
+    "Solder the base and walls of a box in one firing, then add the top later.",
+    "Use paste solder in syringes for tight corners.",
+    "Pre-tin (flow a little solder onto) small parts before placing them.",
+    "Photograph the set-up before heating so you can re-create it."
+   ],
+   "safety": [
+    "Binding wire and pins stay hot after the glow fades.",
+    "Never put iron or steel in pickle.",
+    "Ventilate: multi-firing pieces produce more flux fumes."
+   ],
+   "eras": [
+    "victorian",
+    "edwardian",
+    "modern"
+   ],
+   "related": [
+    "step-soldering",
+    "silver-soldering",
+    "box-construction",
+    "cluster-setting"
+   ],
+   "prereqs": [
+    "step-soldering"
+   ],
+   "practice": [
+    "Solder a small box with four walls and a base in one firing.",
+    "Solder a cluster of five bezels onto a back plate in two firings.",
+    "Solder a finding next to a finished joint using a heat sink."
+   ],
+   "checks": [
+    "Every joint is closed and filled.",
+    "Earlier joints haven't moved.",
+    "No stray solder on visible surfaces."
+   ],
+   "why": "Solder flows only where metal is hot enough and clean. In a multi-join piece, the art is controlling which areas reach flow temperature: big parts soak up heat slowly, heat sinks pull it away from finished joints, and anti-flux keeps solder from wetting where it shouldn't.",
+   "variations": [
+    "Binding-wire jigs for repeated production.",
+    "Investment soldering: set complex parts in soldering investment.",
+    "Laser welding to tack parts before soldering."
+   ],
+   "figs": [
+    {
+     "cap": "Heat sinks on finished joints and anti-flux around them protect earlier work.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        110,
+        240,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        70,
+        70,
+        40,
+        40
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        200,
+        70,
+        40,
+        40
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        66,
+        106,
+        48,
+        6
+       ],
+       "f": "#C8A060",
+       "o": 0.8
+      },
+      {
+       "t": "old joint + ochre",
+       "x": 90,
+       "y": 140,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        110,
+        80,
+        16,
+        10
+       ],
+       "f": "metal"
+      },
+      {
+       "t": "heat sink",
+       "x": 118,
+       "y": 64,
+       "c": "steel",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        220,
+        112,
+        3
+       ],
+       "f": "ember"
+      },
+      {
+       "p": "M260,40 L230,100",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "new joint",
+       "x": 262,
+       "y": 34,
+       "c": "ember",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "soldering multiple joints jewelry heat sink binding wire"
+  },
+  {
+   "id": "soldering-near-stones",
+   "discipline": "silver",
+   "title": "Soldering near stones",
+   "level": 3,
+   "time": "1–2 h",
+   "summary": "Repairs and late joins sometimes have to be made with a stone in place. This guide covers which stones survive torch heat and which never do, the safest option (taking the stone out), protecting stones with water and heat sinks, and the rules for cooling.",
+   "tools": [
+    "Small hot torch with a fine tip",
+    "Crucible or small dish",
+    "Soldering weight or tweezers",
+    "Plant mister",
+    "Steel heat sinks",
+    "Loupe",
+    "Laser welder (if available)"
+   ],
+   "materials": [
+    "Low-flow solder (easy or extra easy)",
+    "Self-pickling flux",
+    "Wet paper towel or heat-shield gel",
+    "Boric acid and alcohol (for heat-tolerant stones)"
+   ],
+   "steps": [
+    {
+     "t": "Identify the stone and its treatment",
+     "d": "Know exactly what the stone is and whether it is treated. Fracture-filled, glass-filled, oiled, dyed, coated or stabilised stones are ruined by heat, whatever the stone. If you don't know, treat it as heat-sensitive.",
+     "f": 0
+    },
+    {
+     "t": "Remove it if you can",
+     "d": "The safest stone is one that isn't there. Unset it, solder, then reset it. It's usually quicker than a ruined stone."
+    },
+    {
+     "t": "Know the tougher stones",
+     "d": "Untreated diamond, natural and synthetic ruby and sapphire, synthetic spinel, and cubic zirconia tolerate a brief, careful heat if they have no cracks. Even these can be damaged by long heat, borax flux at high temperature, or sudden cooling."
+    },
+    {
+     "t": "Know the stones that never get heat",
+     "d": "Emerald and other beryls, opal, pearl, coral, amber, turquoise, lapis, malachite, tanzanite, topaz, peridot, tourmaline, and anything with liquid inclusions can crack, craze, change colour or burn. Keep them out of the flame entirely."
+    },
+    {
+     "t": "Protect with water",
+     "d": "Stand the piece with the stone submerged in water in a crucible, holding it down with a weight, so only the joint sits above the water. Or wrap the stone in wet paper towel and keep it wet with a mister. Check the water level constantly."
+    },
+    {
+     "t": "Use a heat sink",
+     "d": "Clip steel or copper heat sinks between the stone and the joint. Silver conducts heat very fast, so the sink must be close to the joint."
+    },
+    {
+     "t": "Use a small, hot flame",
+     "d": "A small, hot flame (oxy-propane or oxy-hydrogen) heats the joint quickly before heat spreads to the stone. Use the lowest flow solder and self-pickling flux so there's no pickling afterwards."
+    },
+    {
+     "t": "Coat heat-tolerant stones",
+     "d": "For diamonds and corundum, dip the piece in boric acid dissolved in alcohol and burn off the alcohol. The thin boric coat protects the stone's polish and surface from oxidation."
+    },
+    {
+     "t": "Never quench a stone",
+     "d": "Let the piece cool slowly in air. Never drop a hot stone into water or pickle; thermal shock cracks even diamond."
+    },
+    {
+     "t": "Choose laser welding",
+     "d": "Where available, laser welding joins metal next to any stone with almost no heat. It's the professional choice for repairs near sensitive stones."
+    }
+   ],
+   "specs": [
+    [
+     "Safest",
+     "Remove the stone"
+    ],
+    [
+     "Tougher",
+     "Untreated diamond, corundum, synthetic spinel, CZ"
+    ],
+    [
+     "Never heat",
+     "Emerald, opal, pearl, amber, turquoise, tanzanite, topaz, peridot"
+    ],
+    [
+     "Treated stones",
+     "Never heat"
+    ],
+    [
+     "Solder",
+     "Easy or extra easy"
+    ],
+    [
+     "Cooling",
+     "Slow, in air, never quench"
+    ]
+   ],
+   "pitfalls": [
+    "Heating a fracture-filled diamond or glass-filled ruby: the filling burns and the stone clouds.",
+    "Quenching a hot stone: cracks.",
+    "Water boiling away mid-job, exposing the stone.",
+    "Using silver's slow heat-up: heat floods the stone before the joint flows.",
+    "Borax-based flux on hot corundum: etched facets."
+   ],
+   "tips": [
+    "Explain the risk to the customer before any repair with stones in place.",
+    "Practise with synthetic stones in scrap settings to learn the timing.",
+    "Gold is easier to solder near stones than silver because it conducts heat more slowly.",
+    "Keep a 'do not heat' list on the bench."
+   ],
+   "safety": [
+    "Boric acid and alcohol: burn off away from the torch hose and flammables.",
+    "Hot water from a submerged crucible spits; wear eye protection.",
+    "Laser welders need proper eye protection and training."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "unsetting-stones",
+    "gem-durability",
+    "laser-welding",
+    "retipping-claws"
+   ],
+   "prereqs": [
+    "silver-soldering",
+    "gem-durability"
+   ],
+   "practice": [
+    "Solder a jump ring onto a ring with a CZ, using water protection.",
+    "Unset and reset a stone around a sizing job.",
+    "Make a 'heat tolerance' card for every stone you stock."
+   ],
+   "checks": [
+    "The stone is unchanged under a loupe after soldering.",
+    "The joint is complete with a small fillet.",
+    "No water stains or flux residue near the stone."
+   ],
+   "why": "Stones crack from uneven expansion: one part gets hot while another stays cool, or trapped liquid expands. Water can't get hotter than 100 °C, so it keeps the stone cool while a small, hot flame brings only the joint to solder temperature. Slow cooling avoids the same stress on the way down.",
+   "variations": [
+    "Water immersion in a crucible.",
+    "Wet towel or heat-shield gel wrapping.",
+    "Laser or pulse-arc welding.",
+    "Boric acid coating on tough stones."
+   ],
+   "figs": [
+    {
+     "cap": "Submerge the stone in water so only the joint sits above the waterline.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M80,60 L80,150 Q80,160 90,160 L230,160 Q240,160 240,150 L240,60",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "r": [
+        82,
+        100,
+        156,
+        58
+       ],
+       "f": "blue",
+       "o": 0.3
+      },
+      {
+       "t": "water",
+       "x": 250,
+       "y": 104,
+       "c": "blue",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "c": [
+        160,
+        120,
+        26
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M148,144 L160,132 L172,144 Z",
+       "f": "mith"
+      },
+      {
+       "t": "stone under water",
+       "x": 160,
+       "y": 172,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        160,
+        94,
+        3
+       ],
+       "f": "ember"
+      },
+      {
+       "p": "M200,30 L166,88",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "joint above water",
+       "x": 204,
+       "y": 26,
+       "c": "ember",
+       "a": "s",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "soldering near stones jewelry repair protect gemstone"
+  },
+  {
+   "id": "eutectic-fusing-joints",
+   "discipline": "silver",
+   "title": "Eutectic and fusing joints",
+   "level": 4,
+   "time": "2–3 h",
+   "summary": "Some of the strongest and most invisible joins use no added solder. Fusing melts the surfaces of the parts together; eutectic joining uses the low melting point of a silver-copper mix that forms at the joint itself. This guide covers how they work and how to make them in fine silver, Argentium, sterling and high-karat gold.",
+   "tools": [
+    "Torch with a bushy flame and a fine tip",
+    "Charcoal block",
+    "Tweezers",
+    "Loupe",
+    "Files for perfect fits"
+   ],
+   "materials": [
+    "Fine silver, Argentium or 22 ct gold",
+    "Copper salt (copper hydroxide or carbonate) and organic glue for eutectic bonding",
+    "Liquid flux for Argentium",
+    "Pickle"
+   ],
+   "steps": [
+    {
+     "t": "Know the difference",
+     "d": "Soldering adds a lower-melting alloy. Fusing heats the parts until their own surfaces just melt and run together. Eutectic joining adds a tiny amount of copper at the joint, which forms an alloy with silver or gold that melts lower than either metal, so the joint fuses while the rest stays solid.",
+     "f": 0
+    },
+    {
+     "t": "Understand the eutectic",
+     "d": "Silver and copper together melt at 779 °C at a mix of about 72% silver and 28% copper, far below silver's 962 °C or copper's 1085 °C. That's the eutectic point. Hard silver solder is close to this mix, which is why it flows near 780 °C."
+    },
+    {
+     "t": "Fit perfectly",
+     "d": "Fusing and eutectic joints bridge no gap at all. File and sand the faces so they meet completely, with no light passing through."
+    },
+    {
+     "t": "Fuse fine silver",
+     "d": "On charcoal, heat the whole piece with a bushy flame until it glows evenly, then focus on the joint. When the surface flashes liquid at the seam, sweep along it and pull away instantly. No flux needed."
+    },
+    {
+     "t": "Fuse Argentium",
+     "d": "Argentium fuses at a lower temperature than fine silver and is fragile when red hot. Use a light liquid flux, heat evenly, pull the flame as soon as the joint flashes, and let it cool to black before moving or quenching."
+    },
+    {
+     "t": "Make a eutectic (colloidal) joint",
+     "d": "Mix copper hydroxide or carbonate with a little organic glue (gum tragacanth or hide glue) and a drop of flux. Paint a thin coat at the joint. As it heats, the glue chars, reducing the copper salt to pure copper, which alloys with the surface to form the low-melting eutectic. Heat evenly to just below the base metal's melting point; the joint flashes and bonds."
+    },
+    {
+     "t": "Use it in gold",
+     "d": "High-karat gold (22 ct and up) bonds well this way, which is how ancient granulation was done. Lower karats already contain copper and are better soldered."
+    },
+    {
+     "t": "Sterling's built-in eutectic",
+     "d": "Sterling contains 7.5% copper. Overheated, its surface reaches the eutectic and sweats, which is why sterling can be fused, but with a narrow margin before it slumps. Fusing sterling is possible on heavy parts but risky on fine work."
+    },
+    {
+     "t": "Check the joint",
+     "d": "Under a loupe, a good fused or eutectic joint shows a smooth seam with no gap and no solder line. Bend a test piece in a vice: a good joint bends with the metal rather than breaking at the seam."
+    }
+   ],
+   "specs": [
+    [
+     "Ag–Cu eutectic",
+     "779 °C, ≈ 72 Ag / 28 Cu"
+    ],
+    [
+     "Fine silver melts",
+     "962 °C"
+    ],
+    [
+     "Copper melts",
+     "1085 °C"
+    ],
+    [
+     "Best metals",
+     "Fine silver, Argentium, 22–24 ct gold"
+    ],
+    [
+     "Gap",
+     "None"
+    ],
+    [
+     "Argentium",
+     "Don't move or quench until black"
+    ]
+   ],
+   "heat": [
+    [
+     "Ag–Cu eutectic",
+     779,
+     "ember"
+    ],
+    [
+     "Sterling solidus",
+     800,
+     "red"
+    ],
+    [
+     "Fine silver melts",
+     962,
+     "mith"
+    ],
+    [
+     "22 ct gold melts (≈)",
+     980,
+     "gold"
+    ]
+   ],
+   "pitfalls": [
+    "Any gap: fusing won't bridge it, and the parts melt back.",
+    "Overheating fine silver: the edges ball up.",
+    "Moving hot Argentium: it cracks.",
+    "Too much copper salt: a visible copper-coloured seam.",
+    "Fusing thin sterling: it slumps before the seam closes."
+   ],
+   "tips": [
+    "Fused fine silver jump rings make an invisible chain join.",
+    "Charcoal helps by reducing oxygen around the joint.",
+    "Practise on scrap until you can recognise the flash.",
+    "Eutectic bonding is the basis of classical granulation; master it here first."
+   ],
+   "safety": [
+    "Copper salts are toxic: wear gloves and don't ingest.",
+    "Charcoal blocks smoulder: quench after use.",
+    "Bright flashes at fusing temperatures: wear tinted glasses."
+   ],
+   "eras": [
+    "etruscan",
+    "greek-hellenistic",
+    "modern"
+   ],
+   "related": [
+    "fusing-silver",
+    "granulation",
+    "step-soldering",
+    "torch-flame-chemistry"
+   ],
+   "prereqs": [
+    "fusing-silver",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Fuse ten fine silver jump rings.",
+    "Make a eutectic joint between two fine silver strips and bend-test it.",
+    "Fuse a granule onto fine silver with copper salt."
+   ],
+   "checks": [
+    "Joints are invisible and gap-free.",
+    "Test joints bend without breaking at the seam.",
+    "Edges near the joint are crisp, not balled."
+   ],
+   "why": "A mixture of two metals can melt lower than either one alone; the lowest point is the eutectic. Copper and silver at 72:28 melt at 779 °C. By putting a trace of copper only at the joint, the joint reaches that low melting point first and the two parts weld together, while the rest of the piece stays well below its own melting point.",
+   "variations": [
+    "Fusing fine silver and Argentium.",
+    "Colloidal (copper-salt) bonding for granulation.",
+    "Fusing high-karat gold.",
+    "Platinum welding, which fuses at very high temperature."
+   ],
+   "figs": [
+    {
+     "cap": "The silver-copper eutectic. A mixture melts far lower than either pure metal.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "l": [
+        30,
+        150,
+        290,
+        150
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "100% Ag",
+       "x": 30,
+       "y": 166,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "100% Cu",
+       "x": 290,
+       "y": 166,
+       "c": "copper",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "p": "M30,48 L105,108 L290,24",
+       "s": "ember",
+       "w": 2.5
+      },
+      {
+       "c": [
+        105,
+        108,
+        4
+       ],
+       "f": "red"
+      },
+      {
+       "t": "779 °C at ≈ 72/28",
+       "x": 105,
+       "y": 128,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "962 °C",
+       "x": 40,
+       "y": 40,
+       "c": "silver",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "1085 °C",
+       "x": 286,
+       "y": 18,
+       "c": "copper",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "fusing fine silver eutectic bonding jewelry"
+  },
+  {
+   "id": "torch-flame-chemistry",
+   "discipline": "silver",
+   "title": "Torch types and flame chemistry",
+   "level": 2,
+   "time": "1–2 h",
+   "summary": "Choosing the right torch and fuel, and reading the flame. This guide covers butane, air-fuel and oxy-fuel torches, their temperatures and uses, the parts of a flame, and how neutral, reducing and oxidising flames affect firescale, solder flow and different metals.",
+   "tools": [
+    "Your torch and a set of tips",
+    "Regulators and flashback arrestors",
+    "Spark lighter",
+    "Leak-test solution",
+    "Scrap copper for flame tests"
+   ],
+   "materials": [
+    "Fuel: butane, propane, natural gas, acetylene, MAPP or hydrogen",
+    "Oxygen (for oxy-fuel)",
+    "Scrap silver and copper"
+   ],
+   "steps": [
+    {
+     "t": "Know the torch families",
+     "d": "Hand-held butane torches are cheap and portable, good for small soldering and fusing, but run out of heat on anything large. Air-fuel torches (air-propane, air-acetylene) draw air from the room: soft, bushy flames for general soldering and annealing. Oxy-fuel torches (oxygen with propane, natural gas or acetylene) give hotter, smaller flames for fine work, gold, platinum and melting."
+    },
+    {
+     "t": "Know the flame temperatures",
+     "d": "With oxygen, maximum flame temperatures are roughly: acetylene 3480 °C, propane 2900 °C, natural gas 2830 °C, hydrogen 2680 °C. Air-fuel flames are much cooler. Small pocket butane torches reach about 1370 °C at the tip. Temperature matters less than heat volume: a big soft flame can anneal a bowl a pin-point flame can't."
+    },
+    {
+     "t": "Read the parts of the flame",
+     "d": "A gas flame has an inner cone of unburnt mix, a hot zone just beyond the cone tip, and an outer envelope. The hottest point is just in front of the inner cone tip. Work with that point on the metal for maximum heat.",
+     "f": 0
+    },
+    {
+     "t": "Set a neutral flame",
+     "d": "Increase oxygen until the yellow disappears and the inner cone is a crisp, light blue, but the flame is still soft. This is neutral: it neither adds nor removes oxygen. It's the right flame for most soldering."
+    },
+    {
+     "t": "Use a reducing flame",
+     "d": "A little less oxygen gives a softer, bushier flame with a feathery blue cone. It contains carbon monoxide and unburnt fuel, which strip oxygen from the metal surface. It is the best flame for silver and copper: less firescale, better solder flow."
+    },
+    {
+     "t": "Avoid an oxidising flame",
+     "d": "Too much oxygen gives a short, pointed, hissing flame with a sharp, small cone. It adds oxygen to the metal, causing firescale and blackened flux, and solder balls up. High-karat gold tolerates it; silver and low-karat gold don't."
+    },
+    {
+     "t": "Match the flame to the metal",
+     "d": "Silver and copper: neutral to slightly reducing. Low-karat gold: neutral or slightly reducing. High-karat gold: neutral; a touch oxidising is tolerated. Platinum: neutral or slightly oxidising, and never acetylene, whose carbon makes it brittle."
+    },
+    {
+     "t": "Choose tips by job",
+     "d": "Small tips for fine soldering and fusing, medium for general soldering, large bushy tips for annealing, big work and melting."
+    },
+    {
+     "t": "Set up safely",
+     "d": "Use proper regulators on every cylinder and flashback arrestors on oxy-fuel torches. Test every connection with leak-test solution. Turn off cylinders at the end of the day and bleed the hoses."
+    }
+   ],
+   "specs": [
+    [
+     "Oxy-acetylene",
+     "≈ 3480 °C (6300 °F)"
+    ],
+    [
+     "Oxy-propane",
+     "≈ 2900 °C (5252 °F)"
+    ],
+    [
+     "Oxy-natural gas",
+     "≈ 2830 °C (5120 °F)"
+    ],
+    [
+     "Oxy-hydrogen",
+     "≈ 2680 °C (4850 °F)"
+    ],
+    [
+     "Pocket butane",
+     "≈ 1370 °C (2500 °F)"
+    ],
+    [
+     "Hottest point",
+     "Just past the inner cone tip"
+    ]
+   ],
+   "pitfalls": [
+    "Oxidising flame on silver: firescale and blackened flux.",
+    "Working with the inner cone touching the metal: cold spot and soot.",
+    "Too small a torch for the job: solder never flows and flux burns out.",
+    "Acetylene on platinum: brittle metal.",
+    "No flashback arrestors on oxy-fuel: danger of explosion."
+   ],
+   "tips": [
+    "Watch the flux: borax flux turns glassy clear at about 600 °C, a handy heat gauge.",
+    "Adjust the flame each time you change tips.",
+    "Practise reading flames on scrap copper: an oxidising flame blackens it fast.",
+    "A soldering block that reflects heat (charcoal, honeycomb) saves heat."
+   ],
+   "safety": [
+    "Store cylinders upright, chained, and away from heat.",
+    "Fit flashback arrestors to oxy-fuel torches.",
+    "Never use oil or grease on oxygen fittings.",
+    "Ventilate: carbon monoxide builds up with reducing flames in small rooms.",
+    "Keep a fire extinguisher and a clear, non-flammable bench."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "silver-soldering",
+    "firescale",
+    "workshop-safety",
+    "pickle-and-flux"
+   ],
+   "prereqs": [
+    "silver-soldering",
+    "workshop-safety"
+   ],
+   "practice": [
+    "Set a reducing, neutral and oxidising flame and sketch each.",
+    "Anneal copper with each flame and compare the surface.",
+    "Solder the same joint with a butane torch and an air-propane torch."
+   ],
+   "checks": [
+    "You can set a neutral flame by eye.",
+    "Your soldering leaves minimal firescale.",
+    "Your torch set-up has regulators, flashback arrestors and no leaks."
+   ],
+   "why": "Fuel burns in stages. The inner cone is unburnt gas; just beyond it the fuel burns hottest. In a reducing flame, leftover fuel and carbon monoxide grab oxygen, so the metal surface stays clean. In an oxidising flame, spare oxygen reaches the hot metal and combines with copper to form firescale.",
+   "variations": [
+    "Butane hand torches for small work.",
+    "Air-propane torches for general work.",
+    "Oxy-propane for fine soldering and gold.",
+    "Hydrogen and water torches for platinum and clean flames."
+   ],
+   "figs": [
+    {
+     "cap": "Three flames. Use reducing or neutral for silver.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "p": "M20,40 Q80,20 120,40 Q80,60 20,40 Z",
+       "f": "gold",
+       "o": 0.3
+      },
+      {
+       "p": "M20,40 Q50,32 70,40 Q50,48 20,40 Z",
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "t": "reducing: bushy, feathery",
+       "x": 250,
+       "y": 44,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M20,90 Q70,74 110,90 Q70,106 20,90 Z",
+       "f": "blue",
+       "o": 0.35
+      },
+      {
+       "p": "M20,90 Q40,84 55,90 Q40,96 20,90 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "neutral: crisp blue cone",
+       "x": 250,
+       "y": 94,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M20,140 Q55,130 85,140 Q55,150 20,140 Z",
+       "f": "blue",
+       "o": 0.4
+      },
+      {
+       "p": "M20,140 Q30,136 38,140 Q30,144 20,140 Z",
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "t": "oxidising: short, hissing",
+       "x": 250,
+       "y": 144,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        60,
+        90,
+        3
+       ],
+       "f": "ember"
+      },
+      {
+       "t": "hottest",
+       "x": 60,
+       "y": 116,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "jewelry torch flame types neutral reducing oxidizing"
+  },
+  {
+   "id": "pickle-and-flux",
+   "discipline": "silver",
+   "title": "Choosing pickle and flux",
+   "level": 2,
+   "time": "1 h",
+   "summary": "Flux keeps joints clean so solder can flow; pickle removes oxides and flux glass afterwards. This guide compares the main fluxes (borax paste, fluoride liquids, firecoats) and pickles (sodium bisulphate, citric acid, dilute sulphuric), and when each is the right choice.",
+   "tools": [
+    "Pickle pot (slow cooker) with lid",
+    "Copper or plastic tongs",
+    "Small brushes",
+    "Spray bottle",
+    "Baking soda for neutralising"
+   ],
+   "materials": [
+    "Paste flux (borax/fluoride type)",
+    "Liquid self-pickling flux",
+    "Boric acid and denatured alcohol",
+    "Firescale-preventing flux (e.g. Prip's type)",
+    "Sodium bisulphate pickle or citric acid"
+   ],
+   "steps": [
+    {
+     "t": "What flux does",
+     "d": "Flux melts into a glassy coat that soaks up oxygen before it reaches the metal, and gives solder a clean surface to flow across. If the flux is used up by long heating, oxides form and solder stops flowing."
+    },
+    {
+     "t": "Paste flux for general and heavy work",
+     "d": "Borax-based white paste fluxes have the most oxygen-absorbing power. Use them for copper, brass, big pieces and long heats. They leave hard flux glass that needs pickling, and can stick the work to the block."
+    },
+    {
+     "t": "Liquid flux for light work",
+     "d": "Fluoride-based yellow or green liquid fluxes are thin, easy to brush or dip, and self-pickling: they leave no glass. Use them for quick, small joins on silver and gold, ring sizing and chain work. Avoid breathing the spray."
+    },
+    {
+     "t": "Firecoat to stop firescale",
+     "d": "A firecoat covers the whole piece to stop sterling forming firescale. Dip in boric acid dissolved in alcohol and burn the alcohol off, leaving a thin borax film. Prip's-type fluxes (borax, boric acid and trisodium phosphate in water) are applied hot in several thin coats. Add a touch of paste flux at the joint itself.",
+     "f": 0
+    },
+    {
+     "t": "Read the flux",
+     "d": "Borax flux goes clear and glassy at about 600 °C, a useful sign that you're close to soldering heat. Flux that turns black or green has been overheated or exhausted; stop, pickle and start again."
+    },
+    {
+     "t": "Choose a pickle",
+     "d": "Sodium bisulphate (sold as dry pickle) is the standard, used warm. Citric acid is a gentler, food-safe alternative, slower but kinder to the workshop. Dilute sulphuric acid (about 10%) is fast but needs more care. All dissolve copper oxides and flux glass."
+    },
+    {
+     "t": "Use pickle warm, not boiling",
+     "d": "Keep pickle at about 50–60 °C in a slow cooker. Warm pickle works in minutes; cold pickle takes much longer. Boiling throws off acid fumes."
+    },
+    {
+     "t": "Keep steel out",
+     "d": "Any iron or steel in the pickle, like tweezers or binding wire, sets up a reaction that copper-plates everything in the pot. Use copper, brass or plastic tongs."
+    },
+    {
+     "t": "Neutralise and replace",
+     "d": "Rinse work in water with baking soda after pickling. When the pickle turns strong blue, it is saturated with copper; neutralise it with baking soda and dispose of it according to local rules."
+    }
+   ],
+   "specs": [
+    [
+     "Paste flux",
+     "Borax-based; copper, brass, long heats"
+    ],
+    [
+     "Liquid flux",
+     "Fluoride, self-pickling; small silver/gold joins"
+    ],
+    [
+     "Firecoat",
+     "Boric acid in alcohol, or Prip's type"
+    ],
+    [
+     "Flux clear",
+     "≈ 600 °C"
+    ],
+    [
+     "Pickle",
+     "Sodium bisulphate or citric acid, warm"
+    ],
+    [
+     "Pickle temperature",
+     "≈ 50–60 °C"
+    ]
+   ],
+   "pitfalls": [
+    "Steel in the pickle: copper plating on silver.",
+    "Exhausted flux on long heats: solder balls up.",
+    "Boiling pickle: acid fumes.",
+    "Quenching hot work into pickle: acid spits.",
+    "Firecoat only, no joint flux: poor solder flow."
+   ],
+   "tips": [
+    "Keep a small dish of paste flux thinned with water for brushing.",
+    "Heat the piece gently first to dry flux, so it doesn't bubble and move the solder.",
+    "Quench in water first, then pickle.",
+    "Citric acid is a good choice for home studios."
+   ],
+   "safety": [
+    "Add acid to water, never water to acid.",
+    "Wear eye protection and gloves when mixing and using pickle.",
+    "Fluoride fluxes release harmful fumes: ventilate and don't breathe spray.",
+    "Label all pickle and flux containers clearly."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "pickling",
+    "firescale",
+    "silver-soldering",
+    "torch-flame-chemistry"
+   ],
+   "prereqs": [
+    "pickling",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Solder the same joint with paste flux and with liquid flux, and compare.",
+    "Firecoat a sterling strip, anneal it three times, and compare firescale with an uncoated strip.",
+    "Pickle a piece in warm and cold pickle and time it."
+   ],
+   "checks": [
+    "Solder flows cleanly with no black flux.",
+    "Firecoated sterling shows little or no firescale.",
+    "The pickle pot has no steel in it and is labelled."
+   ],
+   "why": "Hot copper and silver react with oxygen. Flux melts into a thin glass that takes up oxygen first, protecting the joint. Once the glass is saturated or burned off, oxides form and solder can't wet the metal. Pickle is a mild acid that dissolves those oxides and the leftover flux glass after heating.",
+   "variations": [
+    "Borax cone ground with water: the traditional flux.",
+    "Self-pickling liquid fluxes for small work.",
+    "Firecoats for sterling.",
+    "Citric acid pickle for a safer workshop."
+   ],
+   "figs": [
+    {
+     "cap": "Flux forms a glass that absorbs oxygen. When it is used up, oxide forms and solder stops flowing.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        100,
+        120,
+        16
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        30,
+        92,
+        120,
+        8
+       ],
+       "f": "mith",
+       "o": 0.5
+      },
+      {
+       "t": "flux glass",
+       "x": 90,
+       "y": 84,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✓ clean, solder flows",
+       "x": 90,
+       "y": 136,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        170,
+        100,
+        120,
+        16
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        170,
+        94,
+        120,
+        6
+       ],
+       "f": "#2A2A2A"
+      },
+      {
+       "t": "exhausted: oxide",
+       "x": 230,
+       "y": 84,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✗ solder balls up",
+       "x": 230,
+       "y": 136,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "O₂ from the air",
+       "x": 160,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        80,
+        40,
+        80,
+        70
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        230,
+        40,
+        230,
+        70
+       ],
+       "s": "muted",
+       "w": 1
+      }
+     ]
+    }
+   ],
+   "vq": "soldering flux types pickle jewelry"
+  }
+ ]
+}

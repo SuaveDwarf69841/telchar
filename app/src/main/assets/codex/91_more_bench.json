@@ -25,6 +25,10 @@
      "d": "Draw the top shape (oval, round, cushion or rectangle) and the side profile at 2:1, so you can see how the shank meets the top. Decide the finger size."
     },
     {
+     "t": "Choose the proportions",
+     "d": "Classic signet tops run from about 10 × 8 mm (pinky signets for women) to 16 × 13 mm or larger (men's). The top should be thick enough for the engraving: deep seal engraving needs about 2–2.5 mm of metal; surface engraving about 1.5 mm. Signets are traditionally worn on the little finger of the non-writing hand."
+    },
+    {
      "t": "Make the shank",
      "d": "Make a band to size from heavy strip, tapering it towards the bottom if you like, and solder it closed with hard solder. Round it on the mandrel."
     },
@@ -52,6 +56,10 @@
      "t": "Finish",
      "d": "Sand through the grits and polish. Leave the top ready for engraving or a stone.",
      "f": 0
+    },
+    {
+     "t": "Hollow the back if heavy",
+     "d": "A solid top in gold can be very heavy and costly. Carve or pierce a hollow under the top, leaving the top and walls at full thickness, so the ring is comfortable and lighter without losing strength."
     }
    ],
    "specs": [
@@ -66,17 +74,27 @@
     [
      "Fit",
      "No gap between top and shank"
+    ],
+    [
+     "Top size",
+     "About 10 × 8 mm (small) to 16 × 13 mm+ (large)"
+    ],
+    [
+     "Top thickness for seal engraving",
+     "About 2–2.5 mm"
     ]
    ],
    "pitfalls": [
     "A gap under the top, which leaves a weak joint and a visible line.",
     "Heating the top only, so the solder runs onto it instead of into the joint.",
-    "Filing the top unevenly, so it isn't flat for engraving."
+    "Filing the top unevenly, so it isn't flat for engraving.",
+    "A top too thin for deep seal engraving, which then cuts through or looks shallow."
    ],
    "tips": [
     "Make one in copper first to practise the fit.",
     "A heavy signet needs plenty of heat; use a large flame and a hot, enclosed soldering area.",
-    "Leave the face slightly thick so it can be filed and stoned perfectly flat for engraving."
+    "Leave the face slightly thick so it can be filed and stoned perfectly flat for engraving.",
+    "If the signet will be seal-engraved (reversed, to press into wax), tell the engraver before you finish the top."
    ],
    "safety": [
     "Heavy pieces stay hot for a long time; use tongs and quench before handling.",
@@ -92,7 +110,9 @@
    "related": [
     "ring-shank",
     "monogram-engraving",
-    "silver-soldering"
+    "silver-soldering",
+    "ring-profiles",
+    "engraving-layout"
    ],
    "prereqs": [
     "ring-shank",
@@ -253,7 +273,14 @@
      ]
     }
    ],
-   "vq": "Fabricated signet rings jewelry tutorial"
+   "vq": "Fabricated signet rings jewelry tutorial",
+   "why": "A signet top is a small anvil: it must be thick and well joined so it doesn't bend under the engraver's tools or years of knocks. Fitting the shank to the whole curve of the top gives a long solder joint, which spreads the load.",
+   "variations": [
+    "Cast signets carved in wax.",
+    "Stone-set signets with an intaglio or flat bloodstone.",
+    "Oval, cushion, octagonal and shield-shaped tops.",
+    "Seal-engraved family crests and monograms."
+   ]
   },
   {
    "id": "rhodium-plating",
@@ -835,102 +862,376 @@
   },
   {
    "id": "bright-cutting",
-   "discipline": "surface",
-   "title": "Bright-cut engraving",
+   "discipline": "setting",
+   "title": "Bright-cutting",
    "level": 3,
-   "time": "Practice over weeks",
-   "summary": "Engraving with a flat graver held at an angle so each cut is a sloped, mirror-bright facet that sparkles. It's used for decorative borders, around set stones and on wedding bands, and appears in bench certification tests alongside bead setting.",
+   "time": "Practice over several sessions",
+   "summary": "Bright-cutting is the engraver's finishing cut around set stones and along edges: a clean, mirror-bright bevel made in one pass with a polished graver. It frames bead and pavé settings, makes metal sparkle with no polishing, and hides the rough edges of setting work. Done well it is the signature of a skilled setter.",
    "tools": [
-    "Flat graver",
-    "Onglette graver",
-    "Graver sharpening jig and stones",
-    "Ball vice or engraver's block",
-    "Magnification"
+    "Flat gravers #39–#41 (and a 2 mm flat for wide cuts)",
+    "Onglette #1–#2",
+    "Square graver #6 for mitres",
+    "Graver sharpener or jig, India/ceramic stones, and 4,000+ grit polishing film",
+    "Graver block or ball vice",
+    "Loupe or microscope",
+    "Wintergreen oil or a cutting lubricant"
    ],
    "materials": [
-    "Copper or silver practice plates",
-    "Graver lubricant such as oil of wintergreen or light oil"
+    "Practice plates in brass and silver",
+    "Setting work to finish"
    ],
    "steps": [
     {
-     "t": "Sharpen and polish the flat graver",
-     "d": "Sharpen the face of a flat graver and polish it to a mirror. Bright-cutting only works with a perfectly polished graver; any scratch on it dulls the cut."
+     "t": "Understand the cut",
+     "d": "A bright cut is a single bevel cut by a graver whose face and heel are mirror-polished, so the cut surface is a mirror too. Cutting and polishing happen in the same stroke: push to cut, then the polished heel burnishes as it travels."
     },
     {
-     "t": "Tilt the graver",
-     "d": "Hold the flat graver tilted to one side, so one corner digs in deeper than the other. The cut becomes a sloped facet instead of a flat-bottomed groove."
-    },
-    {
-     "t": "Cut the facet",
-     "d": "Push the graver forward steadily, keeping the tilt constant. The deep side of the cut forms a wall; the facet slopes up to the surface and reflects light.",
+     "t": "Sharpen and polish the graver",
+     "d": "Shape the face at about 45° and grind a short heel (about 0.5 mm) at a few degrees. Then polish the face and heel on fine film until they reflect like glass. A graver that isn't mirror-polished leaves a frosted line, not a bright cut.",
      "f": 0
     },
     {
-     "t": "Cut patterns",
-     "d": "Cut a row of facets alternating in direction to make a zigzag border, or rock the graver from side to side as you push to make a wriggle cut."
+     "t": "Hold the work low",
+     "d": "Set the piece in a ball vice or on a graver block at elbow height. Rest the hand holding the graver against the work and keep the thumb of the other hand as a stop on the blade."
     },
     {
-     "t": "Cut around stones",
-     "d": "When bead setting, cut bright facets from the beads out to the edge of the setting, removing metal so the beads and stone stand out."
+     "t": "Set the angle",
+     "d": "Tilt the flat graver to one side by about 20–30° so it cuts a bevel rather than a flat groove. The steeper the tilt, the narrower and deeper the bevel."
     },
     {
-     "t": "Keep it bright",
-     "d": "Re-polish the graver every few cuts. A cut that comes out grey means the graver has dulled."
+     "t": "Cut in one pass",
+     "d": "Push forward with steady pressure along the line. Let the heel ride the cut. Lift out at the end with a slight flick rather than stopping in the metal. A cut made in several stop-start pushes shows chatter marks."
+    },
+    {
+     "t": "Mitre the corners",
+     "d": "Where two bright cuts meet round a stone or panel, cut each into the corner so they meet in a crisp diagonal mitre. Use the square graver to clean the corner point.",
+     "f": 1
+    },
+    {
+     "t": "Cut round beads",
+     "d": "Around bead and pavé settings, cut close to the beads with the onglette first to remove waste, then bright-cut the walls with the flat graver, trimming each bead's base into a neat square or trapezoid."
+    },
+    {
+     "t": "Check and recut",
+     "d": "Look at the cut under the loupe at an angle to the light: it should flash bright along its whole length. Dull patches mean a dull graver or a stuttered stroke; resharpen and recut lightly."
     }
    ],
    "specs": [
     [
-     "Tool",
-     "Flat graver, mirror polished"
+     "Graver face",
+     "≈ 45°, mirror-polished"
     ],
     [
-     "Angle",
-     "Tilted to one side"
+     "Heel",
+     "≈ 0.5 mm, polished"
     ],
     [
-     "Result",
-     "Bright, sloped facets"
+     "Tilt for bevel",
+     "≈ 20–30° to one side"
+    ],
+    [
+     "Stroke",
+     "One continuous push per wall"
+    ],
+    [
+     "Corners",
+     "Mitred"
     ]
    ],
    "pitfalls": [
-    "A dull graver that leaves grey cuts.",
-    "Changing the tilt halfway, so the facet narrows and widens.",
-    "Cutting too deep and leaving a rough wall."
+    "A graver that isn't polished, leaving a grey line.",
+    "Chatter from stopping and starting mid-cut.",
+    "Cutting into a bead and removing it.",
+    "Uneven tilt, so the bevel changes width along its length.",
+    "Slipping across a stone and scratching it."
    ],
    "tips": [
-    "Practise straight facets until they're even before trying patterns.",
-    "Good light at a low angle shows whether the cut is truly bright.",
-    "Polish the graver's heel and face to a mirror on a fine strop; any scratch dulls the cut."
+    "Polish the graver more often than you think: every few minutes of cutting.",
+    "Practise straight cuts and then circles on brass until all are mirror-bright before working near stones.",
+    "A drop of oil on the graver tip makes the cut smoother in gold and silver.",
+    "Watch the reflection of a lamp in the cut as you go; it shows instantly whether the surface is bright."
    ],
    "safety": [
-    "Cut away from the hand holding the work.",
-    "A freshly sharpened graver point is very sharp; keep a cork or cap on it when it is not in your hand."
+    "Keep a thumb stop on the blade and never cut towards the hand holding the work.",
+    "Polishing films and stones shed fine grit; wipe the graver before cutting near a soft stone."
    ],
    "eras": [
     "georgian",
     "victorian",
+    "edwardian",
     "modern"
    ],
    "related": [
-    "hand-engraving",
+    "pave-setting",
     "bead-setting",
-    "graver-sharpening"
+    "graver-sharpening",
+    "hand-engraving",
+    "micro-pave"
    ],
    "prereqs": [
     "hand-engraving",
     "graver-sharpening"
    ],
    "practice": [
-    "Cut a row of 20 even bright-cut facets on a copper plate.",
-    "Cut a zigzag border round the edge of a silver disc.",
-    "Cut the same bright-cut line with a polished graver and an unpolished one, and compare the shine under a loupe."
+    "Cut ten straight bright bevels 20 mm long on brass, each in one pass.",
+    "Cut a bright-cut square frame with four mitred corners.",
+    "Bright-cut round a row of five bead-set CZs."
    ],
    "checks": [
-    "Each facet is bright like a mirror, not grey.",
-    "Facets are the same width and angle along the row.",
-    "No chatter marks or slips show between the facets."
+    "Each cut flashes bright along its whole length.",
+    "The bevel is the same width all the way.",
+    "Corners meet in a crisp mitre with no overcut.",
+    "No beads are cut away or flattened."
+   ],
+   "why": "A polished graver moves through the metal like a plane through wood, slicing rather than tearing, so the new surface it leaves is as smooth as the tool's own polished face. The heel follows directly behind the edge and burnishes that surface flat, which is why a single stroke gives a mirror finish no polishing compound can match.",
+   "variations": [
+    "Bead-and-bright: the classic frame round bead-set stones.",
+    "Star or 'grain' bright-cut, where cuts radiate from a stone.",
+    "Bright-cut engraving on Georgian and Victorian silver.",
+    "Fishtail cuts between pavé stones."
    ],
    "figs": [
+    {
+     "cap": "The bright-cutting graver: face at about 45° and a short heel, both mirror-polished.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        80,
+        200,
+        22
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M220,80 L270,102 L220,102 Z",
+       "f": "steel"
+      },
+      {
+       "l": [
+        255,
+        96,
+        270,
+        102
+       ],
+       "s": "mith",
+       "w": 3
+      },
+      {
+       "t": "face ≈ 45°, polished",
+       "x": 240,
+       "y": 70,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "heel ≈ 0.5 mm",
+       "x": 260,
+       "y": 125,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Bright-cut frame round bead-set stones: bevelled walls with mitred corners.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        40,
+        200,
+        100
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        80,
+        60,
+        160,
+        60
+       ],
+       "s": "mith",
+       "w": 1
+      },
+      {
+       "l": [
+        60,
+        40,
+        80,
+        60
+       ],
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "l": [
+        260,
+        40,
+        240,
+        60
+       ],
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "l": [
+        60,
+        140,
+        80,
+        120
+       ],
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "l": [
+        260,
+        140,
+        240,
+        120
+       ],
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "c": [
+        110,
+        90,
+        14
+       ],
+       "s": "mith"
+      },
+      {
+       "c": [
+        160,
+        90,
+        14
+       ],
+       "s": "mith"
+      },
+      {
+       "c": [
+        210,
+        90,
+        14
+       ],
+       "s": "mith"
+      },
+      {
+       "c": [
+        95,
+        75,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        95,
+        105,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        125,
+        75,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        125,
+        105,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        145,
+        75,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        145,
+        105,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        175,
+        75,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        175,
+        105,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        195,
+        75,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        195,
+        105,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        225,
+        75,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        225,
+        105,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "mitred corners",
+       "x": 160,
+       "y": 162,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
     {
      "cap": "Bright-cutting: a polished flat graver, tilted to one side, cuts a facet whose polished wall flashes in the light.",
      "w": 320,
@@ -1113,7 +1414,7 @@
      ]
     }
    ],
-   "vq": "bright cut engraving"
+   "vq": "bright cut stone setting graver"
   },
   {
    "id": "casting-cleanup",

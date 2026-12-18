@@ -1,0 +1,1355 @@
+{
+ "techniques": [
+  {
+   "id": "ventilation-extraction",
+   "discipline": "silver",
+   "title": "Ventilation and fume extraction",
+   "level": 1,
+   "time": "A day to set up",
+   "summary": "Soldering, pickling, enamelling, patinas and polishing all release fumes or dust. Capturing them at the source, venting outside and keeping fresh air coming in protects your lungs over years of work.",
+   "tools": [
+    "Extraction hood or arm near the soldering area, ducted outside",
+    "Fan rated for the duct run",
+    "Carbon and particle filter unit (if you can't vent outdoors)",
+    "Window or vent for make-up air",
+    "Dust collector for the polishing motor"
+   ],
+   "materials": [
+    "Replacement filters"
+   ],
+   "steps": [
+    {
+     "t": "List your fume and dust sources",
+     "d": "Soldering and flux, pickle, enamel kiln, patinas, plating, casting burnout, polishing and grinding dust. Each needs capture where it is made."
+    },
+    {
+     "t": "Capture at the source",
+     "d": "Put a hood or extractor arm close to the torch, within about one hood-width of the flame, so it pulls fumes away from your face. A fan blowing across the bench only spreads the fumes.",
+     "f": 0
+    },
+    {
+     "t": "Vent outdoors where you can",
+     "d": "Duct the extraction outside, away from windows and air intakes. Recirculating filter units need carbon for gases and particle filters for dust, and must be changed on schedule."
+    },
+    {
+     "t": "Bring in fresh air",
+     "d": "Extraction needs make-up air: an open window or vent on the other side of the room keeps air moving across, not stagnant."
+    },
+    {
+     "t": "Extract the polishing motor",
+     "d": "Use a dust collector or hood on the polishing motor. Polishing dust contains metal and compound particles."
+    },
+    {
+     "t": "Vent the kiln and burnout",
+     "d": "Kilns, especially burnout, need a hood or vent; wax burnout produces smoke and fumes."
+    },
+    {
+     "t": "Check it works",
+     "d": "Hold a smoke source (a snuffed match) by the torch position and watch where the smoke goes. It should go straight into the hood."
+    },
+    {
+     "t": "Know the rules where you work",
+     "d": "Australia: WHS Regulations and Safe Work Australia's workplace exposure standards. UK: COSHH Regulations and HSE EH40 limits; employers must provide and maintain local exhaust ventilation (LEV) and test it every 14 months. US: OSHA rules and permissible exposure limits."
+    }
+   ],
+   "specs": [
+    [
+     "Hood position",
+     "Within about one hood-width of the source"
+    ],
+    [
+     "Exhaust",
+     "Outdoors, away from intakes"
+    ],
+    [
+     "Filters",
+     "Carbon for fumes, particle for dust"
+    ],
+    [
+     "Make-up air",
+     "Opposite the extraction"
+    ],
+    [
+     "UK LEV test",
+     "Every 14 months (COSHH)"
+    ],
+    [
+     "Rules",
+     "AU: WHS Regs / Safe Work Australia; UK: COSHH, EH40; US: OSHA"
+    ]
+   ],
+   "pitfalls": [
+    "Relying on a desk fan.",
+    "Hoods too far from the torch to capture anything.",
+    "Never changing filters.",
+    "Venting next to an open window that blows fumes back in."
+   ],
+   "tips": [
+    "The smoke test is the fastest way to check extraction.",
+    "Cadmium-free solder and fluoride-free flux reduce what you have to remove.",
+    "Do patinas outdoors when the weather allows."
+   ],
+   "safety": [
+    "Never solder cadmium-bearing alloys.",
+    "Fluoride fluxes and enamel fumes are harmful; extract them.",
+    "Carbon monoxide: never run fuel torches or kilns in a sealed room."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "workshop-safety",
+    "fire-safety-bench",
+    "dust-investment-hazards",
+    "pickle-acid-handling"
+   ],
+   "prereqs": [
+    "workshop-safety"
+   ],
+   "practice": [
+    "Smoke-test your soldering area and adjust the hood until the smoke is captured.",
+    "List every fume and dust source in your workshop and the control for each."
+   ],
+   "checks": [
+    "Smoke from the torch area goes straight into the extraction.",
+    "You can't smell flux or patina at your seat.",
+    "Filters are dated and changed on schedule."
+   ],
+   "why": "Fumes are most concentrated where they are made and spread out quickly in the room, so capturing them within centimetres of the source removes far more than general room ventilation. Fresh air coming in replaces what's extracted, so the hood can keep pulling.",
+   "variations": [
+    "Downdraft soldering benches.",
+    "Portable fume extractors with carbon and HEPA filters.",
+    "Outdoor patina stations.",
+    "Dedicated kiln vents."
+   ],
+   "figs": [
+    {
+     "cap": "Capture fumes at the source: a hood or extractor arm close to the torch draws fumes away from your face. A fan blowing across the bench just spreads them.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "✓ extraction at the source",
+       "x": 80,
+       "y": 16,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✗ fume rising past face",
+       "x": 240,
+       "y": 16,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        20,
+        120,
+        120,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M60,118 Q66,100 60,84 Q54,68 70,56",
+       "s": "muted",
+       "w": 1,
+       "d": true
+      },
+      {
+       "p": "M40,40 H100 L90,60 H50 Z",
+       "s": "steel",
+       "w": 1.5,
+       "f": "steel",
+       "o": 0.5
+      },
+      {
+       "l": [
+        70,
+        40,
+        70,
+        20
+       ],
+       "s": "steel",
+       "w": 6
+      },
+      {
+       "c": [
+        30,
+        80,
+        8
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "p": "M70,56 L70,44",
+       "s": "green",
+       "w": 1.2
+      },
+      {
+       "r": [
+        180,
+        120,
+        120,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M240,118 Q248,100 238,84 Q228,68 216,60",
+       "s": "muted",
+       "w": 1,
+       "d": true
+      },
+      {
+       "c": [
+        212,
+        56,
+        8
+       ],
+       "s": "silver",
+       "w": 1.2
+      },
+      {
+       "t": "face in the plume",
+       "x": 230,
+       "y": 50,
+       "c": "red",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "hood within about one hood-width of the source",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "vent outdoors; carbon filters for flux fumes",
+       "x": 160,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      }
+     ]
+    }
+   ],
+   "vq": "jewelry studio ventilation fume extraction"
+  },
+  {
+   "id": "pickle-acid-handling",
+   "discipline": "silver",
+   "title": "Pickle and acid handling",
+   "level": 1,
+   "time": "Ongoing",
+   "summary": "Pickle and other acids clean metal after heating, etch it, test gold and colour it. They burn skin and eyes, react with other chemicals and contaminate work if mishandled. This guide covers mixing, using, storing, neutralising and disposing of them.",
+   "tools": [
+    "Pickle pot (slow cooker) with a lid",
+    "Copper or plastic tongs (never steel)",
+    "Glass or plastic measuring jugs",
+    "Eyewash bottle",
+    "Spill kit with baking soda"
+   ],
+   "materials": [
+    "Sodium bisulphate (safety pickle) or citric acid",
+    "Baking soda",
+    "Ferric chloride or nitrate for etching (if used)",
+    "Testing acids (if used)"
+   ],
+   "steps": [
+    {
+     "t": "Choose the gentlest acid that works",
+     "d": "Sodium bisulphate pickle (dry acid) or citric acid for everyday pickling. Avoid sulphuric acid unless trained. Nitric acid (gold testing, etching) needs extra care."
+    },
+    {
+     "t": "Mix acid into water",
+     "d": "Always add acid to water, never water to acid: adding water to strong acid can boil and spatter. Mix pickle to the maker's strength, typically about 60–70 g of dry pickle per litre.",
+     "f": 0
+    },
+    {
+     "t": "Use it warm and covered",
+     "d": "Keep pickle warm (not boiling) in a lidded pot. Steam carries acid; ventilate."
+    },
+    {
+     "t": "Keep steel out",
+     "d": "Steel tongs or binding wire in pickle plate copper onto your work, turning it pink. Remove binding wire before pickling and use copper or plastic tongs."
+    },
+    {
+     "t": "Don't drop hot work in",
+     "d": "Quench in water first, then pickle. Hot metal in pickle spatters."
+    },
+    {
+     "t": "Rinse and neutralise",
+     "d": "Rinse work in water after pickling, then in baking soda solution if it has crevices that hold acid."
+    },
+    {
+     "t": "Clean up spills",
+     "d": "Cover spills with baking soda until fizzing stops, then wipe up. Flush skin or eyes with running water for at least 15 minutes and get medical advice for eye contact."
+    },
+    {
+     "t": "Dispose of spent pickle properly",
+     "d": "Spent pickle contains dissolved copper, which harms waterways. Neutralise with baking soda, let the copper settle out, and dispose of the sludge as hazardous waste according to your local council or authority."
+    }
+   ],
+   "specs": [
+    [
+     "Rule",
+     "Acid into water"
+    ],
+    [
+     "Pickle",
+     "Sodium bisulphate ≈ 60–70 g/L, or citric acid"
+    ],
+    [
+     "Temperature",
+     "Warm, about 50–60 °C, lidded"
+    ],
+    [
+     "Tongs",
+     "Copper or plastic"
+    ],
+    [
+     "Neutraliser",
+     "Baking soda"
+    ],
+    [
+     "Eyes and skin",
+     "Flush 15 minutes or more"
+    ],
+    [
+     "Disposal",
+     "Neutralise; copper sludge to hazardous waste"
+    ]
+   ],
+   "pitfalls": [
+    "Adding water to acid.",
+    "Steel in the pickle, plating copper onto silver.",
+    "Pouring spent pickle down the drain.",
+    "Storing acids in unlabelled food containers."
+   ],
+   "tips": [
+    "Label every container with contents and date.",
+    "Keep the eyewash bottle where you can reach it with your eyes shut.",
+    "Old pickle that is deep blue and slow is spent; replace it."
+   ],
+   "safety": [
+    "Eye protection to AS/NZS 1337.1 (Australia), EN 166 (UK and Europe) or ANSI Z87.1 (US).",
+    "Wear nitrile gloves; heavier chemical gloves for nitric or sulphuric acid.",
+    "Never mix acids with bleach or cyanide-containing products: toxic gases form.",
+    "Keep acids away from children and pets."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "pickling",
+    "chemical-storage",
+    "ventilation-extraction",
+    "etching"
+   ],
+   "prereqs": [
+    "pickling"
+   ],
+   "practice": [
+    "Write a label and a one-page safety card for each acid you own.",
+    "Practise a dry run of your spill response with water and baking soda."
+   ],
+   "checks": [
+    "Every acid is labelled, dated and stored correctly.",
+    "No steel ever goes in the pickle.",
+    "Spent pickle has a disposal plan."
+   ],
+   "why": "Acids dissolve metal oxides, which is why they clean work, but they also dissolve skin proteins. Adding acid to water lets the water absorb the heat of mixing gradually; the other way round, a small amount of water boils on contact with the acid and throws it out.",
+   "variations": [
+    "Citric acid pickle for a home studio.",
+    "Ultrasonic pickling.",
+    "Electrolytic cleaning as an alternative.",
+    "Ferric chloride and nitrate etchants."
+   ],
+   "figs": [
+    {
+     "cap": "Always add acid to water, never water to acid, and keep pickle warm in a lidded pot away from steel tools. Neutralise spills and spent pickle with baking soda before disposal.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        80,
+        80,
+        80
+       ],
+       "s": "silver",
+       "w": 1.5,
+       "f": "#2FA090",
+       "o": 0.25
+      },
+      {
+       "l": [
+        40,
+        100,
+        120,
+        100
+       ],
+       "s": "blue",
+       "w": 1
+      },
+      {
+       "p": "M100,20 L100,60 L96,70 L104,70 Z",
+       "s": "ember",
+       "w": 1.5,
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "t": "acid",
+       "x": 120,
+       "y": 30,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "into water",
+       "x": 80,
+       "y": 176,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        200,
+        80,
+        80,
+        80
+       ],
+       "s": "silver",
+       "w": 1.5,
+       "f": "ember",
+       "o": 0.25
+      },
+      {
+       "p": "M260,20 L260,60 L256,70 L264,70 Z",
+       "s": "blue",
+       "w": 1.5,
+       "f": "blue",
+       "o": 0.6
+      },
+      {
+       "t": "water",
+       "x": 280,
+       "y": 30,
+       "c": "blue",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "✗ spatters and boils",
+       "x": 240,
+       "y": 176,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "✓ A before W",
+       "x": 80,
+       "y": 60,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    }
+   ],
+   "vq": "jewelry pickle safety acid handling"
+  },
+  {
+   "id": "dust-investment-hazards",
+   "discipline": "casting",
+   "title": "Dust, investment and silica hazards",
+   "level": 2,
+   "time": "Every session",
+   "summary": "Casting investment is mostly silica (quartz and cristobalite), whose fine dust causes silicosis. Polishing and grinding dust carries metal and abrasives; some older alloys and materials contain nickel, lead or beryllium. This guide explains the risks and the controls, with Australian, UK and US limits and mask standards.",
+   "tools": [
+    "Respirator: P2 (Australia, AS/NZS 1716), FFP3 (UK, EN 149) or N95/P100 (US, NIOSH)",
+    "Extraction hood for mixing investment",
+    "HEPA vacuum",
+    "Spray bottle for damping",
+    "Dust collector for polishing"
+   ],
+   "materials": [
+    "Investment powder",
+    "Disposable wipes"
+   ],
+   "steps": [
+    {
+     "t": "Know the hazard",
+     "d": "Investment is mainly silica. Breathing its fine dust over years can cause silicosis, an incurable lung disease, and lung cancer. Australia's exposure standard is 0.05 mg/m³ (8-hour average), the same as the US OSHA limit; the UK limit is 0.1 mg/m³.",
+     "f": 0
+    },
+    {
+     "t": "Mix investment carefully",
+     "d": "Pour powder gently into water (not water onto powder) under extraction, with the bag held low. Wear a fitted P2/FFP3/N95 or better respirator."
+    },
+    {
+     "t": "Never dry-sweep",
+     "d": "Clean with a HEPA vacuum or damp wipes. Sweeping or blowing puts fine dust back in the air."
+    },
+    {
+     "t": "Break out flasks wet",
+     "d": "Quench flasks in water and remove investment wet. Dispose of wet investment bagged."
+    },
+    {
+     "t": "Control polishing and grinding dust",
+     "d": "Use a dust collector at the polishing motor and wear a mask when grinding, sanding or cutting stone."
+    },
+    {
+     "t": "Watch for other dusts",
+     "d": "Nickel (in some white golds and findings) is a skin sensitiser; lead in old solders and enamels; beryllium in some casting alloys (avoid them). Stone cutting can release silica too."
+    },
+    {
+     "t": "Fit-check your mask",
+     "d": "A respirator only works if it seals. Facial hair breaks the seal. Do a fit check every time and get a fit test if you cast regularly."
+    },
+    {
+     "t": "Keep food out",
+     "d": "Don't eat or drink at the bench, and wash your hands before eating."
+    }
+   ],
+   "specs": [
+    [
+     "Silica limit, Australia",
+     "0.05 mg/m³ (8 h TWA)"
+    ],
+    [
+     "Silica limit, UK",
+     "0.1 mg/m³ (WEL)"
+    ],
+    [
+     "Silica limit, US",
+     "0.05 mg/m³ (OSHA PEL)"
+    ],
+    [
+     "Masks",
+     "AU P2 (AS/NZS 1716); UK FFP3 (EN 149); US N95/P100"
+    ],
+    [
+     "Cleaning",
+     "HEPA vacuum or wet wipe, never sweep"
+    ],
+    [
+     "Mixing",
+     "Powder into water, under extraction"
+    ]
+   ],
+   "pitfalls": [
+    "Dry-sweeping the casting area.",
+    "Mixing investment with no mask because it's only a few minutes.",
+    "Beards under respirators.",
+    "Using old alloys of unknown composition."
+   ],
+   "tips": [
+    "Weigh investment straight into the mixing bowl under a hood.",
+    "Keep a dedicated casting area so dust doesn't spread round the workshop.",
+    "Replace mask filters when breathing gets harder or as the maker says."
+   ],
+   "safety": [
+    "Silicosis is irreversible: prevention is the only protection.",
+    "Pregnant workers should avoid lead and some chemicals; check safety data sheets.",
+    "Eye protection to AS/NZS 1337.1 (Australia), EN 166 (UK and Europe) or ANSI Z87.1 (US)."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "investing-burnout",
+    "lost-wax-casting",
+    "ventilation-extraction",
+    "workshop-safety"
+   ],
+   "prereqs": [
+    "workshop-safety"
+   ],
+   "practice": [
+    "Set up an investment mixing station with extraction, and run a dry rehearsal.",
+    "Do a fit check on your respirator and note any leaks."
+   ],
+   "checks": [
+    "No visible dust on surfaces after casting.",
+    "Your mask seals on a fit check.",
+    "The casting area is cleaned wet or by HEPA vacuum."
+   ],
+   "why": "The particles that cause silicosis are too small to see and stay airborne for hours. They pass the nose and lodge deep in the lungs, where the body can't clear them. Stopping the dust becoming airborne (wet methods, extraction) works far better than relying on masks alone.",
+   "variations": [
+    "Pre-weighed investment bags to cut dust.",
+    "Vacuum investing tables with built-in extraction.",
+    "Silica-free casting systems where suitable.",
+    "Wet polishing systems."
+   ],
+   "figs": [
+    {
+     "cap": "Respirable crystalline silica exposure limits (8-hour average). Investment powder is mostly silica, so mix it under extraction or with a P2/FFP3/P100 mask.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "Silica limits, mg/m³ (8 h)",
+       "x": 160,
+       "y": 18,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "Australia WES",
+       "x": 110,
+       "y": 55,
+       "c": "silver",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "r": [
+        118,
+        40,
+        70.8,
+        22
+       ],
+       "f": "ember",
+       "o": 0.8
+      },
+      {
+       "t": "0.05",
+       "x": 192.8,
+       "y": 55,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "US OSHA PEL",
+       "x": 110,
+       "y": 89,
+       "c": "silver",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "r": [
+        118,
+        74,
+        70.8,
+        22
+       ],
+       "f": "ember",
+       "o": 0.8
+      },
+      {
+       "t": "0.05",
+       "x": 192.8,
+       "y": 89,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "UK WEL",
+       "x": 110,
+       "y": 123,
+       "c": "silver",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "r": [
+        118,
+        108,
+        141.7,
+        22
+       ],
+       "f": "ember",
+       "o": 0.8
+      },
+      {
+       "t": "0.1",
+       "x": 263.7,
+       "y": 123,
+       "c": "muted",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "lower is stricter",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "casting investment silica safety jewelry"
+  },
+  {
+   "id": "fire-safety-bench",
+   "discipline": "silver",
+   "title": "Fire safety at the bench",
+   "level": 1,
+   "time": "An afternoon to set up; checks every session",
+   "summary": "Torches, gas cylinders, kilns and flammable chemicals make the bench a fire risk. This guide covers safe gas set-up, leak testing, flashback arrestors, extinguishers, clear zones and first aid for burns, with Australian, UK and US notes.",
+   "tools": [
+    "Torch with a regulator and flashback arrestors",
+    "Gas hoses in good condition",
+    "Soapy water and brush for leak tests",
+    "Fire extinguisher (dry powder ABE in Australia; ABC powder or CO₂ in UK/US)",
+    "Fire blanket",
+    "Smoke alarm",
+    "Heat-proof soldering surface"
+   ],
+   "materials": [
+    "Spare hose clamps",
+    "Leak test solution"
+   ],
+   "steps": [
+    {
+     "t": "Store gas safely",
+     "d": "Keep LPG or propane cylinders upright, secured, and outdoors or in a ventilated place as local rules require. Oxygen concentrators need clear space around them."
+    },
+    {
+     "t": "Fit flashback arrestors",
+     "d": "Fit arrestors at the regulator or torch on fuel and oxygen lines so a flame can't travel back into the hose or cylinder.",
+     "f": 0
+    },
+    {
+     "t": "Leak-test every connection",
+     "d": "Brush soapy water on every joint after connecting and regularly after that. Bubbles mean a leak: shut off and fix it before lighting."
+    },
+    {
+     "t": "Keep a clear zone",
+     "d": "Keep paper, solvents, lacquers and fabrics well away from the soldering area. Use a heat-proof surface and a metal tray under the work."
+    },
+    {
+     "t": "Light and shut down correctly",
+     "d": "Light fuel first, then add oxygen; shut oxygen off first, then fuel. Close cylinder valves at the end of the day."
+    },
+    {
+     "t": "Have extinguishers to hand",
+     "d": "Keep a suitable extinguisher and a fire blanket by the exit, not behind the torch. In Australia, a dry chemical powder (ABE) extinguisher covers most workshop fires."
+    },
+    {
+     "t": "Check kilns",
+     "d": "Keep kilns on non-combustible surfaces with clearance as the maker specifies; never leave them unattended at temperature."
+    },
+    {
+     "t": "Treat burns",
+     "d": "Cool burns under cool running water for 20 minutes (Australian, UK and US first-aid guidance agree), remove rings and watches, then cover loosely with cling film. Get medical help for large, deep or facial burns."
+    }
+   ],
+   "specs": [
+    [
+     "Arrestors",
+     "On fuel and oxygen lines"
+    ],
+    [
+     "Leak test",
+     "Soapy water on every joint"
+    ],
+    [
+     "Light / shut",
+     "Fuel first on; oxygen first off"
+    ],
+    [
+     "Extinguisher",
+     "AU: dry powder ABE; UK/US: ABC powder or CO₂"
+    ],
+    [
+     "Burn first aid",
+     "Cool running water, 20 min"
+    ],
+    [
+     "Clear zone",
+     "No flammables near the torch"
+    ]
+   ],
+   "pitfalls": [
+    "Old cracked hoses.",
+    "Cylinders indoors in a cupboard.",
+    "Lacquer and alcohol next to the torch.",
+    "Extinguisher stored behind the hazard."
+   ],
+   "tips": [
+    "Date hoses and replace them on a schedule.",
+    "Keep a burn kit and a sink nearby.",
+    "Practise using the fire blanket once so you know how it opens."
+   ],
+   "safety": [
+    "If a hose or regulator catches fire, close the cylinder valve if it is safe and leave.",
+    "Call emergency services for any fire you can't put out in seconds: 000 in Australia, 999 in the UK, 911 in the US.",
+    "Eye protection to AS/NZS 1337.1 (Australia), EN 166 (UK and Europe) or ANSI Z87.1 (US)."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "workshop-safety",
+    "chemical-storage",
+    "ventilation-extraction",
+    "workshop-layout"
+   ],
+   "prereqs": [
+    "workshop-safety"
+   ],
+   "practice": [
+    "Leak-test your whole torch set-up with soapy water.",
+    "Walk through your shut-down routine and write it on a card by the torch.",
+    "Check your extinguisher's gauge and date."
+   ],
+   "checks": [
+    "No bubbles at any joint.",
+    "Arrestors fitted on both lines.",
+    "Extinguisher and blanket reachable on the way out.",
+    "Flammables stored away from the torch."
+   ],
+   "why": "Fire needs fuel, oxygen and heat. A jeweller's bench has all three by design, so safety means keeping them where they belong: gas only in sealed lines, oxygen only to the torch, and anything else that burns away from the flame.",
+   "variations": [
+    "Natural gas torches with a compressor.",
+    "Hydrogen generators for clean, small flames.",
+    "Butane torches for occasional work.",
+    "Electric soldering and laser welding to reduce open flames."
+   ],
+   "figs": [
+    {
+     "cap": "Torch set-up: regulator, flashback arrestors, good hoses, and a soapy-water leak test on every joint. Keep a powder extinguisher and fire blanket by the exit, not behind the torch.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        70,
+        40,
+        90
+       ],
+       "s": "red",
+       "w": 1.5,
+       "f": "red",
+       "o": 0.3
+      },
+      {
+       "t": "gas",
+       "x": 50,
+       "y": 120,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        40,
+        56,
+        20,
+        14
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "regulator",
+       "x": 50,
+       "y": 50,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "p": "M60,62 Q120,40 180,70",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "r": [
+        96,
+        46,
+        12,
+        8
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "arrestor",
+       "x": 102,
+       "y": 40,
+       "c": "gold",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "p": "M180,70 L250,90",
+       "s": "steel",
+       "w": 4
+      },
+      {
+       "p": "M250,90 Q262,84 270,92 Q262,100 250,90",
+       "s": "ember",
+       "w": 1.5,
+       "f": "ember",
+       "o": 0.6
+      },
+      {
+       "c": [
+        150,
+        50,
+        6
+       ],
+       "s": "blue",
+       "w": 1
+      },
+      {
+       "c": [
+        156,
+        44,
+        3
+       ],
+       "s": "blue",
+       "w": 1
+      },
+      {
+       "t": "soapy water on joints",
+       "x": 168,
+       "y": 30,
+       "c": "blue",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "r": [
+        250,
+        130,
+        20,
+        40
+       ],
+       "s": "red",
+       "w": 1.5,
+       "f": "red",
+       "o": 0.6
+      },
+      {
+       "t": "extinguisher",
+       "x": 260,
+       "y": 124,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "burns: cool running water 20 min",
+       "x": 140,
+       "y": 170,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "jewelry torch safety flashback arrestor"
+  },
+  {
+   "id": "chemical-storage",
+   "discipline": "silver",
+   "title": "Chemical storage and labelling",
+   "level": 1,
+   "time": "An afternoon to set up",
+   "summary": "A jewellery workshop holds acids, alkalis, oxidisers, solvents and toxic compounds. Storing them by family, labelling clearly, keeping safety data sheets and disposing of waste properly prevents accidents and poisonings.",
+   "tools": [
+    "Lockable cupboard",
+    "Spill trays (secondary containment)",
+    "Labels and marker",
+    "Folder or digital file of safety data sheets (SDS)"
+   ],
+   "materials": [
+    "Baking soda and a spill kit",
+    "Original containers"
+   ],
+   "steps": [
+    {
+     "t": "Keep an inventory",
+     "d": "List every chemical, how much you hold, where it is and its hazards. Keep the smallest quantities you need."
+    },
+    {
+     "t": "Get the SDS",
+     "d": "Download the safety data sheet for each product and keep them together. They give hazards, first aid, storage and disposal."
+    },
+    {
+     "t": "Store by family",
+     "d": "Keep acids, bases (alkalis), oxidisers and flammables apart, each on its own spill tray. Acids and bases react; oxidisers (nitrates, peroxides) feed fires.",
+     "f": 0
+    },
+    {
+     "t": "Label everything",
+     "d": "Keep chemicals in their original containers. If you decant, label with the name, hazard and date. Never use food or drink containers."
+    },
+    {
+     "t": "Lock it away",
+     "d": "Keep chemicals in a lockable cupboard, away from children, pets, food and heat."
+    },
+    {
+     "t": "Never keep cyanide",
+     "d": "Cyanide plating and stripping solutions have no place in a small studio. Use cyanide-free alternatives."
+    },
+    {
+     "t": "Plan disposal",
+     "d": "Collect spent pickle, patina, plating and etching solutions separately and take them to hazardous waste collection as your local authority directs. Don't pour them down the drain."
+    },
+    {
+     "t": "Know the rules",
+     "d": "Australia: WHS Regulations require SDS, labels using the GHS system and a hazardous chemicals register for workplaces. UK: COSHH and CLP labelling. US: OSHA Hazard Communication Standard. Even a home studio benefits from the same habits."
+    }
+   ],
+   "specs": [
+    [
+     "Families",
+     "Acids / bases / oxidisers / flammables, apart"
+    ],
+    [
+     "Containers",
+     "Original or clearly labelled, never food containers"
+    ],
+    [
+     "SDS",
+     "One for every product"
+    ],
+    [
+     "Disposal",
+     "Hazardous waste collection"
+    ],
+    [
+     "Rules",
+     "AU: WHS Regs and GHS; UK: COSHH and CLP; US: OSHA HazCom"
+    ]
+   ],
+   "pitfalls": [
+    "Storing ammonia next to acids or bleach.",
+    "Unlabelled jars of clear liquid.",
+    "Chemicals kept on open shelves within children's reach.",
+    "Pouring waste down the sink."
+   ],
+   "tips": [
+    "Date every container when opened; liver of sulphur and some patinas expire.",
+    "Keep a printed one-page first-aid card for each chemical by the cupboard.",
+    "Buy small sizes; large stocks become waste."
+   ],
+   "safety": [
+    "Never mix bleach with ammonia or acids: toxic gases form.",
+    "Keep oxidisers away from solvents and fuel.",
+    "Poisons information: 13 11 26 in Australia; NHS 111 in the UK; 1-800-222-1222 in the US."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "pickle-acid-handling",
+    "patina-chemistry",
+    "fire-safety-bench",
+    "workshop-safety"
+   ],
+   "prereqs": [
+    "workshop-safety"
+   ],
+   "practice": [
+    "Make a chemical inventory with the hazard and location of each item.",
+    "Collect the SDS for everything you own.",
+    "Reorganise your storage by family with spill trays."
+   ],
+   "checks": [
+    "Every container is labelled and dated.",
+    "Families are stored apart on trays.",
+    "SDS are on hand for every product.",
+    "Waste has a disposal route."
+   ],
+   "why": "Most workshop chemical accidents come from mixing: a leak or spill reaching an incompatible chemical, or a mislabelled container used for the wrong job. Separating families and labelling everything removes both causes.",
+   "variations": [
+    "Flammable liquids cabinets for solvents.",
+    "Ventilated chemical cupboards.",
+    "Digital SDS and inventory apps.",
+    "Shared-studio chemical registers."
+   ],
+   "figs": [
+    {
+     "cap": "Separate chemical families so a leak or spill can't start a reaction. Keep the safety data sheet for each product next to it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "Store by family, apart, each with spill tray and label",
+       "x": 160,
+       "y": 14,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        12,
+        30,
+        70,
+        100
+       ],
+       "s": "ember",
+       "w": 1.5,
+       "f": "ember",
+       "o": 0.15
+      },
+      {
+       "t": "Acids",
+       "x": 47,
+       "y": 50,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        26,
+        70,
+        16,
+        40
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        50,
+        78,
+        16,
+        32
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "pickle, nitric,",
+       "x": 42,
+       "y": 146,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "r": [
+        88,
+        30,
+        70,
+        100
+       ],
+       "s": "blue",
+       "w": 1.5,
+       "f": "blue",
+       "o": 0.15
+      },
+      {
+       "t": "Bases",
+       "x": 123,
+       "y": 50,
+       "c": "blue",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        102,
+        70,
+        16,
+        40
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        126,
+        78,
+        16,
+        32
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "ammonia, LOS,",
+       "x": 123,
+       "y": 146,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "r": [
+        164,
+        30,
+        70,
+        100
+       ],
+       "s": "gold",
+       "w": 1.5,
+       "f": "gold",
+       "o": 0.15
+      },
+      {
+       "t": "Oxidisers",
+       "x": 199,
+       "y": 50,
+       "c": "gold",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        178,
+        70,
+        16,
+        40
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        202,
+        78,
+        16,
+        32
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "nitrates,",
+       "x": 199,
+       "y": 146,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "r": [
+        240,
+        30,
+        70,
+        100
+       ],
+       "s": "red",
+       "w": 1.5,
+       "f": "red",
+       "o": 0.15
+      },
+      {
+       "t": "Flammables",
+       "x": 275,
+       "y": 50,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        254,
+        70,
+        16,
+        40
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        278,
+        78,
+        16,
+        32
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "alcohol, acetone,",
+       "x": 278,
+       "y": 146,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "t": "never store acids with bases, or oxidisers with flammables",
+       "x": 160,
+       "y": 170,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "sulphuric",
+       "x": 42,
+       "y": 155,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "t": "lacquer",
+       "x": 278,
+       "y": 155,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "t": "soda",
+       "x": 123,
+       "y": 155,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "t": "peroxide",
+       "x": 199,
+       "y": 155,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      }
+     ]
+    }
+   ],
+   "vq": "chemical storage safety jewelry studio"
+  }
+ ],
+ "paths": [
+  {
+   "id": "safe-workshop",
+   "name": "A safe workshop",
+   "glyph": "⛨",
+   "accent": "FF8A30",
+   "blurb": "Air, acids, dust, fire and chemicals: set up a workshop you can work in for decades.",
+   "steps": [
+    "workshop-safety",
+    "ventilation-extraction",
+    "pickle-acid-handling",
+    "dust-investment-hazards",
+    "fire-safety-bench",
+    "chemical-storage"
+   ]
+  }
+ ]
+}

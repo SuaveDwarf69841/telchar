@@ -1158,7 +1158,7 @@
   {
    "id": "shank-repair",
    "discipline": "gold",
-   "title": "Replacing a worn ring shank",
+   "title": "Re-shanking: half and full shanks",
    "level": 3,
    "time": "1–3 hours",
    "summary": "Cutting away the thin, worn bottom of a ring and soldering in a new piece of matching metal, called a half shank. It is one of the most common workshop repairs, and it keeps the original head and stones.",
@@ -1179,6 +1179,10 @@
      "t": "Judge the wear",
      "d": "Measure the shank thickness at the bottom with a calliper. When it's under about 1 mm, or cracked, it should be replaced. A half shank replaces the worn bottom half; a full shank replaces it all.",
      "f": 0
+    },
+    {
+     "t": "Half or full shank",
+     "d": "A half shank replaces the worn bottom half and is the usual repair. A full shank replaces everything below the head; choose it when the sides are worn too, when the shoulders are cracked, or when the ring also needs a big size change. Full re-shanking is close to making a new ring, so price it accordingly."
     },
     {
      "t": "Protect the stones",
@@ -1208,6 +1212,10 @@
     {
      "t": "Blend and finish",
      "d": "File the joins flush, blend the profile, and polish so the repair can't be seen."
+    },
+    {
+     "t": "Platinum shanks",
+     "d": "Platinum shanks are best welded or joined with high-temperature platinum solder (about 1200 °C or higher) rather than low-temperature white solders, which can polish out of the seam and leave a dark line. Keep tools used on platinum separate, and use the right shade of eye protection for platinum heat."
     }
    ],
    "specs": [
@@ -1222,17 +1230,27 @@
     [
      "Cut",
      "Where the shank is still full thickness"
+    ],
+    [
+     "Replace when",
+     "Under about 1 mm at the bottom, or cracked"
+    ],
+    [
+     "Platinum",
+     "Weld or use high-temperature platinum solder"
     ]
    ],
    "pitfalls": [
     "Mismatched alloy shows as a colour band.",
     "Heat reaching the head loosens or damages stones.",
-    "Joints with gaps crack later in wear."
+    "Joints with gaps crack later in wear.",
+    "Mixing a nickel white gold shank with a palladium white gold head, which differ in colour and working."
    ],
    "tips": [
     "Resize at the same time as replacing the shank if needed.",
     "Measure the old shank's width at its thickest point to match the new piece.",
-    "Use a harder solder for the shank joints than any later repair will need."
+    "Use a harder solder for the shank joints than any later repair will need.",
+    "Use a slightly heavier new shank than the original if the owner wears the ring daily; it will last much longer."
    ],
    "safety": [
     "Pickle-wet rings spit when reheated: dry first.",
@@ -1408,7 +1426,14 @@
      ]
     }
    ],
-   "vq": "Replacing a worn ring shank jewelry tutorial"
+   "vq": "Replacing a worn ring shank jewelry tutorial",
+   "why": "A ring shank wears thinnest at the bottom because that is where it rubs on everything the hand touches. Replacing only the worn part keeps the original head and stones, and stepped or angled joins give a longer seam that spreads the load on the joint.",
+   "variations": [
+    "Full re-shanking with a new profile or comfort fit.",
+    "Laser-welded half shanks with no torch heat near the stones.",
+    "Adding sizing beads or a sizing bar while the shank is off.",
+    "Two-colour shanks, with a white metal head on a yellow shank."
+   ]
   },
   {
    "id": "cold-enamel",

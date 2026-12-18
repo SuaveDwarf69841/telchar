@@ -1,0 +1,1220 @@
+{
+ "techniques": [
+  {
+   "id": "annealing-schedules",
+   "discipline": "silver",
+   "title": "Annealing schedules by alloy",
+   "level": 2,
+   "time": "Minutes per anneal",
+   "summary": "Each alloy softens at its own temperature and wants its own cooling: some must be quenched at once, some must cool before quenching, and some crack if you get it wrong. This guide gives working schedules for silver, copper alloys, coloured and white golds, platinum and palladium, and how often to anneal.",
+   "tools": [
+    "Torch with a soft, bushy flame",
+    "Annealing pan with pumice or a charcoal block",
+    "Kiln (optional, for repeatable anneals)",
+    "Quench bowl of water",
+    "Tongs (copper or stainless)",
+    "Dim corner or a shade to judge colour"
+   ],
+   "materials": [
+    "Firescale preventer or flux for sterling (optional)",
+    "Pickle"
+   ],
+   "steps": [
+    {
+     "t": "Know when to anneal",
+     "d": "Anneal when metal starts to resist, spring back or crack, or after about 50–60% reduction for most gold and silver (50% for red gold). Rolling, drawing, forging and bending all add up."
+    },
+    {
+     "t": "Dim the light",
+     "d": "Judge temperature by colour in a dim area. In daylight you will overheat; a 'dull red' should only just be visible in shade.",
+     "f": 0
+    },
+    {
+     "t": "Silver",
+     "d": "Sterling and fine silver: dull red, about 600–650 °C, held briefly; quench when the red has gone. Argentium: the same temperature, but let it cool until no glow remains, as it is fragile when hot."
+    },
+    {
+     "t": "Copper, brass, bronze",
+     "d": "Copper: dull red, about 400–650 °C; quench any time. Brass and bronze: dull red, then let the glow fade before quenching to avoid cracking."
+    },
+    {
+     "t": "Yellow, rose and green gold",
+     "d": "About 650–700 °C (low red) for 10 kt to 18 kt; quench as soon as the red has gone. Red and rose golds must be quenched promptly: slow cooling lets them harden and become brittle."
+    },
+    {
+     "t": "Nickel white gold",
+     "d": "About 700–750 °C (dull orange). Don't quench red-hot: cool to black heat (about 550 °C) or on a steel plate, then quench. Slow heating to about 300 °C first relieves stress and prevents cracking."
+    },
+    {
+     "t": "Platinum and palladium",
+     "d": "Platinum alloys anneal at a bright orange, about 950–1100 °C, with no flux. Palladium 950 anneals at a mild orange held for 10–30 seconds. Both can be quenched. Wear the dark eye protection you use for platinum."
+    },
+    {
+     "t": "Pickle and dry",
+     "d": "Pickle sterling, copper alloys and coloured golds. Rinse and dry before the next forming step."
+    }
+   ],
+   "specs": [
+    [
+     "Sterling / fine silver",
+     "600–650 °C, quench after red fades"
+    ],
+    [
+     "Argentium",
+     "600–650 °C, cool until no glow, then quench"
+    ],
+    [
+     "Copper",
+     "400–650 °C, quench any time"
+    ],
+    [
+     "Brass / bronze",
+     "450–650 °C, let glow fade, then quench"
+    ],
+    [
+     "Yellow / rose / green gold",
+     "≈ 650–700 °C, quench promptly"
+    ],
+    [
+     "Nickel white gold",
+     "≈ 700–750 °C, cool to ≈ 550 °C, then quench"
+    ],
+    [
+     "Platinum 950",
+     "≈ 950–1100 °C (bright orange), no flux"
+    ],
+    [
+     "Kiln hold",
+     "10–30 minutes; avoid hours (grain growth)"
+    ],
+    [
+     "Anneal after",
+     "≈ 50–60% reduction (50% red gold)"
+    ]
+   ],
+   "pitfalls": [
+    "Overheating in a bright room, causing grain growth (orange-peel surface) or even melting.",
+    "Quenching nickel white gold or Argentium red-hot and cracking it.",
+    "Slow-cooling rose gold, which hardens it instead of softening.",
+    "Annealing for too long in a kiln, which grows coarse grain.",
+    "Annealing silver over and over without protection, building deep firescale."
+   ],
+   "tips": [
+    "Use a marker or flux as a temperature guide: permanent marker burns off around the annealing range for silver.",
+    "Coil wire loosely so it heats evenly.",
+    "Anneal thin pieces in a pan of pumice, moving the flame, so edges don't overheat.",
+    "Write down how each alloy you buy behaves; makers' alloys differ."
+   ],
+   "safety": [
+    "Use tongs and quench away from your face; steam can scald.",
+    "Platinum's glow needs shade 4–5 eye protection.",
+    "Keep the soldering area clear of flammables."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "annealing",
+    "work-hardening",
+    "hardening-and-tempers",
+    "firescale-control",
+    "platinum",
+    "rolling-mill"
+   ],
+   "prereqs": [
+    "annealing"
+   ],
+   "practice": [
+    "Anneal sterling strips at a visible dull red and at bright red, then bend each and look at the surface for orange-peel.",
+    "Roll a copper strip 50% thinner, anneal, then roll again and note the difference in effort.",
+    "Cool two rose gold offcuts, one quenched and one air-cooled, and bend each."
+   ],
+   "checks": [
+    "The metal bends easily after annealing without cracking.",
+    "Surface stays smooth, with no orange-peel.",
+    "No cracks after quenching."
+   ],
+   "why": "Cold working tangles and multiplies defects in the metal's crystals, which makes it hard and springy. Heating lets new, defect-free crystals grow (recrystallisation), so the metal softens. Some alloys, such as rose gold, harden as they cool slowly because atoms arrange into an ordered pattern, so quickly quenching them freezes the soft state.",
+   "variations": [
+    "Kiln annealing with a timer for repeatable results.",
+    "Annealing in a reducing flame or inert atmosphere to limit oxidation.",
+    "Stress-relief annealing at lower temperature to stop cracking without full softening.",
+    "Annealing wire coils in a stainless tin with charcoal."
+   ],
+   "heat": [
+    [
+     "Copper anneal",
+     500,
+     "copper"
+    ],
+    [
+     "Sterling anneal",
+     625,
+     "silver"
+    ],
+    [
+     "Gold anneal",
+     675,
+     "gold"
+    ],
+    [
+     "White gold anneal",
+     730,
+     "silver"
+    ],
+    [
+     "Platinum anneal",
+     1000,
+     "ember"
+    ]
+   ],
+   "figs": [
+    {
+     "cap": "Typical annealing temperatures. Torch annealing runs slightly hotter for shorter times; in a kiln, hold about 10–30 minutes.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "Annealing temperature, °C",
+       "x": 160,
+       "y": 16,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "fine silver",
+       "x": 114,
+       "y": 40,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        198.3,
+        30,
+        23.5,
+        14
+       ],
+       "f": "#E8E8EC",
+       "o": 0.85
+      },
+      {
+       "t": "500–650 °C",
+       "x": 224.7,
+       "y": 40,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "sterling",
+       "x": 114,
+       "y": 57,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        213.9,
+        47,
+        7.8,
+        14
+       ],
+       "f": "#D8D8E0",
+       "o": 0.85
+      },
+      {
+       "t": "600–650 °C",
+       "x": 224.7,
+       "y": 57,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "Argentium",
+       "x": 114,
+       "y": 74,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        213.9,
+        64,
+        7.8,
+        14
+       ],
+       "f": "#C9D6E3",
+       "o": 0.85
+      },
+      {
+       "t": "600–650 °C",
+       "x": 224.7,
+       "y": 74,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "copper",
+       "x": 114,
+       "y": 91,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        182.6,
+        81,
+        39.1,
+        14
+       ],
+       "f": "#C07040",
+       "o": 0.85
+      },
+      {
+       "t": "400–650 °C",
+       "x": 224.7,
+       "y": 91,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "brass",
+       "x": 114,
+       "y": 108,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        190.4,
+        98,
+        31.3,
+        14
+       ],
+       "f": "#D8B840",
+       "o": 0.85
+      },
+      {
+       "t": "450–650 °C",
+       "x": 224.7,
+       "y": 108,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "yellow / rose gold",
+       "x": 114,
+       "y": 125,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        221.7,
+        115,
+        7.8,
+        14
+       ],
+       "f": "#E0B050",
+       "o": 0.85
+      },
+      {
+       "t": "650–700 °C",
+       "x": 232.6,
+       "y": 125,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "nickel white gold",
+       "x": 114,
+       "y": 142,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        229.6,
+        132,
+        7.8,
+        14
+       ],
+       "f": "#E4E4EA",
+       "o": 0.85
+      },
+      {
+       "t": "700–750 °C",
+       "x": 240.4,
+       "y": 142,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "platinum 950",
+       "x": 114,
+       "y": 159,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        268.7,
+        149,
+        23.5,
+        14
+       ],
+       "f": "#F2F2F6",
+       "o": 0.85
+      },
+      {
+       "t": "950–1100 °C",
+       "x": 265.7,
+       "y": 159,
+       "c": "muted",
+       "a": "e",
+       "z": 8
+      }
+     ]
+    }
+   ],
+   "vq": "annealing gold silver temperature quench"
+  },
+  {
+   "id": "hardening-and-tempers",
+   "discipline": "silver",
+   "title": "Work hardening, age hardening and tempers",
+   "level": 3,
+   "time": "Minutes to 2 hours",
+   "summary": "How to make finished pieces hard and springy instead of soft and bendable. Metal can be hardened by working it (hammering, drawing, tumbling) or, in sterling, Argentium and many golds, by heat treatment (age hardening). This guide explains both, and how to plan so the last soldering doesn't leave a ring soft.",
+   "tools": [
+    "Planishing hammer and steel block",
+    "Draw plate",
+    "Rolling mill",
+    "Rotary tumbler with steel shot",
+    "Kiln or oven with an accurate controller",
+    "Tongs and quench bowl"
+   ],
+   "materials": [
+    "Sterling, Argentium or gold stock",
+    "Hard-temper wire for pins and ear wires"
+   ],
+   "steps": [
+    {
+     "t": "Understand tempers",
+     "d": "Stock is sold dead soft, half hard or hard. Soft is for forming, hard for pins, ear wires and clasps. Every hammer blow, pass through the mill or pull through a draw plate moves metal toward hard."
+    },
+    {
+     "t": "Work-harden after the last heat",
+     "d": "Soldering anneals the area round it. Plan the last forming steps for after the last solder: planish a ring shank, twist a wire, draw an ear wire through one more hole, or tumble the finished piece."
+    },
+    {
+     "t": "Tumble to harden",
+     "d": "An hour or two in a tumbler with steel shot hardens the skin of the metal as well as burnishing it."
+    },
+    {
+     "t": "Age-harden sterling",
+     "d": "Heat to about 725–750 °C and hold so the copper dissolves, quench at once, then hold at about 280–300 °C for one to two hours. Sterling goes from about 60 HV to 120–140 HV. Solder joints made at about 700 °C still reach about 110–120 HV.",
+     "f": 0
+    },
+    {
+     "t": "Harden Argentium",
+     "d": "Air-cool or quench after annealing or soldering, then hold at 300 °C for about 2 hours and air-cool."
+    },
+    {
+     "t": "Harden gold",
+     "d": "Many yellow and rose golds can be age-hardened at about 250–300 °C after a quench from annealing; follow your alloy maker's data sheet."
+    },
+    {
+     "t": "Don't over-heat afterwards",
+     "d": "Soldering after age hardening softens the area again. Do hardening last, after all solder and before stone setting if the settings must stay workable."
+    },
+    {
+     "t": "Test",
+     "d": "Try bending a test strip treated alongside the piece, or press a sharp graver into it: harder metal resists more."
+    }
+   ],
+   "specs": [
+    [
+     "Annealed sterling",
+     "≈ 56–66 HV"
+    ],
+    [
+     "Age-hardened sterling",
+     "≈ 120–140 HV"
+    ],
+    [
+     "Max cold-worked sterling",
+     "≈ 180 HV"
+    ],
+    [
+     "Sterling age schedule",
+     "725–750 °C, quench, then ≈ 280–300 °C for 1–2 h"
+    ],
+    [
+     "Argentium",
+     "300 °C for 2 h, air-cool"
+    ],
+    [
+     "Tumble hardening",
+     "1–2 h in steel shot"
+    ]
+   ],
+   "pitfalls": [
+    "Soldering after hardening and losing it.",
+    "Ageing at too high a temperature or for too long (over-ageing), which softens again.",
+    "Hardening a piece that still needs forming or setting.",
+    "Using dead-soft wire for ear wires and pins."
+   ],
+   "tips": [
+    "Draw ear-wire wire through one or two extra holes to harden it.",
+    "Twist round wire a few turns to stiffen it, then straighten it.",
+    "Use a kitchen oven thermometer to check an oven before ageing in it; ovens can be 20–30 °C off.",
+    "Planish ring shanks after the last solder for a harder, longer-lasting band."
+   ],
+   "safety": [
+    "Kiln safety: long tongs, gloves, eye protection.",
+    "Quench away from your face."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "work-hardening",
+    "annealing-schedules",
+    "planishing",
+    "tumble-finishing",
+    "wire-drawing"
+   ],
+   "prereqs": [
+    "work-hardening",
+    "annealing"
+   ],
+   "practice": [
+    "Age-harden one of two identical sterling strips and compare how they bend.",
+    "Make two ear wires, one drawn hard and one annealed, and compare their springiness.",
+    "Planish half a soldered ring shank and compare it with the other half."
+   ],
+   "checks": [
+    "Pins and ear wires spring back when flexed.",
+    "Ring shanks resist bending by hand.",
+    "No soldering was done after hardening."
+   ],
+   "why": "Work hardening adds tangled crystal defects that block metal from sliding. Age hardening works differently: after a quench, the copper is trapped in the silver; gentle heat lets it form tiny particles that pin the crystals in place. Both are undone by annealing, which is why soldering softens finished work.",
+   "variations": [
+    "Spring tempering of gold pins.",
+    "Hardening by burnishing a bezel's top edge.",
+    "Magnetic pin tumbling for small pieces.",
+    "Using pre-hardened, half-hard stock for structural parts."
+   ],
+   "heat": [
+    [
+     "Age harden",
+     290,
+     "ember"
+    ],
+    [
+     "Solution heat",
+     740,
+     "silver"
+    ]
+   ],
+   "figs": [
+    {
+     "cap": "Sterling hardness in Vickers (HV). Cold work and age hardening both raise it; annealing resets it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "Sterling silver hardness, HV",
+       "x": 160,
+       "y": 16,
+       "c": "mith",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "annealed",
+       "x": 114,
+       "y": 44,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        170.4,
+        30,
+        9.0,
+        18
+       ],
+       "f": "#C9D6E3",
+       "o": 0.85
+      },
+      {
+       "t": "56–66 HV",
+       "x": 182.4,
+       "y": 44,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "age-hardened after solder",
+       "x": 138.0,
+       "y": 65,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        219.0,
+        51,
+        9.0,
+        18
+       ],
+       "f": "#B0A080",
+       "o": 0.85
+      },
+      {
+       "t": "110–120 HV",
+       "x": 231.0,
+       "y": 65,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "age-hardened",
+       "x": 114,
+       "y": 86,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        228.0,
+        72,
+        18.0,
+        18
+       ],
+       "f": "#E0B050",
+       "o": 0.85
+      },
+      {
+       "t": "120–140 HV",
+       "x": 249.0,
+       "y": 86,
+       "c": "muted",
+       "a": "s",
+       "z": 8
+      },
+      {
+       "t": "heavily cold-worked",
+       "x": 114,
+       "y": 107,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        255.0,
+        93,
+        27.0,
+        18
+       ],
+       "f": "#C04A30",
+       "o": 0.85
+      },
+      {
+       "t": "150–180 HV",
+       "x": 252.0,
+       "y": 107,
+       "c": "muted",
+       "a": "e",
+       "z": 8
+      }
+     ]
+    }
+   ],
+   "vq": "age hardening sterling silver"
+  },
+  {
+   "id": "firescale-control",
+   "discipline": "finishing",
+   "title": "Firescale in depth: prevention and removal",
+   "level": 3,
+   "time": "Built into every soldering session",
+   "summary": "Firescale (firestain) is copper oxide formed inside hot sterling and other copper alloys. It appears as purple-grey clouds after polishing and is hard to remove. This guide explains how it forms, and compares ways to prevent it, from flux coatings to alloys that resist it, and ways to remove it.",
+   "tools": [
+    "Torch with a soft, slightly reducing flame",
+    "Spray bottle or brush for preventer",
+    "Pickle",
+    "Sanding sticks and fine files",
+    "Bright lamp for inspection",
+    "Kiln with a controlled atmosphere (optional)"
+   ],
+   "materials": [
+    "Boric acid and denatured alcohol, or a commercial firescale preventer",
+    "Prips-type flux (borax, boric acid and trisodium phosphate in water)",
+    "Fine silver or Argentium for comparison"
+   ],
+   "steps": [
+    {
+     "t": "Know how it forms",
+     "d": "At red heat, oxygen diffuses into sterling and oxidises copper below the surface. The longer and hotter the heat, the deeper it goes. Pickle removes only the surface oxide, leaving the firescale layer hidden under a white, copper-depleted skin.",
+     "f": 0
+    },
+    {
+     "t": "Coat before every heat",
+     "d": "Dip or brush the whole piece in boric acid in alcohol and burn the alcohol off, or spray on Prips-type flux while the piece is warm, so a glassy coat keeps oxygen out."
+    },
+    {
+     "t": "Heat fast and soft",
+     "d": "Use a large, slightly reducing flame, bring the piece up quickly and get off it as soon as the solder flows. Long, repeated heats grow firescale."
+    },
+    {
+     "t": "Plan fewer heats",
+     "d": "Combine joints into as few solderings as possible. Use paste solder or pick soldering to cut heating time."
+    },
+    {
+     "t": "Check before finishing",
+     "d": "After pickling and a light pre-polish, look at the piece under a bright lamp from a low angle. Firescale shows as grey or purple clouds or patches."
+    },
+    {
+     "t": "Remove it, or leave it hidden",
+     "d": "Sand or file below the layer with fine abrasives, keeping edges and shapes crisp. On thin or detailed work, some makers instead keep the white fine-silver skin intact and use it as the finish, with satin or brass brushing."
+    },
+    {
+     "t": "Or avoid it",
+     "d": "Fine silver and Argentium do not firescale in the same way; use them where heavy soldering is planned. Controlled atmosphere annealing or soldering also prevents it."
+    }
+   ],
+   "specs": [
+    [
+     "Cause",
+     "Copper oxidising inside sterling at red heat"
+    ],
+    [
+     "Pickle",
+     "Removes surface oxide only"
+    ],
+    [
+     "Prevention",
+     "Flux coat, quick soft heats, fewer heats"
+    ],
+    [
+     "Preventer",
+     "Boric acid in alcohol, Prips flux, or commercial"
+    ],
+    [
+     "Removal",
+     "Sand below the layer"
+    ],
+    [
+     "Resistant metals",
+     "Fine silver, Argentium"
+    ]
+   ],
+   "pitfalls": [
+    "Pickling and polishing, then discovering firescale at the last stage.",
+    "Sanding through crisp edges, details or thin walls to remove it.",
+    "Long, cool, oxidising heats.",
+    "Repeated pickling to 'whiten' firescale, which only hides it until the next polish."
+   ],
+   "tips": [
+    "Look for firescale after the first pre-polish, not the final polish.",
+    "A lightly reducing flame leaves less oxide than an oxidising one.",
+    "Keep a firescaled scrap to compare against when you inspect.",
+    "Deliberately depletion-silver the surface for a white satin finish that hides old firescale."
+   ],
+   "safety": [
+    "Boric acid in alcohol is flammable: burn it off away from the bottle and with nothing else flammable nearby.",
+    "Trisodium phosphate and boric acid are irritants; wear gloves.",
+    "Pickle safety: never add water to acid; ventilate."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "firescale",
+    "silver-soldering",
+    "pickling",
+    "polishing-by-metal",
+    "annealing-schedules"
+   ],
+   "prereqs": [
+    "firescale",
+    "silver-soldering"
+   ],
+   "practice": [
+    "Heat two sterling strips five times, one with preventer and one without, then polish both and compare.",
+    "Sand off firescale from a test strip and measure how much thickness you lose.",
+    "Mix a Prips-type flux and use it on a full project."
+   ],
+   "checks": [
+    "No grey or purple clouds under a bright lamp from a low angle.",
+    "Edges and details are still crisp after removal.",
+    "Your heats are short and few."
+   ],
+   "why": "Silver lets oxygen pass into it when hot, and copper reacts with oxygen more readily than silver does, so copper oxide forms below the surface. A glassy flux coat keeps oxygen out; fine silver and Argentium have no copper (or protective germanium) to oxidise, so they stay clean.",
+   "variations": [
+    "Depletion silvering: build a deliberate fine-silver skin by repeated heating and pickling.",
+    "Argentium, which forms a protective germanium oxide.",
+    "Furnace work in nitrogen or argon.",
+    "Plating over firescale (a short-term cover, not a fix)."
+   ],
+   "figs": [
+    {
+     "cap": "Firescale in section: oxygen diffuses into hot sterling and oxidises the copper below the surface. Pickle only removes the surface oxide; the purple-grey layer underneath must be prevented or removed.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        40,
+        280,
+        100
+       ],
+       "f": "#D8D8E0",
+       "o": 0.35
+      },
+      {
+       "r": [
+        20,
+        40,
+        280,
+        8
+       ],
+       "f": "#202024",
+       "o": 0.9
+      },
+      {
+       "r": [
+        20,
+        48,
+        280,
+        22
+       ],
+       "f": "#5A5070",
+       "o": 0.6
+      },
+      {
+       "t": "surface oxide (pickle removes)",
+       "x": 160,
+       "y": 36,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "firescale: copper oxide inside the metal",
+       "x": 160,
+       "y": 64,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "sound sterling",
+       "x": 160,
+       "y": 110,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M60,10 L60,46 M120,10 L120,52 M180,10 L180,48 M240,10 L240,56",
+       "s": "ember",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "O₂ in at red heat",
+       "x": 310,
+       "y": 8,
+       "c": "ember",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "t": "prevent: flux coat, short heats",
+       "x": 160,
+       "y": 160,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "remove: sand below the layer",
+       "x": 160,
+       "y": 172,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "firescale prevention sterling silver prips flux"
+  },
+  {
+   "id": "solder-grades-flow",
+   "discipline": "silver",
+   "title": "Solder grades, flow and joint design",
+   "level": 2,
+   "time": "Built into every soldering job",
+   "summary": "Why there are hard, medium and easy solders, how far apart they melt, why solder flows into some joints and balls up beside others, and how to plan a piece so early joints don't reflow. Covers silver and gold solders, fluxes, joint gaps and solder forms.",
+   "tools": [
+    "Torch",
+    "Soldering block and third hand",
+    "Snips and a solder pick",
+    "Files for joint fitting",
+    "Fine marker for labelling solder"
+   ],
+   "materials": [
+    "Silver solders: hard, medium, easy (and extra easy)",
+    "Karat gold solders matched to your alloy",
+    "Flux suited to the solder (borax-based, paste or fluoride-free)",
+    "Paste solder (optional)"
+   ],
+   "steps": [
+    {
+     "t": "Know the ladder",
+     "d": "Silver solders step down by roughly 20–40 °C: hard flows about 745–780 °C, medium about 720–750 °C, easy about 700–725 °C, extra easy about 670–700 °C. Gold solders follow the karat: 18 ct yellow hard flows around 800 °C, easy around 720 °C. Exact figures vary by maker; check the label."
+    },
+    {
+     "t": "Plan the order",
+     "d": "Use the highest-flowing solder first and step down for later joints: hard, then medium, then easy. Use hard for anything that will be enamelled or heated many times."
+    },
+    {
+     "t": "Fit the joint",
+     "d": "Solder needs a tight, even gap, about 0.05–0.13 mm, roughly the thickness of paper. Too wide and it can't bridge; too tight with no gap and it can't enter. File joints until no light shows through.",
+     "f": 0
+    },
+    {
+     "t": "Flux and clean",
+     "d": "Clean the joint to bare metal and flux it. Solder only flows onto clean, fluxed, hot metal."
+    },
+    {
+     "t": "Heat the work, not the solder",
+     "d": "Heat the whole piece until the joint is at flow temperature; the solder will be pulled into the hottest part of the joint by capillary action. Heat from the side opposite the solder to draw it through.",
+     "f": 0
+    },
+    {
+     "t": "Watch for flow",
+     "d": "The solder flashes and runs along the seam as a bright line. Stop then: overheating eats the joint (pits) and burns off zinc."
+    },
+    {
+     "t": "Protect earlier joints",
+     "d": "Paint earlier joints with yellow ochre or a heat sink to keep them below their reflow point. Remember: solder that has flowed once melts a little higher next time."
+    },
+    {
+     "t": "Choose the form",
+     "d": "Chips (pallions) for general work, wire for long seams and pick soldering, sheet for sweat soldering, paste for production and awkward places."
+    }
+   ],
+   "specs": [
+    [
+     "Silver hard",
+     "≈ 745–780 °C flow"
+    ],
+    [
+     "Silver medium",
+     "≈ 720–750 °C flow"
+    ],
+    [
+     "Silver easy",
+     "≈ 700–725 °C flow"
+    ],
+    [
+     "Silver extra easy",
+     "≈ 670–700 °C flow"
+    ],
+    [
+     "Joint gap",
+     "≈ 0.05–0.13 mm (0.002–0.005 in) with paste flux"
+    ],
+    [
+     "Order",
+     "Hard, then medium, then easy"
+    ],
+    [
+     "Gold solders",
+     "Match karat and colour; hard ≈ 800 °C for 18 ct yellow"
+    ],
+    [
+     "Use cadmium-free",
+     "Always"
+    ]
+   ],
+   "pitfalls": [
+    "Gaps too wide, filled with lumps of solder.",
+    "Heating the solder directly so it balls up before the joint is hot.",
+    "Overheating, so solder pits and joints become brittle.",
+    "Mixed-up unlabelled solders.",
+    "Using cadmium-bearing old solder."
+   ],
+   "tips": [
+    "Mark solder sheet with H, M or E and keep it in labelled tubes.",
+    "Cut chips small; several small pallions flow better than one big one.",
+    "Use easy solder for repairs near stones or enamel.",
+    "Pick soldering puts solder exactly where it's needed."
+   ],
+   "safety": [
+    "Use only cadmium-free solder; cadmium fumes are toxic.",
+    "Ventilate: flux fumes, especially fluoride fluxes, are harmful.",
+    "Keep a fire-safe bench and quench bowl ready."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "silver-soldering",
+    "gold-soldering",
+    "solder-troubleshooting",
+    "solder-colour-matching",
+    "pick-soldering",
+    "sweat-soldering"
+   ],
+   "prereqs": [
+    "silver-soldering"
+   ],
+   "practice": [
+    "Make three butt joints with gaps of 0, 0.1 and 0.5 mm and compare the results.",
+    "Build a piece with three joints using hard, medium and easy in order without reflowing the first.",
+    "Heat-test three solder chips side by side on a sheet and watch the order they flow."
+   ],
+   "checks": [
+    "Each joint is a thin, continuous line with no pits or lumps.",
+    "Earlier joints didn't open during later solderings.",
+    "Seams are invisible after finishing."
+   ],
+   "why": "Solder is an alloy with a lower melting range than the metal it joins. Molten solder wets clean hot metal and is pulled into narrow gaps by capillary action, toward the heat. More zinc or tin lowers the flow point, which is how makers create the hard to easy ladder.",
+   "variations": [
+    "Fusing fine silver or Argentium without solder.",
+    "Laser and pulse-arc welding instead of solder.",
+    "Enamelling-grade hard solders that survive many firings.",
+    "Platinum and palladium solders graded by temperature."
+   ],
+   "heat": [
+    [
+     "Extra easy",
+     685,
+     "silver"
+    ],
+    [
+     "Easy",
+     712,
+     "silver"
+    ],
+    [
+     "Medium",
+     735,
+     "silver"
+    ],
+    [
+     "Hard",
+     762,
+     "silver"
+    ],
+    [
+     "18 ct hard",
+     800,
+     "gold"
+    ]
+   ],
+   "figs": [
+    {
+     "cap": "Capillary action: solder flows into a tight, clean, fluxed gap toward the heat. Too wide and it can't bridge; touching with no gap and it can't enter.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "too wide",
+       "x": 55,
+       "y": 22,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "just right",
+       "x": 160,
+       "y": 22,
+       "c": "green",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "no gap",
+       "x": 265,
+       "y": 22,
+       "c": "red",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "r": [
+        20,
+        40,
+        30,
+        90
+       ],
+       "f": "#D8D8E0",
+       "o": 0.6
+      },
+      {
+       "r": [
+        62,
+        40,
+        30,
+        90
+       ],
+       "f": "#D8D8E0",
+       "o": 0.6
+      },
+      {
+       "c": [
+        56,
+        40,
+        6
+       ],
+       "f": "#E8C46A"
+      },
+      {
+       "r": [
+        130,
+        40,
+        28,
+        90
+       ],
+       "f": "#D8D8E0",
+       "o": 0.6
+      },
+      {
+       "r": [
+        160,
+        40,
+        28,
+        90
+       ],
+       "f": "#D8D8E0",
+       "o": 0.6
+      },
+      {
+       "r": [
+        158,
+        40,
+        2,
+        90
+       ],
+       "f": "#E8C46A"
+      },
+      {
+       "r": [
+        236,
+        40,
+        29,
+        90
+       ],
+       "f": "#D8D8E0",
+       "o": 0.6
+      },
+      {
+       "r": [
+        265,
+        40,
+        29,
+        90
+       ],
+       "f": "#D8D8E0",
+       "o": 0.6
+      },
+      {
+       "c": [
+        265,
+        36,
+        5
+       ],
+       "f": "#E8C46A"
+      },
+      {
+       "t": "solder balls up",
+       "x": 55,
+       "y": 148,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "≈ 0.05–0.13 mm",
+       "x": 160,
+       "y": 148,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "sits on top",
+       "x": 265,
+       "y": 148,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M160,172 L160,136",
+       "s": "ember",
+       "w": 1.2
+      },
+      {
+       "t": "heat from below pulls solder through",
+       "x": 160,
+       "y": 176,
+       "c": "ember",
+       "a": "m",
+       "z": 8
+      }
+     ]
+    }
+   ],
+   "vq": "hard medium easy solder order jewelry"
+  }
+ ],
+ "paths": [
+  {
+   "id": "metal-sense",
+   "name": "Metal sense",
+   "glyph": "⚗",
+   "accent": "FF8A30",
+   "blurb": "How metal behaves in the fire and under the hammer: annealing, hardening, firescale and solder.",
+   "steps": [
+    "metals-and-alloys",
+    "annealing-schedules",
+    "hardening-and-tempers",
+    "solder-grades-flow",
+    "firescale-control"
+   ]
+  }
+ ]
+}
