@@ -319,7 +319,14 @@
      ]
     }
    ],
-   "vq": "investing flask burnout casting"
+   "vq": "investing flask burnout casting",
+   "why": "Investment sets around the wax as a heat-proof shell. Mixing to the exact ratio and removing bubbles gives a strong, smooth mould, and a full, slow burnout removes every trace of wax and carbon so the metal fills a clean cavity.",
+   "variations": [
+    "Vacuum both the mix and the poured flask to remove bubbles.",
+    "Use a resin-specific burnout schedule for 3D-printed models.",
+    "Hold flasks at casting temperature for silver and slightly hotter for gold.",
+    "Use bonded investment for platinum and high-temperature metals."
+   ]
   },
   {
    "id": "crucible-melting",
@@ -579,7 +586,14 @@
      ]
     }
    ],
-   "vq": "melting silver crucible torch"
+   "vq": "melting silver crucible torch",
+   "why": "A reducing flame and flux protect molten metal from oxygen, so it stays clean and bright. Melting fully and pouring as soon as it rolls freely gives a melt that flows well without picking up gas from overheating.",
+   "variations": [
+    "Use an electric melter for precise temperature control.",
+    "Keep separate crucibles for each metal.",
+    "Glaze a new crucible with borax before first use.",
+    "Use a graphite stirring rod to mix alloys evenly."
+   ]
   },
   {
    "id": "wax-injection",
@@ -880,7 +894,14 @@
      ]
     }
    ],
-   "vq": "wax injector jewelry"
+   "vq": "wax injector jewelry",
+   "why": "Molten wax pushed under pressure fills every part of a rubber mould's cavity. The right temperature keeps it fluid long enough to fill, the right pressure stops it flashing out of the seams, and cooling lets it harden before removal.",
+   "variations": [
+    "Use vacuum injectors for fine, detailed moulds.",
+    "Choose harder waxes for thin, delicate parts.",
+    "Dust moulds with talc or release spray for easier removal.",
+    "Inject several waxes and pick the best for casting."
+   ]
   },
   {
    "id": "rtv-moulds",
@@ -1194,7 +1215,14 @@
      ]
     }
    ],
-   "vq": "RTV silicone mold jewelry"
+   "vq": "RTV silicone mold jewelry",
+   "why": "RTV silicone cures at room temperature by a chemical reaction, so it can copy models that would melt or burn in a vulcaniser. It flows into fine detail and stays flexible so the model and copies come out cleanly.",
+   "variations": [
+    "Make two-part moulds with registration keys for complex shapes.",
+    "Use RTV moulds to copy resin prints for production waxes.",
+    "Degas silicone in a vacuum chamber for bubble-free moulds.",
+    "Brush on a thin first coat to capture fine detail."
+   ]
   },
   {
    "id": "tufa-casting",
