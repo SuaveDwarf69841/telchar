@@ -869,6 +869,131 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "A burnisher copies its own surface: keep it mirror-polished, or every scratch on it is pressed into the work.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        25,
+        96,
+        120,
+        14
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M45 88 Q85 74 125 88",
+       "s": "steel",
+       "w": 5
+      },
+      {
+       "t": "mirror-polished tool",
+       "x": 85,
+       "y": 136,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "mirror line on metal",
+       "x": 85,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        195,
+        96,
+        120,
+        14
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M215 88 Q255 74 295 88",
+       "s": "steel",
+       "w": 5
+      },
+      {
+       "l": [
+        235,
+        96,
+        239,
+        88
+       ],
+       "s": "red",
+       "w": 1
+      },
+      {
+       "l": [
+        255,
+        96,
+        259,
+        88
+       ],
+       "s": "red",
+       "w": 1
+      },
+      {
+       "l": [
+        275,
+        96,
+        279,
+        88
+       ],
+       "s": "red",
+       "w": 1
+      },
+      {
+       "t": "scratched tool",
+       "x": 255,
+       "y": 136,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "scratches copied on",
+       "x": 255,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Burnishing jewelry tutorial",
@@ -877,6 +1002,9 @@
     "Use an agate burnisher on gold and gilded surfaces, which marks less than steel.",
     "Tumble pieces in steel shot to burnish every surface at once.",
     "Use a curved or pointed burnisher to reach inside rings and between claws."
+   ],
+   "pf": [
+    2
    ]
   },
   {
