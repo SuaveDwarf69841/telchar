@@ -340,7 +340,14 @@
      ]
     }
    ],
-   "vq": "prince of wales chain"
+   "vq": "prince of wales chain",
+   "why": "Each new link passes through the two before it, always in the same rotational direction, so the links stack into a continuous spiral. Keeping links the same size and the direction constant gives an even, strong rope.",
+   "variations": [
+    "Use oval links for a looser rope.",
+    "Make a double rope with links passing through three previous links.",
+    "Solder each link closed for strength, or leave unsoldered for practice.",
+    "Use a dowel or stick through the centre to hold the spiral while working."
+   ]
   },
   {
    "id": "foxtail-chain",
@@ -1115,7 +1122,14 @@
      ]
     }
    ],
-   "vq": "charcoal block casting"
+   "vq": "charcoal block casting",
+   "why": "Charcoal is soft enough to carve and burns slightly as the metal enters, using up oxygen and keeping the casting clean. Tight blocks, a funnel and vents let the metal fill the cavity before it freezes.",
+   "variations": [
+    "Carve open-face moulds for simple ingots and bars.",
+    "Press textures into charcoal before carving.",
+    "Use compressed charcoal blocks for smoother castings.",
+    "Reuse blocks a few times before they wear out."
+   ]
   },
   {
    "id": "gold-casting",
@@ -1382,7 +1396,14 @@
      ]
     }
    ],
-   "vq": "casting gold jewelry"
+   "vq": "casting gold jewelry",
+   "why": "Gold alloys melt and freeze at different temperatures from silver, so flask and metal temperatures must match the alloy. Clean metal, thick sprues and the right temperatures give dense castings without wasting expensive gold.",
+   "variations": [
+    "White gold needs higher temperatures and a different investment.",
+    "Use deoxidised casting grain for best results.",
+    "Cast rose gold and quench promptly to avoid brittleness.",
+    "Recover all sprue buttons and send leftover scrap for refining."
+   ]
   },
   {
    "id": "matting",
@@ -5741,7 +5762,14 @@
      ]
     }
    ],
-   "vq": "script engraving"
+   "vq": "script engraving",
+   "why": "Script reads as flowing writing when every letter shares the same slope and rhythm. Cutting the fine hairlines first, then widening the downstrokes into shades, mimics a pen's pressure and gives the thick-and-thin contrast the eye expects.",
+   "variations": [
+    "Copperplate gives formal, elegant inscriptions.",
+    "Use a simpler monoline script for small ring insides.",
+    "Add flourishes to capital letters for trophies and presentation pieces.",
+    "Bright-cut the shaded strokes for extra sparkle."
+   ]
   },
   {
    "id": "platinum-setting",
@@ -6041,7 +6069,14 @@
      ]
     }
    ],
-   "vq": "setting stones in platinum"
+   "vq": "setting stones in platinum",
+   "why": "Platinum is dense and tough, so it resists cutting and pushing but holds stones very securely once moved. Sharp, lubricated burs cut it cleanly, and firm, steady pressure is needed to close prongs that feel stiffer than gold.",
+   "variations": [
+    "Use dedicated platinum burs and pushers to avoid contamination.",
+    "Laser-weld platinum heads for strength with little heat.",
+    "Bead-set and pavé-set in platinum for fine diamond work.",
+    "Burnish tips to a bright, hard finish after setting."
+   ]
   }
  ]
 }
