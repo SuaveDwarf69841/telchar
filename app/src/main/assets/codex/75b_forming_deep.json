@@ -460,9 +460,94 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Sinking stretches the metal, so the deeper you go the thinner the centre gets. Stop at a moderate depth and raise for height instead of sinking further.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M20 76 L45 76 Q85 108 125 76 L150 76 L150 84 L125 84 Q85 116 45 84 L20 84 Z",
+       "f": "silver"
+      },
+      {
+       "t": "moderate depth",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "even wall thickness",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M190 66 L215 66 Q255 138 295 66 L320 66 L320 74 L295 74 Q255 140 215 74 L190 74 Z",
+       "f": "silver"
+      },
+      {
+       "c": [
+        255,
+        102,
+        7
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "sunk too deep",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "centre paper-thin, tears",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "sinking a dish silversmithing stump hammer"
+   "vq": "sinking a dish silversmithing stump hammer",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "anticlastic-forming",
