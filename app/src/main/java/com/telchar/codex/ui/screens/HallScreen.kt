@@ -31,6 +31,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
+import androidx.compose.foundation.layout.offset
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
@@ -77,6 +79,8 @@ fun HallScreen(nav: Nav) {
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             item {
+                Box(Modifier.fillMaxWidth().clipToBounds()) {
+                com.telchar.codex.ui.components.HeroSigil(Modifier.align(Alignment.TopEnd).offset(x = 70.dp, y = 44.dp))
                 Column(
                     Modifier
                         .statusBarsPadding()
@@ -121,6 +125,8 @@ fun HallScreen(nav: Nav) {
                         style = MaterialTheme.typography.bodyMedium,
                         color = Forge.Muted,
                     )
+                    com.telchar.codex.ui.components.BenchWord()
+                }
                 }
             }
             item(key = "status") { com.telchar.codex.ui.components.SmithStrip({ nav.tab("tree") }, Modifier.padding(horizontal = 16.dp).padding(bottom = 12.dp)) }

@@ -81,6 +81,9 @@ fun Plate(
         )
         .machinedEdge()
         .cornerWedge(accent)
+        // Light on the metal: a warm corner glow in the plate's accent and a soft top sheen.
+        .background(Brush.radialGradient(listOf(accent.copy(alpha = 0.09f), Color.Transparent), center = androidx.compose.ui.geometry.Offset.Zero, radius = 900f), PlateShape)
+        .background(Brush.verticalGradient(0f to Color.White.copy(alpha = 0.035f), 0.38f to Color.Transparent), PlateShape)
         .border(1.dp, Brush.linearGradient(listOf(accent.copy(alpha = 0.55f), Forge.Line, Forge.Line)), PlateShape)
         .hudCorner(accent)
     Column(

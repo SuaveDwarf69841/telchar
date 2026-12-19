@@ -141,3 +141,32 @@ h2,h3{text-wrap:balance}
 
 .fx-calm .screen.fx-enter>*,.fx-calm .tabs a.on svg,.fx-calm .fx-load svg,.fx-calm .fx-load i{animation:none}
 @media(prefers-reduced-motion:reduce){.screen.fx-enter>*,.tabs a.on svg,.fx-load svg,.fx-load i{animation:none}}
+
+/* ---------- Batch 5: surfaces, chips, the Hall's opening ---------- */
+/* Plates get light: a soft top sheen and a warm corner glow in their own accent, like polished metal under a bench lamp */
+.plate{background:radial-gradient(120% 90% at 0 0,color-mix(in srgb,var(--accent,var(--mith)) 9%,transparent),transparent 55%),
+  linear-gradient(180deg,rgba(255,255,255,.035),transparent 38%),linear-gradient(135deg,var(--panelhi),var(--panel))}
+.step{background-image:linear-gradient(180deg,rgba(255,255,255,.025),transparent 40%)}
+.step.done{background-image:radial-gradient(120% 120% at 0 50%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 60%)}
+
+/* Chips (forge timer, titles) were unstyled grey buttons: now bevelled tags that match the rest */
+.chip{min-height:36px;padding:6px 12px;border:1px solid color-mix(in srgb,var(--c,var(--mith)) 45%,transparent);background:color-mix(in srgb,var(--c,var(--mith)) 7%,var(--panel));
+  color:var(--c,var(--mith));font:12px var(--mono);letter-spacing:.3px;cursor:pointer;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px))}
+.chip.on{background:var(--c,var(--mith));color:var(--void);border-color:transparent}
+.timerbtns .chip{--c:var(--ember)}
+.timerbtns .chip{padding:6px 10px}
+
+/* Hall: an engraved sigil turning slowly behind the title, and a different bench word each day */
+.hero{position:relative;overflow:hidden}
+.fx-sigil{position:absolute;right:-70px;top:44px;width:170px;height:170px;pointer-events:none;opacity:.32;z-index:0}
+.fx-sigil .ring{fill:none;stroke:var(--mith);stroke-width:.6;stroke-dasharray:2 5;transform-origin:50% 50%;animation:fxturn 60s linear infinite}
+.fx-sigil .ring2{fill:none;stroke:var(--line);stroke-width:.8;stroke-dasharray:14 6;transform-origin:50% 50%;animation:fxturn 90s linear infinite reverse}
+.fx-sigil .hexo{fill:none;stroke:color-mix(in srgb,var(--mith) 50%,transparent);stroke-width:1}
+.fx-sigil .gem{fill:var(--ember);filter:drop-shadow(0 0 6px var(--ember));animation:fxgem 3.2s ease-in-out infinite}
+.hero>*:not(.fx-sigil){position:relative;z-index:1}
+.fx-word{display:flex;gap:10px;align-items:baseline;margin-top:12px;padding:8px 0 0;border-top:1px solid var(--line);font:italic 14px/1.45 var(--body);color:var(--silver)}
+.fx-word b{font:500 10px var(--mono);font-style:normal;letter-spacing:.8px;text-transform:uppercase;color:var(--ember);flex:none}
+@keyframes fxturn{to{transform:rotate(360deg)}}
+@keyframes fxgem{0%,100%{opacity:.75}50%{opacity:1}}
+.fx-calm .fx-sigil *{animation:none}
+@media(prefers-reduced-motion:reduce){.fx-sigil *{animation:none}}

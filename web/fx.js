@@ -191,6 +191,23 @@ function enter() {
   screen.classList.remove('fx-enter'); void screen.offsetWidth; screen.classList.add('fx-enter');
   clearTimeout(enter.t); enter.t = setTimeout(() => screen.classList.remove('fx-enter'), 700);
 }
-new MutationObserver(() => { enter(); feelPanel(); }).observe(screen, { childList: true });
+/* ---- Hall flourish: a turning sigil behind the title and a bench word that changes every day ---- */
+const WORDS = [
+  'Measure twice, saw once.', 'Clean metal takes solder; dirty metal takes time.', 'Let the file cut on the push stroke.',
+  'Heat the work, not the solder.', 'A sharp graver is a safe graver.', 'Anneal before it fights you.',
+  'Small, even blows move more metal than one big one.', 'Fit the joint first. Solder only fills a good fit.',
+  'Polish removes metal: be sure before you buff.', 'Rest your eyes every half hour.', 'A finished small piece beats a perfect plan.',
+  'Pickle is patient. So are you.', 'Saw with the whole blade, not the middle inch.', 'The bench pin is your third hand.',
+  'Mark it, check it, then cut it.', 'Every master kept a scrap box.', 'Quench the work, never the tool.',
+  'Slow is smooth, smooth is fast.', 'Ten minutes at the bench still counts.', 'Write down what went wrong. That is your next lesson.',
+];
+function hallFlourish() {
+  const hero = screen.querySelector('.hero'); if (!hero || hero.querySelector('.fx-sigil')) return;
+  hero.insertAdjacentHTML('afterbegin', `<svg class="fx-sigil" viewBox="0 0 100 100" aria-hidden="true"><circle class="ring" cx="50" cy="50" r="46"/><circle class="ring2" cx="50" cy="50" r="38"/>
+    <path class="hexo" d="M50 20l26 15v30L50 80 24 65V35z"/><path class="hexo" d="M50 30l17 10v20L50 70 33 60V40z"/><path class="gem" d="M50 41l6 9-6 9-6-9z"/></svg>`);
+  const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
+  hero.insertAdjacentHTML('beforeend', `<div class="fx-word"><b>Bench word</b><span>${WORDS[day % WORDS.length]}</span></div>`);
+}
+new MutationObserver(() => { enter(); hallFlourish(); feelPanel(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
