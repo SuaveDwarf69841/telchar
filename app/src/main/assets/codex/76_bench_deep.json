@@ -1458,9 +1458,186 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Let the speed do the cutting. Pushing hard heats the bur, dulls it and snaps fine shanks, often with the head flying off.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M35 36 L75 76 L67 84 L27 44 Z",
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        71,
+        80,
+        89,
+        98
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        91,
+        100,
+        4
+       ],
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "r": [
+        25,
+        106,
+        130,
+        14
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "t": "light touch, let it cut",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bur stays sharp and whole",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M205 36 L245 76 L237 84 L197 44 Z",
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        241,
+        80,
+        251,
+        90
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "l": [
+        266,
+        103,
+        284,
+        103
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        288,
+        102,
+        3.5
+       ],
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "r": [
+        195,
+        106,
+        130,
+        14
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M251 90 L253 92",
+       "s": "red",
+       "w": 3
+      },
+      {
+       "p": "M248 88 L256 96",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "l": [
+        191,
+        30,
+        205,
+        44
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M199 44 L205 44 L205 38",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "pressing hard",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "small bur snaps",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "flex shaft bur types jewelry"
+   "vq": "flex shaft bur types jewelry",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "drilling-deep",

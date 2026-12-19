@@ -2518,9 +2518,304 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Cross-section. For fusing without solder, the base should be about as thick as the granules so both reach the flash point together. A thin base melts first and sags or holes under the granules.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        29,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        41,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        53,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        65,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        77,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        89,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        101,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        113,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        125,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        137,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "r": [
+        19,
+        90,
+        132,
+        12
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "t": "base as thick as granules",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "granules fuse, base intact",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        199,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        211,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        223,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        235,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        247,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        259,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        271,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        283,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        295,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        307,
+        86,
+        5
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "p": "M189 90 L215 90 Q221 98 227 90 L263 90 Q271 100 279 90 L321 90 L321 93 L279 93 Q271 103 263 93 L227 93 Q221 101 215 93 L189 93 Z",
+       "f": "gold",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        271,
+        98,
+        3
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "t": "base thinner than granules",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "base melts and sags first",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "fusing granulation fine silver no solder"
+   "vq": "fusing granulation fine silver no solder",
+   "pf": [
+    2
+   ]
   },
   {
    "id": "portuguese-filigree",
