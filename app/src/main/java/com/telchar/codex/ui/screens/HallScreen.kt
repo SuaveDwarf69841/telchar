@@ -410,7 +410,17 @@ private fun NextMove(nav: Nav, featured: com.telchar.codex.data.Technique?) {
         if (done in 1 until p.steps.size) p.steps.firstOrNull { it !in mastered }?.let(codex::technique)?.let { p to it } else null
     } ?: codex.paths.firstOrNull()?.let { p -> p.steps.firstOrNull { it !in mastered }?.let(codex::technique)?.let { p to it } }
 
-    val move = when {
+    // Welcome back (fresh-start effect): after 3+ days away, greet and ask for one step only. Never count the gap.
+    val log by progress.log
+    val away = remember(log) {
+        val last = log.filterValues { it.active }.keys.maxOrNull()
+        last != null && last != com.telchar.codex.data.today() && runCatching {
+            val d = java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US).parse(last)!!
+            (System.currentTimeMillis() - d.time) / 86_400_000L >= 3
+        }.getOrDefault(false)
+    }
+
+    val picked = when {
         halfway != null -> {
             val done = halfway.steps.indices.count { "${halfway.id}#$it" in checks }
             val color = codex.discipline(halfway.discipline)?.let { Color(it.accent) } ?: Forge.Mithril
@@ -424,11 +434,15 @@ private fun NextMove(nav: Nav, featured: com.telchar.codex.data.Technique?) {
         featured != null -> Move("Today at the bench", featured.title, featured.time, "Open the guide ›", Forge.Gold, null) { nav.technique(featured.id) }
         else -> null
     } ?: return
+    val move = if (!away) picked else Move(
+        "Welcome back to the bench", picked.title, listOf("One step is plenty today.", picked.detail).filter { it.isNotBlank() }.joinToString(" "),
+        picked.action, picked.color, picked.fraction, picked.go,
+    )
 
     Plate(Modifier.padding(horizontal = 16.dp).testTag("next-move"), accent = move.color, onClick = move.go, padding = 18.dp) {
         Eyebrow("Your next move", color = move.color)
         Spacer(Modifier.height(10.dp))
-        Text(move.why, style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
+        Text(move.why, style = MaterialTheme.typography.labelMedium, color = if (away) Forge.Gold else Forge.Muted)
         Spacer(Modifier.height(2.dp))
         Text(move.title, style = MaterialTheme.typography.headlineSmall, color = Forge.Text, maxLines = 2)
         if (move.detail.isNotBlank()) {
