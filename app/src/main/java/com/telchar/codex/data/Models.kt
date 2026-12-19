@@ -63,7 +63,16 @@ data class Technique(
     val variations: List<String> = emptyList(),
     /** Right-and-wrong figures (indexes into figures) shown with the common failures. */
     val pitfallFigures: List<Int> = emptyList(),
+    /** Real photographs of the technique being done, bundled with the app. */
+    val photos: List<Photo> = emptyList(),
 )
+
+/**
+ * A real photograph, bundled in assets so it shows offline.
+ * [src] is the asset path (photos/<file>.jpg); [credit], [lic] and [url] say who took it,
+ * under what licence, and where the original lives (Wikimedia Commons).
+ */
+data class Photo(val src: String, val cap: String, val credit: String, val lic: String, val url: String)
 
 data class Era(
     val id: String,
