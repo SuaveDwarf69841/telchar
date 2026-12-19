@@ -624,7 +624,7 @@ function troubleSteps() {
   const beaten = ld(BEAT_KEY, []);
   causes.forEach((pl, i) => {
     pl.classList.add('fx-cause');
-    pl.querySelector('.grow')?.insertAdjacentHTML('beforeend', `<div class="fx-try"><button type="button" class="chip" data-fixed="${i}">That fixed it</button>${i < causes.length - 1 ? `<button type="button" class="chip fx-stuck" data-stuck="${i}">Still stuck › next cause</button>` : ''}</div>`);
+    pl.querySelector('.grow')?.insertAdjacentHTML('beforeend', `<div class="fx-try"><button type="button" class="chip" data-fixed="${i}">That fixed it</button>${i < causes.length - 1 ? `<button type="button" class="chip fx-stuck" data-stuck="${i}">Still stuck ›</button>` : ''}</div>`);
   });
   if (beaten.includes(m[1])) sec.insertAdjacentHTML('afterend', `<div class="fx-beat">◆ You've beaten this one before</div>`);
 

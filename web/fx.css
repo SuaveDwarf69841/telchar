@@ -427,3 +427,13 @@ a.plate.fx-seen > .eb, a.plate.fx-seen > .lab:first-child { padding-right: 68px;
 .fx-hands { flex-basis: 100%; width: 100%; margin-top: 8px; }
 .fx-hands .lab { color: var(--gold, #E8C46A); }
 .fx-closest .fx-dprog i { background: var(--gold, #E8C46A); box-shadow: 0 0 6px var(--gold, #E8C46A); }
+
+/* ---------- Batch 43: second consistency pass ---------- */
+/* Troubleshooter buttons sit side by side like every other chip row */
+.fx-try .chip { display: inline-flex; align-items: center; width: auto; }
+/* drill answers: multi-line options read left-aligned, letter pinned to the first line */
+.rcopt { align-items: flex-start; }
+.rcopt span { text-align: left; flex: 1; }
+.rcopt b { line-height: 1.5; }
+/* drill progress label gets the same breathing room as other section labels */
+.lab.pad:has(+ .bar) { margin-top: 10px; }
