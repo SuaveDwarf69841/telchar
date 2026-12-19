@@ -411,3 +411,14 @@ a.plate.fx-seen > .eb, a.plate.fx-seen > .lab:first-child { padding-right: 68px;
 .fx-lock .t { font: 600 14px/1.25 var(--body, sans-serif); color: var(--text, #E8EEF3); }
 .fx-lock .s { margin-top: 2px; font: 500 11px/1.35 var(--mono, monospace); letter-spacing: .04em; color: var(--muted, #8A9AAB); }
 .fx-lock .chip { flex: none; color: var(--mith, #5FE3D6); border-color: rgba(95,227,214,.55); }
+
+/* ---------- Batch 37: bench photos fit the plate look ---------- */
+/* a lone photo fills the row instead of sitting in a third of empty space */
+.benchph figure:only-child { flex: 1 1 100%; }
+.benchph figure:only-child img { height: 210px; }
+/* the same cut corner as every plate, and a soft lift on press */
+.benchph figure { clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px)); transition: transform var(--fx-fast, 120ms), border-color var(--fx-fast, 120ms); }
+.benchph figure:active { transform: scale(.985); border-color: var(--accent); }
+.benchph img { filter: saturate(.92) contrast(1.03); }
+/* snap to the padded edge, not the screen edge, so the first photo keeps its 16 px margin */
+.benchph { scroll-padding-inline: 16px; }
