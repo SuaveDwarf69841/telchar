@@ -576,7 +576,153 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Doublet in section. Lap the opal and the backing dead flat so the glue squeezes out to a hairline. Uneven faces leave a thick, bubbly glue layer you can see from the side.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        25,
+        90,
+        120,
+        20
+       ],
+       "f": "faint",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "l": [
+        25,
+        89,
+        145,
+        89
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "p": "M25 88 Q85 48 145 88 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1.2,
+       "o": 0.8
+      },
+      {
+       "t": "both faces lapped flat",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "hairline glue line",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M195 110 L195 96 Q225 88 255 98 Q285 106 315 94 L315 110 Z",
+       "f": "faint",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M195 96 Q225 88 255 98 Q285 106 315 94 L315 86 Q285 82 255 86 Q225 90 195 86 Z",
+       "f": "muted",
+       "s": "muted",
+       "w": 1,
+       "o": 0.7
+      },
+      {
+       "p": "M195 86 Q225 90 255 86 Q285 82 315 86 Q255 44 195 86 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1.2,
+       "o": 0.8
+      },
+      {
+       "c": [
+        223,
+        91,
+        2.5
+       ],
+       "f": "void",
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "c": [
+        273,
+        93,
+        3
+       ],
+       "f": "void",
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "c": [
+        295,
+        92,
+        2
+       ],
+       "f": "void",
+       "s": "silver",
+       "w": 0.8
+      },
+      {
+       "t": "uneven faces glued",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "thick glue line, bubbles",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
+   ],
+   "pf": [
+    1
    ]
   },
   {

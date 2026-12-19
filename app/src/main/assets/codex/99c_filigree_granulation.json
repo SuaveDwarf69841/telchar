@@ -819,9 +819,420 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Crucible in section, granules below. Bury each layer of pieces in charcoal powder so none touch. Pieces that touch melt together into pairs and oversized granules.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M25 36 L145 36 L135 102 L35 102 Z",
+       "f": "faint",
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "r": [
+        45,
+        48,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        67,
+        48,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        89,
+        48,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        111,
+        48,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        51,
+        64,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        73,
+        64,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        95,
+        64,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        117,
+        64,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        45,
+        80,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        67,
+        80,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        89,
+        80,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        111,
+        80,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        45,
+        122,
+        5
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        65,
+        122,
+        5
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        85,
+        122,
+        5
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        105,
+        122,
+        5
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        125,
+        122,
+        5
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "pieces spaced in charcoal",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "one sphere per piece",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M195 36 L315 36 L305 102 L205 102 Z",
+       "f": "faint",
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "r": [
+        215,
+        48,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        223,
+        51,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        245,
+        64,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        245,
+        68,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        271,
+        48,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        279,
+        52,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        235,
+        82,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        241,
+        84,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        275,
+        80,
+        10,
+        4
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        215,
+        122,
+        5
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        224,
+        122,
+        5
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        255,
+        122,
+        5
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        261,
+        116,
+        5
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        291,
+        122,
+        6.5
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "pieces touching",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "fused pairs and big blobs",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "making granules for granulation charcoal crucible"
+   "vq": "making granules for granulation charcoal crucible",
+   "pf": [
+    3
+   ]
   },
   {
    "id": "etruscan-granulation",
