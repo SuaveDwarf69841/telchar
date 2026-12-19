@@ -355,8 +355,8 @@ function searchHome() {
   const q = screen.querySelector('#q'), res = screen.querySelector('#results'); if (!q || !res || screen.querySelector('.fx-shome')) return;
   const home = document.createElement('div'); home.className = 'fx-shome';
   const recent = ld('telchar.recent', []);
-  home.innerHTML = `${recent.length ? `<div class="lab">Recent</div><div class="fx-chips">${recent.map(r => `<button class="fx-chip" data-q="${r.replace(/[&<>"']/g, '')}">↺ ${r.replace(/[&<>"']/g, '')}</button>`).join('')}</div>` : ''}
-    <div class="lab">Try</div><div class="fx-chips">${SUGGEST.map(w => `<button class="fx-chip" data-q="${w}">${w}</button>`).join('')}</div>
+  home.innerHTML = `${recent.length ? `<div class="sec fx-shsec"><div class="eb">Recent</div></div><div class="fx-chips">${recent.map(r => `<button class="fx-chip" data-q="${r.replace(/[&<>"']/g, '')}">↺ ${r.replace(/[&<>"']/g, '')}</button>`).join('')}</div>` : ''}
+    <div class="sec fx-shsec"><div class="eb">Try one</div></div><div class="fx-chips">${SUGGEST.map(w => `<button class="fx-chip" data-q="${w}">${w}</button>`).join('')}</div>
     <button class="fx-surprise" data-surprise><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z"/><path d="M12 8l2 4-2 4-2-4z"/></svg>
       <span><b>Surprise me</b><i>Open a random guide. Something new to learn today.</i></span></button>`;
   res.after(home);
