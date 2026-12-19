@@ -2140,9 +2140,333 @@
        "z": 8
       }
      ]
+    },
+    {
+     "cap": "Separate the clean bench from the hot, wet and dusty work, and keep a clear path out. Polishing grit in a stone seat and pickle fumes on steel tools are both layout problems.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        9,
+        30,
+        150,
+        108
+       ],
+       "f": "none",
+       "s": "faint",
+       "w": 1
+      },
+      {
+       "r": [
+        9,
+        106,
+        6,
+        28
+       ],
+       "f": "wood",
+       "s": "wood"
+      },
+      {
+       "t": "EXIT",
+       "x": 27,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "r": [
+        17,
+        36,
+        60,
+        30
+       ],
+       "f": "none",
+       "s": "mith",
+       "w": 1,
+       "o": 0.9
+      },
+      {
+       "t": "CLEAN",
+       "x": 47.0,
+       "y": 54.0,
+       "c": "mith",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "r": [
+        89,
+        36,
+        64,
+        30
+       ],
+       "f": "none",
+       "s": "ember",
+       "w": 1,
+       "o": 0.9
+      },
+      {
+       "t": "HOT",
+       "x": 121.0,
+       "y": 54.0,
+       "c": "ember",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "r": [
+        89,
+        74,
+        64,
+        28
+       ],
+       "f": "none",
+       "s": "blue",
+       "w": 1,
+       "o": 0.9
+      },
+      {
+       "t": "WET",
+       "x": 121.0,
+       "y": 91.0,
+       "c": "blue",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "r": [
+        17,
+        74,
+        60,
+        28
+       ],
+       "f": "none",
+       "s": "muted",
+       "w": 1,
+       "o": 0.9
+      },
+      {
+       "t": "DUST",
+       "x": 47.0,
+       "y": 91.0,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "l": [
+        19,
+        120,
+        155,
+        120
+       ],
+       "s": "green",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "r": [
+        141,
+        110,
+        8,
+        16
+       ],
+       "f": "red",
+       "s": "red"
+      },
+      {
+       "t": "zones apart, clear exit",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "extinguisher on the way out",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        179,
+        30,
+        150,
+        108
+       ],
+       "f": "none",
+       "s": "faint",
+       "w": 1
+      },
+      {
+       "r": [
+        179,
+        106,
+        6,
+        28
+       ],
+       "f": "wood",
+       "s": "wood"
+      },
+      {
+       "t": "EXIT",
+       "x": 197,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "r": [
+        187,
+        36,
+        136,
+        40
+       ],
+       "f": "none",
+       "s": "faint",
+       "w": 1
+      },
+      {
+       "t": "setting + polishing",
+       "x": 255,
+       "y": 52,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "t": "+ pickle + torch",
+       "x": 255,
+       "y": 66,
+       "c": "muted",
+       "a": "m",
+       "z": 7
+      },
+      {
+       "r": [
+        189,
+        86,
+        18,
+        12
+       ],
+       "f": "wood",
+       "s": "wood"
+      },
+      {
+       "r": [
+        213,
+        86,
+        18,
+        12
+       ],
+       "f": "wood",
+       "s": "wood"
+      },
+      {
+       "r": [
+        237,
+        86,
+        18,
+        12
+       ],
+       "f": "wood",
+       "s": "wood"
+      },
+      {
+       "r": [
+        261,
+        86,
+        18,
+        12
+       ],
+       "f": "wood",
+       "s": "wood"
+      },
+      {
+       "r": [
+        285,
+        86,
+        18,
+        12
+       ],
+       "f": "wood",
+       "s": "wood"
+      },
+      {
+       "r": [
+        309,
+        86,
+        18,
+        12
+       ],
+       "f": "wood",
+       "s": "wood"
+      },
+      {
+       "r": [
+        191,
+        108,
+        22,
+        18
+       ],
+       "f": "steel",
+       "s": "steel"
+      },
+      {
+       "t": "everything on one bench",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "boxes block the exit",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "jewelry studio workshop layout setup"
+   "vq": "jewelry studio workshop layout setup",
+   "pf": [
+    1
+   ]
   }
  ],
  "paths": [
