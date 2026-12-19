@@ -1297,9 +1297,159 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Push the polished graver through in one smooth stroke at a constant tilt. Stopping and restarting leaves chatter: a row of ridges that won't catch the light.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        56,
+        140,
+        70
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1,
+       "o": 0.35
+      },
+      {
+       "p": "M20 84 L150 84 L150 98 L20 98 Z",
+       "f": "silver",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "l": [
+        23,
+        88,
+        147,
+        88
+       ],
+       "s": "ink",
+       "w": 2
+      },
+      {
+       "t": "one steady push",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "even, mirror-bright facet",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        56,
+        140,
+        70
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1,
+       "o": 0.35
+      },
+      {
+       "p": "M190 84 L208 84 L208 98 L190 98 Z",
+       "f": "faint",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M209 86 L227 86 L227 96 L209 96 Z",
+       "f": "faint",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M228 83 L246 83 L246 99 L228 99 Z",
+       "f": "faint",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M247 87 L265 87 L265 95 L247 95 Z",
+       "f": "faint",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M266 84 L284 84 L284 98 L266 98 Z",
+       "f": "faint",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M285 86 L303 86 L303 96 L285 96 Z",
+       "f": "faint",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M304 82 L322 82 L322 100 L304 100 Z",
+       "f": "faint",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "t": "stop-start cut",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "chatter ridges, dull line",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "bright cut stone setting graver"
+   "vq": "bright cut stone setting graver",
+   "pf": [
+    3
+   ]
   },
   {
    "id": "casting-cleanup",

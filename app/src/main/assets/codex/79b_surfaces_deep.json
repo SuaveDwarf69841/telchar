@@ -1615,9 +1615,311 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Cross-section. Heat the base sheet until its surface flashes and the filings sink in. Aim at the filings and they melt into balls that sit on a cold base and knock off.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        25,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        37,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        49,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        61,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        73,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        85,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        97,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        109,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        121,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        133,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        145,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "r": [
+        15,
+        98,
+        140,
+        18
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M75 142 L85 120 L95 142 Z",
+       "f": "flame",
+       "s": "flame",
+       "w": 1
+      },
+      {
+       "t": "heat the base",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "filings sink in and fuse",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        195,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        209,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        223,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        237,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        251,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        265,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        279,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        293,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        307,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "r": [
+        185,
+        98,
+        140,
+        18
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M245 40 L255 72 L265 40 Z",
+       "f": "flame",
+       "s": "flame",
+       "w": 1
+      },
+      {
+       "t": "flame on the filings",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "they ball up, loose on top",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "fused silver filings texture sheet scrap"
+   "vq": "fused silver filings texture sheet scrap",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "sugared-granulated-texture",
