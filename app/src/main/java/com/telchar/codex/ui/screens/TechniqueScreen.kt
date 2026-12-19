@@ -503,6 +503,32 @@ fun TechniqueScreen(nav: Nav, id: String) {
             } // focus
         }
         com.telchar.codex.ui.components.ReadingProgress(list, color, Modifier.align(Alignment.TopCenter).statusBarsPadding())
+        // Once the outline row has scrolled away, a small Sections button keeps the jump list one tap away
+        val farDown by remember { androidx.compose.runtime.derivedStateOf { list.firstVisibleItemIndex > 4 } }
+        val entries = listOf("Steps", "Specs", "Tools", "Failures", "Safety", "Watch", "Related").filter { it in anchors }
+        if (!focus && farDown && entries.size > 1) {
+            var open by remember { androidx.compose.runtime.mutableStateOf(false) }
+            Box(Modifier.align(Alignment.BottomEnd).padding(end = 16.dp, bottom = 20.dp)) {
+                Row(
+                    Modifier
+                        .background(Forge.Deep.copy(alpha = 0.92f), com.telchar.codex.ui.components.SmallPlate)
+                        .border(1.dp, color.copy(alpha = 0.55f), com.telchar.codex.ui.components.SmallPlate)
+                        .clickable(onClickLabel = "Jump to a section") { open = true }
+                        .padding(horizontal = 14.dp, vertical = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text("≡  SECTIONS", style = MaterialTheme.typography.labelLarge, color = color)
+                }
+                androidx.compose.material3.DropdownMenu(expanded = open, onDismissRequest = { open = false }, containerColor = Forge.Deep) {
+                    entries.forEach { name ->
+                        androidx.compose.material3.DropdownMenuItem(
+                            text = { Text(if (name == "Steps" && t.steps.isNotEmpty()) "Steps  $doneSteps/${t.steps.size}" else name, color = if (name == "Safety") Forge.Rose else Forge.Text) },
+                            onClick = { open = false; anchors[name]?.let { at -> scope.launch { list.animateScrollToItem(at) } } },
+                        )
+                    }
+                }
+            }
+        }
     }
 }
 
