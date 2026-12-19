@@ -4958,9 +4958,118 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Two filigree halves from the side. Rub both rims on a flat abrasive until no light shows when they're held together. A wedge-shaped gap won't fill with solder.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M25 86 Q85 26 145 86 Z",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M25 88 Q85 148 145 88 Z",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "l": [
+        25,
+        87,
+        145,
+        87
+       ],
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "rims trued on a flat plate",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "seam closes, solders clean",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M195 84 Q255 26 315 80 Z",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M195 90 Q255 148 315 90 Z",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M195 84 L315 80 L315 90 L195 90 Z",
+       "f": "gold",
+       "s": "gold",
+       "w": 1,
+       "o": 0.8
+      },
+      {
+       "t": "rims not matched",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "light through the seam",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "hollow filigree bead two halves soldering"
+   "vq": "hollow filigree bead two halves soldering",
+   "pf": [
+    2
+   ]
   },
   {
    "id": "arrecada-earrings",

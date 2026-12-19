@@ -975,7 +975,126 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Stone profile with the lap above. Hold the dop rigid at the facet's exact angle so the lap meets it flat. Rocking rounds the junctions and the stone loses its sharp sparkle.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M25 116 L25 106 L49 76 L121 76 L145 106 L145 116 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1.5,
+       "o": 0.85
+      },
+      {
+       "l": [
+        49,
+        76,
+        61,
+        116
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        121,
+        76,
+        109,
+        116
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "r": [
+        35,
+        60,
+        100,
+        8
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "tool held rigid, flat",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "crisp facet edges",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M195 116 L195 106 Q203 88 221 78 Q225 76 231 76 L279 76 Q285 76 289 78 Q307 88 315 106 L315 116 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1.5,
+       "o": 0.85
+      },
+      {
+       "p": "M209 64 L301 56 L301 64 L209 72 Z",
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "rocking tool or lap",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "facet edges rounded",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
+   ],
+   "pf": [
+    1
    ]
   },
   {
