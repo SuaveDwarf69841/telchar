@@ -1175,7 +1175,175 @@
        "z": 11
       }
      ]
+    },
+    {
+     "cap": "Face-up (top) and side views. Match pairs by face-up diameter and proportions, not weight. A deep stone hides its weight below the girdle and looks smaller than a shallow one of the same carats.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        53,
+        56,
+        16
+       ],
+       "f": "blue",
+       "s": "silver",
+       "w": 1.2,
+       "o": 0.85
+      },
+      {
+       "p": "M37 96 L69 96 L65.8 90 L40.2 90 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "p": "M37 96 L53 120 L69 96 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "c": [
+        117,
+        56,
+        16
+       ],
+       "f": "blue",
+       "s": "silver",
+       "w": 1.2,
+       "o": 0.85
+      },
+      {
+       "p": "M101 96 L133 96 L129.8 90 L104.2 90 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "p": "M101 96 L117 120 L133 96 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "t": "same face-up size",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "and same depth",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        223,
+        56,
+        12
+       ],
+       "f": "blue",
+       "s": "silver",
+       "w": 1.2,
+       "o": 0.85
+      },
+      {
+       "p": "M211 96 L235 96 L232.6 90 L213.4 90 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "p": "M211 96 L223 134 L235 96 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "c": [
+        287,
+        56,
+        19
+       ],
+       "f": "blue",
+       "s": "silver",
+       "w": 1.2,
+       "o": 0.85
+      },
+      {
+       "p": "M268 96 L306 96 L302.2 90 L271.8 90 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "p": "M268 96 L287 110 L306 96 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "t": "same weight only",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "one looks much smaller",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
+   ],
+   "pf": [
+    1
    ]
   },
   {

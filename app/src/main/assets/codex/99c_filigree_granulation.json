@@ -2066,9 +2066,308 @@
        "z": 11
       }
      ]
+    },
+    {
+     "cap": "Cross-section. Use only enough copper-salt paste to wet the contact point. Excess floods between the granules as coppery webs that blur the pattern and stain.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        19,
+        90,
+        132,
+        14
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        33,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        47,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        61,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        75,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        89,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        103,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        117,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        131,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "t": "a touch of paste",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "tiny, clean contact points",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        189,
+        90,
+        132,
+        14
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        203,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        217,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        231,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        245,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        259,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        273,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        287,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        301,
+        83,
+        7
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "t": "too much paste",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "copper webs between grains",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M204 90 Q210 78 216 90 Z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1,
+       "o": 0.9
+      },
+      {
+       "p": "M218 90 Q224 78 230 90 Z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1,
+       "o": 0.9
+      },
+      {
+       "p": "M232 90 Q238 78 244 90 Z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1,
+       "o": 0.9
+      },
+      {
+       "p": "M246 90 Q252 78 258 90 Z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1,
+       "o": 0.9
+      },
+      {
+       "p": "M260 90 Q266 78 272 90 Z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1,
+       "o": 0.9
+      },
+      {
+       "p": "M274 90 Q280 78 286 90 Z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1,
+       "o": 0.9
+      },
+      {
+       "p": "M288 90 Q294 78 300 90 Z",
+       "f": "ember",
+       "s": "ember",
+       "w": 1,
+       "o": 0.9
+      }
+     ]
     }
    ],
-   "vq": "etruscan granulation copper hydroxide 22k gold"
+   "vq": "etruscan granulation copper hydroxide 22k gold",
+   "pf": [
+    3
+   ]
   },
   {
    "id": "fused-granulation",
