@@ -4726,9 +4726,167 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Kundan in section. Seat the stone level in warm lac before you build the foil collar. A tilted stone leaves one side too far from the frame for the foil to close.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M25 66 L25 122 L145 122 L145 66 L139 66 L139 116 L31 116 L31 66 Z",
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "r": [
+        31,
+        90,
+        108,
+        26
+       ],
+       "f": "wood",
+       "s": "wood",
+       "w": 1,
+       "o": 0.8
+      },
+      {
+       "l": [
+        45,
+        89,
+        125,
+        89
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M45 88 L125 88 L115 72 L55 72 Z",
+       "f": "red",
+       "s": "silver",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "p": "M31 66 L31 90 L45 90 L55 72",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M139 66 L139 90 L125 90 L115 72",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "stone level in the lac",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "foil collar closes evenly",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M195 66 L195 122 L315 122 L315 66 L309 66 L309 116 L201 116 L201 66 Z",
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "r": [
+        201,
+        90,
+        108,
+        26
+       ],
+       "f": "wood",
+       "s": "wood",
+       "w": 1,
+       "o": 0.8
+      },
+      {
+       "l": [
+        215,
+        96,
+        295,
+        82
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M215 95 L295 81 L282 66 L222 78 Z",
+       "f": "red",
+       "s": "silver",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "p": "M201 66 L201 90 L211 88",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M309 66 L309 82 L297 80 L285 64",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "stone tilted in the lac",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "collar gapes on one side",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "kundan meenakari jewellery making"
+   "vq": "kundan meenakari jewellery making",
+   "pf": [
+    1
+   ]
   }
  ],
  "paths": [
