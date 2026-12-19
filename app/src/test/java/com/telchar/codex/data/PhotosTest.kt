@@ -12,6 +12,8 @@ class PhotosTest {
         CodexRepository.parse(dir.listFiles()!!.filter { it.name.endsWith(".json") }.sortedBy { it.name }.map { it.readText() })
     }
 
+    private val sources = listOf("https://commons.wikimedia.org/wiki/File:", "https://www.metmuseum.org/art/collection/", "https://clevelandart.org/art/")
+
     @Test fun everyPhotoIsBundledAndCredited() {
         val photos = codex.techniques.flatMap { it.photos }
         assertTrue("guides carry real photos", photos.size >= 40)
@@ -20,7 +22,7 @@ class PhotosTest {
             assertTrue("${p.src} has a caption", p.cap.isNotBlank())
             assertTrue("${p.src} credits its author", p.credit.isNotBlank())
             assertTrue("${p.src} names its licence", p.lic.isNotBlank())
-            assertTrue("${p.src} links its source", p.url.startsWith("https://commons.wikimedia.org/wiki/File:"))
+            assertTrue("${p.src} links its source", sources.any { p.url.startsWith(it) })
         }
     }
 

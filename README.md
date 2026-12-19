@@ -62,3 +62,5 @@ Content lives in JSON so it can grow without touching code. Each technique can c
 App icon photo: "Blacksmith's fire" by David Whelan, released under CC0 (public domain dedication), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blacksmith%27s_fire_(30148481152).jpg).
 
 Lapidary guide photos come from Wikimedia Commons under free licences (CC0, public domain, CC BY and CC BY-SA). Each photo's author, licence and Commons page are listed in `app/src/main/assets/codex/45p_photos_lapidary.json` and shown with the photo in the app.
+
+Technique photos come from Wikimedia Commons under free licences (CC BY and CC BY-SA, listed in `99p_photos.json`), and from the open-access collections of [The Metropolitan Museum of Art](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access) and [The Cleveland Museum of Art](https://www.clevelandart.org/open-access) under CC0 (listed in `99q_photos_museums.json`). Each photo's credit, licence and source page are shown with it in the app.
