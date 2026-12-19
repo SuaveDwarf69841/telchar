@@ -28,11 +28,11 @@
     },
     {
      "t": "Make the wires",
-     "d": "Draw round wire for the frames, about 0.8 to 1.0 mm. For the filling, twist two fine wires of about 0.3 mm tightly together, anneal, and roll or hammer them flat so the twist shows as a bead pattern."
+     "d": "Draw round wire for the frames, about 1.0 to 1.2 mm. For the filling, twist two fine wires of about 0.3 mm tightly together, anneal, and roll or hammer them flat so the twist shows as a bead pattern."
     },
     {
      "t": "Build the frame",
-     "d": "Bend the frame wire into the outline of the band or panels, solder the joins with hard solder and flatten it on a steel block."
+     "d": "Bend the frame wire into the outline of the band, with cross bars every 5–8 mm so no cell is too long. Solder the joins with hard solder and flatten it on a steel block."
     },
     {
      "t": "Coil the fill",
@@ -44,12 +44,12 @@
     },
     {
      "t": "Solder with powder",
-     "d": "Sprinkle filigree solder powder over the flat assembly after fluxing, and heat evenly from underneath on a mesh so the whole panel reaches flow at once.",
+     "d": "Sprinkle filigree solder powder over the flat assembly after fluxing, and heat evenly from underneath on a mesh so the whole panel reaches flow at once. Use medium powder so the frame joints hold.",
      "f": 0
     },
     {
      "t": "Form the ring",
-     "d": "Anneal and carefully bend the panel around a ring mandrel with a rawhide mallet, keeping it flat across the width. Solder the shank closed with a lower-temperature solder."
+     "d": "Anneal and carefully bend the panel around a ring mandrel with a rawhide mallet, keeping it flat across the width. Bend it a little at a time from both ends towards the middle so the strain spreads. Solder the shank closed with easy solder."
     },
     {
      "t": "Clean and finish",
@@ -68,17 +68,29 @@
     [
      "Close",
      "Easy solder on a frame bar"
+    ],
+    [
+     "Cross bars",
+     "Every 5–8 mm along the band"
+    ],
+    [
+     "Fill solder",
+     "Medium powder"
     ]
    ],
    "pitfalls": [
     "Loose filling drops out when heated.",
     "Bending without annealing cracks solder joints.",
-    "Too much solder fills the lace and looks heavy."
+    "Too much solder fills the lace and looks heavy.",
+    "Long cells with no cross bars, which flatten when the band is bent round.",
+    "Bending the panel from one end only, so the strain tears one end open."
    ],
    "tips": [
     "Keep the filling slightly below the frame's top so the edges take the wear.",
     "A plain inner liner makes it more comfortable to wear.",
-    "Make the ring a half size larger than usual: filigree bands are wide and fit tighter."
+    "Make the ring a half size larger than usual: filigree bands are wide and fit tighter.",
+    "Make the band a quarter size larger than usual if it has no liner; open bands feel tighter.",
+    "A practice band in copper shows you where the panel wants to crack before you use silver."
    ],
    "safety": [
     "Ventilate when soldering: the many small joints mean repeated heating of flux, so keep fresh air moving past the bench.",
@@ -104,7 +116,8 @@
    "checks": [
     "The ring is round and the filling is secure.",
     "It is the right size.",
-    "No wire ends stick out to catch on clothing."
+    "No wire ends stick out to catch on clothing.",
+    "Pressed between two fingers, the band doesn't flex or click."
    ],
    "figs": [
     {
@@ -398,6 +411,23 @@
     "Add a soldered inner liner for comfort and strength.",
     "Combine a filigree band with a bezel-set stone on top.",
     "Use oxidised silver to make the lace pattern stand out."
+   ],
+   "heat": [
+    [
+     "Easy solder flows",
+     712,
+     "gold"
+    ],
+    [
+     "Medium solder flows",
+     735,
+     "ember"
+    ],
+    [
+     "Hard solder flows",
+     765,
+     "flame"
+    ]
    ]
   },
   {
@@ -1015,7 +1045,7 @@
     },
     {
      "t": "Drill the holes",
-     "d": "Drill the stringing holes in the top of each half before soldering. They also act as vents: air trapped in a closed bead expands when heated and can blow the joint apart."
+     "d": "Drill the stringing holes in the top of each half before soldering. They also act as vents: air trapped in a closed bead expands when heated and can blow the joint apart. A 1 mm hole is enough for most beads."
     },
     {
      "t": "Solder",
@@ -1043,6 +1073,14 @@
     [
      "Vent",
      "Drill before soldering"
+    ],
+    [
+     "Vent hole",
+     "≈ 1 mm"
+    ],
+    [
+     "Bead diameter",
+     "≈ 0.6–0.7 × disc diameter"
     ]
    ],
    "pitfalls": [
@@ -1053,7 +1091,8 @@
    "tips": [
     "Add granules or wire at the seam to hide it and add decoration.",
     "Rinse beads in water with baking soda after pickling to neutralise trapped pickle.",
-    "Drill the string hole before soldering the halves together; it also lets air escape while heating."
+    "Drill the string hole before soldering the halves together; it also lets air escape while heating.",
+    "Ancient hollow beads were often joined by fusing or colloidal soldering, not filled with solder, which is why their seams are so fine."
    ],
    "safety": [
     "Ventilate when soldering, and never heat a sealed bead without a vent hole, because trapped air can burst it.",
@@ -1263,7 +1302,8 @@
     "Make oval or lentil beads from shallow domes.",
     "Add soldered tube collars at the holes for strength.",
     "Fill hollow beads with a little solder for weight and sound."
-   ]
+   ],
+   "heat": null
   },
   {
    "id": "lemel-and-refining",
@@ -1310,7 +1350,7 @@
     },
     {
      "t": "Send to a refiner",
-     "d": "When you have enough, send each type to a refiner. They assay it and pay or credit you for the metal, minus a fee. Ask for the assay report.",
+     "d": "When you have enough, send each type to a refiner. They assay it and pay or credit you for the metal, minus a fee. Ask for the assay report, the minimum lot size and the fee schedule first: many refiners charge a flat fee for small lots, so saving up and sending once or twice a year usually pays better.",
      "f": 0
     },
     {
@@ -1330,6 +1370,14 @@
     [
      "Clean scrap",
      "Can often be reused"
+    ],
+    [
+     "Lot",
+     "Save up: small lots carry flat fees"
+    ],
+    [
+     "Polishing dust",
+     "Collect: often the richest sweep"
     ]
    ],
    "pitfalls": [
@@ -1340,7 +1388,8 @@
    "tips": [
     "Some jewellers keep their bench sweepings and floor mats for years before refining.",
     "Don't reuse very dirty filings in castings; send them to the refiner instead.",
-    "Keep a magnet in the lemel tray to pull out steel filings and bits of broken saw blade."
+    "Keep a magnet in the lemel tray to pull out steel filings and bits of broken saw blade.",
+    "Keep used sandpaper, polishing mops and vacuum bags in a lidded tub; refiners recover metal from them too."
    ],
    "safety": [
     "Polishing dust is fine; wear a dust mask when emptying the motor's dust collector.",
@@ -1691,7 +1740,8 @@
     "Keep separate pots for gold, silver and platinum.",
     "Send polishing sweeps and old buffs to the refiner too.",
     "Clean scrap can be remelted directly for ingots; dirty lemel should be refined."
-   ]
+   ],
+   "heat": null
   },
   {
    "id": "toggle-clasp",

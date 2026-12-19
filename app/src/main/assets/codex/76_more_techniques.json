@@ -59,6 +59,24 @@
     {
      "t": "Remove the waste",
      "d": "With an onglette, cut away the metal round the stone and between the beads without touching the beads, then finish with bright cuts (see bright-cutting)."
+    },
+    {
+     "t": "Lay out",
+     "d": "Mark the stone's centre with dividers or a centre punch and drill a pilot hole about half the stone's diameter, right through if you can, so light and cleaning reach the pavilion."
+    },
+    {
+     "t": "Cut the seat",
+     "d": "Open the hole with a 90° setting bur the stone's diameter until the girdle sits about 0.1 mm below the surface. Cut in short bursts and try the stone often."
+    },
+    {
+     "t": "Raise the beads",
+     "d": "With a sharp onglette graver, enter the metal about 0.3–0.5 mm from the edge of the seat, angled down, then lift the handle and push forward so a curl of metal rises and leans onto the girdle. Raise the first bead, then the one opposite, then the other two, checking the table stays level.",
+     "f": 0
+    },
+    {
+     "t": "Bright-cut",
+     "d": "With a flat graver, cut away the metal round the beads in clean, bright planes: a square, a star or a line of facets. Each cut should be one smooth stroke; two strokes leave a step that catches the light wrongly.",
+     "f": 0
     }
    ],
    "specs": [
@@ -81,6 +99,18 @@
     [
      "Pushers",
      "Copper or brass, never steel"
+    ],
+    [
+     "Bead raised from",
+     "About 0.3–0.5 mm back from the seat"
+    ],
+    [
+     "Raising order",
+     "First bead, then the one opposite"
+    ],
+    [
+     "Pilot drill",
+     "About ½ stone Ø"
     ]
    ],
    "pitfalls": [
@@ -88,13 +118,19 @@
     "Setting the stone too high, so the beads can't reach over it.",
     "Steel pushers that crack girdles.",
     "Cutting away beads during clean-up.",
-    "Worn burs without oil, which tear the seat."
+    "Worn burs without oil, which tear the seat.",
+    "A bead that only touches the girdle edge, not the crown, holds nothing and lets the stone lift out.",
+    "Bright-cutting into the base of a bead cuts it off.",
+    "Choosing a beading tool too small leaves a sharp, rough bead that snags."
    ],
    "tips": [
     "Practise raising beads on bare brass with no stones until every bead is the same size.",
     "Keep beading tools clean and polished; a dirty one leaves a dull bead.",
     "Hold the graver low and use body weight rather than wrist force.",
-    "Under a microscope you can see the sliver touching the girdle; it's worth the investment if you set a lot."
+    "Under a microscope you can see the sliver touching the girdle; it's worth the investment if you set a lot.",
+    "History: bead or grain setting (grain is the old name for a bead) was the everyday way to set small stones in Victorian and Edwardian gold, and Art Deco platinum made it crisp and precise.",
+    "Graver geometry: keep the onglette face polished and the heel about 0.3 mm long; a long heel won't follow curves.",
+    "Count beads aloud while you work a long row; a missed bead is the usual reason one stone falls out."
    ],
    "safety": [
     "Brace the graver hand and keep a thumb stop: a slip sends the point into your fingers."
@@ -552,7 +588,7 @@
     },
     {
      "t": "Cut the gap",
-     "d": "Saw the ring open and file the two faces parallel. The gap should be a little smaller than the stone's girdle diameter, so the ring must be sprung open to fit it."
+     "d": "Saw the gap at the top of the ring slightly narrower than the stone's girdle, so the shank must be sprung open to let the stone in. The amount of spring comes from the alloy maker's table; a typical figure is that the gap closes by a few tenths of a millimetre on the girdle."
     },
     {
      "t": "Cut the seats",
@@ -570,6 +606,15 @@
     {
      "t": "Advise the wearer",
      "d": "Tension rings can't be resized in the usual way: cutting, stretching or heating the shank releases the spring. Write this on the care card."
+    },
+    {
+     "t": "Choose the metal",
+     "d": "Use a metal that stays hard and springy: purpose-made, age-hardened gold or platinum alloys, titanium or stainless steel. The first tension ring, Niessing's Spannring of 1979, used a specially strengthened 18 ct gold. Ordinary sterling or annealed gold slowly relaxes and the stone falls out."
+    },
+    {
+     "t": "Cut the grooves",
+     "d": "Cut matching grooves into both faces of the gap with a hart bur or graver, exactly opposite each other and at the same height. The grooves should be deep enough to hold the girdle and a little of the crown and pavilion, so the stone is gripped on a wedge, not a point.",
+     "f": 0
     }
    ],
    "specs": [
@@ -596,6 +641,14 @@
     [
      "Resizing",
      "Not possible by ordinary methods"
+    ],
+    [
+     "First tension ring",
+     "Niessing Spannring, 1979"
+    ],
+    [
+     "Groove",
+     "Opposite, same height, grips girdle"
     ]
    ],
    "pitfalls": [
@@ -603,13 +656,17 @@
     "Seats at slightly different heights, so the stone tilts and grips on one edge.",
     "A flaw in the girdle at the seat position.",
     "Thin areas or solder joints that give over time.",
-    "Heating the ring after setting (for repair or sizing), which anneals it."
+    "Heating the ring after setting (for repair or sizing), which anneals it.",
+    "Grooves cut deeper on one side than the other leave the stone held on one face and it pops out under a knock.",
+    "Sizing or polishing heat after setting relaxes the metal's spring."
    ],
    "tips": [
     "Make your first tension ring in brass with a CZ, then pull the stone out with pliers to feel how much force it holds.",
     "A 'semi-tension' or tension-style setting, with a hidden bar or small claws, gives the look with far more security.",
     "Keep a record of your alloy, hardening and dimensions; consistency is what makes a tension design reliable.",
-    "Insurers sometimes treat tension rings as higher risk: mention it to customers."
+    "Insurers sometimes treat tension rings as higher risk: mention it to customers.",
+    "History: Friedrich Becker developed the idea at Niessing in the late 1960s; Steven Kretchmer patented hardened platinum and gold tension alloys around 1990.",
+    "A tension-style ring with a hidden bezel or side bar inside the gap gives the look with a safety net, and is the honest way to make it by hand in ordinary alloys."
    ],
    "safety": [
     "A stone that springs out of the seats when the ring is opened can fly across the room and into an eye. Wear eye protection and work over a tray.",
@@ -640,7 +697,8 @@
     "The table is level and centred between the faces.",
     "The stone can't be turned by hand.",
     "Both seats grip the stone along their whole length under the loupe.",
-    "After a week, the stone is still as tight."
+    "After a week, the stone is still as tight.",
+    "From above, the stone sits square to the shank and the grooves look identical on both sides."
    ],
    "why": "A ring opened by force behaves like a spring and pushes back with a force proportional to how far it was opened, as long as the metal isn't bent beyond its elastic limit. Hardened alloys have a high elastic limit, so they can store a large, lasting force; the tiny notches turn that force into a grip on the girdle, which only very hard, tough stones can take.",
    "variations": [
@@ -854,7 +912,7 @@
    "steps": [
     {
      "t": "Know the two types",
-     "d": "White gold is gold alloyed with whitening metals. Nickel white golds are hard, springy and whiter; palladium white golds are softer, more malleable and kinder to skin, but cost more. Many people react to nickel, and it's restricted in some countries.",
+     "d": "White gold is gold alloyed with whitening metals. Nickel white golds are hard, springy and whiter; palladium white golds are softer, more malleable and kinder to skin, but cost more. Annealed 18k nickel white is about 220 HV against about 135 HV for 18k yellow, which is why it springs back and cracks. In the EU and UK, items in prolonged skin contact must release under 0.5 µg of nickel per cm² per week, and many nickel whites can't meet it.",
      "f": 0
     },
     {
@@ -863,15 +921,15 @@
     },
     {
      "t": "Anneal correctly",
-     "d": "Nickel white gold is hard and can crack. Anneal it to a dull red, hold briefly and quench once the glow fades; don't work it while it's hard. Palladium white golds anneal like yellow gold."
+     "d": "Nickel white gold is hard and can crack. Anneal it at about 650 °C (cherry to dull red), hold briefly, then let it cool to black heat (below about 450 °C) before quenching: quenched from red it can crack. Don't work it while it's hard. Palladium white golds anneal like yellow gold."
     },
     {
      "t": "Use white solder",
-     "d": "Use white gold solder of the same carat. Nickel white solders flow higher and less easily, so heat the whole piece well and flux generously."
+     "d": "Use white gold solder of the same carat. Nickel white solders flow higher and less easily: 18k white easy melts at roughly 800–835 °C and hard at 890–900 °C, close to the metal itself. Heat the whole piece well, flux generously and keep the work in the flame's reducing zone."
     },
     {
      "t": "Watch for cracks",
-     "d": "Nickel white gold can crack in pickle or when soldered under stress. Anneal before soldering anything heavily worked, and inspect joints with a loupe."
+     "d": "Nickel white gold can crack in pickle or when soldered under stress (stress-corrosion or 'season' cracking). Anneal before soldering anything heavily worked, give a stress-relief anneal before the final pickle, and inspect joints with a loupe."
     },
     {
      "t": "Polish separately",
@@ -889,7 +947,7 @@
    "specs": [
     [
      "Anneal",
-     "Dull red, then quench at once"
+     "≈ 650 °C, cool to black heat, then quench"
     ],
     [
      "Solder",
@@ -898,21 +956,45 @@
     [
      "Finish",
      "Usually rhodium plated"
+    ],
+    [
+     "Hardness annealed",
+     "18k Ni white ≈ 220 HV; 18k yellow ≈ 135 HV"
+    ],
+    [
+     "18k Ni white melts",
+     "≈ 930–960 °C"
+    ],
+    [
+     "18k white hard solder",
+     "≈ 890–900 °C"
+    ],
+    [
+     "Rhodium plate",
+     "≈ 0.1–0.25 µm, re-plate every 1–2 years on rings"
+    ],
+    [
+     "EU nickel limit",
+     "0.5 µg/cm²/week (0.2 for piercing posts)"
     ]
    ],
    "pitfalls": [
-    "Slow cooling after annealing leaves nickel white gold brittle.",
+    "Quenching nickel white gold while it still glows, which can crack it.",
     "Yellow solder lines show clearly once the rhodium wears.",
-    "Nickel white gold in contact with skin can cause allergic reactions."
+    "Nickel white gold in contact with skin can cause allergic reactions.",
+    "Pickling heavily worked nickel white gold without a stress-relief anneal: it can crack in the pickle.",
+    "Expecting nickel white solder to flow like yellow: it needs more heat and a cleaner joint."
    ],
    "tips": [
     "Palladium white gold is the better choice for anyone with a nickel allergy.",
     "When sizing a plated ring, re-plate the whole ring so the colour matches.",
-    "Nickel white gold is harder and springier than yellow gold; anneal it more often and quench in water."
+    "Nickel white gold is harder and springier than yellow gold; anneal it more often and quench in water.",
+    "Sizing up a nickel white ring? Add metal rather than stretching it; stretched nickel white cracks."
    ],
    "safety": [
     "Use ventilation when melting nickel alloys; the fumes are harmful.",
-    "Nickel white gold is a common skin allergen; tell clients the alloy, and avoid breathing its grinding dust."
+    "Nickel white gold is a common skin allergen; tell clients the alloy, and avoid breathing its grinding dust.",
+    "Label nickel content clearly; it must not go into fresh piercings or posts in the EU and UK if it releases nickel."
    ],
    "eras": [
     "art-deco",
@@ -929,12 +1011,14 @@
    "practice": [
     "Make a white gold band and rhodium plate it.",
     "Size a white gold ring up by one size and blend the joint so it can't be seen before plating.",
-    "Polish two white gold scraps, plate only one, and compare the colours side by side under daylight."
+    "Polish two white gold scraps, plate only one, and compare the colours side by side under daylight.",
+    "Anneal two strips of nickel white: quench one from red and let the other reach black heat first, then bend both and compare under the loupe."
    ],
    "checks": [
     "The band has no cracks.",
     "Rhodium plating is even.",
-    "The colour under the plating is even, with no yellow patches at joints."
+    "The colour under the plating is even, with no yellow patches at joints.",
+    "Polished joints show no yellow or grey line before plating."
    ],
    "figs": [
     {
@@ -1114,6 +1198,28 @@
     "Leave palladium white unplated for a warm, natural grey.",
     "Use platinum for a naturally white metal that needs no plating.",
     "Some modern white golds are bright enough to wear without rhodium."
+   ],
+   "heat": [
+    [
+     "Anneal 18k nickel white",
+     650,
+     "muted"
+    ],
+    [
+     "Quench nickel white once below",
+     450,
+     "muted"
+    ],
+    [
+     "18k white hard solder flows",
+     900,
+     "flame"
+    ],
+    [
+     "18k nickel white starts to melt",
+     930,
+     "red"
+    ]
    ]
   },
   {
@@ -1142,7 +1248,7 @@
     },
     {
      "t": "Make or buy powder",
-     "d": "Buy filigree solder powder, or file a stick of solder into fine filings and mix them with a little powdered flux.",
+     "d": "Buy filigree solder powder, or file a clean stick of hard or medium solder with a coarse file over clean paper, sieve it, and mix it with roughly its own volume of powdered borax. Makers adjust the mix by eye.",
      "f": 0
     },
     {
@@ -1150,25 +1256,29 @@
      "d": "Pack the frame and fill so every wire touches its neighbours. Solder can't bridge gaps; loose pieces fall out later."
     },
     {
-     "t": "Flux",
-     "d": "Brush or spray liquid flux over the whole piece, or dip it, and let it dry a little."
+     "t": "Flux and dry slowly",
+     "d": "Brush or spray liquid flux over the whole piece, or dip it. Thin the flux with up to a third alcohol, or warm it from a distance, so it dries without boiling and lifting the wires."
     },
     {
      "t": "Sprinkle the solder",
-     "d": "Sprinkle the powder lightly and evenly over the surface from a salt shaker or folded paper. A little goes a long way; too much blobs and fills the openings.",
+     "d": "Sprinkle the powder lightly and evenly over the surface from a salt shaker or folded paper. A little goes a long way; too much blobs and fills the openings. Pre-mixed paste can be painted onto each joint instead.",
      "f": 0
     },
     {
+     "t": "Set up the flame",
+     "d": "Use propane and air with a large tip. Turn the air down until the blue cone disappears, then add it back until the cone just begins to form: a soft, bushy flame."
+    },
+    {
      "t": "Heat from below",
-     "d": "Put the piece on a mesh tripod and heat evenly from underneath with a soft, bushy flame, so the whole piece comes up to temperature together."
+     "d": "Put the piece on a mesh tripod, a charcoal block or a hard soldering board, and heat evenly from underneath, so the frame comes up first and the fine wires last. Move the flame in circles; the wire draws heat away from any one joint."
     },
     {
      "t": "Watch for the flash",
-     "d": "The solder flows in a quick bright flash across the piece. Remove the heat immediately; fine wires melt seconds later."
+     "d": "The grainy powder turns shiny and mirror-like in a quick bright flash across the piece. Remove the heat immediately; fine wires melt seconds later."
     },
     {
      "t": "Clean and check",
-     "d": "Pickle, rinse, and check every wire is attached by tapping gently. Resolder loose areas with a touch more powder."
+     "d": "Pickle, rinse, and check every wire is attached by tapping gently. Resolder loose areas with a touch more powder, pickling between firings."
     }
    ],
    "specs": [
@@ -1183,21 +1293,45 @@
     [
      "Coverage",
      "Light, even dusting"
+    ],
+    [
+     "Powder",
+     "Filed hard or medium solder + borax"
+    ],
+    [
+     "Flux",
+     "Liquid, thinned up to ⅓ with alcohol"
+    ],
+    [
+     "Surface",
+     "Mesh, charcoal or hard board"
+    ],
+    [
+     "Flash",
+     "Grainy powder turns mirror-bright"
     ]
    ],
    "pitfalls": [
     "Too much powder floods the fine spaces and the lace look is lost.",
     "Uneven heat melts thin wires before the solder flows on thick ones.",
-    "Bubbling flux lifts the wires out of place: dry it slowly."
+    "Bubbling flux lifts the wires out of place: dry it slowly.",
+    "Pulling the flame away before the powder turns from grainy to mirror-bright.",
+    "Mixing paste solder with tap water, which can stop the flux working.",
+    "Magnesia blocks bubble and warp under long heats and tip the work."
    ],
    "tips": [
     "Fill the frame tightly so wires touch everywhere; solder bridges contacts but can't fill gaps.",
     "Fine silver wire is more forgiving to heat than sterling.",
-    "Sprinkle a thin, even layer of solder powder; too much fills the spaces between wires."
+    "Sprinkle a thin, even layer of solder powder; too much fills the spaces between wires.",
+    "Store powder in a closed jar; borax in an open jar crystallises.",
+    "Pickle between firings; old flux glass hides joints and stops new solder flowing.",
+    "Point the flame towards the heavier frame wire so the frame, not the fill, sets the pace."
    ],
    "safety": [
     "Wear a dust mask when filing solder; cadmium-free solder only.",
-    "Powdered solder is easy to inhale and spills; mix it in a lidded dish and wash hands before eating."
+    "Powdered solder is easy to inhale and spills; mix it in a lidded dish and wash hands before eating.",
+    "Use cadmium-free solder only; old solder of unknown make may contain cadmium.",
+    "Ventilate: borax and paste binders smoke as they burn off."
    ],
    "eras": [
     "etruscan",
@@ -1215,12 +1349,15 @@
    "practice": [
     "Solder a filigree panel using powdered solder.",
     "Solder a domed filigree panel.",
-    "Solder a filigree frame onto a sheet backing with powdered solder, then saw it away to check the joints from behind."
+    "Solder a filigree frame onto a sheet backing with powdered solder, then saw it away to check the joints from behind.",
+    "Fire the same 25 mm panel three times with fresh powder each time and note when joints start to reopen."
    ],
    "checks": [
     "Every contact point is joined.",
     "No solder floods between the wires.",
-    "The piece is clean and bright after pickling, with no burnt flux left in the gaps."
+    "The piece is clean and bright after pickling, with no burnt flux left in the gaps.",
+    "No fine wire is balled, thinned or sagging.",
+    "The piece survives a second, gentle firing without anything moving."
    ],
    "figs": [
     {
@@ -1756,6 +1893,28 @@
     "Use a fine sieve to dust powder evenly over large panels.",
     "Solder in two stages: frame and main scrolls first, then fine infill.",
     "Some makers solder on a mesh stand to heat from below with a soft flame."
+   ],
+   "heat": [
+    [
+     "Medium solder flows",
+     735,
+     "ember"
+    ],
+    [
+     "Borax melts to glass",
+     743,
+     "gold"
+    ],
+    [
+     "Hard solder flows",
+     765,
+     "flame"
+    ],
+    [
+     "Fine silver melts",
+     962,
+     "rose"
+    ]
    ]
   },
   {

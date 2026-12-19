@@ -902,17 +902,24 @@
     [
      "Era",
      "Victorian and Edwardian favourite"
+    ],
+    [
+     "Star lines",
+     "Straight, even length, mirror-bright"
     ]
    ],
    "pitfalls": [
     "Uneven star points look clumsy at once.",
     "Cutting too deep near the seat weakens the metal holding the stone.",
-    "A dull graver leaves a dull star."
+    "A dull graver leaves a dull star.",
+    "Lines cut before the stone is seated get distorted when the seat is opened."
    ],
    "tips": [
     "Mark the star points with dividers before cutting.",
     "Practise stars on scrap until each line is the same length.",
-    "Cut the star lines from the stone outwards, so the graver never slips into the stone."
+    "Cut the star lines from the stone outwards, so the graver never slips into the stone.",
+    "History: star settings were popular in late Victorian and Edwardian gold, often on lockets, gypsy rings and bangles.",
+    "Cut each line in one stroke towards the stone; a second pass rarely matches the first."
    ],
    "safety": [
     "Guard the free hand from the graver.",
@@ -1223,7 +1230,7 @@
     },
     {
      "t": "Solder",
-     "d": "Solder one side, check the size and shape, then solder the other. Use a solder grade below the original joins.",
+     "d": "Solder one side, check the size and shape, then solder the other. Use a solder grade below the original joins: on 18k, medium for the first join and easy for the second is typical. Keep the head in a wet heat-sink or heat paste and heat from the bottom of the shank up.",
      "f": 0
     },
     {
@@ -1259,13 +1266,18 @@
     [
      "Platinum",
      "Weld or use high-temperature platinum solder"
+    ],
+    [
+     "Replace when",
+     "Thinner than ≈ 1 mm at the back"
     ]
    ],
    "pitfalls": [
     "Mismatched alloy shows as a colour band.",
     "Heat reaching the head loosens or damages stones.",
     "Joints with gaps crack later in wear.",
-    "Mixing a nickel white gold shank with a palladium white gold head, which differ in colour and working."
+    "Mixing a nickel white gold shank with a palladium white gold head, which differ in colour and working.",
+    "Soldering a white gold repair with yellow solder: it shows as soon as the rhodium wears."
    ],
    "tips": [
     "Resize at the same time as replacing the shank if needed.",
@@ -1454,7 +1466,8 @@
     "Laser-welded half shanks with no torch heat near the stones.",
     "Adding sizing beads or a sizing bar while the shank is off.",
     "Two-colour shanks, with a white metal head on a yellow shank."
-   ]
+   ],
+   "heat": null
   },
   {
    "id": "cold-enamel",

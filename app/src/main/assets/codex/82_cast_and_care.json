@@ -383,17 +383,23 @@
     [
      "Stones",
      "Hard stones are safest"
+    ],
+    [
+     "Pushing order",
+     "Middle of each wall outward"
     ]
    ],
    "pitfalls": [
     "Walls that are too short let the stone slide out sideways.",
     "Sharp wall ends catch on clothing.",
-    "Pushing from the ends first lifts the middle of the wall."
+    "Pushing from the ends first lifts the middle of the wall.",
+    "Cutting the walls away before soldering lets the remaining arcs warp in the heat."
    ],
    "tips": [
     "Orient the walls along the finger for a ring, so the stone's open sides face out.",
     "For a rectangular stone, use straight tabs at the ends instead of curved walls.",
-    "Make the walls slightly taller than for a full bezel, since only two sides hold the stone."
+    "Make the walls slightly taller than for a full bezel, since only two sides hold the stone.",
+    "Half bezels show the stone's sides, so choose a stone with a clean, well-cut girdle; chips show at once."
    ],
    "safety": [
     "Tape soft stones' tables while pushing; the pusher can slip.",
@@ -611,7 +617,7 @@
     },
     {
      "t": "How the mercury was driven off",
-     "d": "The piece was heated over a charcoal fire so the mercury evaporated, leaving a matt layer of gold bonded to the surface. The mercury fumes poisoned many gilders."
+     "d": "The piece was heated over a charcoal fire so the mercury evaporated (mercury boils at 357 °C), leaving a matt layer of gold bonded to the surface. The mercury fumes poisoned many gilders: the bronze-maker Ravrio left money in 1814 for a prize for a safer gilding workshop, won by the chemist d'Arcet with a ventilated furnace."
     },
     {
      "t": "How it was finished",
@@ -634,6 +640,18 @@
     [
      "In use",
      "Antiquity to the 19th century"
+    ],
+    [
+     "Mercury boils",
+     "357 °C"
+    ],
+    [
+     "Layer",
+     "Several µm, thicker than plate"
+    ],
+    [
+     "Modern stand-in",
+     "Vermeil or keum-boo"
     ]
    ],
    "pitfalls": [
@@ -644,7 +662,8 @@
    "tips": [
     "For a gold finish today, use electroplating (vermeil) or keum-boo.",
     "When repairing old gilded pieces, avoid heat near the gilding and ask a conservator.",
-    "Learn to recognise fire gilding on old pieces by its warm, slightly matt look, so it can be cleaned gently and never heated."
+    "Learn to recognise fire gilding on old pieces by its warm, slightly matt look, so it can be cleaned gently and never heated.",
+    "Ormolu (French gilt bronze) furniture mounts and Byzantine and medieval altar silver are classic fire-gilded work."
    ],
    "safety": [
     "Never attempt mercury gilding: mercury vapour causes serious, lasting harm. Learn the history only, and use safe methods such as keum-boo or plating.",
@@ -813,6 +832,13 @@
     "Keum-boo bonds gold foil to silver without mercury.",
     "Depletion gilding enriches a surface's gold content without adding any.",
     "Conservators study fire gilding to identify and care for antique pieces."
+   ],
+   "heat": [
+    [
+     "Mercury boils off",
+     357,
+     "muted"
+    ]
    ]
   },
   {

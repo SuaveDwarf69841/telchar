@@ -27,7 +27,7 @@
     },
     {
      "t": "Know your burs",
-     "d": "A hart bur cuts a notch the shape of the girdle, good for claws. A setting bur (90 degree or 70 degree) cuts a cone that matches the pavilion, good for bezels and flush settings. A bearing bur combines both."
+     "d": "A hart bur cuts a notch the shape of the girdle and crown (good for claws). A 90° setting bur cuts a cone like a round brilliant's pavilion; a 70° bur suits deeper stones and step cuts. A bearing bur has a flat top and cone below, cutting both girdle ledge and pavilion seat at once. Ball burs open holes and bud burs clean up corners."
     },
     {
      "t": "Choose the size",
@@ -66,17 +66,31 @@
     [
      "Bur type",
      "Setting bur matching the stone shape: round, heart-shaped or hart bur"
+    ],
+    [
+     "90° setting bur",
+     "Round brilliants, standard depth"
+    ],
+    [
+     "70° bur",
+     "Deeper pavilions"
+    ],
+    [
+     "Cutting speed",
+     "Moderate, lubricated, short bursts"
     ]
    ],
    "pitfalls": [
     "Starting with a bur that's too big, so the stone falls through.",
     "Cutting at an angle, so the stone tilts.",
-    "Cutting dry and overheating the bur."
+    "Cutting dry and overheating the bur.",
+    "A bur that has chattered once keeps chattering; replace it."
    ],
    "tips": [
     "Keep a bur block with each size labelled.",
     "Replace burs that chatter; dull burs cut crooked seats.",
-    "Lubricate the bur and run it at moderate speed; high speed overheats the tip and blunts it quickly."
+    "Lubricate the bur and run it at moderate speed; high speed overheats the tip and blunts it quickly.",
+    "Some setters notch each prong on its own with a small bearing bur instead of one bur down the middle (Ganoksin's guide uses a 2.7 mm 90° bur for a 6.5 mm stone). Either way the notches must end level and equal."
    ],
    "safety": [
     "Wear eye protection; burs can shatter.",
@@ -333,17 +347,27 @@
     [
      "Tolerance",
      "Stones in a parcel can vary about 0.05 to 0.1 mm; gauge each one"
+    ],
+    [
+     "Round brilliant depth",
+     "About 60% of the diameter"
+    ],
+    [
+     "Measure accuracy",
+     "To 0.05 mm"
     ]
    ],
    "pitfalls": [
     "Measuring across facets instead of the girdle.",
     "Missing existing chips, then being blamed for them.",
-    "Choosing open prongs for a soft stone in a ring."
+    "Choosing open prongs for a soft stone in a ring.",
+    "Assuming a stone's size from its carat weight: depth and cut change the diameter."
    ],
    "tips": [
     "Keep a chart of common stone sizes and their settings.",
     "Photograph valuable stones before setting.",
-    "Measure depth as well as width: a deep stone may need a taller setting than its width suggests."
+    "Measure depth as well as width: a deep stone may need a taller setting than its width suggests.",
+    "A 1 ct round brilliant diamond is about 6.4–6.5 mm across; a 0.5 ct about 5.1–5.2 mm."
    ],
    "safety": [
     "Handle stones with tweezers over a tray so they don't fly off."
@@ -638,17 +662,23 @@
     [
      "Tip",
      "Polished, slightly domed tip, about 1 to 2 mm wide"
+    ],
+    [
+     "Tip angle to the bezel",
+     "About 45°, steeper each pass"
     ]
    ],
    "pitfalls": [
     "Too much power, which chips the stone.",
     "Staying in one spot and denting the bezel.",
-    "Using it on fragile stones like emerald or opal."
+    "Using it on fragile stones like emerald or opal.",
+    "A tip that touches the stone leaves a chip on the crown edge."
    ],
    "tips": [
     "Practise on copper bezels with glass stones.",
     "Clean tips often with fine abrasive and polish.",
-    "Tilt the tip at about 45° to the bezel and move it round steadily, so the metal is pushed evenly."
+    "Tilt the tip at about 45° to the bezel and move it round steadily, so the metal is pushed evenly.",
+    "A slight cup polished into the tip rolls metal; a flat tip pushes it. Keep both."
    ],
    "safety": [
     "Never use hammer setting on brittle or included stones.",
@@ -943,6 +973,14 @@
     [
      "Cleaning",
      "No ultrasonic, no steam, no pickle"
+    ],
+    [
+     "Emerald",
+     "Oiled; no heat, ultrasonic or steam"
+    ],
+    [
+     "Opal",
+     "No heat, sudden cold or ultrasonic"
     ]
    ],
    "pitfalls": [
@@ -950,13 +988,15 @@
     "Uneven seats, so the stone rests on high spots and cracks under pressure.",
     "Hammer handpieces on brittle stones.",
     "Re-sizing a ring with an emerald or opal still in it.",
-    "Sending the finished piece through the ultrasonic."
+    "Sending the finished piece through the ultrasonic.",
+    "Setting a cold opal or emerald straight from a cold room into warm metal: the shock can crack it."
    ],
    "tips": [
     "Record existing chips and inclusions on the job envelope and get the customer to sign before setting someone else's stone.",
     "A fine-silver bezel is soft enough to close gently on fragile stones.",
     "Where possible, design fragile stones into pendants and earrings rather than rings.",
-    "If in doubt, ask for a gemmological report: treatments change everything about how a stone tolerates heat and cleaning."
+    "If in doubt, ask for a gemmological report: treatments change everything about how a stone tolerates heat and cleaning.",
+    "A thin cushion of fine silver or a slightly softer bezel spreads pressure round fragile stones."
    ],
    "safety": [
     "A stone that cracks under pressure can send sharp fragments outwards; wear eye protection while setting."
@@ -1194,12 +1234,21 @@
     [
      "Refractometer range",
      "About 1.35 to 1.81 RI with standard contact liquid"
+    ],
+    [
+     "Diamond RI",
+     "2.42 (over the limit of most refractometers)"
+    ],
+    [
+     "Quartz RI",
+     "1.544–1.553"
     ]
    ],
    "pitfalls": [
     "Relying on one test: many stones share a colour or refractive index, so confirm with two or three tests.",
     "Using RI liquid on porous stones like opal or turquoise.",
-    "Calling a stone with confidence when you're unsure."
+    "Calling a stone with confidence when you're unsure.",
+    "Trusting a thermal tester to separate diamond from moissanite: it can't; use a moissanite tester."
    ],
    "tips": [
     "Build a reference box of known stones to practise on.",

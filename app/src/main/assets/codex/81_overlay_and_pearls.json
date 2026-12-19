@@ -42,6 +42,10 @@
      "d": "Flux the base sheet and the soldered back, then put the top piece in place, solder side down."
     },
     {
+     "t": "Hold it down",
+     "d": "Weight the overlay with a clean steel offcut, or pin it with cotter pins or a third hand, so it can't float or slide when the solder melts. Large overlays can also be bound with binding wire, removed before pickling."
+    },
+    {
      "t": "Heat the base",
      "d": "Heat the base sheet, not the top piece, until the heat soaks up through it. Watch for a thin, bright line of solder appearing all round the edge of the top piece.",
      "f": 0
@@ -67,17 +71,29 @@
     [
      "Heat",
      "From below the base"
+    ],
+    [
+     "Solder grade",
+     "Medium or easy if earlier joins exist; hard if more follow"
+    ],
+    [
+     "Typical stack",
+     "0.5–0.8 mm overlay on 0.8–1 mm base"
     ]
    ],
    "pitfalls": [
     "Too much solder runs out round the edges and has to be filed away.",
     "Heating from above melts the thin overlay before the base is hot.",
-    "A warped overlay leaves gaps where it doesn't touch the base."
+    "A warped overlay leaves gaps where it doesn't touch the base.",
+    "A hairline gap at the edge wicks pickle underneath, which weeps out later. Rinse in baking soda water.",
+    "Too thick a base soaks up the heat, so the edges of the overlay never reach flow."
    ],
    "tips": [
     "Flatten both pieces with a mallet before soldering so they touch everywhere.",
     "Oxidise and then polish the top: the recessed base stays dark and the overlay shines.",
-    "Put the solder on the back of the top piece first, then heat the base until the solder flows out at the edges."
+    "Put the solder on the back of the top piece first, then heat the base until the solder flows out at the edges.",
+    "Huguenot silversmiths' cut-card work, shaped sheet soldered flat onto cups and covers, is sweat soldering on a grand scale.",
+    "Run a thin line of graphite pencil or yellow ochre round the outside of the overlay to stop solder spreading onto the base."
    ],
    "safety": [
     "Use tweezers or a pick, never fingers, to steady hot work.",
@@ -99,12 +115,14 @@
    "practice": [
     "Sweat-solder a pierced shape onto a base plate.",
     "Sweat-solder a raised letter onto a disc.",
-    "Sweat-solder two equal copper discs together, then saw through the middle to check the solder spread evenly."
+    "Sweat-solder two equal copper discs together, then saw through the middle to check the solder spread evenly.",
+    "Sweat-solder a sawn initial onto a 25 mm square, then oxidise and polish it so only a hairline shows."
    ],
    "checks": [
     "The top piece is fully bonded with no gaps visible from the side.",
     "No excess solder runs out round the edges.",
-    "The top piece sits flat and hasn't moved from where you placed it."
+    "The top piece sits flat and hasn't moved from where you placed it.",
+    "Tap the overlay with a fingernail all over: a dull, solid sound everywhere; a hollow click means a gap."
    ],
    "figs": [
     {
@@ -1004,17 +1022,29 @@
     [
      "Culet",
      "Must clear the bottom"
+    ],
+    [
+     "Wall above the girdle",
+     "About 0.5–1 mm"
+    ],
+    [
+     "Bur for the seat",
+     "90° setting bur, girdle Ø"
     ]
    ],
    "pitfalls": [
     "A seat cut unevenly leaves the stone tilted.",
     "A culet resting on metal is under pressure and can chip.",
-    "Too thick a rim won't close and the pusher slips onto the stone."
+    "Too thick a rim won't close and the pusher slips onto the stone.",
+    "Pushing the rim from one side first tips the faceted stone in its seat.",
+    "Not thinning the top edge: a thick rim needs force that cracks the crown."
    ],
    "tips": [
     "Tube makes a fast, neat bezel for small rounds; see tube setting.",
     "Leave windows at the base so light reaches the pavilion.",
-    "Cut the bearing so the girdle sits just below the top edge, leaving enough metal to push over."
+    "Cut the bearing so the girdle sits just below the top edge, leaving enough metal to push over.",
+    "History: Georgian closed-back collets held foiled faceted stones; open-backed bezels followed as electric light made foils unnecessary.",
+    "A knife-edged inner rim, cut with a flat graver after setting, makes the stone look larger."
    ],
    "safety": [
     "A slipping pusher can scratch a soft stone: tape the stone's table while you work.",
@@ -1282,6 +1312,14 @@
     [
      "Never",
      "Heat, ultrasonic, steam, pickle, polishing compound"
+    ],
+    [
+     "Peg wire",
+     "About 0.7–1.0 mm"
+    ],
+    [
+     "Half-drill depth",
+     "About two-thirds of the pearl"
     ]
    ],
    "pitfalls": [
@@ -1289,13 +1327,16 @@
     "Too much glue oozing out round the cup.",
     "Drilling crooked, so the pearl sits tilted.",
     "Setting the pearl before the final polish.",
-    "Using a cup that doesn't fit the pearl's curve."
+    "Using a cup that doesn't fit the pearl's curve.",
+    "Cyanoacrylate (superglue) goes brittle and lets go; use a jewellery epoxy.",
+    "A cup larger than the pearl shows metal round the edge."
    ],
    "tips": [
     "Choose the pearl's best face first and drill opposite it.",
     "A twisted-wire peg holds glue better than a plain one.",
     "For a pearl that must be removable, use a screw peg made for the purpose.",
-    "Keep a pearl drilling vice; pearls are hard to hold safely in anything else."
+    "Keep a pearl drilling vice; pearls are hard to hold safely in anything else.",
+    "A threaded or twisted peg grips the glue far better than a smooth one."
    ],
    "safety": [
     "Epoxy can cause skin sensitisation: avoid skin contact and work with good ventilation.",

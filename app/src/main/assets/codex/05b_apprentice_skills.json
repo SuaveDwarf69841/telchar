@@ -339,7 +339,7 @@
     },
     {
      "t": "Know the melting points",
-     "d": "Approximate melting points: fine silver 961 °C, sterling 802–893 °C (it starts to melt at the lower figure), copper 1085 °C, fine gold 1064 °C, karat golds lower than fine gold, palladium about 1555 °C, platinum about 1768 °C. Solders melt below the metal they join: always check the solder maker's figures."
+     "d": "Approximate melting points: fine silver 961 °C, sterling about 893 °C (it starts to melt at about 802 °C, which is why it slumps before it runs), copper 1085 °C, fine gold 1064 °C. Karat golds melt over a range below fine gold: 18k yellow roughly 870 to 905 °C, 18k nickel white 930 to 960 °C. Palladium melts at about 1555 °C and platinum at about 1768 °C. Solders melt below the metal they join: always check the solder maker's figures."
     },
     {
      "t": "Know the weights",
@@ -347,7 +347,7 @@
     },
     {
      "t": "Know how they behave",
-     "d": "Copper and fine silver are soft and forgiving. Sterling work-hardens and gets firescale. Karat golds vary: yellow is easy, white (nickel) gold is hard and springy, rose gold should be quenched promptly once its red glow fades: cooled slowly it goes brittle, and quenched while still glowing it can crack. Platinum is dense and tough but needs very high heat."
+     "d": "Copper and fine silver are soft and forgiving. Sterling work-hardens and gets firescale. Karat golds vary: annealed 18k yellow is about as hard as half-hard sterling (around 135 HV) and can be rolled thinner by more than half before it needs annealing again; 18k nickel white starts at about 220 HV and fights back. Rose gold should be quenched promptly once its red glow fades: cooled slowly it goes brittle, and quenched while still glowing it can crack. Platinum is dense and tough but needs very high heat."
     },
     {
      "t": "Know colour and alloys",
@@ -374,18 +374,44 @@
     [
      "Fine gold melts",
      "1064 °C"
+    ],
+    [
+     "9k gold",
+     "375"
+    ],
+    [
+     "14k gold",
+     "585"
+    ],
+    [
+     "22k gold",
+     "916"
+    ],
+    [
+     "Platinum (usual)",
+     "950"
+    ],
+    [
+     "Sterling starts to melt",
+     "≈ 802 °C"
+    ],
+    [
+     "18k yellow density",
+     "≈ 15.3–15.5 g/cm³"
     ]
    ],
    "pitfalls": [
     "Using silver solder on gold, which shows as a grey line.",
     "Quenching rose gold while still glowing (it can crack), or letting it cool slowly (it goes brittle).",
-    "Mixing scrap of different metals."
+    "Mixing scrap of different metals.",
+    "Assuming every 18k behaves alike: nickel white, palladium white, yellow and red 18k all anneal and solder differently."
    ],
    "tips": [
     "Make a sample board of each metal you use, labelled with fineness and weight.",
     "Weigh pieces before and after to understand how much metal you remove in finishing.",
     "Keep scrap of each alloy in its own labelled pot so it can be refined or remelted cleanly.",
-    "A small magnet in your kit sorts out steel and some base metals quickly, since silver, gold and copper are not magnetic."
+    "A small magnet in your kit sorts out steel and some base metals quickly, since silver, gold and copper are not magnetic.",
+    "Gold weight from a silver model: multiply the silver weight by about 1.5 for 18k yellow, 1.25 for 14k and 1.07 for 9k."
    ],
    "safety": [
     "Some white golds contain nickel, which many people are allergic to. Check what your alloy contains."
@@ -406,7 +432,8 @@
    "checks": [
     "You can name the fineness of sterling and 9k, 14k and 18k gold without looking.",
     "You can predict which of two same-sized pieces will be heavier.",
-    "You can choose the right solder and pickle for each metal you use."
+    "You can choose the right solder and pickle for each metal you use.",
+    "You can say roughly where sterling, 18k yellow and fine gold start to melt."
    ],
    "prereqs": [
     "work-hardening"
@@ -729,6 +756,28 @@
     "Use Argentium or another firescale-resistant sterling for pieces that need a lot of heating.",
     "Use fine silver for fused work and bezels where softness helps.",
     "Use palladium white gold instead of nickel white gold for people with nickel allergies."
+   ],
+   "heat": [
+    [
+     "Sterling starts to melt",
+     802,
+     "ember"
+    ],
+    [
+     "Fine silver melts",
+     961,
+     "red"
+    ],
+    [
+     "Fine gold melts",
+     1064,
+     "red"
+    ],
+    [
+     "Copper melts",
+     1085,
+     "red"
+    ]
    ]
   },
   {
@@ -1324,11 +1373,11 @@
     },
     {
      "t": "Know that hardness isn't toughness",
-     "d": "A hard stone can still be brittle or split along a cleavage plane. Diamond and topaz can cleave with a sharp knock; emerald is often included and fragile. Set them with even, gentle pressure."
+     "d": "Hardness is resistance to scratching; toughness is resistance to breaking; stability is resistance to heat, light and chemicals. A stone needs all three for daily wear. Diamond is hard but has perfect cleavage and can split with a sharp knock; topaz and kunzite cleave too. Jade (nephrite and jadeite) is only about 6–7 hard but very tough. Emerald is hard enough but usually included and fragile."
     },
     {
      "t": "Know what heat does",
-     "d": "Diamond, ruby and sapphire usually survive soldering heat if protected and cooled slowly, though treated stones may not. Emerald, opal, pearl, tanzanite, peridot, turquoise, amber, coral and most treated or filled stones must come out before any heating."
+     "d": "Diamond, ruby and sapphire usually survive soldering heat if coated with boric acid and allowed to cool slowly, but never quench them hot. Treated stones may not: fracture-filled diamonds and glass-filled rubies are ruined by a torch. Emerald, opal, pearl, tanzanite, peridot, turquoise, amber, coral, kunzite and topaz must come out before any heating."
     },
     {
      "t": "Know what pickle and chemicals do",
@@ -1363,18 +1412,43 @@
     [
      "Opal",
      "Mohs 5.5–6.5, heat-sensitive"
+    ],
+    [
+     "Topaz",
+     "Mohs 8, perfect cleavage"
+    ],
+    [
+     "Tanzanite",
+     "Mohs 6–6.5, heat and shock sensitive"
+    ],
+    [
+     "Jade",
+     "Mohs 6–7, very tough"
+    ],
+    [
+     "Pearl",
+     "Mohs 2.5–4.5, no heat, acid or ultrasonic"
+    ],
+    [
+     "Quartz (amethyst, citrine)",
+     "Mohs 7"
     ]
    ],
    "pitfalls": [
     "Heating a piece with an emerald or opal still set.",
     "Putting a pearl in pickle.",
-    "Assuming a stone is natural and untreated."
+    "Assuming a stone is natural and untreated.",
+    "Quenching a hot setting with a diamond in it: thermal shock can crack even a diamond.",
+    "Treating a glass-filled ruby like a natural one and torching it.",
+    "Confusing hardness with toughness: a hard stone can still split along cleavage."
    ],
    "tips": [
     "If you're not sure what a stone is, treat it as fragile.",
     "Keep a chart by the bench of stones that must come out before heat or cleaning.",
     "Organic gems such as pearl, coral and amber must never meet heat, pickle or ultrasonic cleaners.",
-    "Wrap set stones in a damp paper towel or use heat-shield paste when you must solder nearby and cannot remove them."
+    "Wrap set stones in a damp paper towel or use heat-shield paste when you must solder nearby and cannot remove them.",
+    "Everyday dust is mostly quartz (Mohs 7), so anything softer than 7 slowly dulls in a ring.",
+    "Moissanite (about 9.25) and cubic zirconia (about 8–8.5) are good practice stones; CZ chips more easily than it looks."
    ],
    "safety": [],
    "eras": [
@@ -1388,7 +1462,8 @@
    "practice": [
     "Make a chart of 15 common stones with their hardness and whether they can take heat, pickle, ultrasonic and steam.",
     "Look at five stones under a loupe and note any chips, inclusions or signs of treatment.",
-    "Sort a mixed bag of ten stones into safe for the torch, safe for pickle only, and keep cool, then check each against a reference."
+    "Sort a mixed bag of ten stones into safe for the torch, safe for pickle only, and keep cool, then check each against a reference.",
+    "Sort ten stones into three groups: safe to heat in place, take out for heat, take out for anything at all."
    ],
    "checks": [
     "You can say, without looking, which stones must come out before soldering.",
@@ -3180,7 +3255,7 @@
     },
     {
      "t": "Cut the seats",
-     "d": "Cut a seat inside each V with a bur or graver, following the angles of the stone's crown and pavilion. The point must sit right into the bottom of the V, with metal on both sides."
+     "d": "Cut a V-shaped seat inside each prong at the girdle line with a small hart bur, then refine it with a flat or onglette graver so it follows the stone's angles exactly. The point must sit right into the bottom of the V, with metal on both sides and a hair's gap at the very tip so the point isn't pinched."
     },
     {
      "t": "Test the fit",
@@ -3188,7 +3263,7 @@
     },
     {
      "t": "Close the prongs",
-     "d": "Push the two sides of each V down over the crown with a pusher or pliers, working on opposite corners in turn. Press evenly; pointed stones break if forced.",
+     "d": "Push the side claws first (on a pear or marquise) so the stone is held level, then fold each V-prong down over its point with flat pliers or a pusher, pressing both wings of the V at once. Stop the moment the metal touches the crown: points chip under any extra pressure.",
      "f": 0
     },
     {
@@ -3208,18 +3283,30 @@
     [
      "Pressure",
      "Even, opposite corners in turn"
+    ],
+    [
+     "Close first",
+     "Side claws, then V-prongs"
+    ],
+    [
+     "Point in the V",
+     "Tiny gap at the tip, never pinched"
     ]
    ],
    "pitfalls": [
     "A point that sits short of the bottom of the V, left exposed.",
     "Uneven seats, so the stone rocks.",
-    "Pushing one prong hard and chipping the point."
+    "Pushing one prong hard and chipping the point.",
+    "A V whose angle is narrower than the stone's point pinches it and chips it as you close.",
+    "Pushing one wing of the V before the other twists the point sideways."
    ],
    "tips": [
     "Practise on cubic zirconia princess cuts before setting real stones.",
     "Look from the side to check the stone is level before closing.",
     "Cut the V seat with a hart bur angled to match the stone's corner, not a flat cut.",
-    "Fit the V-prong around the corner before soldering it to the setting, so you can test the angle on the stone."
+    "Fit the V-prong around the corner before soldering it to the setting, so you can test the angle on the stone.",
+    "File the V to a fine knife edge on the inside before soldering; a thick V hides the point and looks heavy.",
+    "On a princess cut, the corners are the weak spot: the culet line runs to them, so a corner knock can split the stone."
    ],
    "safety": [
     "Hold the piece in a ring clamp; pushers can slip.",
@@ -3399,7 +3486,7 @@
     },
     {
      "t": "Cut the seats",
-     "d": "Cut a seat in the side of each bar facing the stone, with a hart bur, at the same height on both bars, so each stone sits level and at the same depth as its neighbours."
+     "d": "With a hart bur, cut a seat in each side of each bar at the same height, about 0.2–0.3 mm deep, so the girdle of the stone sits just below the top of the bar. Check the depth against a test stone after each bar; stones in a row must sit at one height."
     },
     {
      "t": "Fit the stones",
@@ -3407,7 +3494,7 @@
     },
     {
      "t": "Close the bars",
-     "d": "Push or tap the top of each bar so its edges fold over the girdles of the stones on both sides. Work along the row evenly.",
+     "d": "With a flat punch in a hammer handpiece at low power, or a pusher, tap along the top of each bar so its edges fold over the girdles on both sides. Work from the middle of the row outward, a little on each bar in turn, so no stone gets squeezed before its neighbours.",
      "f": 0
     },
     {
@@ -3427,18 +3514,29 @@
     [
      "Seats",
      "Same height on every bar"
+    ],
+    [
+     "Seat depth in each bar",
+     "About 0.2–0.3 mm"
+    ],
+    [
+     "Closing order",
+     "Middle of the row outward"
     ]
    ],
    "pitfalls": [
     "Bars spaced unevenly, so some stones are loose.",
     "Seats cut at different heights, so stones sit unevenly.",
-    "Pushing too hard and cracking stones."
+    "Pushing too hard and cracking stones.",
+    "Bars cut too thin buckle instead of folding over the girdles.",
+    "Closing one end of the row first pushes the stones along and leaves a gap at the other end."
    ],
    "tips": [
     "Fit all the stones before closing any bar.",
     "Tapered baguettes need bars at matching angles; measure each one.",
     "Check the stones from the side as well as from above: tilt shows best in profile.",
-    "Mark each bar and seat with a tiny scribed number, so every stone goes back in the seat it was fitted to."
+    "Mark each bar and seat with a tiny scribed number, so every stone goes back in the seat it was fitted to.",
+    "Bar setting suits tapered baguettes and rounds alike; the open sides let more light in than a channel."
    ],
    "safety": [
     "Use magnification and a steady block; setting tools slip.",

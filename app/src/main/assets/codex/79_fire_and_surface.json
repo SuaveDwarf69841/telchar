@@ -28,6 +28,10 @@
      "d": "The parts must touch completely. File joints flat so no light passes through."
     },
     {
+     "t": "Fuse before you solder",
+     "d": "Fusing needs more heat than any solder, so do all the fusing on a piece first. A solder joint anywhere on the piece will melt and run long before the metal fuses."
+    },
+    {
      "t": "Set up on a clean block",
      "d": "Use a charcoal or ceramic block. Charcoal helps by reducing oxygen around the metal."
     },
@@ -49,6 +53,10 @@
      "d": "Argentium is fragile when red hot. Don't move or quench it while it's still glowing; let it cool to black first, and support it well."
     },
     {
+     "t": "Harden Argentium afterwards",
+     "d": "Argentium can be hardened after fusing or soldering: let it air-cool, then hold it at 205–300 °C for at least ten minutes in a kiln or oven, and air-cool or quench. Longer holds help larger pieces. It ends up noticeably stiffer, which suits fused chain and ear wires."
+    },
+    {
      "t": "Check",
      "d": "Look at the joint with a loupe: a good fuse is a smooth line with no gaps or pits. Fused fine silver jump rings make strong, solder-free chains."
     }
@@ -59,23 +67,39 @@
      "961 °C"
     ],
     [
-     "Argentium",
-     "Melts lower than fine silver; check the maker's data sheet"
+     "Argentium 940 melting range",
+     "860–895 °C"
     ],
     [
      "Flux",
      "None for fine silver; light for Argentium"
+    ],
+    [
+     "Argentium heat-hardening",
+     "205–300 °C for at least 10 min"
+    ],
+    [
+     "Torch for Argentium",
+     "Air/fuel; oxy-fuel leaves a rough surface"
+    ],
+    [
+     "Fuse order",
+     "All fusing first, then soldering"
     ]
    ],
    "pitfalls": [
     "A moment too long and the joint balls up and the piece melts away.",
     "Sterling (925) does not fuse cleanly; it forms firescale and pits.",
-    "Moving hot Argentium cracks it: it is hot-short."
+    "Moving hot Argentium cracks it: it is hot-short.",
+    "Fusing a piece that already has solder joints: the solder melts and runs before the metal fuses.",
+    "Fusing Argentium with an oxy-fuel flame leaves a rough, pitted surface."
    ],
    "tips": [
     "Practise on jump rings: a fused fine-silver ring is a good test of flame control.",
     "Charcoal gives a reducing atmosphere that keeps fine silver bright.",
-    "Watch for the flash when the surface goes shiny and liquid, then pull the flame away at once."
+    "Watch for the flash when the surface goes shiny and liquid, then pull the flame away at once.",
+    "Flux the whole surface of Argentium before fusing. The flux goes glassy just before the metal fuses and warns you to work along the joint.",
+    "Ancient granulation was often a form of fusing: granules bonded to gold by a copper-rich skin that melts first, with no solder at all."
    ],
    "safety": [
     "Wear eye protection; molten beads can spit.",
@@ -97,12 +121,14 @@
    "practice": [
     "Fuse two pieces of fine silver wire end to end.",
     "Fuse a chain of fine silver rings without solder.",
-    "Fuse a small ring from fine silver wire, then hammer it on a mandrel to see whether the fused joint holds."
+    "Fuse a small ring from fine silver wire, then hammer it on a mandrel to see whether the fused joint holds.",
+    "Fuse twenty fine-silver jump rings closed and join them into a chain, then pull-test each join."
    ],
    "checks": [
     "The fused joint is strong and doesn't break when bent.",
     "The metal around the joint hasn't melted or balled up.",
-    "The joint line is barely visible."
+    "The joint line is barely visible.",
+    "A fused ring flexed open and closed several times doesn't break at the join."
    ],
    "figs": [
     {
@@ -256,6 +282,18 @@
     "Fuse small scraps onto sheet for granulation-like textures.",
     "Argentium can be fused into seamless bezels and ring shanks.",
     "Fuse fine silver wire ends into balls for headpins."
+   ],
+   "heat": [
+    [
+     "Argentium 940 starts to melt",
+     860,
+     "red"
+    ],
+    [
+     "Fine silver melts",
+     962,
+     "rose"
+    ]
    ]
   },
   {
@@ -1282,7 +1320,7 @@
     },
     {
      "t": "Alloy them",
-     "d": "Melt and alloy carefully by weight, pour ingots, and roll them out, annealing often. Shakudo is about 95 to 97% copper with 3 to 5% gold; shibuichi typically 75% copper, 25% silver."
+     "d": "Melt and alloy carefully by weight, pour ingots, and roll them out, annealing often. Shakudo is about 95 to 97% copper with 3 to 5% gold; shibuichi typically 75% copper, 25% silver ('shibuichi' means 'one fourth'), though lighter grades run up to about 60% copper. Use a reducing flame and borax, and stir: gold sinks in copper, and an unmixed melt colours in streaks."
     },
     {
      "t": "Work them like copper",
@@ -1322,6 +1360,14 @@
     [
      "Patina",
      "Rokushō, simmered"
+    ],
+    [
+     "Shibuichi name",
+     "'One fourth' (silver)"
+    ],
+    [
+     "Copper melts",
+     "1085 °C"
     ]
    ],
    "pitfalls": [
@@ -1332,7 +1378,8 @@
    "tips": [
     "Shakudo, shibuichi and copper together make strong contrast in mokume-gane.",
     "Test the patina on offcuts first; colour depends on alloy and finish.",
-    "Polish to a fine finish before colouring: the traditional patina shows every scratch."
+    "Polish to a fine finish before colouring: the traditional patina shows every scratch.",
+    "Edo-period sword fittings (tsuba, menuki, fuchi-kashira) are the great showcase for shakudo and shibuichi with gold inlay."
    ],
    "safety": [
     "Patina chemicals are toxic: gloves, goggles and ventilation.",
@@ -1565,6 +1612,13 @@
     "Use shibuichi alloys with different silver content for a range of greys.",
     "Inlay shakudo into silver for strong black-and-white contrast.",
     "A liver of sulphur patina gives a different, darker colour on shakudo than niiro."
+   ],
+   "heat": [
+    [
+     "Copper melts",
+     1085,
+     "red"
+    ]
    ]
   }
  ]

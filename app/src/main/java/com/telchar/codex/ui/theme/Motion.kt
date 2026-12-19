@@ -37,5 +37,5 @@ fun Modifier.pressClick(plate: Boolean = true, onClick: () -> Unit): Modifier = 
     val source = remember { MutableInteractionSource() }
     val pressed by source.collectIsPressedAsState()
     val s by animateFloatAsState(if (pressed) (if (plate) 0.985f else 0.94f) else 1f, tween(Motion.Fast, easing = Motion.Ease), label = "press")
-    this.graphicsLayer { scaleX = s; scaleY = s }.clickable(interactionSource = source, indication = LocalIndication.current, onClick = onClick)
+    this.graphicsLayer { scaleX = s; scaleY = s }.clickable(interactionSource = source, indication = LocalIndication.current, role = androidx.compose.ui.semantics.Role.Button, onClick = onClick)
 }

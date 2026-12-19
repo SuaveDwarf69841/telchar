@@ -11,6 +11,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        com.telchar.codex.data.Comfort.init(applicationContext)
         setContent {
             TelcharTheme { TelcharApp() }
         }

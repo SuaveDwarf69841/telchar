@@ -22,11 +22,11 @@
    "steps": [
     {
      "t": "What frames do",
-     "d": "In filigree, the frame is the strong outline that holds the fine fill wires. Dividers are heavier wires inside the frame that split it into cells. Together they carry the piece's strength."
+     "d": "In filigree, the frame is the strong outline that holds the fine fill wires. Dividers are heavier wires inside the frame that split it into cells. Together they carry the piece's strength, which is why Portuguese makers call it the skeleton."
     },
     {
      "t": "Choose the wire",
-     "d": "Use a heavier, usually plain or square wire for frames, about two to three times the thickness of the fill. Twisted and flattened wire is often used for inner dividers."
+     "d": "Use a heavier wire for frames, about two to three times the thickness of the fill: round 0.8–1.2 mm rolled to an oval, or square about 1 mm. Make the frame at least as tall as the fill ribbon is wide, so the fill sits flush or just below."
     },
     {
      "t": "Draw the design",
@@ -35,15 +35,15 @@
     },
     {
      "t": "Bend the frame",
-     "d": "Bend the frame wire to the drawing with flat and round-nose pliers, starting from a corner. Check it against the drawing as you go."
+     "d": "Bend the frame wire to the drawing with flat and round-nose pliers, starting from a corner or the point of a heart. Check it against the drawing as you go."
     },
     {
      "t": "Solder the frame",
-     "d": "Close the frame and solder the join with hard solder. File it flat on both faces on a flat file so everything sits level."
+     "d": "Close the frame and solder the join with hard solder, which has to survive every firing that follows. File it flat on both faces so everything sits level."
     },
     {
      "t": "Fit dividers",
-     "d": "Cut and bend each divider to touch the frame snugly at both ends, then solder them in with medium solder.",
+     "d": "Cut and bend each divider to touch the frame snugly at both ends, then solder them in with hard or medium solder. Each divider end should spring lightly into place.",
      "f": 0
     },
     {
@@ -67,17 +67,33 @@
     [
      "Infill",
      "Tight, every piece touching"
+    ],
+    [
+     "Frame height",
+     "At least the width of the fill ribbon"
+    ],
+    [
+     "Divider joints",
+     "Hard or medium solder"
+    ],
+    [
+     "Cell size",
+     "No wider than about 10 mm"
     ]
    ],
    "pitfalls": [
     "A thin frame bends and the infill falls out.",
     "Loose infill can't be soldered: gaps stay gaps.",
-    "Cells too large make the filigree sag."
+    "Cells too large make the filigree sag.",
+    "A frame lower than the fill ribbon, so the fill stands proud and takes all the wear.",
+    "Easy solder on frame joints, which reopen when the fill is soldered."
    ],
    "tips": [
     "Make the frame slightly concave by doming it after soldering for a lively surface.",
     "Keep scraps of each scroll shape as a pattern library.",
-    "Use a heavier wire for the frame than for the infill, so it stays rigid while you pack the scrolls in."
+    "Use a heavier wire for the frame than for the infill, so it stays rigid while you pack the scrolls in.",
+    "Sterling or 18k frames with fine silver fill is the usual pairing: the frame stays stiff while the fill fuses easily.",
+    "Indian and Indonesian makers often build big open frames first and fill whole panels; work cell by cell when you start."
    ],
    "safety": [
     "Wear eye protection when bending springy wire.",
@@ -105,7 +121,8 @@
    "checks": [
     "Frames are symmetrical and joints invisible.",
     "Scrolls fill the frame with even spacing.",
-    "The frame lies flat on the bench without rocking."
+    "The frame lies flat on the bench without rocking.",
+    "Every frame and divider joint survived a second firing without opening."
    ],
    "figs": [
     {
@@ -242,6 +259,18 @@
     "Build frames in layers for domed or three-dimensional pieces.",
     "Add dividers to break large areas into smaller, stronger cells.",
     "Twisted or beaded frames add decorative borders."
+   ],
+   "heat": [
+    [
+     "Hard solder flows",
+     765,
+     "flame"
+    ],
+    [
+     "Sterling solidus",
+     802,
+     "red"
+    ]
    ]
   },
   {
@@ -250,7 +279,7 @@
    "title": "Coils, scrolls and S-shapes",
    "level": 2,
    "time": "Practice skill",
-   "summary": "Forming the small motifs that make up filigree infill: tight coils, open scrolls, S and C shapes and teardrops, all from flattened twisted wire. Even, repeatable motifs are what make filigree look like lace.",
+   "summary": "Forming the small motifs that make up filigree infill: tight coils, open scrolls, S and C shapes, teardrops, hearts and zigzags, all from flattened twisted wire. Even, repeatable motifs are what make filigree look like lace, and each tradition has its own favourites: Portuguese snails, Maltese rosettes, Indian vines.",
    "tools": [
     "Fine round-nose pliers",
     "Tweezers",
@@ -264,11 +293,11 @@
    "steps": [
     {
      "t": "Prepare the wire",
-     "d": "Twist two fine wires (about 0.3 mm) tightly together, anneal them, then flatten them lightly in the rolling mill or with a planishing hammer. The flattened twist looks like a row of beads."
+     "d": "Twist two fine wires (about 0.3 mm) tightly together, anneal them, then flatten them lightly in the rolling mill or with a planishing hammer. The flattened twist looks like a row of beads. Anneal again before forming."
     },
     {
      "t": "Start a coil",
-     "d": "Grip one end in fine tweezers and wind the wire round itself into a tight spiral, turning the tweezers rather than pulling the wire."
+     "d": "Grip the very end of the ribbon in fine tweezers, flat side down, and wind it round itself into a tight spiral, turning the tweezers rather than pulling the wire. The first turn sets the size of the eye, so keep it tiny."
     },
     {
      "t": "Make scrolls",
@@ -276,12 +305,20 @@
      "f": 0
     },
     {
-     "t": "Make teardrops and loops",
-     "d": "Wrap the wire round a fine mandrel and pinch one end to a point for a teardrop, or leave it round for a loop."
+     "t": "Make teardrops, loops and hearts",
+     "d": "Wrap the ribbon round a fine mandrel or a needle and pinch one end to a point for a teardrop, or leave it round for a loop. Two scrolls back to back make a heart."
+    },
+    {
+     "t": "Make zigzag and ladder fill",
+     "d": "For long narrow cells, bend the ribbon into a tight zigzag over a row of pins or with fine flat pliers, so each fold touches the frame on both sides."
     },
     {
      "t": "Make sets",
-     "d": "Make each shape many times, laying them side by side to check that they match in size and shape before you fill a frame."
+     "d": "Make each shape many times, laying them side by side on a card to check size and shape. Cut the ribbon to a length gauge first so every motif starts the same."
+    },
+    {
+     "t": "Test the fit",
+     "d": "Try motifs in the frame before you make them all. Each should need a slight push to go in; if it drops in, it is too small."
     },
     {
      "t": "Fit them tightly",
@@ -300,17 +337,30 @@
     [
      "Key",
      "Even, repeatable size"
+    ],
+    [
+     "Motif length",
+     "Cut ribbon to a gauge so every motif matches"
+    ],
+    [
+     "Fit",
+     "A slight push to seat each motif"
     ]
    ],
    "pitfalls": [
     "Uneven motifs leave gaps and look untidy.",
     "Work-hardened wire springs open: anneal often.",
-    "Over-flattened wire loses the twisted texture."
+    "Over-flattened wire loses the twisted texture.",
+    "Winding by pulling the wire instead of turning the tweezers, which flattens the twist and opens gaps.",
+    "Making every motif before test-fitting one, then finding they are all too small."
    ],
    "tips": [
     "Make a small gauge from card with notches for each motif size.",
     "Fine silver is softer and fuses more readily than sterling.",
-    "Flatten the wire slightly before scrolling; flat wire stands on edge and makes crisper scrolls."
+    "Flatten the wire slightly before scrolling; flat wire stands on edge and makes crisper scrolls.",
+    "Portuguese fillers name their motifs: snails (caramujos), spirals and scales are the staples of the Viana heart.",
+    "Bend motifs in the order you will fill the frame and lay them out on a card in that order.",
+    "Old filigree makers kept a tray of pattern pieces for every motif size as a reference."
    ],
    "safety": [
     "Keep fine wire ends away from eyes.",
@@ -333,12 +383,14 @@
    "practice": [
     "Bend 20 scrolls of the same size and shape.",
     "Make a set of S-scrolls and C-scrolls and fit them into a frame.",
-    "Make scrolls with three different numbers of turns from the same wire length, and arrange them by size."
+    "Make scrolls with three different numbers of turns from the same wire length, and arrange them by size.",
+    "Fill a 20 mm circle with matching S-scrolls, then a 10 × 30 mm oval with a zigzag."
    ],
    "checks": [
     "The scrolls are evenly curved and the same size when laid side by side.",
     "The wire's twist is intact, with no kinks or flat spots.",
-    "Each scroll fits its space in the frame without being forced."
+    "Each scroll fits its space in the frame without being forced.",
+    "Each motif needs a slight push to seat and stays in when the frame is turned over."
    ],
    "figs": [
     {
@@ -532,7 +584,7 @@
     },
     {
      "t": "Melt",
-     "d": "Melt the metal in a crucible kept for that metal, with a pinch of borax flux. Heat until it forms one bright, spinning pool, and stir with a carbon rod to bring it together."
+     "d": "Melt the metal in a crucible kept for that metal, with a pinch of borax flux. Heat until it forms one bright, spinning pool, and stir with a carbon rod to bring it together. For karat gold pour at about 50 to 100 °C above its melting range; for sterling about 1000 to 1050 °C."
     },
     {
      "t": "Pour",
@@ -563,12 +615,17 @@
     [
      "Reductions",
      "Small, annealing often"
+    ],
+    [
+     "Pour temperature",
+     "≈ 50–100 °C above liquidus"
     ]
    ],
    "pitfalls": [
     "Dirty scrap (solder, steel, filings with emery) makes brittle, cracking ingots.",
     "A cold mould gives cold shuts and cracks.",
-    "Rolling an unforged ingot can split along hidden porosity."
+    "Rolling an unforged ingot can split along hidden porosity.",
+    "Pouring too hot: gas porosity and burnt-off zinc."
    ],
    "tips": [
     "Keep each alloy's scrap separate and labelled.",
@@ -788,7 +845,8 @@
     "Cast shot (grain) by pouring molten metal into water for easy weighing.",
     "Alloy your own sterling or karat gold from fine metal and master alloy.",
     "Use a steel or graphite mould; graphite gives a cleaner surface."
-   ]
+   ],
+   "heat": null
   },
   {
    "id": "high-karat-gold",
@@ -811,7 +869,7 @@
    "steps": [
     {
      "t": "Know the metal",
-     "d": "22 ct (91.6%) and 24 ct (99.9%) gold are very soft, a rich deep yellow, and don't tarnish. They're traditional in South Asian, Middle Eastern and ancient jewellery, and fuse beautifully.",
+     "d": "22 ct (91.6%) and 24 ct (99.9%) gold are very soft, a rich deep yellow, and don't tarnish. They're traditional in South Asian, Middle Eastern and ancient jewellery, and fuse beautifully. Fine gold anneals itself at room temperature after light work, so it never stays hard for long; 22k holds some hardness.",
      "f": 0
     },
     {
@@ -828,7 +886,7 @@
     },
     {
      "t": "Watch the heat",
-     "d": "22 ct gold starts to melt at roughly 960 to 1000 °C and fine 24 ct at 1064 °C, with little warning. Use a soft flame and watch for the surface to go shiny."
+     "d": "22 ct gold starts to melt at roughly 970 to 1020 °C, depending on its alloy, and fine 24 ct melts at 1064 °C, with little warning. Use a soft flame and watch for the surface to go shiny and liquid-looking: that flash is your last moment before the edge slumps."
     },
     {
      "t": "Keep it clean",
@@ -855,17 +913,31 @@
     [
      "Joining",
      "Fusing (24k) or 22k solder"
+    ],
+    [
+     "22k melting range",
+     "≈ 970–1020 °C"
+    ],
+    [
+     "24k melts",
+     "1064 °C"
+    ],
+    [
+     "22k solder",
+     "≈ 850–960 °C, by maker"
     ]
    ],
    "pitfalls": [
     "Steel tools leave dents and scratches at the lightest touch.",
     "Heavy buffing removes precious metal quickly.",
-    "Thin, soft parts like claws bend in wear: keep them heavier."
+    "Thin, soft parts like claws bend in wear: keep them heavier.",
+    "Using 18k solder on 22k work: the seam shows paler and the piece falls below 22k."
    ],
    "tips": [
     "Hold high-karat work on leather or a wooden bench pin to avoid marks.",
     "Collect polishing dust; at these karats it's worth refining.",
-    "Use soft brass or nylon tools; high-karat gold marks very easily."
+    "Use soft brass or nylon tools; high-karat gold marks very easily.",
+    "Indian goldsmiths traditionally test 22k and 24k work on a touchstone at the counter; it's worth learning for buying scrap."
    ],
    "safety": [
     "Use extraction when polishing to catch dust.",
@@ -1134,6 +1206,23 @@
     "Fuse 22k granules and wire for ancient-style work without solder.",
     "Use 22k solders to keep the colour and fineness.",
     "Combine high-karat bezels with 18k claws for strength."
+   ],
+   "heat": [
+    [
+     "22k solder flows (typical)",
+     880,
+     "gold"
+    ],
+    [
+     "22k starts to melt",
+     970,
+     "ember"
+    ],
+    [
+     "Fine gold melts",
+     1064,
+     "red"
+    ]
    ]
   },
   {

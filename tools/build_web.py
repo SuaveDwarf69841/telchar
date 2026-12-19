@@ -4,10 +4,10 @@ import json, pathlib, shutil, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 src, out = root / "web", root / "web/dist"
 out.mkdir(parents=True, exist_ok=True)
-merged = {"disciplines": [], "paths": [], "techniques": [], "eras": [], "fixes": []}
+merged = {"disciplines": [], "paths": [], "techniques": [], "eras": [], "troubles": [], "styles": [], "glossary": [], "fixes": []}
 for f in sorted((root / "app/src/main/assets/codex").glob("*.json")):
     obj = json.loads(f.read_text(encoding="utf-8"))
-    for k in ("disciplines", "paths", "techniques", "eras", "fixes"):
+    for k in ("disciplines", "paths", "techniques", "eras", "troubles", "styles", "glossary", "fixes"):
         merged[k] += obj.get(k, [])
     if "tree" in obj:
         merged["tree"] = obj["tree"]

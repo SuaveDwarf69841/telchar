@@ -56,17 +56,24 @@
     [
      "Use",
      "Edging, frames, bezel trim"
+    ],
+    [
+     "Groove",
+     "Slightly smaller than the wire"
     ]
    ],
    "pitfalls": [
     "Uneven pressure gives beads of different sizes.",
     "Hard wire won't take a clean bead.",
-    "Rolling too fast skips beads."
+    "Rolling too fast skips beads.",
+    "Not overlapping the last few beads, which leaves a gap or a double bead."
    ],
    "tips": [
     "Ready-made beaded wire is sold, but making your own lets you match any alloy.",
     "Twisted and flattened wire gives a similar look with only pliers and a hammer.",
-    "Anneal the wire before beading; hard wire cracks under the beading tool."
+    "Anneal the wire before beading; hard wire cracks under the beading tool.",
+    "Etruscan and Greek goldsmiths made beaded wire by rolling round wire under a grooved edge, and many ancient pieces show the same tiny spiral tool marks.",
+    "Solder beaded wire with paste or a few small paillons on the inside, never powder dusted over the beads."
    ],
    "safety": [
     "Keep fingers clear of the tool edge.",
@@ -94,7 +101,8 @@
    "checks": [
     "Beads are the same size and evenly spaced along the length.",
     "The wire hasn't twisted or flattened.",
-    "Soldered beaded wire keeps its texture, with no solder flooded between beads."
+    "Soldered beaded wire keeps its texture, with no solder flooded between beads.",
+    "Looked at end-on, the beads are round, not oval."
    ],
    "figs": [
     {
@@ -496,6 +504,18 @@
     "Beaded wire makes a decorative bezel border.",
     "Flatten beaded wire slightly for a different texture.",
     "Use ready-made beaded wire for large production runs."
+   ],
+   "heat": [
+    [
+     "Fine silver anneal",
+     600,
+     "gold"
+    ],
+    [
+     "Sterling anneal (dull red)",
+     650,
+     "ember"
+    ]
    ]
   },
   {
@@ -519,12 +539,12 @@
    "steps": [
     {
      "t": "How they're made",
-     "d": "A hollow filigree bead is made as two domed filigree halves soldered together at the equator, often with a small tube or ring at each pole for stringing.",
+     "d": "A hollow filigree bead is made as two domed filigree halves soldered together at the equator, often with a small tube or ring at each pole for stringing. Portugal's Viana beads (contas) are the classic example.",
      "f": 0
     },
     {
      "t": "Make two flat panels",
-     "d": "Make two identical round filigree panels: a heavy outer ring frame filled with tightly packed twisted wire scrolls. Solder each flat with powder solder."
+     "d": "Make two identical round filigree panels: a heavy outer ring frame filled with tightly packed twisted wire scrolls. Solder each flat with hard or medium powder, because the halves are fired again when joined."
     },
     {
      "t": "Anneal",
@@ -536,20 +556,24 @@
     },
     {
      "t": "True the edges",
-     "d": "Rub the edge of each dome on sandpaper on a flat surface so the two halves meet all round with no gaps."
+     "d": "Rub the edge of each dome on sandpaper on a flat surface so the two halves meet all round with no gaps. Check them against each other against a light."
     },
     {
      "t": "Add the poles",
-     "d": "Drill a hole at the top of each dome and solder in a short tube or a ring of heavier wire, which strengthens the hole for stringing."
+     "d": "Drill or open a hole at the top of each dome and solder in a short tube or a ring of heavier wire, which strengthens the hole for stringing."
     },
     {
      "t": "Join the halves",
-     "d": "Bind the halves together with fine binding wire, flux the seam and solder with a lower-melting solder, heating evenly round the bead. A twisted wire round the equator can hide the seam.",
+     "d": "Bind the halves together with fine binding wire, flux the seam and solder with easy solder, turning the bead so the heat goes all round it. A twisted wire round the equator can hide the seam.",
      "f": 0
     },
     {
+     "t": "Remove the binding wire",
+     "d": "Take the steel binding wire off before pickling, or it contaminates the pickle and copper-plates the bead."
+    },
+    {
      "t": "Finish",
-     "d": "Pickle, brush with a brass brush and soapy water, and tumble gently."
+     "d": "Pickle, brush with a brass brush and soapy water, and tumble gently in steel shot for a short time."
     }
    ],
    "specs": [
@@ -564,17 +588,29 @@
     [
      "Seam",
      "Often hidden with twisted wire"
+    ],
+    [
+     "Panel solder",
+     "Hard or medium"
+    ],
+    [
+     "Join",
+     "Easy solder at the equator"
     ]
    ],
    "pitfalls": [
     "Doming before soldering lets the scrolls spring out.",
     "Steel punches crush the filigree.",
-    "Mismatched halves won't close."
+    "Mismatched halves won't close.",
+    "Pickling with steel binding wire still on, which copper-plates the bead.",
+    "Joining the halves with the same solder used in the panels, so the panels reopen."
    ],
    "tips": [
     "Make several beads at once to keep the halves consistent.",
     "A ring of granules at the seam is a traditional finish.",
-    "Drill or leave the string holes before you join the halves, while you can still reach them."
+    "Drill or leave the string holes before you join the halves, while you can still reach them.",
+    "A bead is a good place to learn a three-solder sequence: hard for frames, medium for panels, easy for the join.",
+    "Hollow beads trap pickle; rinse them in a baking soda bath and dry them with warm air."
    ],
    "safety": [
     "Use powder solder with a dust mask nearby.",
@@ -602,7 +638,8 @@
    "checks": [
     "The two halves match and close evenly.",
     "All joints are soldered.",
-    "The string hole is clean and smooth, with no sharp edges to cut the thread."
+    "The string hole is clean and smooth, with no sharp edges to cut the thread.",
+    "The bead rolls true on the bench without wobbling."
    ],
    "figs": [
     {
@@ -812,6 +849,18 @@
     "Add a soldered tube through the poles for stringing.",
     "Combine filigree with granulation on the poles.",
     "Make oval or teardrop beads with shaped domes."
+   ],
+   "heat": [
+    [
+     "Easy solder flows",
+     712,
+     "gold"
+    ],
+    [
+     "Hard solder flows",
+     765,
+     "flame"
+    ]
    ]
   },
   {
@@ -1654,7 +1703,7 @@
     },
     {
      "t": "Form it",
-     "d": "Palladium is soft when annealed and forms well. Anneal it with a hot, clean flame, and keep it on a clean block; it doesn't need pickling for oxide like silver does."
+     "d": "Palladium is soft when annealed and forms well. Anneal it with a hot, clean flame, and keep it on a clean block; it doesn't need pickling for oxide like silver does. Between about 400 and 800 °C it can take on a blue or purple oxide film; heating through that range quickly, or polishing the film away afterwards, leaves it bright."
     },
     {
      "t": "Join it",
@@ -1685,17 +1734,31 @@
     [
      "Plating",
      "Not needed; naturally white"
+    ],
+    [
+     "Density Pd950",
+     "≈ 12 g/cm³ (platinum ≈ 21)"
+    ],
+    [
+     "Eye protection",
+     "Shade 4–6"
+    ],
+    [
+     "Best joint",
+     "Laser or pulse-arc weld"
     ]
    ],
    "pitfalls": [
     "Contamination from other metals' filings causes cracks when heated.",
     "Heating at certain temperatures can leave a blue oxide film; it polishes off.",
-    "Ordinary gold solders don't suit it."
+    "Ordinary gold solders don't suit it.",
+    "A reducing, sooty flame: palladium soaks up hydrogen and blisters."
    ],
    "tips": [
     "Palladium is a good choice for anyone allergic to nickel white gold.",
     "It's lighter than platinum, which makes bigger pieces more comfortable.",
-    "Keep separate tools and abrasives for palladium, as with platinum, to avoid contaminating it."
+    "Keep separate tools and abrasives for palladium, as with platinum, to avoid contaminating it.",
+    "Palladium solder colours vary; test one on scrap and check it under daylight before using it on a seam that shows."
    ],
    "safety": [
     "Use dark eye protection when heating to platinum-group temperatures.",
@@ -1721,7 +1784,8 @@
    "checks": [
     "The band is solid and the joint invisible.",
     "The surface is free of grey stains or pits after polishing.",
-    "The piece is stamped with its fineness, such as 950 Pd."
+    "The piece is stamped with its fineness, such as 950 Pd.",
+    "No blisters or dark spots show after heating."
    ],
    "figs": [
     {
@@ -1960,7 +2024,8 @@
     "Laser weld palladium for clean, low-heat joins.",
     "Use palladium white gold for a cheaper white alloy.",
     "Cast palladium only with specialised induction equipment."
-   ]
+   ],
+   "heat": null
   }
  ]
 }

@@ -23,11 +23,11 @@
    "steps": [
     {
      "t": "What it is",
-     "d": "Cannetille is a 19th-century filigree style using tightly coiled wire springs, spirals and granules, built up into raised, lacy gold work. It was popular in Georgian and early Victorian jewellery."
+     "d": "Cannetille is a 19th-century filigree style using tightly coiled wire springs, spirals and granules, built up into raised, lacy gold work. It was popular in late Georgian and early Victorian jewellery, roughly 1815 to 1840, and the word comes from the French for coiled gold thread used in embroidery."
     },
     {
      "t": "Make coils",
-     "d": "Wind fine gold or silver wire, about 0.25 to 0.4 mm, tightly round a thin steel mandrel to make long springs. Slide them off and anneal.",
+     "d": "Wind fine gold or silver wire, about 0.25 to 0.4 mm, tightly round a thin steel mandrel or a needle to make long springs. Slide them off and anneal.",
      "f": 0
     },
     {
@@ -36,20 +36,24 @@
     },
     {
      "t": "Make granules and wire spirals",
-     "d": "Make small granules by melting snippets, and flat spirals of round wire to sit between the coils."
+     "d": "Make small granules by melting equal snippets on charcoal, and flat spirals of round wire to sit between the coils."
     },
     {
      "t": "Build on a frame",
-     "d": "Make a frame or a domed base plate. Arrange coils, spirals and granules in tight patterns so each piece touches its neighbours.",
+     "d": "Make a frame or a domed base plate of 0.4–0.5 mm sheet. Arrange coils, spirals and granules in tight patterns so each piece touches its neighbours.",
      "f": 0
     },
     {
      "t": "Solder",
-     "d": "Flux, dust with filigree solder powder or use paillons, and heat evenly from below until the solder runs. Keep heat even; coils melt fast."
+     "d": "Flux, dust with filigree solder powder or use tiny paillons, and heat the base evenly from below until the solder runs. The solder is drawn up into the coils; keep the flame off them."
     },
     {
      "t": "Build in layers",
-     "d": "Cannetille is often built in tiers, with a rosette on top of a ring of coils. Solder each tier with a lower-melting solder."
+     "d": "Cannetille is often built in tiers, with a rosette on top of a ring of coils. Solder each tier with a lower-melting solder, hard first, then medium, then easy."
+    },
+    {
+     "t": "Set the stones",
+     "d": "Stones sit in raised collets soldered on last, with the coils packed round their bases."
     },
     {
      "t": "Finish",
@@ -68,17 +72,29 @@
     [
      "Period",
      "Late Georgian, ~1820–1840"
+    ],
+    [
+     "Tiers",
+     "Hard, then medium, then easy solder"
+    ],
+    [
+     "Base",
+     "0.4–0.5 mm sheet, often domed"
     ]
    ],
    "pitfalls": [
     "Too much solder floods the coils and loses the texture.",
     "Loose coils spring apart when heated; wind them tight.",
-    "Fine wire melts quickly if the flame is aimed at it."
+    "Fine wire melts quickly if the flame is aimed at it.",
+    "Soldering every tier with the same solder, so the lower tiers slump.",
+    "Coils wound on a mandrel too thick, so they look like springs rather than lace."
    ],
    "tips": [
     "Heat the backing, not the wire; let the solder be drawn up into the coils.",
     "Practise with silver before using gold.",
-    "Wind the coils tightly round a steel mandrel so every spiral has the same diameter."
+    "Wind the coils tightly round a steel mandrel so every spiral has the same diameter.",
+    "Real cannetille is surprisingly light for its size; weigh a pendant when buying antiques.",
+    "Look at the back: period work is usually closed with a thin plate, not left open."
    ],
    "safety": [
     "Use a lamp and magnifier; the work is very fine and strains the eyes.",
@@ -104,7 +120,8 @@
    "checks": [
     "Coils are tight and even.",
     "Solder holds every coil without filling it.",
-    "The coils sit flat on the backing with no gaps underneath."
+    "The coils sit flat on the backing with no gaps underneath.",
+    "Each tier is crisp and no lower coil has filled with solder."
    ],
    "figs": [
     {
@@ -638,6 +655,18 @@
     "Use coiled wire as borders around stones.",
     "Build rosettes in layers for raised, three-dimensional work.",
     "Make cannetille in silver to practise before working in gold."
+   ],
+   "heat": [
+    [
+     "18k Y medium flows",
+     760,
+     "ember"
+    ],
+    [
+     "18k Y hard flows",
+     800,
+     "flame"
+    ]
    ]
   },
   {
@@ -1025,7 +1054,7 @@
     },
     {
      "t": "Watch melting points",
-     "d": "Silver melts below most golds, so heat both together. Point the flame at the silver base and let the heat reach the gold. Use hard silver solder; gold solder flows too close to sterling's melting point."
+     "d": "Silver melts below most golds, so heat both together. Point the flame at the silver base and let the heat reach the gold. Use hard silver solder; gold solder flows too close to sterling's melting point (sterling starts to melt at about 802 °C, 18k hard solder at about 800 °C)."
     },
     {
      "t": "Clean the contact",
@@ -1060,17 +1089,27 @@
     [
      "Heat",
      "Mainly into the silver"
+    ],
+    [
+     "Sterling starts to melt",
+     "≈ 802 °C"
+    ],
+    [
+     "Contrast trick",
+     "Oxidise silver after, gold stays bright"
     ]
    ],
    "pitfalls": [
     "Heating the small gold part first overheats it while the silver is still cold.",
     "Gaps under the bezel fill with solder and show.",
-    "Silver solder can stain the gold if overused."
+    "Silver solder can stain the gold if overused.",
+    "Using gold solder on sterling: it flows almost where the sterling starts to melt."
    ],
    "tips": [
     "22k bezels are soft and easy to set over a stone.",
     "Silver and gold scraps must be kept apart for refining.",
-    "Solder gold to silver with silver solder; the gold won't melt before the silver."
+    "Solder gold to silver with silver solder; the gold won't melt before the silver.",
+    "Arts and Crafts and modern studio jewellers often set stones in 18k or 22k bezels on silver for warmth around the stone."
    ],
    "safety": [
     "Ventilate when soldering: flux and any old plating on the silver give off fumes, so work under extraction or by an open window.",
@@ -1300,7 +1339,8 @@
     "Use gold bezels on silver bands for stones that need warmth.",
     "Oxidise the silver after soldering so the gold stands out.",
     "Rivet or tab-set gold elements for a cold-joined alternative."
-   ]
+   ],
+   "heat": null
   },
   {
    "id": "vacuum-casting",

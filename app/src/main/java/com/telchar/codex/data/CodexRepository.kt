@@ -32,6 +32,8 @@ object CodexRepository {
         val eras = mutableListOf<Era>()
         val tables = mutableListOf<RefTable>()
         val glossary = mutableListOf<Term>()
+        val troubles = mutableListOf<Trouble>()
+        val styles = mutableListOf<Style>()
         var tree: SkillTree? = null
         val fixes = mutableListOf<Fix>()
         for (text in texts) {
@@ -49,9 +51,20 @@ object CodexRepository {
             root.optJSONArray("tables")?.forEachObject { tables += it.toTable() }
             root.optJSONObject("tree")?.let { tree = it.toTree() }
             root.optJSONArray("fixes")?.forEachObject { fixes += Fix(it.getString("group"), it.getString("sym"), it.getString("why"), it.getString("fix"), it.optJSONArray("ids").strings()) }
+            root.optJSONArray("styles")?.forEachObject {
+                styles += Style(
+                    it.getString("id"), it.getString("name"), it.optString("period"), it.optString("era"), it.optString("region"),
+                    it.optString("look"), it.optJSONArray("recognise").strings(), it.optJSONArray("techniques").strings(), it.optString("note"),
+                )
+            }
+            root.optJSONArray("troubles")?.forEachObject { o ->
+                val causes = mutableListOf<Trouble.Cause>()
+                o.optJSONArray("causes")?.forEachObject { causes += Trouble.Cause(it.getString("c"), it.getString("fix")) }
+                troubles += Trouble(o.getString("id"), o.getString("area"), o.getString("symptom"), o.optString("sign"), causes, o.optJSONArray("prevent").strings(), o.optJSONArray("see").strings())
+            }
             root.optJSONArray("glossary")?.forEachObject { glossary += Term(it.getString("term"), it.getString("def"), it.optJSONArray("see").strings()) }
         }
-        return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables, glossary = glossary.sortedBy { it.term.lowercase() }, tree = tree, fixes = fixes)
+        return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables, glossary = glossary.sortedBy { it.term.lowercase() }, tree = tree, troubles = troubles, styles = styles, fixes = fixes)
     }
 
     private inline fun JSONArray.forEachObject(block: (JSONObject) -> Unit) {

@@ -1,5 +1,6 @@
 package com.telchar.codex.ui.screens
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -20,10 +21,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.telchar.codex.ui.LocalCodex
 import com.telchar.codex.ui.LocalProgress
 import com.telchar.codex.ui.Nav
@@ -55,27 +58,23 @@ fun BenchModeScreen(nav: Nav, id: String) {
     DisposableEffect(view) { view.keepScreenOn = true; onDispose { view.keepScreenOn = false } }
 
     ScreenBox {
-        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(bottom = 32.dp)) {
+        Column(Modifier.fillMaxSize()) {
+        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(bottom = 16.dp)) {
             Header(t.title, "At the bench", accent = color, onBack = { nav.back() })
             Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 LinearProgressIndicator(progress = { (i + 1) / t.steps.size.coerceAtLeast(1).toFloat() }, modifier = Modifier.fillMaxWidth().height(4.dp), color = color, trackColor = Forge.Line, drawStopIndicator = {})
                 if (i < t.steps.size) {
                     val s = t.steps[i]
-                    Text("Step ${i + 1} of ${t.steps.size}", style = MaterialTheme.typography.labelLarge.copy(fontFamily = Mono), color = color)
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text("Step ${i + 1} of ${t.steps.size}", style = MaterialTheme.typography.labelLarge.copy(fontFamily = Mono), color = color, modifier = Modifier.weight(1f))
+                        val left = t.steps.size - i - 1
+                        Text(if (left == 0) "last one" else "$left to go", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
+                    }
                     Plate(Modifier.fillMaxWidth().heightIn(min = 260.dp), accent = color) {
                         Text(s.title, style = MaterialTheme.typography.headlineSmall, color = Forge.Text)
                         Spacer(Modifier.height(14.dp))
-                        Text(s.detail, style = MaterialTheme.typography.titleLarge, color = Forge.Text)
-                        t.figures.getOrNull(s.figure)?.let { Spacer(Modifier.height(14.dp)); FigureView(it) }
-                    }
-                    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        Plate(Modifier.weight(1f), accent = Forge.Silver, onClick = { if (i > 0) i-- }) {
-                            Text("‹ Back", style = MaterialTheme.typography.titleLarge, color = if (i > 0) Forge.Silver else Forge.Faint)
-                        }
-                        Plate(Modifier.weight(2f), accent = color, onClick = {
-                            if ("${t.id}#$i" !in checks) progress.toggleStep(t.id, i)
-                            i++
-                        }) { Text(if (i + 1 < t.steps.size) "Done, next ›" else "Done ✓", style = MaterialTheme.typography.titleLarge, color = color) }
+                        Text(s.detail, style = MaterialTheme.typography.titleLarge.copy(lineHeight = 30.sp), color = Forge.Body)
+                        t.figures.getOrNull(s.figure)?.let { Spacer(Modifier.height(14.dp)); FigureView(it, playable = true) }
                     }
                     if (t.safety.isNotEmpty() && i == 0) {
                         Plate(accent = Forge.Rose) {
@@ -96,6 +95,21 @@ fun BenchModeScreen(nav: Nav, id: String) {
                     Plate(accent = Forge.Silver, onClick = { i = 0 }) { Text("Start again", style = MaterialTheme.typography.titleMedium, color = Forge.Silver) }
                 }
             }
+        }
+        // the step buttons stay pinned at the bottom, within thumb reach, however long the step is
+        if (i < t.steps.size) Row(
+            Modifier.fillMaxWidth().background(Forge.Deep).padding(horizontal = 16.dp, vertical = 12.dp),
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Plate(Modifier.weight(1f), accent = Forge.Silver, onClick = { if (i > 0) i-- }) {
+                Text("‹ Back", style = MaterialTheme.typography.titleLarge, color = if (i > 0) Forge.Silver else Forge.Faint)
+            }
+            Plate(Modifier.weight(2f), accent = color, onClick = {
+                if ("${t.id}#$i" !in checks) progress.toggleStep(t.id, i)
+                com.telchar.codex.ui.components.buzz(view.context, long = false)
+                i++
+            }) { Text(if (i + 1 < t.steps.size) "Done, next ›" else "Done ✓", style = MaterialTheme.typography.titleLarge, color = color) }
+        }
         }
     }
 }

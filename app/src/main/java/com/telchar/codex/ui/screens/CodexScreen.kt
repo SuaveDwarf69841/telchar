@@ -58,6 +58,12 @@ fun CodexScreen(nav: Nav) {
                         item { Tag("${levelName(lv)} · ${codex.techniques.count { it.level == lv }}", Forge.Mithril) { nav.level(lv) } }
                     }
                 }
+                Eyebrow("Reference", Forge.Silver, Modifier.padding(start = 20.dp, top = 14.dp, bottom = 6.dp))
+                LazyRow(contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    item { Tag("Glossary · ${codex.glossary.size} words", Forge.Silver) { nav.glossary() } }
+                    item { Tag("Troubleshooter · ${codex.troubles.size}", Forge.Ember) { nav.troubleshooter() } }
+                    item { Tag("Styles atlas · ${codex.styles.size}", Forge.Gold) { nav.styles() } }
+                }
                 Eyebrow("Disciplines", Forge.Mithril, Modifier.padding(start = 20.dp, top = 14.dp, bottom = 2.dp))
             }
             items(codex.disciplines) { d ->
@@ -86,7 +92,7 @@ fun CodexScreen(nav: Nav) {
                         drawStopIndicator = {},
                     )
                     Spacer(Modifier.height(6.dp))
-                    Text("$done of ${list.size} mastered", style = MaterialTheme.typography.labelSmall, color = Forge.Faint)
+                    Text("$done of ${list.size} mastered", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                 }
             }
         }
@@ -99,8 +105,13 @@ fun DisciplineScreen(nav: Nav, id: String) {
     val d = codex.discipline(id) ?: return
     val color = Color(d.accent)
     val all = codex.techniquesFor(id)
-    var levelFilter by remember { mutableIntStateOf(0) }
-    val shown = if (levelFilter == 0) all else all.filter { it.level == levelFilter }
+    // filters survive a trip into a guide and back, so you don't lose your place
+    var levelFilter by androidx.compose.runtime.saveable.rememberSaveable(id) { mutableIntStateOf(0) }
+    var hideMastered by androidx.compose.runtime.saveable.rememberSaveable(id) { androidx.compose.runtime.mutableStateOf(false) }
+    val mastered by LocalProgress.current.mastered
+    val shown = all.filter { (levelFilter == 0 || it.level == levelFilter) && !(hideMastered && it.id in mastered) }
+    // the first guide you're ready for: not mastered, and everything it builds on is
+    val upNext = all.firstOrNull { t -> t.id !in mastered && t.prereqs.all { it in mastered } }
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header(d.name, d.tagline, accent = color, onBack = { nav.back() }) }
@@ -108,9 +119,14 @@ fun DisciplineScreen(nav: Nav, id: String) {
                 Text(
                     d.blurb,
                     style = MaterialTheme.typography.bodyLarge,
-                    color = Forge.Text.copy(alpha = 0.85f),
+                    color = Forge.Body,
                     modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp),
                 )
+            }
+            if (upNext != null && levelFilter == 0) item(key = "up-next") {
+                Eyebrow("Ready for you next", color, Modifier.padding(start = 20.dp, top = 10.dp, bottom = 6.dp))
+                TechniqueRow(upNext, nav, Modifier.padding(horizontal = 16.dp))
+                Eyebrow("All ${all.size} guides", Forge.Muted, Modifier.padding(start = 20.dp, top = 18.dp))
             }
             item {
                 LazyRow(
@@ -126,6 +142,7 @@ fun DisciplineScreen(nav: Nav, id: String) {
                             ) { levelFilter = lv }
                         }
                     }
+                    item { Tag(if (hideMastered) "● Hide mastered" else "Hide mastered", if (hideMastered) Forge.Mithril else Forge.Muted) { hideMastered = !hideMastered } }
                 }
             }
             items(shown, key = { it.id }) { t ->
@@ -134,7 +151,7 @@ fun DisciplineScreen(nav: Nav, id: String) {
             if (shown.isEmpty()) {
                 item {
                     Text(
-                        "More techniques for this path are being forged.",
+                        if (hideMastered && all.isNotEmpty()) "Everything here is mastered. Show mastered to review." else "More techniques for this path are being forged.",
                         color = Forge.Muted,
                         modifier = Modifier.padding(20.dp),
                     )

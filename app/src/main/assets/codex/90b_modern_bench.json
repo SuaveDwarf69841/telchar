@@ -65,17 +65,23 @@
     [
      "Store",
      "Labelled bag per stone"
+    ],
+    [
+     "Claw lift",
+     "Just enough to free the stone"
     ]
    ],
    "pitfalls": [
     "Prising against the girdle chips it.",
     "Opening one claw fully while others are tight puts strain on the stone.",
-    "Unlabelled stones from a cluster get mixed up."
+    "Unlabelled stones from a cluster get mixed up.",
+    "Opening a claw by twisting it sideways cracks old, work-hardened metal at the base."
    ],
    "tips": [
     "Bezels on soft stones can be sawn through at one point and opened outward.",
     "Warn customers if old claws may break when opened; they'll need re-tipping.",
-    "Protect the stone and nearby metal with masking tape before lifting claws or a bezel."
+    "Protect the stone and nearby metal with masking tape before lifting claws or a bezel.",
+    "Old gold and platinum claws are work-hardened; open them in small moves and expect to re-tip some."
    ],
    "safety": [
     "Work over a tray; stones spring out.",
@@ -906,7 +912,7 @@
    "steps": [
     {
      "t": "What it is",
-     "d": "Gold-filled (or rolled gold) is a thick layer of gold, at least 1/20 of the total weight in the US standard, bonded to a brass or copper core. It wears far longer than plating and is much cheaper than solid gold.",
+     "d": "Gold-filled (or rolled gold) is a thick layer of gold, at least 10k and at least 1/20 of the total weight in the US standard, mechanically bonded to a brass or copper core. A 14/20 marking means 1/20 of the weight is 14k gold. Gold overlay or rolled gold plate carries less, from 1/40 up to just under 1/20. It wears far longer than plating and is much cheaper than solid gold.",
      "f": 0
     },
     {
@@ -950,6 +956,22 @@
     [
      "Core",
      "Usually brass"
+    ],
+    [
+     "Gold overlay / RGP",
+     "1/40 to under 1/20 by weight"
+    ],
+    [
+     "Minimum karat",
+     "10k (US)"
+    ],
+    [
+     "Gold plate (US)",
+     "≥ 0.175 µm"
+    ],
+    [
+     "Vermeil (US)",
+     "≥ 2.5 µm gold over sterling"
     ]
    ],
    "pitfalls": [
@@ -960,7 +982,8 @@
    "tips": [
     "Ideal for wire-wrapped and chain work at a lower price point.",
     "Rolled gold is a similar idea with a thinner gold layer.",
-    "Avoid filing or sanding through the gold layer; shape with pliers and a mallet instead."
+    "Avoid filing or sanding through the gold layer; shape with pliers and a mallet instead.",
+    "'Rolled gold' marks on Victorian and Edwardian pieces often mean very thin layers; test before quoting a repair."
    ],
    "safety": [
     "Ventilate when soldering; the brass core contains zinc.",
@@ -1186,7 +1209,8 @@
     "Ball the ends of gold-filled wire for headpins.",
     "Use gold-filled solder for small repairs.",
     "Mix gold-filled with sterling for two-tone work."
-   ]
+   ],
+   "heat": null
   },
   {
    "id": "laser-welding",

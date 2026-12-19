@@ -693,8 +693,12 @@
      "d": "For an exact inside diameter, draw it over a steel wire mandrel, then pull the mandrel out."
     },
     {
+     "t": "Get the mandrel out",
+     "d": "If the mandrel sticks, put it through a draw plate hole that fits the steel but not the tube, and pull the mandrel backwards, so the plate strips the tube off. Oiling the mandrel first makes this easy."
+    },
+    {
      "t": "Solder the seam",
-     "d": "Solder the seam with hard solder along its length, and draw once more to even it out."
+     "d": "Solder the seam with hard solder: lay small paillons inside along the seam, or feed wire solder along it, and heat the whole tube evenly so the solder runs the full length. Take the steel mandrel out first. Then draw once or twice more to even it out and harden it."
     },
     {
      "t": "Cut to length",
@@ -717,17 +721,29 @@
     [
      "Solder",
      "Hard"
+    ],
+    [
+     "Mandrel",
+     "Oiled steel wire, a little smaller than the bore"
+    ],
+    [
+     "Seam",
+     "Mark a straight line along it to see twist"
     ]
    ],
    "pitfalls": [
     "A strip that isn't parallel gives a seam that twists round the tube.",
     "Skipping anneals splits the seam or the wall.",
-    "Drawing a soldered tube too hard opens the seam: take small steps."
+    "Drawing a soldered tube too hard opens the seam: take small steps.",
+    "Soldering with the steel mandrel inside: solder bonds to it, or the tube shrinks on and won't come off.",
+    "A twisted seam is weaker and shows on hinges; mark it and keep it straight."
    ],
    "tips": [
     "Mark the seam with a marker before drawing so you can see if it starts to twist.",
     "Buy seamless tube for hinges that must be perfectly round; make your own for one-offs and odd sizes.",
-    "Anneal the strip before every few passes through the draw plate, or the seam may split."
+    "Anneal the strip before every few passes through the draw plate, or the seam may split.",
+    "Draw the tube seam-up so you can watch it through each hole.",
+    "For hinge tube, draw a little past the size you need: the last few passes harden it, so it keeps its shape when drilled and fitted."
    ],
    "safety": [
     "Clamp the draw plate firmly; a slipping plate can trap fingers.",

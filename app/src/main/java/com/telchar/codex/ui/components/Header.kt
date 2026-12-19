@@ -20,6 +20,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.telchar.codex.ui.theme.Forge
@@ -41,9 +43,17 @@ fun Header(
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             if (onBack != null) {
-                IconButton(onClick = onBack) {
+                // the back button sits in a small tinted hex, so it reads as a control at a glance
+                IconButton(
+                    onClick = onBack,
+                    modifier = Modifier.background(accent.copy(alpha = 0.12f), androidx.compose.foundation.shape.GenericShape { sz, _ ->
+                        moveTo(sz.width * .25f, sz.height * .04f); lineTo(sz.width * .75f, sz.height * .04f); lineTo(sz.width * .98f, sz.height / 2)
+                        lineTo(sz.width * .75f, sz.height * .96f); lineTo(sz.width * .25f, sz.height * .96f); lineTo(sz.width * .02f, sz.height / 2); close()
+                    }),
+                ) {
                     Icon(Icons.AutoMirrored.Outlined.ArrowBack, contentDescription = "Back", tint = accent)
                 }
+                Spacer(Modifier.width(6.dp))
             } else {
                 Spacer(Modifier.width(12.dp))
             }
@@ -56,9 +66,17 @@ fun Header(
                     color = Forge.Text,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
+                    // marked as a heading so TalkBack users can jump between page titles
+                    modifier = Modifier.semantics { heading() },
                 )
             }
             actions()
         }
+        // a hairline in the page's colour that fades out at both ends
+        Spacer(Modifier.height(6.dp))
+        androidx.compose.foundation.layout.Box(
+            Modifier.fillMaxWidth().height(1.dp)
+                .background(Brush.horizontalGradient(listOf(Color.Transparent, accent.copy(alpha = 0.7f), Color.Transparent))),
+        )
     }
 }

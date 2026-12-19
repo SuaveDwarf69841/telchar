@@ -83,6 +83,14 @@
     [
      "Cooling",
      "Air only with a stone in"
+    ],
+    [
+     "Re-tip when a claw is worn to",
+     "About half its original thickness"
+    ],
+    [
+     "Fire coat",
+     "Boric acid in alcohol, burnt off"
     ]
    ],
    "pitfalls": [
@@ -90,13 +98,17 @@
     "Quenching a piece with a diamond in it, which can crack it.",
     "Laser pulses reflecting off the claw into the stone.",
     "New tips in the wrong colour alloy.",
-    "Re-tipping one claw and missing a cracked one next to it."
+    "Re-tipping one claw and missing a cracked one next to it.",
+    "Quenching the ring with the diamond still hot: the thermal shock can crack it.",
+    "Building a new tip without filing back to bright metal: the solder joint is porous and snaps."
    ],
    "tips": [
     "Have the customer sign off the job envelope describing the stone's existing chips before starting.",
     "Keep ready-made tips in common alloys and colours; they save time and match well.",
     "Reapply boric acid before each further heating; its protection is short-lived.",
-    "Ten years is a typical life for claws on an everyday ring; suggest a yearly check."
+    "Ten years is a typical life for claws on an everyday ring; suggest a yearly check.",
+    "Platinum claws are re-tipped with platinum welding or platinum solder; ordinary gold solder leaves a weak, discoloured joint.",
+    "Let a ring with a stone in it cool slowly in air, then pickle; only quench once it is cool enough to touch."
    ],
    "safety": [
     "Laser welders need proper eye protection and a closed chamber; never look at the weld point without the viewing system.",
@@ -130,7 +142,9 @@
     "The new tip is the same colour and shape as the others.",
     "There's no visible seam between old and new metal after polishing.",
     "Every claw sits tight on the crown with no gap.",
-    "The stone is undamaged under the loupe."
+    "The stone is undamaged under the loupe.",
+    "The stone is level and every claw touches the crown after re-setting.",
+    "No grey or yellow solder line shows at the joint."
    ],
    "why": "A claw holds a stone with a small piece of metal folded over the girdle. Wear removes exactly that small piece first. Adding metal to the tip and folding it over again restores the hold without disturbing the rest of the setting, which is why re-tipping is quicker and safer than resetting the stone.",
    "variations": [
@@ -323,6 +337,11 @@
    "heat": [
     [
      "Diamond starts to burn",
+     700,
+     "ember"
+    ],
+    [
+     "Diamond surface begins to burn in air without a fire coat",
      700,
      "ember"
     ]

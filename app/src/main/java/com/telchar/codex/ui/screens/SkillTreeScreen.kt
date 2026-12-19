@@ -36,7 +36,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
@@ -79,6 +81,7 @@ import kotlin.math.sqrt
 private val SHORT = mapOf(
     "silver" to "SILVER", "gold" to "GOLD", "setting" to "SETTING", "filigree" to "FILIGREE",
     "enamel" to "ENAMEL", "surface" to "SURFACE", "casting" to "CASTING", "finishing" to "FINISHING",
+    "lapidary" to "LAPIDARY",
 )
 
 /** Hexagon grid of every skill, from the core at the centre to each discipline's masterwork at the edge. */
@@ -109,19 +112,19 @@ fun SkillTreeScreen(nav: Nav) {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp), userScrollEnabled = true) {
             item { Header("Skill tree", "From novice to master artisan", accent = Forge.Ember) }
             item {
-                val abbr = mapOf("silver" to "SIL", "gold" to "GLD", "setting" to "SET", "filigree" to "FIL", "enamel" to "ENM", "surface" to "SRF", "casting" to "CST", "finishing" to "FIN")
+                val abbr = mapOf("silver" to "SIL", "gold" to "GLD", "setting" to "SET", "filigree" to "FIL", "enamel" to "ENM", "surface" to "SRF", "casting" to "CST", "finishing" to "FIN", "lapidary" to "LAP")
                 SystemWindow("Status", Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         RankHex(standing.rank.letter)
                         Spacer(Modifier.width(14.dp))
                         Column {
-                            Eyebrow("Smith · Lv. ${standing.mastered}", color = Forge.Mithril)
+                            Eyebrow("Smith · Lv. ${com.telchar.codex.data.Forge.level(com.telchar.codex.ui.components.rememberExp()).level}", color = Forge.Mithril)
                             Text(standing.rank.name, style = MaterialTheme.typography.headlineSmall, color = Forge.Text)
                             Text("Rank ${standing.rank.letter} · ${standing.mastered} / ${standing.total} skills".uppercase(), style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
                         }
                     }
                     Spacer(Modifier.height(12.dp))
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp), maxItemsInEachRow = 4) {
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(6.dp), maxItemsInEachRow = 3) {
                         codex.disciplines.forEach { d ->
                             val n = tree.nodes.count { it.id !in tree.core && it.id in mastered && codex.technique(it.id)?.discipline == d.id }
                             Row(
@@ -138,21 +141,24 @@ fun SkillTreeScreen(nav: Nav) {
                     val log by progress.log
                     val achieved by progress.achievements
                     Spacer(Modifier.height(10.dp))
-                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
-                        Text("EXP ${com.telchar.codex.data.Forge.exp(steps.size, mastered.size, daily.size, progress.sessions.value.sum())}", style = MaterialTheme.typography.labelMedium, color = Forge.Text)
+                    // three readings that wrap onto two lines on a narrow phone instead of running off the edge
+                    FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(14.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        Text("EXP ${com.telchar.codex.ui.components.rememberExp()}", style = MaterialTheme.typography.labelMedium, color = Forge.Text)
                         Text("⚒ ${com.telchar.codex.data.Forge.benchDays(log)} days at the bench", style = MaterialTheme.typography.labelMedium, color = Forge.Muted)
                         Text(
                             "Achievements ${achieved.size}/${com.telchar.codex.data.Forge.achievements.size}", style = MaterialTheme.typography.labelMedium, color = Forge.Gold,
-                            modifier = Modifier.clickable { nav.achievements() }.padding(vertical = 6.dp),
+                            modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button) { nav.achievements() }.padding(vertical = 14.dp),
                         )
                     }
                     com.telchar.codex.ui.components.WeekStrip(log)
                     progress.title.value?.let { Text("TITLE · ${it.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Forge.Gold) }
+                    Spacer(Modifier.height(8.dp))
+                    com.telchar.codex.ui.components.LevelLine(com.telchar.codex.ui.components.rememberExp())
                     val next = standing.next
                     Spacer(Modifier.height(8.dp))
                     if (next != null) {
                         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                            Text("EXP TO RANK ${next.letter} · ${next.name.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Forge.Mithril)
+                            Text("EXP TO RANK ${next.letter} · ${next.name.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Forge.Mithril, modifier = Modifier.weight(1f).padding(end = 8.dp))
                             Text("${(standing.nextProgress * 100).toInt()}%", style = MaterialTheme.typography.labelSmall, color = Forge.Mithril)
                         }
                         Spacer(Modifier.height(6.dp))
@@ -164,6 +170,15 @@ fun SkillTreeScreen(nav: Nav) {
                     }
                 }
             }
+            item(key = "boss") {
+                com.telchar.codex.ui.components.BossWindow(
+                    onFight = { nav.technique(it) },
+                    onRoute = { id -> progress.setGoal(listOf(id)); selected = id; showWhole() },
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 6.dp),
+                )
+            }
+            item(key = "weekly") { com.telchar.codex.ui.components.WeeklyQuests(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
+            item(key = "attributes") { com.telchar.codex.ui.components.AttributeSheet(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             item(key = "daily") {
                 val log by progress.log
                 val daily by progress.daily
@@ -172,7 +187,7 @@ fun SkillTreeScreen(nav: Nav) {
                 SystemWindow("Daily quests", Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Ember) {
                     quests.forEach { q ->
                         Row(
-                            Modifier.fillMaxWidth().clickable {
+                            Modifier.fillMaxWidth().clickable(role = androidx.compose.ui.semantics.Role.Button) {
                                 q.technique?.let { nav.technique(it) } ?: q.discipline?.let { nav.discipline(it) }
                             }.padding(vertical = 8.dp),
                             verticalAlignment = Alignment.CenterVertically,
@@ -391,9 +406,12 @@ private fun TreeMap(
     val extent = remember(tree) { tree.nodes.maxOf { hypot(it.x, it.y) } + 4f }
     var width by remember { mutableFloatStateOf(1f) }
     val coreView = 6.5f
-    val pulse by androidx.compose.animation.core.rememberInfiniteTransition(label = "ready").animateFloat(
-        0.2f, 1f, androidx.compose.animation.core.infiniteRepeatable(androidx.compose.animation.core.tween(1300), androidx.compose.animation.core.RepeatMode.Reverse), label = "pulse",
+    // the ready-to-learn pulse is a slow breathe, not a blink, and holds still under "Remove animations"
+    val still = com.telchar.codex.ui.theme.rememberReduceMotion()
+    val breathe by androidx.compose.animation.core.rememberInfiniteTransition(label = "ready").animateFloat(
+        0.35f, 1f, androidx.compose.animation.core.infiniteRepeatable(androidx.compose.animation.core.tween(2200), androidx.compose.animation.core.RepeatMode.Reverse), label = "pulse",
     )
+    val pulse = if (still) 0.8f else breathe
     fun minPpu() = width / (2 * extent * 1.1f)
     Box(
         Modifier
@@ -575,36 +593,36 @@ private fun TreeMap(
             }
         }
         Column(Modifier.align(Alignment.TopEnd).padding(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            MapButton("+") { camera.ppu = (camera.ppu * 1.4f).coerceAtMost(width / 3f) }
-            MapButton("−") { camera.ppu = (camera.ppu / 1.4f).coerceAtLeast(minPpu()) }
-            MapButton("⤢") { camera.cx = 0f; camera.cy = 0f; camera.ppu = minPpu() }
-            MapButton("◎") { camera.cx = 0f; camera.cy = 0f; camera.ppu = width / (2 * coreView) }
+            MapButton("+", "Zoom in") { camera.ppu = (camera.ppu * 1.4f).coerceAtMost(width / 3f) }
+            MapButton("−", "Zoom out") { camera.ppu = (camera.ppu / 1.4f).coerceAtLeast(minPpu()) }
+            MapButton("⤢", "Show the whole map") { camera.cx = 0f; camera.cy = 0f; camera.ppu = minPpu() }
+            MapButton("◎", "Centre on the core skills") { camera.cx = 0f; camera.cy = 0f; camera.ppu = width / (2 * coreView) }
         }
     }
 }
 
 /** Every achievement, unlocked or not. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun AchievementsScreen(nav: Nav) {
     val progress = LocalProgress.current
     val achieved by progress.achievements
     val log by progress.log
     val all = com.telchar.codex.data.Forge.achievements
+    val tilt = com.telchar.codex.ui.components.rememberPhoneTilt()
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header("Achievements", "${achieved.size} of ${all.size} unlocked", accent = Forge.Gold, onBack = { nav.back() }) }
-            items(all.chunked(2)) { pair ->
-                Row(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    pair.forEach { a ->
-                        val on = a.name in achieved
-                        Column(
-                            Modifier.weight(1f).border(1.dp, if (on) Forge.Gold.copy(alpha = 0.6f) else Forge.Line).background(Forge.Panel).padding(12.dp),
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                        ) {
-                            Text(if (on) a.glyph else "?", style = MaterialTheme.typography.headlineSmall, color = if (on) Color(0xFFFFD9A8) else Forge.Faint)
-                            Text(if (on) a.name else "Locked", style = MaterialTheme.typography.titleSmall, color = if (on) Forge.Text else Forge.Muted)
-                            Text(a.description, style = MaterialTheme.typography.bodySmall, color = Forge.Muted, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
-                        }
+            // each achievement is a trading card: unlocked ones are holo foils that tilt under your finger or as you tip the phone
+            items(all.withIndex().toList().chunked(2)) { pair ->
+                Row(Modifier.padding(horizontal = 16.dp, vertical = 7.dp), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
+                    pair.forEach { (i, a) ->
+                        com.telchar.codex.ui.components.HoloCard(
+                            glyph = a.glyph, name = a.name, description = a.description,
+                            number = "%02d / %d".format(i + 1, all.size),
+                            unlocked = a.name in achieved, tilt = tilt,
+                            modifier = Modifier.weight(1f),
+                        )
                     }
                     if (pair.size == 1) Spacer(Modifier.weight(1f))
                 }
@@ -617,7 +635,13 @@ fun AchievementsScreen(nav: Nav) {
                     else {
                         Text("Tap a title to wear it.", style = MaterialTheme.typography.bodySmall, color = Forge.Muted)
                         Spacer(Modifier.height(6.dp))
-                        com.telchar.codex.ui.components.TagRow(loot.map { if (it == title) "★ $it" else it }, Forge.Gold) { progress.equip(it.removePrefix("★ ")) }
+                        // the title you wear is a gold foil plate; the rest wait as plain tags
+                        androidx.compose.foundation.layout.FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                            loot.forEach { tl ->
+                                if (tl == title) com.telchar.codex.ui.components.GoldTitle(tl) { progress.equip(tl) }
+                                else com.telchar.codex.ui.components.Tag(tl, Forge.Gold) { progress.equip(tl) }
+                            }
+                        }
                     }
                 }
             }
@@ -632,9 +656,12 @@ fun AchievementsScreen(nav: Nav) {
 }
 
 @Composable
-private fun MapButton(label: String, onClick: () -> Unit) {
+private fun MapButton(label: String, description: String, onClick: () -> Unit) {
+    // 48dp, the smallest target a thumb hits reliably; the symbol is named for TalkBack
     Box(
-        Modifier.size(40.dp).background(Forge.Deep.copy(alpha = 0.88f), HexShape).border(1.dp, Forge.LineHi, HexShape).clickable(onClick = onClick),
+        Modifier.size(48.dp).background(Forge.Deep.copy(alpha = 0.88f), HexShape).border(1.dp, Forge.LineHi, HexShape).clip(HexShape)
+            .clickable(role = androidx.compose.ui.semantics.Role.Button, onClickLabel = description, onClick = onClick)
+            .semantics { contentDescription = description },
         contentAlignment = Alignment.Center,
     ) { Text(label, color = Forge.Mithril, style = MaterialTheme.typography.titleMedium) }
 }
@@ -651,7 +678,9 @@ private fun Seg(label: String, on: Boolean, onClick: () -> Unit) {
         Modifier
             .border(1.dp, if (on) Forge.Ember else Forge.Line, SmallPlate)
             .background(if (on) Forge.Ember.copy(alpha = 0.1f) else Forge.Panel, SmallPlate)
-            .clickable(onClick = onClick)
+            .clip(SmallPlate)
+            // a tab to TalkBack, which then says which view is selected
+            .selectable(selected = on, role = androidx.compose.ui.semantics.Role.Tab, onClick = onClick)
             .padding(horizontal = 14.dp, vertical = 10.dp),
     ) { Text(label, style = MaterialTheme.typography.labelLarge, color = if (on) Forge.Ember else Forge.Muted) }
 }
@@ -662,7 +691,8 @@ private fun ActionButton(label: String, color: Color, filled: Boolean, onClick: 
         Modifier
             .border(1.dp, color, PlateShape)
             .background(if (filled) color else Color.Transparent, PlateShape)
-            .clickable(onClick = onClick)
+            .clip(PlateShape)
+            .clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick)
             .padding(horizontal = 14.dp, vertical = 10.dp),
     ) { Text(label, style = MaterialTheme.typography.labelLarge, color = if (filled) Forge.Void else color, maxLines = 1) }
 }

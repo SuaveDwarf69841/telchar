@@ -46,12 +46,13 @@ fun SearchScreen(nav: Nav) {
     val techs = codex.techniques.filter {
         hit(it.title, it.summary, it.tools.joinToString(), it.materials.joinToString(), it.steps.joinToString { s -> s.title + " " + s.detail }, it.specs.joinToString { s -> s.key + " " + s.value })
     }.sortedByDescending { if (hit(it.title)) 1 else 0 }
+    val words = if (terms.isEmpty()) emptyList() else com.telchar.codex.data.Glossary.search(q, codex.glossary).take(5)
     val eras = codex.eras.filter { hit(it.name, it.summary, it.region, it.hallmarks.joinToString(), it.iconic.joinToString()) }
     val fixes = codex.fixes.filter { hit(it.group, it.symptom, it.why, it.fix) }
 
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
-            item { Header("Search the Codex", "Techniques and ages", onBack = { nav.back() }) }
+            item { Header("Search the Codex", "Techniques, words and ages", onBack = { nav.back() }) }
             item {
                 OutlinedTextField(
                     value = q,
@@ -74,9 +75,11 @@ fun SearchScreen(nav: Nav) {
                     Text(f.fix, style = MaterialTheme.typography.bodySmall, color = Forge.Muted, maxLines = 2)
                 }
             }
-            if (terms.isNotEmpty() && techs.isEmpty() && eras.isEmpty() && fixes.isEmpty()) {
+            if (terms.isNotEmpty() && techs.isEmpty() && eras.isEmpty() && fixes.isEmpty() && words.isEmpty()) {
                 item { Text("Nothing in the codex matches \"$q\".", color = Forge.Muted, modifier = Modifier.padding(20.dp)) }
             }
+            if (words.isNotEmpty()) item { Eyebrow("Glossary · ${words.size}", Forge.Silver, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
+            items(words, key = { "g" + it.term }) { TermPlate(it, nav, Forge.Silver, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
             if (techs.isNotEmpty()) item { Eyebrow("Techniques · ${techs.size}", Forge.Mithril, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
             items(techs, key = { "t" + it.id }) { TechniqueRow(it, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
             if (eras.isNotEmpty()) item { Eyebrow("Ages · ${eras.size}", Forge.Gold, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }

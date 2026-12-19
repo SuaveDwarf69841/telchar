@@ -60,17 +60,27 @@
     [
      "Metal",
      "Clean, dry, non-ferrous only"
+    ],
+    [
+     "Sterling before anneal",
+     "≈ 30–50% reduction"
+    ],
+    [
+     "Ingots",
+     "Roll square in the wire grooves first, then flat"
     ]
    ],
    "pitfalls": [
     "Rolling steel or binding wire and damaging the rolls.",
     "Taking too much in one pass, which strains the mill.",
-    "Rolling hard metal until the edges crack."
+    "Rolling hard metal until the edges crack.",
+    "Rolling a home-cast ingot with pits or a cold shut: the flaw rolls out into a long lamination."
    ],
    "tips": [
     "Mark the roller gauge settings that give your common thicknesses.",
     "Sandwich textures like paper or leaf between sheets for roll printing.",
-    "Roll only clean, dry metal; grit or pickle marks the polished rollers permanently."
+    "Roll only clean, dry metal; grit or pickle marks the polished rollers permanently.",
+    "Turn sheet end for end between passes to keep it flat and even. Roll it crosswise to make it wider rather than longer."
    ],
    "safety": [
     "Keep fingers and loose clothing well clear of the rolls.",
@@ -325,7 +335,7 @@
     },
     {
      "t": "Draw wire",
-     "d": "For wire, roll the square ingot in the square grooves, then draw it through a draw plate, lubricated, one hole at a time, annealing as needed."
+     "d": "For wire, roll the square ingot in the square grooves, then draw it through a draw plate, lubricated, one hole at a time, annealing as needed. Each hole reduces the area by roughly 10 to 15%; anneal after about five to eight holes, or as soon as the wire feels springy."
     },
     {
      "t": "Check for flaws",
@@ -344,6 +354,14 @@
     [
      "Ingot mould",
      "Warmed and lightly oiled or smoked before pouring"
+    ],
+    [
+     "Draw plate reduction",
+     "≈ 10–15% area per hole"
+    ],
+    [
+     "Anneal yellow gold",
+     "≈ 650 °C, dull red"
     ]
    ],
    "pitfalls": [
@@ -376,7 +394,8 @@
    "practice": [
     "Make 1 mm sheet and 1 mm round wire from a 9 ct ingot.",
     "Make a short length of tube from your own sheet.",
-    "Draw your own 9 ct wire from 1.5 mm to 0.8 mm, annealing as needed, and record how many passes it took."
+    "Draw your own 9 ct wire from 1.5 mm to 0.8 mm, annealing as needed, and record how many passes it took.",
+    "Pull a short length of 0.6 mm wire from 1.5 mm and note how many holes you went through between anneals."
    ],
    "checks": [
     "The sheet has no cracks or splits.",
@@ -628,6 +647,13 @@
     "Make tube by rolling strip and drawing it through a plate.",
     "Keep each alloy labelled from melt to finished stock.",
     "Buy a small stock of commercial sheet to compare with your own."
+   ],
+   "heat": [
+    [
+     "Anneal yellow gold stock",
+     650,
+     "muted"
+    ]
    ]
   },
   {
@@ -664,7 +690,7 @@
     },
     {
      "t": "Apply acid",
-     "d": "Put a drop of testing acid for the karat you suspect across the streaks. If the item's streak dissolves while the needle's stays, it's lower than that karat; if it stays, it's at least that karat.",
+     "d": "Put a drop of testing acid for the karat you suspect across the streaks. If the item's streak dissolves while the needle's stays, it's lower than that karat; if it stays, it's at least that karat. Work up from the lowest acid (10k) to the highest, and read the result within about 20 to 30 seconds.",
      "f": 0
     },
     {
@@ -682,6 +708,10 @@
     {
      "t": "Send it out",
      "d": "For valuable or doubtful items, use an XRF analyser or an assay office, which give exact compositions."
+    },
+    {
+     "t": "Check specific gravity",
+     "d": "Weigh the piece in air, then hanging in water on a thread. Specific gravity = weight in air ÷ (weight in air − weight in water). About 11.2 suggests 9k, 13.1 for 14k, 15.5 for 18k yellow and 19.3 for fine gold. Hollow or stone-set pieces will mislead, so use it on solid metal."
     }
    ],
    "specs": [
@@ -696,12 +726,29 @@
     [
      "Acids",
      "Labelled for each karat (9, 14, 18, 22 ct); check against known needles"
+    ],
+    [
+     "SG 14k",
+     "≈ 13.1"
+    ],
+    [
+     "SG 18k yellow",
+     "≈ 15.5"
+    ],
+    [
+     "SG fine gold",
+     "19.32"
+    ],
+    [
+     "Acid order",
+     "Lowest karat first, upwards"
     ]
    ],
    "pitfalls": [
     "Trusting a stamp without testing.",
     "Testing only the surface of a plated or gold-filled piece.",
-    "Contaminated or old acids that give wrong results."
+    "Contaminated or old acids that give wrong results.",
+    "Using specific gravity on hollow or stone-set pieces, which gives a false low reading."
    ],
    "tips": [
     "Replace acids regularly and keep them capped.",
@@ -726,12 +773,14 @@
    "practice": [
     "Test five unknown pieces and check against their hallmarks.",
     "Identify a gold-plated piece by filing a notch.",
-    "Test a known 9 ct and a known 18 ct piece side by side on the stone with the same acid, and note how each streak reacts."
+    "Test a known 9 ct and a known 18 ct piece side by side on the stone with the same acid, and note how each streak reacts.",
+    "Weigh a known 18k piece in air and water and work out its specific gravity."
    ],
    "checks": [
     "Your results match the known needles.",
     "Plated pieces are correctly identified.",
-    "Results are recorded."
+    "Results are recorded.",
+    "Your specific gravity figure for a known piece is within 0.3 of the expected value."
    ],
    "figs": [
     {
@@ -973,7 +1022,8 @@
     "File a small notch to test under plating or gold-fill.",
     "XRF analysers give precise readings for high-value pieces.",
     "Send uncertain pieces to an assay office for a definite answer."
-   ]
+   ],
+   "heat": null
   },
   {
    "id": "rose-gold",
@@ -1005,7 +1055,7 @@
     },
     {
      "t": "Anneal and quench",
-     "d": "Heat it to a dull red and quench it in water as soon as the glow fades. High-copper golds harden and can turn brittle if left to cool slowly, so don't air-cool them."
+     "d": "Heat it to a dull red (about 650 °C) and quench it in water as soon as the glow fades. Below about 400 °C the gold and copper atoms in copper-rich golds arrange themselves into an ordered lattice that is hard and brittle; this is the order hardening that makes slowly cooled red gold crack. Quenching from above that range freezes the soft, disordered state. Don't air-cool it, and don't quench it while it still glows red either."
     },
     {
      "t": "Watch for cracking",
@@ -1017,7 +1067,7 @@
     },
     {
      "t": "Pickle and clean",
-     "d": "Pickle after every heating. Copper in rose gold forms dark oxide that can leave a pink-brown stain; it polishes away but is easier to prevent with flux."
+     "d": "Pickle after every heating. Copper in rose gold forms dark oxide that can leave a pink-brown stain; it polishes away but is easier to prevent with flux. Many heat-and-pickle cycles also strip copper from the skin (depletion), leaving a blotchy, yellower surface: sand back to the true colour before final polishing."
     },
     {
      "t": "Mix carefully",
@@ -1040,17 +1090,32 @@
     [
      "Typical 18 ct",
      "75% gold, about 20 to 22% copper, rest silver"
+    ],
+    [
+     "Ordering range",
+     "Below ≈ 400 °C if cooled slowly"
+    ],
+    [
+     "18k rose",
+     "Au 75 / Cu ≈ 20–22 / Ag ≈ 3–5"
+    ],
+    [
+     "18k red",
+     "Au 75 / Cu 25"
     ]
    ],
    "pitfalls": [
     "Air-cooling after annealing, which makes it brittle.",
     "Yellow solder lines on rose work.",
-    "Cracks from working too hard between anneals."
+    "Cracks from working too hard between anneals.",
+    "Quenching rose gold while it still glows red, which can crack it.",
+    "A blotchy, yellow surface from repeated pickling, mistaken for bad alloy."
    ],
    "tips": [
     "Mark rose gold scrap clearly; it looks like copper when dirty.",
     "Rose gold in low karats is harder, which makes stones harder to set.",
-    "Quench rose gold in water straight after annealing; slow cooling makes it hard and brittle."
+    "Quench rose gold in water straight after annealing; slow cooling makes it hard and brittle.",
+    "Rose alloys with a few percent silver or zinc order less than pure gold–copper red; ask your refiner for a 'workable' rose."
    ],
    "safety": [
     "Ventilate when soldering; fluxes give off fumes.",
@@ -1324,6 +1389,18 @@
     "Use rose solders to keep seams invisible.",
     "Combine rose and yellow gold for two-tone designs.",
     "Plate rose gold lightly to even its colour after soldering."
+   ],
+   "heat": [
+    [
+     "Anneal 18k rose",
+     650,
+     "muted"
+    ],
+    [
+     "Red gold orders (hardens) below",
+     400,
+     "muted"
+    ]
    ]
   },
   {
@@ -1350,7 +1427,7 @@
     },
     {
      "t": "Know the grades",
-     "d": "Solders come in grades by melting point: hard, medium, easy and extra easy for silver, or by carat and grade for gold. Lower-melting silver solders contain more zinc (old ones contained cadmium instead) and are often slightly yellower.",
+     "d": "Solders come in grades by melting point: hard, medium, easy and extra easy for silver, or by carat and grade for gold. Lower-melting silver solders contain more zinc (old ones contained cadmium instead) and are often slightly yellower. Gold solders get their lower melting points from zinc, indium or tin, which also pale the colour, so easy gold solder is the hardest to hide.",
      "f": 0
     },
     {
@@ -1371,7 +1448,7 @@
     },
     {
      "t": "Check in daylight",
-     "d": "Look at the joint under daylight or a daylight lamp after polishing; warm bench lights hide colour differences."
+     "d": "Look at the joint under daylight or a daylight lamp (around 5000 to 6500 K) after polishing; warm bench lights hide colour differences, especially yellow lines in white gold."
     },
     {
      "t": "Fix a mismatch",
@@ -1390,17 +1467,31 @@
     [
      "Colour",
      "Matched to the alloy"
+    ],
+    [
+     "18k Y solder ranges",
+     "Easy ≈ 726–750, medium ≈ 765–781, hard ≈ 797–804 °C"
+    ],
+    [
+     "14k Y solder ranges",
+     "Easy ≈ 685–728, medium ≈ 757–774, hard ≈ 795–807 °C"
+    ],
+    [
+     "Plumb solder",
+     "Same karat as the piece: hallmarkable"
     ]
    ],
    "pitfalls": [
     "Using silver solder on gold.",
     "Low-karat solder on a high-karat piece.",
-    "Using easy solder first and having nothing lower left."
+    "Using easy solder first and having nothing lower left.",
+    "Judging colour under a warm bench light, which hides yellow lines in white gold."
    ],
    "tips": [
     "Cut solder into labelled pallions in advance.",
     "Paint a colour dot on solder strips to tell them apart.",
-    "Test each solder on an offcut of the metal you are using and look at the seam after polishing."
+    "Test each solder on an offcut of the metal you are using and look at the seam after polishing.",
+    "For a redder solder, a maker raises copper; for a paler one, more silver or zinc. Ask for solder made for your alloy's colour."
    ],
    "safety": [
     "Avoid cadmium-bearing solders; choose cadmium-free.",
@@ -1425,7 +1516,8 @@
    "checks": [
     "Joints can't be seen.",
     "No earlier joint reflowed.",
-    "Every solder is labelled."
+    "Every solder is labelled.",
+    "Under a daylight lamp no seam line shows at arm's length or under the loupe."
    ],
    "figs": [
     {
@@ -1688,7 +1780,8 @@
     "Use plumb solders for hallmarkable gold work.",
     "Use white solders on white gold and rose solders on rose.",
     "Check seams in daylight, not under warm bench light."
-   ]
+   ],
+   "heat": null
   }
  ]
 }

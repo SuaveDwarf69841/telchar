@@ -1,0 +1,372 @@
+{
+ "troubles": [
+  {
+   "id": "orange-peel",
+   "area": "Heat and metal",
+   "symptom": "Orange-peel texture after forming",
+   "sign": "The outside of a bend or a domed surface looks pebbly, like orange skin, and won't polish smooth.",
+   "causes": [
+    {
+     "c": "The metal was annealed too hot or held at heat too long, so its grains grew large.",
+     "fix": "Sand or file the texture away if the piece is thick enough. On the next piece, anneal only to dull red in shade and keep the hold short."
+    },
+    {
+     "c": "Sheet was annealed many times at full heat during a long job.",
+     "fix": "Keep annealing heat just high enough to soften. Coarse-grained metal can be refined only by working it hard and annealing it correctly again."
+    },
+    {
+     "c": "The silver came from coarse-grained stock, such as a slow-cooled ingot that wasn't rolled down enough.",
+     "fix": "Roll or forge cast ingots down by at least half, with anneals, before forming, so the cast grain is broken up."
+    }
+   ],
+   "prevent": [
+    "Anneal in dim light at dull red, then quench at black heat.",
+    "Don't leave a piece sitting in the flame once it has reached colour."
+   ],
+   "see": [
+    "annealing",
+    "work-hardening"
+   ]
+  },
+  {
+   "id": "raised-rim-cracks",
+   "area": "Forming",
+   "symptom": "Cracks at the rim of a raised vessel",
+   "sign": "Small splits open at the rim, often after a course, and may run down into the body.",
+   "causes": [
+    {
+     "c": "The metal wasn't annealed after the last course, so it was work-hardened when you hammered it again.",
+     "fix": "Stop, anneal fully, and file or saw the crack out before it spreads. Anneal after every course from now on."
+    },
+    {
+     "c": "The rim was never caulked, so it thinned and stretched as the body was raised.",
+     "fix": "Caulk the rim edge-on every few courses to thicken it and keep it compressed."
+    },
+    {
+     "c": "A fold or pleat from an earlier course has opened up.",
+     "fix": "Cut the crack out with a V-notch, then solder a patch or raise the rim lower so the damage is trimmed off."
+    }
+   ],
+   "prevent": [
+    "Anneal after every course.",
+    "Caulk the rim every two or three courses.",
+    "Check the rim with a loupe after each anneal."
+   ],
+   "see": [
+    "raising",
+    "annealing"
+   ]
+  },
+  {
+   "id": "raising-pleats",
+   "area": "Forming",
+   "symptom": "Pleats or folds appear while raising",
+   "sign": "The wall buckles into ripples that fold over when hammered, leaving creases or laps.",
+   "causes": [
+    {
+     "c": "Too much metal was moved in one course, so the excess buckled instead of compressing.",
+     "fix": "Take shallower courses. Tap each ripple down gently from its peak while it is still a soft wave, before it folds."
+    },
+    {
+     "c": "Blows landed where the metal was already on the stake, so it was stretched, not compressed.",
+     "fix": "Strike just above the contact point so each blow pushes the metal down onto the stake."
+    },
+    {
+     "c": "The metal is too thin for the form, or work-hardened.",
+     "fix": "Anneal, and use thicker sheet for steep or tall forms."
+    }
+   ],
+   "prevent": [
+    "Keep courses even and close together.",
+    "Smooth small waves at once; never let a ripple fold over."
+   ],
+   "see": [
+    "raising",
+    "sinking"
+   ]
+  },
+  {
+   "id": "argentium-cracked",
+   "area": "Heat and metal",
+   "symptom": "Argentium cracked or crumbled in the flame",
+   "sign": "A piece of Argentium splits, crumbles or breaks apart at a joint while it is hot, or when it is moved or quenched.",
+   "causes": [
+    {
+     "c": "Argentium is hot-short: it is weak while red-hot, and it was moved, picked up or stressed at heat.",
+     "fix": "Support it fully on the block and let it cool to black heat before touching it."
+    },
+    {
+     "c": "It was quenched while still glowing.",
+     "fix": "Air-cool to black heat first, or until a drop of water sizzles on it rather than dancing, then quench."
+    },
+    {
+     "c": "It was clamped tightly in binding wire or tweezers that tightened as they heated.",
+     "fix": "Hold Argentium loosely, with room for expansion, or let gravity hold the joint."
+    }
+   ],
+   "prevent": [
+    "Treat Argentium gently while hot.",
+    "Anneal it at 560–620 °C, lower than sterling."
+   ],
+   "see": [
+    "fusing-silver",
+    "annealing"
+   ]
+  },
+  {
+   "id": "silver-seam-line",
+   "area": "Soldering",
+   "symptom": "A yellow or dark line shows at a silver seam",
+   "sign": "A thin line shows where the joint is, yellowish when new and darker than the silver once it tarnishes.",
+   "causes": [
+    {
+     "c": "The joint had a gap, so a thick band of solder filled it.",
+     "fix": "Saw through the seam and re-solder. A seam that lets no light through leaves a line too thin to see."
+    },
+    {
+     "c": "Easy or extra-easy solder, which has less silver and more zinc, was used on a visible seam.",
+     "fix": "Use hard solder for seams that show, and save easy solder for small final joins out of sight."
+    },
+    {
+     "c": "The solder was overheated and pitted, so it holds dirt and tarnish.",
+     "fix": "Heat only until it flows, then stop. Small pits can be filled with a second, smaller flow of solder."
+    }
+   ],
+   "prevent": [
+    "Fit joints tight, use the hardest solder you can, and use little of it.",
+    "File and finish seams flush before final polishing."
+   ],
+   "see": [
+    "silver-soldering",
+    "pick-soldering"
+   ]
+  },
+  {
+   "id": "dish-lopsided",
+   "area": "Forming",
+   "symptom": "A sunk dish is lopsided or the base bulges",
+   "sign": "The dish rocks on the bench, its depth is uneven, or the centre pops up or down.",
+   "causes": [
+    {
+     "c": "Blows were uneven, heavier on one side or not in complete rings.",
+     "fix": "Work in full, even rings and turn the disc the same amount after each blow."
+    },
+    {
+     "c": "The centre was struck too early, before the sides had been sunk.",
+     "fix": "Work from the edge inward. If the base has bulged, tap it back from inside over a flat or slightly domed stake."
+    },
+    {
+     "c": "The rim was never trued.",
+     "fix": "Flatten the rim on a flat stake and file it level on a flat surface."
+    }
+   ],
+   "prevent": [
+    "Scribe guide circles and keep to them.",
+    "Anneal after each full course."
+   ],
+   "see": [
+    "sinking",
+    "planishing"
+   ]
+  },
+  {
+   "id": "wire-snaps-drawing",
+   "area": "Forming",
+   "symptom": "Wire snaps in the draw plate",
+   "sign": "The wire breaks at the plate or just behind the tongs as you pull.",
+   "causes": [
+    {
+     "c": "It hasn't been annealed for too many holes.",
+     "fix": "Anneal every three or four holes, or as soon as the wire feels springy."
+    },
+    {
+     "c": "A hole was skipped, or the reduction is too big.",
+     "fix": "Go through every hole in order."
+    },
+    {
+     "c": "The point is too thin, or nicked by the tongs.",
+     "fix": "Re-taper a longer, smoother point and grip it further back."
+    },
+    {
+     "c": "The wire is dry or the plate is dirty.",
+     "fix": "Wax the wire every pass and wipe the plate."
+    }
+   ],
+   "prevent": [
+    "Anneal on a schedule, not when it breaks.",
+    "Pull straight and steady."
+   ],
+   "see": [
+    "wire-drawing",
+    "annealing"
+   ]
+  },
+  {
+   "id": "mill-edge-cracks",
+   "area": "Forming",
+   "symptom": "Sheet cracks or waves in the rolling mill",
+   "sign": "The edges split, or the sheet comes out wavy or curved instead of flat.",
+   "causes": [
+    {
+     "c": "The sheet was rolled too far without annealing.",
+     "fix": "Anneal after about a third to a half reduction. Saw off cracked edges before going on, or the cracks run inward."
+    },
+    {
+     "c": "Too much was taken in each pass.",
+     "fix": "Take passes of about 0.1–0.2 mm and tighten a little each time."
+    },
+    {
+     "c": "The sheet went in at an angle, or one side is thicker.",
+     "fix": "Feed it in square, and turn it end for end between passes to keep it even."
+    }
+   ],
+   "prevent": [
+    "Anneal often and take small passes.",
+    "Keep the rolls clean and parallel."
+   ],
+   "see": [
+    "rolling-mill",
+    "annealing"
+   ]
+  },
+  {
+   "id": "forging-laps",
+   "area": "Forming",
+   "symptom": "Splits or laps appear in forged bar",
+   "sign": "A fine line or flap opens along a forged bar, often at a corner, and gets worse under the hammer.",
+   "causes": [
+    {
+     "c": "The metal folded over on itself and formed a cold shut.",
+     "fix": "File or grind the lap out completely before forging on. A lap never welds shut."
+    },
+    {
+     "c": "A corner was hammered over into a fin while working square to round.",
+     "fix": "Work square, then octagon, then round, taking off the corners in steps."
+    },
+    {
+     "c": "The bar was forged hard without annealing.",
+     "fix": "Anneal as soon as it stops moving easily."
+    }
+   ],
+   "prevent": [
+    "Keep blows square to the bar and anneal often.",
+    "Check edges with a loupe after every anneal."
+   ],
+   "see": [
+    "forging-silver",
+    "spoon-forging"
+   ]
+  },
+  {
+   "id": "seam-cracks-forming",
+   "area": "Soldering",
+   "symptom": "A soldered seam cracks open when you form it",
+   "sign": "A ring or tube seam opens on the mandrel or in the draw plate, showing a thin dark line or a clean break.",
+   "causes": [
+    {
+     "c": "The solder only bridged the surface and didn't run through the joint.",
+     "fix": "Heat the whole piece until the solder shows on both sides of the seam."
+    },
+    {
+     "c": "A gap was filled with solder, which is weaker and less ductile than the silver.",
+     "fix": "Saw through the seam, close it tight and re-solder."
+    },
+    {
+     "c": "The solder was overheated and pitted, leaving weak spots.",
+     "fix": "Heat only until it flows, then stop."
+    }
+   ],
+   "prevent": [
+    "Bend-test practice joints: a good joint breaks in the metal, not the seam.",
+    "Anneal after soldering before heavy forming."
+   ],
+   "see": [
+    "silver-soldering",
+    "ring-shank",
+    "tube-making"
+   ]
+  },
+  {
+   "id": "pickle-not-cleaning",
+   "area": "Heat and metal",
+   "symptom": "Pickle isn't cleaning the work",
+   "sign": "Flux stays glassy, or a grey or black film remains after the usual time in the pickle.",
+   "causes": [
+    {
+     "c": "The pickle is cold, or worn out and loaded with copper.",
+     "fix": "Warm it to about 50–60 °C. If it's still slow and deep blue, mix fresh."
+    },
+    {
+     "c": "The flux was overheated into hard glass.",
+     "fix": "Leave it longer in warm pickle, or boil the piece in water first to soften the flux."
+    },
+    {
+     "c": "The grey is firescale under the surface, which pickle can't remove.",
+     "fix": "Sand it away, or hide it by bringing up a fine-silver skin."
+    }
+   ],
+   "prevent": [
+    "Keep the pickle warm and the lid on.",
+    "Don't cook the flux: heat to flow, then stop."
+   ],
+   "see": [
+    "pickling",
+    "firescale"
+   ]
+  },
+  {
+   "id": "lead-contamination",
+   "area": "Heat and metal",
+   "symptom": "Holes eaten into silver where it touched lead",
+   "sign": "Pits, holes or a grey, crusty patch appear after heating, often where the piece sat on a lead block or touched solder for pewter or stained glass.",
+   "causes": [
+    {
+     "c": "Traces of lead or soft solder were on the silver when it was heated. Lead alloys with silver and eats into it.",
+     "fix": "Cut out the damaged metal and rebuild. Lead damage can't be soldered over."
+    },
+    {
+     "c": "Filings from lead or pewter got into the lemel, or onto a shared file or block.",
+     "fix": "Keep separate files and blocks for lead and pewter, and never refine lemel that might hold them."
+    }
+   ],
+   "prevent": [
+    "Don't use lead blocks under silver you will heat; use wood, pitch or a sandbag.",
+    "If you must use lead, scrub and pickle the silver before heating."
+   ],
+   "see": [
+    "spoon-forging",
+    "sinking",
+    "pickling"
+   ]
+  },
+  {
+   "id": "annealing-blisters",
+   "area": "Heat and metal",
+   "symptom": "Blisters appear on sheet after annealing",
+   "sign": "Raised bubbles or flaky patches appear on the surface when the sheet is heated.",
+   "causes": [
+    {
+     "c": "Gas trapped in a home-cast ingot, rolled flat, expands as it is heated.",
+     "fix": "Cut out the blistered area. Next time, cast ingots hotter, with fresh flux, into a warmed and oiled mould."
+    },
+    {
+     "c": "A fold or lap rolled into the sheet traps oil or pickle.",
+     "fix": "Clean ingots before rolling, file off cold shuts and keep the sheet dry."
+    },
+    {
+     "c": "Dirty or mixed scrap went into the melt.",
+     "fix": "Melt only clean, known scrap, with no solder, plating or lead in it."
+    }
+   ],
+   "prevent": [
+    "Buy sheet for important work.",
+    "Melt clean scrap only and check ingots for pits before rolling."
+   ],
+   "see": [
+    "rolling-mill",
+    "crucible-melting",
+    "annealing"
+   ]
+  }
+ ]
+}

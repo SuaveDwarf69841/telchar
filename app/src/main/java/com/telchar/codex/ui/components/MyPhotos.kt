@@ -116,7 +116,7 @@ fun MyPhotos(id: String, color: Color, modifier: Modifier = Modifier) {
             LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 items(photos, key = { it.path }) { f ->
                     val bmp = remember(f.path, version) { PhotoStore.thumb(f, 240) }
-                    Column(Modifier.size(width = 120.dp, height = 140.dp).clickable { open = f }) {
+                    Column(Modifier.size(width = 120.dp, height = 140.dp).clickable(role = androidx.compose.ui.semantics.Role.Button, onClickLabel = "Add a note or remove") { open = f }) {
                         if (bmp != null) Image(bmp.asImageBitmap(), null, Modifier.size(120.dp).border(1.dp, color.copy(alpha = 0.5f)), contentScale = ContentScale.Crop)
                         Text(PhotoStore.caption(ctx, f).ifBlank { " " }, style = MaterialTheme.typography.labelSmall, color = Forge.Muted, maxLines = 1)
                     }
