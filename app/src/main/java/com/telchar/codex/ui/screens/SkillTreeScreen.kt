@@ -644,6 +644,28 @@ fun AchievementsScreen(nav: Nav) {
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header("Achievements", "${achieved.size} of ${all.size} unlocked", accent = Forge.Gold, onBack = { nav.back() }) }
+            // Closest to unlocking: one named, near goal at the top beats scanning every card
+            val closest = stats?.let { st ->
+                all.filter { it.name !in achieved }.mapNotNull { a ->
+                    com.telchar.codex.data.Forge.progress(a.name, st)?.let { (have, need) -> Triple(a, minOf(have, need), need) }
+                }.filter { it.second < it.third }
+                    .sortedWith(compareByDescending<Triple<com.telchar.codex.data.Forge.Achievement, Int, Int>> { it.second / it.third.toFloat() }.thenBy { it.third - it.second })
+                    .firstOrNull()
+            }
+            if (closest != null) item(key = "closest") {
+                val (a, have, need) = closest
+                Plate(Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Gold) {
+                    Eyebrow("Closest to unlocking", color = Forge.Gold)
+                    Spacer(Modifier.height(4.dp))
+                    Text(a.name, style = MaterialTheme.typography.titleLarge, color = Forge.Text)
+                    Text(
+                        "${a.description} · ${if (need - have == 1) "one more to go" else "${need - have} more to go"}".uppercase(),
+                        style = MaterialTheme.typography.labelSmall, color = Forge.Muted,
+                    )
+                    Spacer(Modifier.height(10.dp))
+                    Bar(have / need.toFloat(), Forge.Gold)
+                }
+            }
             // each achievement is a trading card: unlocked ones are holo foils that tilt under your finger or as you tip the phone
             items(all.withIndex().toList().chunked(2)) { pair ->
                 Row(Modifier.padding(horizontal = 16.dp, vertical = 7.dp), horizontalArrangement = Arrangement.spacedBy(14.dp)) {
