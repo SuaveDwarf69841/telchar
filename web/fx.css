@@ -214,3 +214,33 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .fx-when b{color:#fff;font-weight:500;margin-left:6px}
 .fx-calm .tl.fx-lit .rail::after{animation:none}
 @media(prefers-reduced-motion:reduce){.tl.fx-lit .rail::after{animation:none}}
+
+/* ---------- Batch 10: Forge with me, a focus room around the forge timer ---------- */
+.fx-withme{font:500 11px var(--mono)!important;letter-spacing:.5px;text-transform:uppercase;color:#FFD9A8!important;border:1px solid rgba(255,154,61,.6)!important;padding:6px 10px!important;margin-left:auto}
+.fx-focus{position:absolute;inset:0;z-index:42;display:flex;flex-direction:column;align-items:center;gap:18px;padding:18px 20px 26px;overflow-y:auto;
+  background:radial-gradient(circle at 50% 38%,#2a1306,#050609 70%);animation:toastin .35s}
+.fx-f-top{align-self:stretch;display:flex;justify-content:space-between;align-items:center}
+.fx-f-x{width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--muted);font-size:18px;cursor:pointer}
+.fx-f-ring{position:relative;width:min(260px,70vw);aspect-ratio:1}
+.fx-f-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.fx-f-ring .trk{fill:none;stroke:var(--line);stroke-width:10}
+.fx-f-ring .arc{fill:none;stroke:var(--ember);stroke-width:10;stroke-linecap:round;filter:drop-shadow(0 0 10px #FF7A2A);transition:stroke-dashoffset 1s linear}
+.fx-f-ring .ticks line{stroke:var(--faint);stroke-width:1.2}
+.fx-f-time{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.fx-f-time b{font:300 54px/1 var(--head);color:#FFE6C8;text-shadow:0 0 18px #FF7A2A;font-variant-numeric:tabular-nums;letter-spacing:2px}
+.fx-f-time span{font:11px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.fx-f-mate{align-self:stretch;display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);background:rgba(11,16,22,.7)}
+.fx-f-mate svg{width:110px;height:64px;flex:none}
+.fx-f-mate path,.fx-f-mate circle{fill:none;stroke:var(--silver);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.fx-f-mate .anvil{fill:#2a3542;stroke:var(--steel,#7F8C99)}
+.fx-f-mate .bench{stroke:#8B6A4A}
+.fx-f-mate .arm{transform-origin:44px 38px;animation:fxhammer 2.8s ease-in infinite}
+.fx-f-who{font:500 11px var(--mono);letter-spacing:.5px;text-transform:uppercase;color:var(--ember)}
+.fx-f-doing{font:14px var(--body);color:var(--silver);margin-top:2px}
+@keyframes fxhammer{0%,70%{transform:rotate(-28deg)}82%{transform:rotate(8deg)}88%,100%{transform:rotate(-28deg)}}
+.fx-f-nudge{align-self:stretch;padding:10px 12px;border-left:3px solid var(--mith);background:color-mix(in srgb,var(--mith) 8%,transparent);font:14px var(--body);color:var(--ink)}
+.fx-f-nudge b{color:#fff}
+.fx-f-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:auto}
+.fx-f-btns .fx-open{animation:none}
+.fx-calm .fx-f-mate .arm{animation:none}
+@media(prefers-reduced-motion:reduce){.fx-f-mate .arm{animation:none}.fx-f-ring .arc{transition:none}}

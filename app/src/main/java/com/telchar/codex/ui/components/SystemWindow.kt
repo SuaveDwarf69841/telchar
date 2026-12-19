@@ -348,6 +348,10 @@ fun BoxScope.SystemAlerts() {
                     Box(Modifier.fillMaxWidth(done).height(4.dp).background(if (resting) Brush.horizontalGradient(listOf(Forge.MithrilDim, Forge.Mithril)) else Brush.horizontalGradient(listOf(Forge.Ember, Color(0xFFFFD9A8)))))
                 }
             }
+            if (!resting) Box(
+                Modifier.height(36.dp).border(1.dp, Forge.Ember.copy(alpha = 0.6f)).clickable(onClickLabel = "Open focus room") { Focus.open = true }.padding(horizontal = 10.dp),
+                contentAlignment = Alignment.Center,
+            ) { Text("FORGE WITH ME", color = Color(0xFFFFD9A8), style = MaterialTheme.typography.labelSmall) }
             Box(
                 Modifier.size(48.dp).clickable(role = androidx.compose.ui.semantics.Role.Button, onClickLabel = "Stop timer") { ForgeTimer.stop() },
                 contentAlignment = Alignment.Center,

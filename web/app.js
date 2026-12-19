@@ -942,6 +942,8 @@ S.addEventListener('input', ev => {
   if (ev.target.id === 'glq') { glQ = ev.target.value; document.getElementById('glres').innerHTML = glSearch(glQ).map(termPlate).join(''); }
 });
 
+// The forge timer bar lives on the phone frame, outside the screen, so its stop button needs its own listener.
+document.getElementById('phone').addEventListener('click', ev => { if (ev.target.closest('#forgetimer [data-timerstop]')) stopTimer(false); });
 fetch('codex.json').then(r => r.json()).then(data => {
   C = data;
   C.eras.sort((a, b) => a.start - b.start);

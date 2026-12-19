@@ -277,6 +277,77 @@ function agesWhen() {
   w.classList.add('on'); clearTimeout(whenTimer); whenTimer = setTimeout(() => w.classList.remove('on'), 1400);
 }
 screen.addEventListener('scroll', () => requestAnimationFrame(agesWhen), { passive: true });
+/* ---- Forge with me: a focus room around the forge timer. A quiet smith works at the next bench (body doubling),
+   a big ring shows the time left (time blindness), a soft forge hum is optional, and stopping early is fine. ---- */
+const FOCUS = { start: 0, mins: 0, iv: 0, el: null, hum: null, said: 0 };
+const NEIGHBOUR = ['Filing a bezel', 'Annealing a coil of wire', 'Sawing out a pierced panel', 'Sanding a ring shank', 'Fluxing a joint', 'Drawing down wire',
+  'Setting a cabochon', 'Burnishing an edge', 'Pickling a pendant', 'Planishing a cuff', 'Sorting jump rings', 'Sharpening a graver'];
+screen.addEventListener('click', e => { const b = e.target.closest('[data-timer]'); if (b) { FOCUS.start = Date.now(); FOCUS.mins = +b.dataset.timer; FOCUS.said = 0; } }, true);
+function timerButton() {
+  const ft = phone.querySelector('#forgetimer'); if (!ft || ft.querySelector('.fx-withme')) return;
+  const b = document.createElement('button'); b.className = 'fx-withme'; b.textContent = 'Forge with me'; b.setAttribute('aria-label', 'Open focus room');
+  b.addEventListener('click', e => { e.stopPropagation(); openFocus(); });
+  ft.querySelector('[data-timerstop]')?.before(b);
+}
+new MutationObserver(timerButton).observe(phone, { childList: true, subtree: true });
+function humOn() {
+  if (FOCUS.hum || !feel.sound) return;
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    const len = ac.sampleRate * 2, buf = ac.createBuffer(1, len, ac.sampleRate), d = buf.getChannelData(0);
+    let last = 0; for (let i = 0; i < len; i++) { const w = Math.random() * 2 - 1; last = (last + 0.02 * w) / 1.02; d[i] = last * 3.2; }   // brown noise: a low furnace roar
+    const src = ac.createBufferSource(); src.buffer = buf; src.loop = true;
+    const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 420;
+    const g = ac.createGain(); g.gain.value = 0; g.gain.linearRampToValueAtTime(0.16, ac.currentTime + 2);
+    src.connect(lp).connect(g).connect(ac.destination); src.start(); FOCUS.hum = { src, g };
+  } catch {}
+}
+function humOff() { if (!FOCUS.hum) return; const h = FOCUS.hum; FOCUS.hum = null; try { h.g.gain.linearRampToValueAtTime(0, ac.currentTime + 1); setTimeout(() => h.src.stop(), 1100); } catch {} }
+function openFocus() {
+  if (FOCUS.el || !FOCUS.mins) return;
+  const o = document.createElement('div'); o.className = 'fx-focus'; o.setAttribute('role', 'dialog'); o.setAttribute('aria-label', 'Forge with me');
+  o.innerHTML = `<div class="fx-f-top"><span class="lab">Forge with me</span><button class="fx-f-x" aria-label="Back to the guide">↓</button></div>
+    <div class="fx-f-ring"><svg viewBox="0 0 200 200" aria-hidden="true"><circle class="trk" cx="100" cy="100" r="88"/><circle class="arc" cx="100" cy="100" r="88"/>
+      <g class="ticks">${Array.from({ length: 60 }, (_, i) => `<line x1="100" y1="${i % 5 ? 18 : 14}" x2="100" y2="22" transform="rotate(${i * 6} 100 100)"/>`).join('')}</g></svg>
+      <div class="fx-f-time"><b>--:--</b><span>left at the bench</span></div></div>
+    <div class="fx-f-mate"><svg viewBox="0 0 120 70" aria-hidden="true"><path class="bench" d="M8 58h104M18 58v10M102 58v10"/><path class="anvil" d="M58 58v-6h-8l-4-6h28l6 4h-6l-4 2v6z"/>
+      <g class="smith"><circle cx="34" cy="22" r="6"/><path d="M34 28v18M34 46l-6 12M34 46l6 12M34 32l10 6"/><g class="arm"><path d="M44 38l8-10"/><path class="ham" d="M49 25l7 5"/></g></g>
+      <g class="sparks"><i></i></g></svg>
+      <div><div class="fx-f-who">A smith at the next bench</div><div class="fx-f-doing"></div></div></div>
+    <div class="fx-f-nudge" hidden></div>
+    <div class="fx-f-btns"><button class="fx-chip" data-hum>${feel.sound ? '♪ Forge hum' : '♪ Sound is off'}</button><button class="fx-open fx-f-done">Done for now</button></div>`;
+  phone.appendChild(o); FOCUS.el = o;
+  o.querySelector('.fx-f-x').addEventListener('click', closeFocus);
+  o.querySelector('[data-hum]').addEventListener('click', e => { if (!feel.sound) return; FOCUS.hum ? humOff() : humOn(); e.target.classList.toggle('on', !!FOCUS.hum); });
+  o.querySelector('.fx-f-done').addEventListener('click', () => {
+    const m = Math.max(1, Math.round((Date.now() - FOCUS.start) / 60000));
+    phone.querySelector('#forgetimer [data-timerstop]')?.click();
+    o.querySelector('.fx-f-nudge').hidden = false;
+    o.querySelector('.fx-f-nudge').innerHTML = `<b>${m} minute${m === 1 ? '' : 's'} at the bench.</b> Every one counts. Come back whenever you're ready.`;
+    o.querySelector('.fx-f-btns').innerHTML = '<button class="fx-open fx-f-close">Close</button>';
+    o.querySelector('.fx-f-close').addEventListener('click', closeFocus);
+    clearInterval(FOCUS.iv); humOff();
+  });
+  tickFocus(); FOCUS.iv = setInterval(tickFocus, 1000);
+}
+function closeFocus() { clearInterval(FOCUS.iv); humOff(); FOCUS.el?.remove(); FOCUS.el = null; }
+function tickFocus() {
+  const o = FOCUS.el; if (!o) return;
+  const total = FOCUS.mins * 60000, el = Date.now() - FOCUS.start, left = Math.max(0, total - el);
+  const arc = o.querySelector('.arc'), C = 2 * Math.PI * 88;
+  arc.style.strokeDasharray = C; arc.style.strokeDashoffset = C * (1 - left / total);
+  o.querySelector('.fx-f-time b').textContent = `${Math.floor(left / 60000)}:${String(Math.floor(left / 1000) % 60).padStart(2, '0')}`;
+  const doing = o.querySelector('.fx-f-doing'), slot = Math.floor(el / 240000);           // the neighbour changes job every four minutes
+  doing.textContent = NEIGHBOUR[(slot + FOCUS.mins) % NEIGHBOUR.length] + '…';
+  // A gentle nudge: halfway on long sessions rest the eyes (20-20-20); at the end stand and stretch
+  const n = o.querySelector('.fx-f-nudge');
+  if (FOCUS.mins >= 20 && el > total / 2 && FOCUS.said < 1) { FOCUS.said = 1; n.hidden = false; n.innerHTML = '<b>Halfway.</b> Look at something across the room for 20 seconds, then carry on.'; setTimeout(() => { if (FOCUS.said === 1) n.hidden = true; }, 20000); tink(2); }
+  if (!left && FOCUS.said < 2) {
+    FOCUS.said = 2; n.hidden = false; n.innerHTML = '<b>Session complete.</b> Stand up, roll your shoulders and shake out your hands.';
+    o.querySelector('.fx-f-btns').innerHTML = '<button class="fx-open fx-f-close">Close</button>';
+    o.querySelector('.fx-f-close').addEventListener('click', closeFocus); clearInterval(FOCUS.iv); humOff();
+  }
+}
 new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); feelPanel(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
