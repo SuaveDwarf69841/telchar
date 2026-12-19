@@ -216,9 +216,157 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Side view with the wire's cross-section below. Pull in line with the hole and the wire stays round. Pulling at an angle squeezes it oval and wears one side of every hole.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        75,
+        36,
+        14,
+        90
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        15,
+        81,
+        155,
+        81
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M153 81 L140 74 L140 88 Z",
+       "f": "wood",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        35,
+        118,
+        9
+       ],
+       "f": "silver",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "t": "pull straight out",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "round, even wire",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        245,
+        36,
+        14,
+        90
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        185,
+        81,
+        259,
+        81
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        259,
+        81,
+        320,
+        46
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M320 46 L315 58 L307 48 Z",
+       "f": "wood",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "p": "M189 118 Q189 113 205 113 Q221 113 221 118 Q221 123 205 123 Q189 123 189 118 Z",
+       "f": "silver",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "t": "pulled at an angle",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "oval wire, plate wears",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "how to draw wire through draw plate jewelry"
+   "vq": "how to draw wire through draw plate jewelry",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "jump-rings-in-depth",
