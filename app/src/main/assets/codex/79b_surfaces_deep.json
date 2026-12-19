@@ -2227,9 +2227,250 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Cross-section. Pull the flame away the moment the surface flashes so each grain fuses by a tiny neck. Hold it longer and the grains slump into shallow bumps.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        27,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        38,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        49,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        60,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        71,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        82,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        93,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        104,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        115,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        126,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        137,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "r": [
+        15,
+        106,
+        140,
+        16
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "t": "stop at the flash",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "grains keep their shape",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M185 106 Q195 101 205 106 Q215 102 225 106 Q235 103 245 106 L245 106 L325 106 L325 122 L185 122 Z",
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        263,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        283,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        303,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "r": [
+        185,
+        106,
+        140,
+        16
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M189 106 Q197 100 205 106 Q213 100 221 106 Q229 101 237 106 Q243 103 249 106",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "t": "heated past the flash",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "grains melt into the base",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "sugared silver granulated texture fusing filings"
+   "vq": "sugared silver granulated texture fusing filings",
+   "pf": [
+    1
+   ]
   }
  ]
 }

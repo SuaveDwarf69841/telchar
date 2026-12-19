@@ -1647,6 +1647,183 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Feed the thickest part directly. A sprue on the thin shank freezes before the heavy head is fed, so the head shrinks into porosity.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        77,
+        26,
+        16,
+        30
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        85,
+        100,
+        30
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "r": [
+        65,
+        56,
+        40,
+        16
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "t": "sprue on the heavy head",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "head fills solid",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        255,
+        100,
+        30
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "r": [
+        235,
+        56,
+        40,
+        16
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "r": [
+        252,
+        130,
+        6,
+        14
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        243,
+        62,
+        2
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "c": [
+        253,
+        66,
+        2
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "c": [
+        263,
+        61,
+        2
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "c": [
+        269,
+        67,
+        2
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "c": [
+        247,
+        68,
+        2
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "thin shank feeds the head",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "shank freezes, head porous",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "sprue design jewelry casting thick thin pieces",
@@ -1655,6 +1832,9 @@
     "Bottom-fed sprueing in vacuum casting, where the vacuum helps pull metal into thin areas.",
     "Spoke or wheel trees for many identical rings, each fed at the same point.",
     "Printed sprues designed in CAD with the model, so every print is fed the same way."
+   ],
+   "pf": [
+    2
    ]
   },
   {
