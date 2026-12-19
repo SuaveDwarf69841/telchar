@@ -404,3 +404,10 @@ a.plate.fx-seen > .eb, a.plate.fx-seen > .lab:first-child { padding-right: 68px;
 @media (prefers-reduced-motion: reduce) { .fx-done { animation: none; } }
 .fx-donecard .eb { justify-content: center; display: flex; }
 .fx-done text:not(.n) { font-size: 8px; letter-spacing: 1.5px; }
+
+/* ---------- Batch 31: tree locks ---------- */
+.fx-lock { display: flex; align-items: center; gap: 12px; margin: 0 16px 10px; padding: 12px 14px; border: 1px dashed var(--linehi, #2F4357); background: rgba(255,255,255,.015); }
+.fx-lock svg { width: 22px; height: 22px; flex: none; fill: none; stroke: var(--muted, #8A9AAB); stroke-width: 1.6; }
+.fx-lock .t { font: 600 14px/1.25 var(--body, sans-serif); color: var(--text, #E8EEF3); }
+.fx-lock .s { margin-top: 2px; font: 500 11px/1.35 var(--mono, monospace); letter-spacing: .04em; color: var(--muted, #8A9AAB); }
+.fx-lock .chip { flex: none; color: var(--mith, #5FE3D6); border-color: rgba(95,227,214,.55); }

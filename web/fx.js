@@ -621,6 +621,23 @@ screen.addEventListener('click', ev => {
     const b = ld(BEAT_KEY, []); if (!b.includes(trId)) { b.push(trId); sv(BEAT_KEY, b); }
   }
 });
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); drillFx(); styleEye(); troubleSteps(); }).observe(screen, { childList: true });
+/* ---- Tree list: a locked craft shows what opens it and the very next core skill, instead of a dead end
+   (goal gradient: the gap feels short when you can see it closing). ---- */
+function treeLocks() {
+  if (location.hash !== '#tree') return;
+  const locks = [...screen.querySelectorAll('p.muted.small')].filter(p => /Master the core skills first/.test(p.textContent));
+  if (!locks.length) return;
+  const core = [...screen.querySelectorAll('.sec')].find(x => x.querySelector('h2')?.textContent.trim() === 'Core skills');
+  const m = /(\d+)\s*\/\s*(\d+)/.exec(core?.querySelector('.eb')?.textContent || ''); if (!m) return;
+  let next = null; for (let el = core.nextElementSibling; el && !el.classList.contains('sec'); el = el.nextElementSibling) { const a = el.matches('a.plate') ? el : el.querySelector?.('a.plate'); if (a) { next = a; break; } }
+  const title = next?.querySelector('h3')?.textContent.trim(), left = +m[2] - +m[1];
+  locks.forEach(p => {
+    const d = document.createElement('div'); d.className = 'fx-lock';
+    d.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="5" y="11" width="14" height="9" rx="1"/></svg>
+      <div class="grow"><div class="t">Opens with the core skills</div><div class="s">${left} core skill${left === 1 ? '' : 's'} to go${title ? ` · next: ${title.replace(/</g, '&lt;')}` : ''}</div></div>${next ? `<a class="chip" href="${next.getAttribute('href')}">Start ›</a>` : ''}`;
+    p.replaceWith(d);
+  });
+}
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); drillFx(); styleEye(); troubleSteps(); treeLocks(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
