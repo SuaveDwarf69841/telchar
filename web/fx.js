@@ -235,8 +235,10 @@ function headerState() {
 }
 screen.addEventListener('scroll', () => requestAnimationFrame(headerState), { passive: true });
 /* ---- Achievements: name every locked one and show how close you are. Keep in step with Forge.progress() on Android. ---- */
+let achBest = null;
 function achProgress() {
   if (location.hash !== '#ach') return;
+  achBest = null;
   const L = ld('telchar.log', {}), days = Object.keys(L).filter(k => L[k].s || L[k].m || L[k].t).length;
   const v = { steps: ld('telchar.steps', []).length, mastered: ld('telchar.mastered', []).length, daily: ld('telchar.daily', []).length, sessions: ld('telchar.sessions', []).length, days };
   const GOALS = { 'First spark': ['steps', 1], 'Hammer rhythm': ['steps', 50], 'A thousand blows': ['steps', 500], 'Tempered': ['mastered', 1], 'Ten in the fire': ['mastered', 10],
@@ -260,7 +262,16 @@ function achProgress() {
     const html = `<div class="fx-achbar"><i style="width:${pct * 100}%"></i></div><div class="fx-achn">${near ? 'Nearly there · ' : ''}${have} / ${g[1]}</div>`;
     no ? no.insertAdjacentHTML('beforebegin', html) : face.insertAdjacentHTML('beforeend', html);
     if (near) card.classList.add('fx-near');
+    const left = g[1] - have;
+    if (pct < 1 && (!achBest || pct > achBest.pct || (pct === achBest.pct && left < achBest.left))) achBest = { pct, left, name, desc: card.querySelector('span')?.textContent.trim() || '', have, of: g[1] };
   });
+  // Closest to unlocking: one named, small next goal at the top beats scanning eighteen cards
+  if (achBest && !screen.querySelector('.fx-closest')) {
+    const grid = screen.querySelector('.ach')?.parentElement;
+    grid?.insertAdjacentHTML('beforebegin', `<div class="plate fx-closest" style="--accent:var(--gold)"><div class="eb">Closest to unlocking</div>
+      <h3>${achBest.name}</h3><div class="lab">${achBest.desc} · ${achBest.left === 1 ? 'one more to go' : `${achBest.left} more to go`}</div>
+      <div class="fx-dprog" style="margin-top:10px"><i style="width:${achBest.pct * 100}%"></i></div></div>`);
+  }
 }
 /* ---- Ages: eras ignite as they scroll into view, and a floating marker shows the period you're in ---- */
 let ageIO = null, whenTimer = 0;

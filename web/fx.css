@@ -426,3 +426,4 @@ a.plate.fx-seen > .eb, a.plate.fx-seen > .lab:first-child { padding-right: 68px;
 /* ---------- Batch 39: an age's techniques you know ---------- */
 .fx-hands { flex-basis: 100%; width: 100%; margin-top: 8px; }
 .fx-hands .lab { color: var(--gold, #E8C46A); }
+.fx-closest .fx-dprog i { background: var(--gold, #E8C46A); box-shadow: 0 0 6px var(--gold, #E8C46A); }
