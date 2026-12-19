@@ -390,3 +390,17 @@ a.plate.fx-seen > .eb, a.plate.fx-seen > .lab:first-child { padding-right: 68px;
 .fx-move.fx-welcome { animation: fx-welcome 1.2s ease-out; }
 @keyframes fx-welcome { from { box-shadow: 0 0 0 0 rgba(232,196,106,.6); } to { box-shadow: 0 0 0 18px rgba(232,196,106,0); } }
 @media (prefers-reduced-motion: reduce) { .fx-move.fx-welcome { animation: none; } }
+
+/* ---------- Batch 29: the end of a drill ---------- */
+.fx-donecard { text-align: center; }
+.fx-done { width: 120px; height: 120px; margin: 4px auto 10px; animation: fxstamp .55s cubic-bezier(.3,1.7,.5,1); }
+.fx-done svg { width: 100%; height: 100%; overflow: visible; }
+.fx-done path { fill: none; stroke: var(--gold, #E8C46A); stroke-width: 3; filter: drop-shadow(0 0 8px var(--gold, #E8C46A)); }
+.fx-done path.in { stroke: var(--silver); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.fx-done text { fill: var(--silver); font: 600 10px var(--head); letter-spacing: 2px; }
+.fx-done text.n { fill: var(--gold, #E8C46A); font: 700 24px var(--head); letter-spacing: 0; }
+.fx-best { color: var(--ember, #FF9A3D); margin-top: 4px; }
+.fx-donecard .chip { margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { .fx-done { animation: none; } }
+.fx-donecard .eb { justify-content: center; display: flex; }
+.fx-done text:not(.n) { font-size: 8px; letter-spacing: 1.5px; }

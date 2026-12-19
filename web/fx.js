@@ -537,9 +537,10 @@ function closeSecs() { const s = secSheet; secSheet = null; if (!s) return; s.cl
 addEventListener('hashchange', closeSecs);
 /* ---- Drill feel: a right answer throws sparks and rings the anvil; a quiet "in a row" count builds
    (it just resets on a miss, with no message); Next becomes one big target, and 1-4 / Enter work on a keyboard. ---- */
-let rcRun = 0, rcSeen = '';
+let rcRun = 0, rcSeen = '', rcBest = 0;
 function drillFx() {
-  if (!/^#(rc-|recall)/.test(location.hash)) { rcRun = 0; rcSeen = ''; return; }
+  if (!/^#(rc-|recall)/.test(location.hash)) { rcRun = 0; rcSeen = ''; rcBest = 0; return; }
+  drillDone();
   const lab = screen.querySelector('.lab.pad'), nx = screen.querySelector('[data-rcnext]');
   if (nx && !nx.classList.contains('fx-next')) nx.classList.add('fx-next');
   if (lab && rcRun >= 2 && !lab.querySelector('.fx-run')) lab.insertAdjacentHTML('beforeend', `<span class="fx-run">${rcRun} in a row</span>`);
@@ -547,12 +548,25 @@ function drillFx() {
   const key = location.hash + lab.firstChild.textContent; if (key === rcSeen) return; rcSeen = key;
   const right = screen.querySelector('.rcopt.right'), wrong = screen.querySelector('.rcopt.wrong');
   if (right && !wrong) {
-    rcRun++; const r = right.getBoundingClientRect(); sparks(r.left + 28, r.top + r.height / 2, 10 + Math.min(rcRun, 6) * 3, rcRun >= 5); tink(Math.min(1 + Math.floor(rcRun / 2), 5)); buzz(12);
+    rcRun++; rcBest = Math.max(rcBest, rcRun); const r = right.getBoundingClientRect(); sparks(r.left + 28, r.top + r.height / 2, 10 + Math.min(rcRun, 6) * 3, rcRun >= 5); tink(Math.min(1 + Math.floor(rcRun / 2), 5)); buzz(12);
     right.classList.add('fx-hit');
     const st = screen.querySelector('a[href^="#st-"]');
     if (st) { const eye = ld(EYE_KEY, []), id = st.getAttribute('href').slice(4); if (!eye.includes(id)) { eye.push(id); sv(EYE_KEY, eye); eyeNew = id; } }
     if (rcRun >= 2) { lab.querySelector('.fx-run')?.remove(); lab.insertAdjacentHTML('beforeend', `<span class="fx-run pop">${rcRun} in a row</span>`); }
   } else if (wrong) rcRun = 0;
+}
+/* The end of a drill: the session card gets the maker's seal stamped in with sparks, the score inside it,
+   and the longest run. Missed cards are framed as coming back, never as failures. */
+function drillDone() {
+  const pl = [...screen.querySelectorAll('.plate')].find(p => /Session complete/i.test(p.querySelector('.eb')?.textContent || ''));
+  if (!pl || pl.querySelector('.fx-done')) return;
+  const m = /(\d+) of (\d+)/.exec(pl.querySelector('h3')?.textContent || ''); if (!m) return;
+  const [got, of] = [+m[1], +m[2]];
+  pl.classList.add('fx-donecard');
+  pl.insertAdjacentHTML('afterbegin', `<div class="fx-done"><svg viewBox="0 0 120 120" aria-hidden="true">${SEALS[look.seal] || SEALS.hex}<text x="60" y="66" text-anchor="middle" class="n">${got}/${of}</text><text x="60" y="84" text-anchor="middle">RIGHT</text></svg></div>`);
+  if (rcBest >= 2) pl.querySelector('h3').insertAdjacentHTML('afterend', `<div class="lab fx-best">Longest run: ${rcBest} in a row</div>`);
+  requestAnimationFrame(() => { const r = pl.querySelector('.fx-done').getBoundingClientRect(); sparks(r.left + r.width / 2, r.top + r.height / 2, 30, true); tink(5, true); buzz([12, 60, 24]); });
+  rcBest = 0;
 }
 addEventListener('keydown', e => {
   if (!/^#(rc-|recall)/.test(location.hash) || e.target.closest('input, textarea')) return;
