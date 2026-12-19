@@ -90,6 +90,9 @@ fun RecallScreen(nav: Nav, scope: String) {
     var index by remember(scope) { mutableIntStateOf(0) }
     var chosen by remember(scope) { mutableStateOf<String?>(null) }
     var right by remember(scope) { mutableIntStateOf(0) }
+    // right answers in a row: grows with each hit, resets quietly on a miss (no message, no penalty)
+    var run by remember(scope) { mutableIntStateOf(0) }
+    val haptics = androidx.compose.ui.platform.LocalHapticFeedback.current
     val missed = remember(scope) { mutableStateListOf<String>() }
     val seen = remember(scope) { mutableStateListOf<String>() }
 
@@ -110,6 +113,14 @@ fun RecallScreen(nav: Nav, scope: String) {
                     val st = codex.style(card.styleId)
                     val accent = codex.discipline(t?.discipline ?: "")?.accent?.let(::Color) ?: if (st != null) Forge.Gold else Forge.Mithril
                     Progress(index, queue.size, accent)
+                    if (run >= 2) Text(
+                        "$run in a row".uppercase(),
+                        style = MaterialTheme.typography.labelMedium,
+                        color = Forge.Ember,
+                        fontWeight = FontWeight.Bold,
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 20.dp).testTag("run"),
+                        textAlign = androidx.compose.ui.text.style.TextAlign.End,
+                    )
                     Plate(Modifier.padding(horizontal = 16.dp, vertical = 8.dp), accent = accent) {
                         Eyebrow(if (t != null) "${card.kind.label} · ${t.title}" else card.kind.label, color = accent)
                         Spacer(Modifier.height(10.dp))
@@ -140,6 +151,11 @@ fun RecallScreen(nav: Nav, scope: String) {
                                     val first = card.id !in seen
                                     // only the first answer moves the card in the schedule; the repeat is practice
                                     if (first) { seen += card.id; store.answer(card.id, ok) }
+                                    if (ok) {
+                                        run++
+                                        com.telchar.codex.ui.components.Anvil.tink(minOf(1 + run / 2, 5), big = run == 5 || run == 10)
+                                        if (com.telchar.codex.ui.components.BenchFeelPrefs.buzz) haptics.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.TextHandleMove)
+                                    } else run = 0
                                     if (ok) { if (first) right++ } else {
                                         if (card.techniqueId.isNotEmpty()) missed += card.techniqueId
                                         // a missed card comes round again before the session ends
@@ -162,10 +178,12 @@ fun RecallScreen(nav: Nav, scope: String) {
                             color = if (ok) Forge.Mithril else Forge.Rose,
                             modifier = Modifier.padding(horizontal = 20.dp, vertical = 10.dp),
                         )
+                        // Next is the one big target; the side trips sit below it
+                        Button("Next ›", Forge.Mithril, Modifier.padding(horizontal = 16.dp).fillMaxWidth().testTag("next")) { chosen = null; index++ }
+                        Spacer(Modifier.height(10.dp))
                         Row(Modifier.padding(horizontal = 16.dp).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                             if (t != null) Button("Open guide", Forge.Muted, Modifier.weight(1f)) { nav.technique(t.id) }
                             if (st != null) Button("Open style", Forge.Muted, Modifier.weight(1f)) { nav.style(st.id) }
-                            Button("Next ›", Forge.Mithril, Modifier.weight(1f)) { chosen = null; index++ }
                         }
                     }
                 }
