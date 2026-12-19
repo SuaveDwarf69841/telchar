@@ -17,6 +17,9 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.unit.dp
@@ -37,15 +40,27 @@ fun yearLabel(y: Int) = if (y < 0) "${-y} BCE" else "$y CE"
 @Composable
 fun AgesScreen(nav: Nav) {
     val codex = LocalCodex.current
+    // Eras ignite as they scroll into view and stay lit, so history is revealed as you travel through it.
+    // All lit in calm motion. Keep in step with agesLight() in web/fx.js.
+    val list = androidx.compose.foundation.lazy.rememberLazyListState()
+    val lit = remember { androidx.compose.runtime.mutableStateListOf<Int>() }
+    val calm = com.telchar.codex.ui.components.BenchFeelPrefs.calm
+    androidx.compose.runtime.LaunchedEffect(list) {
+        androidx.compose.runtime.snapshotFlow { list.layoutInfo }.collect { info ->
+            val reach = info.viewportStartOffset + (info.viewportEndOffset - info.viewportStartOffset) * 3 / 4
+            info.visibleItemsInfo.forEach { item -> val era = item.index - 2; if (era >= 0 && item.offset < reach && era !in lit) lit.add(era) }
+        }
+    }
     ScreenBox {
-        LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
+        LazyColumn(state = list, contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header("Ages of the Craft", "${codex.eras.size} eras · timeline", accent = Forge.Gold) }
             item { StylesAtlasPlate(nav, Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             if (codex.eras.isEmpty()) {
                 item { Text("The chronicle is being written.", color = Forge.Muted, modifier = Modifier.padding(20.dp)) }
             }
             itemsIndexed(codex.eras) { i, e ->
-                Row(Modifier.height(IntrinsicSize.Min).padding(end = 16.dp)) {
+                val glow by androidx.compose.animation.core.animateFloatAsState(if (calm || i in lit) 1f else 0.45f, androidx.compose.animation.core.tween(400), label = "era")
+                Row(Modifier.height(IntrinsicSize.Min).padding(end = 16.dp).graphicsLayer { alpha = glow }) {
                     // timeline rail
                     Box(Modifier.width(56.dp).fillMaxHeight()) {
                         Canvas(Modifier.width(56.dp).fillMaxHeight()) {
