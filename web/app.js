@@ -824,6 +824,7 @@ function rcSession(scope) {
   return [...due, ...spread.slice(0, 8)].slice(0, 20);
 }
 const RS = { scope: null, queue: [], i: 0, chosen: null, right: 0, seen: new Set(), total: 0 };
+window.RS = RS; // the inline "start again" links reset RS.scope, so it must be reachable from onclick
 views.rc = scope => {
   if (RS.scope !== scope) Object.assign(RS, { scope, queue: rcSession(scope), i: 0, chosen: null, right: 0, seen: new Set() }, {}), RS.total = RS.queue.length;
   const t = tech(scope), title = t ? t.title : scope === 'styles' ? 'Identify the style' : 'Recall';
