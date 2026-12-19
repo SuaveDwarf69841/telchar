@@ -7,7 +7,13 @@ root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/cod
 tree = None
 data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": [], "troubles": [], "styles": [], "fixes": []}
 errors, warnings = [], []
-photo_sets = []  # (where, technique id, photos) from "photos" maps and technique fields
+photo_sets = []
+# where a photo may come from: each is a page that states the image's licence
+PHOTO_SOURCES = (
+    "https://commons.wikimedia.org/wiki/File:",   # Wikimedia Commons
+    "https://www.metmuseum.org/art/collection/",  # The Met Open Access (CC0)
+    "https://clevelandart.org/art/",              # Cleveland Museum of Art Open Access (CC0)
+)  # (where, technique id, photos) from "photos" maps and technique fields
 for f in sorted(root.glob("*.json")):
     try:
         obj = json.loads(f.read_text(encoding="utf-8"))
@@ -98,8 +104,8 @@ for where, tid, ps in photo_sets:
         for k in ("cap", "credit", "lic", "url"):
             if not ph.get(k):
                 errors.append(f"{where}: photo '{src}' needs {k}")
-        if not str(ph.get("url", "")).startswith("https://commons.wikimedia.org/wiki/File:"):
-            errors.append(f"{where}: photo '{src}' url must be its Wikimedia Commons file page")
+        if not str(ph.get("url", "")).startswith(PHOTO_SOURCES):
+            errors.append(f"{where}: photo '{src}' url must be its page at a known open source ({', '.join(PHOTO_SOURCES)})")
         if ph.get("lic") and not re.match(r"^(CC0( 1\.0)?|Public domain|CC BY(-SA)? [1-4]\.0( [A-Za-z\-]+)?)$", ph["lic"]):
             errors.append(f"{where}: photo '{src}' licence '{ph['lic']}' is not a free licence this app can carry (CC0, public domain, CC BY, CC BY-SA)")
         photo_srcs.add(src)

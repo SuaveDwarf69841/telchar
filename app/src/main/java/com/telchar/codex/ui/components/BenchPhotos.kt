@@ -117,7 +117,7 @@ fun BenchPhotos(photos: List<Photo>, color: Color, modifier: Modifier = Modifier
             }
         }
         Text(
-            "Real photographs from Wikimedia Commons, under free licences. Tap one to enlarge.",
+            "Real photographs under free licences, from Wikimedia Commons and museum open-access collections. Tap one to enlarge.",
             style = MaterialTheme.typography.labelSmall, color = Forge.Muted,
             modifier = Modifier.padding(start = 20.dp, end = 20.dp, top = 8.dp),
         )
