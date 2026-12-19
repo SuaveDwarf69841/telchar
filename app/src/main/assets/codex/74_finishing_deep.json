@@ -1814,9 +1814,147 @@
        "z": 8
       }
      ]
+    },
+    {
+     "cap": "Patina only grows on clean metal. Scrub with pumice or detergent and handle by the edges; any grease, even a fingerprint, leaves a bright bare patch.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        25,
+        46,
+        120,
+        80
+       ],
+       "f": "faint",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "t": "degreased first",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "even, all-over colour",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        195,
+        46,
+        120,
+        80
+       ],
+       "f": "faint",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M219 76 Q219 64 231 64 Q243 64 243 76 Q243 91.6 231 91.6 Q219 91.6 219 76 Z",
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M222 76 Q231 67 240 76",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M225 76 Q231 70 237 76",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M257 98 Q257 88 267 88 Q277 88 277 98 Q277 111 267 111 Q257 111 257 98 Z",
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M260 98 Q267 91 274 98",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M263 98 Q267 94 271 98",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M277 66 Q277 58 285 58 Q293 58 293 66 Q293 76.4 285 76.4 Q277 76.4 277 66 Z",
+       "f": "silver",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M280 66 Q285 61 290 66",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M283 66 Q285 64 287 66",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "greasy fingerprints",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bare patches stay bright",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "liver of sulfur patina colours silver copper"
+   "vq": "liver of sulfur patina colours silver copper",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "recess-oxidising",

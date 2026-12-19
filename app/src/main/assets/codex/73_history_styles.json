@@ -3443,9 +3443,176 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Plique-à-jour wing seen from above. Divide wings into small cells, under about 5 mm, so the enamel's surface tension can hold it. Big cells sag, crack and pull off the walls.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M19 86 Q45 46 151 72 Q155 88 145 96 Q65 118 19 86 Z",
+       "f": "blue",
+       "s": "gold",
+       "w": 2.5,
+       "o": 0.8
+      },
+      {
+       "l": [
+        39,
+        70.2,
+        39,
+        95.6
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "l": [
+        59,
+        64.3,
+        59,
+        101.5
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "l": [
+        79,
+        62.8,
+        79,
+        103.8
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "l": [
+        99,
+        63.7,
+        99,
+        103.5
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "l": [
+        119,
+        66.4,
+        119,
+        100.9
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "l": [
+        137,
+        69.7,
+        137,
+        97.1
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M21 86 Q75 78 151 82",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "t": "many small cells",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "enamel spans every cell",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M189 86 Q215 46 321 72 Q325 88 315 96 Q235 118 189 86 Z",
+       "f": "blue",
+       "s": "gold",
+       "w": 2.5,
+       "o": 0.8
+      },
+      {
+       "l": [
+        245,
+        62.8,
+        245,
+        103.6
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M271 66 L279 78 L273 88 L281 102",
+       "s": "void",
+       "w": 4
+      },
+      {
+       "p": "M295 70 Q305 78 303 96",
+       "s": "void",
+       "w": 3
+      },
+      {
+       "t": "cells too big",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "enamel cracks, pulls away",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "art nouveau plique a jour dragonfly"
+   "vq": "art nouveau plique a jour dragonfly",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "deco-geometric-plaque",
