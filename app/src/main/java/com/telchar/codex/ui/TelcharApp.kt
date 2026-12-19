@@ -107,7 +107,7 @@ fun TelcharApp() {
                 }
             },
         ) { padding ->
-            NavHost(controller, startDestination = "hall", modifier = Modifier.padding(padding)) {
+            NavHost(controller, startDestination = "hall", modifier = Modifier.padding(padding), enterTransition = { com.telchar.codex.ui.theme.Motion.enter }, exitTransition = { com.telchar.codex.ui.theme.Motion.exit }) {
                 composable("hall") { HallScreen(nav) }
                 composable("tree") { com.telchar.codex.ui.screens.SkillTreeScreen(nav) }
                 composable("achievements") { com.telchar.codex.ui.screens.AchievementsScreen(nav) }

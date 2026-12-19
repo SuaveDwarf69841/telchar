@@ -94,3 +94,50 @@
 @keyframes fxshake{0%,100%{transform:none}20%{transform:rotate(-6deg)}40%{transform:rotate(5deg)}60%{transform:rotate(-4deg)}80%{transform:rotate(3deg)}}
 .fx-calm .fx-crate-box,.fx-calm .fx-open{animation:none}
 @media(prefers-reduced-motion:reduce){.fx-crate-box,.fx-open{animation:none}}
+
+/* ---------- Batch 4: one motion system, pressed and focus states, page entry, forge loader, number type ---------- */
+:root{--t-fast:120ms;--t-mid:240ms;--t-slow:400ms;--ease:cubic-bezier(.2,.8,.2,1);--ease-pop:cubic-bezier(.3,1.5,.5,1)}
+
+/* Pressed: everything tappable dips a touch and brightens, so a tap is felt before anything loads */
+a.plate,button.plate,.step,.tag[data-title],button.tag,a.tag,.chip,.seg button,.fx-chip,.fx-open,.back,.icon,.tabs a{
+  transition:transform var(--t-fast) var(--ease),filter var(--t-fast) var(--ease),background-color var(--t-mid) var(--ease),border-color var(--t-mid) var(--ease),color var(--t-mid) var(--ease)}
+a.plate:active,button.plate:active,.step:active{transform:scale(.985);filter:brightness(1.12)}
+button.tag:active,a.tag:active,.chip:active,.seg button:active,.fx-chip:active,.fx-open:active,.back:active,.icon:active{transform:scale(.94);filter:brightness(1.2)}
+@media(hover:hover){a.plate:hover,button.plate:hover,.step:hover{filter:brightness(1.08)}
+  button.tag:hover,a.tag:hover,.chip:hover,.seg button:hover,.fx-chip:hover{filter:brightness(1.15)}}
+
+/* Focus: clip-path hides outlines on the bevelled plates, so draw the ring inside instead */
+a.plate:focus-visible,button.plate:focus-visible,.step:focus-visible,.tag:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--mith),inset 0 0 18px color-mix(in srgb,var(--mith) 25%,transparent)}
+
+/* Tabs: the active pill grows in from the centre and the icon lifts */
+.tabs svg{transition:background-color var(--t-mid) var(--ease),transform var(--t-mid) var(--ease-pop),stroke var(--t-mid) var(--ease)}
+.tabs a.on svg{transform:translateY(-1px);animation:fxpill var(--t-slow) var(--ease-pop)}
+.tabs a:active svg{transform:scale(.9)}
+@keyframes fxpill{from{background-color:transparent;transform:scaleX(.5)}to{transform:translateY(-1px)}}
+
+/* Page entry: a new screen rises in, its first plates following one after another. Only on navigation, never on a re-render. */
+.screen.fx-enter>*{animation:fxrise var(--t-slow) var(--ease) both}
+.screen.fx-enter>*:nth-child(2){animation-delay:30ms}.screen.fx-enter>*:nth-child(3){animation-delay:60ms}
+.screen.fx-enter>*:nth-child(4){animation-delay:90ms}.screen.fx-enter>*:nth-child(5){animation-delay:120ms}
+.screen.fx-enter>*:nth-child(n+6){animation-delay:150ms}
+@keyframes fxrise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* Forge loader in place of plain loading text: the hex mark breathes and three shimmer plates stand in for content */
+.fx-load{padding:28px 16px}
+.fx-load svg{display:block;width:64px;height:64px;margin:20px auto 24px;animation:fxbreathe 1.6s ease-in-out infinite}
+.fx-load svg path{fill:none;stroke:var(--mith);stroke-width:2.2}
+.fx-load svg .gem{fill:var(--ember);stroke:none}
+.fx-load p{text-align:center;font:12px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:var(--muted);margin:0 0 22px}
+.fx-load i{display:block;height:78px;margin:10px 0;background:linear-gradient(100deg,var(--panel) 30%,var(--panelhi) 50%,var(--panel) 70%) 0 0/300% 100%;
+  clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));animation:fxshimmer 1.4s linear infinite}
+.fx-load i:nth-of-type(2){height:120px}.fx-load i:nth-of-type(3){width:70%}
+@keyframes fxbreathe{0%,100%{transform:scale(.94);filter:drop-shadow(0 0 4px var(--mith))}50%{transform:scale(1);filter:drop-shadow(0 0 14px var(--mith))}}
+@keyframes fxshimmer{from{background-position:100% 0}to{background-position:-50% 0}}
+
+/* Type: numbers line up, paragraphs avoid lonely last words, labels keep their rhythm */
+.spec b,.exp,.forgerow,.lab,.pips,.stat,.badge,.fx-heat,.fx-crates-n,.tbl td{font-variant-numeric:tabular-nums}
+p,.step p,ul.pts li{text-wrap:pretty}
+h2,h3{text-wrap:balance}
+
+.fx-calm .screen.fx-enter>*,.fx-calm .tabs a.on svg,.fx-calm .fx-load svg,.fx-calm .fx-load i{animation:none}
+@media(prefers-reduced-motion:reduce){.screen.fx-enter>*,.tabs a.on svg,.fx-load svg,.fx-load i{animation:none}}

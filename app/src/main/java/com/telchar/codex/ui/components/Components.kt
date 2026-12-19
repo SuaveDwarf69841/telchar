@@ -4,6 +4,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import com.telchar.codex.ui.theme.pressClick
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
@@ -71,7 +72,7 @@ fun Plate(
         )
         .border(1.dp, Brush.linearGradient(listOf(accent.copy(alpha = 0.55f), Forge.Line, Forge.Line)), PlateShape)
     Column(
-        modifier = (if (onClick != null) base.clickable(onClick = onClick) else base).padding(padding),
+        modifier = (if (onClick != null) base.pressClick(onClick = onClick) else base).padding(padding),
         content = content,
     )
 }
@@ -104,7 +105,7 @@ fun Tag(text: String, color: Color = Forge.Mithril, onClick: (() -> Unit)? = nul
         text,
         style = MaterialTheme.typography.labelMedium,
         color = color,
-        modifier = (if (onClick != null) m.clickable(onClick = onClick) else m)
+        modifier = (if (onClick != null) m.pressClick(plate = false, onClick = onClick) else m)
             .padding(horizontal = 10.dp, vertical = 5.dp),
     )
 }

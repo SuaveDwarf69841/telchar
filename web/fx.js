@@ -183,6 +183,14 @@ function feelPanel() {
   });
   screen.appendChild(p);
 }
-new MutationObserver(feelPanel).observe(screen, { childList: true });
+/* Page entry: animate only after a navigation (hash change), not on the re-render that follows every tap. */
+let lastHash = null;
+function enter() {
+  if (screen.querySelector('.fx-load') || location.hash === lastHash) return;
+  lastHash = location.hash;
+  screen.classList.remove('fx-enter'); void screen.offsetWidth; screen.classList.add('fx-enter');
+  clearTimeout(enter.t); enter.t = setTimeout(() => screen.classList.remove('fx-enter'), 700);
+}
+new MutationObserver(() => { enter(); feelPanel(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
