@@ -293,3 +293,14 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .fx-prow.fx-pnext span.step{box-shadow:0 0 0 4px color-mix(in srgb,var(--pa) 18%,transparent);animation:fxgem 1.6s ease-in-out infinite}
 .fx-calm .fx-route-bar i.nx,.fx-calm .fx-prow.fx-pnext span.step{animation:none}
 @media(prefers-reduced-motion:reduce){.fx-route-bar i.nx,.fx-prow.fx-pnext span.step{animation:none}}
+
+/* ---------- Batch 15: discipline filters, glossary A–Z ---------- */
+.fx-dfilter{margin:0 16px 10px}
+.fx-dprog{height:4px;background:var(--line);margin-bottom:6px}
+.fx-dprog i{display:block;height:100%;background:var(--accent,var(--mith));box-shadow:0 0 6px var(--accent,var(--mith))}
+.fx-dfilter .fx-chip b{font-weight:500;opacity:.6;margin-left:4px}
+.fx-dfilter .fx-chip.on b{opacity:.8}
+.fx-az{position:sticky;top:76px;z-index:5;display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:2px;margin:8px 16px;padding:4px;background:rgba(7,9,13,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.fx-az button{min-height:30px;border:0;background:var(--panel);color:var(--silver);font:500 12px var(--mono);cursor:pointer;padding:0}
+.fx-az button:active{background:var(--mith);color:var(--void)}
+.fx-az button:disabled{color:var(--faint);background:transparent;cursor:default}

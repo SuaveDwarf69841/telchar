@@ -416,6 +416,44 @@ function pathRoute() {
     ${href ? `<a class="fx-route-go" href="${href}">Next up · ${title.replace(/[&<>"']/g, '')} ›</a>` : '<span class="lab" style="color:var(--pa)">Route complete</span>'}</div>`;
   rows[0].before(box);
 }
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); feelPanel(); }).observe(screen, { childList: true });
+/* ---- Discipline pages: a long list becomes a choosable one, filtered by level or what's still to learn ---- */
+const LEVEL_NAMES = ['', 'Apprentice', 'Journeyman', 'Craftsman', 'Master', 'Grandmaster'];
+let discFilter = 'all';
+function discFilters() {
+  if (!/^#d-/.test(location.hash) || screen.querySelector('.fx-dfilter')) return;
+  const rows = [...screen.querySelectorAll(':scope > a.plate[href^="#t-"]')]; if (rows.length < 6) return;
+  rows.forEach(r => { r.dataset.lv = r.querySelectorAll('.pips i.on').length; if (r.querySelector('.badge')) r.dataset.done = 1; });
+  const levels = [...new Set(rows.map(r => +r.dataset.lv))].filter(Boolean).sort();
+  const done = rows.filter(r => r.dataset.done).length;
+  const bar = document.createElement('div'); bar.className = 'fx-dfilter';
+  const chip = (k, label, n) => `<button class="fx-chip" data-df="${k}">${label} <b>${n}</b></button>`;
+  bar.innerHTML = `<div class="fx-dprog"><i style="width:${done / rows.length * 100}%"></i></div><div class="lab">${done} of ${rows.length} mastered</div>
+    <div class="fx-chips">${chip('all', 'All', rows.length)}${chip('todo', 'To learn', rows.length - done)}${levels.map(l => chip('l' + l, LEVEL_NAMES[l] || 'Level ' + l, rows.filter(r => +r.dataset.lv === l).length)).join('')}</div>`;
+  rows[0].before(bar);
+  const apply = () => {
+    bar.querySelectorAll('[data-df]').forEach(c => c.classList.toggle('on', c.dataset.df === discFilter));
+    rows.forEach(r => { r.hidden = discFilter === 'todo' ? !!r.dataset.done : discFilter.startsWith('l') ? r.dataset.lv !== discFilter.slice(1) : false; });
+  };
+  bar.addEventListener('click', e => { const c = e.target.closest('[data-df]'); if (!c) return; e.stopPropagation(); discFilter = c.dataset.df; apply(); });
+  apply();
+}
+window.addEventListener('hashchange', () => { if (!/^#d-/.test(location.hash)) discFilter = 'all'; });
+
+/* ---- Glossary: an A–Z strip to jump straight to a letter ---- */
+function glossaryAZ() {
+  if (location.hash !== '#glossary' || screen.querySelector('.fx-az')) return;
+  const q = screen.querySelector('#glq'); if (!q) return;
+  const az = document.createElement('div'); az.className = 'fx-az';
+  az.innerHTML = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map(l => `<button data-az="${l}">${l}</button>`).join('');
+  q.after(az);
+  const mark = () => { const have = new Set([...screen.querySelectorAll('#glres h3, #glres b')].map(h => h.textContent.trim()[0]?.toUpperCase())); az.querySelectorAll('button').forEach(b => b.disabled = !have.has(b.dataset.az)); };
+  az.addEventListener('click', e => {
+    const b = e.target.closest('[data-az]'); if (!b) return; e.stopPropagation();
+    const t = [...screen.querySelectorAll('#glres h3, #glres b')].find(h => h.textContent.trim().toUpperCase().startsWith(b.dataset.az));
+    if (t) { const plate = t.closest('.plate') || t; screen.scrollTop += plate.getBoundingClientRect().top - screen.getBoundingClientRect().top - 120; }
+  });
+  q.addEventListener('input', () => setTimeout(mark, 0)); mark();
+}
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
