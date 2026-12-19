@@ -202,9 +202,8 @@ const WORDS = [
   'Slow is smooth, smooth is fast.', 'Ten minutes at the bench still counts.', 'Write down what went wrong. That is your next lesson.',
 ];
 function hallFlourish() {
-  const hero = screen.querySelector('.hero'); if (!hero || hero.querySelector('.fx-sigil')) return;
-  hero.insertAdjacentHTML('afterbegin', `<svg class="fx-sigil" viewBox="0 0 100 100" aria-hidden="true"><circle class="ring" cx="50" cy="50" r="46"/><circle class="ring2" cx="50" cy="50" r="38"/>
-    <path class="hexo" d="M50 20l26 15v30L50 80 24 65V35z"/><path class="hexo" d="M50 30l17 10v20L50 70 33 60V40z"/><path class="gem" d="M50 41l6 9-6 9-6-9z"/></svg>`);
+  const hero = screen.querySelector('.hero'); if (!hero || hero.querySelector('.fx-word')) return;
+  // The hero's own anvil seal (style.css .hero::after) is the art now, so no second sigil here.
   const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
   hero.insertAdjacentHTML('beforeend', `<div class="fx-word"><b>Bench word</b><span>${WORDS[day % WORDS.length]}</span></div>`);
 }
@@ -400,6 +399,23 @@ function fixSolved() {
   });
   count();
 }
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); feelPanel(); }).observe(screen, { childList: true });
+/* ---- Learning paths: a route line through the steps and a segmented progress bar with the next step one tap away ---- */
+function pathRoute() {
+  if (!/^#p-/.test(location.hash) || screen.querySelector('.fx-route')) return;
+  const rows = [...screen.querySelectorAll(':scope > .row')].filter(r => r.querySelector('span.step')); if (!rows.length) return;
+  const accent = getComputedStyle(screen.querySelector(':scope > .hdr') || screen).getPropertyValue('--accent').trim() || 'var(--mith)';
+  let next = -1;
+  const segs = rows.map((r, i) => { r.classList.add('fx-prow'); r.style.setProperty('--pa', accent);
+    const done = r.querySelector('span.step').textContent.trim() === '✓'; if (done) r.classList.add('fx-pdone');
+    if (!done && next < 0) { next = i; r.classList.add('fx-pnext'); }
+    return `<i class="${done ? 'on' : i === next ? 'nx' : ''}"></i>`; }).join('');
+  const nextRow = rows[next], title = nextRow?.querySelector('h3')?.textContent || '', href = nextRow?.querySelector('a.plate')?.getAttribute('href');
+  const doneN = rows.filter(r => r.classList.contains('fx-pdone')).length;
+  const box = document.createElement('div'); box.className = 'fx-route'; box.style.setProperty('--pa', accent);
+  box.innerHTML = `<div class="fx-route-bar">${segs}</div><div class="fx-route-row"><span class="lab">${doneN} of ${rows.length} on the route</span>
+    ${href ? `<a class="fx-route-go" href="${href}">Next up · ${title.replace(/[&<>"']/g, '')} ›</a>` : '<span class="lab" style="color:var(--pa)">Route complete</span>'}</div>`;
+  rows[0].before(box);
+}
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); feelPanel(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }

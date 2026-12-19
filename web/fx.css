@@ -276,3 +276,20 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .fixit.fx-solved summary::before{border-color:var(--mith);background:var(--mith);transform:none;width:14px;height:14px;clip-path:polygon(14% 52%,0 66%,38% 100%,100% 22%,86% 8%,38% 72%)}
 .fixit.fx-solved summary{color:color-mix(in srgb,var(--ink) 80%,transparent)}
 .fx-solvedn{margin:4px 16px 12px;font:500 11px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:var(--mith)}
+
+/* ---------- Batch 14: learning path route ---------- */
+.fx-route{margin:4px 16px 14px;padding:12px 14px;border:1px solid color-mix(in srgb,var(--pa) 40%,transparent);background:color-mix(in srgb,var(--pa) 6%,var(--panel))}
+.fx-route-bar{display:flex;gap:2px}
+.fx-route-bar i{flex:1;height:8px;background:var(--line);transform:skewX(-14deg)}
+.fx-route-bar i.on{background:var(--pa);box-shadow:0 0 6px color-mix(in srgb,var(--pa) 60%,transparent)}
+.fx-route-bar i.nx{background:color-mix(in srgb,var(--pa) 35%,var(--line));animation:fxgem 1.6s ease-in-out infinite}
+.fx-route-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.fx-route-go{font:500 12px var(--mono);color:var(--pa);min-height:32px;display:inline-flex;align-items:center}
+/* A route line joins the step numbers; it is lit up to the furthest mastered step */
+.fx-prow{position:relative}
+.fx-prow::before{content:"";position:absolute;left:29px;top:50px;bottom:-22px;width:2px;background:var(--line)}
+.fx-prow:last-of-type::before{display:none}
+.fx-prow.fx-pdone::before{background:var(--pa);box-shadow:0 0 6px color-mix(in srgb,var(--pa) 50%,transparent)}
+.fx-prow.fx-pnext span.step{box-shadow:0 0 0 4px color-mix(in srgb,var(--pa) 18%,transparent);animation:fxgem 1.6s ease-in-out infinite}
+.fx-calm .fx-route-bar i.nx,.fx-calm .fx-prow.fx-pnext span.step{animation:none}
+@media(prefers-reduced-motion:reduce){.fx-route-bar i.nx,.fx-prow.fx-pnext span.step{animation:none}}

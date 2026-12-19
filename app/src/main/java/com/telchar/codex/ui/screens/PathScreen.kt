@@ -1,5 +1,8 @@
 package com.telchar.codex.ui.screens
 
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Box
@@ -41,6 +44,29 @@ fun PathScreen(nav: Nav, id: String) {
             item { Header(p.name, "Learning path · ${steps.count { it.id in mastered }}/${steps.size} mastered", accent = color, onBack = { nav.back() }) }
             item {
                 Text(p.blurb, style = MaterialTheme.typography.bodyLarge, color = Forge.Text.copy(alpha = 0.85f), modifier = Modifier.padding(horizontal = 20.dp, vertical = 8.dp))
+            }
+            // The route: one segment per step, lit when mastered, and the next step one tap away. Keep in step with pathRoute() in web/fx.js.
+            item {
+                androidx.compose.foundation.layout.Column(
+                    Modifier.padding(horizontal = 16.dp, vertical = 6.dp).fillMaxWidth()
+                        .border(1.dp, color.copy(alpha = 0.4f)).background(color.copy(alpha = 0.06f)).padding(12.dp),
+                ) {
+                    androidx.compose.foundation.layout.Row(horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(2.dp)) {
+                        steps.forEachIndexed { i, t ->
+                            androidx.compose.foundation.layout.Box(
+                                Modifier.weight(1f).height(8.dp).background(
+                                    when { t.id in mastered -> color; i == nextIndex -> color.copy(alpha = 0.35f); else -> Forge.Line },
+                                ),
+                            )
+                        }
+                    }
+                    androidx.compose.foundation.layout.Spacer(Modifier.height(10.dp))
+                    Text("${steps.count { it.id in mastered }} OF ${steps.size} ON THE ROUTE", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                    steps.getOrNull(nextIndex)?.let { n ->
+                        Text("Next up · ${n.title} ›", style = MaterialTheme.typography.labelMedium, color = color,
+                            modifier = Modifier.padding(top = 6.dp).clickable { nav.technique(n.id) }.padding(vertical = 6.dp))
+                    } ?: Text("ROUTE COMPLETE", style = MaterialTheme.typography.labelSmall, color = color, modifier = Modifier.padding(top = 6.dp))
+                }
             }
             itemsIndexed(steps, key = { _, t -> t.id }) { i, t ->
                 val done = t.id in mastered
