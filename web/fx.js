@@ -489,8 +489,14 @@ async function nextMove() {
     if (t) { const d = p.steps.filter(id => mastered.has(id)).length; mv = { why: d ? `Next on ${p.name}` : 'A good first guide', title: t.title, detail: [t.time, t.level ? LEVEL_NAMES[t.level] : ''].filter(Boolean).join(' · '), go: 'Open the guide ›', color: p.accent, f: d ? d / p.steps.length : null, id: t.id }; }
   }
   if (!mv) return;
+  // Welcome back (fresh-start effect): after 3+ days away, the card greets you and asks for one step only.
+  // It never counts the days missed.
+  const L = ld('telchar.log', {}), today = new Date(), key = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const act = Object.keys(L).filter(k => L[k].s || L[k].m || L[k].t).sort(), last = act[act.length - 1];
+  const away = last && last !== key(today) && (today - new Date(last + 'T12:00')) / 864e5 >= 3;
+  if (away) { mv.welcome = true; mv.why = 'Welcome back to the bench'; mv.detail = `One step is plenty today. ${mv.detail || ''}`.trim(); }
   const c = String(mv.color).startsWith('#') || String(mv.color).startsWith('var') ? mv.color : '#' + Number(mv.color).toString(16).slice(-6);
-  anchor.insertAdjacentHTML('beforebegin', `<a class="plate fx-move" style="--accent:${c}" href="#t-${mv.id}" ${mv.resume ? `data-resume="${mv.id}"` : ''}>
+  anchor.insertAdjacentHTML('beforebegin', `<a class="plate fx-move${mv.welcome ? ' fx-welcome' : ''}" style="--accent:${c}" href="#t-${mv.id}" ${mv.resume ? `data-resume="${mv.id}"` : ''}>
     <div class="eb" style="--accent:${c}">Your next move</div><div class="lab fx-mwhy">${mv.why}</div>
     <h3>${mv.title.replace(/</g, '&lt;')}</h3>${mv.detail ? `<p class="fx-mdet">${mv.detail}</p>` : ''}
     ${mv.f != null ? `<div class="bar"><i style="width:${Math.round(mv.f * 100)}%"></i></div>` : ''}<span class="fx-mgo">${mv.go}</span></a>`);

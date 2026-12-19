@@ -383,3 +383,10 @@ a.plate.fx-seen > .eb, a.plate.fx-seen > .lab:first-child { padding-right: 68px;
 .fx-chip, .fx-dfilter button, .fx-try .chip { min-height: 36px; font-size: 12px; letter-spacing: .04em; }
 /* one focus ring for everything fx adds */
 .fx-chip:focus-visible, .fx-dfilter button:focus-visible, .fx-az button:focus-visible, .fx-try .chip:focus-visible, .fx-move:focus-visible { outline: 2px solid var(--mith, #5FE3D6); outline-offset: 2px; }
+
+/* ---------- Batch 27: welcome back ---------- */
+.fx-move.fx-welcome { background-image: radial-gradient(120% 80% at 0% 0%, color-mix(in srgb, var(--gold, #E8C46A) 14%, transparent), transparent 60%); }
+.fx-move.fx-welcome .fx-mwhy { color: var(--gold, #E8C46A); font-weight: 600; }
+.fx-move.fx-welcome { animation: fx-welcome 1.2s ease-out; }
+@keyframes fx-welcome { from { box-shadow: 0 0 0 0 rgba(232,196,106,.6); } to { box-shadow: 0 0 0 18px rgba(232,196,106,0); } }
+@media (prefers-reduced-motion: reduce) { .fx-move.fx-welcome { animation: none; } }
