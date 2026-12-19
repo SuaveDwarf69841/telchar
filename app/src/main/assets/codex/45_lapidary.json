@@ -218,7 +218,14 @@
      ]
     }
    ],
-   "vq": "lapidary workshop setup safety silica"
+   "vq": "lapidary workshop setup safety silica",
+   "why": "Almost every lapidary hazard comes from three things: fine silica dust, water near mains power, and spinning wheels and blades. Water traps the dust before it can rise, an RCD cuts the power in milliseconds if current leaks to earth through water or a person, and guards and good posture keep hands and hair out of the way. A bench laid out wet-to-dry and coarse-to-fine also stops grit travelling up the line.",
+   "variations": [
+    "A one-machine corner bench with a recirculating tank, for flats and small rooms.",
+    "An outdoor saw station, so oil mist and noise stay outside.",
+    "A shared club workshop, a good way to learn on big machines before buying.",
+    "A dedicated faceting desk kept dust-free and away from the cabbing machines."
+   ]
   },
   {
    "id": "lapidary-rough",
@@ -494,7 +501,14 @@
      ]
     }
    ],
-   "vq": "choosing lapidary rough hardness cleavage"
+   "vq": "choosing lapidary rough hardness cleavage",
+   "why": "Hardness, toughness and cleavage are three different properties. Hardness is resistance to scratching, toughness is resistance to breaking, and cleavage is a plane of weakness in the crystal structure. Jade is only Mohs 6 to 7 but extremely tough because its fibres interlock, while topaz is hard (8) yet splits cleanly along its cleavage. Rough is chosen and oriented by all three, not hardness alone.",
+   "variations": [
+    "Buying rough by the kilo for tumbling and practice.",
+    "Buying pre-formed or sawn slabs to skip the saw.",
+    "Field collecting under local rules and permits.",
+    "Buying facet rough graded by colour and clarity for precision cutting."
+   ]
   },
   {
    "id": "slabbing",
@@ -708,7 +722,14 @@
      ]
     }
    ],
-   "vq": "lapidary slab saw trim saw how to"
+   "vq": "lapidary slab saw trim saw how to",
+   "why": "A diamond saw doesn't slice like a knife; it grinds a narrow groove with diamond grains set in the rim of the blade. Coolant carries away swarf and heat so the diamonds stay sharp and the stone doesn't crack. A slow, even feed lets each diamond take a small bite; forcing the cut overheats the blade, glazes the diamonds and makes the blade wander off line.",
+   "variations": [
+    "Oil-cooled slab saws for big rough; water-cooled trim saws for small cuts.",
+    "Wire saws and ring saws for curved cuts and intarsia.",
+    "Tile saws adapted for stone, a cheaper start with care about blade quality.",
+    "Thin-kerf blades for precious rough, where every millimetre of waste costs."
+   ]
   },
   {
    "id": "dopping",
@@ -908,7 +929,14 @@
      ]
     }
    ],
-   "vq": "how to dop a cabochon dop wax"
+   "vq": "how to dop a cabochon dop wax",
+   "why": "A dop turns a small stone into something you can hold steadily against a wheel at a controlled angle. Wax holds by gripping a warm, clean surface as it cools and hardens, so a cold or dusty stone, or one heated too much, lets go. A collar of wax that comes up the side of the stone supports it against sideways force without reaching the area being cut.",
+   "variations": [
+    "Hot dop wax, the traditional choice for most cabochons and faceting.",
+    "Epoxy and cyanoacrylate cold dops for heat-sensitive stones such as opal and emerald.",
+    "Vacuum and mechanical dops used in production work.",
+    "Hand-holding larger slabs and spheres without a dop."
+   ]
   },
   {
    "id": "stone-polishing",
@@ -1187,7 +1215,14 @@
      ]
     }
    ],
-   "vq": "lapidary polishing compounds cerium oxide grit sequence"
+   "vq": "lapidary polishing compounds cerium oxide grit sequence",
+   "why": "Polishing is fine grinding taken so far that the scratches become smaller than the wavelength of light, so the surface reflects like a mirror. With some agents, such as cerium oxide on quartz, a thin layer of the surface also flows and fills tiny scratches, which is why the polish appears suddenly. Each compound suits stones of certain hardness and chemistry, which is why a polish that works on agate can fail on lapis.",
+   "variations": [
+    "Diamond to 50,000 or 100,000 on resin wheels, for hard stones and production.",
+    "Cerium oxide on felt or leather for quartz family and glass.",
+    "Tin oxide and aluminium oxide on leather for soft or heat-sensitive stones.",
+    "Chrome oxide on leather for jade and lapis."
+   ]
   },
   {
    "id": "rock-tumbling",
@@ -1419,7 +1454,14 @@
      ]
     }
    ],
-   "vq": "rotary rock tumbler four stages instructions"
+   "vq": "rotary rock tumbler four stages instructions",
+   "why": "In a rotary barrel the load of stones slides and rolls over itself as the barrel turns, so stones grind against each other with grit between them. The grit wears away sharp edges and high points first, which is why tumbled stones become rounded. Each finer grit replaces the scratches of the last, exactly as on a wheel, and plastic pellets or ceramic media cushion the load so stones don't chip.",
+   "variations": [
+    "Rotary tumblers: slow, round stones, 3–6 weeks.",
+    "Vibratory tumblers: faster, keep more of the stone's shape.",
+    "Tumbling cabochons and preforms to polish many at once.",
+    "Burnishing steel shot for tumbling finished metal jewellery (not stone)."
+   ]
   },
   {
    "id": "stone-drilling",
@@ -1617,7 +1659,14 @@
      ]
     }
    ],
-   "vq": "how to drill stone diamond core drill water"
+   "vq": "how to drill stone diamond core drill water",
+   "why": "A diamond drill cuts by grinding, not by chipping, so it needs water to carry away swarf and keep the diamond cool. A core drill cuts only a thin ring, removing far less stone than a solid drill, so it's faster and runs cooler on large holes. Drilling halfway from each side stops the stone breaking out at the exit, where unsupported stone flakes off as the drill comes through.",
+   "variations": [
+    "Solid diamond twist and needle drills for small holes in beads.",
+    "Core drills for large holes and for coring out vessels.",
+    "Ultrasonic drilling in production bead making.",
+    "The ancient bow drill with stone or copper bits and abrasive."
+   ]
   },
   {
    "id": "stone-orientation",
@@ -2069,7 +2118,14 @@
      ]
     }
    ],
-   "vq": "how to cut opal colour bar doublet"
+   "vq": "how to cut opal colour bar doublet",
+   "why": "Precious opal is made of tiny silica spheres stacked in regular rows. Light diffracts between the rows, and the size of the spheres decides the colour: larger spheres show red. Because the colour bar can be thinner than paper and opal holds water, cutting is gentle and cool, and the stone is followed by colour, not by outline. Doublets and triplets let thin colour bars be used by backing them and capping them.",
+   "variations": [
+    "Boulder opal cut with its ironstone backing left on.",
+    "Mexican fire opal, faceted for its body colour rather than play of colour.",
+    "Matrix opal, often treated with sugar and acid to darken it.",
+    "Carved opal, cut to follow the colour in three dimensions."
+   ]
   },
   {
    "id": "stone-carving",
@@ -2249,7 +2305,14 @@
      ]
     }
    ],
-   "vq": "gem carving cameo intaglio diamond burrs"
+   "vq": "gem carving cameo intaglio diamond burrs",
+   "why": "Carving removes stone with small rotating diamond tools that grind, so the shapes you can cut depend on the tools' shapes and how you hold them. Cameos use layered stones such as onyx, where a light layer sits over a dark one: carving through the top layer leaves a raised light figure on a dark ground. Intaglios are cut into the stone in reverse, so they print a raised picture when pressed into wax.",
+   "variations": [
+    "Cameos in shell, which is soft and carved with gravers rather than diamond.",
+    "Intaglio seals, cut in reverse for signet rings.",
+    "Animal and figure carvings in the round, such as netsuke-sized stone pieces.",
+    "Relief carving on the back of transparent stones, seen through the front."
+   ]
   },
   {
    "id": "faceting",
@@ -2528,7 +2591,14 @@
      ]
     }
    ],
-   "vq": "faceting a standard round brilliant step by step"
+   "vq": "faceting a standard round brilliant step by step",
+   "why": "A round brilliant is designed so light entering the crown hits the pavilion facets at more than the critical angle and reflects back up and out the top. The crown facets then bend the leaving light into colours (dispersion) and flashes. If the pavilion is too shallow light leaks out of the back (a window); too deep and light bounces out the side, making dark areas (extinction).",
+   "variations": [
+    "Standard round brilliant (57 or 58 facets).",
+    "Portuguese cut, with extra tiers for larger stones.",
+    "Barion and other mixed cuts with brilliant pavilions under step crowns.",
+    "Precision 'super-brilliant' designs optimised by ray tracing."
+   ]
   },
   {
    "id": "faceting-fancy",
@@ -2704,7 +2774,14 @@
      ]
     }
    ],
-   "vq": "faceting oval emerald cut meetpoint design"
+   "vq": "faceting oval emerald cut meetpoint design",
+   "why": "Every gem has its own refractive index, which sets the critical angle and so the pavilion angles that work. Fancy shapes such as ovals and pears have facets at different distances from the centre, so they need careful 'cheater' and angle adjustments to keep meetpoints true. Step cuts such as the emerald cut use long parallel facets that show clarity and colour rather than sparkle.",
+   "variations": [
+    "Cushion cuts, popular for coloured stones.",
+    "Trillion and triangle cuts for accent stones.",
+    "Asscher-style square step cuts.",
+    "Pear and marquise brilliants, with the extra challenge of points."
+   ]
   },
   {
    "id": "stone-repair",
@@ -2866,7 +2943,14 @@
      ]
     }
    ],
-   "vq": "repolishing gemstones chipped girdle recutting"
+   "vq": "repolishing gemstones chipped girdle recutting",
+   "why": "Chips and scratches can be removed only by cutting the surface back below the damage, so every repair costs weight. Repolishing a single facet works because flat facets can be lowered evenly; a chipped girdle often needs a whole stone recut to a smaller size. Planning the least weight loss, and knowing about treatments that are only skin deep, is the core of repair work.",
+   "variations": [
+    "Repolishing in the setting with a hand tool, for minor table scratches.",
+    "Unsetting and recutting on the faceting machine for real damage.",
+    "Recutting an old stone to modern proportions, if the owner wants more brightness.",
+    "Turning a chipped faceted stone into a cabochon or buff-top to save it."
+   ]
   }
  ],
  "paths": [
