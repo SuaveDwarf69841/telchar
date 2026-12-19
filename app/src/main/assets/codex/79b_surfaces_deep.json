@@ -1198,9 +1198,192 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Sweep the flame steadily so the whole skin wrinkles. Parking it in one spot melts through the skin: a hole ringed by a smooth, ridge-free patch.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        46,
+        140,
+        80
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1,
+       "o": 0.5
+      },
+      {
+       "p": "M19 60 Q35 53 51 60 Q67 67 83 60 Q99 53 115 60 Q131 67 151 60",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M19 76 Q35 69 51 76 Q67 83 83 76 Q99 69 115 76 Q131 83 151 76",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M19 92 Q35 85 51 92 Q67 99 83 92 Q99 85 115 92 Q131 99 151 92",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M19 108 Q35 101 51 108 Q67 115 83 108 Q99 101 115 108 Q131 115 151 108",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "l": [
+        35,
+        136,
+        135,
+        136
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "p": "M128 131 L135 136 L128 141",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "flame keeps moving",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "even ridges all over",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        46,
+        140,
+        80
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1,
+       "o": 0.5
+      },
+      {
+       "p": "M189 60 Q205 53 221 60 Q237 67 253 60 Q269 53 285 60 Q301 67 321 60",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M189 108 Q205 101 221 108 Q237 115 253 108 Q269 101 285 108 Q301 115 321 108",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M189 76 Q199 70 209 76 Q217 81 225 76",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M285 76 Q293 71 301 76 Q311 82 321 76",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M189 92 Q199 86 209 92 Q217 97 225 92",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M285 92 Q293 87 301 92 Q311 98 321 92",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "c": [
+        255,
+        84,
+        24
+       ],
+       "f": "silver",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "c": [
+        255,
+        84,
+        8
+       ],
+       "f": "void",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M255 136 L249 126 L255 118 L261 126 Z",
+       "f": "flame",
+       "s": "flame",
+       "w": 1
+      },
+      {
+       "t": "flame held still",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "hole in a smooth melted patch",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "reticulation silver technique torch depletion"
+   "vq": "reticulation silver technique torch depletion",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "fused-scrap-texture",

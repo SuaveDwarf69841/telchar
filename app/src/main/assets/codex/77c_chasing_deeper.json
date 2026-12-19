@@ -277,7 +277,133 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Liner faces are rounded and polished so they push metal into a groove. A sharp edge slices it, raising burrs and leaving a weak line.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        70,
+        46,
+        30,
+        50
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M70 96 Q75 114 85 120 Q95 114 100 96 Z",
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M15 106 L67 106 Q85 138 103 106 L155 106 L155 126 L103 126 Q85 154 67 126 L15 126 Z",
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "rounded, polished liner",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "pushes a smooth groove",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        240,
+        46,
+        30,
+        50
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M240 96 L255 124 L270 96 Z",
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M185 106 L241 106 L255 124 L269 106 L325 106 L325 126 L185 126 Z",
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "p": "M235 106 L239 99 L243 106",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M267 106 L271 99 L275 106",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "sharp-edged liner",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "cuts and thins the metal",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
+   ],
+   "pf": [
+    1
    ]
   },
   {
