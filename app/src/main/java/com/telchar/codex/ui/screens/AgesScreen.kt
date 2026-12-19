@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.padding
@@ -146,6 +147,26 @@ fun EraScreen(nav: Nav, id: String) {
             }
             if (techs.isNotEmpty()) {
                 item { Eyebrow("Techniques of this age", Forge.Gold, Modifier.padding(start = 20.dp, top = 24.dp, bottom = 10.dp)) }
+                item(key = "hands") {
+                    // how many of this age's techniques your hands already know; all of them earns a line of identity
+                    val mastered by com.telchar.codex.ui.LocalProgress.current.mastered
+                    val got = techs.count { it.id in mastered }
+                    Column(Modifier.padding(start = 20.dp, end = 20.dp, bottom = 8.dp)) {
+                        androidx.compose.material3.LinearProgressIndicator(
+                            progress = { got / techs.size.toFloat() },
+                            modifier = Modifier.padding(bottom = 6.dp).fillMaxWidth().height(3.dp),
+                            color = Forge.Gold, trackColor = Forge.Line, drawStopIndicator = {},
+                        )
+                        Text(
+                            when {
+                                got == techs.size -> "◆ You could have worked in a ${e.name} workshop"
+                                got > 0 -> "Your hands know $got of ${techs.size}"
+                                else -> "${techs.size} techniques · start with any of them"
+                            }.uppercase(),
+                            style = MaterialTheme.typography.labelSmall, color = Forge.Gold,
+                        )
+                    }
+                }
                 techs.forEach { t ->
                     item(key = t.id) { TechniqueRow(t, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
                 }
