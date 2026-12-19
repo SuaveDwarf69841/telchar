@@ -192,7 +192,137 @@
        "z": 11
       }
      ]
+    },
+    {
+     "cap": "A wide band grips more finger, so it needs a size larger than a thin one. Measure with a sizer of the same width, or the finished ring won't pass the knuckle.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M65 26 L65 64 Q57 78 65 92 L65 138 L105 138 L105 92 Q113 78 105 64 L105 26 Z",
+       "f": "wood",
+       "s": "wood",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "r": [
+        62,
+        102,
+        46,
+        18
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "t": "wide sizer for wide band",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "band slides on and fits",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M235 26 L235 64 Q227 78 235 92 L235 138 L275 138 L275 92 Q283 78 275 64 L275 26 Z",
+       "f": "wood",
+       "s": "wood",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "r": [
+        233,
+        108,
+        44,
+        4
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "r": [
+        232,
+        44,
+        46,
+        18
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "l": [
+        255,
+        66,
+        255,
+        76
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M250 71 L255 76 L260 71",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "narrow sizer, wide band",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "band jams at the knuckle",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
+   ],
+   "pf": [
+    1
    ]
   },
   {

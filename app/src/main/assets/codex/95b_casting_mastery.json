@@ -2167,6 +2167,308 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Casting in section. Each melt burns off alloying metals and picks up gas and dirt. Topping up with at least half fresh grain keeps castings dense; recasting old buttons alone breeds porosity.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M25 56 Q25 46 35 46 L135 46 Q145 46 145 56 L145 106 Q145 116 135 116 L35 116 Q25 116 25 106 Z",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M35 54 Q65 48 95 52",
+       "s": "ink",
+       "w": 2
+      },
+      {
+       "t": "half fresh grain each melt",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "dense, bright casting",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M195 56 Q195 46 205 46 L305 46 Q315 46 315 56 L315 106 Q315 116 305 116 L205 116 Q195 116 195 106 Z",
+       "f": "muted",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "c": [
+        233,
+        73,
+        1.8
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        253,
+        84,
+        1.9
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        211,
+        55,
+        2.5
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        240,
+        105,
+        4.0
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        210,
+        68,
+        2.8
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        249,
+        71,
+        3.4
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        216,
+        70,
+        2.0
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        206,
+        107,
+        3.1
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        236,
+        105,
+        2.2
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        224,
+        73,
+        2.2
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        296,
+        108,
+        3.6
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        250,
+        59,
+        3.6
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        246,
+        96,
+        2.5
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        234,
+        65,
+        2.1
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        238,
+        59,
+        3.9
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        307,
+        89,
+        3.6
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        203,
+        72,
+        2.9
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        242,
+        108,
+        3.4
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        227,
+        80,
+        2.6
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        239,
+        81,
+        2.6
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        232,
+        73,
+        2.1
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "c": [
+        305,
+        56,
+        1.7
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 0.6
+      },
+      {
+       "t": "same scrap recast again",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "porous, dull casting",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "heat": [
@@ -2187,6 +2489,9 @@
     "Using a replenisher alloy instead of fresh grain, following the supplier's ratio.",
     "Refining all scrap and casting only from fresh grain, common in high-value platinum and high-karat work.",
     "Turning clean scrap into sheet or wire for fabrication instead of recasting it."
+   ],
+   "pf": [
+    2
    ]
   },
   {
