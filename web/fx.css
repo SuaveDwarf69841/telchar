@@ -304,3 +304,17 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .fx-az button{min-height:30px;border:0;background:var(--panel);color:var(--silver);font:500 12px var(--mono);cursor:pointer;padding:0}
 .fx-az button:active{background:var(--mith);color:var(--void)}
 .fx-az button:disabled{color:var(--faint);background:transparent;cursor:default}
+
+/* ---------- Batch 16: Your next move on the Hall, and landing on the next step ---------- */
+.fx-move { display: block; padding: 18px; text-decoration: none; }
+.fx-move .fx-mwhy { margin-top: 10px; color: var(--muted, #8A9AAB); }
+.fx-move h3 { margin: 2px 0 0; font-size: 20px; line-height: 1.2; }
+.fx-move .fx-mdet { margin: 4px 0 0; color: var(--body, #C5D0DA); font-size: 14px; }
+.fx-move .bar { margin-top: 12px; }
+.fx-move .fx-mgo { display: block; margin-top: 14px; padding: 11px 14px; text-align: center; font: 600 13px/1 var(--mono, monospace); letter-spacing: .06em; text-transform: uppercase;
+  color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 70%, transparent);
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%); transition: background var(--fx-fast, 120ms); }
+.fx-move:active .fx-mgo { background: color-mix(in srgb, var(--accent) 30%, transparent); }
+.step.fx-here { animation: fx-here 2.4s ease-out; }
+@keyframes fx-here { 0%, 30% { box-shadow: 0 0 0 2px var(--accent), 0 0 24px color-mix(in srgb, var(--accent) 45%, transparent); } 100% { box-shadow: 0 0 0 0 transparent; } }
+@media (prefers-reduced-motion: reduce) { .step.fx-here { animation: none; outline: 2px solid var(--accent); } }

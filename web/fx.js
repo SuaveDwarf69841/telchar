@@ -454,6 +454,48 @@ function glossaryAZ() {
   });
   q.addEventListener('input', () => setTimeout(mark, 0)); mark();
 }
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); }).observe(screen, { childList: true });
+/* ---- Your next move (web twin of Android's NextMove): one clear action at the top of the Hall.
+   Finish the guide you were halfway through, else the next step on a learning path. "Back to the bench"
+   lands on the first unticked step, so starting again costs one tap. ---- */
+const SEEN_KEY = 'telchar.seen';
+let codexData = null;
+const getCodex = async () => codexData || (codexData = await (await fetch('codex.json')).json());
+function trackSeen() {
+  const m = /^#t-(.+)$/.exec(location.hash); if (!m) return;
+  const seen = ld(SEEN_KEY, []).filter(x => x !== m[1]); seen.unshift(m[1]); sv(SEEN_KEY, seen.slice(0, 12));
+  if (sessionStorage.getItem('fx.resume') === m[1]) {
+    sessionStorage.removeItem('fx.resume');
+    setTimeout(() => {
+      const st = screen.querySelector('.step:not(.done)'); if (!st) return;
+      st.scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' }); st.classList.add('fx-here');
+      setTimeout(() => st.classList.remove('fx-here'), 2400);
+    }, 120);
+  }
+}
+async function nextMove() {
+  if (!(location.hash === '' || location.hash === '#' || location.hash === '#hall')) return;
+  const anchor = screen.querySelector('.hero + .plate'); if (!anchor || screen.querySelector('.fx-move')) return;
+  let C; try { C = await getCodex(); } catch { return; }
+  if (screen.querySelector('.fx-move') || !anchor.isConnected) return;
+  const tech = id => C.techniques.find(t => t.id === id), steps = new Set(ld('telchar.steps', [])), mastered = new Set(ld('telchar.mastered', []));
+  const doneOf = t => t.steps.filter((_, i) => steps.has(`${t.id}#${i}`)).length;
+  const accentOf = t => C.disciplines.find(d => d.id === t.discipline)?.accent || 'var(--mithril)';
+  const half = ld(SEEN_KEY, []).map(tech).find(t => t && !mastered.has(t.id) && t.steps.length && doneOf(t) > 0 && doneOf(t) < t.steps.length);
+  let mv = null;
+  if (half) { const d = doneOf(half); mv = { why: 'Pick up where you stopped', title: half.title, detail: `Step ${d + 1} of ${half.steps.length} is next`, go: 'Back to the bench ›', color: accentOf(half), f: d / half.steps.length, id: half.id, resume: true }; }
+  else {
+    const p = C.paths.find(p => { const d = p.steps.filter(id => mastered.has(id)).length; return d > 0 && d < p.steps.length; }) || C.paths.find(p => p.steps.some(id => !mastered.has(id)));
+    const t = p && tech(p.steps.find(id => !mastered.has(id)));
+    if (t) { const d = p.steps.filter(id => mastered.has(id)).length; mv = { why: d ? `Next on ${p.name}` : 'A good first guide', title: t.title, detail: [t.time, t.level ? LEVEL_NAMES[t.level] : ''].filter(Boolean).join(' · '), go: 'Open the guide ›', color: p.accent, f: d ? d / p.steps.length : null, id: t.id }; }
+  }
+  if (!mv) return;
+  const c = String(mv.color).startsWith('#') || String(mv.color).startsWith('var') ? mv.color : '#' + Number(mv.color).toString(16).slice(-6);
+  anchor.insertAdjacentHTML('beforebegin', `<a class="plate fx-move" style="--accent:${c}" href="#t-${mv.id}" ${mv.resume ? `data-resume="${mv.id}"` : ''}>
+    <div class="eb" style="--accent:${c}">Your next move</div><div class="lab fx-mwhy">${mv.why}</div>
+    <h3>${mv.title.replace(/</g, '&lt;')}</h3>${mv.detail ? `<p class="fx-mdet">${mv.detail}</p>` : ''}
+    ${mv.f != null ? `<div class="bar"><i style="width:${Math.round(mv.f * 100)}%"></i></div>` : ''}<span class="fx-mgo">${mv.go}</span></a>`);
+}
+screen.addEventListener('click', e => { const r = e.target.closest('[data-resume]'); if (r) sessionStorage.setItem('fx.resume', r.dataset.resume); });
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
