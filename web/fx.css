@@ -362,3 +362,15 @@ a.plate.fx-seen > .fx-stamp.new { animation: fx-stamp .6s cubic-bezier(.2,1.5,.4
 @keyframes fx-stamp { from { transform: scale(2.2) rotate(-12deg); opacity: 0; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .fx-stamp.new { animation: none; } }
 a.plate.fx-seen > .eb, a.plate.fx-seen > .lab:first-child { padding-right: 68px; }
+
+/* ---------- Batch 24: work through it (Troubleshooter) ---------- */
+.fx-try { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.fx-try .chip[data-fixed] { color: var(--mith, #5FE3D6); border-color: rgba(95,227,214,.6); }
+.fx-try .fx-stuck { color: var(--muted, #8A9AAB); }
+.fx-cause { transition: opacity .25s, filter .25s; }
+.fx-cause.fx-folded { opacity: .45; filter: saturate(.3); }
+.fx-cause.fx-folded .fx-try { display: none; }
+.fx-cause.fx-here { animation: fx-here 2.4s ease-out; }
+.fx-cause.fx-won { box-shadow: 0 0 0 1px var(--mith, #5FE3D6), 0 0 26px rgba(95,227,214,.25); }
+.fx-wonlab { font: 600 12px/1.3 var(--mono, monospace); letter-spacing: .06em; text-transform: uppercase; color: var(--mith, #5FE3D6); }
+.fx-beat { margin: 0 16px 8px; font: 600 11px/1.3 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--gold, #E8C46A); }

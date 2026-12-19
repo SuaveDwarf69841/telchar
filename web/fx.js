@@ -567,6 +567,40 @@ function styleEye() {
   rows.forEach(a => { const id = a.getAttribute('href').slice(4); if (eye.has(id)) { a.classList.add('fx-seen'); a.insertAdjacentHTML('beforeend', `<span class="fx-stamp${id === eyeNew ? ' new' : ''}" aria-label="Recognised">◆ Seen</span>`); } });
   eyeNew = '';
 }
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); drillFx(); styleEye(); }).observe(screen, { childList: true });
+/* ---- Work through it: on a Troubleshooter problem, each cause gets "That fixed it" and "Still stuck".
+   Still stuck folds that cause away and brings up the next one, so you face one thing at a time.
+   That fixed it throws sparks and counts the problem as beaten. Nothing is ever marked as a failure. ---- */
+const BEAT_KEY = 'telchar.beaten';
+let trCauses = [], trId = '';
+function troubleSteps() {
+  const m = /^#tr-(.+)$/.exec(location.hash); if (!m) return;
+  const sec = [...screen.querySelectorAll('.sec')].find(x => /Likely causes/i.test(x.textContent)); if (!sec || sec.dataset.fx) return; sec.dataset.fx = '1';
+  const causes = []; for (let el = sec.nextElementSibling; el && el.classList.contains('plate') && el.querySelector('h2'); el = el.nextElementSibling) causes.push(el);
+  if (!causes.length) return;
+  trCauses = causes; trId = m[1];
+  const beaten = ld(BEAT_KEY, []);
+  causes.forEach((pl, i) => {
+    pl.classList.add('fx-cause');
+    pl.querySelector('.grow')?.insertAdjacentHTML('beforeend', `<div class="fx-try"><button type="button" class="chip" data-fixed="${i}">That fixed it</button>${i < causes.length - 1 ? `<button type="button" class="chip fx-stuck" data-stuck="${i}">Still stuck › next cause</button>` : ''}</div>`);
+  });
+  if (beaten.includes(m[1])) sec.insertAdjacentHTML('afterend', `<div class="fx-beat">◆ You've beaten this one before</div>`);
+
+}
+screen.addEventListener('click', ev => {
+  if (!/^#tr-/.test(location.hash)) return; const causes = trCauses;
+  const f = ev.target.closest('[data-fixed]'), st = ev.target.closest('[data-stuck]');
+  if (st) {
+    const i = +st.dataset.stuck; causes[i].classList.add('fx-folded'); tink(1);
+    const nx = causes[i + 1]; nx.classList.add('fx-here'); setTimeout(() => nx.classList.remove('fx-here'), 2400);
+    setTimeout(() => nx.scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' }), 60);
+  }
+  if (f) {
+    const pl = causes[+f.dataset.fixed], r = f.getBoundingClientRect();
+    sparks(r.left + r.width / 2, r.top, 26, true); tink(5, true); buzz(30);
+    pl.classList.add('fx-won'); f.closest('.fx-try').innerHTML = '<span class="fx-wonlab">◆ Beaten. Nice work at the bench.</span>';
+    const b = ld(BEAT_KEY, []); if (!b.includes(trId)) { b.push(trId); sv(BEAT_KEY, b); }
+  }
+});
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); drillFx(); styleEye(); troubleSteps(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
