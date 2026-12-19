@@ -1,0 +1,2476 @@
+{
+ "techniques": [
+  {
+   "id": "mokume-billets",
+   "discipline": "surface",
+   "title": "Mokume gane in depth: billets and patterns",
+   "level": 5,
+   "time": "2–4 days per billet",
+   "summary": "Mokume gane ('wood-grain metal') laminates contrasting metals into one solid block, then carves and rolls it to reveal patterns of rings and lines. It was invented in 17th-century Japan by Denbei Shoami for sword fittings. This guide covers metal choice, kiln diffusion bonding with torque plates, forging without delamination, the main pattern methods and colouring.",
+   "tools": [
+    "Stainless torque plates (thick, flat) with high-tensile bolts",
+    "Stainless foil wrap or sealed bag, and charcoal",
+    "Kiln with digital controller",
+    "Forge or large torch, and anvil",
+    "Rolling mill",
+    "Ball burs, gravers, drills",
+    "Saw, files, vertical mill (optional)",
+    "Hydraulic press (optional, for squeezing the stack)"
+   ],
+   "materials": [
+    "Contrasting sheet: copper, fine or sterling silver, shibuichi, shakudo, karat golds, palladium",
+    "Distilled water, degreaser, citric acid",
+    "280-grit abrasive pads and paper",
+    "Correction fluid or boron nitride (anti-stick for plates)",
+    "Patina solutions (liver of sulphur, rokushō)"
+   ],
+   "steps": [
+    {
+     "t": "Choose compatible metals",
+     "d": "Pick metals that contrast in colour after patina and have similar hardness and forging temperatures. Classic pairs are copper with silver, shakudo with shibuichi, and coloured golds with silver or palladium. Very soft metals beside very hard ones smear and delaminate. Practise with copper and brass or copper and nickel silver."
+    },
+    {
+     "t": "Plan the stack",
+     "d": "Cut 15–30 sheets of the same size, about 0.8–1.0 mm each, alternating metals. More layers give finer patterns. Put the hardest metal on the outside if you can, since it protects the stack while forging."
+    },
+    {
+     "t": "Clean like a surgeon",
+     "d": "Any oxide or fingerprint stops the bond. Scrub each sheet in degreaser, abrade both faces with 280-grit lengthwise and across, and do a water-break test. Keep sheets wet in distilled water and handle them only by the edges until stacked."
+    },
+    {
+     "t": "Clamp in torque plates",
+     "d": "Coat the inside faces of the stainless plates with anti-stick. Stack the wet sheets between them, squeeze out the water (a press helps), and tighten the bolts as hard as you can. Bolts and plates expand less than the stack when hot, adding pressure as it heats.",
+     "f": 0
+    },
+    {
+     "t": "Exclude oxygen",
+     "d": "Wrap the clamped stack in stainless foil or a bag with charcoal above and below. The charcoal burns the oxygen inside and keeps the faces bright."
+    },
+    {
+     "t": "Fire below the lowest melting point",
+     "d": "Set the kiln just below the solidus or eutectic of the lowest-melting combination in the stack. Copper and silver form a eutectic at 779 °C, so a copper-silver billet is bonded at about 730–760 °C. Hold for several hours (multi-hour soaks of up to 10 h are used for gold-silver-copper billets), then let it cool in the kiln. Atoms diffuse across each interface and the layers become one solid piece."
+    },
+    {
+     "t": "Trim and test",
+     "d": "Unclamp, then saw or mill 2–3 mm off every edge, where bonding is weakest. Look at the edges with a loupe: a good billet shows crisp layers with no dark lines or gaps. Tap the billet: a dull sound can mean an unbonded layer."
+    },
+    {
+     "t": "Forge with care",
+     "d": "Forge down slowly, hot then cold, annealing often. Hit squarely; glancing blows shear layers apart. Check the edges after every few blows for delamination, and if a layer splits, cut that part off before it spreads."
+    },
+    {
+     "t": "Pattern the billet",
+     "d": "Drill or bur shallow holes and roll flat for ring patterns (they become concentric circles). Cut grooves across for ladder patterns. Twist a square bar and forge it flat for a star or spiral pattern. Or press dies into the billet from one side and file the bumps off the other. Never cut more than about half the thickness.",
+     "f": 1
+    },
+    {
+     "t": "Roll to sheet",
+     "d": "Roll the patterned billet to the thickness you need, annealing every few passes. The carved areas spread into layered rings and waves."
+    },
+    {
+     "t": "Colour it",
+     "d": "Etch lightly to give relief between metals, then patinate. Liver of sulphur darkens silver and copper differently; traditional Japanese niiro (rokushō) turns shakudo black and shibuichi grey, giving the strongest contrast."
+    }
+   ],
+   "specs": [
+    [
+     "Layers",
+     "15–30 sheets, ≈ 0.8–1.0 mm"
+    ],
+    [
+     "Cu–Ag eutectic",
+     "779 °C"
+    ],
+    [
+     "Cu/Ag bonding",
+     "≈ 730–760 °C, hours"
+    ],
+    [
+     "Atmosphere",
+     "Reducing: charcoal in sealed wrap"
+    ],
+    [
+     "Trim",
+     "2–3 mm off every edge"
+    ],
+    [
+     "Pattern depth",
+     "≤ ½ billet thickness"
+    ],
+    [
+     "Origin",
+     "Denbei Shoami, Akita, 17th c."
+    ]
+   ],
+   "heat": [
+    [
+     "Anneal Cu/Ag mokume",
+     600,
+     "ember"
+    ],
+    [
+     "Cu/Ag bonding",
+     745,
+     "mith"
+    ],
+    [
+     "Cu–Ag eutectic: melts",
+     779,
+     "red"
+    ]
+   ],
+   "pitfalls": [
+    "Dirty sheets: whole layers fail to bond.",
+    "Firing above the eutectic: the billet melts into a puddle at the interfaces.",
+    "Loose bolts or warped plates: unbonded patches in the middle.",
+    "Glancing hammer blows: layers shear and peel.",
+    "Cutting the pattern too deep: holes appear when rolled.",
+    "Soldering mokume with high-temperature solder: the layers can melt apart at the eutectic."
+   ],
+   "tips": [
+    "Make a cheap copper-brass test billet before risking precious metal.",
+    "Use the lowest-temperature solders on finished mokume, and keep heat away from thin edges.",
+    "Patterns stretch in the direction you roll; roll in both directions for round rings.",
+    "Expect to lose up to half the starting weight in trimming and pattern cutting."
+   ],
+   "safety": [
+    "A billet hot from the kiln holds heat for a long time; use tongs and let it cool on steel.",
+    "Burning charcoal in a closed wrap makes carbon monoxide: vent the kiln area.",
+    "Patina chemicals are toxic; use gloves, eye protection and ventilation.",
+    "Wear ear protection when forging."
+   ],
+   "eras": [
+    "japan-edo",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "mokume-gane",
+    "shakudo-shibuichi",
+    "patina",
+    "rolling-mill"
+   ],
+   "prereqs": [
+    "mokume-gane",
+    "forging-silver",
+    "annealing"
+   ],
+   "practice": [
+    "Bond a 12-layer copper and brass billet and check the edges.",
+    "Make three patterns from one billet: drilled, grooved and twisted.",
+    "Patinate a mokume sample and compare two patinas."
+   ],
+   "checks": [
+    "Layers are continuous with no gaps at the edges.",
+    "The pattern is clear after rolling with no holes.",
+    "No delamination after forming into a ring or pendant."
+   ],
+   "why": "At high temperature, atoms on each side of a perfectly clean, tightly pressed interface wander across it. Given time, the two metals become one crystal lattice at the boundary, with no solder needed. The temperature must stay below where the two metals together start to melt (for copper and silver that's 779 °C, well below either metal's own melting point).",
+   "variations": [
+    "Liquid-phase fusion: the traditional Japanese method of heating until the surfaces just start to melt.",
+    "Solder-laminated 'mokume': easier but less ductile and prone to flux inclusions.",
+    "Twisted bar patterns for rings.",
+    "Gold and palladium mokume for wedding bands."
+   ],
+   "figs": [
+    {
+     "cap": "A billet clamped in torque plates. Heat and pressure bond the clean layers by diffusion.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        60,
+        30,
+        200,
+        16
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        60,
+        134,
+        200,
+        16
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        80,
+        46,
+        160,
+        11
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        80,
+        57,
+        160,
+        11
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        80,
+        68,
+        160,
+        11
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        80,
+        79,
+        160,
+        11
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        80,
+        90,
+        160,
+        11
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        80,
+        101,
+        160,
+        11
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        80,
+        112,
+        160,
+        11
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        80,
+        123,
+        160,
+        11
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        70,
+        20,
+        70,
+        160
+       ],
+       "s": "metal",
+       "w": 4
+      },
+      {
+       "l": [
+        250,
+        20,
+        250,
+        160
+       ],
+       "s": "metal",
+       "w": 4
+      },
+      {
+       "t": "torque plates + bolts",
+       "x": 160,
+       "y": 22,
+       "c": "steel",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "≈ 730–760 °C for Cu/Ag · charcoal wrap",
+       "x": 160,
+       "y": 170,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Drill or carve into one face, then roll flat. The cuts spread into rings showing the layers.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        60,
+        130,
+        50
+       ],
+       "f": "copper"
+      },
+      {
+       "l": [
+        20,
+        72,
+        150,
+        72
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        20,
+        86,
+        150,
+        86
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        20,
+        100,
+        150,
+        100
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M50,60 Q60,85 70,60 Z",
+       "f": "void"
+      },
+      {
+       "p": "M100,60 Q110,85 120,60 Z",
+       "f": "void"
+      },
+      {
+       "t": "carve ≤ ½ depth",
+       "x": 85,
+       "y": 50,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        220,
+        85,
+        26
+       ],
+       "f": "copper"
+      },
+      {
+       "c": [
+        220,
+        85,
+        19
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        220,
+        85,
+        10
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        280,
+        85,
+        16
+       ],
+       "f": "copper"
+      },
+      {
+       "c": [
+        280,
+        85,
+        9
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "rolled: ring pattern",
+       "x": 250,
+       "y": 130,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Carve or drill only part-way into the billet. Cutting through too many layers leaves a hole once the billet is rolled flat.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        66,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        20,
+        76,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "r": [
+        20,
+        86,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        20,
+        96,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "r": [
+        20,
+        106,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        20,
+        116,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "p": "M65 66 Q85 98 105 66 Z",
+       "f": "steel"
+      },
+      {
+       "t": "cut part-way through",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "layers show, sheet sound",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        190,
+        66,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        190,
+        76,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "r": [
+        190,
+        86,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        190,
+        96,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "r": [
+        190,
+        106,
+        130,
+        10
+       ],
+       "f": "silver",
+       "o": 1
+      },
+      {
+       "r": [
+        190,
+        116,
+        130,
+        10
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "p": "M235 66 L245 126 L265 126 L275 66 Z",
+       "f": "steel"
+      },
+      {
+       "c": [
+        255,
+        126,
+        6
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "cut through the billet",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "holes when rolled flat",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "mokume gane billet diffusion bonding pattern",
+   "pf": [
+    2
+   ]
+  },
+  {
+   "id": "keum-boo-in-depth",
+   "discipline": "surface",
+   "title": "Keum-boo in depth: heat, foil and pressure",
+   "level": 3,
+   "time": "2–3 h",
+   "summary": "Keum-boo is the Korean technique of bonding 24 ct gold foil to silver with heat and burnishing pressure alone. This guide goes beyond the basics: why the bond works, the temperature window, foil thickness, preparing sterling, the hot-plate set-up, layering, and how to fix lifting and pale gold.",
+   "tools": [
+    "Hot plate (adjustable, ideally to 500 °C) with a thick steel, copper or brass plate on top",
+    "Surface thermometer or temperature crayons",
+    "Agate and polished steel burnishers",
+    "Fine tweezers",
+    "Scissors and paper",
+    "Small water cup for cooling the burnisher",
+    "Brass brush"
+   ],
+   "materials": [
+    "24 ct gold foil, about 0.025 mm (keum-boo foil, not enamelling leaf)",
+    "Fine silver, or sterling depletion-gilded",
+    "Pickle",
+    "Liver of sulphur (optional)"
+   ],
+   "steps": [
+    {
+     "t": "Understand the bond",
+     "d": "At around 350–500 °C, gold and silver atoms diffuse into each other where they touch, so a tight, clean contact becomes a permanent metallic bond. Pressure from the burnisher creates that contact. No solder, flux or adhesive is involved.",
+     "f": 0
+    },
+    {
+     "t": "Prepare the silver",
+     "d": "Fine silver works directly. Sterling needs a fine-silver skin: heat to a dull red, quench, pickle, and repeat 5–8 times until the surface stays white when heated. Do all soldering and forming first; keum-boo is the last heat process."
+    },
+    {
+     "t": "Choose the foil",
+     "d": "Use foil made for keum-boo, about 0.025 mm thick. Very thin enamelling leaf diffuses too far into the silver and turns pale or greenish. Thicker foil, over about 0.05 mm, won't follow the surface and lifts. Cut shapes between folded paper so the foil doesn't stick to the blades."
+    },
+    {
+     "t": "Heat the piece",
+     "d": "Put the piece on the steel plate on the hot plate and bring it up to about 350–500 °C. Thin pieces need the lower end, thick ones the higher. The steel plate turns from straw to bright blue around the right range, a useful sign."
+    },
+    {
+     "t": "Lay and tack the foil",
+     "d": "Place the foil with tweezers. Touch it with the burnisher at one point to tack it down, then work outward in small circles from the centre, pressing firmly. This pushes air out from under it."
+    },
+    {
+     "t": "Burnish edges and detail",
+     "d": "Go round every edge with the burnisher until no edge lifts. On textured surfaces, use a pointed burnisher to press the foil into recesses."
+    },
+    {
+     "t": "Keep the burnisher cool",
+     "d": "Dip the burnisher in water every few seconds. A hot burnisher picks up the gold and tears the foil."
+    },
+    {
+     "t": "Fix bubbles",
+     "d": "Small bubbles burnish flat. For large ones, prick the centre with a pin and burnish again while hot."
+    },
+    {
+     "t": "Cool and finish",
+     "d": "Let the piece cool slowly on the plate, then brass brush with soapy water. Darken the silver with liver of sulphur for contrast; the gold stays bright."
+    }
+   ],
+   "specs": [
+    [
+     "Temperature",
+     "≈ 350–510 °C"
+    ],
+    [
+     "Foil",
+     "24 ct, ≈ 0.025 mm"
+    ],
+    [
+     "Silver",
+     "Fine, or sterling depleted 5–8 ×"
+    ],
+    [
+     "Heat source",
+     "Hot plate with steel plate"
+    ],
+    [
+     "Sign of temperature",
+     "Steel plate turns blue"
+    ],
+    [
+     "Last process",
+     "After all soldering"
+    ]
+   ],
+   "heat": [
+    [
+     "Gold starts to bond",
+     350,
+     "gold"
+    ],
+    [
+     "Upper keum-boo range",
+     510,
+     "ember"
+    ],
+    [
+     "Sterling anneal",
+     650,
+     "red"
+    ]
+   ],
+   "pitfalls": [
+    "Sterling not depleted: the foil won't stick, or blisters off.",
+    "Foil too thin: gold diffuses and turns pale.",
+    "Silver too hot: the gold fades into the silver.",
+    "Burnisher too hot: gold sticks to it and tears.",
+    "Soldering after keum-boo: the gold disappears into the silver."
+   ],
+   "tips": [
+    "Overlap a second layer of foil for richer colour.",
+    "Use a temperature crayon to learn your hot plate's settings.",
+    "Fine silver bezels and small parts can be done on a charcoal block with a torch, but a hot plate gives steadier heat.",
+    "Patterned paper punches cut perfect foil shapes quickly."
+   ],
+   "safety": [
+    "The hot plate and piece reach 500 °C with no glow: label the area as hot.",
+    "Use tweezers, never fingers, near the plate.",
+    "Liver of sulphur gives off hydrogen sulphide; ventilate."
+   ],
+   "eras": [
+    "korea-joseon",
+    "modern"
+   ],
+   "related": [
+    "keum-boo",
+    "depletion-gilding",
+    "gold-on-silver",
+    "patina"
+   ],
+   "prereqs": [
+    "keum-boo",
+    "depletion-gilding"
+   ],
+   "practice": [
+    "Bond a simple shape on fine silver at three temperatures and compare.",
+    "Deplete a sterling tile and apply keum-boo.",
+    "Burnish foil into a textured silver surface."
+   ],
+   "checks": [
+    "The foil is fully bonded: no edges lift with a fingernail.",
+    "The gold is a rich colour, not pale.",
+    "No bubbles remain."
+   ],
+   "why": "Gold and silver dissolve completely into each other. When very clean surfaces are pressed together and heated to a few hundred degrees, atoms diffuse across the contact and form a gold-silver alloy layer that holds them together. Too much heat or time drives the gold deeper into the silver, which is why overheated or too-thin foil goes pale.",
+   "variations": [
+    "Keum-boo on copper or palladium with thinner foil.",
+    "Layered foil for gradients.",
+    "Keum-boo over textured or roller-printed silver.",
+    "Keum-boo on Argentium or fine silver clay."
+   ],
+   "figs": [
+    {
+     "cap": "The hot-plate set-up. Burnish from the centre out with a cool burnisher.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        130,
+        240,
+        22
+       ],
+       "f": "metal"
+      },
+      {
+       "t": "hot plate",
+       "x": 160,
+       "y": 166,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        60,
+        118,
+        200,
+        12
+       ],
+       "f": "steel"
+      },
+      {
+       "t": "steel plate",
+       "x": 316,
+       "y": 126,
+       "c": "steel",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        110,
+        108,
+        100,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        140,
+        104,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        200,
+        50,
+        165,
+        100
+       ],
+       "s": "wood",
+       "w": 5
+      },
+      {
+       "t": "burnisher",
+       "x": 220,
+       "y": 44,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "≈ 350–510 °C",
+       "x": 160,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    },
+    {
+     "cap": "Deplete sterling several times to bring up a fine silver skin before laying foil. Copper at the surface stops the gold bonding, so it blisters off.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        96,
+        130,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        20,
+        94,
+        130,
+        3
+       ],
+       "f": "ink",
+       "o": 0.5
+      },
+      {
+       "r": [
+        55,
+        90,
+        60,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "fine silver skin brought up",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "foil bonds flat",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        190,
+        96,
+        130,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M225 94 L235 94 Q243 80 251 94 L261 94 Q269 82 277 94 L285 94 L285 90 L225 90 Z",
+       "f": "gold"
+      },
+      {
+       "c": [
+        243,
+        86,
+        6
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "c": [
+        269,
+        87,
+        6
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "sterling not depleted",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "foil blisters and lifts",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "keum boo technique hot plate gold foil silver",
+   "pf": [
+    1
+   ]
+  },
+  {
+   "id": "reticulation-control",
+   "discipline": "surface",
+   "title": "Reticulation in depth: alloy, skin and control",
+   "level": 4,
+   "time": "2–4 h",
+   "summary": "Reticulation melts the core of silver sheet under a solid fine-silver skin, so the surface wrinkles into ridges and valleys. This guide goes deeper: making the right alloy, building a thick enough skin, controlling the pattern with the flame, resists and heat sinks, and working the brittle sheet afterwards.",
+   "tools": [
+    "Torch with a large, bushy flame (air-propane or oxy-propane)",
+    "Large flat soldering brick or charcoal block",
+    "Steel tweezers",
+    "Rolling mill",
+    "Steel heat-sink blocks",
+    "Dim lighting"
+   ],
+   "materials": [
+    "Reticulation silver: 80% silver, 20% copper",
+    "Pickle",
+    "Correction fluid or yellow ochre (resist)"
+   ],
+   "steps": [
+    {
+     "t": "Make or buy the alloy",
+     "d": "Use 800 silver: 80% silver and 20% copper, sometimes sold as reticulation silver. Its melting range is wide, so the core melts while a fine silver skin stays solid. Sterling can reticulate, but less boldly. To alloy it yourself, melt the copper first under a reducing flame, add the silver, pour an ingot and roll it."
+    },
+    {
+     "t": "Roll the sheet",
+     "d": "Roll to 0.5–1.0 mm. Thinner sheet reticulates easily but burns through; thicker sheet gives deeper ridges but needs much more heat."
+    },
+    {
+     "t": "Build the skin",
+     "d": "Heat the sheet to dull red, let it cool slightly, then pickle. Brush with soapy water and rinse. Repeat 5–8 times, until the surface looks dead white when heated and before pickling. Each cycle removes copper from the surface and leaves a thicker fine-silver skin.",
+     "f": 0
+    },
+    {
+     "t": "Set up the block",
+     "d": "Lay the sheet flat on a clean, flat brick or charcoal. Dim the light so you can see the colour and the surface flash."
+    },
+    {
+     "t": "Heat the whole sheet",
+     "d": "Heat the whole sheet evenly with a big bushy flame until it glows evenly red. A cold corner won't move."
+    },
+    {
+     "t": "Find the flash",
+     "d": "Concentrate the flame at one end, at about 30–45° to the surface. When the surface flashes and ripples, the core under it is melting."
+    },
+    {
+     "t": "Drive the pattern",
+     "d": "Move the flame slowly across the sheet; the ripples follow it. A slow, close flame gives deep, coarse ridges. A faster or further flame gives finer texture. Holding still too long melts through the skin, smoothing the area or opening holes."
+    },
+    {
+     "t": "Control with resists and heat sinks",
+     "d": "Paint correction fluid or yellow ochre where you want the surface to stay smooth. Or put steel blocks under areas to draw heat away. Both let you make bands, frames and borders of plain silver."
+    },
+    {
+     "t": "Cool and work gently",
+     "d": "Let it cool, pickle and brush. Reticulated sheet is brittle: anneal before any forming, bend gently, and avoid sharp folds. Solder from behind or into frames, since solder on the surface lumps."
+    }
+   ],
+   "specs": [
+    [
+     "Alloy",
+     "80 Ag / 20 Cu (800 silver)"
+    ],
+    [
+     "Sheet",
+     "0.5–1.0 mm"
+    ],
+    [
+     "Skin cycles",
+     "5–8, until dead white"
+    ],
+    [
+     "Flame angle",
+     "≈ 30–45°"
+    ],
+    [
+     "Resists",
+     "Correction fluid, yellow ochre"
+    ],
+    [
+     "After",
+     "Brittle: anneal before forming"
+    ]
+   ],
+   "heat": [
+    [
+     "Depletion heat (dull red)",
+     650,
+     "ember"
+    ],
+    [
+     "Cu–Ag eutectic: core melts",
+     779,
+     "red"
+    ],
+    [
+     "Fine-silver skin melts",
+     962,
+     "mith"
+    ]
+   ],
+   "pitfalls": [
+    "Too few depletion cycles: the skin melts with the core and the sheet slumps.",
+    "Uneven preheat: parts of the sheet won't move.",
+    "Holding the flame still: holes and smooth melted patches.",
+    "Forming reticulated sheet hard: it cracks.",
+    "Soldering on the face: solder lumps in the valleys."
+   ],
+   "tips": [
+    "Form 3D shapes before reticulating, and back them with investment so they don't collapse.",
+    "Keep failed sheets: cut out the best areas for small pieces.",
+    "Work in a darkened corner; the surface flash is hard to see in daylight.",
+    "Reticulate a big sheet once and cut many pieces from it."
+   ],
+   "safety": [
+    "A long, hot flame session: use a heatproof bench and keep the area clear.",
+    "Wear eye protection against hot flux and spitting pickle.",
+    "Ventilate: hot silver-copper alloy and pickle give off fumes."
+   ],
+   "eras": [
+    "modernist",
+    "modern"
+   ],
+   "related": [
+    "reticulation",
+    "depletion-gilding",
+    "fused-scrap-texture",
+    "annealing"
+   ],
+   "prereqs": [
+    "reticulation",
+    "depletion-gilding"
+   ],
+   "practice": [
+    "Reticulate three sheets with 3, 5 and 8 depletion cycles and compare.",
+    "Make a sheet with a smooth band using a resist.",
+    "Drive a pattern slowly and then fast on one sheet."
+   ],
+   "checks": [
+    "Ridges cover the sheet with no holes.",
+    "Resisted areas stay smooth.",
+    "The sheet forms without cracking after annealing."
+   ],
+   "why": "Each depletion cycle leaves a skin of nearly pure silver, which melts at 962 °C, over a core of 80/20 alloy, which starts to melt at 779 °C. When the core melts, it shrinks and moves, but the solid skin floats on top and wrinkles as it follows. As it cools, the wrinkles freeze into ridges.",
+   "variations": [
+    "Reticulated sterling for softer texture.",
+    "Reticulated brass, which needs higher heat.",
+    "Reticulated 3D forms backed with investment.",
+    "Casting from a reticulated sheet to transfer the texture to gold."
+   ],
+   "figs": [
+    {
+     "cap": "A fine-silver skin over a molten core. As the flame moves, the skin wrinkles into ridges.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        90,
+        260,
+        30
+       ],
+       "f": "copper",
+       "o": 0.5
+      },
+      {
+       "t": "80/20 core melts ≈ 779 °C",
+       "x": 160,
+       "y": 140,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M30,90 Q45,70 60,90 T90,90 T120,90 T150,90 T180,90 T210,90 T240,90 T270,90 L290,90",
+       "s": "mith",
+       "w": 3
+      },
+      {
+       "t": "fine-silver skin stays solid (962 °C)",
+       "x": 160,
+       "y": 60,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M270,30 L240,70",
+       "s": "ember",
+       "w": 3
+      },
+      {
+       "t": "flame",
+       "x": 286,
+       "y": 26,
+       "c": "ember",
+       "a": "e",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Sweep the flame steadily so the whole skin wrinkles. Parking it in one spot melts through the skin: a hole ringed by a smooth, ridge-free patch.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        46,
+        140,
+        80
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1,
+       "o": 0.5
+      },
+      {
+       "p": "M19 60 Q35 53 51 60 Q67 67 83 60 Q99 53 115 60 Q131 67 151 60",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M19 76 Q35 69 51 76 Q67 83 83 76 Q99 69 115 76 Q131 83 151 76",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M19 92 Q35 85 51 92 Q67 99 83 92 Q99 85 115 92 Q131 99 151 92",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M19 108 Q35 101 51 108 Q67 115 83 108 Q99 101 115 108 Q131 115 151 108",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "l": [
+        35,
+        136,
+        135,
+        136
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "p": "M128 131 L135 136 L128 141",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "flame keeps moving",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "even ridges all over",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        46,
+        140,
+        80
+       ],
+       "f": "silver",
+       "s": "silver",
+       "w": 1,
+       "o": 0.5
+      },
+      {
+       "p": "M189 60 Q205 53 221 60 Q237 67 253 60 Q269 53 285 60 Q301 67 321 60",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M189 108 Q205 101 221 108 Q237 115 253 108 Q269 101 285 108 Q301 115 321 108",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M189 76 Q199 70 209 76 Q217 81 225 76",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M285 76 Q293 71 301 76 Q311 82 321 76",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M189 92 Q199 86 209 92 Q217 97 225 92",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "p": "M285 92 Q293 87 301 92 Q311 98 321 92",
+       "s": "wood",
+       "w": 2
+      },
+      {
+       "c": [
+        255,
+        84,
+        24
+       ],
+       "f": "silver",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "c": [
+        255,
+        84,
+        8
+       ],
+       "f": "void",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M255 136 L249 126 L255 118 L261 126 Z",
+       "f": "flame",
+       "s": "flame",
+       "w": 1
+      },
+      {
+       "t": "flame held still",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "hole in a smooth melted patch",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "reticulation silver technique torch depletion",
+   "pf": [
+    1
+   ]
+  },
+  {
+   "id": "fused-scrap-texture",
+   "discipline": "surface",
+   "title": "Fused scrap and filing textures",
+   "level": 2,
+   "time": "1–2 h",
+   "summary": "Turning clean bench scrap, filings and wire offcuts into textured sheet by fusing them onto a base. It uses the same flash point as fusing joints, but aims for a controlled surface rather than a join. It's an ideal use for scrap and makes rich, one-off textures.",
+   "tools": [
+    "Torch with neutral, bushy flame",
+    "Charcoal block or trinket kiln",
+    "Sifter or tea strainer",
+    "Tweezers",
+    "Strong magnet",
+    "Rolling mill (optional)",
+    "Brass and steel brushes",
+    "Burnisher"
+   ],
+   "materials": [
+    "Base sheet: fine silver, Argentium, or sterling",
+    "Clean, solder-free filings and offcuts of the same metal",
+    "Paste flux (for sterling) or liquid flux (Argentium)",
+    "Yellow ochre",
+    "Pickle"
+   ],
+   "steps": [
+    {
+     "t": "Gather clean scrap",
+     "d": "Use only filings and offcuts with no solder. Solder lowers the melting point in spots and causes pits. Pass a magnet through filings to remove steel from saw blades and files. Sieve them into sizes: fine, medium and coarse give different textures."
+    },
+    {
+     "t": "Clean the base",
+     "d": "Abrade the base with a pad, wash in soapy water, rinse and dry. Handle by the edges."
+    },
+    {
+     "t": "Flux the pattern",
+     "d": "Paint flux only where you want texture. Dry it completely before heating, or it bubbles and pushes the filings into rivulets. Paint the back with yellow ochre if you're using a kiln, so it doesn't stick."
+    },
+    {
+     "t": "Lay the scrap",
+     "d": "Sift filings evenly, place pieces with tweezers, or scatter by hand for an organic look. Stencils mask areas you want plain."
+    },
+    {
+     "t": "Heat the base first",
+     "d": "Use a neutral flame. Heat the edges, then sweep across the whole sheet, alternating, until the base is near fusing temperature. The filings are small and heat fast, so keep the flame moving and don't aim at them directly.",
+     "f": 0
+    },
+    {
+     "t": "Watch for the flash",
+     "d": "When the surface looks wet and the filings start to sink and move, they're fusing. Pull the flame as soon as you see it. A second longer and filings ball up or melt into the base."
+    },
+    {
+     "t": "Test and repeat",
+     "d": "Let it cool, then press the filings with your finger. Any that move need another fusing; add flux if needed. Look under a loupe for small necks between filings and base."
+    },
+    {
+     "t": "Finish",
+     "d": "Pickle and brass brush. For a sparkly surface, burnish the high points. For comfort, file or sand sharp points. A light pass through the rolling mill flattens fine textures into sheet; heavy pressure squashes the texture away."
+    }
+   ],
+   "specs": [
+    [
+     "Best metals",
+     "Fine silver, Argentium, high-karat gold"
+    ],
+    [
+     "Scrap",
+     "Solder-free, magnet-cleaned, sieved"
+    ],
+    [
+     "Flux",
+     "Paste for sterling; liquid for Argentium"
+    ],
+    [
+     "Flame",
+     "Neutral, bushy, moving"
+    ],
+    [
+     "Fine silver melts",
+     "961 °C"
+    ],
+    [
+     "Rolling after",
+     "Very light pressure only"
+    ]
+   ],
+   "heat": [
+    [
+     "Sterling solidus",
+     800,
+     "red"
+    ],
+    [
+     "Fine silver melts",
+     961,
+     "mith"
+    ]
+   ],
+   "pitfalls": [
+    "Solder in the scrap: pits and lumps.",
+    "Wet flux: filings run into rivulets.",
+    "Aiming at the filings: they ball up before the base is hot.",
+    "Too much rolling pressure: the texture flattens out.",
+    "Steel filings left in: rust-coloured spots."
+   ],
+   "tips": [
+    "Keep scrap in separate pots by metal and with or without solder.",
+    "Mix fine and coarse filings for depth.",
+    "Argentium fuses beautifully but is weak when red hot: don't touch or move it until it cools.",
+    "Combine with gold filings (18 ct and above) for a two-tone texture."
+   ],
+   "safety": [
+    "Fine filings blow around: work over a tray, and wear a mask when sifting.",
+    "Don't quench Argentium hot; it can crack.",
+    "Hot charcoal smoulders: quench it in water after use."
+   ],
+   "eras": [
+    "etruscan",
+    "modern"
+   ],
+   "related": [
+    "fusing-silver",
+    "sugared-granulated-texture",
+    "reticulation-control",
+    "lemel-and-refining"
+   ],
+   "prereqs": [
+    "fusing-silver"
+   ],
+   "practice": [
+    "Make three tiles with fine, medium and coarse filings.",
+    "Fuse a pattern using a paper stencil.",
+    "Roll a fused tile lightly and compare before and after."
+   ],
+   "checks": [
+    "No filings move when pressed.",
+    "The texture is even where intended.",
+    "The back is clean and flat."
+   ],
+   "why": "Small particles reach their melting point well before a large sheet. When the base gets hot enough for its surface to start melting, the filings fuse into it as their own surfaces melt. Surface tension then draws each one into a rounded bead with a small neck, locking it on.",
+   "variations": [
+    "Sugared granulated texture with self-pickling flux.",
+    "Fused wire offcuts for linear textures.",
+    "Gold filings on silver for two-tone.",
+    "Fusing in a kiln for large, even sheets."
+   ],
+   "figs": [
+    {
+     "cap": "Heat the base, not the filings. At the flash, filings sink in and fuse with small necks.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        110,
+        260,
+        16
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        60,
+        104,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        90,
+        102,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        125,
+        105,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        160,
+        103,
+        7
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        200,
+        104,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        240,
+        102,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M40,160 Q160,140 280,160",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "sweep flame across base",
+       "x": 160,
+       "y": 172,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "filings sink and round off",
+       "x": 160,
+       "y": 80,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Cross-section. Heat the base sheet until its surface flashes and the filings sink in. Aim at the filings and they melt into balls that sit on a cold base and knock off.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        25,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        37,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        49,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        61,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        73,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        85,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        97,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        109,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        121,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        133,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        145,
+        98,
+        5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "r": [
+        15,
+        98,
+        140,
+        18
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M75 142 L85 120 L95 142 Z",
+       "f": "flame",
+       "s": "flame",
+       "w": 1
+      },
+      {
+       "t": "heat the base",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "filings sink in and fuse",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        195,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        209,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        223,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        237,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        251,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        265,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        279,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        293,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        307,
+        90,
+        6
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "r": [
+        185,
+        98,
+        140,
+        18
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M245 40 L255 72 L265 40 Z",
+       "f": "flame",
+       "s": "flame",
+       "w": 1
+      },
+      {
+       "t": "flame on the filings",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "they ball up, loose on top",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "fused silver filings texture sheet scrap",
+   "pf": [
+    1
+   ]
+  },
+  {
+   "id": "sugared-granulated-texture",
+   "discipline": "surface",
+   "title": "Granulated texture (sugared silver)",
+   "level": 3,
+   "time": "1–3 h",
+   "summary": "A dense field of tiny fused grains that sparkles like sugar, made by dipping fluxed silver in sieved grains and fusing them all at once. It gives the shimmer of granulation without placing granules one by one, and works as a background for stones, borders and contrasting smooth areas.",
+   "tools": [
+    "Torch with a bushy flame",
+    "Charcoal block",
+    "Sieves (several sizes)",
+    "Strong magnet",
+    "Brush",
+    "Tweezers",
+    "Brass brush, polishing brush or foam nail file"
+   ],
+   "materials": [
+    "Fine silver base, or depleted sterling",
+    "Sieved, solder-free sterling or fine silver filings or tiny granules",
+    "Self-pickling liquid flux (e.g. Batterns type), diluted 50:50",
+    "Pickle",
+    "Liver of sulphur (optional)"
+   ],
+   "steps": [
+    {
+     "t": "Make the grains",
+     "d": "Use clean, solder-free filings, run a magnet through them, and sieve them to one size. For rounder grains, melt short snippets or filings in a crucible of charcoal powder, then sieve. Grain size sets the texture: fine for sugar, coarse for sand."
+    },
+    {
+     "t": "Prepare the base",
+     "d": "Use fine silver, or deplete sterling to a fine-silver surface (heat and pickle 5–8 times). The fine silver surface fuses with the grains more easily than sterling."
+    },
+    {
+     "t": "Flux the area",
+     "d": "Dip the piece in diluted self-pickling flux, or paint flux in a pattern. Tap off any drips."
+    },
+    {
+     "t": "Dip in the grains",
+     "d": "While still wet, press the piece into a pile of grains and tap off the excess. Use a wet brush to clear areas you want bright and plain, or to draw lines through the texture.",
+     "f": 0
+    },
+    {
+     "t": "Dry",
+     "d": "Let it dry so the grains stay put. Even a little moisture can blow grains off when the flame hits it."
+    },
+    {
+     "t": "Fuse",
+     "d": "Heat with a bushy flame, from below if you can, bringing the whole piece up evenly. When the grains flash bright, they're fusing. Move the flame steadily across and pull it away as each area flashes."
+    },
+    {
+     "t": "Check and repeat",
+     "d": "Quench, pickle and brush. Look for loose grains. Re-flux and refire bare or loose areas. Adding more grains over fused ones builds deeper texture."
+    },
+    {
+     "t": "Finish for contrast",
+     "d": "Bright polish with a bristle brush for sparkle. Or blacken with liver of sulphur and rub the grain tops with a foam nail file or fine abrasive stick, so the bright tips stand out from dark valleys."
+    }
+   ],
+   "specs": [
+    [
+     "Base",
+     "Fine silver or depleted sterling"
+    ],
+    [
+     "Grains",
+     "Solder-free, sieved to one size"
+    ],
+    [
+     "Flux",
+     "Self-pickling liquid, ≈ 50:50 with water"
+    ],
+    [
+     "Fuse",
+     "Bushy flame, ideally from below"
+    ],
+    [
+     "Finish",
+     "Polish, or patina then rub high points"
+    ]
+   ],
+   "pitfalls": [
+    "Solder in the grains: they melt early and run.",
+    "Wet flux under the flame: grains blow off.",
+    "Uneven heating: one area melts flat while another stays loose.",
+    "Overheating: grains lose their shape and melt into the base.",
+    "Starting on undepleted sterling: poor fusing and firescale."
+   ],
+   "tips": [
+    "Granulated texture next to high-polish silver gives the strongest contrast.",
+    "Use it as a background around a bezel; set the stone after all fusing.",
+    "Fine grains need less heat than coarse ones; adjust the flame when you change sizes.",
+    "Keep a jar of sieved grains ready; sieving is the slowest part."
+   ],
+   "safety": [
+    "Wear a mask when sieving filings.",
+    "Flux fumes: ventilate.",
+    "Quench away from your face; hot pickle and flux spit."
+   ],
+   "eras": [
+    "etruscan",
+    "greek-hellenistic",
+    "modern"
+   ],
+   "related": [
+    "granulation",
+    "granule-patterns",
+    "fused-scrap-texture",
+    "depletion-gilding"
+   ],
+   "prereqs": [
+    "fusing-silver",
+    "depletion-gilding"
+   ],
+   "practice": [
+    "Make sample tiles with fine and coarse grains.",
+    "Brush a smooth line through a granulated field before fusing.",
+    "Patinate one tile and rub the high points back."
+   ],
+   "checks": [
+    "Grains are fused, with none loose.",
+    "Grains stay round and crisp, not melted flat.",
+    "Brushed-out areas are clean and bright."
+   ],
+   "why": "Each tiny grain and the fine-silver surface start to melt at almost the same temperature. When the base flashes, the grains' surfaces melt too, and surface tension pulls each grain onto the base with a small neck while the core stays solid. The self-pickling flux keeps the surfaces clean so the metal can join.",
+   "variations": [
+    "Classical granulation with individually placed granules.",
+    "Gold grains on silver.",
+    "Granulated borders and frames around stones.",
+    "Mixed grain sizes for a sand-to-gravel effect."
+   ],
+   "figs": [
+    {
+     "cap": "Dip the fluxed piece in sieved grains, brush away areas to keep bright, then fuse.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        100,
+        260,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        40,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        50,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        60,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        70,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        80,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        90,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        100,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        110,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        210,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        220,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        230,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        240,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        250,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        260,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        270,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        280,
+        96,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "grains fused",
+       "x": 75,
+       "y": 80,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "brushed clear",
+       "x": 160,
+       "y": 80,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "grains fused",
+       "x": 245,
+       "y": 80,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "fine silver or depleted sterling base",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Cross-section. Pull the flame away the moment the surface flashes so each grain fuses by a tiny neck. Hold it longer and the grains slump into shallow bumps.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        27,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        38,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        49,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        60,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        71,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        82,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        93,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        104,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        115,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        126,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        137,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "r": [
+        15,
+        106,
+        140,
+        16
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "t": "stop at the flash",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "grains keep their shape",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M185 106 Q195 101 205 106 Q215 102 225 106 Q235 103 245 106 L245 106 L325 106 L325 122 L185 122 Z",
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        263,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        283,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        303,
+        104,
+        4.5
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "r": [
+        185,
+        106,
+        140,
+        16
+       ],
+       "f": "silver",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "p": "M189 106 Q197 100 205 106 Q213 100 221 106 Q229 101 237 106 Q243 103 249 106",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "t": "heated past the flash",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "grains melt into the base",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "sugared silver granulated texture fusing filings",
+   "pf": [
+    1
+   ]
+  }
+ ]
+}

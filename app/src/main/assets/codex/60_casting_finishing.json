@@ -108,7 +108,9 @@
     "Fins: investment cracked by a fast burnout."
    ],
    "tips": [
-    "Never reuse more than about half old metal."
+    "Never reuse more than about half old metal.",
+    "Weigh the wax model with its sprue and multiply by the metal's density ratio to know how much metal to melt.",
+    "Clean every flask, crucible and tool between alloys so old metal doesn't contaminate the new cast."
    ],
    "safety": [
     "Investment dust contains silica: mix with a respirator.",
@@ -120,7 +122,8 @@
    ],
    "related": [
     "cuttlebone-casting",
-    "karat-alloying"
+    "karat-alloying",
+    "investing-burnout"
    ],
    "figs": [
     {
@@ -342,8 +345,8 @@
       },
       {
        "t": "hours",
-       "x": 300,
-       "y": 174,
+       "x": 316,
+       "y": 160,
        "c": "muted",
        "a": "e",
        "z": 9
@@ -508,14 +511,22 @@
    ],
    "practice": [
     "Cast three wax rings in brass or silver.",
-    "Cast a carved signet ring."
+    "Cast a carved signet ring.",
+    "Sprue three wax shapes (thin, thick, and thin-to-thick) on one tree and cast them to see where porosity appears."
    ],
    "checks": [
     "All pieces fill completely with sharp detail.",
     "Little porosity and smooth surfaces.",
     "The cast size matches the wax size."
    ],
-   "vq": "lost wax casting jewelry"
+   "vq": "lost wax casting jewelry",
+   "why": "Wax melts and burns out cleanly, leaving an exact hollow in heat-proof investment. Metal poured in under gravity, vacuum or spin fills every detail, and a well-placed sprue feeds the shrinking metal as it freezes so the piece is solid, not porous.",
+   "variations": [
+    "Vacuum casting pulls metal in from below; centrifugal casting flings it in by spin.",
+    "3D-printed castable resin replaces wax and needs a slower, longer burnout.",
+    "Organic models (twigs, seed pods, insects) can be burnt out directly.",
+    "Rubber moulds let you inject many waxes from one master for production."
+   ]
   },
   {
    "id": "cuttlebone-casting",
@@ -583,19 +594,26 @@
    ],
    "pitfalls": [
     "Shallow funnels cause the metal to freeze before filling.",
-    "Damp bone spits metal."
+    "Damp bone spits metal: moisture in the cuttlebone turns to steam and throws molten metal; dry the bone well first.",
+    "Carving the pattern with undercuts, so the model cannot be pressed in and pulled out without breaking the bone."
    ],
    "tips": [
-    "Dry the bone overnight before casting."
+    "Dry the bone overnight before casting.",
+    "Rub the two halves flat on sandpaper until they meet with no gap, so the metal can't leak out the side.",
+    "Carve the pouring funnel wide at the top and narrowing towards the cavity, so the metal flows in fast."
    ],
    "safety": [
-    "Pour over sand or a tray, never over your lap."
+    "Pour over sand or a tray, never over your lap.",
+    "Make sure the cuttlebone is fully dry; trapped moisture can spit molten metal."
    ],
    "eras": [
     "bronze-age"
    ],
    "related": [
-    "lost-wax-casting"
+    "lost-wax-casting",
+    "charcoal-casting",
+    "tufa-casting",
+    "crucible-melting"
    ],
    "figs": [
     {
@@ -719,6 +737,137 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad cuttlebone: a wide sprue and air vents scratched from the cavity let the metal fill completely. No vents trap air and leave rounded, unfilled ends.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ vented",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ short-filled",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M44,40 L120,40 L120,132 L44,132 Z",
+       "f": "#E8E0CC",
+       "o": 0.9
+      },
+      {
+       "p": "M72,40 L92,40 L86,70 L78,70 Z",
+       "f": "void"
+      },
+      {
+       "r": [
+        66,
+        70,
+        32,
+        40
+       ],
+       "f": "void"
+      },
+      {
+       "l": [
+        66,
+        110,
+        54,
+        130
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "l": [
+        98,
+        110,
+        110,
+        130
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "wide sprue, vents",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M200,40 L276,40 L276,132 L200,132 Z",
+       "f": "#E8E0CC",
+       "o": 0.9
+      },
+      {
+       "r": [
+        236,
+        40,
+        6,
+        30
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        222,
+        70,
+        32,
+        40
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        222,
+        70,
+        32,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "no vents: short fill",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -727,14 +876,22 @@
    ],
    "practice": [
     "Carve a simple shape in cuttlebone and cast it in silver or brass.",
-    "Cast the same design twice and compare the texture."
+    "Cast the same design twice and compare the texture.",
+    "Cut one bone with a narrow funnel and one with a wide funnel, cast the same small shape in each, and compare how fully they fill."
    ],
    "checks": [
     "The casting is complete, with no missing corners or short fills.",
     "The cuttlebone's wavy texture shows clearly.",
     "There are no holes or bubbles inside when you cut through a test casting."
    ],
-   "vq": "cuttlefish bone casting"
+   "vq": "cuttlefish bone casting",
+   "why": "Cuttlebone is soft enough to carve with a fingernail but survives molten metal for a single pour. Its layered growth rings leave a ridged, organic texture, and the dry, porous bone lets air escape as the metal fills the cavity.",
+   "variations": [
+    "Press a model into the soft side instead of carving, to copy an existing shape.",
+    "Brush the cavity lightly to sharpen or soften the grain texture.",
+    "Combine two carved halves for a double-sided piece.",
+    "Use sand or delft clay casting for larger or more precise castings."
+   ]
   },
   {
    "id": "filing-finishing",
@@ -811,14 +968,16 @@
    ],
    "pitfalls": [
     "Skipping grits leaves deep scratches that polish cannot remove.",
-    "Long chains caught in the polishing wheel are dangerous and get destroyed."
+    "Long chains caught in the polishing wheel are dangerous and get destroyed.",
+    "Pressing hard on the return stroke, which dulls the file teeth and clogs them with metal."
    ],
    "tips": [
     "Polish parts before final assembly when they are hard to reach afterwards.",
-    "Brass-brush with soapy water for a soft satin glow on silver."
+    "Brass-brush with soapy water for a soft satin glow on silver.",
+    "Work through the grits in order and change direction each time, so you can see when the last grit's scratches are gone."
    ],
    "safety": [
-    "Never polish chains on a motor.",
+    "Never polish chains on a motor: the wheel can catch a chain and whip it round your fingers in an instant. Polish chains by hand.",
     "Tie back hair, no gloves near the wheel, wear a dust mask and eye protection."
    ],
    "eras": [
@@ -827,7 +986,8 @@
    ],
    "related": [
     "patina",
-    "piercing-saw"
+    "piercing-saw",
+    "satin-finishes"
    ],
    "figs": [
     {
@@ -1091,7 +1251,14 @@
     "The polished surface reflects a straight line, such as a window frame, without waves.",
     "No compound remains in corners or crevices after cleaning."
    ],
-   "vq": "filing sanding polishing jewelry"
+   "vq": "filing sanding polishing jewelry",
+   "why": "Each grade of file or abrasive leaves scratches of a certain depth. The next finer grade only has to remove those, and so on down to the polish, which only smooths what is left. Skipping a step leaves deep scratches that no polish can reach.",
+   "variations": [
+    "Radial bristle discs and rubber wheels speed up sanding on curved surfaces.",
+    "A tumbler with steel shot burnishes and work-hardens instead of polishing.",
+    "Satin or brushed finishes stop at a chosen grit and brush in one direction.",
+    "Hand-polish tight areas with threads charged with compound."
+   ]
   },
   {
    "id": "patina",
@@ -1159,14 +1326,17 @@
    ],
    "pitfalls": [
     "Boiling water flakes the patina.",
-    "Stones like pearls, opals and turquoise are damaged by the solution."
+    "Stones like pearls, opals and turquoise are damaged by the solution.",
+    "Applying patina over a surface that still has polishing compound in the recesses, so the colour is blotchy and rubs off."
    ],
    "tips": [
-    "Patina before setting porous stones, after all soldering."
+    "Patina before setting porous stones, after all soldering.",
+    "Use a warm, weak solution: hot or strong liver of sulphur gives a flaky coat that rubs off.",
+    "Brush the piece with soapy water and a brass brush after patina, which leaves a soft, even sheen."
    ],
    "safety": [
-    "Smells of rotten eggs: ventilate.",
-    "Neutralise before disposal."
+    "Liver of sulphur smells of rotten eggs because it releases hydrogen sulphide gas; use it with good ventilation and keep the lid on.",
+    "Neutralise used patina solutions with baking soda before disposal, and follow local rules for chemical waste."
    ],
    "eras": [
     "arts-crafts",
@@ -1174,7 +1344,8 @@
    ],
    "related": [
     "filing-finishing",
-    "reticulation"
+    "reticulation",
+    "flame-patina"
    ],
    "figs": [
     {
@@ -1325,6 +1496,103 @@
        "w": 1.6
       }
      ]
+    },
+    {
+     "cap": "Good vs bad patina: a clean, degreased piece in warm solution darkens evenly. Fingerprints and grease leave pale blotches; boiling solution flakes.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ blotchy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        80,
+        104,
+        40
+       ],
+       "f": "#3A3A44"
+      },
+      {
+       "t": "even dark tone",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        80,
+        104,
+        40
+       ],
+       "f": "#3A3A44"
+      },
+      {
+       "c": [
+        218,
+        96,
+        9
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "c": [
+        256,
+        108,
+        7
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "blotches from grease",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1332,14 +1600,22 @@
    ],
    "practice": [
     "Patinate three textured silver or copper squares to light, medium and dark grey, and keep them as a colour reference.",
-    "Patinate a stamped piece, then rub it back so only the recesses stay dark."
+    "Patinate a stamped piece, then rub it back so only the recesses stay dark.",
+    "Patinate two identical pieces, seal one with wax and leave one bare, then wear or handle both for a week and compare."
    ],
    "checks": [
     "Colour is even, with no blotches from grease or fingerprints.",
     "High points are bright and recesses dark, giving depth.",
     "The patina doesn't rub off on a white cloth once sealed."
    ],
-   "vq": "liver of sulfur patina silver"
+   "vq": "liver of sulfur patina silver",
+   "why": "Sulphur reacts with silver and copper to form a thin film of sulphides. As the film thickens, it shows interference colours (gold, rose, blue) before turning black, so warmth and time control how far it goes. Relief stays dark while high points are polished bright.",
+   "variations": [
+    "Gel or chunk liver of sulphur keeps longer than liquid.",
+    "Ammonia and salt fumes give blue-green verdigris on copper.",
+    "Heat patinas on copper and steel give colour without chemicals.",
+    "Seal with Renaissance wax or lacquer to slow further darkening."
+   ]
   },
   {
    "id": "loop-in-loop",
@@ -1356,9 +1632,14 @@
     "Wooden draw plate"
    ],
    "materials": [
-    "Fine silver wire 0.5–0.8 mm"
+    "Fine silver wire 0.5–0.8 mm",
+    "Sheet of fine silver offcuts for test fusing"
    ],
    "steps": [
+    {
+     "t": "Size the rings",
+     "d": "For single loop-in-loop, rings of about 10 to 16 times the wire diameter inside are a good start, for example 0.8 mm wire on about 10–13 mm rings. Make a 3 cm test in copper and count links per centimetre to work out how many rings you need, then add 10 per cent."
+    },
     {
      "t": "Make and fuse rings",
      "d": "Coil wire on a mandrel, saw into rings, close tightly and fuse each joint with a torch (fine silver fuses without solder)."
@@ -1372,6 +1653,10 @@
      "d": "Fold each oval in half to make a U with two loops at its ends."
     },
     {
+     "t": "Start with a handle",
+     "d": "Fold the first link and wire a scrap handle through its bend, so you have something to hold and to clamp. Cut the handle and the first link off when the chain is finished."
+    },
+    {
      "t": "Loop through",
      "d": "Pass each new U through the two loops of the previous link, then fold its ends up. Open loops with an awl as you go.",
      "f": 0
@@ -1379,6 +1664,10 @@
     {
      "t": "Draw the chain",
      "d": "Pull the finished chain through a wooden draw plate to even it out and tighten the weave."
+    },
+    {
+     "t": "Finish the ends",
+     "d": "Solder or fuse an end cap or ring to each end of the chain and add a clasp. Cut off any partly formed links first."
     }
    ],
    "specs": [
@@ -1393,17 +1682,31 @@
     [
      "Finish",
      "Wooden draw plate"
+    ],
+    [
+     "Ring size",
+     "About 10–16 × wire diameter inside, e.g. 0.8 mm wire on 10–13 mm rings"
+    ],
+    [
+     "Drawing",
+     "Anneal every few passes through the plate"
     ]
    ],
    "pitfalls": [
     "Unevenly sized rings give a lumpy chain.",
-    "Sterling rings need solder; fine silver fuses cleanly."
+    "Sterling rings need solder; fine silver fuses cleanly.",
+    "Stretching links unevenly on the mandrel, so the chain twists and kinks instead of hanging straight.",
+    "Joints not fully fused, which open when the link is stretched or the chain is drawn."
    ],
    "tips": [
-    "Double loop-in-loop passes each link through two previous links for a denser chain."
+    "Double loop-in-loop passes each link through two previous links for a denser chain.",
+    "Fuse fine silver loops instead of soldering: there's no solder to clog the links.",
+    "Make all the loops on one mandrel so every link is the same size and the chain hangs evenly.",
+    "Keep one stretched 'ruler' link and check every new link against it."
    ],
    "safety": [
-    "See soldering safety; fusing uses a hot, small flame."
+    "See soldering safety; fusing uses a hot, small flame.",
+    "Wear safety glasses when fusing; fine silver can spit if overheated."
    ],
    "eras": [
     "mesopotamia",
@@ -1413,7 +1716,8 @@
    ],
    "related": [
     "wire-drawing",
-    "twisted-wire"
+    "twisted-wire",
+    "fusing-silver"
    ],
    "figs": [
     {
@@ -1468,6 +1772,107 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad links: each loop fused round and identical, so the chain hangs straight. Uneven loops make a lumpy, twisting chain.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lumpy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,92 a11,8 0 1 0 22,0 a11,8 0 1 0 -22,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M62,92 a11,8 0 1 0 22,0 a11,8 0 1 0 -22,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M84,92 a11,8 0 1 0 22,0 a11,8 0 1 0 -22,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M106,92 a11,8 0 1 0 22,0 a11,8 0 1 0 -22,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "t": "even, round loops",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M190,92 a8,6 0 1 0 16,0 a8,6 0 1 0 -16,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M204,92 a14,10 0 1 0 28,0 a14,10 0 1 0 -28,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M230,94 a10,6 0 1 0 20,0 a10,6 0 1 0 -20,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M248,90 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "t": "mixed sizes: lumpy",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1476,14 +1881,22 @@
    ],
    "practice": [
     "Make 10 cm of single loop-in-loop chain from fused fine silver loops.",
-    "Pull your chain through a draw plate to even it out."
+    "Pull your chain through a draw plate to even it out.",
+    "Make a double loop-in-loop chain of 5 cm and compare its flexibility and look with the single version."
    ],
    "checks": [
     "Loops are of equal size and the pattern is even along the length.",
     "The chain is supple.",
     "After drawing, the chain is the same diameter along its length."
    ],
-   "vq": "loop in loop chain"
+   "vq": "loop in loop chain",
+   "why": "Each folded link is held by the loops of the one before it, so the chain's strength is in the shape, not in solder joints between links. Only the closure of each ring is joined. Drawing the chain through a plate presses every link to one diameter and tightens the weave.",
+   "variations": [
+    "Double and two-way double loop-in-loop (the 'Roman' chains).",
+    "Flat strap chains of several single chains linked side by side.",
+    "Loop-in-loop in high-karat gold, which fuses like fine silver.",
+    "Mixed-metal chains alternating silver and copper or gold links."
+   ]
   }
  ]
 }

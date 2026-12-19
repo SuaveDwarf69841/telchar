@@ -80,10 +80,12 @@
    "tips": [
     "Bezels on soft stones can be sawn through at one point and opened outward.",
     "Warn customers if old claws may break when opened; they'll need re-tipping.",
+    "Protect the stone and nearby metal with masking tape before lifting claws or a bezel.",
     "Old gold and platinum claws are work-hardened; open them in small moves and expect to re-tip some."
    ],
    "safety": [
-    "Work over a tray; stones spring out."
+    "Work over a tray; stones spring out.",
+    "Wear eye protection when lifting claws or bezels; a stone under tension can flick out with real force."
    ],
    "eras": [
     "modern"
@@ -99,11 +101,13 @@
    ],
    "practice": [
     "Remove glass cabochons from bezel settings you made.",
-    "Remove a faceted cubic zirconia from a four-claw setting and reset it."
+    "Remove a faceted cubic zirconia from a four-claw setting and reset it.",
+    "Unset a glass cabochon from a soft copper bezel with a thin knife blade, without scratching the stone, then reset it."
    ],
    "checks": [
     "Stones come out with no chips or scratches.",
-    "The setting can be reused."
+    "The setting can be reused.",
+    "Every stone is accounted for and stored safely, matched to its ticket."
    ],
    "figs": [
     {
@@ -170,9 +174,102 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad unsetting: lift each claw gently with a thin blade, a little at a time. Prising the stone out against one claw chips the girdle.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ lifted",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ prised",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M46,100 L118,100 L104,84 L60,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M42,130 L42,80 M122,130 L122,80",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "claws lifted evenly",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M202,100 L274,100 L260,84 L216,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M198,130 L198,88 Q202,80 214,80 M278,130 L278,80",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M210,94 l6,6 l4,-6",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "prised: girdle chipped",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Taking stones out safely jewelry tutorial"
+   "vq": "Taking stones out safely jewelry tutorial",
+   "why": "A stone is held only by metal pressed against it. Lifting that metal back gradually and evenly, rather than prising against the stone, releases the pressure without putting a bending force on the girdle.",
+   "variations": [
+    "Use a thin flat graver to lift a bezel wall from the top edge down.",
+    "For claws, lift opposite pairs a little at a time.",
+    "Soak glued stones in solvent rather than forcing them.",
+    "Use a stone tray and label each stone's position on clusters."
+   ]
   },
   {
    "id": "spinner-ring",
@@ -249,10 +346,12 @@
    ],
    "tips": [
     "Texture the spinners and polish the band, or the other way round, for contrast.",
-    "Mixed metals, like copper and silver spinners, look striking."
+    "Mixed metals, like copper and silver spinners, look striking.",
+    "Leave about 0.2 mm of play so the spinners turn freely without rattling."
    ],
    "safety": [
-    "Keep fingers clear when striking the punch."
+    "Keep fingers clear when striking the punch.",
+    "Make sure the spinner band edges are rounded and the flanges have no gaps that could pinch skin as the band turns."
    ],
    "eras": [
     "modern"
@@ -267,11 +366,14 @@
     "doming-dapping"
    ],
    "practice": [
-    "Make a copper spinner ring with two bands."
+    "Make a copper spinner ring with two bands.",
+    "Make a spinner ring with three textured bands in mixed metals.",
+    "Make a spinner band that is a loose fit and one that is snug, and compare how freely each turns."
    ],
    "checks": [
     "Spinners turn freely without wobbling.",
-    "The edges are evenly flared."
+    "The edges are evenly flared.",
+    "The inner band is comfortable on the finger, with no sharp edges at the flare."
    ],
    "figs": [
     {
@@ -325,9 +427,117 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad spinner: the outer ring a little loose, the core's edges flared evenly all round. Uneven flaring lets the spinner bind or fall off.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ free",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ binding",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        80,
+        84,
+        40
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        56,
+        88,
+        52,
+        24
+       ],
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "p": "M40,78 L36,72 M124,78 L128,72",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "spins freely",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        80,
+        84,
+        40
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M212,92 L264,86 L264,110 L212,114 Z",
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "t": "binds",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Spinner rings jewelry tutorial"
+   "vq": "Spinner rings jewelry tutorial",
+   "why": "The spinner rides on the inner band, held between flared edges that are wider than its hole. A slight gap lets it turn freely, and flaring both edges evenly keeps the band round so the spinner never binds.",
+   "variations": [
+    "Use two or three thin spinners for more movement.",
+    "Texture or stamp the spinner for contrast with the band.",
+    "Make spinners from a different metal for colour.",
+    "Fit a bead spinner using a round wire ring instead of a flat band."
+   ]
   },
   {
    "id": "flame-patina",
@@ -403,10 +613,12 @@
    ],
    "tips": [
     "Heat from underneath through a mesh for even colour.",
-    "Use the flame tip to make bands or spots of colour."
+    "Use the flame tip to make bands or spots of colour.",
+    "Seal the colours with wax or lacquer straight away; heat colours on copper change as they oxidise."
    ],
    "safety": [
-    "Use tweezers; the copper stays hot for a while."
+    "Use tweezers; the copper stays hot for a while.",
+    "Flame colours on copper can include toxic-looking fumes from lacquer or oil residue; degrease first and work under extraction."
    ],
    "eras": [
     "modern"
@@ -422,7 +634,8 @@
    ],
    "practice": [
     "Heat five copper strips and stop each at a different colour, then seal them as a reference set.",
-    "Make a gradient on one strip from gold at one end to blue at the other."
+    "Make a gradient on one strip from gold at one end to blue at the other.",
+    "Flame-colour two copper strips, seal one with wax and one with lacquer, and compare after a week of handling."
    ],
    "checks": [
     "Colours are clean and bright with no black firescale.",
@@ -562,9 +775,122 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad flame patina: clean copper, a soft flame moving slowly, quenched as soon as the colour you want appears. Overheating goes straight to dull black.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ controlled",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ burnt",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        32
+       ],
+       "f": "#C07040"
+      },
+      {
+       "r": [
+        30,
+        84,
+        34,
+        32
+       ],
+       "f": "#E0B050"
+      },
+      {
+       "r": [
+        64,
+        84,
+        34,
+        32
+       ],
+       "f": "#B05080"
+      },
+      {
+       "r": [
+        98,
+        84,
+        36,
+        32
+       ],
+       "f": "#4060B0"
+      },
+      {
+       "t": "bands of colour",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        32
+       ],
+       "f": "#2A2020"
+      },
+      {
+       "t": "overheated: black",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "flame patina copper torch"
+   "vq": "flame patina copper torch",
+   "why": "Heat grows a thin oxide film on copper, and as it thickens it shows different interference colours, from gold to rose, purple, blue and green. Stopping the heat at the right moment freezes the colour; sealing protects the fragile film.",
+   "variations": [
+    "Hold the flame on one spot for a halo of rings of colour.",
+    "Brush the hot copper with a brass brush to soften the colours.",
+    "Sprinkle salt on hot copper for spotty, mottled effects.",
+    "Seal with Renaissance wax for a natural look or lacquer for longer wear."
+   ]
   },
   {
    "id": "gold-filled",
@@ -656,10 +982,12 @@
    "tips": [
     "Ideal for wire-wrapped and chain work at a lower price point.",
     "Rolled gold is a similar idea with a thinner gold layer.",
+    "Avoid filing or sanding through the gold layer; shape with pliers and a mallet instead.",
     "'Rolled gold' marks on Victorian and Edwardian pieces often mean very thin layers; test before quoting a repair."
    ],
    "safety": [
-    "Ventilate when soldering; the brass core contains zinc."
+    "Ventilate when soldering; the brass core contains zinc.",
+    "Do not file through the gold layer or heat it hard; exposed brass core can tarnish and irritate skin."
    ],
    "eras": [
     "victorian",
@@ -677,11 +1005,13 @@
    ],
    "practice": [
     "Make a wrapped pendant in gold-filled wire without exposing the core.",
-    "Solder a gold-filled jump ring closed with a small, fast flame."
+    "Solder a gold-filled jump ring closed with a small, fast flame.",
+    "Cut a gold-filled wire end and file it, then look under a loupe to see how thin the gold layer is compared with the core."
    ],
    "checks": [
     "No brass shows through anywhere.",
-    "The gold surface is bright and undamaged after finishing."
+    "The gold surface is bright and undamaged after finishing.",
+    "Joints are made with gold-filled solder or cold connections, with no silver solder visible."
    ],
    "figs": [
     {
@@ -693,7 +1023,7 @@
        "r": [
         40,
         60,
-        240,
+        200,
         14
        ],
        "f": "gold"
@@ -702,7 +1032,7 @@
        "r": [
         40,
         74,
-        240,
+        200,
         40
        ],
        "f": "rose",
@@ -712,14 +1042,14 @@
        "r": [
         40,
         114,
-        240,
+        200,
         14
        ],
        "f": "gold"
       },
       {
        "t": "gold layer",
-       "x": 290,
+       "x": 248,
        "y": 70,
        "c": "gold",
        "a": "s",
@@ -727,28 +1057,159 @@
       },
       {
        "t": "brass core",
-       "x": 290,
+       "x": 248,
        "y": 98,
        "c": "rose",
        "a": "s",
        "z": 10
       },
       {
-       "p": "M140,60 L160,90 L180,60",
+       "p": "M120,60 L140,90 L160,60",
        "f": "void"
       },
       {
        "t": "filing exposes the core",
-       "x": 160,
+       "x": 140,
        "y": 40,
        "c": "red",
        "a": "m",
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad gold-filled: solder only with low heat and file only lightly. Filing deep or heating too hot exposes the brass core.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ intact",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ brass exposed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "#B09060"
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        40,
+        108,
+        84,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "gold layer intact",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "#B09060"
+      },
+      {
+       "r": [
+        196,
+        86,
+        30,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        256,
+        86,
+        24,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        196,
+        108,
+        84,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "brass showing",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Working with gold-filled and rolled gold jewelry tutorial",
+   "why": "Gold-filled stock has a thick layer of real karat gold bonded over brass. It wears well because the layer is thick, but it is only on the surface, so heavy heat or filing can push through or diffuse it into the core.",
+   "variations": [
+    "Use cold connections and wire wrapping to avoid soldering entirely.",
+    "Ball the ends of gold-filled wire for headpins.",
+    "Use gold-filled solder for small repairs.",
+    "Mix gold-filled with sterling for two-tone work."
+   ],
    "heat": null
   },
   {
@@ -778,8 +1239,16 @@
      "d": "Clean the area thoroughly. Dirt, oil and polishing compound make the weld spit and pit. Fit the parts closely, as with soldering."
     },
     {
+     "t": "Understand the three settings",
+     "d": "Energy depends on voltage and pulse length together; spot size decides how concentrated it is. A narrow spot cuts deep, a wide spot spreads and smooths. Ganoksin's laser teachers suggest adjusting pulse length first, then spot size, and voltage last. Typical machines range from about 190–450 V, 0.5–50 ms pulses and 0.2–2 mm spots."
+    },
+    {
      "t": "Set the parameters",
      "d": "Choose the power (voltage), pulse length and spot size for the metal and thickness. Start low on a test scrap of the same alloy and increase until the weld penetrates cleanly. Keep a written chart of settings that work for each metal."
+    },
+    {
+     "t": "Pulse-arc is different",
+     "d": "A pulse-arc welder (such as Orion or PUK types) uses a sharpened tungsten electrode and an arc under argon instead of a beam. It needs the work earthed with a clip, a sharp electrode (about 15° point with a tiny flat), and settings in power and milliseconds; a pulse-arc user's starting point for sterling claws was about 30–35 % power at 1.5–2.5 ms. It is cheaper than a laser but harder on stones right next to the weld."
     },
     {
      "t": "Turn on the argon",
@@ -797,6 +1266,10 @@
     {
      "t": "Smooth and finish",
      "d": "Go over the weld with lower-power overlapping spots to smooth it, then file, sand and polish as usual. Check under magnification for pits or cracks."
+    },
+    {
+     "t": "Keep a settings log",
+     "d": "For every alloy and thickness you weld, write down the voltage or power, pulse length, spot size and the result. Your log becomes your best tool; no manufacturer chart matches your machine and alloys exactly."
     }
    ],
    "specs": [
@@ -811,20 +1284,47 @@
     [
      "Filler",
      "Matching alloy wire"
+    ],
+    [
+     "Typical laser range",
+     "≈ 190–450 V, 0.5–50 ms, 0.2–2 mm spot"
+    ],
+    [
+     "Adjust order",
+     "Pulse length, then spot size, then voltage"
+    ],
+    [
+     "Argon",
+     "About 1.5 l/min, 99.997 % pure or better (pulse arc)"
+    ],
+    [
+     "Overlap",
+     "About half a spot per pulse"
+    ],
+    [
+     "Filler",
+     "Matching alloy; thin wire (about 0.25 mm) for most work"
     ]
    ],
    "pitfalls": [
     "Too much power blows holes in thin metal.",
     "Silver reflects and conducts heat away; it needs more power and a dark or rough surface.",
-    "Welding without argon leaves porous, oxidised welds."
+    "Welding without argon leaves porous, oxidised welds.",
+    "Welding over old solder, lacquer, plating or firescale, which spits and leaves voids.",
+    "Nickel white gold cracking under concentrated pulses; use lower energy and backfill."
    ],
    "tips": [
     "Excellent for repairs near stones and on hollow chains.",
-    "Practise on scrap of each alloy and keep a settings chart."
+    "Practise on scrap of each alloy and keep a settings chart.",
+    "Clean the joint area well; dirt and polishing compound cause pits in the weld.",
+    "Sterling solder wire often welds silver more cleanly than sterling wire.",
+    "Palladium white gold filler welds with less porosity than nickel white gold."
    ],
    "safety": [
     "Never bypass the welder's eye protection; laser reflections damage eyes.",
-    "Pulse-arc welders need the supplied eye protection too."
+    "Pulse-arc welders need the supplied eye protection too.",
+    "Pulse-arc welders need an auto-darkening filter in the microscope; ordinary torch goggles are not enough.",
+    "Weld fumes contain metal vapour; use extraction."
    ],
    "eras": [
     "modern"
@@ -832,17 +1332,22 @@
    "related": [
     "retipping-claws",
     "chain-repair",
-    "platinum"
+    "platinum",
+    "antique-safe-repair",
+    "resizing-set-rings"
    ],
    "prereqs": [
     "silver-soldering"
    ],
    "practice": [
-    "Weld scrap pieces of each metal at different power settings and record the results."
+    "Weld scrap pieces of each metal at different power settings and record the results.",
+    "Weld a broken chain link next to a stone without removing the stone.",
+    "Make a series of overlapping spot welds along a butt joint in copper and check under a loupe for gaps between spots."
    ],
    "checks": [
     "Welds are smooth, without holes or spatter.",
-    "Welds don't crack when bent."
+    "Welds don't crack when bent.",
+    "Nearby stones and finishes are undamaged after welding."
    ],
    "figs": [
     {
@@ -1027,9 +1532,195 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad laser weld: a tight joint and overlapping pulses at the right power give a smooth seam. Gaps or too much power leave holes and spatter.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ smooth",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ spatter",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        52,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        82,
+        90,
+        52,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        82,
+        92,
+        2.5
+       ],
+       "f": "silver",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        82,
+        96,
+        2.5
+       ],
+       "f": "silver",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        82,
+        100,
+        2.5
+       ],
+       "f": "silver",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        82,
+        104,
+        2.5
+       ],
+       "f": "silver",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        82,
+        108,
+        2.5
+       ],
+       "f": "silver",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "t": "smooth seam",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        50,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        240,
+        90,
+        50,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        238,
+        98,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        226,
+        82,
+        1.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        250,
+        84,
+        1.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        244,
+        78,
+        1.5
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "holes, spatter",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "jewelry laser welder"
+   "vq": "jewelry laser welder",
+   "why": "A laser pulse delivers a lot of energy to a tiny spot for a few milliseconds, so the metal melts and solidifies before heat can travel far. That is why you can weld a claw next to an emerald. Argon pushes oxygen away from the molten pool, which keeps the weld clean and free of pores.",
+   "variations": [
+    "Laser re-tipping and full claw replacement.",
+    "Laser sizing and re-shanking of platinum.",
+    "Pulse-arc tacking of parts before torch soldering.",
+    "Laser repair of hollow chain and filigree."
+   ]
   }
  ]
 }

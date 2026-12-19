@@ -29,6 +29,19 @@
      "d": "Draw round wire down to about 0.3–0.4 mm (28–26 gauge), annealing every three or four holes. Fine silver anneals at a dull glow, about 600 °C; quench it at once."
     },
     {
+     "t": "Flatten",
+     "d": "Roll it through the mill with the rolls set to about 0.15 mm, or planish it with steady, even blows on a polished block. Aim for a ribbon about 1 mm wide and 0.2–0.25 mm thick with a crisp beaded edge. Test a short piece first.",
+     "f": 0
+    },
+    {
+     "t": "Anneal again",
+     "d": "Anneal it so it is soft for bending. Test by winding a small coil: if it fights you or springs open, anneal again."
+    },
+    {
+     "t": "Store",
+     "d": "Wind the wire on a card and label it with size, metal and whether it is flattened or twisted, so it is easy to find later."
+    },
+    {
      "t": "Cut and double it",
      "d": "Cut about four times the finished length you want: doubling halves it and twisting takes up about a fifth more. Fold it in half, put the loop over a hook in a hand drill and clamp both ends in a vice."
     },
@@ -39,15 +52,6 @@
     {
      "t": "Release, anneal and stretch",
      "d": "Keep the tension on while you unhook one end, or it kinks. Coil it loosely, anneal until a hint of red shows in a dim room, quench, then pull it gently straight. The stretch evens out tight and loose spots."
-    },
-    {
-     "t": "Flatten",
-     "d": "Roll it through the mill with the rolls set to about 0.15 mm, or planish it with steady, even blows on a polished block. Aim for a ribbon about 1 mm wide and 0.2–0.25 mm thick with a crisp beaded edge. Test a short piece first.",
-     "f": 0
-    },
-    {
-     "t": "Anneal again",
-     "d": "Anneal it so it is soft for bending. Test by winding a small coil: if it fights you or springs open, anneal again."
     },
     {
      "t": "Pickle and store",
@@ -95,12 +99,14 @@
    "tips": [
     "Count the turns of the hand drill so every batch matches.",
     "Make more than you need; filigree uses a lot of wire.",
+    "Anneal the twisted wire before flattening it, so it rolls evenly without cracking.",
     "Fine silver needs far less annealing than sterling and does not firescale; sterling ribbon is springier and suits open Scandinavian work.",
     "Keep a labelled sample card for every batch so infill made weeks apart matches.",
     "A hand drill gives more control than a power drill; count the turns so every batch has the same twist."
    ],
    "safety": [
-    "Hold the twisting wire under tension and keep your face clear in case it snaps."
+    "Hold the twisting wire under tension and keep your face clear in case it snaps.",
+    "Roll and flatten fine wire with fingers well clear of the mill rollers; feed it with tweezers for the last few centimetres."
    ],
    "eras": [
     "etruscan",
@@ -120,11 +126,13 @@
    "practice": [
     "Make 2 m of twisted, flattened fine silver ribbon.",
     "Make samples with three different twist counts and compare them.",
+    "Roll twisted wire through the mill at three gap settings and compare the flat ribbon width and edge pattern.",
     "Make three ribbons: one round 0.3 mm pair, one 0.4 mm pair and one three-strand twist, and roll them to the same width."
    ],
    "checks": [
     "The ribbon is the same width along its length.",
     "The beaded edge is even, with no flat or loose spots.",
+    "The wire bends into tight scrolls without cracking.",
     "The twist count is the same within a turn or two along any 10 cm.",
     "A test coil winds smoothly without springing open."
    ],
@@ -400,9 +408,335 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad filigree wire: two annealed strands twisted evenly, then rolled flat. Uneven twist rolls into a ribbon with bald patches.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ patchy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        94,
+        104,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        32,
+        94,
+        36,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        38,
+        94,
+        42,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        44,
+        94,
+        48,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        50,
+        94,
+        54,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        56,
+        94,
+        60,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        62,
+        94,
+        66,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        68,
+        94,
+        72,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        74,
+        94,
+        78,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        80,
+        94,
+        84,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        86,
+        94,
+        90,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        92,
+        94,
+        96,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        98,
+        94,
+        102,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        104,
+        94,
+        108,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        110,
+        94,
+        114,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        116,
+        94,
+        120,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        122,
+        94,
+        126,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        128,
+        94,
+        132,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "t": "even texture",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        94,
+        104,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        188,
+        94,
+        192,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        192,
+        94,
+        196,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        196,
+        94,
+        200,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        230,
+        94,
+        234,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        236,
+        94,
+        240,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        270,
+        94,
+        274,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "l": [
+        278,
+        94,
+        282,
+        104
+       ],
+       "s": "void",
+       "w": 0.8
+      },
+      {
+       "t": "bald patches",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Making filigree wire jewelry tutorial",
+   "why": "Twisting two fine wires together makes a rope with a regular beaded edge. Rolling that twist flat turns it into a ribbon with a beaded texture, which gives filigree its characteristic sparkle and lets it stand on edge in the frame.",
+   "variations": [
+    "Twist three strands for a coarser bead.",
+    "Use plain flattened wire for a smooth, modern look.",
+    "Make extra-fine wire for the finest work.",
+    "Mix twisted and plain ribbons within one panel."
+   ],
    "heat": [
     [
      "Fine silver anneal",
@@ -463,6 +797,10 @@
      "f": 0
     },
     {
+     "t": "Clean",
+     "d": "Pickle, rinse and check every wire against the light; touch up any wire that lifts with a tiny pallion of solder."
+    },
+    {
      "t": "Clean and check",
      "d": "Pickle and look along each wire at a low angle under a loupe. A dark line between wire and sheet is an unjoined section; reflux it and add a pinch of powder."
     },
@@ -503,11 +841,13 @@
    "tips": [
     "A light hammer tap with a soft mallet before soldering helps wires sit flat.",
     "Oxidise afterwards and polish the high points so the pattern shows.",
+    "Solder the outer frame to the backing first, then fill in the inside wires.",
     "Planish the backing flat on a steel block before laying wire; a sheet that rocks will never take every wire.",
     "Celtic and Anglo-Saxon smiths often laid filigree in sunken fields so the wire was protected from wear."
    ],
    "safety": [
-    "Solder powder is fine; keep it in a closed jar and don't breathe it."
+    "Solder powder is fine; keep it in a closed jar and don't breathe it.",
+    "Applied filigree on a sheet back hides pockets where pickle collects; rinse and neutralise in baking soda solution after pickling."
    ],
    "eras": [
     "byzantine",
@@ -525,7 +865,8 @@
    ],
    "practice": [
     "Fill a round 25 mm disc with scrolls and solder it.",
-    "Make a ring with an applied filigree band."
+    "Make a ring with an applied filigree band.",
+    "Solder a filigree border onto the edge of a copper plate without any solder flooding the plate surface."
    ],
    "checks": [
     "Every scroll is joined to the sheet and its neighbours.",
@@ -595,9 +936,105 @@
        "f": "ember"
       }
      ]
+    },
+    {
+     "cap": "Good vs bad applied filigree: the back sheet flat and clean, the filigree pressed flat on it. Filigree that isn't touching won't solder down.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flat",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lifting",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        104,
+        104,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M40,104 Q56,94 72,104 Q88,94 104,104 Q120,94 124,104",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "touching all along",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        104,
+        104,
+        10
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M196,104 Q212,90 228,96 Q244,84 260,96 Q276,90 280,104",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "lifts in the middle",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Filigree on a backing sheet jewelry tutorial",
+   "why": "Soldering filigree onto a backing sheet supports every scroll, so the piece is far stronger and wears well. Gluing it in place first and heating from below lets solder flow up into the contacts without melting the fine wire.",
+   "variations": [
+    "Pierce the backing between scrolls for an open look with strength.",
+    "Oxidise the backing so the filigree stands out.",
+    "Dome the backed panel for buttons and pendants.",
+    "Combine applied filigree with stones in bezels."
+   ],
    "heat": [
     [
      "Easy solder flows",
@@ -706,11 +1143,13 @@
    "tips": [
     "Make a test bead in copper wire first.",
     "Butterfly wings can be curved by hand over a wooden former.",
+    "Dome the panel gently in a wooden or plastic dapping block so the wires don't flatten.",
     "Portuguese earrings and Viana beads are domed after soldering; Maltese butterflies are curved by hand over wood.",
     "Mark the centre of the panel and keep it on the centre of the punch, or the dome goes lopsided."
    ],
    "safety": [
-    "Use the smallest flame you can; domed filigree has little mass."
+    "Use the smallest flame you can; domed filigree has little mass.",
+    "Dome filigree with a wooden or horn punch; steel punches can shear fine wires and send fragments flying."
    ],
    "eras": [
     "greek-hellenistic",
@@ -728,7 +1167,8 @@
    ],
    "practice": [
     "Make a domed filigree earring drop.",
-    "Make a round filigree bead from two domed halves."
+    "Make a round filigree bead from two domed halves.",
+    "Dome a filigree panel in a wooden block and compare it with one domed in steel, checking for flattened wires."
    ],
    "checks": [
     "The dome is even with no flat spots.",
@@ -787,9 +1227,137 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad filigree doming: dome the soldered panel gently in a wooden dapping block. Steel punches and hard blows crush the wires.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ gentle",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ crushed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,110 Q82,70 124,110",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        52,
+        100,
+        5
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        66,
+        90,
+        5
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        80,
+        90,
+        5
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        94,
+        90,
+        5
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        108,
+        100,
+        5
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "wood, gentle",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,110 Q238,70 280,110",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M224,88 L236,92 L246,86 L256,94",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "crushed wires",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Shaping filigree in three dimensions jewelry tutorial",
+   "why": "Filigree is held together only by many small solder joints. Soldering it fully flat, annealing it, and doming slowly with soft punches lets the whole panel stretch evenly so no single joint takes all the strain and tears.",
+   "variations": [
+    "Dome over a wooden or nylon former for gentle curves.",
+    "Build butterfly wings flat, then lift them slightly at the body.",
+    "Solder a heavier frame around the rim before doming.",
+    "Build three-dimensional filigree directly on a shaped charcoal block."
+   ],
    "heat": [
     [
      "Fine silver anneal",
@@ -848,7 +1416,7 @@
     },
     {
      "t": "Dry",
-     "d": "Let the binder dry fully so the granules stay put."
+     "d": "Let the binder dry fully, often overnight, so the granules stay exactly in place when you start heating."
     },
     {
      "t": "Heat evenly",
@@ -880,10 +1448,12 @@
    ],
    "tips": [
     "Work on a small area at a time and fuse in stages.",
-    "Pulviscolo, the finest dust granulation, is the ultimate test."
+    "Pulviscolo, the finest dust granulation, is the ultimate test.",
+    "Draw the pattern on paper at full size and place granules on it with a wet brush before moving them to the metal."
    ],
    "safety": [
-    "If you use copper salts, follow the maker's safety sheet; some are toxic."
+    "If you use copper salts, follow the maker's safety sheet; some are toxic.",
+    "Granules roll and bounce; set them out on a tray with a lip so they do not end up underfoot or in a drink."
    ],
    "eras": [
     "etruscan",
@@ -901,7 +1471,8 @@
    ],
    "practice": [
     "Lay and fuse a straight line of 30 granules.",
-    "Make a triangle of granules six rows high."
+    "Make a triangle of granules six rows high.",
+    "Lay a circle of 12 granules round a central one and fuse them, checking spacing with a loupe."
    ],
    "checks": [
     "The line is straight with no gaps.",
@@ -1149,9 +1720,221 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad granule rows: granules of exactly the same size, sorted through sieves, in straight lines. Mixed sizes make wavy, uneven rows.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ sorted",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ mixed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        40,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        50,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        60,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        70,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        80,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        90,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        100,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        110,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        120,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "sorted, straight",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        196,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        206,
+        102,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        216,
+        99,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        228,
+        101,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        238,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        250,
+        98,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        262,
+        101,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        272,
+        100,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        282,
+        102,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "mixed, wavy",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Granulation patterns jewelry tutorial"
+   "vq": "Granulation patterns jewelry tutorial",
+   "why": "Lines and rosettes only read clearly when every granule is the same size. Sorting them through sieves, fixing each in place with glue and drying fully means they stay exactly where set while the heat fuses them.",
+   "variations": [
+    "Triangles and lozenges were favourite Etruscan motifs.",
+    "Fill a whole area with granules for a textured field.",
+    "Combine granulation with filigree borders.",
+    "Use different-sized granules deliberately for graduated lines."
+   ]
   },
   {
    "id": "filigree-repair",
@@ -1236,11 +2019,13 @@
    "tips": [
     "Photograph the piece before you start.",
     "Tell the customer in advance that filigree repair can't always be invisible.",
+    "Clean the piece fully first, so you can see every broken joint before you start.",
     "Paste solder dispensed from a syringe puts solder on one joint without dusting the whole piece.",
     "Many antique filigree pieces are 830 silver (Scandinavian) or 800 silver (European); they melt lower than sterling."
    ],
    "safety": [
-    "Old pieces can contain cadmium solder; ventilate well."
+    "Old pieces can contain cadmium solder; ventilate well.",
+    "Unknown old pieces may be plated, glued or filled; test a hidden spot before heating, and never heat anything that might contain glue or resin."
    ],
    "eras": [
     "modern"
@@ -1257,7 +2042,8 @@
    ],
    "practice": [
     "Break three joints on a filigree practice piece and repair them without opening others.",
-    "Replace one missing scroll on a filigree panel."
+    "Replace one missing scroll on a filigree panel.",
+    "Re-solder a lifted scroll end using the smallest possible piece of easy solder and no other joints moving."
    ],
    "checks": [
     "The repaired joints hold and nearby joints are untouched.",
@@ -1337,9 +2123,132 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad filigree repair: replace the broken section with matching wire, soldering with the lowest solder and a fine flame. Full heat reflows old joints and the piece falls apart.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ repaired",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ fell apart",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        56,
+        100,
+        11
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        82,
+        100,
+        11
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        108,
+        100,
+        11
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        82,
+        100,
+        11
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "new section matched",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        212,
+        100,
+        11
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M228,108 Q238,100 236,90",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M254,96 Q262,110 270,100",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "old joints reflowed",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Repairing filigree jewelry tutorial",
+   "why": "Old filigree holds dozens of fine solder joints, all of which can re-flow if the whole piece gets hot. Keeping the heat tiny and local, and protecting the rest with heat sinks, lets you mend one place without opening the others.",
+   "variations": [
+    "Use a laser welder for the most delicate repairs.",
+    "Protect nearby joints with anti-flux or heat-sink paste.",
+    "Make replacement wire from the same metal and twist for a match.",
+    "Re-oxidise repaired areas to blend with old patina."
+   ],
    "heat": [
     [
      "Extra-easy flows",
@@ -1429,10 +2338,12 @@
    ],
    "tips": [
     "Keep a wet brush handy to tidy stray grains.",
-    "Label your dishes; colours look alike wet."
+    "Label your dishes; colours look alike wet.",
+    "Draw off extra water with the edge of a tissue before firing, so the grains settle and don't boil."
    ],
    "safety": [
-    "Don't eat or drink at the enamel bench; some enamels contain lead."
+    "Don't eat or drink at the enamel bench; some enamels contain lead.",
+    "Keep a separate brush and water pot for enamel, and never point brushes with your lips."
    ],
    "eras": [
     "byzantine",
@@ -1449,7 +2360,8 @@
    ],
    "practice": [
     "Wet-pack three colours into a copper test tile with wire dividers.",
-    "Wash a transparent enamel and fire washed and unwashed samples side by side."
+    "Wash a transparent enamel and fire washed and unwashed samples side by side.",
+    "Pack one cell thin and one thick with the same colour, fire both, and compare depth of colour and any pitting."
    ],
    "checks": [
     "Each colour stays in its own area.",
@@ -1577,9 +2489,151 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad wet packing: well-washed grains packed in a thin, even layer and tapped to settle. Unwashed grains fire cloudy.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ washed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ cloudy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        46,
+        92,
+        72,
+        18
+       ],
+       "f": "blue",
+       "o": 0.85
+      },
+      {
+       "t": "clear colour",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        202,
+        92,
+        72,
+        18
+       ],
+       "f": "blue",
+       "o": 0.4
+      },
+      {
+       "c": [
+        212,
+        100,
+        3
+       ],
+       "f": "#F2F2F6",
+       "o": 0.5
+      },
+      {
+       "c": [
+        230,
+        100,
+        3
+       ],
+       "f": "#F2F2F6",
+       "o": 0.5
+      },
+      {
+       "c": [
+        250,
+        100,
+        3
+       ],
+       "f": "#F2F2F6",
+       "o": 0.5
+      },
+      {
+       "c": [
+        262,
+        100,
+        3
+       ],
+       "f": "#F2F2F6",
+       "o": 0.5
+      },
+      {
+       "t": "cloudy: unwashed",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "wet packing enamel"
+   "vq": "wet packing enamel",
+   "why": "Washed, damp enamel grains stay where they are placed instead of drifting like dry powder. Drawing the water off with a tissue packs them tight, so they fire into a dense, even layer exactly where you laid them.",
+   "variations": [
+    "Use a quill or fine sable brush to place grains.",
+    "Shade colours by packing two colours side by side and blending at the join.",
+    "Add a drop of gum to help grains stay on curved surfaces.",
+    "Pack thin layers and fire several times for depth."
+   ]
   },
   {
    "id": "enamel-stoning",
@@ -1656,10 +2710,12 @@
    ],
    "tips": [
     "A felt-tip line on the surface shows high spots as you stone.",
-    "Keep separate stones for transparent and opaque work."
+    "Keep separate stones for transparent and opaque work.",
+    "Stone under running water and keep the surface wet, which flushes away grit and shows progress."
    ],
    "safety": [
-    "Enamel dust is glass; always grind wet."
+    "Enamel dust is glass; always grind wet.",
+    "Diamond and alundum stones shed grit and glass; rinse work and hands under running water, not into a sink without a trap."
    ],
    "eras": [
     "byzantine",
@@ -1676,7 +2732,8 @@
    ],
    "practice": [
     "Stone a cloisonné test tile flush and gloss fire it.",
-    "Stone half a tile and polish the other half to compare."
+    "Stone half a tile and polish the other half to compare.",
+    "Stone a tile with only coarse alundum and another through coarse then fine, then gloss fire both and compare."
    ],
    "checks": [
     "The enamel is level with the metal everywhere.",
@@ -1777,9 +2834,193 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad stoning: keep the stone and enamel wet and level, then re-fire to gloss. Stoning dry clogs the stone and scratches the enamel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ wet",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ dry",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        46,
+        92,
+        72,
+        18
+       ],
+       "f": "blue"
+      },
+      {
+       "t": "level, glossy",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        202,
+        92,
+        72,
+        18
+       ],
+       "f": "blue"
+      },
+      {
+       "l": [
+        206,
+        94,
+        212,
+        108
+       ],
+       "s": "#F2F2F6",
+       "w": 0.8
+      },
+      {
+       "l": [
+        214,
+        94,
+        220,
+        108
+       ],
+       "s": "#F2F2F6",
+       "w": 0.8
+      },
+      {
+       "l": [
+        222,
+        94,
+        228,
+        108
+       ],
+       "s": "#F2F2F6",
+       "w": 0.8
+      },
+      {
+       "l": [
+        230,
+        94,
+        236,
+        108
+       ],
+       "s": "#F2F2F6",
+       "w": 0.8
+      },
+      {
+       "l": [
+        238,
+        94,
+        244,
+        108
+       ],
+       "s": "#F2F2F6",
+       "w": 0.8
+      },
+      {
+       "l": [
+        246,
+        94,
+        252,
+        108
+       ],
+       "s": "#F2F2F6",
+       "w": 0.8
+      },
+      {
+       "l": [
+        254,
+        94,
+        260,
+        108
+       ],
+       "s": "#F2F2F6",
+       "w": 0.8
+      },
+      {
+       "l": [
+        262,
+        94,
+        268,
+        108
+       ],
+       "s": "#F2F2F6",
+       "w": 0.8
+      },
+      {
+       "t": "dry: scratched",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "stoning enamel alundum"
+   "vq": "stoning enamel alundum",
+   "why": "Fired enamel is often slightly uneven or domed above the metal. Grinding it under water with abrasive stones levels it flush with the cloisons, and a final glaze firing restores the gloss to the ground surface.",
+   "variations": [
+    "Use diamond pads for faster, cleaner stoning.",
+    "Leave a matte stoned finish instead of re-firing for a satin look.",
+    "Hand-polish with cerium oxide instead of re-firing for delicate pieces.",
+    "Stone between firings to level each layer."
+   ]
   },
   {
    "id": "enamel-test-tiles",
@@ -1845,6 +3086,10 @@
     [
      "Record",
      "Number, metal, temperature, time"
+    ],
+    [
+     "Tile size",
+     "About 25 x 25 mm, 0.8 to 1 mm copper or fine silver"
     ]
    ],
    "pitfalls": [
@@ -1854,10 +3099,12 @@
    ],
    "tips": [
     "Transparent reds and pinks often need flux or silver underneath.",
-    "Keep the chart near the kiln."
+    "Keep the chart near the kiln and note firing time and temperature on each tile, so you can repeat a result.",
+    "Fire each tile at your usual temperature and time, so the chart shows what your own kiln does."
    ],
    "safety": [
-    "Use tongs and a kiln fork; never reach into the kiln."
+    "Use tongs and a kiln fork; never reach into the kiln.",
+    "Freshly fired tiles stay hot long after they lose their glow; set them on a steel plate or trivet, never on wood or plastic."
    ],
    "eras": [
     "modern"
@@ -1872,11 +3119,13 @@
    ],
    "practice": [
     "Make a chart of every colour you own on copper and silver.",
-    "Test five transparent colours over silver foil."
+    "Test five transparent colours over silver foil.",
+    "Fire the same colour on test tiles at three kiln temperatures and record which gives the best gloss."
    ],
    "checks": [
     "Every strip is labelled and recorded.",
-    "You can predict a colour's fired look before using it."
+    "You can predict a colour's fired look before using it.",
+    "Each tile shows the colour over both bare metal and a flux base."
    ],
    "figs": [
     {
@@ -1973,9 +3222,162 @@
        "s": "line"
       }
      ]
+    },
+    {
+     "cap": "Good vs bad testing: a labelled test tile of every colour over each metal before you use it. Untested colours surprise you on the real piece.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tested",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ untested",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        36,
+        80,
+        20,
+        20
+       ],
+       "f": "blue"
+      },
+      {
+       "r": [
+        60,
+        80,
+        20,
+        20
+       ],
+       "f": "red"
+      },
+      {
+       "r": [
+        84,
+        80,
+        20,
+        20
+       ],
+       "f": "green"
+      },
+      {
+       "r": [
+        108,
+        80,
+        20,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "1",
+       "x": 46,
+       "y": 116,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "2",
+       "x": 70,
+       "y": 116,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "3",
+       "x": 94,
+       "y": 116,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "4",
+       "x": 118,
+       "y": 116,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "labelled tiles",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        206,
+        76,
+        64,
+        44
+       ],
+       "f": "#5A5070"
+      },
+      {
+       "t": "?",
+       "x": 238,
+       "y": 104,
+       "c": "red",
+       "a": "m",
+       "z": 20
+      },
+      {
+       "t": "surprise colour",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Enamel test tiles and color charts jewelry tutorial"
+   "vq": "Enamel test tiles and color charts jewelry tutorial",
+   "why": "Enamel colours change in the kiln and depend on the metal and layers under them. A labelled tile of each colour on each metal shows exactly how it will look, so you can plan colour without guessing.",
+   "variations": [
+    "Test over copper, fine silver, gold foil and silver foil.",
+    "Fire a strip twice to see how colours change with overfiring.",
+    "Test transparents over a white base and over bare metal.",
+    "Keep the tiles in a labelled box as a reference library."
+   ]
   },
   {
    "id": "en-ronde-bosse",
@@ -2051,10 +3453,12 @@
    ],
    "tips": [
     "Practise on fine silver beads first.",
-    "Cool pieces slowly on top of the kiln."
+    "Cool pieces slowly on top of the kiln.",
+    "Apply thin coats and fire often, since enamel on curves tends to slide and pool in hollows."
    ],
    "safety": [
-    "Kilns are at 750–850 °C; wear heat gloves and eye protection."
+    "Kilns are at 750–850 °C; wear heat gloves and eye protection.",
+    "Rounded forms cool unevenly and enamel can crack and spall off sharply; let pieces cool slowly away from drafts and wear eye protection when inspecting."
    ],
    "eras": [
     "renaissance",
@@ -2072,7 +3476,8 @@
    ],
    "practice": [
     "Enamel a fine silver bead all round.",
-    "Enamel the domed top of a small ring."
+    "Enamel the domed top of a small ring.",
+    "Enamel a small domed copper shape on all sides using a stilt, and check for bare spots where it touched."
    ],
    "checks": [
     "The enamel covers the curve evenly.",
@@ -2213,9 +3618,103 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad on curves: thin coats applied with a binder so the enamel doesn't slide off the slope as it fires. Thick coats slump and pool at the bottom.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ slumped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        26
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M58,92 A26,26 0 0 1 106,92",
+       "s": "blue",
+       "w": 5
+      },
+      {
+       "t": "even on the curve",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        26
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M214,112 A26,26 0 0 0 262,112",
+       "s": "blue",
+       "w": 8
+      },
+      {
+       "t": "slumped to the bottom",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "en ronde bosse enamel"
+   "vq": "en ronde bosse enamel",
+   "why": "On a curved surface, gravity pulls molten enamel downhill, and thick coats slide or crack as they cool. A roughened surface and binder hold thin layers in place, and short, frequent firings fuse each one before it can move.",
+   "variations": [
+    "Use a binder such as Klyr-fire to hold powder on steep curves.",
+    "Support the piece in a custom-shaped mesh or stilts.",
+    "Combine with gold chasing for Renaissance-style figures.",
+    "Practise on copper beads before working on gold."
+   ]
   },
   {
    "id": "enamel-repair",
@@ -2280,6 +3779,10 @@
     [
      "Otherwise",
      "Cold resin fill"
+    ],
+    [
+     "Resin",
+     "Clear epoxy or UV resin, tinted with enamel-matching pigment"
     ]
    ],
    "pitfalls": [
@@ -2289,10 +3792,12 @@
    ],
    "tips": [
     "Mix pigment in daylight to judge colour.",
-    "Record what you used on the repair ticket."
+    "Record what you used on the repair ticket.",
+    "Clean and degrease the chip thoroughly before filling, or the new resin won't bond."
    ],
    "safety": [
-    "Wear gloves with resins and ventilate."
+    "Wear gloves with resins and ventilate.",
+    "Never refire an old piece with unknown enamel; old reds, oranges and yellows can contain lead or cadmium that fumes in the kiln."
    ],
    "eras": [
     "modern"
@@ -2309,7 +3814,8 @@
    ],
    "practice": [
     "Chip an enamelled test tile and refire the repair.",
-    "Cold-fill a chip on a second tile and compare."
+    "Cold-fill a chip on a second tile and compare.",
+    "Practise colour-matching: mix two transparent enamels to match a fired sample and test it on a scrap tile."
    ],
    "checks": [
     "The repair is level and the colour matches.",
@@ -2368,9 +3874,128 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad repair: if the piece can't be refired, fill the chip with a colour-matched cold enamel. Firing a soldered or stone-set piece can melt solder or crack stones.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ cracked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        46,
+        92,
+        72,
+        18
+       ],
+       "f": "blue"
+      },
+      {
+       "r": [
+        80,
+        92,
+        12,
+        10
+       ],
+       "f": "blue",
+       "o": 0.8
+      },
+      {
+       "t": "cold-filled",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        202,
+        92,
+        72,
+        18
+       ],
+       "f": "blue"
+      },
+      {
+       "p": "M210,90 l8,10 l6,-6 l10,10",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "refired: cracked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Repairing enamel jewelry tutorial"
+   "vq": "Repairing enamel jewelry tutorial",
+   "why": "A fired repair re-melts glass into the chip and bonds it like the original, but the whole piece must survive the heat. A cold repair with tinted resin avoids heat entirely, so it suits pieces with stones, soft solder or fragile old enamel.",
+   "variations": [
+    "Use UV resin for quick, small cold repairs.",
+    "Match colour by mixing pigments on a test tile first.",
+    "Re-fire modern pieces fully if every part can take the heat.",
+    "Record repairs so future restorers know what was done."
+   ]
   }
  ]
 }

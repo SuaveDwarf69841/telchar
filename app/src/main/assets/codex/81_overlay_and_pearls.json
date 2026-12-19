@@ -91,11 +91,13 @@
    "tips": [
     "Flatten both pieces with a mallet before soldering so they touch everywhere.",
     "Oxidise and then polish the top: the recessed base stays dark and the overlay shines.",
+    "Put the solder on the back of the top piece first, then heat the base until the solder flows out at the edges.",
     "Huguenot silversmiths' cut-card work, shaped sheet soldered flat onto cups and covers, is sweat soldering on a grand scale.",
     "Run a thin line of graphite pencil or yellow ochre round the outside of the overlay to stop solder spreading onto the base."
    ],
    "safety": [
-    "Use tweezers or a pick, never fingers, to steady hot work."
+    "Use tweezers or a pick, never fingers, to steady hot work.",
+    "Thick sweat-soldered pieces hold heat for minutes; quench or wait before touching, and do not quench pieces with stones."
    ],
    "eras": [
     "arts-crafts",
@@ -113,11 +115,13 @@
    "practice": [
     "Sweat-solder a pierced shape onto a base plate.",
     "Sweat-solder a raised letter onto a disc.",
+    "Sweat-solder two equal copper discs together, then saw through the middle to check the solder spread evenly.",
     "Sweat-solder a sawn initial onto a 25 mm square, then oxidise and polish it so only a hairline shows."
    ],
    "checks": [
     "The top piece is fully bonded with no gaps visible from the side.",
     "No excess solder runs out round the edges.",
+    "The top piece sits flat and hasn't moved from where you placed it.",
     "Tap the overlay with a fingernail all over: a dull, solid sound everywhere; a hollow click means a gap."
    ],
    "figs": [
@@ -339,7 +343,14 @@
      ]
     }
    ],
-   "vq": "sweat soldering jewelry"
+   "vq": "sweat soldering jewelry",
+   "why": "Solder flowed onto the back of the top piece first is already exactly where it needs to be. When the base heats, the solder re-melts and draws the two together by capillary action, so none spreads to the visible edges.",
+   "variations": [
+    "Use paste solder for very small overlay pieces.",
+    "Weight the overlay with a clean steel tool to keep it flat while heating.",
+    "Combine with stamping or etching on the top layer for more detail.",
+    "Sweat solder a bezel to a base plate for a clean seam."
+   ]
   },
   {
    "id": "bangle-making",
@@ -417,10 +428,12 @@
    ],
    "tips": [
     "An oval mandrel makes a bangle that sits better on the wrist.",
-    "Tumbling a finished bangle work-hardens it evenly."
+    "Tumbling a finished bangle work-hardens it evenly.",
+    "Leave the bangle slightly open while shaping, then close it once it is round on the mandrel."
    ],
    "safety": [
-    "Keep fingers clear of the mallet when forming on the mandrel."
+    "Keep fingers clear of the mallet when forming on the mandrel.",
+    "Bangle blanks spring back sharply when bent; wear eye protection and grip the ends with a cloth or rawhide."
    ],
    "eras": [
     "ancient-egypt",
@@ -439,7 +452,8 @@
    ],
    "practice": [
     "Make a copper bangle to fit your own hand, measuring round the widest part of the closed hand.",
-    "Make an open cuff from flat strip and shape it on a bracelet mandrel."
+    "Make an open cuff from flat strip and shape it on a bracelet mandrel.",
+    "Forge a round bangle into an oval on an oval mandrel and check it still slides over your hand."
    ],
    "checks": [
     "The bangle slides over your hand with a little effort and doesn't fall off.",
@@ -518,9 +532,91 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad bangle: shaped round on the bangle mandrel, flipped often. Hammered on one side only, it goes oval and conical and slips off the hand badly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ round",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ oval",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        98,
+        34
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "t": "round",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M238,64 C276,64 278,132 238,132 C206,132 204,64 238,64 Z",
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "t": "oval, lopsided",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Making cuffs and bangles jewelry tutorial"
+   "vq": "Making cuffs and bangles jewelry tutorial",
+   "why": "A closed bangle has to slip over the widest part of the hand, so it is sized from the knuckles, not the wrist. A cuff is sized to the wrist and opens to slip on, so it relies on work-hardened metal to keep its shape.",
+   "variations": [
+    "Oval bangles fit the wrist more closely than round ones.",
+    "Hinged bangles with clasps fit snugly without passing over the hand.",
+    "Twist or texture the strip before forming for a decorated bangle.",
+    "Forge a heavy wire cuff with flared ends for a bold look."
+   ]
   },
   {
    "id": "painted-enamel",
@@ -594,7 +690,8 @@
    ],
    "tips": [
     "Fire at the lower end of the range for painting layers to keep detail crisp.",
-    "Test each colour on a sample: some change in the kiln."
+    "Test each colour on a sample: some change in the kiln.",
+    "Grind painting enamels very fine and mix with oil, so they brush smoothly and fire without bubbles."
    ],
    "safety": [
     "Oil mediums give off fumes as they burn off; ventilate the kiln.",
@@ -613,11 +710,14 @@
     "enamel-basics"
    ],
    "practice": [
-    "Paint a simple flower in overglaze enamels over a white ground, firing between layers."
+    "Paint a simple flower in overglaze enamels over a white ground, firing between layers.",
+    "Make a test plate of each painting colour fired once, twice and three times, to see how each changes.",
+    "Paint a line of the same colour at three thicknesses on a white ground, fire once, and compare density."
    ],
    "checks": [
     "Colours are bright and clear.",
-    "No cracks or dull areas."
+    "No cracks or dull areas.",
+    "Fine details and lines stayed sharp through every firing."
    ],
    "figs": [
     {
@@ -730,9 +830,130 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad painted enamel: thin layers, each fired before the next. Painting it on thick in one go crawls and bubbles.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ layered",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thick",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "p": "M50,104 Q70,92 90,104 Q110,116 120,100",
+       "s": "blue",
+       "w": 3
+      },
+      {
+       "t": "thin, fired layers",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "p": "M206,104 Q226,92 246,104 Q266,116 276,100",
+       "s": "blue",
+       "w": 8,
+       "o": 0.8
+      },
+      {
+       "c": [
+        222,
+        102,
+        2
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "c": [
+        248,
+        102,
+        2
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "c": [
+        264,
+        102,
+        2
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "t": "thick: crawled",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Painted enamel and grisaille jewelry tutorial"
+   "vq": "Painted enamel and grisaille jewelry tutorial",
+   "why": "Very finely ground enamel mixed with a painting medium can be laid in thin, controlled strokes. Each thin layer fuses completely in a short firing, so many layers build depth and shading without the paint sinking or blurring.",
+   "variations": [
+    "Grisaille builds white over black for shaded, monochrome images.",
+    "Use overglaze enamels for very fine detail.",
+    "Combine painted detail with champlevé or cloisonné fields.",
+    "Fire on copper, silver or gold grounds for different warmth."
+   ]
   },
   {
    "id": "faceted-bezel",
@@ -821,11 +1042,13 @@
    "tips": [
     "Tube makes a fast, neat bezel for small rounds; see tube setting.",
     "Leave windows at the base so light reaches the pavilion.",
+    "Cut the bearing so the girdle sits just below the top edge, leaving enough metal to push over.",
     "History: Georgian closed-back collets held foiled faceted stones; open-backed bezels followed as electric light made foils unnecessary.",
     "A knife-edged inner rim, cut with a flat graver after setting, makes the stone look larger."
    ],
    "safety": [
-    "A slipping pusher can scratch a soft stone: tape the stone's table while you work."
+    "A slipping pusher can scratch a soft stone: tape the stone's table while you work.",
+    "Wear eye protection when burnishing a bezel over a faceted stone; a chipped pavilion can flake off sharp shards."
    ],
    "eras": [
     "georgian",
@@ -842,7 +1065,8 @@
    ],
    "practice": [
     "Set a round faceted cubic zirconia in a bezel with a seat cut by a bur.",
-    "Set an oval faceted stone in a bezel."
+    "Set an oval faceted stone in a bezel.",
+    "Cut a bezel seat with a bearing bur in a thick-walled copper tube and check a CZ sits level without rocking before setting."
    ],
    "checks": [
     "The stone is level and the table centred.",
@@ -920,75 +1144,174 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad seat: the bezel seat cut to match the stone's pavilion angle, so the girdle rests evenly. A seat too shallow leaves the stone sitting high, the bezel can't reach it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ seated",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ high",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M46,90 L118,90 L82,126 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M40,124 L40,82 L48,86 M124,124 L124,82 L116,86",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "girdle on the seat",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M202,74 L274,74 L238,110 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M196,124 L196,84 M280,124 L280,84",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "sits high",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Bezel setting a faceted stone jewelry tutorial"
+   "vq": "Bezel setting a faceted stone jewelry tutorial",
+   "why": "A faceted stone's pavilion is pointed, so it needs a seat cut inside the bezel wall for its girdle to rest on. The wall above the seat then folds over the crown, holding the stone all the way round while the culet hangs free with no pressure on it.",
+   "variations": [
+    "Tube-set small stones with a tube as a ready-made bezel.",
+    "Pierce the bezel walls below the seat to let light into the stone.",
+    "Thin the top edge to a knife-edge for a fine, delicate rim.",
+    "Use a hammer handpiece for even, fast closing on harder metals."
+   ]
   },
   {
    "id": "pearl-cup-setting",
    "discipline": "setting",
-   "title": "Setting pearls on cups and pegs",
+   "title": "Setting pearls: cups, pegs and caps",
    "level": 2,
-   "time": "30–60 min",
-   "summary": "Fixing half-drilled pearls onto a metal peg in a cup or on a bar with epoxy, the usual way pearls are set in rings, earrings and pendants. Pearls are too soft for heat or metal-to-pearl pressure, so the glue joint is everything.",
+   "time": "An hour plus glue curing",
+   "summary": "Pearls are soft (about 2.5–4.5 Mohs), sensitive to heat, acids and solvents, and can't be held by claws pressing on them. They are set by gluing a half-drilled pearl onto a peg, usually inside a cup or cap that hides the join. This guide covers choosing the cup and peg, drilling the pearl, roughening the peg, choosing the adhesive, and setting the pearl so it never twists off.",
    "tools": [
-    "Pin vice with fine drills",
-    "Flush cutters and a fine file",
-    "Toothpicks",
-    "Pearl holder or clay"
+    "Pearl drilling vice or holder",
+    "Pin vice or slow-speed drill with fine twist drills",
+    "Fine files and abrasive paper",
+    "Small pliers",
+    "Toothpick for glue"
    ],
    "materials": [
-    "Half-drilled pearls",
-    "Cup and peg findings or a soldered wire peg",
-    "Two-part epoxy suitable for jewellery"
+    "Half-drilled pearl, or an undrilled pearl to drill",
+    "Pearl cup or cap with a peg (findings) in the piece's metal",
+    "Two-part jewellery epoxy or a pearl cement",
+    "Alcohol for degreasing"
    ],
    "steps": [
     {
-     "t": "What it is",
-     "d": "A pearl cup is a small cup with a central peg. A half-drilled pearl is glued onto the peg so it sits in the cup. It is the standard way to mount pearls in earrings, pendants and rings."
+     "t": "Set pearls last",
+     "d": "Do all soldering, polishing and cleaning before the pearl goes in. Pearls can't take heat, polishing compound, ultrasonic or acids."
     },
     {
-     "t": "Pick the cup",
-     "d": "Choose a cup slightly smaller than the pearl's diameter so the edge hides under the pearl. Peg wire is usually 0.7 to 1.0 mm.",
+     "t": "Choose the cup and peg",
+     "d": "The cup should fit the pearl's curve and hide the drill hole. The peg should be about half the pearl's diameter long, and the drill hole a hair larger than the peg so there's room for glue.",
      "f": 0
     },
     {
-     "t": "Check the drill hole",
-     "d": "The pearl should be half-drilled to about two-thirds of its depth with a hole that fits the peg snugly. Open it carefully with a fine drill if needed, by hand or at low speed, under water."
+     "t": "Drill the pearl",
+     "d": "If it isn't half-drilled, hold the pearl in a pearl vice and drill slowly at its best-looking spot's opposite pole, to about half its diameter. Keep the drill straight and clear the dust often."
     },
     {
-     "t": "Rough the peg",
-     "d": "Score the peg with a file or twist it with pliers so the glue has something to grip. Some setters solder a tiny barb or twist the peg into a spiral."
+     "t": "Roughen the peg",
+     "d": "File a few small notches or a light twist into the peg so the glue has something to grip. A smooth peg lets the pearl twist off later."
     },
     {
-     "t": "Trim the peg",
-     "d": "Trim the peg so the pearl seats fully against the cup without the peg touching the bottom of the hole."
+     "t": "Degrease",
+     "d": "Clean the peg, cup and the inside of the drill hole with alcohol."
     },
     {
-     "t": "Glue",
-     "d": "Use a two-part epoxy made for pearls. Put a small drop in the hole, not on the peg, so excess doesn't squeeze out over the nacre."
+     "t": "Glue and seat",
+     "d": "Put a small amount of epoxy on the peg and in the hole with a toothpick, push the pearl home straight and turn it so its best face shows. Wipe off any excess immediately.",
+     "f": 1
     },
     {
-     "t": "Seat and cure",
-     "d": "Push the pearl on, turn it so its best side faces out, wipe any glue at once and leave it to cure fully, usually 24 hours."
+     "t": "Cure without stress",
+     "d": "Let the glue cure fully, usually overnight, with the pearl undisturbed."
     },
     {
-     "t": "Never heat afterwards",
-     "d": "Pearls are damaged by heat, acid and solvents. Do all soldering, polishing and pickling before the pearl goes on."
+     "t": "Clean and check",
+     "d": "Wipe with a soft damp cloth. The pearl should not turn with finger pressure. Tell the wearer to put pearls on last, after perfume and cosmetics, and wipe them after wearing."
     }
    ],
    "specs": [
     [
+     "Mohs hardness",
+     "≈ 2.5–4.5"
+    ],
+    [
      "Peg length",
-     "About two-thirds of the drill depth"
+     "≈ ½ pearl Ø"
+    ],
+    [
+     "Drill depth",
+     "≈ ½ pearl Ø"
     ],
     [
      "Adhesive",
-     "Two-part epoxy"
+     "Two-part jewellery epoxy or pearl cement"
     ],
     [
-     "Cure",
-     "As the epoxy maker states, often 24 h"
+     "Never",
+     "Heat, ultrasonic, steam, pickle, polishing compound"
     ],
     [
      "Peg wire",
@@ -1000,27 +1323,36 @@
     ]
    ],
    "pitfalls": [
-    "Glue on the nacre leaves a dull patch that can't be polished off.",
-    "A smooth peg lets the pearl twist off.",
-    "Soldering near a set pearl ruins it: do all heat work first.",
+    "Smooth pegs: the pearl twists off.",
+    "Too much glue oozing out round the cup.",
+    "Drilling crooked, so the pearl sits tilted.",
+    "Setting the pearl before the final polish.",
+    "Using a cup that doesn't fit the pearl's curve.",
     "Cyanoacrylate (superglue) goes brittle and lets go; use a jewellery epoxy.",
     "A cup larger than the pearl shows metal round the edge."
    ],
    "tips": [
-    "Set pearls last, after all soldering, pickling and polishing.",
-    "Tell customers to put pearls on last and avoid perfume, which eats the nacre.",
+    "Choose the pearl's best face first and drill opposite it.",
+    "A twisted-wire peg holds glue better than a plain one.",
+    "For a pearl that must be removable, use a screw peg made for the purpose.",
+    "Keep a pearl drilling vice; pearls are hard to hold safely in anything else.",
     "A threaded or twisted peg grips the glue far better than a smooth one."
    ],
    "safety": [
-    "Mix epoxy with ventilation and keep it off skin."
+    "Epoxy can cause skin sensitisation: avoid skin contact and work with good ventilation.",
+    "Pearl dust from drilling should not be breathed in; drill wet or with extraction."
    ],
    "eras": [
+    "renaissance",
     "victorian",
     "edwardian",
     "modern"
    ],
    "related": [
+    "pearl-drilling",
     "pearl-knotting",
+    "fragile-stones",
+    "earring-making",
     "clasps-findings",
     "cold-connections"
    ],
@@ -1029,15 +1361,163 @@
     "silver-soldering"
    ],
    "practice": [
-    "Glue a half-drilled pearl onto a peg in a cup.",
-    "Make a cup and peg findings yourself."
+    "Set a pair of pearl stud earrings on cups and pegs.",
+    "Half-drill five freshwater pearls straight in a pearl vice.",
+    "Set a pearl in a cap on a pendant drop."
    ],
    "checks": [
-    "The pearl sits straight and fully down in the cup.",
-    "There's no glue showing round the edge.",
-    "The pearl doesn't turn when you twist it gently."
+    "The pearl sits straight and centred in the cup.",
+    "It doesn't turn with firm finger pressure.",
+    "No glue is visible.",
+    "The pearl's surface is unmarked."
+   ],
+   "why": "A pearl is made of thin layers of nacre and is too soft to be gripped by metal. Glue in a drilled hole bonds to the inside of the pearl, where nobody sees it, and the roughened peg turns the glue into a mechanical key, so the pearl is held from inside rather than pressed from outside.",
+   "variations": [
+    "Cup and peg (studs and rings).",
+    "Caps for drops and pendants.",
+    "Screw pegs for removable pearls.",
+    "Threaded pearls knotted on silk (see pearl-knotting)."
    ],
    "figs": [
+    {
+     "cap": "Pearl on a cup and peg: a half-drilled hole slightly larger than the peg, peg about half the pearl's diameter, roughened for the glue.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        70,
+        45
+       ],
+       "f": "muted",
+       "o": 0.6
+      },
+      {
+       "r": [
+        157,
+        70,
+        6,
+        40
+       ],
+       "f": "void"
+      },
+      {
+       "r": [
+        158,
+        72,
+        4,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M125,110 Q160,135 195,110",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        158,
+        80,
+        162,
+        84
+       ],
+       "s": "ink",
+       "w": 1
+      },
+      {
+       "l": [
+        158,
+        88,
+        162,
+        92
+       ],
+       "s": "ink",
+       "w": 1
+      },
+      {
+       "l": [
+        158,
+        96,
+        162,
+        100
+       ],
+       "s": "ink",
+       "w": 1
+      },
+      {
+       "l": [
+        158,
+        104,
+        162,
+        108
+       ],
+       "s": "ink",
+       "w": 1
+      },
+      {
+       "t": "peg ≈ ½ Ø",
+       "x": 220,
+       "y": 90,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "cup",
+       "x": 210,
+       "y": 125,
+       "c": "silver",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Glue and seat: a little epoxy on the peg and in the hole, push home straight and turn the best face forward.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        80,
+        40
+       ],
+       "f": "muted",
+       "o": 0.6
+      },
+      {
+       "p": "M140,120 Q160,140 180,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        160,
+        100,
+        160,
+        130
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M220,60 q20,20 0,40",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "turn",
+       "x": 240,
+       "y": 84,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    },
     {
      "cap": "A pearl cup: the half-drilled pearl fits on a roughened peg, held with a little epoxy, its edge hiding the cup.",
      "w": 320,
@@ -1155,9 +1635,209 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Roughen or twist the peg before gluing the pearl on. Glue alone can't grip a smooth peg, and the pearl soon twists off.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M55 126 Q85 110 115 126 L109 136 L61 136 Z",
+       "f": "gold"
+      },
+      {
+       "r": [
+        82,
+        82,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        81,
+        88,
+        89,
+        85
+       ],
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "l": [
+        81,
+        94,
+        89,
+        91
+       ],
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "l": [
+        81,
+        100,
+        89,
+        97
+       ],
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "l": [
+        81,
+        106,
+        89,
+        103
+       ],
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "l": [
+        81,
+        112,
+        89,
+        109
+       ],
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "l": [
+        81,
+        118,
+        89,
+        115
+       ],
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        85,
+        88,
+        30
+       ],
+       "f": "silver",
+       "o": 0.35
+      },
+      {
+       "c": [
+        85,
+        88,
+        30
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "peg roughened, glued",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "pearl grips and stays",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M225 126 Q255 110 285 126 L279 136 L231 136 Z",
+       "f": "gold"
+      },
+      {
+       "r": [
+        252,
+        82,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        255,
+        76,
+        30
+       ],
+       "f": "silver",
+       "o": 0.35
+      },
+      {
+       "c": [
+        255,
+        76,
+        30
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "p": "M293 66 Q303 78 293 90",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M289 86 L293 90 L297 84",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "smooth peg",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "pearl twists and pulls off",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Setting pearls on cups and pegs jewelry tutorial"
+   "vq": "how to set a pearl on a peg cup",
+   "pf": [
+    3
+   ]
   }
  ]
 }

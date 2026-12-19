@@ -97,11 +97,12 @@
    "tips": [
     "Fine silver is softer and does not firescale, which is why most filigree uses it.",
     "Oaxaca and Portuguese filigree often use pre-made solder filings mixed with borax.",
+    "Fill the outer frame first, then add the inner scrolls so each piece is held by its neighbours.",
     "Do one panel of 20–30 mm before anything larger; small panels heat evenly.",
     "Many traditions fire the main panel with hard or medium powder and keep easy solder for joining finished panels."
    ],
    "safety": [
-    "Ventilate flux fumes.",
+    "Ventilate flux fumes: filigree uses a lot of flux and repeated heating, so work under extraction or by an open window.",
     "Fine wire scraps are sharp; keep the bench tidy."
    ],
    "eras": [
@@ -429,6 +430,148 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad filigree: the frame wire thicker than the fill, and every scroll touches its neighbours and the frame. Loose scrolls fall out when soldering.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ packed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ loose",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        34
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        66,
+        90,
+        9
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "c": [
+        84,
+        82,
+        9
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "c": [
+        98,
+        98,
+        9
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "c": [
+        80,
+        116,
+        9
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "c": [
+        64,
+        110,
+        9
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "t": "all touching",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        34
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        226,
+        92,
+        6
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "c": [
+        254,
+        104,
+        6
+       ],
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "t": "gaps: will fall out",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -437,7 +580,8 @@
    ],
    "practice": [
     "Make a simple filigree frame filled with scrolls.",
-    "Solder a small filigree panel flat."
+    "Solder a small filigree panel flat.",
+    "Flatten and twist 30 cm of fine silver wire, then bend ten identical small scrolls and lay them side by side to compare."
    ],
    "checks": [
     "All scrolls are joined and nothing falls out when you shake it.",
@@ -446,6 +590,13 @@
     "Held to the light, every contact point shows a small bright fillet and the openings are clear."
    ],
    "vq": "filigree jewelry making tutorial",
+   "why": "Filigree is built from fine flattened wire held under tension inside a stronger frame. The frame keeps everything flat and even, and powdered solder flows only where wires touch, so the lace stays open while every contact point is joined.",
+   "variations": [
+    "Open filigree has no backing and is light; backed filigree is soldered onto sheet and is stronger.",
+    "Indian and Portuguese work uses dense spiral infill; Mexican work favours open, airy scrolls.",
+    "Dome finished panels in a dapping block to make filigree beads and earrings.",
+    "Add granules or twisted wire borders to frame the lace."
+   ],
    "heat": [
     [
      "Easy solder flows",
@@ -493,6 +644,10 @@
     {
      "t": "Prepare the bonding paste",
      "d": "Mix copper carbonate or hydroxide with an organic glue and a drop of flux. On heating, the glue chars, reducing the copper salt to pure copper at each contact point."
+    },
+    {
+     "t": "Clean the base",
+     "d": "Pickle, rinse and brass-brush the base and the granules so every contact point is bright and grease-free before placing anything."
     },
     {
      "t": "Place the granules",
@@ -555,10 +710,11 @@
    ],
    "tips": [
     "Practise in fine silver, then move to high-karat gold.",
-    "Fusing in a kiln at controlled temperature gives more even results than a torch."
+    "Fusing in a kiln at controlled temperature gives more even results than a torch.",
+    "Make granules all the same size by cutting equal lengths of wire before melting them into balls."
    ],
    "safety": [
-    "Wear eye protection.",
+    "Wear eye protection: tiny granules can spit or roll off the block while hot, and fusing needs a close look at a bright flame.",
     "Copper salts are toxic if swallowed: keep away from food."
    ],
    "eras": [
@@ -567,7 +723,8 @@
    ],
    "related": [
     "filigree-basics",
-    "karat-alloying"
+    "karat-alloying",
+    "granule-patterns"
    ],
    "figs": [
     {
@@ -1014,9 +1171,17 @@
    ],
    "checks": [
     "Granules are round and the same size.",
-    "Each granule is fused without melting or flattening."
+    "Each granule is fused without melting or flattening.",
+    "No solder or flux residue is visible between the granules."
    ],
-   "vq": "Granulation jewelry tutorial"
+   "vq": "Granulation jewelry tutorial",
+   "why": "A copper salt paste reduces to pure copper in the flame. That copper alloys with the gold or silver at each tiny contact point and lowers its melting point there, so the granule fuses to the base by diffusion without enough heat to melt the granule itself.",
+   "variations": [
+    "Sterling granulation uses depletion-silvered surfaces and relies on its own copper to fuse.",
+    "Use a dusting of fine solder powder for a quicker, less pure granulation.",
+    "Lay granules in lines, triangles or rosettes, or as a fill over a whole surface.",
+    "Fuse granules onto a domed or curved form for a richer effect."
+   ]
   },
   {
    "id": "twisted-wire",
@@ -1032,7 +1197,8 @@
     "Torch for annealing"
    ],
    "materials": [
-    "Two or more lengths of round wire 0.4–1.0 mm"
+    "Two or more lengths of round wire 0.4–1.0 mm",
+    "Masking tape to hold wire ends in the vice"
    ],
    "steps": [
     {
@@ -1094,17 +1260,21 @@
    "pitfalls": [
     "Uneven twist from inconsistent tension.",
     "Over-twisting breaks wires near the vice.",
+    "Twisting wire that has not been annealed, so it twists unevenly and kinks instead of making a smooth, even rope.",
     "Letting go of the tension before unhooking, so the twist springs and tangles.",
     "Bending twisted wire without annealing it, which cracks the strands at the bend."
    ],
    "tips": [
     "Mix copper and silver strands for a bi-colour rope.",
+    "Anneal the wire before twisting and again if it starts to resist, or it may snap mid-twist.",
+    "Clamp one end in a vice and twist the other with a hand drill for an even, tight twist.",
     "Twist pairs in opposite directions and lay them side by side for a herringbone or 'wheat' border.",
     "Viking and Norse smiths twisted and plaited heavy silver rods for arm rings; the same method scales up to 2–3 mm wire.",
     "Twisted wire soldered round a bezel base hides the seam and frames the stone."
    ],
    "safety": [
     "Wear eye protection: a snapped wire under tension whips back.",
+    "Clamp the far end of the wire securely; if it slips from the vice it can whip round.",
     "Keep your face out of line with the wire: a snapped strand under tension whips back."
    ],
    "eras": [
@@ -1113,7 +1283,8 @@
    ],
    "related": [
     "filigree-basics",
-    "wire-drawing"
+    "wire-drawing",
+    "beaded-wire"
    ],
    "figs": [
     {
@@ -1892,6 +2063,247 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad twisting: annealed wire, even tension and steady turns give a regular twist. Uneven pull or hard wire twists tight in one place and loose in another.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ uneven",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        34,
+        110,
+        42,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        44,
+        110,
+        52,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        54,
+        110,
+        62,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        64,
+        110,
+        72,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        74,
+        110,
+        82,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        84,
+        110,
+        92,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        94,
+        110,
+        102,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        104,
+        110,
+        112,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        114,
+        110,
+        122,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        124,
+        110,
+        132,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "even pitch",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        190,
+        110,
+        198,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        194,
+        110,
+        202,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        198,
+        110,
+        206,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        202,
+        110,
+        210,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        220,
+        110,
+        228,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        242,
+        110,
+        250,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        266,
+        110,
+        274,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        280,
+        110,
+        288,
+        90
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "tight and loose spots",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1909,6 +2321,13 @@
     "Soldered ends are neat and the pattern carries across the joint."
    ],
    "vq": "Twisted and patterned wire jewelry tutorial",
+   "why": "Twisting turns the wires into a helix of evenly spaced strands. Tension during the twist keeps the strands tight and even, while annealing first gives soft, uniform metal so every turn twists the same amount and the rope stays even along its length.",
+   "variations": [
+    "Twist two different gauges or metals for contrasting patterns.",
+    "Twist square wire on its own for a crisp spiral bar.",
+    "Twist, then roll or hammer flat to make ladder wire.",
+    "Reverse-twist two ropes and lay them side by side for herringbone."
+   ],
    "heat": [
     [
      "Fine silver anneal",

@@ -92,11 +92,13 @@
    "tips": [
     "Heat the backing, not the wire; let the solder be drawn up into the coils.",
     "Practise with silver before using gold.",
+    "Wind the coils tightly round a steel mandrel so every spiral has the same diameter.",
     "Real cannetille is surprisingly light for its size; weigh a pendant when buying antiques.",
     "Look at the back: period work is usually closed with a thin plate, not left open."
    ],
    "safety": [
-    "Use a lamp and magnifier; the work is very fine and strains the eyes."
+    "Use a lamp and magnifier; the work is very fine and strains the eyes.",
+    "Coiled cannetille wire springs out when cut; hold the coil on the mandrel and cut over a tray."
    ],
    "eras": [
     "georgian"
@@ -112,11 +114,13 @@
    ],
    "practice": [
     "Wind coils and make five rosettes of the same size.",
-    "Make a small brooch panel with rosettes and domes."
+    "Make a small brooch panel with rosettes and domes.",
+    "Wind cannetille coils on three mandrel sizes from the same wire and compare how each looks when laid flat."
    ],
    "checks": [
     "Coils are tight and even.",
     "Solder holds every coil without filling it.",
+    "The coils sit flat on the backing with no gaps underneath.",
     "Each tier is crisp and no lower coil has filled with solder."
    ],
    "figs": [
@@ -282,9 +286,376 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad cannetille: coils wound tightly and evenly on a mandrel, then soldered sparingly. Loose coils fill with solder and lose their texture.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tight",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ loose",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        40,
+        90,
+        40,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        44,
+        90,
+        44,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        48,
+        90,
+        48,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        52,
+        90,
+        52,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        56,
+        90,
+        56,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        60,
+        90,
+        60,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        64,
+        90,
+        64,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        68,
+        90,
+        68,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        72,
+        90,
+        72,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        76,
+        90,
+        76,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        80,
+        90,
+        80,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        84,
+        90,
+        84,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        88,
+        90,
+        88,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        92,
+        90,
+        92,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        96,
+        90,
+        96,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        100,
+        90,
+        100,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        104,
+        90,
+        104,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        108,
+        90,
+        108,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        112,
+        90,
+        112,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        116,
+        90,
+        116,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "t": "tight, even coils",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        196,
+        90,
+        196,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        204,
+        90,
+        204,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        208,
+        90,
+        208,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        222,
+        90,
+        222,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        230,
+        90,
+        230,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        248,
+        90,
+        248,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        254,
+        90,
+        254,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        268,
+        90,
+        268,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "l": [
+        280,
+        90,
+        280,
+        110
+       ],
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "r": [
+        230,
+        92,
+        20,
+        16
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "loose, flooded",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "cannetille filigree",
+   "why": "Tightly wound coils of fine wire give the look of rich, detailed gold work while using very little metal. Wound tight and soldered with tiny amounts of solder, the coils hold their texture and stand up from the surface.",
+   "variations": [
+    "Combine coils with granules for a richer Georgian look.",
+    "Use coiled wire as borders around stones.",
+    "Build rosettes in layers for raised, three-dimensional work.",
+    "Make cannetille in silver to practise before working in gold."
+   ],
    "heat": [
     [
      "18k Y medium flows",
@@ -376,7 +747,8 @@
    ],
    "tips": [
     "Think in light, not lines: you are adding the highlights.",
-    "Keep a test tile to learn how each layer fires."
+    "Keep a test tile to learn how each layer fires.",
+    "Use a fine, steady brush and build the white in thin layers; thick white goes chalky."
    ],
    "safety": [
     "Use tongs and heat gloves at the kiln.",
@@ -394,11 +766,14 @@
     "painted-enamel"
    ],
    "practice": [
-    "Paint a simple sphere in white on black enamel, shading it in three firings."
+    "Paint a simple sphere in white on black enamel, shading it in three firings.",
+    "Paint a small leaf in grisaille, building the veins in fine white lines.",
+    "Make a value scale: paint five squares of white from thin to thick over black and fire them together."
    ],
    "checks": [
     "Smooth shading from white to dark.",
-    "No cracks or chalky patches."
+    "No cracks or chalky patches.",
+    "The white is opaque where it should be brightest and thin where it fades into shadow."
    ],
    "figs": [
     {
@@ -523,9 +898,130 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad grisaille: very thin white layers, fired between each, building light gradually. Thick white goes chalky and loses the shading.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ layered",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ chalky",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "#202028"
+      },
+      {
+       "c": [
+        82,
+        102,
+        14
+       ],
+       "f": "#F2F2F6",
+       "o": 0.3
+      },
+      {
+       "c": [
+        82,
+        100,
+        9
+       ],
+       "f": "#F2F2F6",
+       "o": 0.5
+      },
+      {
+       "c": [
+        82,
+        98,
+        4
+       ],
+       "f": "#F2F2F6",
+       "o": 0.9
+      },
+      {
+       "t": "gradual light",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "#202028"
+      },
+      {
+       "c": [
+        238,
+        102,
+        14
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "t": "thick: chalky",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "grisaille enamel"
+   "vq": "grisaille enamel",
+   "why": "Thin white enamel over a dark ground lets the dark show through as grey. Each extra layer of white adds more light, so the picture is modelled from shadow to highlight purely by how thickly the white is built up.",
+   "variations": [
+    "Tint the final layers with a touch of flesh or gold for highlights.",
+    "Use a needle to scratch fine lines back through unfired white.",
+    "Paint on a deep blue or black ground for strong contrast.",
+    "Combine grisaille with gold paillons for Renaissance-style miniatures."
+   ]
   },
   {
    "id": "gold-on-silver",
@@ -612,10 +1108,12 @@
    "tips": [
     "22k bezels are soft and easy to set over a stone.",
     "Silver and gold scraps must be kept apart for refining.",
+    "Solder gold to silver with silver solder; the gold won't melt before the silver.",
     "Arts and Crafts and modern studio jewellers often set stones in 18k or 22k bezels on silver for warmth around the stone."
    ],
    "safety": [
-    "Ventilate when soldering."
+    "Ventilate when soldering: flux and any old plating on the silver give off fumes, so work under extraction or by an open window.",
+    "Gold sheet fuses to silver near the melting point of silver; keep a steady watch and pull the flame away the moment the surface flashes."
    ],
    "eras": [
     "modern"
@@ -631,7 +1129,8 @@
    ],
    "practice": [
     "Solder a gold bezel onto a silver disc.",
-    "Solder a small gold detail onto a silver ring."
+    "Solder a small gold detail onto a silver ring.",
+    "Fuse a small gold dot onto silver with no solder, watching for the moment the surface flashes, and stop at once."
    ],
    "checks": [
     "The gold part sits flat with no gap.",
@@ -739,9 +1238,108 @@
        "z": 12
       }
      ]
+    },
+    {
+     "cap": "Good vs bad gold on silver: solder the gold with silver solder, and keep the heat off the gold. Gold solder needs heat that melts the silver first.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ right solder",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ melted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        100,
+        104,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        66,
+        86,
+        32,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "silver solder",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,120 L186,104 Q200,96 214,104 Q228,112 240,100 Q256,94 270,104 L290,104 L290,120 Z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        222,
+        86,
+        32,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "silver melted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Gold details on silver jewelry tutorial",
+   "why": "Gold melts higher than silver, so it can take more heat, but the small gold part heats far faster than the larger silver piece. Heating the silver and letting heat flow into the gold brings the joint up together, and silver solder flows before either metal is in danger.",
+   "variations": [
+    "Fuse 22k or 24k gold directly onto fine silver with no solder (keum-boo or fusing).",
+    "Use gold bezels on silver bands for stones that need warmth.",
+    "Oxidise the silver after soldering so the gold stands out.",
+    "Rivet or tab-set gold elements for a cold-joined alternative."
+   ],
    "heat": null
   },
   {
@@ -820,7 +1418,8 @@
    ],
    "tips": [
     "Check the vacuum gauge before the pour.",
-    "Keep a log of flask and metal temperatures with each result."
+    "Keep a log of flask and metal temperatures with each result.",
+    "Pour steadily in one go and keep the vacuum on until the button has solidified."
    ],
    "safety": [
     "Full face shield, leather gloves and apron when pouring.",
@@ -838,11 +1437,14 @@
     "lost-wax-casting"
    ],
    "practice": [
-    "Vacuum-cast a tree of three rings."
+    "Vacuum-cast a tree of three rings.",
+    "Vacuum-cast a flat textured pendant and compare its detail with a centrifugal cast of the same wax.",
+    "Cast the same flask with and without a perforated flask wall and compare the fill of fine details."
    ],
    "checks": [
     "All pieces filled completely.",
-    "The surface is smooth."
+    "The surface is smooth.",
+    "No fins or flashing appear where investment cracked."
    ],
    "figs": [
     {
@@ -940,9 +1542,125 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad vacuum casting: the vacuum pulling before you pour and kept on until the button freezes. Releasing it early leaves short fills.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ full",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ short",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        50,
+        50,
+        64,
+        80
+       ],
+       "f": "#E8E8E0",
+       "o": 0.6
+      },
+      {
+       "r": [
+        70,
+        70,
+        24,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "full fill",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        206,
+        50,
+        64,
+        80
+       ],
+       "f": "#E8E8E0",
+       "o": 0.6
+      },
+      {
+       "r": [
+        226,
+        70,
+        24,
+        40
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "r": [
+        226,
+        70,
+        24,
+        18
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "vacuum off early",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "vacuum casting jewelry"
+   "vq": "vacuum casting jewelry",
+   "why": "A vacuum under the flask pulls air out through the porous investment, so molten metal poured into the button is drawn into every part of the cavity. It gives fine detail with simple equipment and no spinning.",
+   "variations": [
+    "Use perforated flasks for stronger vacuum on fine work.",
+    "Combine vacuum with an induction melter for cleaner metal.",
+    "Cast multiple small pieces on one tree.",
+    "Vacuum-invest the flask first to remove bubbles from the investment."
+   ]
   },
   {
    "id": "stone-in-place-casting",
@@ -1013,13 +1731,14 @@
     ]
    ],
    "pitfalls": [
-    "Quenching cracks stones.",
+    "Quenching cracks stones: the sudden temperature change shatters them, so let the flask cool slowly before breaking out.",
     "Diamonds can burn or cloud if exposed to air at high heat.",
     "Shrinkage can leave stones loose."
    ],
    "tips": [
     "Test with a few stones before a production run.",
-    "Lab-grown stones are often used to keep costs down."
+    "Lab-grown stones are often used to keep costs down.",
+    "Use heat-safe stones only, such as diamond, sapphire, ruby, cubic zirconia and lab-grown corundum."
    ],
    "safety": [
     "Hot flasks and molten metal: wear face protection, leather gloves and an apron.",
@@ -1037,10 +1756,14 @@
     "lost-wax-casting"
    ],
    "practice": [
-    "Cast a wax with two cubic zirconias set in place."
+    "Cast a wax with two cubic zirconias set in place.",
+    "Cast a ring with three stones in place and inspect each for cracks or cloudiness.",
+    "Test three stone types (CZ, lab corundum, glass) in one wax and see which survive the burnout and cast."
    ],
    "checks": [
-    "All stones are clear and tight after casting."
+    "All stones are clear and tight after casting.",
+    "No stones are missing or loose in their seats.",
+    "The metal around each stone is fully formed, with no gaps."
    ],
    "figs": [
     {
@@ -1126,9 +1849,112 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad stone-in-place: only heat-safe stones such as diamond, sapphire and CZ, burned out on a gentler cycle. Emerald, opal or treated stones crack or change colour.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ heat-safe",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ cracked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        52,
+        80,
+        60,
+        40
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M66,100 L98,100 L90,88 L74,88 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "CZ: heat-safe",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        208,
+        80,
+        60,
+        40
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M222,100 L254,100 L246,88 L230,88 Z",
+       "f": "green",
+       "o": 0.8
+      },
+      {
+       "p": "M232,92 l6,6 l4,-4",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "emerald: cracked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "stone in place casting"
+   "vq": "stone in place casting",
+   "why": "Stones set into the wax become part of the mould. Metal flows around them and grips them as it shrinks, so they come out set. Only stones that survive burnout and molten metal can be used, and slow cooling stops them cracking.",
+   "variations": [
+    "Use lab-grown corundum and CZ for reliable results.",
+    "Use special stone-in-place investments with boric acid.",
+    "Lower the burnout peak to protect stones.",
+    "Tighten any loose stones with a pusher after casting."
+   ]
   }
  ]
 }

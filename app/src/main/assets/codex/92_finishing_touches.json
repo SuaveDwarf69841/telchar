@@ -15,7 +15,8 @@
     "Lubricant (oil or wax)"
    ],
    "materials": [
-    "Practice strip or band in silver or copper"
+    "Practice strip or band in silver or copper",
+    "Light oil for the milgrain wheel"
    ],
    "steps": [
     {
@@ -74,10 +75,12 @@
    "tips": [
     "Practise straight lines on flat strip before curves.",
     "Bright-cut along the inside of the milgrain to make it stand out.",
+    "Hold the milgrain wheel upright and roll with firm, even pressure so every bead is the same depth.",
     "History: milgrain framed Edwardian platinum and Art Deco settings, where tiny beads made fine edges look softer and lacier."
    ],
    "safety": [
-    "Secure the work so the tool can't slip into your hand."
+    "Secure the work so the tool can't slip into your hand.",
+    "Milgrain wheels are small and hardened; never force them sideways or they can snap and fly."
    ],
    "eras": [
     "edwardian",
@@ -95,7 +98,8 @@
    ],
    "practice": [
     "Roll milgrain along three straight copper strips with different wheel sizes.",
-    "Milgrain the top edge of a bezel round a set stone."
+    "Milgrain the top edge of a bezel round a set stone.",
+    "Milgrain round a curved edge and a straight edge on the same piece and check the beads stay evenly spaced on the curve."
    ],
    "checks": [
     "The beads are even in size and spacing all the way round.",
@@ -544,9 +548,385 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad milgrain: the wheel rolled with steady pressure keeps one even row of beads. Wobbling or lifting leaves a double or broken row.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ broken",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        20
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "c": [
+        36,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        42,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        48,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        54,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        60,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        66,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        72,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        78,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        84,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        90,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        96,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        102,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        108,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        114,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        120,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        126,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        132,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "t": "even single row",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        20
+       ],
+       "f": "gold",
+       "o": 0.9
+      },
+      {
+       "c": [
+        192,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        198,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        204,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        210,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        216,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        234,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        240,
+        100,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        246,
+        102,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        252,
+        102,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        258,
+        102,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        264,
+        102,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        270,
+        102,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        276,
+        102,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        282,
+        102,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "c": [
+        288,
+        102,
+        2.4
+       ],
+       "f": "text",
+       "o": 0.6
+      },
+      {
+       "t": "wobbled, broken",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "milgrain tool jewelry"
+   "vq": "milgrain tool jewelry",
+   "why": "A milgrain wheel has a ring of tiny cups around its rim. Rolled along a thin, even ridge of metal, each cup presses that ridge into a bead, so a smooth, consistent edge gives beads that are all the same size.",
+   "variations": [
+    "Use larger wheels for bold vintage borders and fine ones for delicate pieces.",
+    "Run milgrain along both edges of a band for a frame.",
+    "Milgrain the edge of a bezel after setting for a soft finish.",
+    "Combine with bright-cutting for Edwardian-style detail."
+   ]
   },
   {
    "id": "comfort-fit-band",
@@ -619,10 +999,12 @@
    ],
    "tips": [
     "Mark the seam with a scribe line inside so you can check it later.",
-    "Comfort fit slides over the knuckle more easily and can feel about a quarter size looser, so size the customer with a comfort-fit sizer if you can."
+    "Comfort fit slides over the knuckle more easily and can feel about a quarter size looser, so size the customer with a comfort-fit sizer if you can.",
+    "Shape the inside curve with a half-round file before polishing, checking the profile against a template."
    ],
    "safety": [
-    "Hold the band in tongs or a ring clamp when using the flex shaft inside it."
+    "Hold the band in tongs or a ring clamp when using the flex shaft inside it.",
+    "Thick bands get very hot during soldering and sizing; quench fully and test with a finger tap before gripping."
    ],
    "eras": [
     "modern"
@@ -639,7 +1021,8 @@
    ],
    "practice": [
     "Make a comfort-fit copper band in your own size.",
-    "Make two matching silver bands of different sizes."
+    "Make two matching silver bands of different sizes.",
+    "File the inside dome of a band using a half-round file, then check the profile with a cardboard template."
    ],
    "checks": [
     "The seam can't be seen inside or out.",
@@ -698,9 +1081,90 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad comfort fit: the inside domed evenly so the edges are softly rounded. A flat inside with sharp edges digs into the finger.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ comfort",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flat",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,80 L124,80 L124,120 Q82,104 40,120 Z",
+       "f": "gold"
+      },
+      {
+       "t": "domed inside",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        80,
+        84,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "flat inside, sharp edges",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Comfort-fit wedding bands jewelry tutorial"
+   "vq": "Comfort-fit wedding bands jewelry tutorial",
+   "why": "A domed inside means only a narrow line of metal touches the finger at a time, so the ring slides over the knuckle more easily and doesn't trap moisture. Rounding from both sides on the mandrel keeps the band parallel.",
+   "variations": [
+    "Court profile: domed inside and out.",
+    "Flat court: flat outside, domed inside.",
+    "Use heavy stock and forge it to shape for a dense, durable band.",
+    "Make bands from twisted or mokume stock for decoration."
+   ]
   },
   {
    "id": "brooch-findings",
@@ -773,10 +1237,12 @@
    ],
    "tips": [
     "Solder the joint and catch before any stones are set.",
-    "Use stainless or nickel-free steel pins on very large brooches if strength matters more than all-silver construction."
+    "Use stainless or nickel-free steel pins on very large brooches if strength matters more than all-silver construction.",
+    "Make the pin long enough to pass about 2 mm beyond the catch, so it can't slip out."
    ],
    "safety": [
-    "Keep the pin pointed away from you while filing."
+    "Keep the pin pointed away from you while filing.",
+    "Solder brooch joints and catches before hardening the pin; never heat a work-hardened pin stem, or it goes soft and bends into the wearer."
    ],
    "eras": [
     "roman",
@@ -796,7 +1262,8 @@
    ],
    "practice": [
     "Make a plain copper brooch with a riveted pin and hook catch.",
-    "Fit a safety catch to a silver brooch."
+    "Fit a safety catch to a silver brooch.",
+    "Make a pin from hardened wire and test it pushes cleanly through thick fabric ten times without bending."
    ],
    "checks": [
     "The brooch hangs face forward when pinned on.",
@@ -888,9 +1355,117 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad pin: the pin hardened and sprung so it presses up into the catch, with the point just past it. A soft or short pin drops out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ sprung",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ slack",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        70,
+        104,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M40,104 L120,100",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M116,96 L124,96 L124,104 Q120,108 116,104",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "sprung into catch",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        70,
+        104,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M196,104 L264,116",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M272,96 L280,96 L280,104 Q276,108 272,104",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "soft pin: drops out",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Brooch pins and catches jewelry tutorial"
+   "vq": "Brooch pins and catches jewelry tutorial",
+   "why": "The pin is a spring: hardened and held under tension in its catch, it presses the fabric so the brooch stays put. Setting the joint and catch above the centre of weight keeps the brooch upright instead of tipping forward.",
+   "variations": [
+    "Use a safety catch for valuable brooches.",
+    "Make a C-catch from bent wire for a vintage look.",
+    "Use a stick-pin with a clutch back for lapels.",
+    "Solder a hidden tube to take a removable pin."
+   ]
   },
   {
    "id": "balled-wire",
@@ -966,10 +1541,12 @@
    ],
    "tips": [
     "A ball about two to three times the wire's diameter is easiest to control.",
-    "Hammer a balled wire end flat to make a paddle."
+    "Hammer a balled wire end flat to make a paddle.",
+    "Hold the wire straight down in the flame so the ball forms centred on the end."
    ],
    "safety": [
-    "Molten balls can drop; work over the soldering block."
+    "Molten balls can drop; work over the soldering block.",
+    "Hold wire in insulated cross-lock tweezers; the heat runs up short wire fast and bare steel tweezers get hot enough to burn."
    ],
    "eras": [
     "bronze-age",
@@ -986,7 +1563,8 @@
    ],
    "practice": [
     "Ball 10 headpins of the same length so the balls match.",
-    "Make 50 pieces of shot of one size."
+    "Make 50 pieces of shot of one size.",
+    "Ball the ends of wires in three thicknesses and record how long the flame takes for each."
    ],
    "checks": [
     "Each ball is round and centred on the wire.",
@@ -1063,9 +1641,117 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad balling: wire end pointed down in a hot, focused flame so the ball forms centred. Heating from the side gives a lopsided, pitted ball.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ round",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lopsided",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        82,
+        50,
+        82,
+        110
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        82,
+        114,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "round, centred",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        238,
+        50,
+        238,
+        110
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M236,108 Q250,110 248,118 Q240,122 236,116 Z",
+       "f": "silver"
+      },
+      {
+       "c": [
+        244,
+        114,
+        1.2
+       ],
+       "f": "void"
+      },
+      {
+       "t": "lopsided, pitted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "balling wire torch head pins"
+   "vq": "balling wire torch head pins",
+   "why": "Surface tension pulls molten metal into the smallest shape it can take, a sphere. Holding the wire vertical lets the ball form straight down the wire's axis, and taking it out of the flame quickly stops the ball growing too heavy to stay on.",
+   "variations": [
+    "Ball fine silver or Argentium for clean, bright balls without firescale.",
+    "Make shot by melting scraps on charcoal for granulation and decoration.",
+    "Ball both ends of a wire for a simple bar or toggle.",
+    "Flatten balled ends with a hammer for paddle shapes."
+   ]
   },
   {
    "id": "cuff-bracelet",
@@ -1105,7 +1791,7 @@
     },
     {
      "t": "Anneal",
-     "d": "Anneal the whole cuff before forming."
+     "d": "Anneal the whole cuff evenly to a dull red before forming, then pickle and rinse so the bending is smooth and even."
     },
     {
      "t": "Form",
@@ -1142,10 +1828,12 @@
    ],
    "tips": [
     "Make a paper or copper mock-up first to check the fit.",
-    "A cuff should be put on and taken off sideways over the narrow part of the wrist."
+    "A cuff should be put on and taken off sideways over the narrow part of the wrist.",
+    "Leave a gap of about 25 to 30 mm at the opening for an average adult wrist."
    ],
    "safety": [
-    "Anneal and quench large pieces with long tongs."
+    "Anneal and quench large pieces with long tongs.",
+    "Bend the cuff over a rawhide mallet and mandrel, not across your knee; springing metal can snap back into your face."
    ],
    "eras": [
     "bronze-age",
@@ -1163,7 +1851,8 @@
    ],
    "practice": [
     "Make a copper cuff with a hammered texture.",
-    "Make a silver cuff with a stamped pattern."
+    "Make a silver cuff with a stamped pattern.",
+    "Make a paper cuff template, fit it on your wrist, then transfer the size to metal and check the opening is comfortable."
    ],
    "checks": [
     "Both ends match and are smooth to the touch.",
@@ -1267,9 +1956,108 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad cuff: edges and ends filed smooth and rounded, the opening sized to slip on side-on. Sharp corners scratch the wrist.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ comfortable",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ sharp",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,120 C40,60 124,60 124,120",
+       "s": "silver",
+       "w": 7
+      },
+      {
+       "c": [
+        40,
+        120,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        124,
+        120,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "rounded ends",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,120 C196,60 280,60 280,120",
+       "s": "silver",
+       "w": 7
+      },
+      {
+       "p": "M192,120 L200,124 M276,124 L284,120",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "sharp corners",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Cuff bracelets jewelry tutorial"
+   "vq": "Cuff bracelets jewelry tutorial",
+   "why": "A cuff stays on by fitting the wrist's oval shape and the narrow gap between the ends. Forming it oval and work-hardening it keeps it springy, so it can be flexed slightly to go on, then grips without sliding round.",
+   "variations": [
+    "Forge a heavy bar for a tapered, sculpted cuff.",
+    "Roll-print or etch the flat sheet before forming.",
+    "Pierce patterns for a lighter, openwork cuff.",
+    "Add a bezel-set stone in the centre after forming."
+   ]
   }
  ]
 }

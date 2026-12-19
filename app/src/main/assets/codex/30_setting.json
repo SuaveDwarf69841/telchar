@@ -115,13 +115,16 @@
    "tips": [
     "Cut a window in the back plate behind transparent stones to let light through and save metal.",
     "Put a bed of fine sawdust under porous or uneven-backed stones to lift them to height.",
+    "Push the bezel in at opposite points, north, south, east and west, before working the spaces between.",
+    "Check the bezel height with the stone in place: about a third of the stone height is enough to hold it without hiding it.",
     "Fine silver bezel is the forgiving choice for a first stone: it pushes easily and doesn't fire-stain. Sterling and gold bezels need thinning at the top.",
     "History: closed-back gold collets held foiled stones from the Renaissance to the early 1800s; rub-over bezels are older still, seen on Roman rings and Byzantine cabochons.",
     "A step bearing (a ring of wire soldered inside the bezel) raises a shallow stone to the right height without a tall wall.",
     "Tap the finished piece next to your ear: a silent stone is a set stone; a click means a gap somewhere."
    ],
    "safety": [
-    "Pushers slip: keep the other hand's fingers behind the work, not in front."
+    "Pushers slip: keep the other hand's fingers behind the work, not in front.",
+    "Wear safety glasses when trimming or filing the bezel edge."
    ],
    "eras": [
     "roman",
@@ -647,6 +650,131 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Bezel height: a wall just past the curve folds over smoothly; one that is too tall buckles when pushed.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        190,
+        146,
+        130,
+        7
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M203 146 Q203 96 255 90 Q307 96 307 146 Z",
+       "f": "mith",
+       "o": 0.25
+      },
+      {
+       "p": "M203 146 Q203 96 255 90 Q307 96 307 146",
+       "s": "mith",
+       "w": 1.3
+      },
+      {
+       "p": "M199 146 L199 96 L205 88 L201 82 L209 74",
+       "s": "metal",
+       "w": 3.5
+      },
+      {
+       "p": "M311 146 L311 96 L305 88 L309 82 L301 74",
+       "s": "metal",
+       "w": 3.5
+      },
+      {
+       "t": "wall buckles",
+       "x": 255,
+       "y": 66,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "too tall",
+       "x": 255,
+       "y": 172,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        146,
+        130,
+        7
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M33 146 Q33 96 85 90 Q137 96 137 146 Z",
+       "f": "mith",
+       "o": 0.25
+      },
+      {
+       "p": "M33 146 Q33 96 85 90 Q137 96 137 146",
+       "s": "mith",
+       "w": 1.3
+      },
+      {
+       "p": "M29 146 L29 118 Q30 112 38 109",
+       "s": "metal",
+       "w": 3.5
+      },
+      {
+       "p": "M141 146 L141 118 Q140 112 132 109",
+       "s": "metal",
+       "w": 3.5
+      },
+      {
+       "t": "just past the curve",
+       "x": 85,
+       "y": 66,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "about 1/3 of stone",
+       "x": 85,
+       "y": 172,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -673,6 +801,15 @@
      "url": "https://www.ganoksin.com/video/how-to-make-cabochon-bezel/",
      "by": "Ganoksin · Mechelle Lois · members"
     }
+   ],
+   "pf": [
+    3
+   ],
+   "why": "A bezel holds the stone because the metal wall is pushed past the widest point of the stone and over its curve. Fine silver or soft gold bends easily without springing back, so once the wall follows the curve the stone is locked in all round, with no single point taking the strain.",
+   "variations": [
+    "Use a step bezel or a bearing wire inside the wall for faceted stones that need a seat.",
+    "Roll the wall over with a rocker or hammer handpiece instead of a pusher for harder or thicker bezels.",
+    "Cut a scalloped or decorative top edge for a lighter look that still holds the stone."
    ]
   },
   {
@@ -776,13 +913,16 @@
    "tips": [
     "Platinum prongs are tougher; gold prongs need more thickness.",
     "Use a microscope or a 10× loupe for the final check.",
+    "Cut every seat at the same height so the stone sits level before you bend any prong.",
+    "Mark each prong at seat height with a scribed line before cutting, so every seat ends up at exactly the same level.",
     "History: claw settings appear in the 18th and 19th centuries, and Tiffany & Co. made the raised six-prong solitaire famous in 1886, lifting the stone to let light in from below.",
     "Six prongs are kinder to a round stone than four: if one wears or breaks, five still hold it.",
     "Open your prong pliers slowly and stop when the prong touches; more pressure after contact only cracks the girdle.",
     "A thin smear of bur lubricant on each prong shows where the bur has cut, so you can see the notches are level."
    ],
    "safety": [
-    "Wear eye protection when using burs."
+    "Wear eye protection when using burs.",
+    "Hold the piece firmly in a ring clamp or setting block; a slipping pusher can stab your hand."
    ],
    "eras": [
     "victorian",
@@ -1001,27 +1141,75 @@
     "The stone doesn't move when you push it.",
     "From the side, every prong tip sits just below the table and touches the crown."
    ],
-   "vq": "prong setting faceted stone tutorial"
+   "vq": "prong setting faceted stone tutorial",
+   "why": "A faceted stone is held by its girdle, the thin edge between crown and pavilion. A seat cut at matching angles in each prong cradles that edge so the pressure spreads along the facets instead of resting on one point. Closing opposite pairs pushes from both sides at once, so the stone stays centred and level.",
+   "variations": [
+    "V-prongs or double prongs protect the points of princess, pear and marquise cuts.",
+    "Six prongs hold large round stones more securely and look rounder; four show more of the stone.",
+    "Basket heads add a gallery ring that braces tall prongs against bending.",
+    "Claw tips can be rounded, pointed, flat-filed or shaped as tiny beads or leaves."
+   ]
   },
   {
    "id": "flush-setting",
    "discipline": "setting",
    "title": "Flush (gypsy) setting",
    "level": 3,
-   "time": "30–60 min per stone",
-   "summary": "In a flush (gypsy) setting the stone sits in a drilled hole with its table level with the surface, held by a fine rim of metal burnished over the girdle. It is sleek and very hard-wearing, which is why Victorian gentlemen's rings used it, but suits only hard, tough stones because the burnishing pressure is high.",
+   "time": "1–2 hours per stone",
+   "summary": "Flush or gypsy setting sinks a stone into the metal so its table sits level with the surface, held by a thin lip of metal burnished over the girdle. It's clean, modern and very secure, ideal for men's rings, bands and stones on solid surfaces. The challenge is the seat: deep enough, round enough and level enough that a few strokes of a burnisher do the rest.",
    "tools": [
-    "Twist drills",
-    "Ball and hart burs",
-    "Flat-faced flush-setting punch or burnisher",
-    "Graver for clean-up",
-    "Ring clamp or thermoplastic"
+    "Centre punch and pin vice",
+    "Drills ~1 mm and up",
+    "Ball (round) burs and a setting bur the stone's size",
+    "Flame or cone bur (optional)",
+    "Steel burnisher, slightly blunted, and a point burnisher",
+    "Wooden, brass or bone tool to level the stone",
+    "Ring clamp or ball vice",
+    "Calliper and loupe"
    ],
    "materials": [
-    "Metal at least 1.5 × stone depth thick",
-    "Hard faceted stones (Mohs 8+)"
+    "Metal thick enough for the whole stone depth plus a floor",
+    "Round faceted stone: diamond, sapphire, ruby, or CZ to practise"
    ],
    "steps": [
+    {
+     "t": "Choose the stone",
+     "d": "Flush setting presses metal hard against the girdle, so use tough stones: diamond, sapphire, ruby, spinel, CZ. Avoid emerald, tanzanite, topaz, opal and other brittle or cleavable stones."
+    },
+    {
+     "t": "Check the metal thickness",
+     "d": "The metal must be thicker than the stone is deep, so the culet sits inside the metal or just at the inside surface. On a ring, measure the shank where the stone will go."
+    },
+    {
+     "t": "Mark and drill",
+     "d": "Centre-punch, drill a ~1 mm pilot hole, then open it to about three-quarters of the stone's diameter, measured at the pavilion. People are usually surprised how big the hole is."
+    },
+    {
+     "t": "Cut the seat",
+     "d": "With a 90° setting bur (or a hart bur) 0.1–0.2 mm smaller than the girdle, cut the seat until the girdle will sit about 0.1–0.2 mm below the surface. Try the stone often: the table should end level with, or a hair below, the metal. Cut a little under the girdle size so the stone snaps in.",
+     "f": 0
+    },
+    {
+     "t": "Get the depth right",
+     "d": "Bur until the girdle sits about 0.5 mm below the metal surface, measured from the surface, not from any raised burr. That 0.5 mm of wall is the metal you'll burnish over."
+    },
+    {
+     "t": "Seat and level",
+     "d": "Press the stone in and level it with a wooden or brass tool. It should sit straight with the table parallel to the surface. A tilted stone stays tilted."
+    },
+    {
+     "t": "Burnish",
+     "d": "Set the burnisher in the metal about 1.5–2 mm from the stone, push down and rub towards the stone to roll the lip over the girdle. Work one side, then the opposite side, then the other two (north, south, east, west), checking the stone stays level, then go round in small overlapping strokes.",
+     "f": 1
+    },
+    {
+     "t": "Finish the edge",
+     "d": "Use a point burnisher to close the last gap tight to the girdle. Clean up the burnished ring with a fine abrasive wheel or by bright-cutting a small bevel round it."
+    },
+    {
+     "t": "Test",
+     "d": "Press the table with a brass tool and listen and look: no movement or click. Clean and check the girdle for chips under the loupe."
+    },
     {
      "t": "Drill a pilot",
      "d": "Centre-punch the position, then drill a pilot hole about 50% of the girdle diameter, straight down. A slight wobble here becomes a tilted stone, so use a drill press or brace the handpiece. Check from two sides that the hole is upright."
@@ -1029,11 +1217,6 @@
     {
      "t": "Open with a ball bur",
      "d": "Open the top of the hole with a ball bur close to the girdle size, cutting a shallow cone. This removes most of the metal so the setting bur only has to cut the final seat and doesn't chatter."
-    },
-    {
-     "t": "Cut the seat",
-     "d": "With a 90° setting bur (or a hart bur) 0.1–0.2 mm smaller than the girdle, cut the seat until the girdle will sit about 0.1–0.2 mm below the surface. Try the stone often: the table should end level with, or a hair below, the metal. Cut a little under the girdle size so the stone snaps in.",
-     "f": 0
     },
     {
      "t": "Snap in the stone",
@@ -1054,20 +1237,28 @@
    ],
    "specs": [
     [
-     "Seat Ø",
-     "Girdle − 0.1–0.2 mm"
+     "Through hole",
+     "≈ ¾ of stone Ø (at the pavilion)"
     ],
     [
-     "Pilot drill",
-     "≈ 50% girdle"
+     "Girdle depth",
+     "≈ 0.5 mm below the surface"
     ],
     [
-     "Metal depth",
-     "≥ 1.5 × stone depth"
+     "Burnisher start",
+     "1.5–2 mm from the stone"
     ],
     [
-     "Stones",
-     "Mohs 8+ only"
+     "Minimum seat left",
+     "≈ 0.3 mm"
+    ],
+    [
+     "Good stones",
+     "Diamond, corundum, spinel, CZ"
+    ],
+    [
+     "Avoid",
+     "Emerald, tanzanite, topaz, opal"
     ],
     [
      "Girdle below the surface",
@@ -1083,31 +1274,202 @@
     ]
    ],
    "pitfalls": [
-    "Soft stones fracture under burnishing pressure.",
-    "A seat that is too large leaves the stone loose; there is no way to add metal.",
+    "Hole too small, so the seat is shallow and the stone sits proud.",
+    "Measuring depth from a burr instead of the true surface.",
+    "Using only a setting bur, which clogs, chatters or tips the seat.",
+    "Burnishing all on one side so the stone tilts.",
+    "Brittle stones that chip when metal is pressed against them.",
     "Burnishing with a rough or unpolished tool leaves the rim scratched and dull.",
     "A pilot hole drilled at an angle tilts the seat and the stone.",
     "Cutting the seat too deep leaves the table below the metal so it looks sunk and dark.",
     "Metal too thin under the seat: the culet pokes through or the seat collapses as you burnish."
    ],
    "tips": [
-    "Flush settings are popular in men's rings and on modern minimalist pieces.",
+    "Flush settings on rings look best when several stones scatter across the band at different sizes.",
+    "Pre-finish and polish the piece before setting; there's little room to clean up afterwards.",
+    "A hammer handpiece with a flat tip can close a flush setting in hard metals like platinum where burnishing is hard work.",
+    "If the stone goes in too deep, raise the seat by burnishing the walls inwards a little rather than starting over.",
+    "Finish the burnished edge with a light polish and a bright-cut around the stone to hide any marks from the burnisher.",
     "History: the gypsy setting was the gentleman's choice in Victorian rings and signets, because it doesn't catch and stands up to wear.",
     "Tilt the burnisher about 10° toward the stone so the metal rolls onto the girdle instead of being pushed sideways.",
     "Thick, hard metals such as 18k and platinum hold a flush rim best; a thin silver band can't give enough grip.",
     "Rhodium-plated or high-polish pieces hide small burnishing marks; matt finishes show every scratch, so finish the texture first."
    ],
    "safety": [
-    "Eye protection for drilling and bur work."
+    "A slipping burnisher can gouge the hand holding the work; brace the piece in a clamp and cut towards the bench, not yourself."
    ],
    "eras": [
+    "victorian",
+    "modernist",
     "modern"
    ],
    "related": [
+    "bur-seats",
+    "bead-setting",
+    "star-setting",
+    "hammer-setting",
+    "gem-durability",
     "pave-setting",
     "prong-setting"
    ],
+   "prereqs": [
+    "drilling",
+    "bezel-setting"
+   ],
+   "practice": [
+    "Flush-set three 2 mm CZs in a 2 mm thick brass plate.",
+    "Flush-set a 3 mm stone in a ring band.",
+    "Flush-set a scatter of five stones of different sizes on a band."
+   ],
+   "checks": [
+    "The table is level with the surface and parallel to it.",
+    "The burnished lip is an even ring all the way round.",
+    "No gap shows between metal and girdle under the loupe.",
+    "The stone doesn't move under firm pressure.",
+    "No girdle or gap shows anywhere round the stone when viewed from the side."
+   ],
+   "why": "The stone sits in a seat cut exactly to its own shape, so it can't move sideways. Burnishing pushes a thin, continuous lip of metal over the girdle all the way round, like closing a tiny bezel made from the surface itself, so the stone is trapped from above on every side.",
+   "variations": [
+    "Gypsy setting on men's signet and band rings.",
+    "Star setting: flush setting with star-shaped bright cuts radiating from the stone.",
+    "Scatter or 'starry sky' settings with many small stones.",
+    "Flush setting in platinum with a hammer handpiece."
+   ],
    "figs": [
+    {
+     "cap": "Flush seat: through hole ≈ ¾ of the stone, girdle about 0.5 mm below the surface.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        60,
+        260,
+        90
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "p": "M110,60 L120,74 L200,74 L210,60 Z",
+       "f": "void"
+      },
+      {
+       "p": "M120,74 L145,150 L175,150 L200,74 Z",
+       "f": "void"
+      },
+      {
+       "p": "M118,66 L202,66 L160,140 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "l": [
+        220,
+        60,
+        220,
+        70
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "≈ 0.5 mm",
+       "x": 230,
+       "y": 50,
+       "c": "ember",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "hole ≈ ¾ Ø",
+       "x": 160,
+       "y": 165,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Burnish from 1.5–2 mm away towards the stone, working opposite sides in turn: north, south, east, west.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        30
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "c": [
+        160,
+        90,
+        52
+       ],
+       "s": "silver",
+       "w": 1,
+       "d": true
+      },
+      {
+       "p": "M160,40 L160,56",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M160,140 L160,124",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M210,90 L194,90",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "p": "M110,90 L126,90",
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "1",
+       "x": 160,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "2",
+       "x": 160,
+       "y": 158,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "3",
+       "x": 222,
+       "y": 94,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "4",
+       "x": 98,
+       "y": 94,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
     {
      "cap": "Flush (gypsy) setting: the girdle drops just below the surface and a fine lip of metal is burnished over it.",
      "w": 320,
@@ -1285,46 +1647,73 @@
      ]
     }
    ],
-   "prereqs": [
-    "drilling",
-    "bezel-setting"
-   ],
-   "practice": [
-    "Flush-set three cubic zirconias in a thick silver band.",
-    "Flush-set one stone in gold."
-   ],
-   "checks": [
-    "The table is level with the metal surface or slightly below it.",
-    "The burnished metal ring around the stone is even and bright.",
-    "The stone doesn't turn or move.",
-    "No girdle or gap shows anywhere round the stone when viewed from the side."
-   ],
-   "vq": "flush setting gypsy setting tutorial"
+   "vq": "gypsy flush setting tutorial burnisher"
   },
   {
    "id": "pave-setting",
    "discipline": "setting",
-   "title": "Bead and pavé setting",
+   "title": "Pavé setting",
    "level": 4,
-   "time": "Many hours",
-   "summary": "Pavé covers a surface with small stones held by tiny beads of metal raised from the surrounding metal with a graver. It is one of the most demanding settings, requiring precise layout, drilling, seat cutting and graver work.",
+   "time": "1–2 days for a first panel",
+   "summary": "Pavé ('paved') covers a surface with small stones held by tiny beads of metal raised from the surface, so the piece reads as a field of sparkle with almost no metal showing. This guide takes you through layout, drilling, seating, raising and shaping shared beads and the bright-cut border that frames the stones, for round stones of about 1–3 mm.",
    "tools": [
-    "Onglette and flat gravers",
-    "Beading tools (sized cups)",
-    "Setting burs",
-    "Micro drills",
-    "Microscope (strongly recommended)",
-    "Engraving block or ball vice"
+    "Dividers and a fine scriber",
+    "Pin vice and twist drills 0.5–1.5 mm",
+    "Flex shaft with round (ball) burs and 90° setting burs matched to the stone size",
+    "Square graver (#6), flat gravers (#39–#41), onglette (#1–#2)",
+    "Beading tools in a range of sizes and a beading block",
+    "Graver block or ball vice, shellac or setter's wax",
+    "Copper or brass stone pusher",
+    "Loupe 10× and a microscope or optivisor",
+    "Cutting oil"
    ],
    "materials": [
-    "Metal ≥ 1.2–1.5 mm thick",
-    "Calibrated melee stones (1–2 mm)"
+    "Metal at least 1.2–1.5 mm thick for 1.5–3 mm stones (gold, platinum or silver)",
+    "Calibrated round stones: diamond, sapphire, ruby, or CZ to practise",
+    "Brass or copper practice plate"
    ],
    "steps": [
     {
+     "t": "Choose stones and metal",
+     "d": "Pavé needs stones of one size and one cut, measured to ±0.05 mm. Diamond, sapphire and ruby are tough enough; soft or brittle stones chip under the graver. The metal must be thick enough that a seat at full stone depth still leaves a floor: at least the stone's depth plus a few tenths of a millimetre."
+    },
+    {
      "t": "Lay out the grid",
-     "d": "Draw a grid on the surface with a fine scribe or marker: rows offset like a honeycomb, stone centres one stone diameter plus 0.1–0.2 mm apart. Lay the actual stones on the surface on a thin film of wax to check the layout before you drill. Uneven spacing is impossible to hide later.",
+     "d": "Mark the centre of every stone with dividers. For a single row, space centres at stone diameter plus 0.1–0.2 mm; for a field, use an offset (honeycomb) grid so every stone has six neighbours. Leave at least 0.5 mm of metal beyond the outer stones for the border.",
      "f": 0
+    },
+    {
+     "t": "Drill pilot and through holes",
+     "d": "Centre-punch each mark lightly and drill a ~1 mm pilot hole, then open each hole to about 75% of the stone's diameter. Keep the drill upright and lubricated. Counter-sink the holes from the back later so dirt can wash out and light can get in."
+    },
+    {
+     "t": "Cut the seats",
+     "d": "With a round bur the size of the stone, cut each seat until the bur's widest point is just below the surface, then true the seat with a setting bur of the same size. The stone should drop in level with its table flush to the surface (stones under 3 mm) or just above it (larger stones). All tables must sit in one plane."
+    },
+    {
+     "t": "Clear between stones",
+     "d": "Use a small round bur or a round graver to join neighbouring seats slightly so the girdles nearly touch. The metal left between three or four stones will become the shared beads."
+    },
+    {
+     "t": "Seat the stones",
+     "d": "Press each stone in with a brass pusher until it 'clicks' and sits level. Check from the side with a loupe: a tilted stone looks dark and won't hold."
+    },
+    {
+     "t": "Raise the beads",
+     "d": "With a square or onglette graver, cut into the metal at each corner between stones and push a sliver of metal forward and up over the girdle. Raise the first bead on a stone only to touch, raise the opposite one fully, then finish the first. In a field, each bead often holds two to four stones at once.",
+     "f": 1
+    },
+    {
+     "t": "Round the beads",
+     "d": "Choose a beading tool whose cup matches the bead's base, set it on the raised sliver and rock it in a small circle with firm downward pressure. The sliver becomes a round bead that presses down on the girdle."
+    },
+    {
+     "t": "Cut the bright-cut border",
+     "d": "Cut a bright, angled facet round the edge of the panel with a flat graver, pushing to cut and polishing with the heel. Mitre the corners. This frames the stones and throws light (see bright-cutting)."
+    },
+    {
+     "t": "Clean up and check",
+     "d": "Remove stray slivers and burrs with an onglette, ultrasonic clean, and check every stone with a pin: a stone that turns or clicks is loose. Never polish pavé on a mop; at most a soft brush."
     },
     {
      "t": "Drill and cut seats",
@@ -1333,10 +1722,6 @@
     {
      "t": "Place the stones",
      "d": "Pick each stone up with a wax stick, drop it table-up into its seat and press it level with a flat pusher. Check from the side under the microscope: all tables at one height, no girdle above the surface."
-    },
-    {
-     "t": "Raise the beads",
-     "d": "With a sharp onglette graver held at a low angle, enter the metal between stones a short way back from the girdles and push forward and slightly up, raising a curl of metal that leans onto the crowns. In a honeycomb each bead holds two to four stones; each stone ends up with four beads. Raise one bead, then the one diagonally opposite, so the stone isn't pushed sideways."
     },
     {
      "t": "Form the beads",
@@ -1353,24 +1738,32 @@
    ],
    "specs": [
     [
-     "Girdle gap",
-     "0.1–0.2 mm"
+     "Stone sizes",
+     "1–3 mm typical; micro pavé under 1.3 mm"
     ],
     [
-     "Stones",
-     "1–2 mm melee"
+     "Centre spacing",
+     "Stone Ø + 0.1–0.2 mm"
     ],
     [
-     "Bead holds",
-     "2–3 stones"
+     "Through hole",
+     "≈ 75% of stone Ø"
     ],
     [
-     "Gravers",
-     "Onglette, flat"
+     "Table height",
+     "Flush (≤ 3 mm stones), slightly proud (> 3 mm)"
     ],
     [
-     "Magnification",
-     "10–20×"
+     "Beads per stone",
+     "4 for a row; shared in a field"
+    ],
+    [
+     "Metal thickness",
+     "≥ stone depth + 0.3 mm"
+    ],
+    [
+     "Border",
+     "≥ 0.5 mm beyond outer stones"
     ],
     [
      "Pilot drill",
@@ -1390,35 +1783,535 @@
     ]
    ],
    "pitfalls": [
-    "Uneven layout makes the field look messy and leaves weak beads.",
-    "Forcing beads too hard chips stone edges.",
+    "Stones at different heights, which looks uneven and leaves some stones unheld.",
+    "Seats cut too wide, so beads have nothing to push down on.",
+    "Raising beads from too close to the stone, so they snap off.",
+    "Holes not cleaned out from the back: stones go dull with trapped dirt.",
+    "Steel pushers, which chip girdles.",
     "Raising a bead from right beside the girdle leaves no metal behind it and the bead breaks off.",
     "Seats cut to different depths make a bumpy field that looks dull.",
     "A beading tool that is too large flattens the bead and leaves a ring mark round it.",
     "Drilling only blind holes: dirt packs under the stones and they go grey within months."
    ],
    "tips": [
-    "Practise raising beads on copper sheet before touching gold.",
-    "Micro-pavé uses the same method with stones under 1 mm under a microscope.",
+    "Set a practice plate of 20 CZs in brass before touching gold.",
+    "Sharpen and polish gravers before every session; a dull graver tears beads instead of cutting them.",
+    "Set the piece in shellac or setter's wax on a graver block so both hands are free and the work can turn.",
+    "Cast-in seats save time in production, but always re-cut them with a bur before setting.",
+    "Keep the work in a shellac stick or setting clamp so both hands stay free and the piece does not move while raising beads.",
     "History: pavé (French for paved) became a style in 18th-century France for paste and diamond pieces; the modern microscope-set version took off in the 1990s.",
     "French pavé and U-cut pavé cut a V or U-shaped notch beside each stone so more of the side shows; it is the same bead technique with extra graver work.",
     "Sharpen the onglette with a polished heel; a bright graver raises a bright bead and needs less polishing afterwards.",
     "Rest the heel of the graver hand on the block and push with the palm, not the fingers, for steady control."
    ],
    "safety": [
-    "Gravers slip: always cut away from your hand and keep it behind the graver tip."
+    "Gravers slip: always cut away from the hand holding the work, and keep a finger stop on the blade.",
+    "Wear eye protection when burring; tiny chips fly up towards your face at the microscope."
    ],
    "eras": [
     "georgian",
     "edwardian",
+    "art-deco",
     "modern"
    ],
    "related": [
+    "bead-setting",
+    "bright-cutting",
+    "micro-pave",
+    "halo-setting",
+    "bur-seats",
+    "graver-sharpening",
     "flush-setting",
     "hand-engraving",
     "channel-setting"
    ],
+   "prereqs": [
+    "bead-setting"
+   ],
+   "practice": [
+    "Set a single row of 10 × 2 mm CZs in a brass strip with four beads each.",
+    "Set a 4 × 4 honeycomb field of 1.5 mm CZs with shared beads.",
+    "Set a 3 × 6 field on a curved surface such as a ring shank."
+   ],
+   "checks": [
+    "All tables are in one plane: a straight edge laid across touches every table.",
+    "Every bead is round, the same size and touches the girdle.",
+    "No stone moves or clicks when pressed with a pin.",
+    "Light passes up through every stone from the back.",
+    "The bright-cut border is even with crisp mitred corners.",
+    "Every stone has four beads touching its crown, and none moves under a pin.",
+    "Bright-cut walls are straight, clean and mirror-bright."
+   ],
+   "why": "A bead is a tiny rivet head. Raising it from the metal beside the stone and rounding it pushes a small, hard dome down on the girdle from several sides at once, so the stone is trapped by many small contacts instead of a few large claws. Because one bead can hold several stones, very little metal is needed and the stones can sit almost touching.",
+   "variations": [
+    "Single-row pavé (line of stones down a band).",
+    "Honeycomb field pavé.",
+    "Micro pavé, with stones under about 1.3 mm, set under a microscope.",
+    "Cut-down (fishtail or French) pavé, with V-shaped cuts between stones.",
+    "Pavé on curved shanks and halos."
+   ],
    "figs": [
+    {
+     "cap": "Pavé layout: offset (honeycomb) grid of stone centres, each stone held by beads shared with its neighbours.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        60,
+        50,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        90,
+        50,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        120,
+        50,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        150,
+        50,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        180,
+        50,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        210,
+        50,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        75,
+        76,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        105,
+        76,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        135,
+        76,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        165,
+        76,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        195,
+        76,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        225,
+        76,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        60,
+        102,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        90,
+        102,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        120,
+        102,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        150,
+        102,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        180,
+        102,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        210,
+        102,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        75,
+        128,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        105,
+        128,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        135,
+        128,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        165,
+        128,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        195,
+        128,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        225,
+        128,
+        13
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        80.0,
+        67.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        90.0,
+        67.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        120.0,
+        67.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        150.0,
+        67.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        180.0,
+        67.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        210.0,
+        67.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        75.0,
+        93.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        105.0,
+        93.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        135.0,
+        93.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        165.0,
+        93.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        195.0,
+        93.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        205.0,
+        93.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        80.0,
+        119.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        90.0,
+        119.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        120.0,
+        119.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        150.0,
+        119.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        180.0,
+        119.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        210.0,
+        119.33333333333333,
+        3.2
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "stones",
+       "x": 300,
+       "y": 50,
+       "c": "mith",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "shared",
+       "x": 300,
+       "y": 90,
+       "c": "silver",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "beads",
+       "x": 300,
+       "y": 103,
+       "c": "silver",
+       "a": "e",
+       "z": 10
+      },
+      {
+       "t": "spacing = Ø + 0.1–0.2 mm",
+       "x": 160,
+       "y": 170,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Raising a bead: a graver cuts into the metal beside the stone and pushes a sliver forward over the girdle; a beading tool then rounds it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        110,
+        280,
+        30
+       ],
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "p": "M110,110 L130,140 L190,140 L210,110 Z",
+       "f": "void"
+      },
+      {
+       "p": "M100,100 L220,100 L160,140 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M40,60 L90,105",
+       "s": "steel",
+       "w": 6
+      },
+      {
+       "p": "M88,104 q10,-8 16,-2",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "graver",
+       "x": 40,
+       "y": 50,
+       "c": "steel",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M250,40 L240,90",
+       "s": "steel",
+       "w": 5
+      },
+      {
+       "p": "M228,96 A12,12 0 0 1 252,96",
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "beading tool",
+       "x": 245.0,
+       "y": 40,
+       "c": "steel",
+       "a": "s",
+       "z": 10
+      }
+     ]
+    },
     {
      "cap": "Pavé layout: stones in an offset grid with raised metal beads shared between neighbours.",
      "w": 320,
@@ -3130,39 +4023,68 @@
      ]
     }
    ],
-   "prereqs": [
-    "bead-setting"
-   ],
-   "practice": [
-    "Set a 3 × 3 grid of small stones in a copper plate.",
-    "Set a row of pavé stones on a ring."
-   ],
-   "checks": [
-    "Stones are evenly spaced and level.",
-    "Beads are round and the same size.",
-    "Every stone has four beads touching its crown, and none moves under a pin.",
-    "Bright-cut walls are straight, clean and mirror-bright."
-   ],
-   "vq": "pave setting bead setting tutorial"
+   "vq": "pave setting tutorial bead raising"
   },
   {
    "id": "channel-setting",
    "discipline": "setting",
    "title": "Channel setting",
    "level": 4,
-   "time": "2–5 h",
-   "summary": "A row of stones held girdle to girdle between two parallel metal walls. A groove cut into each wall grips the girdles, so no metal shows between stones. It is a classic for eternity bands.",
+   "time": "1–2 days",
+   "summary": "Channel setting holds a row of stones girdle to girdle between two parallel walls of metal, with no metal between them. It's smooth, snag-free and ideal for bands. This guide covers sizing the channel, cutting the bearing grooves so each stone snaps into both walls, spacing the stones a paper's width apart, and closing the walls evenly with a hammer handpiece.",
    "tools": [
-    "Hart and bearing burs",
-    "Channel-setting punches or hammer handpiece",
-    "Flat graver",
-    "Microscope"
+    "Dividers",
+    "Flex shaft with 70° or 45° setting burs (and small round burs)",
+    "Hammer handpiece with a bevelled tip, or a flat punch and chasing hammer",
+    "Onglette graver",
+    "Barrette needle file",
+    "Knife-edge pumice or silicone wheels",
+    "Brass pusher",
+    "Loupe and calliper"
    ],
    "materials": [
-    "Channel walls ≥ 0.8 mm thick",
-    "Calibrated stones of identical size"
+    "Channel mounting (cast or fabricated) in gold, platinum or silver",
+    "Calibrated round, princess or baguette stones of one size"
    ],
    "steps": [
+    {
+     "t": "Size the channel",
+     "d": "For round stones the inside width of the channel should be 90–95% of the stone's diameter: narrow enough that the girdle reaches into both walls, wide enough that the pavilions rest supported. The channel depth should be 75–100% of the stone's depth."
+    },
+    {
+     "t": "Mark the groove line",
+     "d": "Set dividers to the girdle height (a little below the top of the wall, so the table ends up flush for stones of 3 mm or less, slightly proud for bigger ones) and scribe a line along the inside of each wall as a depth guide.",
+     "f": 0
+    },
+    {
+     "t": "Cut the first wall",
+     "d": "With a 70° setting bur (or a 45° bur wiggled slightly), cut a shallow bearing groove along wall A at the scribed line, in small increments. Keep the groove the same height all along."
+    },
+    {
+     "t": "Cut the second wall",
+     "d": "Cut the groove in wall B so its top edge opens up towards the rim: the stone tips in on the A side and slides down into B. Test-fit the first stone; its girdle should sit in both grooves and its table should be level."
+    },
+    {
+     "t": "Space the stones",
+     "d": "Mark where each stone goes, leaving a gap between girdles about two sheets of paper thick. Stones that touch press on each other when the walls close and can chip.",
+     "f": 1
+    },
+    {
+     "t": "Seat all the stones",
+     "d": "Seat every stone and check from the side and the top: tables level and in a straight line, gaps even. Adjust any stone now; it's almost impossible later."
+    },
+    {
+     "t": "Close the walls",
+     "d": "With a bevelled hammer-handpiece tip held upright, tap along the top of each wall, pressing the metal down onto the crowns, working from one end to the other on alternate sides. Then lay the tip flatter to smooth the hammer marks."
+    },
+    {
+     "t": "Trim and true",
+     "d": "Straighten the inner edges of the walls with a barrette file and remove any flashing over the stones with an onglette."
+    },
+    {
+     "t": "Finish",
+     "d": "Smooth the wall tops with a knife-edge pumice wheel without rounding them over, then polish. Check every stone with a pin for movement."
+    },
     {
      "t": "Check the channel width",
      "d": "Measure every stone with a gauge. The inside width of the channel should be about 0.1–0.2 mm narrower than the girdle so each girdle bites into both walls, and all stones should be within about 0.05 mm of each other. Lay the stones in a row to check their total length fits the channel exactly."
@@ -3177,10 +4099,6 @@
      "d": "Spring the walls apart slightly with a flat tool, or tilt each stone so one side of the girdle enters a groove, then press the other side down until it snaps into the opposite groove. Stones should touch girdle to girdle, tables level, in a straight line."
     },
     {
-     "t": "Close the walls",
-     "d": "With a flat punch in a hammer handpiece or a pusher, press the top of each wall inward along its length a little at a time, alternating sides and working from the middle outward. The walls only need to close a fraction to lock the girdles."
-    },
-    {
      "t": "Clean the walls",
      "d": "Cut the top edges of both walls bright with a flat graver, keeping them parallel and the same width, then polish carefully with a soft wheel. Check under magnification that no stone moves and no girdle is chipped."
     },
@@ -3191,20 +4109,28 @@
    ],
    "specs": [
     [
-     "Walls",
-     "≥ 0.8 mm"
+     "Channel width (rounds)",
+     "90–95% of stone Ø"
     ],
     [
-     "Stone sizes",
-     "Identical, calibrated"
+     "Channel depth",
+     "75–100% of stone depth"
     ],
     [
-     "Groove depth",
-     "≈ 0.2–0.3 mm"
+     "Gap between stones",
+     "≈ 2 sheets of paper"
     ],
     [
-     "Closing",
-     "Alternate sides"
+     "Table height",
+     "Flush (≤ 3 mm), slightly proud (> 3 mm)"
+    ],
+    [
+     "Burs",
+     "70° setting bur (or 45°); avoid 90° hart and ball burs"
+    ],
+    [
+     "Wall thickness",
+     "≥ 0.6–0.8 mm at the top in gold"
     ],
     [
      "Channel width",
@@ -3220,31 +4146,214 @@
     ]
    ],
    "pitfalls": [
-    "Stones of slightly different sizes leave gaps or crack each other.",
-    "Hammering too hard chips girdles.",
+    "Channel too narrow: the metal scallops between stones.",
+    "Channel too wide: pavilions hang unsupported and stones rock.",
+    "Grooves at different heights on the two walls, so stones sit tilted.",
+    "Stones touching, so closing the walls chips girdles.",
+    "Hammering one wall all the way before the other, which squeezes the row sideways.",
     "A groove that wanders in height along the channel tilts every stone after the high spot.",
     "Thin walls bend outward under load and release the whole row.",
     "Open ends: the end stones slide out without a bar or prong to stop them.",
     "Stones forced together edge to edge chip each other's girdles."
    ],
    "tips": [
-    "Princess and baguette cuts make continuous lines; rounds give a scalloped look.",
+    "Cut all grooves for the whole row before seating any stones.",
+    "A round-bottomed channel is easier to keep even than a square one.",
+    "For princess and baguette stones, cut a groove for the pavilion corners and check the corners carefully: they're the weak point.",
+    "Use channel setting for bands that are worn every day; the stones are protected and don't catch on clothes.",
+    "Measure the whole row of stones together with a gauge before cutting the channel, as small size differences add up along the row.",
     "History: channel setting became fashionable in the Art Deco period, when calibré-cut stones made crisp lines of colour possible.",
     "Rest each stone in its groove before closing any wall: if the row doesn't fit perfectly loose, it won't fit closed.",
     "For a full eternity band, set stones from both sides of the ring towards the middle so the last gap is easy to reach."
    ],
    "safety": [
-    "Eye protection when burring and hammering."
+    "Hammer handpieces are loud and vibrate; wear hearing protection for long runs and take breaks.",
+    "Avoid channel setting brittle stones such as tanzanite, topaz or emerald: closing the walls stresses their girdles."
    ],
    "eras": [
     "art-deco",
+    "retro",
     "modern"
    ],
    "related": [
+    "invisible-setting",
     "pave-setting",
+    "hammer-setting",
+    "bur-seats",
+    "comfort-fit-band",
     "prong-setting"
    ],
+   "prereqs": [
+    "bezel-setting",
+    "measuring-marking"
+   ],
+   "practice": [
+    "Channel-set five 2.5 mm CZs in a straight brass channel.",
+    "Channel-set seven stones in a curved ring channel.",
+    "Channel-set three princess-cut CZs, protecting the corners."
+   ],
+   "checks": [
+    "Tables are level and in a straight line from end to end.",
+    "Gaps between stones are even and stones don't touch.",
+    "Walls are straight, the same height and not scalloped.",
+    "No stone moves when pressed with a pin from above or the side.",
+    "From the side, the top of each wall is parallel and even in width."
+   ],
+   "why": "Each stone is held by its girdle in two grooves, like a sliding door in its track. Because the walls are continuous, closing them puts the same even pressure on every stone at once, and the row of stones braces itself sideways, so no metal is needed between them.",
+   "variations": [
+    "Round brilliant channel bands.",
+    "Princess and baguette channels (square-cornered stones).",
+    "Bar setting: short metal bars between stones instead of continuous walls.",
+    "Graduated channels with stones that increase towards the centre."
+   ],
    "figs": [
+    {
+     "cap": "Channel cross-section: the girdle reaches into a bearing groove in each wall; channel width ≈ 90–95% of the stone.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        40,
+        60,
+        40,
+        90
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        240,
+        60,
+        40,
+        90
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M80,90 l10,4 l-10,4 z",
+       "f": "void"
+      },
+      {
+       "p": "M240,90 l-10,4 l10,4 z",
+       "f": "void"
+      },
+      {
+       "p": "M78,94 L242,94 L160,150 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M110,80 L210,80 L242,94 L78,94 Z",
+       "f": "mith",
+       "o": 0.4
+      },
+      {
+       "l": [
+        80,
+        165,
+        240,
+        165
+       ],
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "t": "90–95% of stone Ø",
+       "x": 160,
+       "y": 173,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "bearing groove",
+       "x": 160,
+       "y": 40,
+       "c": "muted",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Seen from above: stones girdle to girdle with a gap about two sheets of paper wide.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        60,
+        260,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        30,
+        112,
+        260,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        60,
+        90,
+        24
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        111,
+        90,
+        24
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        162,
+        90,
+        24
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        213,
+        90,
+        24
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "c": [
+        264,
+        90,
+        24
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "tiny gap between girdles",
+       "x": 160,
+       "y": 150,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
     {
      "cap": "Channel setting: a groove cut along both walls grips the girdles of a row of stones, with no metal between them.",
      "w": 320,
@@ -3516,21 +4625,7 @@
      ]
     }
    ],
-   "prereqs": [
-    "bezel-setting",
-    "measuring-marking"
-   ],
-   "practice": [
-    "Set a row of five square cubic zirconias in a channel.",
-    "Set a row of round stones in a channel ring."
-   ],
-   "checks": [
-    "Stones sit in a level, straight row with no gaps.",
-    "The channel walls are even and hold every stone.",
-    "No stone moves.",
-    "From the side, the top of each wall is parallel and even in width."
-   ],
-   "vq": "channel setting tutorial"
+   "vq": "channel setting round stones tutorial"
   },
   {
    "id": "tube-setting",
@@ -3565,12 +4660,16 @@
      "f": 0
     },
     {
+     "t": "Test the fit",
+     "d": "Drop the stone in. It should sit level, with the table just below the rim and an even band of metal above the girdle all round. Recut before setting if not."
+    },
+    {
      "t": "Roll the rim over",
      "d": "Seat the stone. Press a polished doming punch or a bezel-closing punch a little larger than the tube onto the rim and rotate it with firm, even pressure, or use a burnisher working round in small arcs. The rim rolls in evenly over the girdle. A hammer handpiece with a cupped tip does the same on heavy tube."
     },
     {
      "t": "Clean up",
-     "d": "File or cut the outside of the rim to a neat bevel with a flat graver, polish with a rubber wheel, then check under magnification for gaps and test the stone with a pin."
+     "d": "File or use a graver to make the outer rim of the tube crisp and even all round, then polish it without rounding the edge."
     }
    ],
    "specs": [
@@ -3602,25 +4701,31 @@
    "pitfalls": [
     "Thin tubes collapse instead of rolling over.",
     "Seats cut too deep leave the stone sunk and dark.",
+    "Using tubing with a wall too thick, so the setter cannot roll it over and ends up hammering it into a ragged lip.",
     "A rim filed unevenly before setting rolls over further on the thin side and tilts the stone.",
     "Too much rim above the girdle folds into a pleat instead of rolling smoothly.",
     "Seat cut off-centre: the wall is thin on one side and the rim cracks there."
    ],
    "tips": [
     "Tube settings are great for earring studs and for adding stones to forged pieces.",
+    "Choose tubing with a wall of at least 0.5 mm so there is enough metal to burnish over the stone.",
+    "Cut the seat inside the tube with a setting bur matched to the stone size so it sits level.",
+    "Support the tube in a ring clamp or pin vice while burnishing, so it does not bend under the pressure.",
     "Thin the outside of the rim slightly with a file before setting on heavy tube so it rolls over easily.",
     "Hold the punch upright; tipping it pushes one side down first and the stone tilts.",
     "Tube settings make tidy accents beside a larger stone, and are the quickest way to add a faceted stone to forged or cast work."
    ],
    "safety": [
-    "Eye protection when burring."
+    "Wear eye protection when burring: setting burs can snap and throw tiny metal chips straight up at your face.",
+    "Keep fingers clear of the spinning bur and let it stop before you change it."
    ],
    "eras": [
     "modern"
    ],
    "related": [
     "bezel-setting",
-    "prong-setting"
+    "prong-setting",
+    "tube-making"
    ],
    "figs": [
     {
@@ -3794,14 +4899,22 @@
    ],
    "practice": [
     "Set three 3 mm round cubic zirconias in tube before using a real stone.",
-    "Set one stone in a tube soldered onto a ring band."
+    "Set one stone in a tube soldered onto a ring band.",
+    "Make three tube settings of different wall thicknesses and set CZs in each, then compare how easily each one rolls over."
    ],
    "checks": [
     "The table of the stone is level and centred, not tilted.",
     "The tube's edge is smoothly rolled over all round.",
     "The stone doesn't move when you push on it with a fingernail."
    ],
-   "vq": "tube setting faceted stone tutorial"
+   "vq": "tube setting faceted stone tutorial",
+   "why": "Tubing gives a perfectly round bezel with a thick, even wall. A bur cuts a ledge inside it at the girdle height, and the extra wall above that ledge is what rolls inward over the stone, so the tube must be thick enough to move but thin enough to bend.",
+   "variations": [
+    "Flush-set a tube into a thicker shank for a low profile.",
+    "Drill windows in the tube wall to let more light into the stone.",
+    "Tilt the tube on a ring or earring post for a dynamic angle.",
+    "Use square tubing with a square seat for princess-cut stones."
+   ]
   }
  ]
 }

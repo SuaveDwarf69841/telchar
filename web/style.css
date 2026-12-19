@@ -33,8 +33,8 @@ button{font:inherit;color:inherit}
   .phone{width:100%;height:100dvh;min-height:0;border-radius:0;border:0;box-shadow:none}}
 
 /* tabs */
-.tabs{display:grid;grid-template-columns:repeat(4,1fr);background:var(--deep);border-top:1px solid var(--line);padding:6px 4px calc(8px + env(safe-area-inset-bottom))}
-.tabs a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;color:var(--muted);font:500 12px var(--body);min-height:44px}
+.tabs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;justify-items:center;background:var(--deep);border-top:1px solid var(--line);padding:6px 4px calc(8px + env(safe-area-inset-bottom))}
+.tabs a{width:100%;max-width:120px;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;color:var(--muted);font:500 12px var(--body);min-height:44px}
 .tabs svg{width:46px;height:28px;padding:4px 12px;border-radius:14px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
 .tabs a.on{color:var(--mith)}
 .tabs a.on svg{background:var(--mith);stroke:var(--void)}
@@ -262,6 +262,12 @@ select{font:16px var(--body);color:var(--ink);background:var(--panel);border:1px
 .phview{position:fixed;inset:0;z-index:60;background:rgba(2,4,8,.85);display:flex;align-items:center;justify-content:center;padding:16px}
 .phview .syswin{max-width:520px;width:100%;margin:0}.phview img{width:100%;max-height:60vh;object-fit:contain}
 .phview textarea{width:100%;box-sizing:border-box;margin:10px 0;min-height:60px;background:var(--deep,#0B1016);color:var(--text);border:1px solid var(--line);padding:8px;font:inherit}
+.fixit{margin:0 16px 8px;border:1px solid var(--line);background:color-mix(in srgb,var(--rose) 5%,transparent);padding:0}
+.fixit summary{cursor:pointer;padding:12px 14px;font-weight:600;list-style:none;position:relative;padding-right:34px}
+.fixit summary::after{content:"+";position:absolute;right:14px;top:10px;color:var(--rose);font:18px var(--mono)}
+.fixit[open] summary::after{content:"−"}
+.fixit p{margin:0 14px 8px;font-size:14px;line-height:1.5}
+.fixit div{padding:0 14px 12px}
 
 /* Recall answer buttons */
 .rcopt { display: flex; gap: 12px; align-items: center; width: calc(100% - 32px); margin: 6px 16px; padding: 12px 14px; text-align: left; font: inherit; color: var(--text, #E8EEF4);

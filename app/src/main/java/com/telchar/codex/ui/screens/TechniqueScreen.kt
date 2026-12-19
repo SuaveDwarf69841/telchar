@@ -183,7 +183,8 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                 }
             }
-            val stepFigs = t.steps.map { it.figure }.toSet()
+            if (t.why.isNotBlank()) item(key = "why") { Callout("Why it works", listOf(t.why), Forge.Mithril, "◆") }
+            val stepFigs = t.steps.map { it.figure }.toSet() + t.pitfallFigures
             val freeFigs = t.figures.filterIndexed { i, _ -> i !in stepFigs }
             if (freeFigs.isNotEmpty()) {
                 one { Section("Visual guide", color) }
@@ -382,6 +383,9 @@ fun TechniqueScreen(nav: Nav, id: String) {
             one("practice") { PracticeEntry(nav, t, color, Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
             if (t.pitfalls.isNotEmpty()) anchor("Failures")
             if (t.pitfalls.isNotEmpty()) one { Callout("Common failures", t.pitfalls, Forge.Ember, "✕") }
+            t.pitfallFigures.mapNotNull { t.figures.getOrNull(it) }.forEachIndexed { i, f ->
+                one("pf$i") { FigureView(f, Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) }
+            }
             val problems = codex.troublesFor(t.id)
             if (problems.isNotEmpty()) one("troubles") {
                 Column(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) {
@@ -396,7 +400,20 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                 }
             }
+            val fixes = codex.fixes.filter { t.id in it.ids }
+            if (fixes.isNotEmpty()) one("fixes") {
+                Section("Fix it", Forge.Rose)
+                Column(Modifier.padding(horizontal = 16.dp)) {
+                    fixes.forEach { f ->
+                        Plate(Modifier.padding(vertical = 4.dp), accent = Forge.Rose, onClick = { nav.fix() }, padding = 14.dp) {
+                            Text(f.symptom, style = MaterialTheme.typography.titleSmall, color = Forge.Text)
+                            Text(f.fix, style = MaterialTheme.typography.bodySmall, color = Forge.Muted)
+                        }
+                    }
+                }
+            }
             if (t.tips.isNotEmpty()) one { Callout("Master's notes", t.tips, Forge.Gold, "✦") }
+            if (t.variations.isNotEmpty()) one("variations") { Callout("Variations", t.variations, Forge.Silver, "≈") }
             } // focus
             if (t.safety.isNotEmpty()) anchor("Safety")
             if (t.safety.isNotEmpty()) one { Callout("Safety", t.safety, Forge.Rose, "!") }

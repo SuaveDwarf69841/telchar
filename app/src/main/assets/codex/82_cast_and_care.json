@@ -76,7 +76,8 @@
    ],
    "tips": [
     "Practise the move from flame to cap until it takes under a second.",
-    "Add a little extra metal to the button so there is enough pressure head."
+    "Add a little extra metal to the button so there is enough pressure head.",
+    "Soak the steam cap's pad in water and squeeze out the excess; dripping water can spatter molten metal."
    ],
    "safety": [
     "Face shield, leather gloves and apron.",
@@ -94,11 +95,14 @@
     "lost-wax-casting"
    ],
    "practice": [
-    "Steam-cast a small ring in silver."
+    "Steam-cast a small ring in silver.",
+    "Steam-cast a small pendant with a fine texture and check how much detail comes through.",
+    "Steam-cast the same small shape with a dry and a properly wet cap pad and compare how fully each fills."
    ],
    "checks": [
     "The ring filled completely.",
-    "The surface is smooth."
+    "The surface is smooth.",
+    "The casting is solid with no holes when the sprue is cut and filed."
    ],
    "figs": [
     {
@@ -201,9 +205,125 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad steam casting: the wet pad pressed down fast and firmly as soon as the metal is fully molten. Slow or hesitant pressing lets the metal freeze first.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ pressed fast",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ too slow",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        50,
+        60,
+        64,
+        60
+       ],
+       "f": "#E8E8E0",
+       "o": 0.6
+      },
+      {
+       "r": [
+        70,
+        76,
+        24,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "filled",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        206,
+        60,
+        64,
+        60
+       ],
+       "f": "#E8E8E0",
+       "o": 0.6
+      },
+      {
+       "r": [
+        226,
+        76,
+        24,
+        30
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "r": [
+        226,
+        76,
+        24,
+        12
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "froze before filling",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Steam casting jewelry tutorial"
+   "vq": "Steam casting jewelry tutorial",
+   "why": "A damp pad pressed over the hot flask turns its water to steam in an instant. That sudden pressure pushes the molten metal down into the investment cavity before it freezes, doing the job of a centrifuge or vacuum.",
+   "variations": [
+    "Use a jar lid lined with wet newspaper or a purpose-made steam caster.",
+    "Cast small, chunky pieces such as rings and pendants; avoid long, thin forms.",
+    "Combine with organic burnout for one-off natural castings.",
+    "Move to vacuum or centrifugal casting when you need finer detail."
+   ]
   },
   {
    "id": "half-bezel",
@@ -278,10 +398,12 @@
    "tips": [
     "Orient the walls along the finger for a ring, so the stone's open sides face out.",
     "For a rectangular stone, use straight tabs at the ends instead of curved walls.",
+    "Make the walls slightly taller than for a full bezel, since only two sides hold the stone.",
     "Half bezels show the stone's sides, so choose a stone with a clean, well-cut girdle; chips show at once."
    ],
    "safety": [
-    "Tape soft stones' tables while pushing; the pusher can slip."
+    "Tape soft stones' tables while pushing; the pusher can slip.",
+    "Saw the bezel opening with the piece clamped in a ring clamp; a thin half wall can snag the blade and jerk the work."
    ],
    "eras": [
     "modernist",
@@ -297,11 +419,13 @@
    ],
    "practice": [
     "Set an oval stone in a half bezel on a ring.",
-    "Make a pair of half-bezel earrings."
+    "Make a pair of half-bezel earrings.",
+    "Saw a half bezel on copper at three different opening widths and see which holds a cabochon securely while showing the most stone."
    ],
    "checks": [
     "The stone is held tightly by both sides.",
-    "The open sides are smooth and even."
+    "The open sides are smooth and even.",
+    "The stone doesn't rock when pressed on its open sides."
    ],
    "figs": [
     {
@@ -350,9 +474,115 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad half bezel: the two walls opposite each other and pushed down evenly. Walls off-centre let the stone slide out sideways.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ opposite",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ offset",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        22
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M60,88 Q56,100 60,112",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "p": "M104,88 Q108,100 104,112",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "walls opposite",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        22
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M216,88 Q212,100 216,112",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "p": "M228,80 Q238,76 248,80",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "not opposite: slides",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Half-bezel and tab setting jewelry tutorial"
+   "vq": "Half-bezel and tab setting jewelry tutorial",
+   "why": "Two curved walls on opposite sides grip the stone like a pair of fingers. They must be tall enough to wrap over the girdle, and pushing from the middle out keeps the walls tight along their whole length.",
+   "variations": [
+    "East-west settings turn the stone sideways across the finger.",
+    "Tab settings use bent sheet tabs instead of walls.",
+    "Combine half-bezels with claws at the open ends for extra security.",
+    "Bar rings use long half-bezels to hold a row of stones."
+   ]
   },
   {
    "id": "fire-gilding",
@@ -426,15 +656,17 @@
    ],
    "pitfalls": [
     "Mercury vapour causes severe, lasting poisoning; gilders historically suffered badly.",
-    "Old fire-gilded pieces can still give off mercury when heated: never torch them."
+    "Old fire-gilded pieces can still give off mercury when heated: never torch them.",
+    "Assuming an antique gilt piece is safe to repair with a torch; historic mercury gilding can release toxic vapour, so pieces go to a specialist conservator."
    ],
    "tips": [
     "For a gold finish today, use electroplating (vermeil) or keum-boo.",
     "When repairing old gilded pieces, avoid heat near the gilding and ask a conservator.",
+    "Learn to recognise fire gilding on old pieces by its warm, slightly matt look, so it can be cleaned gently and never heated.",
     "Ormolu (French gilt bronze) furniture mounts and Byzantine and medieval altar silver are classic fire-gilded work."
    ],
    "safety": [
-    "Never attempt mercury gilding.",
+    "Never attempt mercury gilding: mercury vapour causes serious, lasting harm. Learn the history only, and use safe methods such as keum-boo or plating.",
     "Don't heat or solder antique gilded pieces without knowing whether they are fire-gilded."
    ],
    "eras": [
@@ -449,10 +681,14 @@
    ],
    "prereqs": [],
    "practice": [
-    "Study this as history only; do not practise it."
+    "Study this as history only; do not practise it.",
+    "Visit a museum collection or catalogue and find three fire-gilded objects, noting their colour and where the gilding has worn.",
+    "Write a short note on why mercury gilding was banned and which modern processes (electroplating, PVD) replaced it."
    ],
    "checks": [
-    "You can recognise fire-gilded pieces by their soft colour and wear pattern."
+    "You can recognise fire-gilded pieces by their soft colour and wear pattern.",
+    "You can explain why fire gilding is no longer used and name safe modern alternatives.",
+    "You know to handle old gilded pieces gently and never heat them."
    ],
    "figs": [
     {
@@ -495,9 +731,108 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad gilding: fire gilding releases deadly mercury vapour, so the safe choice today is electroplating. Never heat mercury amalgam at the bench.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ plated",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ mercury",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "plating",
+       "x": 82,
+       "y": 104,
+       "c": "void",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "safe modern option",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M220,80 Q224,66 230,80 M240,80 Q244,62 250,80 M260,80 Q264,68 268,80",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "mercury vapour",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "fire gilding mercury history",
+   "why": "Gold dissolves in mercury to form a paste. Heated, the mercury boils off and leaves a thin, even, firmly bonded layer of gold. This made a durable gilt finish, but the mercury vapour is highly toxic, which is why it is now historical.",
+   "variations": [
+    "Modern alternatives include electroplating and gold leaf.",
+    "Keum-boo bonds gold foil to silver without mercury.",
+    "Depletion gilding enriches a surface's gold content without adding any.",
+    "Conservators study fire gilding to identify and care for antique pieces."
+   ],
    "heat": [
     [
      "Mercury boils off",
@@ -582,10 +917,12 @@
    ],
    "tips": [
     "Seed heads, small twigs, pine cones and leaves cast well.",
-    "Ask the investment maker for their organic burnout schedule."
+    "Ask the investment maker for their organic burnout schedule.",
+    "Coat delicate items with a thin layer of wax first so the investment doesn't break fine parts."
    ],
    "safety": [
-    "Organic burnout smokes heavily; vent the kiln outdoors."
+    "Organic burnout smokes heavily; vent the kiln outdoors.",
+    "Some seed pods, shells and bugs release irritant smoke or spores when burned out; wear a respirator and never burn out treated or painted material."
    ],
    "eras": [
     "art-nouveau",
@@ -600,11 +937,14 @@
     "lost-wax-casting"
    ],
    "practice": [
-    "Cast a twig and a seed pod."
+    "Cast a twig and a seed pod.",
+    "Cast a leaf coated in a thin layer of wax and compare its detail with an uncoated one.",
+    "Burn out a small dried seed pod in a test flask and inspect the cavity for ash left behind before casting."
    ],
    "checks": [
     "Fine natural detail is visible in the metal.",
-    "The piece filled completely."
+    "The piece filled completely.",
+    "No ash or investment is left trapped in fine crevices after cleaning."
    ],
    "figs": [
     {
@@ -662,9 +1002,111 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad organic model: a dry twig or seed pod, sealed, sprued at the thick end, burned out longer. Green material leaves ash and the cast comes out pitted.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ dry",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ green",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M60,130 L70,90 L62,70 M70,90 L90,70 M70,104 L100,96",
+       "s": "#8A6A40",
+       "w": 4
+      },
+      {
+       "t": "dry, sealed",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M216,130 L226,90 L218,70 M226,90 L246,70 M226,104 L256,96",
+       "s": "green",
+       "w": 4
+      },
+      {
+       "c": [
+        222,
+        110,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        236,
+        84,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        248,
+        100,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "t": "green: ash pits",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "casting natural objects jewelry"
+   "vq": "casting natural objects jewelry",
+   "why": "Natural material burns away in the kiln and leaves an exact hollow in the investment. Longer burnouts and clearing out the ash leave a clean cavity, so the metal copies every vein and texture.",
+   "variations": [
+    "Coat fragile flowers with wax to strengthen them before investing.",
+    "Use dried seed pods, twigs and pine cones for sturdy, textured castings.",
+    "Combine organic forms with carved wax elements in one model.",
+    "Electroforming is an alternative for organic shapes that won't burn out cleanly."
+   ]
   },
   {
    "id": "jewellery-cleaning",
@@ -741,10 +1183,12 @@
    ],
    "tips": [
     "Tell customers to take rings off for cleaning, gardening and the gym.",
-    "Store pieces separately so harder stones don't scratch softer ones."
+    "Store pieces separately so harder stones don't scratch softer ones.",
+    "Use a soft toothbrush and warm soapy water for most pieces; it is safe for almost every stone."
    ],
    "safety": [
-    "Steam cleaners are hot under pressure; hold work in tweezers."
+    "Steam cleaners are hot under pressure; hold work in tweezers.",
+    "Never put opals, pearls, emeralds or glued stones in an ultrasonic; the vibration and heat can crack them or loosen settings."
    ],
    "eras": [
     "modern"
@@ -757,7 +1201,8 @@
    "prereqs": [],
    "practice": [
     "Clean three different pieces: a plain silver ring, a diamond ring and a pearl strand, using the right method for each.",
-    "Check a stone-set ring for loose stones before and after cleaning."
+    "Check a stone-set ring for loose stones before and after cleaning.",
+    "Make a cleaning chart for your own jewellery box: list each piece, its stones, and the safe cleaning method for each."
    ],
    "checks": [
     "No soap film or polish residue is left in claws or settings.",
@@ -987,9 +1432,132 @@
        "z": 11
       }
      ]
+    },
+    {
+     "cap": "Good vs bad cleaning: check each stone before the ultrasonic. Emeralds, opals, pearls and fracture-filled stones crack or lose their filling in it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ safe stone",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ unsafe stone",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        80,
+        84,
+        50
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "r": [
+        42,
+        98,
+        80,
+        30
+       ],
+       "f": "blue",
+       "o": 0.35
+      },
+      {
+       "p": "M70,104 L94,104 L88,96 L76,96 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "diamond: fine",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        80,
+        84,
+        50
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "r": [
+        198,
+        98,
+        80,
+        30
+       ],
+       "f": "blue",
+       "o": 0.35
+      },
+      {
+       "p": "M226,104 L250,104 L244,96 L232,96 Z",
+       "f": "green",
+       "o": 0.8
+      },
+      {
+       "p": "M234,98 l6,4 l4,-4",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "emerald: cracked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Cleaning and caring for finished pieces jewelry tutorial"
+   "vq": "Cleaning and caring for finished pieces jewelry tutorial",
+   "why": "Each cleaning method relies on a different force: soap dissolves grime, ultrasonic vibration shakes it loose, steam blasts it away. Hard, stable stones tolerate all three; soft, porous or heat-sensitive stones need only gentle soap and water.",
+   "variations": [
+    "Use a soft toothbrush and mild soap for everyday cleaning.",
+    "Polishing cloths remove silver tarnish without chemicals.",
+    "Store silver with anti-tarnish strips in sealed bags.",
+    "Professional cleaning should include checking claws and settings."
+   ]
   }
  ]
 }

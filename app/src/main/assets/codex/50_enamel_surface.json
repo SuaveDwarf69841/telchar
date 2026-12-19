@@ -111,7 +111,8 @@
    ],
    "tips": [
     "Keep a sample board of every colour on copper and on silver: transparents look very different over each.",
-    "Use enamelling (IT) solder for joins near enamel, and fire enamel after all soldering."
+    "Use enamelling (IT) solder for joins near enamel, and fire enamel after all soldering.",
+    "Wash enamel until the water runs clear: fine dust left in it makes transparent colours cloudy."
    ],
    "safety": [
     "Wear a dust mask when sifting; glass powder is a lung hazard.",
@@ -206,6 +207,141 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad firing: pull the piece as soon as it's glossy all over. Underfired enamel is sugary and rough; overfired colours burn and thin at the edges.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ glossy",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ underfired",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M36,110 Q82,80 128,110 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "smooth gloss",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M192,110 Q238,80 284,110 Z",
+       "f": "mith",
+       "o": 0.4
+      },
+      {
+       "c": [
+        206,
+        104,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        216,
+        101,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        226,
+        98,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        236,
+        104,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        246,
+        101,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        256,
+        98,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        266,
+        104,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        276,
+        101,
+        1.5
+       ],
+       "f": "text"
+      },
+      {
+       "t": "sugary, underfired",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -222,7 +358,14 @@
     "No dark spots or bare patches show.",
     "The piece is flat, with no cracks thanks to the counter enamel."
    ],
-   "vq": "enameling basics kiln firing"
+   "vq": "enameling basics kiln firing",
+   "why": "Enamel is glass that melts onto metal and fuses to its oxide layer. Glass and metal shrink differently as they cool, so a matching coat on the back balances the stress, and thin even layers fuse fully without crawling or cracking.",
+   "variations": [
+    "Kiln firing gives even heat and the most control; torch firing suits small pieces and beads.",
+    "Transparent enamels over engraved or textured metal give depth; opaques give flat colour.",
+    "Sift dry enamel through a mesh for broad coats, or wet-pack it with a brush for detail.",
+    "Champlevé, cloisonné and plique-à-jour all build on these same basics."
+   ]
   },
   {
    "id": "cloisonne",
@@ -299,13 +442,17 @@
    ],
    "pitfalls": [
     "Wires that fall over during firing: design curves, avoid long straight runs.",
-    "Under-filled cells leave hollows after stoning."
+    "Under-filled cells leave hollows after stoning.",
+    "Leaving finger grease on the base before packing enamel, so it crawls away from the wires and leaves bare spots."
    ],
    "tips": [
-    "Chinese cloisonné vases use copper bodies and very thick wires; jewellery uses thinner wires."
+    "Chinese cloisonné vases use copper bodies and very thick wires; jewellery uses thinner wires.",
+    "Fire the cells several times in thin layers rather than filling them in one go; thick layers crack.",
+    "Keep the wires slightly higher than the final enamel level, so they can be stoned flush."
    ],
    "safety": [
-    "Use a mask when stoning dry; stone wet when possible."
+    "Use a mask when stoning dry; stone wet when possible.",
+    "Use kiln gloves and a long fork to load and unload the kiln, and stand to one side of the door."
    ],
    "eras": [
     "byzantine",
@@ -313,7 +460,8 @@
    ],
    "related": [
     "enamel-basics",
-    "champleve"
+    "champleve",
+    "wet-packing"
    ],
    "figs": [
     {
@@ -649,14 +797,22 @@
    ],
    "practice": [
     "Bend fine silver cloison wire into a simple flower and fire it into a base coat.",
-    "Fill the cells with three colours and stone them flat."
+    "Fill the cells with three colours and stone them flat.",
+    "Make a test plate with one long straight cloison and one curved one, fire it, and see which stays upright."
    ],
    "checks": [
     "Wires stand upright and are fully held in the enamel.",
     "Each cell is filled flush with the wire tops.",
     "No enamel colour runs into the next cell."
    ],
-   "vq": "cloisonne enamel tutorial"
+   "vq": "cloisonne enamel tutorial",
+   "why": "The cloisons divide the enamel into cells, so each colour stays exactly where it is packed and the wire line reads as crisp drawing. A fired base coat grips the wires as it softens, and repeated thin fillings fuse into a solid layer that can be stoned flat and level with the wire tops.",
+   "variations": [
+    "Fine silver or gold cloisons resist firescale; copper wires darken and give a softer line.",
+    "Shippo-style Japanese work hides the wires (musen) or removes them before the final firing.",
+    "Raise the cells over a domed base for beads and lockets.",
+    "Mix opaque and transparent enamels in neighbouring cells for depth."
+   ]
   },
   {
    "id": "champleve",
@@ -727,13 +883,17 @@
    ],
    "pitfalls": [
     "Uneven recess depth gives uneven colour in transparents.",
-    "Undercut walls trap air bubbles."
+    "Undercut walls trap air bubbles.",
+    "Leaving the recess floor rough from the graver or etch, so light scatters and transparent colours look muddy."
    ],
    "tips": [
-    "Celtic and medieval champlevé used red enamel on bronze; Limoges perfected it on copper."
+    "Celtic and medieval champlevé used red enamel on bronze; Limoges perfected it on copper.",
+    "Make the recesses flat-bottomed and at least 0.3 mm deep so the enamel has room to sit level.",
+    "Counter-enamel the back of thin pieces so the enamel on the front doesn't warp the metal."
    ],
    "safety": [
-    "Etching safety applies."
+    "Etching uses corrosive chemicals; wear gloves and goggles, work in a ventilated space, and neutralise and dispose of used etchant properly.",
+    "Use a kiln fork and heatproof gloves when firing, and rest hot pieces on a trivet, not the bench."
    ],
    "eras": [
     "celtic",
@@ -794,6 +954,98 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad champlevé: cells cut with flat floors and the same depth. A sloping floor fires thin, pale enamel at one end and thick, dark at the other.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ level",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ sloped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        46,
+        90,
+        72,
+        16
+       ],
+       "f": "blue"
+      },
+      {
+       "t": "level floor, even colour",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M202,90 L274,90 L274,98 L202,112 Z",
+       "f": "blue"
+      },
+      {
+       "t": "sloping: uneven colour",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -802,14 +1054,22 @@
    ],
    "practice": [
     "Etch or engrave recesses in a copper square and fill them with three colours.",
-    "Make a silver champlevé pendant with transparent enamel."
+    "Make a silver champlevé pendant with transparent enamel.",
+    "Engrave three recesses of 0.3, 0.5 and 0.8 mm depth in copper and fill each with the same transparent colour to compare shade."
    ],
    "checks": [
     "Enamel fills each recess flush with the metal after stoning.",
     "There are no bubbles, pits or low spots.",
     "Metal surfaces between the cells are clean and bright."
    ],
-   "vq": "champleve enamel"
+   "vq": "champleve enamel",
+   "why": "Enamel sits in recesses cut into the metal, so the metal walls frame each colour and protect its edges. With transparents, the floor of the recess shows through, which is why its depth and finish change the colour you see.",
+   "variations": [
+    "Etch recesses with ferric chloride on copper or ferric nitrate on silver instead of cutting them.",
+    "Cast champlevé blanks with the recesses already in the model.",
+    "Basse-taille: engrave the floor with a pattern that shimmers through transparent enamel.",
+    "Photo-etch resist gives very fine, repeatable recesses for production."
+   ]
   },
   {
    "id": "plique-a-jour",
@@ -875,13 +1135,17 @@
    ],
    "pitfalls": [
     "Cells too wide: enamel sags or never bridges.",
-    "Heavy coats crack on cooling."
+    "Heavy coats crack on cooling.",
+    "Removing the backing too early, before the enamel has fully bridged every cell, so whole cells drop out."
    ],
    "tips": [
-    "Start with tiny cells in a pierced fine silver sheet before attempting filigree frames."
+    "Start with tiny cells in a pierced fine silver sheet before attempting filigree frames.",
+    "Keep cells small, under about 5 mm across, so surface tension holds the enamel while it fires.",
+    "Fire plique-à-jour on a sheet of mica or copper foil that peels off once the enamel has fused."
    ],
    "safety": [
-    "Ferric chloride stains and corrodes: gloves and eye protection."
+    "Ferric chloride stains and corrodes: gloves and eye protection.",
+    "Lift fired pieces from the kiln with a fork and let them cool on a trivet, as the enamel stays hot a long time."
    ],
    "eras": [
     "art-nouveau"
@@ -1060,6 +1324,167 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad plique-à-jour: small cells under about 5 mm that the enamel can bridge. Large cells won't hold the enamel and it drops through.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ small cells",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ too wide",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        42,
+        80,
+        18,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        62,
+        80,
+        18,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        82,
+        80,
+        18,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        102,
+        80,
+        18,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        43,
+        81,
+        16,
+        38
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "r": [
+        63,
+        81,
+        16,
+        38
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "r": [
+        83,
+        81,
+        16,
+        38
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "r": [
+        103,
+        81,
+        16,
+        38
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "t": "small cells, filled",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        80,
+        84,
+        40
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        197,
+        81,
+        30,
+        10
+       ],
+       "f": "green",
+       "o": 0.6
+      },
+      {
+       "t": "cell too big: dropped",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1067,12 +1492,23 @@
     "filigree-soldering"
    ],
    "practice": [
-    "Pierce a small frame and fill the openings with transparent enamel."
+    "Pierce a small frame and fill the openings with transparent enamel.",
+    "Make a test strip with cells of 2, 4 and 6 mm and see which sizes hold the enamel when fired.",
+    "Fill a single 3 mm cell on mica, fire it, then peel off the mica and hold it to the light to check for bubbles and cracks."
    ],
    "checks": [
-    "Each cell is fully filled and the enamel is clear like stained glass."
+    "Each cell is fully filled and the enamel is clear like stained glass.",
+    "Light passes evenly through every cell, with no cracks or cloudy patches.",
+    "The metal frame is clean and bright on both sides, with no enamel on top of the wires."
    ],
-   "vq": "plique a jour enamel"
+   "vq": "plique a jour enamel",
+   "why": "Molten glass is held in each open cell by surface tension, the same pull that lets water bridge a small loop. Narrow cells and thin, frequent firings keep the glass from sagging, and enamel on both faces of the frame locks it in place.",
+   "variations": [
+    "Mica or copper-foil backing supports the enamel while firing, then is removed.",
+    "Capillary method: fill small cells without any backing, relying on surface tension alone.",
+    "Pierced-sheet frames suit bold cells; filigree frames give lacy, Russian-style work.",
+    "Use pale, clear colours where light passes through thin sections, deeper colours in larger cells."
+   ]
   },
   {
    "id": "repousse",
@@ -1089,7 +1525,8 @@
     "Heat gun or torch for pitch"
    ],
    "materials": [
-    "Annealed sheet: copper, silver, gold 0.5–0.8 mm"
+    "Annealed sheet: copper, silver, gold 0.5–0.8 mm",
+    "Chaser pitch, plus solvent or oil for cleaning it off"
    ],
    "steps": [
     {
@@ -1138,14 +1575,17 @@
    ],
    "pitfalls": [
     "Stretching too far in one go tears the sheet.",
-    "Air pockets under the sheet in pitch cause collapse."
+    "Air pockets under the sheet in pitch cause collapse.",
+    "Working the sheet without re-annealing often enough, so it work-hardens, stops moving and starts to crack."
    ],
    "tips": [
-    "Practise on 0.6 mm copper.",
-    "Pitch can be removed with mineral spirits or by gently burning off."
+    "Practise on 0.6 mm copper: it is soft enough to move easily and thick enough not to tear while you learn.",
+    "Pitch can be removed with mineral spirits or by gently burning off.",
+    "Work from both sides in turns, refilling the pitch each time, so the form grows gradually without thinning one area."
    ],
    "safety": [
-    "Heated pitch fumes are irritating: ventilate and do not burn pitch to smoke."
+    "Heated pitch fumes are irritating: ventilate and do not burn pitch to smoke.",
+    "Warm pitch gently with a soft flame; overheated pitch can catch fire."
    ],
    "eras": [
     "bronze-age",
@@ -1245,6 +1685,85 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad repoussé: push the form out gradually over the whole area, annealing often. Driving one spot deep stretches it thin and tears it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ gradual",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ torn",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,120 Q82,60 134,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "even, gradual",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,120 L226,118 Q238,40 250,118 L290,120",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        238,
+        62,
+        4
+       ],
+       "f": "void"
+      },
+      {
+       "t": "driven deep: torn",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1253,13 +1772,22 @@
    ],
    "practice": [
     "Raise a simple dome from the back of a copper square set in pitch.",
-    "Make a leaf in repoussé and chase the details from the front."
+    "Make a leaf in repoussé and chase the details from the front.",
+    "Chase a straight line, a curve and a circle on a copper square in pitch, keeping the tracer moving at an even pace."
    ],
    "checks": [
     "The relief is smooth and even, without cracks or thin spots.",
-    "The outline is crisp."
+    "The outline is crisp.",
+    "The back of the piece is clean, with no pitch left in the hollows."
    ],
-   "vq": "repousse metal tutorial"
+   "vq": "repousse metal tutorial",
+   "why": "Pitch holds the sheet firmly yet gives way under each blow, so the metal stretches into the pitch rather than bending. Working from the back pushes up volume; flipping and chasing from the front then sharpens the edges against the pitch's support.",
+   "variations": [
+    "Work over lead, wood or leather for quick, softer forms without pitch.",
+    "Raise very high relief by flipping many times and annealing between rounds.",
+    "Combine with piercing to make open repoussé panels.",
+    "Thin copper foil suits quick practice; heavier sheet holds deeper relief."
+   ]
   },
   {
    "id": "chasing",
@@ -1275,7 +1803,8 @@
     "Ring clamp"
    ],
    "materials": [
-    "Annealed sheet or formed piece"
+    "Annealed sheet or formed piece",
+    "Light oil to stop pitch sticking to the back of the sheet"
    ],
    "steps": [
     {
@@ -1324,13 +1853,17 @@
    ],
    "pitfalls": [
     "Tools with sharp edges cut the metal instead of pushing it.",
-    "Heavy blows punch through."
+    "Heavy blows punch through.",
+    "Holding the tool at too steep an angle when tracing, so it digs in and leaves a jagged, stepped line instead of a smooth one."
    ],
    "tips": [
-    "Make your own tools from tool steel rod: shape, harden and temper to a straw colour."
+    "Make your own tools from tool steel rod: shape, harden and temper to a straw colour.",
+    "Hold the chaser tilted slightly back so it walks along the line with each light tap.",
+    "Set the work firmly in warm pitch so it is supported everywhere; unsupported metal bounces and blurs the line."
    ],
    "safety": [
-    "Secure the piece well; slipping tools injure the holding hand."
+    "Secure the piece well; slipping tools injure the holding hand.",
+    "Wear ear protection for long chasing sessions; constant hammering damages hearing."
    ],
    "eras": [
     "art-nouveau",
@@ -1338,7 +1871,8 @@
    ],
    "related": [
     "repousse",
-    "hand-engraving"
+    "hand-engraving",
+    "pitch-work"
    ],
    "figs": [
     {
@@ -1600,7 +2134,14 @@
     "The depth is even along each line.",
     "The background texture is even."
    ],
-   "vq": "chasing metal pitch tutorial"
+   "vq": "chasing metal pitch tutorial",
+   "why": "Chasing tools push metal rather than cut it. A smooth, polished face moves the surface down and sideways, and the pitch underneath supports the sheet so the push forms a crisp line or sunk ground instead of a dent all the way through.",
+   "variations": [
+    "Liners trace lines; planishers smooth; matting tools texture the background.",
+    "Walk a liner with the tool tilted slightly back for a continuous line.",
+    "Chase cast pieces to sharpen detail lost in casting.",
+    "Make your own tools from tool steel to get the profiles you need."
+   ]
   },
   {
    "id": "hand-engraving",
@@ -1670,13 +2211,17 @@
    ],
    "pitfalls": [
     "A dull graver skids and scratches.",
-    "Raising the hand too steeply digs in and breaks tips."
+    "Raising the hand too steeply digs in and breaks tips.",
+    "Transferring the design with a heavy scribed line, so the guide scratch is deeper than the cut and shows after finishing."
    ],
    "tips": [
-    "Pneumatic gravers (GraverMax and similar) shorten the learning curve for hard metals."
+    "Pneumatic gravers (GraverMax and similar) shorten the learning curve for hard metals.",
+    "Practise straight lines and curves on copper plate for weeks before engraving finished work.",
+    "Keep the graver sharp and touch up the face often; most slips come from a dull point."
    ],
    "safety": [
-    "Keep your holding hand behind the graver tip at all times; slips cut deeply."
+    "Keep your holding hand behind the graver tip at all times; slips cut deeply.",
+    "Store gravers point-down in a rack or with point protectors; a loose graver on the bench is easy to grab by the wrong end."
    ],
    "eras": [
     "roman",
@@ -1748,6 +2293,97 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad engraving: a sharp, polished graver held at a steady angle cuts a bright, even line. A dull graver or changing angle leaves a dull, wavy, stepped cut.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ sharp",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ dull",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M40,105 Q82,95 124,105",
+       "s": "text",
+       "w": 2.5
+      },
+      {
+       "t": "bright, even cut",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M196,105 L210,101 L214,107 L232,99 L238,106 L256,100 L262,108 L280,103",
+       "s": "muted",
+       "w": 2
+      },
+      {
+       "t": "dull, stepped",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1764,7 +2400,14 @@
     "Line depth is even along the cut.",
     "Curves are smooth, with no stepping."
    ],
-   "vq": "hand engraving graver jewelry"
+   "vq": "hand engraving graver jewelry",
+   "why": "A graver is a tiny chisel with a polished face. At the right angle, it lifts a continuous curl of metal and leaves a polished cut wall that catches light. A sharp, correctly angled tip cuts; a dull or steep one skids or digs.",
+   "variations": [
+    "Power-assisted handpieces drive the graver with light, rapid blows for control on hard metals.",
+    "Bright-cut: angle the graver to leave a faceted, sparkling cut.",
+    "Use a flat graver to wriggle for zigzag texture.",
+    "Engrave inside rings with a curved graver and a ring vice."
+   ]
   },
   {
    "id": "etching",
@@ -1836,14 +2479,17 @@
    ],
    "pitfalls": [
     "Undercutting if left too long: fine lines disappear.",
-    "Bubbles under the surface stop etching locally."
+    "Bubbles under the surface stop etching locally.",
+    "Not degreasing the metal before applying the resist, so it lifts at the edges and the acid creeps underneath."
    ],
    "tips": [
-    "Electro-etching with a low-voltage power supply and copper sulphate is safer and gives crisp results."
+    "Electro-etching with a low-voltage power supply and copper sulphate is safer and gives crisp results.",
+    "Seal the back and edges of the piece with packing tape or resist so only the design is etched.",
+    "Agitate the etchant gently or turn the piece now and then so the etch stays even and bubbles don't stick."
    ],
    "safety": [
     "Never pour mordant down the drain; it contains dissolved copper.",
-    "Gloves and eye protection."
+    "Wear nitrile gloves and splash-proof eye protection whenever you mix, use or pour etchant."
    ],
    "eras": [
     "japan-edo",
@@ -1851,7 +2497,8 @@
    ],
    "related": [
     "champleve",
-    "reticulation"
+    "reticulation",
+    "electro-etching"
    ],
    "figs": [
     {
@@ -2078,14 +2725,22 @@
    ],
    "practice": [
     "Etch a simple line design on a copper square.",
-    "Etch the same design at three depths by timing the etch, and compare."
+    "Etch the same design at three depths by timing the etch, and compare.",
+    "Compare three resists (packing tape, paint pen and nail polish) side by side on one copper plate in the same etch."
    ],
    "checks": [
     "The etched lines are clean and sharp at the edges.",
     "The depth is even across the piece.",
     "No unwanted pitting shows where the resist should have protected the metal."
    ],
-   "vq": "etching copper silver ferric chloride jewelry"
+   "vq": "etching copper silver ferric chloride jewelry",
+   "why": "An etchant dissolves metal only where it can reach it. The resist shields the design, so the bare ground is eaten away and the design is left standing. Floating the piece face down lets dissolved metal fall away from the surface instead of settling and slowing the bite.",
+   "variations": [
+    "Ferric chloride for copper and brass; ferric nitrate for silver. Both avoid the fumes of nitric acid.",
+    "Saltwater electro-etching uses a battery and a copper sulphate or salt bath for a cleaner, safer bite.",
+    "Toner-transfer or PnP film gives crisp printed resists; paint pens and stickers suit freehand work.",
+    "Etch deep recesses for champlevé enamel, or shallow ones for patina-filled pattern."
+   ]
   },
   {
    "id": "reticulation",
@@ -2101,7 +2756,8 @@
     "Tweezers"
    ],
    "materials": [
-    "Sterling or 80/20 reticulation silver 0.6–1.0 mm"
+    "Sterling or 80/20 reticulation silver 0.6–1.0 mm",
+    "Pickle for the repeated depletion cycles"
    ],
    "steps": [
     {
@@ -2150,13 +2806,17 @@
    ],
    "pitfalls": [
     "Holes appear if the sheet is too thin or the flame lingers.",
-    "Without a good skin the sheet melts flat."
+    "Without a good skin the sheet melts flat.",
+    "Skipping the repeated depletion cycles, so there is no fine silver skin and the surface melts into blobs instead of ripples."
    ],
    "tips": [
-    "Reticulated sheet is beautiful for cuffs and pendants with a bezel-set stone."
+    "Reticulated sheet is beautiful for cuffs and pendants with a bezel-set stone.",
+    "Raise the fine silver surface with several cycles of heating and pickling before you reticulate; it gives a better skin.",
+    "Use sterling or 800 silver sheet around 0.8 mm thick; very thin sheet melts through."
    ],
    "safety": [
-    "Large flame: clear the area and work on a fireproof surface."
+    "Large flame: clear the area and work on a fireproof surface.",
+    "The surface stays very hot after the flame is removed; quench with tweezers and wear safety glasses."
    ],
    "heat": [
     [
@@ -2180,7 +2840,8 @@
    ],
    "related": [
     "annealing",
-    "depletion-gilding"
+    "depletion-gilding",
+    "fusing-silver"
    ],
    "figs": [
     {
@@ -2337,13 +2998,23 @@
     "depletion-gilding"
    ],
    "practice": [
-    "Reticulate three squares of reticulation silver with different flame patterns."
+    "Reticulate three squares of reticulation silver with different flame patterns.",
+    "Reticulate a strip, then cut and form it into a ring band, keeping the texture intact.",
+    "Reticulate one sheet without depletion cycles and one with seven, and compare the surfaces side by side."
    ],
    "checks": [
     "The texture is even and doesn't have holes.",
-    "The piece hasn't melted through anywhere."
+    "The piece hasn't melted through anywhere.",
+    "The piece still bends slightly without cracking, showing the metal isn't brittle."
    ],
-   "vq": "reticulation silver"
+   "vq": "reticulation silver",
+   "why": "Repeated depletion leaves a skin of fine silver that melts higher than the sterling beneath it. When the core starts to melt and shrink, the solid skin wrinkles over it like the skin on hot milk, and the flame steers where the ridges form.",
+   "variations": [
+    "80/20 reticulation silver wrinkles more readily than sterling and gives bolder ridges.",
+    "Reticulate brass or bronze for coloured, rougher textures.",
+    "Roll or forge the wrinkled sheet lightly to soften the peaks.",
+    "Saw reticulated sheet into panels, then oxidise and polish the high points."
+   ]
   }
  ]
 }

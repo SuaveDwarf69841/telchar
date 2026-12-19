@@ -86,10 +86,12 @@
    "tips": [
     "Lay the melee out on wax round the frame before drilling.",
     "A thin knife edge on the outside of the halo keeps it light.",
+    "Set the centre stone last, after the halo, so it isn't at risk while you work on the small stones.",
     "History: halos have deep roots in Georgian and Victorian clusters; Art Deco made them geometric, and they returned strongly in the 2000s."
    ],
    "safety": [
-    "Work over a tray: melee is tiny and easy to lose."
+    "Work over a tray: melee is tiny and easy to lose.",
+    "Tiny burs snap easily at high speed; run them slowly with lubricant and wear eye protection."
    ],
    "eras": [
     "art-deco",
@@ -106,11 +108,14 @@
     "prong-setting"
    ],
    "practice": [
-    "Set a centre stone with a halo of small cubic zirconias."
+    "Set a centre stone with a halo of small cubic zirconias.",
+    "Build a halo frame in copper and set it with cubic zirconias before trying silver.",
+    "Lay out a halo on paper at 10 times scale, working out how many 1.5 mm stones fit evenly round a 6 mm centre stone."
    ],
    "checks": [
     "Halo stones are evenly spaced around the centre stone.",
-    "All stones are level."
+    "All stones are level.",
+    "The centre stone sits slightly higher than the halo, so it stands out."
    ],
    "figs": [
     {
@@ -325,9 +330,284 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad halo: the small stones touching edge to edge with their tables level, hugging the centre stone. Gaps or tilted stones break the halo.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tight",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        16
+       ],
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "c": [
+        106.0,
+        100.0,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        102.78479499552792,
+        111.99967903711918,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        94.00064191717688,
+        120.78423906655468,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        82.00111184307711,
+        123.99999997424594,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        70.0012838686919,
+        120.78535087989343,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        61.21631690702513,
+        112.00160477147912,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        58.00000010301625,
+        100.00222368615185,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        61.214093280350006,
+        88.00224680025426,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        69.99743239997612,
+        79.2168729252103,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        81.99666447077819,
+        76.00000023178657,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        93.99679024243413,
+        79.21353748520357,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        102.78257101200039,
+        87.99646959719095,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "t": "touching, even",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        16
+       ],
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "c": [
+        264.0,
+        100.0,
+        5
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        257.91749962155325,
+        116.712067760317,
+        5
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        242.51590701342872,
+        125.6048156378066,
+        5
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        225.00139085774956,
+        122.51746345321789,
+        5
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        213.56872431953343,
+        108.89453588587078,
+        5
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        213.56707651765387,
+        91.10999155760697,
+        5
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        224.99721843330747,
+        77.48494566897782,
+        5
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        242.51116217975093,
+        74.39434797182496,
+        5
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "c": [
+        257.9144024134582,
+        83.28424167096061,
+        5
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "t": "gaps between stones",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Halo settings jewelry tutorial"
+   "vq": "Halo settings jewelry tutorial",
+   "why": "A ring of small, bright stones around the centre extends its sparkle to the eye, so the centre looks larger. Setting the melee first and the centre last keeps the centre safe from heat and pressure during the fine setting work.",
+   "variations": [
+    "Double halos add a second ring for more sparkle.",
+    "Hidden halos sit under the centre stone, visible only from the side.",
+    "Coloured melee halos create contrast around a diamond.",
+    "Cushion, oval and pear halos follow the centre stone's outline."
+   ]
   },
   {
    "id": "cluster-setting",
@@ -406,10 +686,12 @@
    "tips": [
     "Shared claws are stronger and cleaner than separate claws for each stone.",
     "Open the gallery underneath so light reaches every stone.",
+    "Set the centre stone first, then work outwards so each stone has room to be adjusted.",
     "History: Georgian clusters were often closed-backed with foil; Victorian ones open up to let light through."
    ],
    "safety": [
-    "Pickle and rinse well; acid trapped under a gallery corrodes later."
+    "Pickle and rinse well; acid trapped under a gallery corrodes later.",
+    "Many small stones mean many claws; check every claw tip with a cloth so nothing sharp catches skin or clothing."
    ],
    "eras": [
     "georgian",
@@ -427,7 +709,8 @@
    ],
    "practice": [
     "Set a seven-stone flower cluster with cubic zirconias.",
-    "Make a cluster head by drilling a domed plate."
+    "Make a cluster head by drilling a domed plate.",
+    "Drill the seat holes for a seven-stone cluster in brass and check every stone sits at the same height before setting any."
    ],
    "checks": [
     "All stones are level and at the same height.",
@@ -565,9 +848,146 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad cluster: the plate domed so each stone points slightly outwards and the whole cluster is round. A flat plate looks lifeless and the stones clash.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ domed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flat",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,110 Q82,80 124,110",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        56,
+        100,
+        8
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        82,
+        90,
+        8
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        108,
+        100,
+        8
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "domed: catches light",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        196,
+        106,
+        280,
+        106
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        212,
+        98,
+        8
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        238,
+        98,
+        8
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        264,
+        98,
+        8
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "flat: lifeless",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Cluster settings jewelry tutorial"
+   "vq": "Cluster settings jewelry tutorial",
+   "why": "Each stone in a cluster sits in its own claws or collet, all fixed to one shared gallery. Setting from the centre out keeps every stone at the right height and angle so the cluster reads as one domed flower.",
+   "variations": [
+    "Georgian clusters use closed-back collets with foiled stones.",
+    "Mix colours for a bold, playful cluster.",
+    "Shape the gallery as an oval, marquise or round.",
+    "Use shared claws between stones to reduce metal and show more stone."
+   ]
   },
   {
    "id": "cufflinks",
@@ -643,10 +1063,12 @@
    ],
    "tips": [
     "Double (French) cuffs need a slightly longer bar than single cuffs.",
-    "Tumble the finished pair to harden the bars and chains."
+    "Tumble the finished pair to harden the bars and chains.",
+    "Keep each cufflink under about 10 g so it doesn't pull the cuff down."
    ],
    "safety": [
-    "Hold small parts in tweezers when soldering."
+    "Hold small parts in tweezers when soldering.",
+    "Spring-loaded cufflink backs store force; hold them closed when soldering nearby, and never heat the spring itself."
    ],
    "eras": [
     "edwardian",
@@ -664,7 +1086,8 @@
    ],
    "practice": [
     "Make a pair of cufflinks with chain links between front and back.",
-    "Make a pair with a toggle back."
+    "Make a pair with a toggle back.",
+    "Make a pair of cufflinks with a fixed post and whale-back, and check they pass through a real shirt cuff."
    ],
    "checks": [
     "The pair matches in size and shape.",
@@ -765,9 +1188,133 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad cufflink: the swivel bar soldered square to the back and long enough for a double cuff. A short or tilted bar pulls the front sideways.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ square",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ tilted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        46,
+        60,
+        72,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        82,
+        74,
+        82,
+        116
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "r": [
+        62,
+        116,
+        40,
+        8
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "square, long post",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        202,
+        60,
+        72,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        238,
+        74,
+        250,
+        96
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "r": [
+        232,
+        96,
+        40,
+        8
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "short, tilted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Making cufflinks jewelry tutorial"
+   "vq": "Making cufflinks jewelry tutorial",
+   "why": "A cufflink passes through two layers of cuff and holds them together with a bar, chain or swivel. A centred fixing keeps the face square on the cuff, and a hardened bar won't bend as the cuff is worn.",
+   "variations": [
+    "Chain-link cufflinks use two faces joined by a short chain.",
+    "Swivel backs from findings suppliers make fitting quick and secure.",
+    "Engrave, enamel or set stones in the faces.",
+    "Make matching tie bars or studs as a set."
+   ]
   },
   {
    "id": "hallmarking-prep",
@@ -779,7 +1326,8 @@
    "tools": [
     "Scales",
     "Notebook or online account with the assay office",
-    "Packing materials"
+    "Packing materials",
+    "Loupe for checking solder seams"
    ],
    "materials": [
     "Finished or nearly finished pieces",
@@ -841,7 +1389,8 @@
    ],
    "tips": [
     "Ask the assay office about laser marking for delicate or finished pieces.",
-    "Keep a log of what you sent and when, for your records."
+    "Keep a log of what you sent and when, for your records.",
+    "Leave a smooth, flat area where the mark will go and don't polish it until after hallmarking."
    ],
    "safety": [
     "Pack work securely and insure it in transit."
@@ -861,7 +1410,8 @@
    ],
    "practice": [
     "Check the hallmarking rules in your country and write down the fineness marks you would need.",
-    "Make a test piece using only solder of the right standard and weigh it before and after soldering."
+    "Make a test piece using only solder of the right standard and weigh it before and after soldering.",
+    "Make a list of every solder, finding and wire in your stock with its fineness, and flag anything that would fail a hallmark."
    ],
    "checks": [
     "The piece contains no base-metal parts or low-grade solder that would fail an assay.",
@@ -987,9 +1537,145 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad for assay: use only solder of the same standard and leave a clean, flat spot for the mark. Low-grade solder or a curved, decorated spot gets the piece rejected.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ ready",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ rejected",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        70,
+        92,
+        24,
+        16
+       ],
+       "s": "text",
+       "w": 1
+      },
+      {
+       "t": "flat space for mark",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M200,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M210,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M220,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M230,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M240,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M250,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M260,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "p": "M270,90 q5,10 10,0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "no space, low solder",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "hallmarking jewellery assay office"
+   "vq": "hallmarking jewellery assay office",
+   "why": "An assay office tests the metal to prove it meets its standard, then strikes or lasers a mark into it. Work sent at the pre-polish stage, with the right solders and room for the mark, can be marked cleanly without damage.",
+   "variations": [
+    "Laser marks suit delicate or finished pieces.",
+    "Use convention marks for sale in other countries.",
+    "Registering a sponsor's mark is required before sending work.",
+    "Below the weight threshold, hallmarking may be optional."
+   ]
   },
   {
    "id": "casting-defects",
@@ -1000,10 +1686,13 @@
    "summary": "How to tell what went wrong from the casting itself, and what to change next time. Most defects come from a handful of causes: metal or flask temperature, spruing, investment mixing and dirty metal.",
    "tools": [
     "Loupe or microscope",
-    "Notebook of casting settings"
+    "Notebook of casting settings",
+    "Jeweller saw for sectioning castings",
+    "Files and abrasive papers for test cleanup"
    ],
    "materials": [
-    "Failed castings to examine"
+    "Failed castings to examine",
+    "Saw blades and abrasive papers for sectioning and cleanup"
    ],
    "steps": [
     {
@@ -1056,14 +1745,17 @@
    ],
    "pitfalls": [
     "Changing several settings at once hides which one fixed the problem.",
-    "Recycling too much old metal builds up gas porosity."
+    "Recycling too much old metal builds up gas porosity.",
+    "Blaming the metal when the real cause is a flask poured too cold or too hot; check and log flask temperature on every cast."
    ],
    "tips": [
     "Record flask temperature, metal temperature and weights for every cast.",
-    "Use a wetting agent on waxes to stop bubbles sticking."
+    "Use a wetting agent on waxes to stop bubbles sticking.",
+    "Keep a photo of each defect with your casting notes; patterns show up quickly."
    ],
    "safety": [
-    "Cut open bad castings with care; porous metal can hold investment and pickle."
+    "Cut open bad castings with care; porous metal can hold investment and pickle.",
+    "Grinding porous castings can release trapped investment dust (silica); wet-grind or use extraction and a mask."
    ],
    "eras": [
     "modern"
@@ -1078,11 +1770,13 @@
    ],
    "practice": [
     "Cut open a failed casting and identify the type of porosity.",
-    "Keep a notebook of every casting with its temperatures and the result."
+    "Keep a notebook of every casting with its temperatures and the result.",
+    "Cast the same wax twice, once with the sprue on a thin section and once on the thickest section, and compare shrinkage."
    ],
    "checks": [
     "You can tell gas porosity (round bubbles) from shrinkage porosity (jagged holes).",
-    "You can name the likely cause of each defect you find and what to change next time."
+    "You can name the likely cause of each defect you find and what to change next time.",
+    "Your casting log shows fewer defects over time as you change one thing at a time."
    ],
    "figs": [
     {
@@ -1266,9 +1960,148 @@
        "f": "silver"
       }
      ]
+    },
+    {
+     "cap": "Good vs bad casting: a cast with the right flask and metal temperature is dense and crisp. Too cold gives cold shuts and rounded edges; too hot gives porosity.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ dense",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ porous",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        80,
+        84,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "dense, crisp",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        80,
+        84,
+        40
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        210,
+        92,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        224,
+        104,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        96,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        266,
+        110,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        236,
+        88,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        88,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "p": "M200,80 Q206,76 212,80",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "porosity, rounded edge",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "jewelry casting defects porosity"
+   "vq": "jewelry casting defects porosity",
+   "why": "Every defect leaves a signature: rough, jagged holes point to shrinkage as metal freezes; round, smooth holes point to gas; rounded, unfilled edges point to metal or flask that was too cold. Reading the signature tells you which one setting to change.",
+   "variations": [
+    "Section a scrap casting with a saw to look for hidden porosity.",
+    "Keep a casting log of metal, flask temperature and result.",
+    "Test one change at a time on a simple test tree.",
+    "Use fresh metal at half the charge to cut gas porosity."
+   ]
   }
  ]
 }

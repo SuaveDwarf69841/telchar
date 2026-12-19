@@ -1086,6 +1086,12 @@
      "url": "https://www.ganoksin.com/video/anneal-your-metal/",
      "by": "Ganoksin · Melissa Muir"
     }
+   ],
+   "why": "Working metal crowds and tangles the crystal structure until it is hard and brittle. Heating it to a dull red gives the atoms enough energy to form new, tidy crystals, so the metal becomes soft again. Too much heat grows large crystals, which is why the colour must be watched.",
+   "variations": [
+    "Anneal in a kiln at a set temperature for even results on large or many pieces.",
+    "Anneal fine wire coiled tightly so it heats evenly without melting.",
+    "Use temperature-indicating paste or crayon when you cannot judge colour."
    ]
   },
   {
@@ -1124,7 +1130,7 @@
      "d": "After soldering or annealing, let the piece lose its glow, then quench it in water before it goes in the pickle. Red-hot metal dropped into pickle spits acid and can crack sterling."
     },
     {
-     "t": "Use copper-free tongs",
+     "t": "Use non-steel tongs",
      "d": "Put the piece in and take it out with brass, plastic or bamboo tongs. If any steel goes into the pickle, such as tweezers or binding wire, copper dissolved in the pickle plates onto your work as a pink film."
     },
     {
@@ -1132,20 +1138,20 @@
      "d": "Leave the piece until the glassy flux has dissolved and the surface is an even matt white (silver) or pale pink-orange (copper). This usually takes 2–5 minutes in warm pickle."
     },
     {
-     "t": "Strip a pink copper film",
-     "d": "If the work comes out pink, first take any steel out of the pot. Then either sand or scotch-brite the film off, or reheat the piece to a dull glow, which turns the copper back to oxide, and pickle again. A fresh pickle with a small splash of 3% hydrogen peroxide removes copper in seconds, but watch it closely: left too long it etches the silver."
-    },
-    {
      "t": "Rinse and neutralise",
      "d": "Rinse the piece in clean water. If it has a hollow part, crevices or a stone setting where acid can hide, soak it in a cup of water with a teaspoon of baking soda for a minute, then rinse again. This stops hidden acid weeping out later."
     },
     {
-     "t": "Bring up the fine silver on purpose",
-     "d": "Heating sterling to annealing temperature and pickling it, three to seven times, leaches copper from the surface and leaves a skin of almost pure silver. This 'depletion silvering' gives a bright white surface that hides firescale and is the base for frosted or white finishes. The skin is only microns thick, so finish it with a burnisher, brass brush or very light polish, never heavy sanding."
-    },
-    {
      "t": "Look after the pickle",
      "d": "Keep the lid on between uses. Top up with water as it evaporates. When the pickle turns strongly blue or stops working, neutralise it with baking soda until it stops fizzing and dispose of it as your local council advises for copper-containing waste."
+    },
+    {
+     "t": "Strip a pink copper film",
+     "d": "If the work comes out pink, first take any steel out of the pot. Then either sand or scotch-brite the film off, or reheat the piece to a dull glow, which turns the copper back to oxide, and pickle again. A fresh pickle with a small splash of 3% hydrogen peroxide removes copper in seconds, but watch it closely: left too long it etches the silver."
+    },
+    {
+     "t": "Bring up the fine silver on purpose",
+     "d": "Heating sterling to annealing temperature and pickling it, three to seven times, leaches copper from the surface and leaves a skin of almost pure silver. This 'depletion silvering' gives a bright white surface that hides firescale and is the base for frosted or white finishes. The skin is only microns thick, so finish it with a burnisher, brass brush or very light polish, never heavy sanding."
     }
    ],
    "specs": [
@@ -1193,6 +1199,8 @@
    "tips": [
     "The pink copper film can be used deliberately: some smiths copper-plate silver this way before patinating.",
     "Depletion gilding (mise en couleur, used by ancient American goldsmiths on gold-copper tumbaga) is repeated heating and pickling to leach copper from the surface of a gold alloy.",
+    "Add work to warm pickle, not boiling hot pickle: it works faster when warm, and boiling gives off acid fumes.",
+    "Use copper or plastic tongs in the pickle, never steel, which coats your silver with a pink copper film.",
     "Until the late 20th century most workshops used about 10% sulphuric acid as pickle. Dry sodium bisulfate replaced it because it is far safer to store and mix.",
     "Hollow ware was traditionally 'whitened' by repeated annealing and pickling before final finishing, the same depletion trick that hides firescale today.",
     "A pickle that stops working is often just cold or exhausted. Warm it first; if it is still slow and deep blue, replace it."
@@ -1475,6 +1483,7 @@
    "practice": [
     "Mix a small pot of pickle and label it with the date and what it is.",
     "Solder a scrap joint, quench and pickle it, and time how long the flux and oxides take to clear warm versus cold.",
+    "Test pickle strength on three copper scraps of the same oxide in fresh, half-used and old pickle, and time each.",
     "Heat and pickle a sterling scrap five times, then compare its colour with an untreated scrap and burnish half of it."
    ],
    "checks": [
@@ -1484,7 +1493,13 @@
     "Hollow pieces don't drip or fizz after rinsing in baking soda water.",
     "A depletion-silvered surface is an even chalky white before burnishing and brilliant white after, with no grey patches."
    ],
-   "vq": "pickle jewelry after soldering"
+   "vq": "pickle jewelry after soldering",
+   "why": "Pickle is a mild acid that dissolves copper oxide and flux glass but leaves silver and gold alone. Warmth speeds the reaction. Iron in the pot changes the chemistry, so copper from the solution plates back onto the silver as a pink film.",
+   "variations": [
+    "Use citric acid pickle as a gentler, food-safe option.",
+    "Use a slow cooker as a pickle pot to keep the pickle warm and covered.",
+    "Use an ultrasonic with a cleaning solution after pickling to lift residue from crevices."
+   ]
   },
   {
    "id": "piercing-saw",
@@ -1600,6 +1615,7 @@
     "Lubricate the blade every few minutes. It cuts faster and lasts far longer.",
     "Sit so the bench pin is at roughly armpit height. Most sawing problems are posture problems.",
     "Stack thin sheets with double-sided tape to cut several identical parts at once.",
+    "Start a cut with a few light upward strokes to make a groove, then saw normally once the blade has a track.",
     "For long straight cuts, many smiths tilt the frame slightly forward; for tight curves keep it upright and turn the work, not the frame.",
     "Eighteenth-century pierced baskets, fish slices and salt liners were sawn by hand until fly presses took over in Sheffield from the 1770s.",
     "Keep a lemel tray or leather skin under the pin. Sterling sawdust is worth refining once you have a jar of it."
@@ -1616,7 +1632,8 @@
    ],
    "related": [
     "ring-shank",
-    "filing-finishing"
+    "filing-finishing",
+    "drilling"
    ],
    "figs": [
     {
@@ -2008,6 +2025,13 @@
      "url": "https://www.ganoksin.com/video/introduction-to-sawing-piercing/",
      "by": "Ganoksin · Pattie Parkhurst & Richard Sweetman · members"
     }
+   ],
+   "why": "A saw blade is a row of tiny chisels that cut only on the down stroke, toward the handle. Tension keeps that row straight so each tooth takes the same small bite; vertical, relaxed strokes let the teeth do the work instead of your wrist, so the cut stays square and the blade survives.",
+   "variations": [
+    "Spiral blades cut in every direction without turning the frame, useful for organic shapes, at the cost of a rougher edge.",
+    "For stacks of identical parts, tape two or three sheets together and saw them as one.",
+    "A deep-throat frame reaches the middle of wide sheet; an adjustable frame reuses broken blades.",
+    "Beeswax or cut lube on the blade reduces drag in thick or sticky metals such as fine silver and copper."
    ]
   },
   {
@@ -2549,6 +2573,13 @@
      "url": "https://www.gia.edu/bench-tip-how-to-use-the-conduction-soldering-technique",
      "by": "GIA jewelry manufacturing instructors"
     }
+   ],
+   "why": "Molten solder is pulled into a gap by capillary action, and it always runs toward heat. When the whole joint reaches flow temperature together, the solder wets both surfaces and is drawn through the seam. Each grade of solder melts lower than the last, so a later join never reaches the temperature of an earlier one.",
+   "variations": [
+    "Paste solder places itself and suits production, but it fumes and can leave more flux residue.",
+    "Stick feeding (touching wire solder to the hot joint) is quick for long seams on larger work.",
+    "Pick soldering: melt a chip into a ball on a probe and carry it to the joint for tiny parts.",
+    "Sweat soldering: flow solder onto one part first, then set it on the other and reheat to join flat layers."
    ]
   },
   {
@@ -2619,7 +2650,7 @@
      "17.3 mm"
     ],
     [
-     "UK O ID",
+     "UK N½ ID",
      "≈ 17.3 mm (about US 7)"
     ],
     [
@@ -2661,12 +2692,14 @@
    "tips": [
     "Stamp your maker's mark and metal grade (e.g. 925) before soldering, while the strip is flat.",
     "Leave the ring slightly small and stretch it to size; it is much easier than shrinking.",
+    "Hammer the ring round on a steel mandrel with a rawhide or nylon mallet so you don't stretch it by accident.",
+    "File the strip ends square and check the seam against the light before soldering; a seam with no gap takes almost no solder.",
     "Mark the seam position with a scribe line inside the ring so you can always find it when sizing later.",
     "Roman and medieval bands were often forged from a cast bar and closed with a scarf joint rather than a butt seam: the overlap gave more solder area."
    ],
    "safety": [
     "Keep fingers clear of the mandrel when hammering.",
-    "See soldering safety."
+    "When soldering, keep a clear fireproof area, tie back hair and loose sleeves, and use tweezers for anything hot."
    ],
    "eras": [
     "roman",
@@ -2826,6 +2859,99 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad band joins: ends sawn square and sprung together so no light shows. A V-gap fills with solder and shows as a pale line or pit.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tight",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        92,
+        32
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "l": [
+        82,
+        58,
+        82,
+        66
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "t": "tight, invisible seam",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        92,
+        32
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "p": "M232,56 L238,66 L244,56 Z",
+       "f": "void"
+      },
+      {
+       "t": "V gap at the seam",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -2846,7 +2972,14 @@
     "The edges are square and smooth, and the inside is gently rounded for comfort.",
     "The seam is at the bottom of the shank, where wear and later sizing will happen, and it's invisible."
    ],
-   "vq": "how to make a silver band ring to size"
+   "vq": "how to make a silver band ring to size",
+   "why": "A ring's size is set by its inside circumference, but a bent strip stretches on the outside and squeezes on the inside. Its true length runs along the middle of the thickness, which is why the blank length is the inner diameter plus one thickness, times pi.",
+   "variations": [
+    "Comfort-fit bands are domed inside as well as out; file and sand the inner edge before final polishing.",
+    "Wide bands need a half size larger because they grip more of the finger.",
+    "Forged bands start as a thicker blank, so taper or texture them before you bend them round.",
+    "For a hammered band, texture the strip flat first, then form it; texturing after forming stretches the ring."
+   ]
   },
   {
    "id": "forging-silver",
@@ -2946,12 +3079,14 @@
    "tips": [
     "Forged and hammer-textured cuffs, hooks and torcs are an excellent way to practise hammer control.",
     "Wrapping masking tape on a hammer face lets you test a blow without marring precious metal.",
+    "Anneal as soon as the metal stops moving easily under the hammer; forging hardens it fast.",
+    "Forge on a clean, polished anvil face: every scratch or speck of grit on the anvil is pressed into the metal.",
     "Forging moves metal; it doesn't add or remove it. Work out the volume of the finished piece and cut your bar to match, using its density to check the weight.",
     "Dress the edges of your hammer face round. A sharp-edged face cuts crescents into soft silver.",
     "Viking and Celtic torcs and arm rings were forged from cast bars, then twisted and tapered with nothing more than hammers, anvils and a hearth."
    ],
    "safety": [
-    "Wear eye protection.",
+    "Wear eye protection: chips of scale and a glancing hammer blow can throw fragments off the anvil.",
     "Use hearing protection for long sessions on steel."
    ],
    "eras": [
@@ -3148,6 +3283,107 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad forging: anneal as soon as the metal stiffens. Hammering work-hardened metal cracks it at the edges.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ annealed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ cracked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,100 L110,94 L134,100 L110,106 Z",
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "smooth taper",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,100 L266,94 L290,100 L266,106 Z",
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "l": [
+        230,
+        94,
+        233,
+        99
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "l": [
+        250,
+        106,
+        253,
+        101
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "l": [
+        270,
+        95,
+        272,
+        99
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "edge cracks: too hard",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -3157,6 +3393,7 @@
    "practice": [
     "Forge a square bar into a round taper and a flat spoon end.",
     "Forge a bangle with a tapered and flattened profile.",
+    "Forge a 4 mm round copper rod into a tapering square stake, checking all four faces stay flat and equal.",
     "Upset the end of a 5 mm square copper bar into a head twice the bar's width without it buckling."
    ],
    "checks": [
@@ -3164,7 +3401,14 @@
     "The taper is even and straight.",
     "Edges show no splitting."
    ],
-   "vq": "forging silver wire jewelry hammer"
+   "vq": "forging silver wire jewelry hammer",
+   "why": "A hammer blow squeezes metal sideways from under the face. A domed peen pushes it in one direction to spread it, a flat face moves it evenly to thin it. Every blow also hardens the metal, so annealing restores the soft grain that lets it keep moving without cracking.",
+   "variations": [
+    "Upsetting: strike the end of a bar to thicken and mushroom it, as for rivet heads or paddle ends.",
+    "Fold-forming: fold sheet, forge the fold, then open it for leaf and shell shapes.",
+    "Forge square wire and then twist it for a crisp, spiralled bar.",
+    "Hot forging brass and copper at a dull red lets them move further between anneals than cold work does."
+   ]
   },
   {
    "id": "wire-drawing",
@@ -3267,6 +3511,8 @@
    "tips": [
     "Ingots cast from scrap can be rolled square in a rolling mill and then drawn round: the classic way to recycle bench scrap.",
     "Draw fine silver to 0.3–0.4 mm for filigree and twist two strands for a rope effect.",
+    "Grease the wire with beeswax or drawing lubricant before each pass so it pulls smoothly.",
+    "Point the wire end with a file or by hammering, so it slides through the next hole far enough to grip with the draw tongs.",
     "Draw plates are a medieval and Viking-age tool. Earlier wire, from Egypt to the Etruscans, was made by twisting thin strips and rolling them smooth, which is why ancient wire shows a spiral seam under magnification.",
     "A draw bench with a winch pulls thick wire and tube with far less effort and a steadier, straighter pull than hand tongs."
    ],
@@ -3480,14 +3726,22 @@
    ],
    "practice": [
     "Draw 1.5 mm round wire down to 1 mm, annealing whenever it gets springy.",
-    "Draw round wire through a square plate to make square wire."
+    "Draw round wire through a square plate to make square wire.",
+    "Draw a round wire into a half-round through a half-round plate, then bend it into a ring with the flat inside."
    ],
    "checks": [
     "The wire is the size you want, measured with the calliper at both ends.",
     "The surface is smooth and bright, without scratches or flat spots.",
     "The wire is round in cross-section: check the calliper reading at two angles."
    ],
-   "vq": "drawing wire draw plate jewelry"
+   "vq": "drawing wire draw plate jewelry",
+   "why": "Pulling wire through a slightly smaller, polished hole squeezes it inward and stretches it longer, with the same volume and a smaller section. Each pass hardens the wire, which is why small steps and regular anneals keep it from snapping at the plate.",
+   "variations": [
+    "Shaped plates make half-round, square, triangle and oval wire from round stock.",
+    "A draw bench with a winch handles heavy gauges that you can't pull by hand.",
+    "Draw tube through a round plate over a mandrel to make even tubing for hinges.",
+    "Leave wire hard straight off the plate for ear wires and clasps; anneal it for weaving and wrapping."
+   ]
   },
   {
    "id": "raising",
@@ -3595,12 +3849,14 @@
    "tips": [
     "Britannia silver is softer than sterling and favoured by many raisers.",
     "Mark your hammer blows with consistent rhythm; raising is about steady repetition.",
+    "Anneal as soon as the metal rings or resists under the hammer; pushing on risks cracks.",
+    "Keep a template of the finished profile cut from card, and check the vessel against it after every course.",
     "Raising compresses metal, so a well-raised wall stays close to the disc thickness and can even thicken at the rim. Sinking stretches it thinner.",
     "Huguenot smiths in early 18th-century London, such as Paul de Lamerie, raised the bodies of their cups and coffee pots by hand, then cast and chased the handles and spouts separately.",
     "Count your courses and anneals in a notebook. On the next vessel it tells you how long the job will take."
    ],
    "safety": [
-    "Use hearing protection.",
+    "Use hearing protection: hours of hammering on a stake is loud enough to damage hearing over time.",
     "Support heavy stakes in a stable stake holder.",
     "Use ear defenders rated for impact noise. Hours on a steel stake damage hearing.",
     "Lift large stakes with your legs and keep them in a stake holder or vice."
@@ -3791,6 +4047,122 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad raising: courses of overlapping blows in even rings, annealing after each course. Uneven courses fold the metal into pleats that crack.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ pleated",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,130 L52,70 L112,70 L124,130",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "l": [
+        44,
+        120,
+        120,
+        120
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "l": [
+        46,
+        108,
+        118,
+        108
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "l": [
+        48,
+        96,
+        116,
+        96
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "l": [
+        50,
+        84,
+        114,
+        84
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "t": "even courses",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,130 L208,70 L268,70 L280,130",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M214,110 l6,-10 l6,10 l6,-10 l6,10",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "pleats: crack risk",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -3800,16 +4172,26 @@
    ],
    "practice": [
     "Raise a small copper bowl from a flat disc.",
+    "Raise a shallow copper dish from a 75 mm disc, annealing after every course, and note how many courses it took.",
+    "Raise a small cylinder wall from a disc, then planish it and compare wall thickness top and bottom with calipers.",
     "Raise a copper bowl about 100 mm across and 40 mm deep from a 140 mm disc of 1 mm sheet.",
     "Raise a straight-sided copper beaker, checking the profile against a card template after every course."
    ],
    "checks": [
     "Walls are even in thickness with no cracks.",
     "The bowl is symmetrical.",
+    "The rim is level all round when the bowl sits on a flat surface.",
     "Measure the wall with a calliper at the base, middle and rim: it should be within about 0.1 mm of the starting thickness.",
     "Set the vessel upside down on a flat plate: the rim touches all the way round."
    ],
-   "vq": "silversmithing raising a vessel"
+   "vq": "silversmithing raising a vessel",
+   "why": "Each blow pushes metal down against the stake where it does not yet touch, compressing the circumference so the metal has nowhere to go but up. Courses work row by row because only a narrow band can be compressed at once before it work-hardens and has to be annealed.",
+   "variations": [
+    "Crimping (corrugating the disc first) moves the metal faster for steep forms.",
+    "Sinking into a wooden block makes shallow bowls without raising at all.",
+    "Angle raising on a T-stake suits tall beakers; side raising suits wide, low bowls.",
+    "Raise copper first to practise: it moves easily and costs less to scrap."
+   ]
   }
  ]
 }

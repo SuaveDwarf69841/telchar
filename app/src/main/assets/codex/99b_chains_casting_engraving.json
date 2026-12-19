@@ -61,6 +61,10 @@
     [
      "Each link",
      "Through the previous two"
+    ],
+    [
+     "Wire",
+     "0.8 to 1.0 mm sterling or fine silver for a first chain"
     ]
    ],
    "pitfalls": [
@@ -70,10 +74,12 @@
    ],
    "tips": [
     "Use a stick through the first link as a handle.",
-    "Count links per centimetre on a sample."
+    "Count links per centimetre on a sample.",
+    "Keep the links all leaning the same way as you add them, or the spiral will break up."
    ],
    "safety": [
-    "Never polish chain on the polishing motor."
+    "Never polish chain on the polishing motor.",
+    "Rope chain links are fine and sharp before finishing; tumble or burnish it before handling for long."
    ],
    "eras": [
     "roman",
@@ -90,7 +96,8 @@
    ],
    "practice": [
     "Make 10 cm of rope chain in copper.",
-    "Make a silver rope chain bracelet with a clasp."
+    "Make a silver rope chain bracelet with a clasp.",
+    "Make rope chain with two link sizes and compare how tight and smooth the spiral looks."
    ],
    "checks": [
     "The spiral runs evenly in one direction.",
@@ -180,9 +187,167 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad rope chain: every link fitted at the same angle and spacing. One out of order makes a flat spot in the spiral.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flat spot",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M38,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M48,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M58,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M68,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M78,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M88,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M98,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M108,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M118,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "even spiral",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M194,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M204,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M214,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M224,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M234,110 l0,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M244,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M254,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M264,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "p": "M274,110 l12,-20",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "flat spot",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "prince of wales chain"
+   "vq": "prince of wales chain",
+   "why": "Each new link passes through the two before it, always in the same rotational direction, so the links stack into a continuous spiral. Keeping links the same size and the direction constant gives an even, strong rope.",
+   "variations": [
+    "Use oval links for a looser rope.",
+    "Make a double rope with links passing through three previous links.",
+    "Solder each link closed for strength, or leave unsoldered for practice.",
+    "Use a dowel or stick through the centre to hold the spiral while working."
+   ]
   },
   {
    "id": "foxtail-chain",
@@ -217,6 +382,10 @@
      "d": "Stretch each ring into a long oval over two round-nose pliers or a pair of nails, about twice as long as wide. Anneal them all together."
     },
     {
+     "t": "Use a centre rod",
+     "d": "Push a knitting needle or tapered awl down the centre of the chain as you work. It holds the loops open and keeps the four sides even, so each new link drops into place instead of being forced."
+    },
+    {
      "t": "Fold the first links",
      "d": "Fold each oval in half into a U shape over a thin rod. Start the chain by tying a short scrap wire through the first link as a handle."
     },
@@ -246,19 +415,31 @@
     [
      "Wire",
      "Fine silver or sterling, 0.6–1.0 mm"
+    ],
+    [
+     "Ratio",
+     "Link ID about 4 to 5 x wire thickness before folding"
+    ],
+    [
+     "Draw down",
+     "Anneal before drawing and every few passes"
     ]
    ],
    "pitfalls": [
     "Links of different lengths.",
     "Pulling through the draw plate too hard.",
-    "Uneven folding that makes the chain twist."
+    "Uneven folding that makes the chain twist.",
+    "Pickle trapped inside the dense weave; rinse and neutralise with baking soda after every pickle."
    ],
    "tips": [
     "Fine silver fuses easily and needs no solder.",
-    "Make a short sample first to learn the pattern."
+    "Make a short sample first to learn the pattern.",
+    "Pull the finished chain through a draw plate to even out the links.",
+    "Finish the ends with tube caps that grip several links, not jump rings; see 'Terminals and clasps for woven chains'."
    ],
    "safety": [
-    "Pull chains through draw plates slowly; they can snap back."
+    "Pull chains through draw plates slowly; they can snap back.",
+    "Weave foxtail chain with the work clamped on a dowel; long fine links can whip and catch the eye when released."
    ],
    "eras": [
     "roman",
@@ -276,7 +457,8 @@
    ],
    "practice": [
     "Make 5 cm of foxtail in copper.",
-    "Make a silver foxtail bracelet."
+    "Make a silver foxtail bracelet.",
+    "Make foxtail from round links and from oval links and compare the pattern."
    ],
    "checks": [
     "The chain is even and the same thickness throughout.",
@@ -433,9 +615,157 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad foxtail: every ring folded to the same shape and threaded in the same order. Uneven folding makes a crooked, kinked chain.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ kinked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M36,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M48,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M60,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M72,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M84,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M96,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M108,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M120,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "even V's",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M192,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M204,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M216,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M228,96 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M240,92 l10,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M252,96 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M264,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M276,92 l6,8 l-6,8",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "kinked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "foxtail chain"
+   "vq": "foxtail chain",
+   "why": "Because each link passes through two earlier links and folds back, the chain is held in a tight, interlocking braid. The load spreads round the whole circumference, so foxtail is strong for its weight while staying flexible in every direction.",
+   "variations": [
+    "Square foxtail, drawn through a square hole for flat sides.",
+    "Machine 'foxtail' chain, which copies the look with looser tolerances.",
+    "Graduated foxtail, with link size increasing toward the front.",
+    "Foxtail bracelets with box or magnetic clasps in end caps."
+   ]
   },
   {
    "id": "charcoal-casting",
@@ -498,6 +828,10 @@
     [
      "Vents",
      "From the far end out"
+    ],
+    [
+     "Block",
+     "Two flat-faced charcoal blocks, at least 20 mm thicker than the pattern"
     ]
    ],
    "pitfalls": [
@@ -507,7 +841,8 @@
    ],
    "tips": [
     "Charcoal moulds can be reused a few times.",
-    "Rub the cavity with graphite for a smoother surface."
+    "Rub the cavity with graphite for a smoother surface.",
+    "Carve an air vent leading away from the cavity so the metal fills fully."
    ],
    "safety": [
     "Wear eye protection, leather shoes and natural-fibre clothes when pouring.",
@@ -527,7 +862,8 @@
    ],
    "practice": [
     "Cast a silver bar in a charcoal mould.",
-    "Cast a simple pendant shape."
+    "Cast a simple pendant shape.",
+    "Carve a mould with a straight vent and one without, cast the same shape in each, and compare the fill."
    ],
    "checks": [
     "The casting is complete.",
@@ -669,9 +1005,131 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad charcoal mould: the halves carved to fit tight and wired together, the sprue wide. A loose fit lets metal run out along the join.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tight",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ leaking",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        60,
+        84,
+        70
+       ],
+       "f": "#2A2A2A"
+      },
+      {
+       "r": [
+        40,
+        94,
+        84,
+        2
+       ],
+       "f": "muted"
+      },
+      {
+       "r": [
+        70,
+        60,
+        24,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "tight halves",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        60,
+        84,
+        70
+       ],
+       "f": "#2A2A2A"
+      },
+      {
+       "r": [
+        196,
+        94,
+        84,
+        6
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        226,
+        60,
+        24,
+        36
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "metal ran out of the join",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "charcoal block casting"
+   "vq": "charcoal block casting",
+   "why": "Charcoal is soft enough to carve and burns slightly as the metal enters, using up oxygen and keeping the casting clean. Tight blocks, a funnel and vents let the metal fill the cavity before it freezes.",
+   "variations": [
+    "Carve open-face moulds for simple ingots and bars.",
+    "Press textures into charcoal before carving.",
+    "Use compressed charcoal blocks for smoother castings.",
+    "Reuse blocks a few times before they wear out."
+   ]
   },
   {
    "id": "gold-casting",
@@ -748,10 +1206,12 @@
    ],
    "tips": [
     "Cast a test tree in silver first if the design is new.",
-    "Keep a casting log of temperatures and results."
+    "Keep a casting log of temperatures and results.",
+    "Use a dedicated crucible for each gold alloy and colour to avoid contamination."
    ],
    "safety": [
-    "Wear a face shield, leather apron and heat gloves."
+    "Wear a face shield, leather apron and heat gloves.",
+    "Keep the casting area dry and the floor clear; molten gold hitting a wet floor or spilled water spits violently."
    ],
    "eras": [
     "modern"
@@ -768,7 +1228,8 @@
    ],
    "practice": [
     "Cast a small 9 ct gold ring.",
-    "Calculate the metal needed for three waxes in 14 ct and 18 ct."
+    "Calculate the metal needed for three waxes in 14 ct and 18 ct.",
+    "Weigh your gold before and after a melt and pour, and work out how much was lost to the crucible and spillage."
    ],
    "checks": [
     "The casting is complete with no porosity.",
@@ -830,9 +1291,119 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad gold melt: a clean crucible, borax, a reducing flame and enough heat. An oxidising flame or dirty crucible leaves a dull, porous cast.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ clean",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ oxidised",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,80 L114,80 L104,130 L60,130 Z",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "p": "M60,104 L104,104 L100,126 L64,126 Z",
+       "f": "gold"
+      },
+      {
+       "t": "bright, fluid melt",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,80 L270,80 L260,130 L216,130 Z",
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "p": "M216,104 L260,104 L256,126 L220,126 Z",
+       "f": "#8A7040"
+      },
+      {
+       "c": [
+        228,
+        110,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        240,
+        110,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        248,
+        110,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "t": "dull, crusted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "casting gold jewelry"
+   "vq": "casting gold jewelry",
+   "why": "Gold alloys melt and freeze at different temperatures from silver, so flask and metal temperatures must match the alloy. Clean metal, thick sprues and the right temperatures give dense castings without wasting expensive gold.",
+   "variations": [
+    "White gold needs higher temperatures and a different investment.",
+    "Use deoxidised casting grain for best results.",
+    "Cast rose gold and quench promptly to avoid brittleness.",
+    "Recover all sprue buttons and send leftover scrap for refining."
+   ]
   },
   {
    "id": "matting",
@@ -844,10 +1415,12 @@
    "tools": [
     "Matting punches (dotted, lined, sand)",
     "Chasing hammer",
-    "Pitch bowl or steel block"
+    "Pitch bowl or steel block",
+    "Loupe for checking texture evenness"
    ],
    "materials": [
-    "Annealed sheet or a chased piece"
+    "Annealed sheet or a chased piece",
+    "Chaser pitch if working the piece on a pitch bowl"
    ],
    "steps": [
     {
@@ -858,6 +1431,10 @@
      "t": "Make or choose punches",
      "d": "Grind a tool-steel rod to the size you need, file the face flat, then score it in a fine cross-hatch with a knife-edge file, or strike it on coarse emery. Harden and temper it to a straw colour so the face doesn't flatten.",
      "f": 0
+    },
+    {
+     "t": "Vary the textures",
+     "d": "Make several matting tools with different faces: a centre-punch dot pattern for a fine sand, crossed file lines for a hatched frost, a single line for a directional texture, and a rough-ground face for a coarse grain. Each gives a different background and they can be combined in one piece."
     },
     {
      "t": "Prepare the metal",
@@ -889,19 +1466,39 @@
     [
      "Blows",
      "Light, even, overlapping"
+    ],
+    [
+     "Punch face",
+     "Fine texture filed or etched into hardened, tempered steel"
+    ],
+    [
+     "Spacing",
+     "Overlap each strike by about half the punch face"
+    ],
+    [
+     "Hammer",
+     "Light chasing hammer, even, quick taps"
+    ],
+    [
+     "Texture options",
+     "Centre-punched dots, crossed file lines, single lines, ground grain"
     ]
    ],
    "pitfalls": [
     "Patchy texture from uneven blows.",
     "Punching into the design's edge.",
-    "Too heavy blows that distort thin metal."
+    "Too heavy blows that distort thin metal.",
+    "Striking the same spot twice, which changes the texture and leaves a darker patch."
    ],
    "tips": [
     "Make your own matting punches by texturing the end of a steel rod.",
-    "Matting hides small tool marks in backgrounds."
+    "Matting hides small tool marks in backgrounds.",
+    "Overlap strikes slightly and keep the punch moving so no pattern lines appear.",
+    "Contrast planished (mirror-smooth) and matted areas on purpose; the eye reads the difference as depth."
    ],
    "safety": [
-    "Hold punches firmly upright to avoid slips."
+    "Hold punches firmly upright to avoid slips.",
+    "Matting punches have hardened, textured faces that chip if struck on steel; strike only onto metal on a pitch or lead block, and wear eye protection."
    ],
    "eras": [
     "renaissance",
@@ -919,7 +1516,8 @@
    ],
    "practice": [
     "Matt the background round a chased leaf.",
-    "Make and test two matting punches."
+    "Make and test two matting punches.",
+    "Matt three background areas with the same punch at light, medium and heavy blows and compare how even each texture looks."
    ],
    "checks": [
     "The background texture is even.",
@@ -1849,9 +2447,2977 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad matting: a matting punch moved in small, overlapping steps for a fine, even texture. Big jumps leave stripes and gaps.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ striped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "c": [
+        34,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        34,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        34,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        34,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        34,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        34,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        34,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        34,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        38,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        38,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        38,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        38,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        38,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        38,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        38,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        38,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        42,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        42,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        42,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        42,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        42,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        42,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        42,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        42,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        46,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        46,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        46,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        46,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        46,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        46,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        46,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        46,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        50,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        50,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        50,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        50,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        50,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        50,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        50,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        50,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        54,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        54,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        54,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        54,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        54,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        54,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        54,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        54,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        58,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        58,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        58,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        58,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        58,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        58,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        58,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        58,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        62,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        62,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        62,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        62,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        62,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        62,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        62,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        62,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        66,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        66,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        66,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        66,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        66,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        66,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        66,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        66,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        70,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        70,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        70,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        70,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        70,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        70,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        70,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        70,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        74,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        74,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        74,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        74,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        74,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        74,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        74,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        74,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        78,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        78,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        78,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        78,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        78,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        78,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        78,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        78,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        82,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        82,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        82,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        82,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        82,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        82,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        82,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        82,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        86,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        86,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        86,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        86,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        86,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        86,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        86,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        86,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        90,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        90,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        90,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        90,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        90,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        90,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        90,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        90,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        94,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        94,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        94,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        94,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        94,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        94,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        94,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        94,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        98,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        98,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        98,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        98,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        98,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        98,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        98,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        98,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        102,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        102,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        102,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        102,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        102,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        102,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        102,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        102,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        106,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        106,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        106,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        106,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        106,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        106,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        106,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        106,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        110,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        110,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        110,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        110,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        110,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        110,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        110,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        110,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        114,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        114,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        114,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        114,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        114,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        114,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        114,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        114,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        118,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        118,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        118,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        118,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        118,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        118,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        118,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        118,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        122,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        122,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        122,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        122,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        122,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        122,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        122,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        122,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        126,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        126,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        126,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        126,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        126,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        126,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        126,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        126,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        130,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        130,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        130,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        130,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        130,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        130,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        130,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        130,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "t": "fine, even",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "c": [
+        190,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        190,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        190,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        190,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        190,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        190,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        190,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        190,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        194,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        194,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        194,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        194,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        194,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        194,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        194,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        194,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        198,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        198,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        198,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        198,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        198,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        198,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        198,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        198,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        202,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        202,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        202,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        202,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        202,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        202,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        202,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        202,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        206,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        206,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        206,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        206,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        206,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        206,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        206,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        206,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        210,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        210,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        210,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        210,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        210,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        210,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        210,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        210,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        214,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        214,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        214,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        214,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        214,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        214,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        214,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        214,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        218,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        218,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        218,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        218,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        218,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        218,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        218,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        218,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        222,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        222,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        222,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        222,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        222,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        222,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        222,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        222,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        246,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        246,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        246,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        246,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        246,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        246,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        246,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        246,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        250,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        254,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        254,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        254,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        254,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        254,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        254,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        254,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        254,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        262,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        262,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        262,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        262,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        262,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        262,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        262,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        262,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        266,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        266,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        266,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        266,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        266,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        266,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        266,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        266,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        270,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        270,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        270,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        270,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        270,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        270,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        270,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        270,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        274,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        274,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        274,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        274,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        274,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        274,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        274,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        274,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        278,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        278,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        278,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        278,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        278,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        278,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        278,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        278,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        282,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        282,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        282,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        282,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        282,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        282,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        282,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        282,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        286,
+        88,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        286,
+        92,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        286,
+        96,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        286,
+        100,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        286,
+        104,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        286,
+        108,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        286,
+        112,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        286,
+        116,
+        0.8
+       ],
+       "f": "void"
+      },
+      {
+       "t": "stripes, gaps",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "matting punch texture chasing"
+   "vq": "matting punch texture chasing",
+   "why": "A matt surface scatters light in all directions, so it looks darker and flatter, while a planished surface reflects it in one direction and flashes bright. Placing the two side by side makes raised forms look lighter and higher than they are.",
+   "variations": [
+    "Sand-blast or bead-blast backgrounds as a modern alternative.",
+    "Ring-matting (ring punches) for a scaled background, as on Japanese and Renaissance work.",
+    "Nanako, the Japanese fish-roe texture of tiny regular rings, struck one by one.",
+    "Pattern punches such as small stars or crosses used as a repeating ground."
+   ]
   },
   {
    "id": "script-engraving",
@@ -1914,19 +5480,25 @@
     [
      "Slope",
      "Consistent"
+    ],
+    [
+     "Graver",
+     "Square or onglette for thick strokes, lining or bright-cut for hairlines"
     ]
    ],
    "pitfalls": [
     "Inconsistent slope that looks untidy.",
-    "Uneven spacing.",
+    "Uneven spacing between letters, which makes even well-cut script look clumsy; lay out the whole word before cutting.",
     "Cutting too deep inside thin rings."
    ],
    "tips": [
     "Practise the alphabet daily on copper.",
-    "Mirror-check spacing before cutting."
+    "Mirror-check spacing before cutting.",
+    "Cut the thick downstrokes by rolling the graver, not by cutting deeper."
    ],
    "safety": [
-    "Cut away from the holding hand."
+    "Cut away from the holding hand: a slipped graver can drive deep into a finger, so keep fingers behind the cutting line.",
+    "Flowing script tempts long, fast cuts; keep cuts short and controlled so a slipping graver cannot run off the work into your hand."
    ],
    "eras": [
     "georgian",
@@ -1944,7 +5516,8 @@
    ],
    "practice": [
     "Engrave the full lowercase alphabet in script on copper.",
-    "Engrave a short inscription inside a practice ring."
+    "Engrave a short inscription inside a practice ring.",
+    "Engrave the same word five times on a copper strip, timing each, and pick out what improved between the first and last."
    ],
    "checks": [
     "The slope is consistent.",
@@ -2091,9 +5664,112 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad script: thick strokes cut by rolling the graver on downstrokes, hairlines on upstrokes, all at the same slant. Even-width lines look flat and lifeless.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ shaded",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flat",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M44,112 Q56,84 66,96 Q72,108 82,92 Q92,80 100,108",
+       "s": "void",
+       "w": 3
+      },
+      {
+       "p": "M100,108 Q110,90 120,96",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "thick and thin",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M200,112 Q212,84 222,96 Q228,108 238,92 Q248,80 256,108 Q266,90 276,96",
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "one weight: flat",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "script engraving"
+   "vq": "script engraving",
+   "why": "Script reads as flowing writing when every letter shares the same slope and rhythm. Cutting the fine hairlines first, then widening the downstrokes into shades, mimics a pen's pressure and gives the thick-and-thin contrast the eye expects.",
+   "variations": [
+    "Copperplate gives formal, elegant inscriptions.",
+    "Use a simpler monoline script for small ring insides.",
+    "Add flourishes to capital letters for trophies and presentation pieces.",
+    "Bright-cut the shaded strokes for extra sparkle."
+   ]
   },
   {
    "id": "platinum-setting",
@@ -2161,6 +5837,10 @@
      "Smaller and slower than gold"
     ],
     [
+     "Alloy",
+     "950 Pt/Ru or Pt/Co for setting; Pt/Ir is softer and pushes more easily"
+    ],
+    [
      "Bench alloy",
      "Pt950 (95% platinum)"
     ],
@@ -2174,7 +5854,7 @@
     ]
    ],
    "pitfalls": [
-    "Dull burs that chatter.",
+    "Dull burs that chatter and tear platinum instead of cutting; use fresh, sharp burs and cutting lubricant.",
     "Under-pushed prongs because it feels stiff.",
     "Contaminating platinum with gold or silver compound.",
     "Polishing platinum on a mop used for gold or silver leaves grey smears."
@@ -2186,7 +5866,8 @@
     "History: platinum let Edwardian setters make lacy, almost invisible settings that gold couldn't hold."
    ],
    "safety": [
-    "Platinum filings are valuable; collect them separately."
+    "Wear eye protection: platinum claws need more force to push, so pushers slip and stones can spring out.",
+    "Work over a tray and keep platinum filings separate; they are valuable and go back to the refiner."
    ],
    "eras": [
     "edwardian",
@@ -2205,7 +5886,8 @@
    ],
    "practice": [
     "Set a stone in a platinum four-prong head.",
-    "Cut seats in a platinum tube and compare with gold."
+    "Cut seats in a platinum tube and compare with gold.",
+    "Practise bright-polishing prongs on a scrap platinum or stainless steel head, keeping tools used only for platinum."
    ],
    "checks": [
     "The stone is level and secure.",
@@ -2318,9 +6000,97 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad platinum claws: leave them a little thicker and push slowly; platinum moves less than gold. Thin, hurried claws in platinum crack or spring back.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ thick",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thin",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M46,100 L118,100 L104,84 L60,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M42,130 L42,88 Q46,80 58,80 M122,130 L122,88 Q118,80 106,80",
+       "s": "#E4E4EA",
+       "w": 6
+      },
+      {
+       "t": "thick, pushed slowly",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M202,100 L274,100 L260,84 L216,84 Z",
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M198,130 L198,86 Q200,80 206,78 M278,130 L278,80",
+       "s": "#E4E4EA",
+       "w": 2.5
+      },
+      {
+       "t": "thin, sprung back",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "setting stones in platinum"
+   "vq": "setting stones in platinum",
+   "why": "Platinum is dense and tough, so it resists cutting and pushing but holds stones very securely once moved. Sharp, lubricated burs cut it cleanly, and firm, steady pressure is needed to close prongs that feel stiffer than gold.",
+   "variations": [
+    "Use dedicated platinum burs and pushers to avoid contamination.",
+    "Laser-weld platinum heads for strength with little heat.",
+    "Bead-set and pavé-set in platinum for fine diamond work.",
+    "Burnish tips to a bright, hard finish after setting."
+   ]
   }
  ]
 }

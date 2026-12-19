@@ -10,7 +10,8 @@
    "tools": [
     "Rolling mill with flat and wire rolls",
     "Calliper or micrometer",
-    "Torch for annealing"
+    "Torch for annealing",
+    "Light machine oil and cloth for the rolls"
    ],
    "materials": [
     "Annealed ingot, sheet or wire",
@@ -23,7 +24,7 @@
     },
     {
      "t": "Anneal and dry",
-     "d": "Anneal the metal, pickle, rinse and dry it fully."
+     "d": "Anneal the metal, pickle, rinse and dry it fully, so no scale or water is pressed into the mill rollers."
     },
     {
      "t": "Set the gap",
@@ -78,10 +79,12 @@
    "tips": [
     "Mark the roller gauge settings that give your common thicknesses.",
     "Sandwich textures like paper or leaf between sheets for roll printing.",
+    "Roll only clean, dry metal; grit or pickle marks the polished rollers permanently.",
     "Turn sheet end for end between passes to keep it flat and even. Roll it crosswise to make it wider rather than longer."
    ],
    "safety": [
-    "Keep fingers and loose clothing well clear of the rolls."
+    "Keep fingers and loose clothing well clear of the rolls.",
+    "Never roll steel, hardened metal or anything with solder blobs on it; it can damage the rolls and kick out of the mill."
    ],
    "eras": [
     "modern"
@@ -97,7 +100,8 @@
    ],
    "practice": [
     "Roll a silver ingot to 1 mm sheet, measuring at each anneal.",
-    "Roll square wire from a round ingot using the wire rolls."
+    "Roll square wire from a round ingot using the wire rolls.",
+    "Roll a wedge-shaped strip from one end to the other, tapering the gap, and measure the taper with calipers."
    ],
    "checks": [
     "The sheet is the same thickness everywhere.",
@@ -193,9 +197,95 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad rolling: small reductions, annealing when stiff, feeding it straight. Big bites crack the edges and bend the strip.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ small passes",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ big bites",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        92,
+        104,
+        18
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "straight, clean edges",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,92 Q238,84 290,98 L290,116 Q238,102 186,110 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M230,90 l2,4 M250,90 l2,4 M270,94 l2,4",
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "curved, edge cracks",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "rolling mill jewelry"
+   "vq": "rolling mill jewelry",
+   "why": "Hardened rolls squeeze metal thinner a little with each pass, lengthening and work-hardening it. Small reductions, regular annealing and only clean precious metal keep both the sheet and the polished rolls in good condition.",
+   "variations": [
+    "Use wire rolls for square wire and grooved rolls for shaped wire.",
+    "Roll print textures by passing sheet with paper or lace.",
+    "Roll in both directions to keep sheet even in width.",
+    "Fit a reduction gear for easier rolling of heavy stock."
+   ]
   },
   {
    "id": "gold-stock",
@@ -262,6 +352,10 @@
      "Small passes, anneal often"
     ],
     [
+     "Ingot mould",
+     "Warmed and lightly oiled or smoked before pouring"
+    ],
+    [
      "Draw plate reduction",
      "≈ 10–15% area per hole"
     ],
@@ -273,14 +367,16 @@
    "pitfalls": [
     "Porous ingots that split when rolled.",
     "Letting rose gold cool slowly, which makes it hard and brittle.",
-    "Mixing up alloys."
+    "Mixing up alloys: unmarked offcuts of different karats or colours get confused; label every bag and piece of scrap."
    ],
    "tips": [
     "Weigh before and after to track losses.",
-    "Keep filings and offcuts of each alloy separate for re-melting."
+    "Keep filings and offcuts of each alloy separate for re-melting.",
+    "Roll and draw in small steps and anneal often; gold alloys work-harden quickly and can crack."
    ],
    "safety": [
-    "Wear a face shield when pouring ingots."
+    "Wear a face shield when pouring ingots.",
+    "Warm ingot moulds before pouring; moisture in a cold mould flashes to steam and can spray molten gold."
    ],
    "eras": [
     "modern"
@@ -298,6 +394,7 @@
    "practice": [
     "Make 1 mm sheet and 1 mm round wire from a 9 ct ingot.",
     "Make a short length of tube from your own sheet.",
+    "Draw your own 9 ct wire from 1.5 mm to 0.8 mm, annealing as needed, and record how many passes it took.",
     "Pull a short length of 0.6 mm wire from 1.5 mm and note how many holes you went through between anneals."
    ],
    "checks": [
@@ -437,9 +534,120 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad stock: roll and draw gold in small steps, annealing as you go. Big reductions crack the edges and you lose expensive metal.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ stepped",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ forced",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        94,
+        104,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "clean wire and sheet",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        94,
+        104,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M200,94 l3,5 l-3,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M218,94 l3,5 l-3,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M236,94 l3,5 l-3,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M254,94 l3,5 l-3,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M272,94 l3,5 l-3,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "t": "edge cracks",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Making your own gold sheet and wire jewelry tutorial",
+   "why": "A cast ingot has a coarse grain and may hide small pores. Forging it first breaks up that grain and closes the pores, so it can then be rolled and drawn evenly into sheet and wire without splitting.",
+   "variations": [
+    "Roll square wire in grooved rolls before drawing it round.",
+    "Make tube by rolling strip and drawing it through a plate.",
+    "Keep each alloy labelled from melt to finished stock.",
+    "Buy a small stock of commercial sheet to compare with your own."
+   ],
    "heat": [
     [
      "Anneal yellow gold stock",
@@ -463,7 +671,8 @@
     "File"
    ],
    "materials": [
-    "Reference needles of known karat"
+    "Reference needles of known karat",
+    "Testing acids for each karat and a touchstone"
    ],
    "steps": [
     {
@@ -515,6 +724,10 @@
      "Hidden spot, to check for plating"
     ],
     [
+     "Acids",
+     "Labelled for each karat (9, 14, 18, 22 ct); check against known needles"
+    ],
+    [
      "SG 14k",
      "≈ 13.1"
     ],
@@ -539,7 +752,8 @@
    ],
    "tips": [
     "Replace acids regularly and keep them capped.",
-    "An electronic tester is quick, but confirm surprising results with acid."
+    "An electronic tester is quick, but confirm surprising results with acid.",
+    "File a small notch in a hidden spot before testing, so you test the metal underneath any plating."
    ],
    "safety": [
     "Testing acids are strong and corrosive: gloves, eye protection and good ventilation.",
@@ -559,6 +773,7 @@
    "practice": [
     "Test five unknown pieces and check against their hallmarks.",
     "Identify a gold-plated piece by filing a notch.",
+    "Test a known 9 ct and a known 18 ct piece side by side on the stone with the same acid, and note how each streak reacts.",
     "Weigh a known 18k piece in air and water and work out its specific gravity."
    ],
    "checks": [
@@ -688,9 +903,126 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad acid test: file a small notch first so you test the metal under any plating. Testing only the surface reads plated metal as solid gold.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ notched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ surface",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        90,
+        84,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M70,90 L76,98 L82,90",
+       "f": "gold"
+      },
+      {
+       "c": [
+        76,
+        82,
+        5
+       ],
+       "f": "#A0E0A0",
+       "o": 0.6
+      },
+      {
+       "t": "notched first",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        90,
+        84,
+        20
+       ],
+       "f": "#B07850"
+      },
+      {
+       "r": [
+        196,
+        90,
+        84,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        238,
+        82,
+        5
+       ],
+       "f": "#A0E0A0",
+       "o": 0.6
+      },
+      {
+       "t": "surface only: fooled",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "testing gold acid touchstone",
+   "why": "Each karat of gold resists a particular strength of acid. Rubbing the piece on a touchstone and applying acids of known strength shows which ones dissolve the streak, revealing its fineness without damaging the piece.",
+   "variations": [
+    "Electronic testers give quick readings but can be fooled by plating.",
+    "File a small notch to test under plating or gold-fill.",
+    "XRF analysers give precise readings for high-value pieces.",
+    "Send uncertain pieces to an assay office for a definite answer."
+   ],
    "heat": null
   },
   {
@@ -756,6 +1088,10 @@
      "Rose gold solder, same karat"
     ],
     [
+     "Typical 18 ct",
+     "75% gold, about 20 to 22% copper, rest silver"
+    ],
+    [
      "Ordering range",
      "Below ≈ 400 °C if cooled slowly"
     ],
@@ -777,11 +1113,13 @@
    ],
    "tips": [
     "Mark rose gold scrap clearly; it looks like copper when dirty.",
-    "Rose gold in low karats is harder and harder to set stones in.",
+    "Rose gold in low karats is harder, which makes stones harder to set.",
+    "Quench rose gold in water straight after annealing; slow cooling makes it hard and brittle.",
     "Rose alloys with a few percent silver or zinc order less than pure gold–copper red; ask your refiner for a 'workable' rose."
    ],
    "safety": [
-    "Ventilate when soldering; fluxes give off fumes."
+    "Ventilate when soldering; fluxes give off fumes.",
+    "Rose gold left to air-cool hardens and turns brittle, and can crack while you bend it; quench promptly after annealing and keep fingers clear when forming."
    ],
    "eras": [
     "victorian",
@@ -799,7 +1137,8 @@
    ],
    "practice": [
     "Make a rose gold band with an invisible seam.",
-    "Anneal two strips, quench one and air-cool the other, and compare how they bend."
+    "Anneal two strips, quench one and air-cool the other, and compare how they bend.",
+    "Solder a rose gold jump ring with rose solder and a second with yellow solder, then compare how visible each seam is."
    ],
    "checks": [
     "The seam is invisible.",
@@ -942,9 +1281,115 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad rose gold: quench as soon as it stops glowing after annealing. Rose gold cooled slowly turns hard and brittle and can crack in the mill.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ quenched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ slow-cooled",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "#E0A080"
+      },
+      {
+       "t": "quenched: soft",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "#E0A080"
+      },
+      {
+       "l": [
+        220,
+        86,
+        224,
+        100
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "l": [
+        256,
+        114,
+        260,
+        100
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "slow-cooled: cracked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Working rose and red gold jewelry tutorial",
+   "why": "Copper-rich gold forms an ordered, brittle structure if it cools slowly through a certain temperature range. Quenching straight after annealing skips past that range, so the metal stays soft and workable.",
+   "variations": [
+    "Red gold has even more copper for a deeper colour.",
+    "Use rose solders to keep seams invisible.",
+    "Combine rose and yellow gold for two-tone designs.",
+    "Plate rose gold lightly to even its colour after soldering."
+   ],
    "heat": [
     [
      "Anneal 18k rose",
@@ -968,7 +1413,8 @@
    "tools": [
     "Solder chart",
     "Labelled solder storage",
-    "Torch"
+    "Torch",
+    "Tweezers and solder pick"
    ],
    "materials": [
     "Gold solders in each karat and colour, in hard, medium and easy",
@@ -1044,10 +1490,12 @@
    "tips": [
     "Cut solder into labelled pallions in advance.",
     "Paint a colour dot on solder strips to tell them apart.",
+    "Test each solder on an offcut of the metal you are using and look at the seam after polishing.",
     "For a redder solder, a maker raises copper; for a paler one, more silver or zinc. Ask for solder made for your alloy's colour."
    ],
    "safety": [
-    "Avoid cadmium-bearing solders; choose cadmium-free."
+    "Avoid cadmium-bearing solders; choose cadmium-free.",
+    "Keep each solder grade in a labelled container; mixing up gold and silver solders gives weak joints that can fail in wear."
    ],
    "eras": [
     "modern"
@@ -1062,7 +1510,8 @@
    ],
    "practice": [
     "Make a chart showing each of your solders on a matching strip.",
-    "Plan the solder order for a ring with a soldered head and shank."
+    "Plan the solder order for a ring with a soldered head and shank.",
+    "Solder silver with hard solder, then with easy solder, and file both joints to see which seam colour shows more."
    ],
    "checks": [
     "Joints can't be seen.",
@@ -1215,9 +1664,123 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad solder colour: use solder of the same karat and colour as the piece. Yellow solder on white or rose gold leaves a visible line.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ visible",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        86,
+        60,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "r": [
+        84,
+        86,
+        60,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "t": "white on white",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        176,
+        86,
+        60,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "r": [
+        240,
+        86,
+        60,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "l": [
+        238,
+        86,
+        238,
+        114
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "yellow line shows",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Matching solder to metal jewelry tutorial",
+   "why": "Solder is a separate alloy, so it shows as a line if its colour or karat differs from the piece. Matching both keeps joints invisible and the piece at its stamped fineness, and using the hardest grade first leaves room for later joins.",
+   "variations": [
+    "Keep solders in labelled, colour-coded containers.",
+    "Use plumb solders for hallmarkable gold work.",
+    "Use white solders on white gold and rose solders on rose.",
+    "Check seams in daylight, not under warm bench light."
+   ],
    "heat": null
   }
  ]

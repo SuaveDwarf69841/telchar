@@ -76,7 +76,8 @@
    ],
    "tips": [
     "Start with copper and silver: they are cheap and show the pattern clearly.",
-    "Twisting a square billet before flattening gives a ladder or star pattern."
+    "Twisting a square billet before flattening gives a ladder or star pattern.",
+    "Clean every layer to bare metal and stack them in a clamp; any dirt between layers stops them bonding."
    ],
    "safety": [
     "Wear heat-proof gloves and a face shield when forging hot billets.",
@@ -96,11 +97,14 @@
     "annealing"
    ],
    "practice": [
-    "Make a small copper and silver billet and forge it out."
+    "Make a small copper and silver billet and forge it out.",
+    "Twist and flatten a small mokume billet and compare its pattern with one that was drilled and flattened.",
+    "Make a small stack of copper and brass, fuse it, and cut a cross-section to check every layer has bonded."
    ],
    "checks": [
     "The layers are fully bonded with no splitting.",
-    "The pattern is even."
+    "The pattern is even.",
+    "The edges of the billet show no lines of separation after filing."
    ],
    "figs": [
     {
@@ -296,9 +300,172 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad billet: perfectly clean, flat sheets bonded under even pressure fuse solid. Dirt or uneven heat leaves gaps that peel apart when forged.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ bonded",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ delaminated",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        80,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        30,
+        88,
+        104,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        30,
+        96,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        30,
+        104,
+        104,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        30,
+        112,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "t": "fully bonded layers",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        80,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        186,
+        88,
+        104,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        186,
+        96,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        186,
+        104,
+        104,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        186,
+        112,
+        104,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "p": "M220,96 Q240,90 260,96",
+       "s": "void",
+       "w": 2.5
+      },
+      {
+       "t": "gap: delaminating",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "mokume gane"
+   "vq": "mokume gane",
+   "why": "Under heat and pressure, clean metal faces bond by diffusion without melting, turning the stack into one solid billet. Cutting or punching through the layers and then rolling flat exposes them at different depths, which makes the wood-grain pattern.",
+   "variations": [
+    "Torch-fired billets clamped in steel plates suit small stacks; kilns give even bonding for larger ones.",
+    "Twist the billet before flattening for spiralling patterns.",
+    "Use silver and copper for strong contrast, or gold alloys for warm tones.",
+    "Etch and patina the finished sheet so the layers stand out."
+   ]
   },
   {
    "id": "box-construction",
@@ -376,10 +543,12 @@
    ],
    "tips": [
     "Use the air hole as part of the design, or hide it behind a bail.",
-    "Cut the back and front oversize; trimming after soldering is easier than matching exactly first."
+    "Cut the back and front oversize; trimming after soldering is easier than matching exactly first.",
+    "Always drill a small air hole before soldering a closed form: trapped air expands and can burst the box."
    ],
    "safety": [
-    "Never heat a sealed hollow form without a vent hole; trapped air or moisture can burst it."
+    "Never heat a sealed hollow form without a vent hole; trapped air or moisture can burst it.",
+    "Long box seams take a lot of heat; work on a fire brick with a heat shield behind and give the joint time to cool before picking it up."
    ],
    "eras": [
     "georgian",
@@ -398,7 +567,8 @@
    ],
    "practice": [
     "Build a 20 mm square copper box with a soldered base.",
-    "Build a box with a fitted lid that slides on snugly."
+    "Build a box with a fitted lid that slides on snugly.",
+    "Make a box with walls mitred at the corners instead of butted, and compare how clean the corners look after filing."
    ],
    "checks": [
     "Corners are square: check with a try square.",
@@ -524,9 +694,97 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad box: edges filed true and square before soldering so each side meets fully. Out-of-square sides leave gaps that solder can't fill.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ square",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        46,
+        70,
+        72,
+        60
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "square, tight",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M202,70 L274,74 L270,130 L202,130 Z",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M270,74 L278,72",
+       "s": "void",
+       "w": 3
+      },
+      {
+       "t": "out of square: gaps",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "hollow form box construction metalsmith"
+   "vq": "hollow form box construction metalsmith",
+   "why": "A hollow form gains strength from its shape, not its thickness. A trued wall soldered between two sheets makes a rigid box, and a small air hole lets heated air escape so the joints don't blow open or leave pinholes.",
+   "variations": [
+    "Make shaped walls by bending strip around a template or mandrel.",
+    "Fit a bezel cup or window in the top for a stone or enamel.",
+    "Build hinged lockets by adding knuckles to the box and lid.",
+    "Fill hollow rings with a removable core for strength while soldering."
+   ]
   },
   {
    "id": "cabochon-cutting",
@@ -639,6 +897,7 @@
     "Using the top half of the wheel, which can snatch the stone."
    ],
    "tips": [
+    "Keep the stone and wheel wet at all times; dry grinding overheats the stone and makes harmful dust.",
     "Wet the stone and look at it under the light at each stage: a wet surface shows how it will look polished.",
     "Hold the dop like a pencil with your elbows braced on the splash pan.",
     "Keep a separate, well-worn 600 grit belt or wheel just for pre-polishing.",
@@ -656,6 +915,7 @@
    ],
    "related": [
     "bezel-setting",
+    "gem-durability",
     "cabochon-claw-setting",
     "irregular-bezel",
     "stone-polishing",
@@ -667,8 +927,9 @@
    ],
    "practice": [
     "Cut three cabochons from cheap agate: round, oval and freeform.",
-    "Cut an 18 × 13 mm calibrated oval and check it drops into a bought bezel cup.",
-    "Cut a pair of matching cabochons for earrings."
+    "Cut a pair of matching cabochons for earrings.",
+    "Draw a template outline on a slab, dop the stone and grind only the girdle to shape, checking it against the template before doming.",
+    "Cut an 18 × 13 mm calibrated oval and check it drops into a bought bezel cup."
    ],
    "checks": [
     "The dome is smooth and symmetrical from every side, with no flat spots.",
@@ -677,6 +938,77 @@
     "The stone measures within 0.2 mm of its calibrated size."
    ],
    "figs": [
+    {
+     "cap": "Good vs bad dome: an even, smooth curve from the girdle up, keeping the stone wet. A flat top with sharp shoulders looks clumsy and chips in a bezel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ domed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flat-topped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M36,120 Q82,50 128,120 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "even dome",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M192,120 L200,84 L276,84 L284,120 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "t": "flat top, sharp shoulder",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
     {
      "cap": "Marking a slab: choose the best pattern, then draw round a template with an aluminium pencil.",
      "w": 320,
@@ -813,7 +1145,14 @@
      ]
     }
    ],
-   "vq": "how to cut a cabochon step by step"
+   "vq": "how to cut a cabochon step by step",
+   "why": "Each grit removes the scratches of the one before, so the dome gets smoother step by step until polish brings up a shine. Water keeps the stone cool, since friction heat can crack it, and a vertical girdle edge gives a bezel something to grip.",
+   "variations": [
+    "Low domes suit opal and thin stones; high domes show chatoyancy in tiger's eye and moonstone.",
+    "Freeform cabochons follow the stone's natural shape and pattern.",
+    "A flat-topped cabochon with a bevelled edge suits inlay and channel settings.",
+    "Cut doublets by gluing a thin slice onto a darker backing."
+   ]
   },
   {
    "id": "wire-wrapping",
@@ -862,7 +1201,7 @@
     },
     {
      "t": "Make the bail",
-     "d": "At the top, bring the ends together, bind them, and bend them round round-nose pliers into a bail. Spiral or tuck the remaining ends neatly."
+     "d": "At the top, bring the ends together, bind them, and bend them around round-nose pliers into a bail. Spiral or tuck the remaining ends neatly."
     },
     {
      "t": "Tidy and finish",
@@ -896,11 +1235,13 @@
    "tips": [
     "Work-harden the wire a little by pulling it through nylon pliers before you start.",
     "Practise with copper before using silver or gold-filled wire.",
+    "Keep a firm grip on the stone while wrapping, so the frame is tight before the final binding wraps.",
     "Check the stone is caught front and back before making the bail; a stone that rocks now will fall out.",
     "Mark the bundle centre with a fine pen before forming so both sides come out the same length."
    ],
    "safety": [
-    "Hold cut wire ends as you snip; they fly off."
+    "Hold cut wire ends as you snip; they fly off.",
+    "Cut wire ends fly off; point the flush cutter downward and cover the end with a finger when snipping."
    ],
    "eras": [
     "celtic",
@@ -1023,9 +1364,112 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad wrapping: flat, parallel frame wires bound tightly. Twisted or loose bundles look messy and let the stone slip.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tidy",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ loose",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,70 Q82,60 114,70 L114,130 Q82,140 50,130 Z",
+       "f": "mith",
+       "o": 0.5
+      },
+      {
+       "p": "M46,70 L46,130",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M43,70 L43,130",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M40,70 L40,130",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "flat, tight bundle",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,70 Q238,60 270,70 L270,130 Q238,140 206,130 Z",
+       "f": "mith",
+       "o": 0.5
+      },
+      {
+       "p": "M200,70 C196,90 206,100 198,130",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M196,72 C204,92 192,104 202,128",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "crossed, loose",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Wire wrapping a stone jewelry tutorial"
+   "vq": "Wire wrapping a stone jewelry tutorial",
+   "why": "Several wires bound tightly together act like one stiff frame. Shaped around the stone and folded over its face and back, they grip it mechanically, so no solder or heat is needed and soft wire can be bent without marking it.",
+   "variations": [
+    "Use half-hard wire for structure and dead-soft wire for binding.",
+    "Weave thin wire between frame wires for a decorative cage.",
+    "Add a bail from the same bundle for a seamless pendant.",
+    "Work in copper first, then silver or gold-filled once the design is set."
+   ]
   },
   {
    "id": "inlay",
@@ -1102,7 +1546,8 @@
    ],
    "tips": [
     "Fine metals inlay best because they are soft and spread easily.",
-    "A dark patina on steel or copper makes silver inlay stand out."
+    "A dark patina on steel or copper makes silver inlay stand out.",
+    "Undercut the walls of the channel slightly so the inlay locks in once it is hammered down."
    ],
    "safety": [
     "Wear a dust mask and gloves when sanding stone and epoxy.",
@@ -1124,11 +1569,13 @@
    ],
    "practice": [
     "Inlay a silver shape into copper.",
-    "Make a stone inlay in a ring channel."
+    "Make a stone inlay in a ring channel.",
+    "Inlay a copper wire line into a brass plate by cutting a dovetail groove, then hammer and file it flush."
    ],
    "checks": [
     "The inlay is flush with no gaps.",
-    "The surface is smooth."
+    "The surface is smooth.",
+    "The inlay stays put when the piece is flexed or tapped."
    ],
    "figs": [
     {
@@ -1196,9 +1643,108 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad inlay: the channel undercut slightly so the inlay locks in, and filled flush. A straight-walled channel lets it lift out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ locked",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lifting",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        86,
+        104,
+        34
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M60,86 L104,86 L108,104 L56,104 Z",
+       "f": "copper"
+      },
+      {
+       "t": "undercut: locked",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        86,
+        104,
+        34
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        216,
+        80,
+        44,
+        22
+       ],
+       "f": "copper"
+      },
+      {
+       "t": "straight walls: lifts",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "metal inlay jewelry"
+   "vq": "metal inlay jewelry",
+   "why": "An inlay holds either by mechanical lock or by bonding. Hammered metal spreads into undercut walls and can't lift out; solder or resin glues the piece into the recess. Either way, a recess of even depth means the surface can be levelled without cutting through.",
+   "variations": [
+    "Damascene: gold or silver wire hammered into crosshatched steel.",
+    "Crushed stone and resin inlay in ring channels for colour without cutting stones.",
+    "Solder-inlay: sheet shapes soldered into pierced or sunk recesses.",
+    "Wood, shell and bone inlays set with cold connections or epoxy."
+   ]
   }
  ],
  "paths": [

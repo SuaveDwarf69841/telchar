@@ -14,7 +14,8 @@
     "Torch for annealing"
    ],
    "materials": [
-    "Round wire, annealed, 0.6–1.2 mm"
+    "Round wire, annealed, 0.6–1.2 mm",
+    "Lubricant such as light oil or beeswax for the beading tool"
    ],
    "steps": [
     {
@@ -70,11 +71,13 @@
    "tips": [
     "Ready-made beaded wire is sold, but making your own lets you match any alloy.",
     "Twisted and flattened wire gives a similar look with only pliers and a hammer.",
+    "Anneal the wire before beading; hard wire cracks under the beading tool.",
     "Etruscan and Greek goldsmiths made beaded wire by rolling round wire under a grooved edge, and many ancient pieces show the same tiny spiral tool marks.",
     "Solder beaded wire with paste or a few small paillons on the inside, never powder dusted over the beads."
    ],
    "safety": [
-    "Keep fingers clear of the tool edge."
+    "Keep fingers clear of the tool edge.",
+    "Beading files and mills leave a fine burr; run a cloth along the wire to find sharp spots before wearing."
    ],
    "eras": [
     "etruscan",
@@ -92,7 +95,8 @@
    ],
    "practice": [
     "Bead a 10 cm length of round wire with a beading file or swage, keeping the beads even.",
-    "Solder a beaded wire round the base of a bezel."
+    "Solder a beaded wire round the base of a bezel.",
+    "Make beaded wire from a row of soldered balls on a wire and compare it with swaged beaded wire."
    ],
    "checks": [
     "Beads are the same size and evenly spaced along the length.",
@@ -238,9 +242,269 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad beaded wire: the beading tool held square and rolled with even pressure gives round, regular beads. Tilting gives flattened, uneven beads.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ regular",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ uneven",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        36,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        44,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        52,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        60,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        68,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        76,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        84,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        92,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        100,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        108,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        116,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        124,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "round, regular",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        192,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        200,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        208,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        216,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        224,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        232,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        240,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        248,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        256,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        264,
+        100,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        272,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        280,
+        100,
+        4
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "uneven",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Making beaded wire jewelry tutorial",
+   "why": "A beading tool has a row of hemispherical cups. Rolled with steady pressure over soft wire, each cup squeezes the metal into a bead, and the cup next to it shapes the neck between them.",
+   "variations": [
+    "Use a beading file for long lengths.",
+    "Beaded wire makes a decorative bezel border.",
+    "Flatten beaded wire slightly for a different texture.",
+    "Use ready-made beaded wire for large production runs."
+   ],
    "heat": [
     [
      "Fine silver anneal",
@@ -344,11 +608,13 @@
    "tips": [
     "Make several beads at once to keep the halves consistent.",
     "A ring of granules at the seam is a traditional finish.",
+    "Drill or leave the string holes before you join the halves, while you can still reach them.",
     "A bead is a good place to learn a three-solder sequence: hard for frames, medium for panels, easy for the join.",
     "Hollow beads trap pickle; rinse them in a baking soda bath and dry them with warm air."
    ],
    "safety": [
-    "Use powder solder with a dust mask nearby."
+    "Use powder solder with a dust mask nearby.",
+    "Hollow beads trap air and moisture; leave a small vent hole so they cannot burst when soldered or pickled."
    ],
    "eras": [
     "mughal",
@@ -365,11 +631,14 @@
     "doming-dapping"
    ],
    "practice": [
-    "Make a pair of matching filigree beads."
+    "Make a pair of matching filigree beads.",
+    "Make three graduated filigree beads and string them on a cord.",
+    "Make one filigree bead half and check it against a dapping block cavity so both halves will match."
    ],
    "checks": [
     "The two halves match and close evenly.",
     "All joints are soldered.",
+    "The string hole is clean and smooth, with no sharp edges to cut the thread.",
     "The bead rolls true on the bench without wobbling."
    ],
    "figs": [
@@ -481,9 +750,106 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad filigree bead: two matching domed halves, joined at the seam so the pattern meets. Mismatched halves don't line up.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ mismatched",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        24
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "l": [
+        58,
+        100,
+        106,
+        100
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "halves match",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M214,100 A24,24 0 0 1 262,100",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M218,104 A20,20 0 0 0 258,104",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "halves mismatched",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Hollow filigree beads jewelry tutorial",
+   "why": "Two flat filigree panels are soldered first so the scrolls are locked in place, then domed. Doming spreads the lace evenly into a curve, and joining two matching halves makes a hollow, lacy bead.",
+   "variations": [
+    "Dome with wooden or nylon punches to avoid crushing the filigree.",
+    "Add a soldered tube through the poles for stringing.",
+    "Combine filigree with granulation on the poles.",
+    "Make oval or teardrop beads with shaped domes."
+   ],
    "heat": [
     [
      "Easy solder flows",
@@ -572,10 +938,12 @@
    ],
    "tips": [
     "Practise on a scrap of mild steel with fine silver first.",
-    "Seal the finished steel with wax or oil to stop rust."
+    "Seal the finished steel with wax or oil to stop rust.",
+    "Crosshatch the steel surface finely and evenly; the gold or silver grips only where it is cut."
    ],
    "safety": [
-    "Wear eye protection when hatching; steel chips fly."
+    "Wear eye protection when hatching; steel chips fly.",
+    "Steel grounds rust and can carry tetanus-prone grime; keep cuts from hatching tools clean and covered."
    ],
    "eras": [
     "japan-edo",
@@ -592,11 +960,14 @@
     "inlay"
    ],
    "practice": [
-    "Undercut lines in a mild steel plate and hammer in fine silver wire."
+    "Undercut lines in a mild steel plate and hammer in fine silver wire.",
+    "Inlay a simple gold line pattern on crosshatched steel and blacken the steel around it.",
+    "Crosshatch three small steel squares at different line spacings and hammer silver foil onto each to see which grips best."
    ],
    "checks": [
     "Wire is fully held in the groove and doesn't lift.",
-    "Lines are crisp after finishing."
+    "Lines are crisp after finishing.",
+    "The steel around the inlay is free of rust and evenly finished."
    ],
    "figs": [
     {
@@ -907,9 +1278,110 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad damascene: finely cross-hatched steel with gold wire hammered firmly into it. A smooth surface won't grip and the gold peels.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ keyed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ peeling",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "#3A3A44"
+      },
+      {
+       "p": "M44,104 Q64,90 82,104 Q100,118 120,100",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "t": "gold keyed in",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "#3A3A44"
+      },
+      {
+       "p": "M200,104 Q220,90 238,104",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "p": "M238,104 Q250,96 262,80",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "t": "peeling",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "damascene inlay"
+   "vq": "damascene inlay",
+   "why": "Cross-hatching raises tiny burrs on the steel surface. Soft gold or silver hammered on top is pushed into those burrs, which grip it like teeth, so the inlay holds without solder or glue.",
+   "variations": [
+    "Nunome-zōgan uses fine hatching; hon-zōgan uses deep undercut channels.",
+    "Blacken the steel with oil or chemical bluing to make the gold stand out.",
+    "Use fine gold leaf instead of wire for broad areas.",
+    "Combine silver and gold inlays for a two-tone design."
+   ]
   },
   {
    "id": "paillons",
@@ -986,10 +1458,12 @@
    ],
    "tips": [
     "Gold foil under transparent blue or green glows especially strongly.",
-    "Foil can be embossed with a pattern before firing."
+    "Foil can be embossed with a pattern before firing.",
+    "Pierce tiny holes in the foil with a needle so trapped air escapes when it is fired."
    ],
    "safety": [
-    "Don't breathe enamel dust while sifting."
+    "Don't breathe enamel dust while sifting.",
+    "Thin foil edges slice skin easily; cut paillons with scissors on paper and lift them with a damp brush, not fingers."
    ],
    "eras": [
     "georgian",
@@ -1005,11 +1479,14 @@
     "enamel-basics"
    ],
    "practice": [
-    "Cut small foil shapes and fire them between enamel layers."
+    "Cut small foil shapes and fire them between enamel layers.",
+    "Make a test tile comparing gold and silver foil under three different transparent colours.",
+    "Pierce or punch small paillon shapes and compare how cleanly each tool cuts thin foil."
    ],
    "checks": [
     "Foil lies flat with no bubbles.",
-    "The transparent enamel above it is clear."
+    "The transparent enamel above it is clear.",
+    "The foil edges are hidden under the enamel, with none showing at the rim."
    ],
    "figs": [
     {
@@ -1092,9 +1569,110 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad paillons: pricked with tiny holes and laid flat on a fired base coat. Unpricked foil traps gas and lifts into bubbles.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ pricked",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ bubbled",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "blue",
+       "o": 0.8
+      },
+      {
+       "r": [
+        60,
+        94,
+        44,
+        16
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "flat, glowing",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "blue",
+       "o": 0.8
+      },
+      {
+       "p": "M216,110 L216,98 Q238,84 260,98 L260,110 Z",
+       "f": "gold"
+      },
+      {
+       "t": "trapped gas: bubbled",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "paillons enamel foil"
+   "vq": "paillons enamel foil",
+   "why": "Fine gold or silver foil is thin enough to fuse flat between enamel layers and pure enough not to oxidise. Under a layer of transparent enamel, light passes through the glass, bounces off the bright foil and back out, making it glow.",
+   "variations": [
+    "Punch shapes with tiny paper punches for repeatable stars, dots and leaves.",
+    "Use gold foil under warm colours and silver foil under cool ones.",
+    "Layer paillons over guilloché grounds for extra sparkle.",
+    "Crumple and flatten foil for a crackled, textured effect."
+   ]
   },
   {
    "id": "palladium",
@@ -1179,10 +1757,12 @@
    "tips": [
     "Palladium is a good choice for anyone allergic to nickel white gold.",
     "It's lighter than platinum, which makes bigger pieces more comfortable.",
+    "Keep separate tools and abrasives for palladium, as with platinum, to avoid contaminating it.",
     "Palladium solder colours vary; test one on scrap and check it under daylight before using it on a seam that shows."
    ],
    "safety": [
-    "Use dark eye protection when heating to platinum-group temperatures."
+    "Use dark eye protection when heating to platinum-group temperatures.",
+    "Palladium absorbs gases and blisters if overheated; anneal and solder in a well-ventilated space and never breathe the fumes of flux at these temperatures."
    ],
    "eras": [
     "retro",
@@ -1197,10 +1777,14 @@
     "gold-soldering"
    ],
    "practice": [
-    "Make a palladium band."
+    "Make a palladium band.",
+    "Solder a bezel cup onto a palladium band and set a cabochon in it.",
+    "Polish a palladium scrap and a sterling scrap side by side and compare colour and how long each takes."
    ],
    "checks": [
     "The band is solid and the joint invisible.",
+    "The surface is free of grey stains or pits after polishing.",
+    "The piece is stamped with its fineness, such as 950 Pd.",
     "No blisters or dark spots show after heating."
    ],
    "figs": [
@@ -1322,9 +1906,125 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad palladium: heat quickly to soldering heat and keep the flame moving. Holding it hot too long lets it absorb gas and blister.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ quick heat",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ overheated",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "#D8D8E0"
+      },
+      {
+       "t": "smooth",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "#D8D8E0"
+      },
+      {
+       "c": [
+        214,
+        92,
+        4
+       ],
+       "f": "#D8D8E0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        236,
+        92,
+        4
+       ],
+       "f": "#D8D8E0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "c": [
+        258,
+        92,
+        4
+       ],
+       "f": "#D8D8E0",
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "blistered",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "palladium jewelry working",
+   "why": "Palladium is a platinum-group metal that is naturally white and stays white without plating. It needs hot, clean heat and its own solders, and it absorbs gases when melted, which is why it is usually worked from sheet and wire rather than melted in air.",
+   "variations": [
+    "Pd950 suits rings and is lighter than platinum.",
+    "Laser weld palladium for clean, low-heat joins.",
+    "Use palladium white gold for a cheaper white alloy.",
+    "Cast palladium only with specialised induction equipment."
+   ],
    "heat": null
   }
  ]

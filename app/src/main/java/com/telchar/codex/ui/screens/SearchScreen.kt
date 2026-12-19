@@ -48,6 +48,7 @@ fun SearchScreen(nav: Nav) {
     }.sortedByDescending { if (hit(it.title)) 1 else 0 }
     val words = if (terms.isEmpty()) emptyList() else com.telchar.codex.data.Glossary.search(q, codex.glossary).take(5)
     val eras = codex.eras.filter { hit(it.name, it.summary, it.region, it.hallmarks.joinToString(), it.iconic.joinToString()) }
+    val fixes = codex.fixes.filter { hit(it.group, it.symptom, it.why, it.fix) }
 
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
@@ -66,7 +67,15 @@ fun SearchScreen(nav: Nav) {
                     ),
                 )
             }
-            if (terms.isNotEmpty() && techs.isEmpty() && eras.isEmpty() && words.isEmpty()) {
+            if (fixes.isNotEmpty()) item { Eyebrow("Fix it · ${fixes.size}", Forge.Rose, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
+            items(fixes, key = { "f" + it.symptom }) { f ->
+                Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = Forge.Rose, onClick = { nav.fix() }) {
+                    Text(f.group.uppercase(), style = MaterialTheme.typography.labelSmall, color = Forge.Rose)
+                    Text(f.symptom, style = MaterialTheme.typography.titleMedium, color = Forge.Text)
+                    Text(f.fix, style = MaterialTheme.typography.bodySmall, color = Forge.Muted, maxLines = 2)
+                }
+            }
+            if (terms.isNotEmpty() && techs.isEmpty() && eras.isEmpty() && fixes.isEmpty() && words.isEmpty()) {
                 item { Text("Nothing in the codex matches \"$q\".", color = Forge.Muted, modifier = Modifier.padding(20.dp)) }
             }
             if (words.isNotEmpty()) item { Eyebrow("Glossary · ${words.size}", Forge.Silver, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }

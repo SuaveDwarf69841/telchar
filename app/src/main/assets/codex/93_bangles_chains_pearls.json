@@ -76,10 +76,12 @@
    ],
    "tips": [
     "Make the hinge and clasp on a copper practice bangle first.",
-    "Leave a hair's gap between knuckles so they don't rub."
+    "Leave a hair's gap between knuckles so they don't rub.",
+    "Make the bangle oval, not round, so it fits the wrist's shape and sits comfortably."
    ],
    "safety": [
-    "Large pieces need lots of heat; use a hot, enclosed soldering area and long tongs."
+    "Large pieces need lots of heat; use a hot, enclosed soldering area and long tongs.",
+    "Keep fingers out of the hinge while test-fitting; the closing bangle pinches with a lot of leverage."
    ],
    "eras": [
     "victorian",
@@ -98,7 +100,8 @@
    ],
    "practice": [
     "Make a copper hinged bangle with a simple hook clasp.",
-    "Make a silver hinged bangle with a box clasp and safety catch."
+    "Make a silver hinged bangle with a box clasp and safety catch.",
+    "Make just the hinge section of a bangle in copper, then check it opens and closes 50 times without loosening."
    ],
    "checks": [
     "The hinge swings smoothly with no wobble.",
@@ -170,9 +173,101 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad hinged bangle: the hinge knuckles lined up on the bangle's centre line so it closes flush. An offset hinge leaves a step where it closes.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flush",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ stepped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M82,66 C120,66 120,134 82,134 C44,134 44,66 82,66 Z",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "r": [
+        78,
+        60,
+        8,
+        12
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "flush close",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M238,66 C276,66 276,134 238,134",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "p": "M242,134 C204,134 204,66 242,70",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "stepped close",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Hinged bangles jewelry tutorial"
+   "vq": "Hinged bangles jewelry tutorial",
+   "why": "A rigid bangle can't open by bending, so it's split into two parts joined by a hinge on one side and a clasp on the other. Knuckles in perfect line let it swing freely, and opposite cut lines make it close true.",
+   "variations": [
+    "Use a box clasp with a safety catch for valuable bangles.",
+    "Make it from hollow box construction for light weight.",
+    "Engrave or set stones along the top section.",
+    "Use a sprung hinge so it opens and closes by itself."
+   ]
   },
   {
    "id": "curb-chain",
@@ -245,10 +340,12 @@
    ],
    "tips": [
     "Count links per centimetre on your first sample to plan longer chains.",
-    "Fine silver links can be fused instead of soldered."
+    "Fine silver links can be fused instead of soldered.",
+    "Twist the chain evenly on a long rod before flattening, so the links lie flat in the same direction."
    ],
    "safety": [
-    "Use a fine flame and tweezers; small links heat very quickly."
+    "Use a fine flame and tweezers; small links heat very quickly.",
+    "Twisting curb chain loads it with spring; clamp both ends before releasing so it does not whip."
    ],
    "eras": [
     "roman",
@@ -266,7 +363,8 @@
    ],
    "practice": [
     "Make 10 cm of curb chain in copper.",
-    "Make a silver curb bracelet with a toggle clasp."
+    "Make a silver curb bracelet with a toggle clasp.",
+    "Twist a short length of cable chain into curb, then file the flat faces and compare it with the untwisted part."
    ],
    "checks": [
     "Every link is soldered and moves freely.",
@@ -328,9 +426,187 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad curb: every link twisted by the same amount so the chain lies flat. Uneven twisting makes it roll and kink.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flat",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ kinked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        34,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        54,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        74,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        94,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        114,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "t": "lies flat",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        190,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        210,
+        96,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        230,
+        92,
+        8,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        250,
+        96,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "r": [
+        270,
+        92,
+        18,
+        16
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 6
+      },
+      {
+       "t": "kinks",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Hand-made curb chain jewelry tutorial"
+   "vq": "Hand-made curb chain jewelry tutorial",
+   "why": "A twisted link lies at an angle to its neighbours, so when the chain is pulled flat, each link nests against the next. That tight, flat lay makes curb chain strong and gives flat faces that can be filed to sparkle.",
+   "variations": [
+    "Use oval links for a longer, more elegant curb.",
+    "Double curb uses two links joined at each step for a heavier chain.",
+    "File or diamond-cut the faces for extra sparkle.",
+    "Make curb from square wire for crisp edges."
+   ]
   },
   {
    "id": "pearl-drilling",
@@ -411,10 +687,12 @@
    "tips": [
     "Practise on cheap freshwater pearls first.",
     "A drill that wanders makes a pearl sit crooked on its peg.",
+    "Keep the pearl and drill wet and drill in short bursts, so heat doesn't damage the nacre.",
     "Pearls are only about 2.5–4.5 on the Mohs scale; even a steel clamp can scratch nacre, so pad the jaws."
    ],
    "safety": [
-    "Pearl dust is irritating; keep it damp."
+    "Pearl dust is irritating; keep it damp.",
+    "Hold pearls in a pearl vise or clamp, never in fingers; a drill catching in nacre spins the pearl and the bit snaps."
    ],
    "eras": [
     "modern"
@@ -430,7 +708,8 @@
    ],
    "practice": [
     "Half-drill five freshwater pearls and fit them on pegs.",
-    "Through-drill three pearls from both sides."
+    "Through-drill three pearls from both sides.",
+    "Practise drilling straight on cheap shell beads first, checking with a pin that every hole comes out at the centre."
    ],
    "checks": [
     "The hole is straight and central.",
@@ -528,9 +807,117 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad pearl drilling: a fine drill, held wet in a pearl vice, drilled from both ends to meet. Drilling through from one side chips the nacre where it exits.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ clean",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ chipped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        24
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "l": [
+        58,
+        100,
+        106,
+        100
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "t": "clean both ends",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        24
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "l": [
+        214,
+        100,
+        262,
+        100
+       ],
+       "s": "muted",
+       "w": 1.5
+      },
+      {
+       "p": "M260,94 L266,100 L260,106",
+       "f": "void"
+      },
+      {
+       "t": "chipped exit",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Drilling pearls jewelry tutorial"
+   "vq": "Drilling pearls jewelry tutorial",
+   "why": "Nacre is built of thin layers that chip or burn if pushed too hard. A sharp drill turning slowly with water keeps the layers cool and lets it cut cleanly, while drilling from both sides stops the exit from breaking out.",
+   "variations": [
+    "Half-drill pearls for cup and peg settings.",
+    "Use a pearl vice or a block of wax to hold pearls without pressure.",
+    "Enlarge holes with a reamer rather than a bigger drill.",
+    "Drill from both ends to meet in the middle on full-drilled pearls."
+   ]
   },
   {
    "id": "split-shank",
@@ -606,10 +993,12 @@
    ],
    "tips": [
     "Look at the ring in a mirror to check symmetry.",
-    "Cast split shanks are common, but fabricating one teaches the shape."
+    "Cast split shanks are common, but fabricating one teaches the shape.",
+    "Saw the split along a centre line scribed on both sides, so the two halves come out equal."
    ],
    "safety": [
-    "Hold the ring in a ring clamp when sawing."
+    "Hold the ring in a ring clamp when sawing.",
+    "File the inside of the split smooth; a gap or sharp edge between the shank branches pinches skin."
    ],
    "eras": [
     "retro",
@@ -626,7 +1015,8 @@
    ],
    "practice": [
     "Make a copper split shank with no stone.",
-    "Make a silver split shank with a bezel set at the top."
+    "Make a silver split shank with a bezel set at the top.",
+    "Saw and spread a split shank on a copper band, keeping both branches the same width and the gap even."
    ],
    "checks": [
     "Both sides split at the same height.",
@@ -688,9 +1078,92 @@
        "w": 0.6
       }
      ]
+    },
+    {
+     "cap": "Good vs bad split shank: both branches the same width, splitting evenly from one point. Uneven branches look lopsided.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lopsided",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M82,140 L82,110 Q82,96 62,80 M82,110 Q82,96 102,80",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "even split",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M238,140 L238,110 Q238,96 218,80",
+       "s": "gold",
+       "w": 7
+      },
+      {
+       "p": "M238,110 Q246,96 258,80",
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "lopsided",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Split-shank rings jewelry tutorial"
+   "vq": "Split-shank rings jewelry tutorial",
+   "why": "Sawing the shank down its centre line divides it into two equal strips that can be spread apart. Starting the split at the same height on both sides keeps the ring symmetrical, so the head sits centred over the finger.",
+   "variations": [
+    "Split into three for a triple-band look.",
+    "Twist the split strips for a woven effect.",
+    "Pavé-set the split bands for extra sparkle.",
+    "Keep the split narrow for a subtle open look."
+   ]
   },
   {
    "id": "dome-ring",
@@ -739,7 +1212,7 @@
     },
     {
      "t": "Finish the inside",
-     "d": "File the inside of the ring smooth and comfortable."
+     "d": "File the inside of the ring smooth with a half-round file, then sand and round the inner edges so it slides on comfortably."
     },
     {
      "t": "Finish the dome",
@@ -767,10 +1240,12 @@
    ],
    "tips": [
     "Hide the air hole on the inside of the ring.",
-    "A domed top is a good base for granulation or a set stone."
+    "A domed top is a good base for granulation or a set stone.",
+    "Make the dome from slightly thicker sheet than the band, as doming thins the metal at the top."
    ],
    "safety": [
-    "Always vent hollow forms before soldering; trapped air can burst the joint."
+    "Always vent hollow forms before soldering; trapped air can burst the joint.",
+    "Domed ring heads are hollow; drill a vent hole before any soldering or pickling so steam and acid cannot get trapped."
    ],
    "eras": [
     "modern"
@@ -786,7 +1261,8 @@
    ],
    "practice": [
     "Make a copper ring with a plain domed top.",
-    "Make a silver dome ring with a small stone set in the top."
+    "Make a silver dome ring with a small stone set in the top.",
+    "Dome three discs in the same dapping block cavity from three sheet thicknesses and compare the height of each dome."
    ],
    "checks": [
     "There is no gap where the dome meets the shank.",
@@ -854,9 +1330,105 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad dome ring: the dome sanded to sit tight on the band before soldering. A dome that rocks leaves a gap that solder can't bridge.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ seated",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,100 Q82,56 124,100 Z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        40,
+        100,
+        84,
+        8
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "seated tight",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,96 Q238,52 280,92 Z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        196,
+        100,
+        84,
+        8
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "t": "rocks: gap",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Domed rings jewelry tutorial"
+   "vq": "Domed rings jewelry tutorial",
+   "why": "A domed top is a hollow shell soldered onto a flat base, light but full-looking. The air hole lets heated air escape so the dome doesn't bulge or blow the joint, and a level rim meets the base with no gaps to fill.",
+   "variations": [
+    "Pierce patterns in the dome before doming.",
+    "Set a stone at the top of the dome.",
+    "Texture the dome before soldering it on.",
+    "Use a high dome for a bold cocktail ring, or a low dome for a subtle signet."
+   ]
   }
  ]
 }

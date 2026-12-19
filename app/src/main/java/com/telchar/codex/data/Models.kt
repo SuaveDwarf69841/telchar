@@ -57,6 +57,12 @@ data class Technique(
     val practice: List<String> = emptyList(),
     /** How to judge your own work without a teacher. */
     val checks: List<String> = emptyList(),
+    /** Why the method works: the metal or stone behaviour behind the steps. */
+    val why: String = "",
+    /** Other ways to reach the same result. */
+    val variations: List<String> = emptyList(),
+    /** Right-and-wrong figures (indexes into figures) shown with the common failures. */
+    val pitfallFigures: List<Int> = emptyList(),
 )
 
 data class Era(
@@ -140,6 +146,7 @@ data class Codex(
     val tables: List<RefTable>,
     val glossary: List<Term> = emptyList(),
     val tree: SkillTree? = null,
+    val fixes: List<Fix> = emptyList(),
     val troubles: List<Trouble> = emptyList(),
     val styles: List<Style> = emptyList(),
 ) {
@@ -163,3 +170,6 @@ data class Codex(
 
 /** A video worth watching for a guide. */
 data class Video(val title: String, val url: String, val by: String = "")
+
+/** A common bench problem: what you see, why it happens, how to fix it, and the guides that teach the fix. */
+data class Fix(val group: String, val symptom: String, val why: String, val fix: String, val ids: List<String>)

@@ -1,0 +1,1371 @@
+{
+ "techniques": [
+  {
+   "id": "ring-size-systems",
+   "discipline": "silver",
+   "title": "Ring sizes: systems, conversions and measuring fingers",
+   "level": 2,
+   "time": "15 minutes to measure; a lifetime to get good at it",
+   "summary": "Turning a finger into a number, and a number into a blank length. Ring sizes are written in at least five systems, fingers change size through the day, and wide bands fit differently from narrow ones. A ring made perfectly to the wrong size is still the wrong ring, so this is where every ring job really starts.",
+   "tools": [
+    "Set of finger sizers in narrow and wide widths, including comfort-fit sizers",
+    "Steel ring mandrel marked in your main system",
+    "Ring size conversion chart",
+    "Digital calipers",
+    "Calculator or the codex's ring calculator"
+   ],
+   "materials": [
+    "Notebook or job card"
+   ],
+   "steps": [
+    {
+     "t": "Know the systems",
+     "d": "ISO 8653 (most of Europe) gives the inside circumference in mm. UK, Ireland and Australia use letters, each step 1.25 mm of circumference, starting at C = 40 mm, with half sizes between. US and Canada use numbers in quarter steps; each whole size adds about 0.81 mm to the inside diameter, or 2.55 mm of circumference. Germany gives the inside diameter in mm; Italy, Spain and Switzerland give the circumference minus 40. Japanese sizes are whole numbers with no simple formula, so use a chart."
+    },
+    {
+     "t": "Convert through millimetres",
+     "d": "Never convert size to size directly; convert to inside diameter or circumference in mm, then to the other system. A useful US formula is: circumference ≈ 36.5 + 2.55 × US size, in mm. So US 7 ≈ 54.4 mm circumference, about 17.3 mm inside diameter, between UK N½ and O, and ISO 54–55."
+    },
+    {
+     "t": "Measure at the right time",
+     "d": "Fingers are largest when warm and late in the day, and smallest when cold. Measure at room temperature, not straight after exercise or in a cold shop doorway. If in doubt, measure twice on different days."
+    },
+    {
+     "t": "Use a sizer of the right width",
+     "d": "A wide band fits tighter than a narrow one of the same size because it covers more of the finger. Size with a sizer as wide as the planned ring. For bands over about 6 mm, expect to go up a quarter to a half size. A comfort-fit band feels about a quarter size looser than a flat-inside band of the same size."
+    },
+    {
+     "t": "Check the knuckle",
+     "d": "The ring has to pass the knuckle but stay on the finger. It should go over with slight resistance and turn without sliding off. If the knuckle is much bigger than the base of the finger, consider sizing beads, a hinged shank or a slightly tighter fit with a comfort-fit inside."
+    },
+    {
+     "t": "Calculate the blank",
+     "d": "Blank length = (inside diameter + metal thickness) × π. For US 7 in 1.5 mm stock: (17.35 + 1.5) × 3.1416 ≈ 59.2 mm. Add about 0.5 mm for bands wider than 4 mm, and a little for the saw cut and filing. Thick bands need the full thickness in the formula; using only the inside diameter makes them too small.",
+     "f": 0
+    },
+    {
+     "t": "Record it",
+     "d": "Write the size, the system, the sizer width and the date on the job card. When the finished ring fits, note any correction you made; it trains your judgement for the next one."
+    }
+   ],
+   "specs": [
+    [
+     "ISO 8653",
+     "Inside circumference in mm (e.g. 54)"
+    ],
+    [
+     "UK letters",
+     "C = 40 mm circumference; +1.25 mm per letter"
+    ],
+    [
+     "US numbers",
+     "+0.81 mm diameter or +2.55 mm circumference per size"
+    ],
+    [
+     "US formula",
+     "Circumference ≈ 36.5 + 2.55 × size (mm)"
+    ],
+    [
+     "US 7",
+     "≈ 17.3 mm ID, ≈ 54.4 mm circumference, ≈ UK N½–O"
+    ],
+    [
+     "Blank length",
+     "(ID + thickness) × π; +0.5 mm for bands over 4 mm wide"
+    ],
+    [
+     "Wide bands",
+     "Over about 6 mm: up a quarter to a half size"
+    ],
+    [
+     "Comfort fit",
+     "Feels about a quarter size looser"
+    ]
+   ],
+   "pitfalls": [
+    "Converting size to size with a half-remembered chart instead of through millimetres.",
+    "Measuring a narrow sizer for a wide band.",
+    "Measuring cold or hot fingers.",
+    "Using inside diameter alone for the blank, so thick rings come out small.",
+    "Not writing down which system the size was in."
+   ],
+   "tips": [
+    "Keep one master chart on the wall and one in the app; never mix charts from different suppliers.",
+    "Mandrels from different makers can differ by a quarter size; check yours against a calibrated gauge.",
+    "For surprise rings, measure a ring the person already wears on the same finger on a mandrel.",
+    "Leave a new band very slightly small and stretch it to size; going up is easier than coming down."
+   ],
+   "safety": [
+    "Clean sizers between customers.",
+    "Never force a sizer over a swollen knuckle; it can be hard to get off again."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "ring-shank",
+    "ring-sizing",
+    "jewellery-math",
+    "comfort-fit-band",
+    "ring-profiles"
+   ],
+   "prereqs": [
+    "measuring-marking"
+   ],
+   "practice": [
+    "Convert US 5, 7 and 10 to UK, ISO and diameter in mm by hand, then check against a chart.",
+    "Measure the same finger morning and evening for a week and note the range.",
+    "Calculate blank lengths for a US 7 in 1.2, 2.0 and 3.0 mm stock.",
+    "Measure three people with narrow and wide sizers and record the difference."
+   ],
+   "checks": [
+    "Your conversions agree with a published chart within a quarter size.",
+    "Finished rings fit first time in most cases; you record and learn from those that don't.",
+    "Every job card shows the system and the sizer width."
+   ],
+   "why": "A ring is sized by its inside, but the metal bends round its middle (the neutral axis), halfway through its thickness. That is why the blank uses inside diameter plus one thickness: it is the length of that middle line. Fingers are soft and change with temperature and blood flow, and wide bands press on more of the finger, so the same number can feel different.",
+   "variations": [
+    "Sizing for arthritic knuckles with sizing beads, bars or hinged shanks.",
+    "Thumb and index rings, which need wider allowances.",
+    "Sizing for stacking sets, where the narrow rings sit together like one wide band.",
+    "Using the codex's ring calculator and the CAD's ring builder to work out blanks and shank lengths."
+   ],
+   "vq": "how to measure ring size jeweller sizers",
+   "figs": [
+    {
+     "cap": "The blank length follows the middle of the metal: inside diameter plus one thickness, times π.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        62
+       ],
+       "s": "silver",
+       "w": 14,
+       "o": 0.6
+      },
+      {
+       "c": [
+        160,
+        90,
+        62
+       ],
+       "s": "gold",
+       "w": 1.5,
+       "d": true
+      },
+      {
+       "l": [
+        105,
+        90,
+        215,
+        90
+       ],
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "t": "inside diameter",
+       "x": 160,
+       "y": 84,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "t": "middle line",
+       "x": 232,
+       "y": 40,
+       "c": "gold",
+       "a": "s",
+       "z": 10
+      },
+      {
+       "t": "(ID + thickness) × π",
+       "x": 160,
+       "y": 174,
+       "c": "text",
+       "a": "m",
+       "z": 11
+      }
+     ]
+    },
+    {
+     "cap": "A wide band grips more finger, so it needs a size larger than a thin one. Measure with a sizer of the same width, or the finished ring won't pass the knuckle.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M65 26 L65 64 Q57 78 65 92 L65 138 L105 138 L105 92 Q113 78 105 64 L105 26 Z",
+       "f": "wood",
+       "s": "wood",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "r": [
+        62,
+        102,
+        46,
+        18
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "t": "wide sizer for wide band",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "band slides on and fits",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M235 26 L235 64 Q227 78 235 92 L235 138 L275 138 L275 92 Q283 78 275 64 L275 26 Z",
+       "f": "wood",
+       "s": "wood",
+       "w": 1,
+       "o": 0.6
+      },
+      {
+       "r": [
+        233,
+        108,
+        44,
+        4
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "r": [
+        232,
+        44,
+        46,
+        18
+       ],
+       "f": "gold",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "l": [
+        255,
+        66,
+        255,
+        76
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M250 71 L255 76 L260 71",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "narrow sizer, wide band",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "band jams at the knuckle",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ]
+  },
+  {
+   "id": "ring-profiles",
+   "discipline": "silver",
+   "title": "Shank profiles: D-shape, court, flat-court and more",
+   "level": 2,
+   "time": "1–3 hours per band",
+   "summary": "The cross-section of a ring decides how it looks, how it feels and how long it lasts. This guide covers the common band profiles (flat, D-shape, court, flat-court, knife-edge and tapered shanks), how to make each from wire or sheet, how thick each must be to wear well, and how a profile changes the size and the blank length.",
+   "tools": [
+    "Rolling mill with flat and wire rollers",
+    "Draw plates (round, half-round and D-shaped if you have them)",
+    "Files: flat, half-round and ring file",
+    "Ring mandrel and rawhide mallet",
+    "Calipers",
+    "Sanding drum or ring sanding sticks"
+   ],
+   "materials": [
+    "Rectangular or half-round wire, or ingot to roll down",
+    "Sandpapers 240 to 1200"
+   ],
+   "steps": [
+    {
+     "t": "Know the profiles",
+     "d": "Flat: square edges, flat inside and out; modern and crisp. D-shape: flat inside, domed outside; the classic wedding band. Court: domed outside and inside; comfortable. Flat-court: flat outside with rounded edges and a domed inside; modern and comfortable. Knife-edge: a ridge along the top; elegant but thin at the ridge. Tapered: wider or thicker at the top than the bottom, for rings with a head.",
+     "f": 0
+    },
+    {
+     "t": "Choose a sensible thickness",
+     "d": "Wedding bands worn every day lose metal for decades. For everyday rings aim for at least about 1.5 mm at the thinnest point, and 1.8–2.5 mm for heavier bands. Court and knife-edge profiles are thinner at their edges or ridge than their stated depth, so check the thinnest point, not the middle."
+    },
+    {
+     "t": "Make the stock",
+     "d": "Roll ingot or thick wire into a rectangle a little larger than the finished section. For a D-shape, either buy half-round wire, or roll a rectangle and file or draw the top round. For a court profile, start with a rectangle and form both faces after the ring is made, or use court-shaped wire."
+    },
+    {
+     "t": "Allow for the profile in the blank",
+     "d": "Use the full depth of the section in the blank formula, (ID + thickness) × π. For a court band, the inside dome means the ring touches the finger only along its middle, so it feels looser: allow about a quarter size smaller, or size with a comfort-fit sizer."
+    },
+    {
+     "t": "Form and solder",
+     "d": "Anneal, bend, fit and solder the seam with hard solder as for any band. Round it on the mandrel, flipping it halfway so it doesn't taper."
+    },
+    {
+     "t": "Shape the outside",
+     "d": "With the ring on a ring clamp or mandrel, file the outside to profile in long strokes that run round the ring, checking from the side against a card template cut to the profile. Keep the shape the same all round: look down at the ring edge-on as it turns."
+    },
+    {
+     "t": "Shape the inside",
+     "d": "For court and flat-court, file the inside edges with a half-round ring file and finish on a sanding drum, so the inside is an even curve from edge to edge with the high point exactly in the middle."
+    },
+    {
+     "t": "Taper a shank",
+     "d": "For an engagement or signet shank, make the blank thicker or wider at the top. Hammer or file it down towards the bottom before forming, so the shank is thin and comfortable under the finger and strong under the head."
+    },
+    {
+     "t": "Finish and check",
+     "d": "Sand through the grits inside and out, polish, and check the section with calipers at four points round the ring. They should agree within about 0.1 mm."
+    }
+   ],
+   "specs": [
+    [
+     "Everyday band, thinnest point",
+     "At least about 1.5 mm"
+    ],
+    [
+     "Heavier bands",
+     "1.8–2.5 mm"
+    ],
+    [
+     "Typical widths",
+     "2–3 mm (fine), 4–6 mm (classic), 7–10 mm (wide)"
+    ],
+    [
+     "Court/comfort fit",
+     "Feels about a quarter size looser"
+    ],
+    [
+     "Section tolerance",
+     "Within about 0.1 mm all round"
+    ],
+    [
+     "Engagement shank",
+     "Tapered: heavier under the head, lighter at the bottom"
+    ]
+   ],
+   "pitfalls": [
+    "Thin edges on a court profile that wear through or bend.",
+    "Uneven filing so the profile changes round the ring.",
+    "Forgetting that comfort fit changes the size.",
+    "A tapered shank so thin at the bottom it bends out of round."
+   ],
+   "tips": [
+    "Cut card or brass templates of each profile and keep them with your files.",
+    "Draw the profile at 5:1 before you make it; it shows thin spots at once.",
+    "D-shape wire straight from a supplier saves an hour of filing on a plain band.",
+    "The ring builder in the CAD can show these profiles on screen before you make one."
+   ],
+   "safety": [
+    "Hold the ring in a ring clamp, not your fingers, when filing hard.",
+    "Keep sanding drums at a moderate speed; a ring snatched by a drum spins hard."
+   ],
+   "eras": [
+    "roman",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "ring-shank",
+    "comfort-fit-band",
+    "ring-size-systems",
+    "forged-band",
+    "rolling-mill"
+   ],
+   "prereqs": [
+    "ring-shank"
+   ],
+   "practice": [
+    "Make a 4 mm band in each of the D, court and flat-court profiles in copper.",
+    "Make a tapered shank from 3 mm to 1.6 mm and solder a simple head on top.",
+    "Measure five of your own rings at four points and record how even they are."
+   ],
+   "checks": [
+    "The profile matches its template all round.",
+    "Calipers agree within about 0.1 mm at four points.",
+    "The thinnest point is at least about 1.5 mm for an everyday ring.",
+    "The ring fits the intended size with the profile's comfort allowance."
+   ],
+   "why": "The profile changes how much of the ring touches the finger and how much metal is left to wear. A domed inside touches only along a line, so it slides over the knuckle more easily and feels looser. A domed outside reflects light as a bright line and wears more evenly than a sharp edge, which is why the D-shape has lasted for centuries.",
+   "variations": [
+    "Concave and convex 'barrel' profiles.",
+    "Bevelled edges on flat bands.",
+    "Two-colour bands of two profiles soldered together.",
+    "Profiles drawn directly from CAD sections."
+   ],
+   "vq": "ring band profiles d shape court flat court",
+   "figs": [
+    {
+     "cap": "Common band sections: flat, D-shape, court, flat-court and knife-edge. The thinnest point decides how long the ring lasts.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        14,
+        70,
+        44,
+        22
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "flat",
+       "x": 36,
+       "y": 120,
+       "c": "text",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M76,92 L76,80 Q98,58 120,80 L120,92 Z",
+       "f": "silver"
+      },
+      {
+       "t": "D-shape",
+       "x": 98,
+       "y": 120,
+       "c": "text",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M138,86 Q160,58 182,86 Q160,98 138,86 Z",
+       "f": "silver"
+      },
+      {
+       "t": "court",
+       "x": 160,
+       "y": 120,
+       "c": "text",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M200,72 L244,72 Q248,72 248,80 Q222,96 196,80 Q196,72 200,72 Z",
+       "f": "silver"
+      },
+      {
+       "t": "flat-court",
+       "x": 222,
+       "y": 120,
+       "c": "text",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M262,92 L284,62 L306,92 Z",
+       "f": "silver"
+      },
+      {
+       "t": "knife-edge",
+       "x": 284,
+       "y": 120,
+       "c": "text",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "inside of ring is at the bottom",
+       "x": 160,
+       "y": 160,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Keep some vertical edge on a court band. Filing the curve right down to a knife edge leaves edges that bend and wear through.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M45 116 L45 96 Q45 70 85 70 Q125 70 125 96 L125 116 Q85 108 45 116 Z",
+       "f": "silver"
+      },
+      {
+       "t": "edges left thick",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "strong, wears well",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M211 116 Q215 72 255 70 Q295 72 299 116 Q255 108 211 116 Z",
+       "f": "silver"
+      },
+      {
+       "c": [
+        212,
+        114,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "c": [
+        298,
+        114,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "edges filed knife-thin",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "they bend and wear through",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ]
+  },
+  {
+   "id": "forged-band",
+   "discipline": "silver",
+   "title": "Forged and seamless wedding bands",
+   "level": 3,
+   "time": "3–6 hours",
+   "summary": "Making a wedding band with no solder seam, by forging it from a pierced disc, or forging a heavy bar and closing it. A seamless band can't open at a seam, takes sizing and wear well, and suits fine metals such as 22k gold and platinum where solder colour is a problem. This guide covers both the disc method and the forged-bar method, with hallmarking and finishing.",
+   "tools": [
+    "Ring mandrel and a heavy steel bench block",
+    "Forging and planishing hammers, and a rawhide or nylon mallet",
+    "Drill and step drills, or a disc cutter",
+    "Jeweller's saw",
+    "Torch and annealing pan",
+    "Rolling mill",
+    "Ring stretcher (optional)",
+    "Files and calipers"
+   ],
+   "materials": [
+    "Thick sheet or ingot, about 3–6 mm, in silver, gold or palladium",
+    "Hard solder if you use the forged-bar method"
+   ],
+   "steps": [
+    {
+     "t": "Choose the method",
+     "d": "Disc method: a thick disc is pierced in the centre and forged up a mandrel into a seamless band; there is no joint at all. Forged-bar method: a heavy bar is forged to shape and soldered once with hard solder, often fused, then forged again so the joint is worked like the rest of the metal. Choose the disc method for the purest result and the bar method for wide or patterned bands."
+    },
+    {
+     "t": "Work out the metal",
+     "d": "Calculate the band's volume from its width, thickness and length ((ID + thickness) × π), then size the disc or bar to give that volume plus about 10–15 per cent for forging and filing losses. Weighing your ingot against the calculation avoids running short."
+    },
+    {
+     "t": "Pierce the disc",
+     "d": "Cut a disc with a disc cutter or saw, then drill a centre hole and open it with a saw or step drill to a few millimetres less than the finished inside diameter. File the hole smooth; any nick becomes a crack when the metal stretches.",
+     "f": 0
+    },
+    {
+     "t": "Forge up the mandrel",
+     "d": "Anneal. Push the disc onto the mandrel and strike its face with a heavy hammer, turning it as you go, so the metal flows down into a tube. Flip it after every few rounds, because the mandrel is tapered. Anneal whenever it stiffens. The disc becomes a short, thick tube; keep going until it is just under size."
+    },
+    {
+     "t": "Or forge and close a bar",
+     "d": "For the bar method, forge or roll the ingot to a thick, slightly long bar, bend it round, fit the ends perfectly and solder with hard solder or fuse it. Then anneal and forge the joint area with the rest of the band, so it is worked as hard as the rest."
+    },
+    {
+     "t": "Size by stretching",
+     "d": "Anneal and stretch the band on the mandrel or a ring stretcher to the exact size. Because there is no seam, a forged band can be stretched further than a soldered one, but go gently: the metal thins as it grows."
+    },
+    {
+     "t": "True the profile",
+     "d": "File both edges flat and parallel, then shape the outside and inside to the chosen profile. Check the width and thickness at four points round the band."
+    },
+    {
+     "t": "Mark and hallmark",
+     "d": "Stamp your maker's mark inside before final finishing. In countries with compulsory hallmarking, such as the UK, a band above the weight threshold must be sent to an assay office before sale; leave enough thickness inside for the mark."
+    },
+    {
+     "t": "Finish",
+     "d": "Planish or texture the outside if wanted, sand through the grits and polish. A forged band has a dense surface that takes a very good polish."
+    }
+   ],
+   "specs": [
+    [
+     "Starting stock",
+     "About 3–6 mm sheet or ingot"
+    ],
+    [
+     "Metal allowance",
+     "Calculated volume plus about 10–15 %"
+    ],
+    [
+     "Centre hole",
+     "A few mm smaller than the finished ID"
+    ],
+    [
+     "Anneal",
+     "Whenever the metal stiffens or rings"
+    ],
+    [
+     "Section tolerance",
+     "Within about 0.1 mm all round"
+    ],
+    [
+     "Suits",
+     "Silver, 18–22k gold, palladium, platinum (with care)"
+    ]
+   ],
+   "pitfalls": [
+    "A rough or nicked centre hole, which splits when stretched.",
+    "Forgetting to flip on the tapered mandrel, so the band is conical.",
+    "Forging cold, work-hardened metal, which cracks at the edges.",
+    "Too little metal, so the band ends up thinner than planned.",
+    "Leaving the forging marks too deep to file out."
+   ],
+   "tips": [
+    "Make the first one in copper: the forging behaviour is very similar and mistakes cost little.",
+    "A ring mandrel held in a vice with a stout support is safer than a free mandrel for heavy forging.",
+    "Wide bands are easier with the bar method; narrow bands with the disc method.",
+    "Weigh the finished band and write it on the job card; customers often ask."
+   ],
+   "safety": [
+    "Heavy forging is loud; wear ear protection.",
+    "Clamp the mandrel securely; a mandrel that jumps out of a vice can injure feet.",
+    "Use tongs when annealing thick blanks; they hold heat for a long time."
+   ],
+   "eras": [
+    "roman",
+    "medieval",
+    "modern"
+   ],
+   "related": [
+    "ring-shank",
+    "comfort-fit-band",
+    "forging-silver",
+    "ring-profiles",
+    "hallmarking-prep",
+    "annealing"
+   ],
+   "prereqs": [
+    "ring-shank",
+    "forging-silver"
+   ],
+   "practice": [
+    "Forge a seamless band from a 4 mm copper disc and record how many annealing cycles it took.",
+    "Make the same band by the forged-bar method and compare the time and result.",
+    "Calculate the ingot weight for a 5 × 2 mm silver band in US 8, then cast and roll it."
+   ],
+   "checks": [
+    "There is no seam or crack anywhere on the band.",
+    "The band is round, parallel-sided and the right size.",
+    "The section is even within about 0.1 mm.",
+    "The finished weight is close to your calculation."
+   ],
+   "why": "A solder seam is a different alloy with a lower melting point and often a slightly different colour; over years of wear it can show or crack. A forged band is one piece of the same metal all the way round. Forging also compacts the metal and closes small pores, which is why forged rings polish brightly and resist wear.",
+   "variations": [
+    "Mokume-gane bands made seamless from a laminated disc.",
+    "Hammer-textured bands, left with a forged finish.",
+    "Two-metal bands with a seamless inner and an outer overlay.",
+    "Turned bands cut on a lathe from thick tube."
+   ],
+   "vq": "seamless ring forged from disc mandrel",
+   "figs": [
+    {
+     "cap": "Disc method: pierce a thick disc, push it on the mandrel and strike its face so the metal flows down into a seamless tube.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        70,
+        90,
+        46
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        70,
+        90,
+        12
+       ],
+       "f": "void"
+      },
+      {
+       "t": "pierced disc",
+       "x": 70,
+       "y": 160,
+       "c": "text",
+       "a": "m",
+       "z": 10
+      },
+      {
+       "p": "M150,70 L300,60 L300,120 L150,110 Z",
+       "f": "steel",
+       "o": 0.7
+      },
+      {
+       "p": "M200,52 L226,50 L226,130 L200,128 Z",
+       "f": "silver",
+       "o": 0.85
+      },
+      {
+       "t": "mandrel",
+       "x": 290,
+       "y": 140,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "l": [
+        190,
+        30,
+        200,
+        52
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "strike the face",
+       "x": 180,
+       "y": 26,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "The ring mandrel is tapered, so turn the band over every few blows. Worked from one side only, it takes on the taper and ends up conical.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M15 86 L155 76 L155 116 L15 106 Z",
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "r": [
+        69,
+        72,
+        30,
+        48
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        69,
+        66,
+        99,
+        66
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "flipped between blows",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "parallel band",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M185 86 L325 76 L325 116 L185 106 Z",
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "p": "M239 70 L269 62 L269 128 L239 120 Z",
+       "f": "silver"
+      },
+      {
+       "c": [
+        269,
+        62,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "worked from one side",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "band ends up conical",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ]
+  },
+  {
+   "id": "resizing-set-rings",
+   "discipline": "silver",
+   "title": "Resizing a ring with stones in",
+   "level": 4,
+   "time": "1–3 hours",
+   "summary": "Changing the size of a stone-set ring without harming the stones or loosening the settings. It means knowing which stones can take heat, keeping heat away from the head, cutting where the ring can take it, choosing between solder and laser, and checking every setting afterwards. It is one of the most common and most risky jobs at the repair bench.",
+   "tools": [
+    "Ring mandrel and finger sizers",
+    "Jeweller's saw and files",
+    "Torch with a small tip, or a laser or pulse-arc welder",
+    "Heat-sink tweezers and a third hand",
+    "Heat-protection gel or paste, or a dish of water or wet sand",
+    "Calipers and a 10× loupe",
+    "Ring-bending pliers"
+   ],
+   "materials": [
+    "Sizing stock in the same alloy and profile",
+    "Hard or medium solder matched to the alloy and colour",
+    "Boric acid in alcohol (fire coat)",
+    "Flux"
+   ],
+   "steps": [
+    {
+     "t": "Identify every stone",
+     "d": "Look at each stone under 10×. Diamond and untreated ruby and sapphire can usually stay in with protection. Emerald, opal, pearl, amber, coral, turquoise, tanzanite, and any fracture-filled, glass-filled, coated or dyed stone must come out before heat. If you are not sure, take it out or don't use a torch."
+    },
+    {
+     "t": "Check what can't be sized",
+     "d": "Full eternity rings, channel-set or pavé all the way round, tension settings and some two-metal bands can't be sized in the usual way. Say so before you take the job; offer sizing beads, a new shank or a new ring instead."
+    },
+    {
+     "t": "Record the ring",
+     "d": "Photograph the ring, note the stones, weigh it, and check every claw and bezel under the loupe before you start, so you know which loose stones were loose when they came in."
+    },
+    {
+     "t": "Cut in the right place",
+     "d": "Cut at the old sizing seam if there is one, or at the bottom of the shank opposite the head. Avoid hallmarks and engraving. Each US size is about 2.55 mm of shank to add or remove; for a quarter size, about 0.6 mm."
+    },
+    {
+     "t": "Protect the head",
+     "d": "Fire coat the ring in boric acid and alcohol. Bury the head in heat-protection gel, wet sand, or stand the ring head-down in a shallow dish of water with only the shank showing. Don't submerge so much that the seam can't reach solder temperature."
+    },
+    {
+     "t": "Join quickly",
+     "d": "Fit the joint with no gap. Use a small, hot flame on the seam only, heat fast and get away fast; solder within seconds, not minutes. A slow, wandering flame sends heat into the head. Let it air cool rather than quenching a hot stone."
+    },
+    {
+     "t": "Or weld it",
+     "d": "A laser or pulse-arc welder puts heat only on the seam, so even stones near the shank are safe. Tack both sides, then weld along the seam with overlapping spots and filler wire of the same alloy."
+    },
+    {
+     "t": "Round without stress",
+     "d": "Round the ring on the mandrel with a rawhide or nylon mallet, striking only the shank, never the head. Hammering near claws or a channel can loosen stones."
+    },
+    {
+     "t": "Check every setting",
+     "d": "Under the loupe, check every claw, bezel and channel and rock each stone gently with tweezers. Tighten any that moved. Clean, polish the seam and check the size once more."
+    }
+   ],
+   "specs": [
+    [
+     "One US size",
+     "About 2.55 mm of shank"
+    ],
+    [
+     "Quarter size",
+     "About 0.6 mm"
+    ],
+    [
+     "Can stay in (with protection)",
+     "Diamond; untreated ruby and sapphire"
+    ],
+    [
+     "Must come out",
+     "Emerald, opal, pearl, amber, coral, turquoise, tanzanite, treated stones"
+    ],
+    [
+     "Where to cut",
+     "Old seam, or bottom of the shank opposite the head"
+    ],
+    [
+     "Can't be sized normally",
+     "Full eternity, all-round channel or pavé, tension settings"
+    ],
+    [
+     "Heat",
+     "Small, hot, fast flame on the seam only, or laser"
+    ]
+   ],
+   "pitfalls": [
+    "Leaving a treated diamond or a filled stone in, and clouding it.",
+    "Stretching a stone-set ring on a mandrel, which loosens or cracks stones.",
+    "A slow flame that heats the whole ring and the head.",
+    "Quenching a hot ring with a stone in it, which can crack the stone.",
+    "Not checking the settings afterwards."
+   ],
+   "tips": [
+    "If the customer's other ring sits next to this one, check both fit together after sizing.",
+    "Small reductions on thin shanks can be made by removing a wedge and closing it, without adding metal.",
+    "Use solder one grade lower than the original seam so the old joint doesn't open.",
+    "Tell customers sizing more than about two sizes may distort the head; a new shank may be better."
+   ],
+   "safety": [
+    "Boric acid and alcohol coats can flare; burn them off away from your face.",
+    "Hold rings in tweezers or a third hand, never by hand, while heating.",
+    "Fumes from heat-protection gels and pastes should be ventilated."
+   ],
+   "eras": [
+    "victorian",
+    "edwardian",
+    "modern"
+   ],
+   "related": [
+    "ring-sizing",
+    "gem-durability",
+    "fragile-stones",
+    "laser-welding",
+    "retipping-claws",
+    "repair-intake"
+   ],
+   "prereqs": [
+    "ring-sizing",
+    "gem-durability"
+   ],
+   "practice": [
+    "Size a cheap CZ ring up one size with a torch and protection gel, keeping the stone clear and the claws tight.",
+    "Size a ring down half a size by removing a wedge and closing it.",
+    "Write a decision list for ten stones: stay in, come out, or no torch at all."
+   ],
+   "checks": [
+    "The ring is the right size and round.",
+    "Every stone is undamaged, clear and tight.",
+    "The seam is invisible and has no pits.",
+    "The ring was photographed and noted before and after."
+   ],
+   "why": "Gemstones suffer from heat in different ways: some crack from sudden temperature change, some lose water or oil, and fillings or coatings melt or burn. Metal conducts heat quickly, so heat at the seam reaches the head unless you work fast or draw the heat away with a heat sink. A laser concentrates the energy in a spot so small the rest of the ring barely warms.",
+   "variations": [
+    "Sizing beads or a sizing bar inside the shank for knuckle problems.",
+    "Re-shanking at the same time as sizing.",
+    "Laser-only sizing for platinum and for rings with many small stones.",
+    "Hinged or expanding shanks for very large knuckles."
+   ],
+   "vq": "resizing ring with diamonds heat protection jeweler",
+   "figs": [
+    {
+     "cap": "Cut at the bottom of the shank, keep the head buried in heat-protection gel or water, and heat only the seam.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "c": [
+        160,
+        90,
+        56
+       ],
+       "s": "gold",
+       "w": 8
+      },
+      {
+       "p": "M140,24 L180,24 L172,40 L148,40 Z",
+       "f": "mith",
+       "o": 0.8
+      },
+      {
+       "p": "M110,12 L210,12 L210,50 L110,50 Z",
+       "f": "blue",
+       "o": 0.25
+      },
+      {
+       "t": "head in gel or water",
+       "x": 209.0,
+       "y": 30,
+       "c": "blue",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        154,
+        146,
+        154,
+        132
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "l": [
+        166,
+        146,
+        166,
+        132
+       ],
+       "s": "ember",
+       "w": 2
+      },
+      {
+       "t": "cut and solder here",
+       "x": 160,
+       "y": 168,
+       "c": "ember",
+       "a": "m",
+       "z": 10
+      }
+     ]
+    },
+    {
+     "cap": "Size a stone-set ring by cutting the shank at the bottom and adding or removing metal there. Stretching it on a mandrel distorts the head, loosening or cracking stones.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "p": "M235 136 L243 56 L267 56 L275 136 Z",
+       "f": "steel",
+       "o": 0.6
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        85,
+        96,
+        30
+       ],
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "p": "M79 64 L85 56 L91 64 Z",
+       "f": "blue"
+      },
+      {
+       "r": [
+        79,
+        122,
+        12,
+        8
+       ],
+       "f": "red",
+       "o": 0.6
+      },
+      {
+       "l": [
+        79,
+        120,
+        79,
+        132
+       ],
+       "s": "ink",
+       "w": 1
+      },
+      {
+       "l": [
+        91,
+        120,
+        91,
+        132
+       ],
+       "s": "ink",
+       "w": 1
+      },
+      {
+       "t": "cut and add at the base",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "stone and head untouched",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        255,
+        96,
+        30
+       ],
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "p": "M249 64 L255 56 L261 64 Z",
+       "f": "blue"
+      },
+      {
+       "l": [
+        253,
+        58,
+        259,
+        64
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "c": [
+        255,
+        60,
+        7
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "stretched on the mandrel",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "settings loosen, stone cracks",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "pf": [
+    1
+   ]
+  }
+ ],
+ "fixes": [
+  {
+   "group": "Repairs",
+   "sym": "A new ring fits tighter than the size I made it",
+   "why": "The band is wider than the sizer used, or the blank was calculated from inside diameter alone.",
+   "fix": "Stretch a plain band slightly, or add metal. Next time, size with a sizer as wide as the ring and use (ID + thickness) × π.",
+   "ids": [
+    "ring-size-systems",
+    "ring-shank",
+    "ring-sizing"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "A stone came loose after sizing",
+   "why": "The ring was hammered near the head, stretched with the stone in, or the head got hot.",
+   "fix": "Tighten the claws or bezel, check the stone for damage, and in future round the ring only at the shank and keep the head cool.",
+   "ids": [
+    "resizing-set-rings",
+    "retipping-claws"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "A forged band split at the edge",
+   "why": "It was forged while work-hardened, or the centre hole had a nick.",
+   "fix": "Anneal more often, file the hole smooth before forging, and file out small splits early before they run.",
+   "ids": [
+    "forged-band",
+    "annealing"
+   ]
+  }
+ ],
+ "paths": [
+  {
+   "id": "ring-bench",
+   "name": "The ring bench",
+   "glyph": "O",
+   "accent": "#C9D6E3",
+   "blurb": "Measure, make, profile, forge and resize: every kind of ring a bench jeweller is asked for.",
+   "steps": [
+    "measuring-marking",
+    "ring-size-systems",
+    "ring-shank",
+    "ring-profiles",
+    "comfort-fit-band",
+    "forged-band",
+    "signet-ring",
+    "ring-sizing",
+    "resizing-set-rings"
+   ]
+  }
+ ]
+}

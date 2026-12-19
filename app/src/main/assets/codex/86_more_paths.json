@@ -77,10 +77,12 @@
    ],
    "tips": [
     "Slight notch near the end of a post helps the ear nut hold.",
-    "Round and smooth every end that goes through the ear."
+    "Round and smooth every end that goes through the ear.",
+    "Make both earrings at the same time, step by step, so they match."
    ],
    "safety": [
-    "Polish and clean ear wires thoroughly; they go through skin."
+    "Polish and clean ear wires thoroughly; they go through skin.",
+    "Use only nickel-free metals for ear wires and posts (fine or sterling silver, gold, niobium, titanium); nickel causes most earring allergies."
    ],
    "eras": [
     "roman",
@@ -182,9 +184,99 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad ear wires: the end that goes through the ear is filed round and polished. A cut end left sharp scratches and hurts.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ rounded",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ sharp",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M60,60 Q100,60 100,100 L100,130",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        100,
+        131,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "rounded, polished end",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M216,60 Q256,60 256,100 L256,130",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M253,130 L259,136 L259,130 Z",
+       "f": "silver"
+      },
+      {
+       "t": "sharp cut end",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Making earrings jewelry tutorial"
+   "vq": "Making earrings jewelry tutorial",
+   "why": "Two earrings are seen side by side, so any difference stands out. Making every part of both at once, from the same wire, the same jig and the same steps, keeps them matched, and hardening posts and wires keeps them from bending in wear.",
+   "variations": [
+    "Make French hooks, kidney wires or lever-backs for drop earrings.",
+    "Solder posts above centre so heavy studs sit upright.",
+    "Use niobium or titanium wires for sensitive ears.",
+    "Design asymmetric pairs that match in feel rather than shape."
+   ]
   },
   {
    "id": "pendant-bails",
@@ -252,10 +344,12 @@
    ],
    "tips": [
     "Hidden bails soldered behind the top edge keep the front clean.",
-    "Round the inside edge of the bail so the chain runs smoothly."
+    "Round the inside edge of the bail so the chain runs smoothly.",
+    "Make the bail opening big enough for the clasp, so the pendant can be changed onto another chain."
    ],
    "safety": [
-    "Hold small parts in tweezers, not fingers, when soldering."
+    "Hold small parts in tweezers, not fingers, when soldering.",
+    "File bail edges round before soldering; a sharp bail edge cuts the chain and the wearer."
    ],
    "eras": [
     "modern"
@@ -272,7 +366,8 @@
    ],
    "practice": [
     "Make three bails: a soldered loop, a folded strip bail and a tube bail.",
-    "Hang each pendant on a chain and check how it sits."
+    "Hang each pendant on a chain and check how it sits.",
+    "Make a hidden bail soldered to the back of a pendant and check the pendant hangs straight and faces forward."
    ],
    "checks": [
     "The pendant hangs straight, facing forward.",
@@ -327,9 +422,133 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad bail: big enough for the chain's clasp and soldered square at the top, so the pendant hangs facing forward. Too small or skewed and it twists.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ good bail",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ twists",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        70,
+        50,
+        24,
+        24
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 10
+      },
+      {
+       "c": [
+        82,
+        108,
+        24
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "l": [
+        82,
+        74,
+        82,
+        84
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "faces forward",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        232,
+        54,
+        12,
+        16
+       ],
+       "s": "silver",
+       "w": 3,
+       "rx": 5
+      },
+      {
+       "p": "M220,104 Q240,80 262,112 Q238,132 220,104 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "l": [
+        238,
+        70,
+        240,
+        84
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "tiny, twisted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Bails and jump rings for pendants jewelry tutorial"
+   "vq": "Bails and jump rings for pendants jewelry tutorial",
+   "why": "A pendant hangs from its bail like a weight on a string, so it hangs straight only if the bail sits directly above its centre of balance. A smooth, rounded bail lets the chain slide without wearing through.",
+   "variations": [
+    "Tube bails give a clean, modern look.",
+    "Hidden bails on the back keep the front uncluttered.",
+    "Pinch bails grip drilled stones and beads.",
+    "Integrate the bail into the design as a decorative element."
+   ]
   }
  ],
  "paths": [

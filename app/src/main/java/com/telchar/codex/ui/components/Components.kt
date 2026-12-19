@@ -4,6 +4,7 @@ import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import com.telchar.codex.ui.theme.pressClick
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
@@ -84,7 +85,7 @@ fun Plate(
         .hudCorner(accent)
     Column(
         // clipped first, so the press ripple follows the chamfered corners instead of spilling past them
-        modifier = (if (onClick != null) base.clip(PlateShape).clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick) else base).padding(padding),
+        modifier = (if (onClick != null) base.clip(PlateShape).pressClick(onClick = onClick) else base).padding(padding),
         content = content,
     )
 }
@@ -155,7 +156,7 @@ fun Tag(text: String, color: Color = Forge.Mithril, onClick: (() -> Unit)? = nul
         text,
         style = MaterialTheme.typography.labelMedium,
         color = color,
-        modifier = (if (onClick != null) m.clip(SmallPlate).clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onClick) else m)
+        modifier = (if (onClick != null) m.clip(SmallPlate).pressClick(plate = false, onClick = onClick) else m)
             // a tappable tag is about 40dp tall, so it is easy to hit with a gloved or dusty finger
             .padding(horizontal = 12.dp, vertical = if (onClick != null) 12.dp else 6.dp),
     )

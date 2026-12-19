@@ -145,6 +145,7 @@
     "Buy master alloys from a refiner; they are deoxidised and give reliable colour and workability.",
     "Keep gold scrap of each karat and colour in labelled jars.",
     "Red and rose golds should be quenched straight from annealing; slow cooling can leave them brittle.",
+    "Weigh the fine gold and the alloy on a scale accurate to 0.01 g, and write down the weights before melting.",
     "To change the karat of scrap, add up the fine gold it holds first, then solve for the gold or alloy to add.",
     "Keep a melting log: date, charge weights, ingot weight, karat and any problems. It shows which recipes and habits work."
    ],
@@ -493,6 +494,101 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad alloying: weigh to 0.01 g, melt under flux and stir, then pour into a warm ingot mould. Guessed weights miss the karat; unstirred melts pour streaky and brittle.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ weighed, stirred",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ guessed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "even colour, sound",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M200,92 Q230,110 276,94",
+       "s": "copper",
+       "w": 4,
+       "o": 0.7
+      },
+      {
+       "l": [
+        240,
+        86,
+        244,
+        100
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "streaky, cracked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -501,14 +597,23 @@
    "practice": [
     "Calculate and alloy 5 g of 14k gold, then check the weight before and after melting.",
     "Roll your alloy into a strip and make a band.",
+    "Calculate what to add to 10 g of 18k yellow scrap to bring it down to 14k, and check your figures twice.",
     "Raise 5 g of 9k scrap to 14k with fine gold: calculate the addition, alloy it and check the result by weight."
    ],
    "checks": [
     "Your calculation is right: fine gold weight divided by total weight matches the karat.",
     "The metal works without cracking.",
+    "The ingot is solid with no holes, pits or cracks when rolled.",
     "The ingot weighs within a few hundredths of a gram of the charge."
    ],
-   "vq": "alloying karat gold melting"
+   "vq": "alloying karat gold melting",
+   "why": "Karat is a fraction by weight: 18k is 18 parts gold in 24. Because the gold content is fixed by weighing, the alloy you add only changes colour, hardness and melting range. A clean, fluxed melt and a warm mould stop oxides and gas from being trapped as the metal freezes.",
+   "variations": [
+    "Bought master alloys give reliable colour and casting behaviour; home mixes of silver and copper suit simple yellow golds.",
+    "Pour into an ingot mould for sheet and wire, or onto charcoal for a button to cast or forge.",
+    "To lower karat from scrap, weigh the scrap's gold content first and add alloy to reach the target.",
+    "Deoxidised master alloys (with a trace of silicon or zinc) reduce porosity in castings."
+   ]
   },
   {
    "id": "gold-soldering",
@@ -645,12 +750,13 @@
     "Solder flow temperatures vary by maker; the figures here are typical. Check your supplier's data sheet.",
     "Plumb (karat-correct) solder is required in many hallmarking systems.",
     "For platinum use platinum solders or fusion welding instead.",
+    "Cut gold solder into very small pallions; gold joints need far less solder than silver, and excess is hard to clean up.",
     "Paint yellow ochre or a firecoat over earlier joints so they don't reflow.",
     "Flow a test paillon on scrap of the same alloy before soldering a valuable job; makers' grades differ by tens of degrees."
    ],
    "safety": [
-    "Cadmium-free solders only.",
-    "Ventilate flux fumes."
+    "Use cadmium-free solders only: cadmium fumes from older solders are highly toxic, even in small amounts.",
+    "Ventilate flux fumes: fluoride and borax fluxes release irritating fumes when heated, so work under extraction or near an open window."
    ],
    "eras": [
     "georgian",
@@ -668,11 +774,13 @@
    "practice": [
     "Solder a 9k or 14k gold ring closed with matching solder.",
     "Solder a sequence of joints with hard, medium and easy gold solder.",
+    "Solder a 9k jump ring closed with easy solder, then file and polish it and look for any visible solder line.",
     "Build a three-joint piece with hard, medium and easy gold solder in order, and check no earlier joint moved."
    ],
    "checks": [
     "The joint is invisible and the colour matches.",
     "The joint is full and doesn't show a pit.",
+    "No solder has flowed onto the surface away from the joint.",
     "Earlier joints stayed put through the later heats."
    ],
    "figs": [
@@ -794,9 +902,123 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad gold joints: karat solder of the same colour leaves a seam you can't see. Silver solder on gold shows as a grey line and fails assay.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ grey line",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        80,
+        60,
+        30
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        82,
+        80,
+        60,
+        30
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "matched karat solder",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        176,
+        80,
+        60,
+        30
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        240,
+        80,
+        60,
+        30
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        238,
+        80,
+        238,
+        110
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "t": "grey silver-solder line",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "soldering gold jewelry karat solder"
+   "vq": "soldering gold jewelry karat solder",
+   "why": "A karat solder carries nearly as much gold as the metal, so the seam keeps the stamped fineness and colour. Its other alloying metals lower its melting point just enough to flow before the piece softens, and each step down in grade melts a little lower again.",
+   "variations": [
+    "Plumb solders are rated at the full karat so the piece can still be hallmarked.",
+    "White gold solders differ for nickel and palladium whites; match the family to avoid colour lines.",
+    "Laser or pulse-arc welding replaces solder for repairs near stones and for seamless sizing.",
+    "Pre-flowed solder (sweated onto one part) gives tidy seams on small findings."
+   ]
   },
   {
    "id": "coloured-gold",
@@ -834,6 +1056,10 @@
     {
      "t": "Rhodium or not",
      "d": "Many white golds are faintly yellow and are rhodium plated for a bright white. Palladium white golds (about 10–15% Pd at 18k) are greyer-white, softer and nickel-free; nickel whites are harder and springier but can trigger allergies."
+    },
+    {
+     "t": "Weigh, melt and pour",
+     "d": "Weigh each metal to 0.01 g, melt them together under a reducing flame with a little flux, stir, and pour into a warmed ingot mould."
     },
     {
      "t": "Test and record",
@@ -891,12 +1117,15 @@
    "tips": [
     "Russian or 'trinity' rings combine three interlocked bands of white, yellow and rose gold.",
     "Victorian and American 'Black Hills' gold uses green and rose leaves on yellow.",
+    "Rose and red golds are harder and more prone to cracking; anneal them often and quench promptly.",
+    "Keep a small swatch of each colour of gold beside the bench, so you can see how they look together before you cut metal.",
     "Judge colours in daylight on polished, unplated samples; warm bench light flatters rose and hides green.",
     "Paris snuffbox makers of the 1750s and 1760s chased boxes in four colours of gold (quatre-couleurs), the high point of colour work.",
     "Cartier's three-band Trinity ring of 1924 made the white, yellow and rose 'Russian' ring famous."
    ],
    "safety": [
-    "Nickel is a common skin allergen: label nickel white gold clearly for customers."
+    "Nickel is a common skin allergen: label nickel white gold clearly for customers.",
+    "Melt and alloy in a well-ventilated space; zinc and cadmium in some alloys give off harmful fumes."
    ],
    "eras": [
     "victorian",
@@ -905,7 +1134,8 @@
    ],
    "related": [
     "karat-alloying",
-    "gold-soldering"
+    "gold-soldering",
+    "rose-gold"
    ],
    "figs": [
     {
@@ -1023,6 +1253,103 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad colour match: alloy each colour to a tested recipe and keep samples. Eyeballing the copper or silver gives a colour that won't match the rest of the piece.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ mismatched",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        40,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        84,
+        86,
+        40,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "parts match",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        40,
+        28
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        240,
+        86,
+        40,
+        28
+       ],
+       "f": "#D8A070"
+      },
+      {
+       "t": "mismatched tone",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1030,13 +1357,22 @@
    ],
    "practice": [
     "Alloy three 1 g samples of 18k yellow, rose and green gold and compare colours.",
-    "Make a piece combining two gold colours."
+    "Make a piece combining two gold colours.",
+    "Make a colour chart from the alloy tables: for 18k yellow, rose, red and green, write the percentage of gold, silver and copper side by side."
    ],
    "checks": [
     "Colours are even and match your reference samples.",
-    "Each alloy works without cracking."
+    "Each alloy works without cracking.",
+    "Joints between different colours are clean, with no solder visible at the seam."
    ],
    "vq": "colored gold alloys rose green white",
+   "why": "Silver pulls gold toward green and pale yellow, copper pushes it toward pink and red, and nickel or palladium bleach it white. Each mix also forms a different crystal arrangement, which is why some colours harden, crack or turn brittle depending on how they are cooled.",
+   "variations": [
+    "Mokume-gane laminates several colours of gold into wood-grain patterns.",
+    "Inlay or overlay small panels of one colour into another for crisp two-tone work.",
+    "Rhodium plating gives yellowish white gold a cold white finish but wears off in time.",
+    "Palladium white golds are softer and nickel-free, better for allergies and setting."
+   ],
    "heat": null
   },
   {
@@ -1162,6 +1498,8 @@
    "tips": [
     "Platinum heads are often fitted on gold shanks for diamond rings: weld or solder the head first, then join to the gold with a gold solder.",
     "Platinum holds prongs extremely well: metal moves rather than snapping.",
+    "Keep separate files, emery and polishing mops for platinum: gold or silver dust on them contaminates the joint.",
+    "Wear dark welding glasses or a shade 5 filter when heating platinum, as it glows painfully bright at working temperature.",
     "Edwardian platinum lace work (garlands, millegrain, knife-edge bars) shows what platinum's strength allows in thin sections."
    ],
    "safety": [
@@ -1174,17 +1512,22 @@
    ],
    "related": [
     "prong-setting",
-    "gold-soldering"
+    "gold-soldering",
+    "platinum-setting"
    ],
    "prereqs": [
     "gold-soldering"
    ],
    "practice": [
     "Weld or solder a platinum band closed.",
+    "Make a 2 mm wide platinum band and finish it to a high polish, keeping all tools and abrasives for platinum only.",
+    "Practise the platinum polishing sequence on a stainless steel scrap, which polishes in a similar way, before touching real platinum.",
     "Make a knife-edge platinum bar or a four-claw head and compare how the claws move against 18k ones."
    ],
    "checks": [
     "The joint is invisible and the band is round.",
+    "No grey stains or pits remain after polishing, which would show contamination.",
+    "The piece is stamped with the right fineness mark, such as 950 Pt.",
     "No grey line or pit shows at the seam after polishing."
    ],
    "figs": [
@@ -1291,10 +1634,10 @@
       },
       {
        "t": "1768°C",
-       "x": 290.97777777777776,
+       "x": 316,
        "y": 133,
        "c": "muted",
-       "a": "s",
+       "a": "e",
        "z": 10
       },
       {
@@ -1306,9 +1649,127 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad platinum soldering: dark welding glasses, a clean, dedicated block and tools. Steel or contamination from silver and gold work causes pits and brittle spots.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ clean",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ contaminated",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "t": "clean, dense",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "#E4E4EA"
+      },
+      {
+       "c": [
+        214,
+        96,
+        2.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        236,
+        104,
+        2.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        258,
+        94,
+        2.5
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        270,
+        106,
+        2.5
+       ],
+       "f": "void"
+      },
+      {
+       "t": "contaminated: pits",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "platinum jewelry bench work"
+   "vq": "platinum jewelry bench work",
+   "why": "Platinum melts far above silver and gold and barely oxidises, so it stays clean when hot and needs no pickle. Its density and toughness make it wear slowly, but they also make it smear rather than cut, which is why it needs sharp tools, lubricant and patient polishing.",
+   "variations": [
+    "Pt950/Ru is harder and polishes well; Pt950/Ir is softer and suits setting; Pt950/Co casts best.",
+    "Fusion-weld seams with no solder at all for invisible joins on bands.",
+    "Laser welding joins platinum near stones without heating the whole piece.",
+    "Use separate files, emery and polishing wheels so silver and gold dust never touch it."
+   ]
   },
   {
    "id": "depletion-gilding",
@@ -1384,14 +1845,19 @@
    "pitfalls": [
     "Heavy filing or polishing afterwards cuts through the thin enriched layer.",
     "Too much heat can melt filigree detail.",
+    "Pickling in tired, weak pickle, so the copper oxide is not removed and the surface stays patchy instead of turning fine.",
     "Trying it on 18k or higher, which has too little copper to change much."
    ],
    "tips": [
     "The same idea on sterling (depletion silvering) builds fine silver on the surface, which helps keum-boo and reduces firescale.",
+    "Pickle until the surface turns an even matt colour before the next heating.",
+    "Brush or burnish lightly between cycles to keep the fine-gold layer compact and even.",
+    "Keep count of your heat and pickle cycles on a test strip of the same alloy, so you know how many give the colour you want.",
     "The Moche and Sicán metalworkers of Peru made objects of tumbaga and gilded silver-copper that look solid gold but are mostly copper."
    ],
    "safety": [
-    "See pickling safety."
+    "Warm pickle gives off irritating mist; wear goggles and gloves, use it with ventilation, and always add acid to water, never water to acid.",
+    "Repeated heating means a hot piece for a long time: use tweezers and a heatproof surface, and quench away from your face."
    ],
    "eras": [
     "pre-columbian"
@@ -1483,6 +1949,112 @@
        "w": 1.6
       }
      ]
+    },
+    {
+     "cap": "Good vs bad depletion gilding: many gentle cycles of heating and pickling build a thick fine layer. Polishing too hard afterwards cuts through to the base alloy.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ built up",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ cut through",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "#B07850"
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "thick fine skin",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "#B07850"
+      },
+      {
+       "r": [
+        196,
+        86,
+        30,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        256,
+        86,
+        24,
+        6
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "polished through",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1491,14 +2063,23 @@
    ],
    "practice": [
     "Deplete a low-karat gold scrap through ten heat and pickle cycles and see the colour change.",
-    "Compare a depleted piece with an untreated one under the loupe."
+    "Compare a depleted piece with an untreated one under the loupe.",
+    "Deplete a sterling scrap five times and a second scrap ten times, then compare how deep the whiteness goes with a light filing."
    ],
    "checks": [
     "The surface colour is an even rich gold.",
     "Burnishing gives a bright, high-karat colour.",
+    "Scratching a hidden spot shows the base alloy colour just under a thin, even gold skin.",
     "A tiny scratch in a hidden place shows the redder alloy below the gold skin."
    ],
    "vq": "depletion gilding",
+   "why": "Heating oxidises the copper at the surface, and pickle dissolves that oxide away while leaving the gold. After many rounds, the surface holds far more gold than the core, and burnishing closes up the slightly spongy skin into a bright, golden face.",
+   "variations": [
+    "On sterling, the same process gives depletion silver, a skin of fine silver that resists firescale.",
+    "Cementation pastes of salt and brick dust were used in Europe and the Americas to speed the effect.",
+    "Stop at fewer cycles for a soft pale gold, more for a deep rich colour.",
+    "Combine with keum-boo, since gold foil bonds to a depleted fine silver surface."
+   ],
    "heat": null
   },
   {
@@ -1540,6 +2121,10 @@
     {
      "t": "Burnish the edges",
      "d": "Go around every edge until no lifting remains. Allow to cool, then brass brush."
+    },
+    {
+     "t": "Finish the piece",
+     "d": "Leave the foil bright, or darken the silver with liver of sulphur; the gold stays clean and stands out. Polish only lightly so you do not cut through the thin gold."
     }
    ],
    "specs": [
@@ -1571,21 +2156,27 @@
    "pitfalls": [
     "Foil won't stick to sterling copper oxide; depletion silver first.",
     "Dragging the burnisher tears the foil.",
+    "Letting the piece cool below working heat while burnishing, so the foil only partly bonds and lifts later.",
     "Using gold leaf on its own: too thin, it vanishes into the silver; double it up or use foil."
    ],
    "tips": [
     "Patinate with liver of sulphur after keum-boo: silver darkens, gold stays bright, a striking contrast.",
+    "Keep the gold foil between sheets of paper and cut it with clean scissors so it doesn't stick to your fingers.",
+    "Burnish the foil down with an agate or steel burnisher while the silver is hot, working from the centre out.",
+    "Heat the silver on a hot plate or steel block rather than with a torch for even, steady temperature while you burnish.",
     "Keum-boo (Korean for 'attached gold') was used on Korean silver and bronze ornaments, and gold-foil bonding was known in ancient China and Korea."
    ],
    "safety": [
-    "Hot plate surfaces cause serious burns; work with tweezers."
+    "Hot plate surfaces cause serious burns; work with tweezers.",
+    "Gold foil sticks to damp fingers and burns; handle it with tweezers and let the piece cool before touching."
    ],
    "eras": [
     "korea-joseon"
    ],
    "related": [
     "depletion-gilding",
-    "annealing"
+    "annealing",
+    "gold-on-silver"
    ],
    "figs": [
     {
@@ -1667,6 +2258,100 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad keum-boo: foil burnished from the centre out on hot fine silver lies flat with sealed edges. Cold metal or dragging leaves lifting edges and tears.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ bonded",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lifting",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        60,
+        98,
+        44,
+        14
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "flat, edges sealed",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M216,112 L216,98 L252,98 L262,90 L260,112 Z",
+       "f": "gold"
+      },
+      {
+       "t": "lifted corner, torn",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "prereqs": [
@@ -1675,7 +2360,8 @@
    ],
    "practice": [
     "Bond small gold foil shapes onto a fine silver square.",
-    "Depletion-gild a sterling piece several times first, then bond foil onto it."
+    "Depletion-gild a sterling piece several times first, then bond foil onto it.",
+    "Cut five foil shapes of different sizes and bond them at once, noting which sizes lift and which stay down."
    ],
    "checks": [
     "The gold foil is fully bonded with no lifting edges.",
@@ -1683,6 +2369,13 @@
     "Burnishing the edges doesn't lift the foil."
    ],
    "vq": "keum boo tutorial",
+   "why": "Gold and silver atoms diffuse into each other at hot, clean contact points under pressure. A fine silver surface, held well below melting, lets the gold foil fuse in place without solder; the burnisher supplies the pressure that pushes the two together.",
+   "variations": [
+    "Use a hotplate for small pieces and steady heat; a torch suits larger work but is harder to hold steady.",
+    "Lay foil cut-outs with a fine sable brush, or punch shapes from foil folded in paper.",
+    "Oxidise the silver afterward so the gold glows against a dark ground.",
+    "Apply foil over textured or roll-printed silver, burnishing only the high points for a broken look."
+   ],
    "heat": [
     [
      "Keum-boo bond (lower end)",

@@ -76,7 +76,8 @@
    ],
    "tips": [
     "Vacuum casting suits larger, flatter pieces; centrifugal is strong for small, fine detail.",
-    "Note the flask temperature and metal temperature for every cast so you can repeat good results."
+    "Note the flask temperature and metal temperature for every cast so you can repeat good results.",
+    "Balance the arm before every cast with the flask in place, or the machine can wobble dangerously."
    ],
    "safety": [
     "Use a caster with a splash guard, and never stand in line with the arm.",
@@ -96,7 +97,8 @@
    ],
    "practice": [
     "Cast a tree of three simple rings in brass or silver.",
-    "Cast the same tree twice, changing one setting, and compare."
+    "Cast the same tree twice, changing one setting, and compare.",
+    "Keep a casting log for every flask (flask temperature, metal temperature, spring turns) and review it after five casts."
    ],
    "checks": [
     "All pieces filled completely with sharp detail.",
@@ -193,9 +195,149 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad centrifugal casting: the arm balanced to the flask's weight, then released smoothly. An unbalanced arm wobbles and throws metal out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ balanced",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ unbalanced",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        30,
+        100,
+        134,
+        100
+       ],
+       "s": "steel",
+       "w": 4
+      },
+      {
+       "c": [
+        82,
+        100,
+        6
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        30,
+        88,
+        20,
+        24
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        114,
+        88,
+        20,
+        24
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "balanced",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        186,
+        100,
+        290,
+        100
+       ],
+       "s": "steel",
+       "w": 4
+      },
+      {
+       "c": [
+        238,
+        100,
+        6
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        186,
+        94,
+        10,
+        12
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        270,
+        84,
+        20,
+        32
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "unbalanced: wobbles",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "centrifugal casting jewelry"
+   "vq": "centrifugal casting jewelry",
+   "why": "Spinning flings molten metal outward into the mould with strong, steady force; vacuum pulls air out through the porous investment so metal is drawn in behind it. Either way, the metal is pushed into fine detail before it freezes.",
+   "variations": [
+    "Vacuum casting suits beginners and many small pieces.",
+    "Centrifugal casting gives more force for fine, thin detail.",
+    "Vacuum-assisted centrifugal machines combine both.",
+    "Induction casting machines melt and cast in a closed chamber for cleaner results."
+   ]
   },
   {
    "id": "wax-trees",
@@ -272,10 +414,12 @@
    ],
    "tips": [
     "Rough wax-to-metal ratios: about 10–11 for sterling and 13–14 for 14k yellow, but check your wax's density.",
-    "Smooth every joint on the tree; any notch is copied into the metal."
+    "Smooth every joint on the tree; any notch is copied into the metal.",
+    "Angle every model up and away from the trunk at about 45°, so metal flows down into each one without turning back."
    ],
    "safety": [
-    "Wax pens are hot; keep a stand for them and don't leave them on."
+    "Wax pens are hot; keep a stand for them and don't leave them on.",
+    "Melted wax burns stick to skin; keep a bowl of cold water nearby and work with sleeves rolled up."
    ],
    "eras": [
     "modern"
@@ -290,7 +434,8 @@
    ],
    "practice": [
     "Sprue three wax rings onto a tree.",
-    "Make a tree for five pieces and calculate the metal needed."
+    "Make a tree for five pieces and calculate the metal needed.",
+    "Weigh a finished wax tree, then work out the metal weight for silver and for brass using their specific gravity."
    ],
    "checks": [
     "Sprues are attached at the thickest part of each piece.",
@@ -470,9 +615,217 @@
        "w": 1
       }
      ]
+    },
+    {
+     "cap": "Good vs bad tree: waxes angled up at about 45° with space between, heavy parts near the base. Crowded or flat-angled waxes fill badly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ spaced",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ crowded",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        82,
+        60,
+        82,
+        140
+       ],
+       "s": "blue",
+       "w": 4
+      },
+      {
+       "l": [
+        82,
+        120,
+        60,
+        104
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        82,
+        102,
+        60,
+        86
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        82,
+        84,
+        60,
+        68
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        82,
+        120,
+        104,
+        104
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        82,
+        102,
+        104,
+        86
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        82,
+        84,
+        104,
+        68
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "t": "45°, spaced",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        238,
+        60,
+        238,
+        140
+       ],
+       "s": "blue",
+       "w": 4
+      },
+      {
+       "l": [
+        238,
+        124,
+        204,
+        124
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        238,
+        116,
+        204,
+        116
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        238,
+        108,
+        204,
+        108
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        238,
+        100,
+        204,
+        100
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        238,
+        92,
+        204,
+        92
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "l": [
+        238,
+        84,
+        204,
+        84
+       ],
+       "s": "blue",
+       "w": 2
+      },
+      {
+       "t": "flat, crowded",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "spruing wax tree casting"
+   "vq": "spruing wax tree casting",
+   "why": "Molten metal flows down the trunk and out through each sprue, and the trunk stays liquid longest so it keeps feeding the pieces as they shrink. Thick sprues on thick parts mean every piece fills completely and freezes solid.",
+   "variations": [
+    "Small flasks with a few pieces suit hobby casting.",
+    "Angle sprues upward so metal flows easily down to each piece.",
+    "Use hollow sprues to save metal on large trees.",
+    "Mix similar-sized pieces on one tree so they fill and cool evenly."
+   ]
   },
   {
    "id": "claw-basket",
@@ -560,11 +913,13 @@
    "tips": [
     "Bind the claws in place with iron binding wire while soldering.",
     "Add a decorative gallery wire between the rings for a vintage look.",
+    "Space the claws evenly by marking the rings with dividers before you notch them.",
     "Solder the claws to the top ring first, check them, then add the lower ring; two rings at once is a juggling act.",
     "A jig of drilled firebrick or a crossed-tweezer stand keeps claws upright while soldering."
    ],
    "safety": [
-    "Remove iron binding wire before pickling; it contaminates the pickle and copper-plates the work."
+    "Remove iron binding wire before pickling; it contaminates the pickle and copper-plates the work.",
+    "Freshly cut claw wire ends are sharp; round them with a cup bur before soldering so they do not catch your fingers while assembling."
    ],
    "eras": [
     "victorian",
@@ -581,11 +936,14 @@
     "silver-soldering"
    ],
    "practice": [
-    "Build a four-claw basket from wire and set a stone in it."
+    "Build a four-claw basket from wire and set a stone in it.",
+    "Build a six-claw basket with a gallery wire and compare how it holds the stone with your four-claw one.",
+    "Make a basket with claws of three wire thicknesses on one jig and compare which look balanced against the stone size."
    ],
    "checks": [
     "The basket is symmetrical when viewed from above.",
-    "The stone sits level in the seats."
+    "The stone sits level in the seats.",
+    "The claws are evenly spaced and the same thickness."
    ],
    "figs": [
     {
@@ -682,9 +1040,167 @@
        "w": 0.6
       }
      ]
+    },
+    {
+     "cap": "Good vs bad basket: claws spaced evenly round the stone and the seat cut at the same height on each. Uneven seats tilt the stone.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ uneven",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,96 L114,96 L82,130 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "l": [
+        52,
+        80,
+        52,
+        136
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "l": [
+        72,
+        80,
+        72,
+        136
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "l": [
+        92,
+        80,
+        92,
+        136
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "l": [
+        112,
+        80,
+        112,
+        136
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "level seats",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,104 L270,90 L242,132 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "l": [
+        208,
+        80,
+        208,
+        136
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "l": [
+        222,
+        80,
+        222,
+        136
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "l": [
+        252,
+        80,
+        252,
+        136
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "l": [
+        268,
+        80,
+        268,
+        136
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "uneven: tilted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "hand made prong basket setting"
+   "vq": "hand made prong basket setting",
+   "why": "Claws soldered into notched gallery rings stand at fixed, even positions around the stone. The rings keep every claw at the same height and angle, so the stone sits level and the claws share its weight.",
+   "variations": [
+    "Use two gallery rings for tall baskets and extra strength.",
+    "Pierced or patterned gallery wire adds decoration under the stone.",
+    "Shape the basket to an oval, pear or cushion outline for fancy cuts.",
+    "Make a crown setting by cutting claws from a cone of sheet instead of wire."
+   ]
   },
   {
    "id": "irregular-bezel",
@@ -769,10 +1285,12 @@
    "tips": [
     "Saw small slits at sharp outside corners so the bezel folds cleanly.",
     "A thin bed of sawdust or tissue under brittle slices cushions them.",
+    "Make a paper pattern around the stone first, then transfer it to the bezel strip.",
     "Push the straight or convex parts first, then gather the metal into the inside curves last."
    ],
    "safety": [
-    "Raw crystals have sharp edges; handle with care when wrapping."
+    "Raw crystals have sharp edges; handle with care when wrapping.",
+    "Some raw crystals (malachite, cinnabar, realgar) are toxic as dust; never sand or file them, and wash hands after handling."
    ],
    "eras": [
     "arts-crafts",
@@ -788,11 +1306,14 @@
     "bezel-setting"
    ],
    "practice": [
-    "Set a freeform cabochon or rough stone in a fine silver bezel."
+    "Set a freeform cabochon or rough stone in a fine silver bezel.",
+    "Make a bezel for a triangular or teardrop stone, working the points and corners cleanly.",
+    "Trace a freeform stone on paper, make a cardboard bezel template from the tracing, then cut and bend the metal to match."
    ],
    "checks": [
     "The bezel follows the stone's outline with no gaps.",
-    "The stone doesn't move."
+    "The stone doesn't move.",
+    "The bezel edge is smooth and even, with no creases at the corners."
    ],
    "figs": [
     {
@@ -846,9 +1367,101 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad irregular bezel: bend the wall to follow every curve of the stone before soldering. A rough fit leaves gaps that won't close when setting.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ fitted",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,100 C50,70 100,64 112,90 C122,112 92,134 70,126 C56,122 50,112 50,100 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M46,100 C46,66 104,60 116,90 C126,114 94,138 70,130 C52,126 46,114 46,100 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "follows every curve",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,100 C206,70 256,64 268,90 C278,112 248,134 226,126 C212,122 206,112 206,100 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        240,
+        98,
+        38
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "rough fit: gaps",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Bezels for irregular stones jewelry tutorial"
+   "vq": "Bezels for irregular stones jewelry tutorial",
+   "why": "A bezel holds a stone by being pushed against its edge all the way round. On an irregular outline, any gap becomes a fold when pushed, so the bezel has to follow the stone exactly, with its height adjusted to each part of the edge.",
+   "variations": [
+    "Use fine silver for bezels round very irregular or fragile stones.",
+    "Cut a serrated or scalloped bezel edge for organic stones.",
+    "Set raw crystals with prongs or cage wires instead of a full bezel.",
+    "Back thin slices with a sheet support so they don't flex."
+   ]
   },
   {
    "id": "protective-coatings",
@@ -915,10 +1528,12 @@
    ],
    "tips": [
     "Wax is the better choice for pieces that will be handled; lacquer for display pieces.",
-    "Re-wax every few months on pieces worn daily."
+    "Re-wax every few months on pieces worn daily.",
+    "Apply wax thinly with a soft cloth and buff it once it has dulled; thick wax stays sticky."
    ],
    "safety": [
-    "Use lacquer with ventilation, away from flames."
+    "Use lacquer with ventilation, away from flames.",
+    "Wear nitrile gloves when wiping on wax or lacquer; solvent carriers soak through skin, and oily rags can self-heat, so lay them flat to dry outside."
    ],
    "eras": [
     "modern"
@@ -933,11 +1548,13 @@
    ],
    "practice": [
     "Coat half of a polished copper strip with wax and leave the other half bare for a fortnight, then compare.",
-    "Lacquer a patinated piece and check it for runs or bubbles."
+    "Lacquer a patinated piece and check it for runs or bubbles.",
+    "Spray lacquer on three copper strips at three thicknesses and check each for orange-peel texture and runs."
    ],
    "checks": [
     "The coating is even and invisible, with no runs, bubbles or dust.",
-    "Coated metal doesn't tarnish in a fortnight, while uncoated metal does."
+    "Coated metal doesn't tarnish in a fortnight, while uncoated metal does.",
+    "The coating doesn't feel sticky and doesn't come off on a cloth."
    ],
    "figs": [
     {
@@ -1010,9 +1627,110 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad lacquer: thin, even coats on a clean, dry piece. Thick or uneven coats run, pool in corners and peel.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ thin",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thick",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        28
+       ],
+       "f": "#3A3A44"
+      },
+      {
+       "r": [
+        40,
+        84,
+        84,
+        2
+       ],
+       "f": "#F2F2F6",
+       "o": 0.5
+      },
+      {
+       "t": "thin, even",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        28
+       ],
+       "f": "#3A3A44"
+      },
+      {
+       "p": "M196,84 L280,84 L280,90 Q256,96 240,88 Q220,82 196,90 Z",
+       "f": "#F2F2F6",
+       "o": 0.5
+      },
+      {
+       "t": "runs, pools",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "renaissance wax patina jewelry"
+   "vq": "renaissance wax patina jewelry",
+   "why": "A patina is a thin chemical film that rubs off with wear and keeps reacting with air. Wax or lacquer forms a clear barrier over it, slowing tarnish and protecting it from skin and handling.",
+   "variations": [
+    "Microcrystalline (Renaissance) wax is easy to renew and looks natural.",
+    "Clear spray lacquers give stronger protection for decorative objects.",
+    "Use paste wax buffed to a soft sheen for a satin look.",
+    "Leave rings and bracelets unsealed so the patina wears into a natural highlight."
+   ]
   }
  ]
 }

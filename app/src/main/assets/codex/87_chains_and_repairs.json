@@ -71,10 +71,12 @@
    ],
    "tips": [
     "Solder-filled wire speeds this up: just flux and heat each joint.",
-    "Make a little extra; some links always need replacing."
+    "Make a little extra; some links always need replacing.",
+    "Wind all the links from one coil so they come out the same size."
    ],
    "safety": [
-    "Wear eye protection sawing rings off the coil."
+    "Wear eye protection sawing rings off the coil.",
+    "Close every link fully; a gap catches hair and skin and lets the chain snag and break."
    ],
    "eras": [
     "roman",
@@ -92,7 +94,8 @@
    ],
    "practice": [
     "Make 20 cm of soldered cable chain from your own jump rings.",
-    "Stretch the finished chain slightly over a mandrel to even out the links."
+    "Stretch the finished chain slightly over a mandrel to even out the links.",
+    "Make cable chain with oval links by stretching round jump rings on round-nose pliers, and compare with a round-link version."
    ],
    "checks": [
     "Every link is soldered with no gaps, and no link is soldered to its neighbour.",
@@ -193,9 +196,115 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad chain: every link soldered with a tiny pallion so it still moves. Too much solder runs into the next link and locks them together.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ free",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ locked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M56,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M82,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "links move freely",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M190,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M216,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M242,100 a16,10 0 1 0 32,0 a16,10 0 1 0 -32,0",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "c": [
+        220,
+        100,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "links soldered together",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Hand-made cable chain jewelry tutorial"
+   "vq": "Hand-made cable chain jewelry tutorial",
+   "why": "Each soldered ring is a closed loop that can't open under load. Soldering half the rings first, then joining units with the rest, means each new joint is a single, small solder job and the chain grows evenly.",
+   "variations": [
+    "Use oval links for a more elegant drape.",
+    "Stretch the finished chain over two pegs to make all links even.",
+    "Hammer links flat for a sparkle chain.",
+    "Alternate large and small links for a pattern."
+   ]
   },
   {
    "id": "viking-knit",
@@ -271,10 +380,12 @@
    ],
    "tips": [
     "A double knit (going behind two rows) makes a denser rope.",
-    "Fine silver is softer and knits more easily than sterling."
+    "Fine silver is softer and knits more easily than sterling.",
+    "Pull the knit through progressively smaller holes in a wooden draw plate to tighten and even it."
    ],
    "safety": [
-    "Keep wire ends away from eyes while knitting."
+    "Keep wire ends away from eyes while knitting.",
+    "Pulling the knit through the draw plate takes force; brace the plate in a vise so it cannot slip and pinch your hand."
    ],
    "eras": [
     "viking",
@@ -289,11 +400,13 @@
    "prereqs": [],
    "practice": [
     "Knit 10 cm of single-knit Viking chain on a dowel.",
-    "Pull the chain through a draw plate to even it out."
+    "Pull the chain through a draw plate to even it out.",
+    "Knit a short double-knit section and compare its density and stiffness with your single-knit chain."
    ],
    "checks": [
     "The stitches are even and the chain is the same thickness along its length.",
-    "There are no gaps or loose loops."
+    "There are no gaps or loose loops.",
+    "Both ends are neatly finished and fit their end caps snugly."
    ],
    "figs": [
     {
@@ -515,9 +628,213 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad Viking knit: even tension on every loop, and drawn through the plate slowly in stages. Uneven loops draw lumpy.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lumpy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        20
+       ],
+       "s": "silver",
+       "w": 2,
+       "rx": 8
+      },
+      {
+       "l": [
+        36,
+        92,
+        40,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        44,
+        92,
+        48,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        52,
+        92,
+        56,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        60,
+        92,
+        64,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        68,
+        92,
+        72,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        76,
+        92,
+        80,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        84,
+        92,
+        88,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        92,
+        92,
+        96,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        100,
+        92,
+        104,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        108,
+        92,
+        112,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        116,
+        92,
+        120,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "l": [
+        124,
+        92,
+        128,
+        108
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "even, smooth",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,92 Q210,82 230,92 Q250,104 270,90 L290,92 L290,108 Q270,118 250,108 Q230,98 210,112 L186,108 Z",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "lumpy",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "viking knit"
+   "vq": "viking knit",
+   "why": "Each loop catches the loop below it, building a hollow tube of interlocked wire. Drawing it through a plate squeezes the loops tight and even, turning a loose knit into a dense, flexible rope.",
+   "variations": [
+    "Single knit gives an open look; double knit is denser and stronger.",
+    "Use more loops round the dowel for a thicker rope.",
+    "Knit with two colours of wire for a striped effect.",
+    "Finish ends with soldered or glued end caps."
+   ]
   },
   {
    "id": "star-setting",
@@ -600,11 +917,13 @@
    "tips": [
     "Mark the star points with dividers before cutting.",
     "Practise stars on scrap until each line is the same length.",
+    "Cut the star lines from the stone outwards, so the graver never slips into the stone.",
     "History: star settings were popular in late Victorian and Edwardian gold, often on lockets, gypsy rings and bangles.",
     "Cut each line in one stroke towards the stone; a second pass rarely matches the first."
    ],
    "safety": [
-    "Guard the free hand from the graver."
+    "Guard the free hand from the graver.",
+    "Bright-cutting throws tiny curls of metal; wear eye protection or work under a magnifier shield."
    ],
    "eras": [
     "victorian",
@@ -620,11 +939,14 @@
     "graver-sharpening"
    ],
    "practice": [
-    "Star-set three stones in a copper plate."
+    "Star-set three stones in a copper plate.",
+    "Star-set a single stone in a silver ring band, keeping the lines evenly spaced around it.",
+    "Practise the star lines alone first: cut a five-point star around ten drilled holes in brass without stones, aiming for equal line lengths."
    ],
    "checks": [
     "Star lines are straight and even.",
-    "The stone is secure."
+    "The stone is secure.",
+    "The star points all meet at the stone and are the same length."
    ],
    "figs": [
     {
@@ -726,14 +1048,145 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad star setting: bright, straight lines cut out to an even star, with a bead pushed over the stone at each point. Wobbly cuts look messy and the beads are uneven.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ crisp",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ wobbly",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "l": [
+        82,
+        100,
+        82,
+        70
+       ],
+       "s": "text",
+       "w": 1.2
+      },
+      {
+       "l": [
+        82,
+        100,
+        108,
+        115
+       ],
+       "s": "text",
+       "w": 1.2
+      },
+      {
+       "l": [
+        82,
+        100,
+        56,
+        115
+       ],
+       "s": "text",
+       "w": 1.2
+      },
+      {
+       "t": "crisp, even star",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        10
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M238,100 Q242,86 236,70",
+       "s": "muted",
+       "w": 1.2
+      },
+      {
+       "p": "M238,100 Q254,104 258,118",
+       "s": "muted",
+       "w": 1.2
+      },
+      {
+       "p": "M238,100 L216,108",
+       "s": "muted",
+       "w": 1.2
+      },
+      {
+       "t": "wobbly, uneven",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "star setting gypsy"
+   "vq": "star setting gypsy",
+   "why": "The stone is flush-set and held by tiny beads raised from the surrounding metal. Bright-cut lines radiating out from it catch the light, so the eye reads the sparkling star as part of the stone and it looks larger.",
+   "variations": [
+    "Gypsy setting is the plain version, with no star lines.",
+    "Cut four, six or eight points depending on the stone and space.",
+    "Add a milgrain border around the star for extra detail.",
+    "Use the same method to set small diamonds in signet rings."
+   ]
   },
   {
    "id": "shank-repair",
    "discipline": "gold",
-   "title": "Replacing a worn ring shank",
+   "title": "Re-shanking: half and full shanks",
    "level": 3,
    "time": "1–3 hours",
    "summary": "Cutting away the thin, worn bottom of a ring and soldering in a new piece of matching metal, called a half shank. It is one of the most common workshop repairs, and it keeps the original head and stones.",
@@ -754,6 +1207,10 @@
      "t": "Judge the wear",
      "d": "Measure the shank thickness at the bottom with a calliper. When it's under about 1 mm, or cracked, it should be replaced. A half shank replaces the worn bottom half; a full shank replaces it all.",
      "f": 0
+    },
+    {
+     "t": "Half or full shank",
+     "d": "A half shank replaces the worn bottom half and is the usual repair. A full shank replaces everything below the head; choose it when the sides are worn too, when the shoulders are cracked, or when the ring also needs a big size change. Full re-shanking is close to making a new ring, so price it accordingly."
     },
     {
      "t": "Protect the stones",
@@ -783,6 +1240,10 @@
     {
      "t": "Blend and finish",
      "d": "File the joins flush, blend the profile, and polish so the repair can't be seen."
+    },
+    {
+     "t": "Platinum shanks",
+     "d": "Platinum shanks are best welded or joined with high-temperature platinum solder (about 1200 °C or higher) rather than low-temperature white solders, which can polish out of the seam and leave a dark line. Keep tools used on platinum separate, and use the right shade of eye protection for platinum heat."
     }
    ],
    "specs": [
@@ -800,6 +1261,14 @@
     ],
     [
      "Replace when",
+     "Under about 1 mm at the bottom, or cracked"
+    ],
+    [
+     "Platinum",
+     "Weld or use high-temperature platinum solder"
+    ],
+    [
+     "Replace when",
      "Thinner than ≈ 1 mm at the back"
     ]
    ],
@@ -807,14 +1276,18 @@
     "Mismatched alloy shows as a colour band.",
     "Heat reaching the head loosens or damages stones.",
     "Joints with gaps crack later in wear.",
+    "Mixing a nickel white gold shank with a palladium white gold head, which differ in colour and working.",
     "Soldering a white gold repair with yellow solder: it shows as soon as the rhodium wears."
    ],
    "tips": [
     "Resize at the same time as replacing the shank if needed.",
-    "Measure the old shank's width at its thickest point to match the new piece."
+    "Measure the old shank's width at its thickest point to match the new piece.",
+    "Use a harder solder for the shank joints than any later repair will need.",
+    "Use a slightly heavier new shank than the original if the owner wears the ring daily; it will last much longer."
    ],
    "safety": [
-    "Pickle-wet rings spit when reheated: dry first."
+    "Pickle-wet rings spit when reheated: dry first.",
+    "Remove or protect any stones before sizing or soldering a shank; many stones crack from heat, and some change colour."
    ],
    "eras": [
     "modern"
@@ -829,11 +1302,14 @@
     "silver-soldering"
    ],
    "practice": [
-    "Replace a worn-thin section of a copper or silver ring shank."
+    "Replace a worn-thin section of a copper or silver ring shank.",
+    "Replace the whole lower half of a ring shank and resize it at the same time.",
+    "Measure the thickness of a worn shank at six points with calipers and mark where it is below safe thickness."
    ],
    "checks": [
     "The new section is the same thickness as the rest.",
-    "The joint is invisible and the ring is round."
+    "The joint is invisible and the ring is round.",
+    "The ring is the right size when checked on the mandrel."
    ],
    "figs": [
     {
@@ -878,18 +1354,18 @@
       },
       {
        "t": "new half shank",
-       "x": 160,
-       "y": 178,
+       "x": 10,
+       "y": 170,
        "c": "gold",
-       "a": "m",
+       "a": "s",
        "z": 10
       },
       {
        "t": "angled joins",
-       "x": 300,
-       "y": 120,
+       "x": 244,
+       "y": 158,
        "c": "ember",
-       "a": "e",
+       "a": "s",
        "z": 10
       },
       {
@@ -901,9 +1377,96 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad half shank: the new piece matches the old in profile and karat, with joints hidden at the shoulders. A mismatched profile shows as a step.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ stepped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        30
+       ],
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "t": "seamless profile",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M208,100 A30,30 0 0 1 268,100",
+       "s": "gold",
+       "w": 6
+      },
+      {
+       "p": "M268,100 A30,30 0 0 1 208,100",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "step at the join",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Replacing a worn ring shank jewelry tutorial",
+   "why": "A ring shank wears thinnest at the bottom because that is where it rubs on everything the hand touches. Replacing only the worn part keeps the original head and stones, and stepped or angled joins give a longer seam that spreads the load on the joint.",
+   "variations": [
+    "Full re-shanking with a new profile or comfort fit.",
+    "Laser-welded half shanks with no torch heat near the stones.",
+    "Adding sizing beads or a sizing bar while the shank is off.",
+    "Two-colour shanks, with a white metal head on a yellow shank."
+   ],
    "heat": null
   },
   {
@@ -976,7 +1539,8 @@
    ],
    "tips": [
     "Use it to touch up chipped enamel on pieces that can't go back in the kiln.",
-    "Be honest in descriptions: call it resin or cold enamel, not enamel."
+    "Be honest in descriptions: call it resin or cold enamel, not enamel.",
+    "Mix resin in small batches and warm it slightly to release bubbles before filling."
    ],
    "safety": [
     "Wear gloves; uncured resin can cause skin allergy.",
@@ -995,7 +1559,8 @@
    ],
    "practice": [
     "Fill three small recesses with resin of different colours and let them cure.",
-    "Fill one cell slightly domed and one flush, and compare how each looks."
+    "Fill one cell slightly domed and one flush, and compare how each looks.",
+    "Mix one resin colour at three pigment strengths and fill three cells to see how opacity changes."
    ],
    "checks": [
     "The surface is smooth and glossy with no bubbles or dust.",
@@ -1045,9 +1610,147 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad cold enamel: mixed accurately and poured a little proud, then left to cure fully. Undercured resin stays tacky and collects dirt.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ cured",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ tacky",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        86,
+        104,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        50,
+        92,
+        64,
+        18
+       ],
+       "f": "red",
+       "o": 0.8
+      },
+      {
+       "t": "cured, flush",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        86,
+        104,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        206,
+        96,
+        64,
+        14
+       ],
+       "f": "red",
+       "o": 0.5
+      },
+      {
+       "c": [
+        214,
+        100,
+        1.5
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        228,
+        100,
+        1.5
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        244,
+        100,
+        1.5
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        260,
+        100,
+        1.5
+       ],
+       "f": "muted"
+      },
+      {
+       "t": "tacky, dirty",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "cold enamel resin jewelry"
+   "vq": "cold enamel resin jewelry",
+   "why": "Two-part epoxy or UV resin cures by a chemical reaction rather than heat, so it can fill recesses in pieces with stones, glue or low-melting parts. Correct mixing and a dust-free cure give a clear, hard, glossy fill.",
+   "variations": [
+    "UV resin cures in minutes under a UV lamp.",
+    "Mix in mica powders or pigments for metallic or opaque colours.",
+    "Use resin to repair chipped enamel on costume jewellery.",
+    "Dome resin over flat pictures for cabochon-style pendants."
+   ]
   }
  ]
 }

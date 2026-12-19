@@ -35,6 +35,7 @@ object CodexRepository {
         val troubles = mutableListOf<Trouble>()
         val styles = mutableListOf<Style>()
         var tree: SkillTree? = null
+        val fixes = mutableListOf<Fix>()
         for (text in texts) {
             val root = JSONObject(text)
             root.optJSONArray("disciplines")?.forEachObject { disciplines += it.toDiscipline() }
@@ -49,6 +50,7 @@ object CodexRepository {
             root.optJSONArray("eras")?.forEachObject { eras += it.toEra() }
             root.optJSONArray("tables")?.forEachObject { tables += it.toTable() }
             root.optJSONObject("tree")?.let { tree = it.toTree() }
+            root.optJSONArray("fixes")?.forEachObject { fixes += Fix(it.getString("group"), it.getString("sym"), it.getString("why"), it.getString("fix"), it.optJSONArray("ids").strings()) }
             root.optJSONArray("styles")?.forEachObject {
                 styles += Style(
                     it.getString("id"), it.getString("name"), it.optString("period"), it.optString("era"), it.optString("region"),
@@ -62,7 +64,7 @@ object CodexRepository {
             }
             root.optJSONArray("glossary")?.forEachObject { glossary += Term(it.getString("term"), it.getString("def"), it.optJSONArray("see").strings()) }
         }
-        return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables, glossary = glossary.sortedBy { it.term.lowercase() }, tree = tree, troubles = troubles, styles = styles)
+        return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables, glossary = glossary.sortedBy { it.term.lowercase() }, tree = tree, troubles = troubles, styles = styles, fixes = fixes)
     }
 
     private inline fun JSONArray.forEachObject(block: (JSONObject) -> Unit) {
@@ -128,6 +130,9 @@ object CodexRepository {
             prereqs = optJSONArray("prereqs").strings(),
             practice = optJSONArray("practice").strings(),
             checks = optJSONArray("checks").strings(),
+            why = optString("why"),
+            variations = optJSONArray("variations").strings(),
+            pitfallFigures = optJSONArray("pf")?.let { a -> List(a.length()) { a.getInt(it) } } ?: emptyList(),
         )
     }
 

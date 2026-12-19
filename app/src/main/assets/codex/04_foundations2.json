@@ -16,7 +16,8 @@
     "Loupe"
    ],
    "materials": [
-    "Light oil for the stones"
+    "Light oil for the stones",
+    "Fine polishing paper or a ceramic lap for the final polish"
    ],
    "steps": [
     {
@@ -70,7 +71,9 @@
    ],
    "tips": [
     "A sharpening jig makes repeatable angles easy for beginners.",
-    "Keep gravers in a rack with points protected."
+    "Keep gravers in a rack with points protected.",
+    "Finish on a fine stone or polishing paper: a mirror face on the graver gives a bright cut.",
+    "Check the point on your thumbnail: a sharp graver bites in at a light touch instead of sliding across."
    ],
    "safety": [
     "Gravers slip; always cut away from the hand that holds the work.",
@@ -86,7 +89,8 @@
    ],
    "practice": [
     "Shape and sharpen a square graver and an onglette, using a jig.",
-    "Cut straight lines on copper with each graver, then sharpen again and compare the brightness of the cut."
+    "Cut straight lines on copper with each graver, then sharpen again and compare the brightness of the cut.",
+    "Polish the face and belly of a graver on fine paper, then try cutting bright curves and compare against an unpolished one."
    ],
    "checks": [
     "The face and heel are flat and polished, with a single crisp edge where they meet.",
@@ -148,9 +152,94 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad face: one flat facet at a single angle, polished bright. A rocked, rounded face won't bite and skids off the metal.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flat facet",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ rounded",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,110 L110,110 L134,90 L30,90 Z",
+       "f": "steel"
+      },
+      {
+       "l": [
+        110,
+        110,
+        134,
+        90
+       ],
+       "s": "text",
+       "w": 2.5
+      },
+      {
+       "t": "one flat facet",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,110 L266,110 Q284,104 290,90 L186,90 Z",
+       "f": "steel"
+      },
+      {
+       "t": "rounded: skids",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Shaping and sharpening gravers jewelry tutorial"
+   "vq": "Shaping and sharpening gravers jewelry tutorial",
+   "why": "A graver cuts like a tiny chisel. The polished face and short heel set the cutting angle, so the point lifts a clean chip instead of skidding. If the angles are wrong the tool either digs in and breaks or rides up and skates across the metal.",
+   "variations": [
+    "Use a sharpening jig with a fixed angle for repeatable results while you learn.",
+    "Sharpen on a diamond lap or power hone instead of bench stones for speed.",
+    "Shape gravers for setting (flat, onglette or knife) differently from those for engraving lines."
+   ]
   },
   {
    "id": "flex-shaft",
@@ -220,7 +309,9 @@
    ],
    "tips": [
     "Keep a small stand next to the bench with burs sorted by type.",
-    "Practise on copper before working on finished pieces."
+    "Practise on copper before working on finished pieces.",
+    "Let the bur do the work: pressing harder heats the piece and wears the bur faster.",
+    "Run the motor at the lowest speed that cuts well; most burs work best at moderate speed, not flat out."
    ],
    "safety": [
     "Wear safety glasses; burs and discs can shatter.",
@@ -236,7 +327,8 @@
    ],
    "practice": [
     "Drill ten holes, then grind a groove with a cylinder bur along a scribed line.",
-    "Use rubber wheels in order from coarse to fine on a scratched copper square."
+    "Use rubber wheels in order from coarse to fine on a scratched copper square.",
+    "Hold a scrap in a ring clamp and practise starting a bur on a centre-punch mark without it skating, ten times in a row."
    ],
    "checks": [
     "The work has no skid marks or scratches where the tool slipped.",
@@ -319,9 +411,285 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad handpiece grip: hold it like a pencil and brace your hand on the bench pin. Holding it unsupported lets the bur jump and skid across the work.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ braced",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ floating",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "l": [
+        40,
+        60,
+        110,
+        110
+       ],
+       "s": "steel",
+       "w": 7
+      },
+      {
+       "r": [
+        30,
+        116,
+        104,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "c": [
+        110,
+        112,
+        6
+       ],
+       "f": "skin"
+      },
+      {
+       "t": "braced on the pin",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "l": [
+        196,
+        50,
+        266,
+        100
+       ],
+       "s": "steel",
+       "w": 7
+      },
+      {
+       "r": [
+        186,
+        126,
+        104,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M262,104 l8,6 l-4,4 l10,2",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "unsupported: bur jumps",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Brace the hand that holds the handpiece on the bench pin or the work, so the bur can't run off and scar the surface.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        118,
+        130,
+        14
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M65 56 L89 112",
+       "s": "steel",
+       "w": 9
+      },
+      {
+       "l": [
+        89,
+        112,
+        93,
+        118
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        93,
+        118,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        57,
+        112,
+        6
+       ],
+       "f": "rose",
+       "o": 0.8
+      },
+      {
+       "l": [
+        57,
+        118,
+        75,
+        118
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "fingertip braced on work",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bur stays in its groove",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        190,
+        118,
+        130,
+        14
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M235 56 L259 112",
+       "s": "steel",
+       "w": 9
+      },
+      {
+       "l": [
+        259,
+        112,
+        263,
+        118
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "c": [
+        263,
+        118,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M263 120 Q285 124 313 119",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "hand floating, no brace",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bur skates: long scratch",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Using a flex shaft jewelry tutorial"
+   "vq": "Using a flex shaft jewelry tutorial",
+   "why": "The motor is hung above the bench so the cable runs in a smooth curve; a straight, unkinked cable passes power evenly and the handpiece feels light. A foot pedal frees both hands, so you can steady the work and guide the tool, and letting the bur cut at its own speed keeps heat low and edges crisp.",
+   "variations": [
+    "Use a micromotor for quieter, more precise speed at low revs, especially for setting.",
+    "Switch to a hammer handpiece for setting and texturing instead of burs.",
+    "Use a quick-change handpiece so you can swap burs and polishers without a chuck key."
+   ],
+   "pf": [
+    2
+   ]
   },
   {
    "id": "burnishing",
@@ -333,10 +701,12 @@
    "tools": [
     "Steel burnisher (curved and straight)",
     "Agate burnisher (optional)",
-    "Polishing paper or fine compound to keep the burnisher bright"
+    "Polishing paper or fine compound to keep the burnisher bright",
+    "Bowl of soapy water for lubrication"
    ],
    "materials": [
-    "A drop of soapy water or saliva as lubricant"
+    "A drop of soapy water or saliva as lubricant",
+    "Scrap copper for practice edges"
    ],
    "steps": [
     {
@@ -385,14 +755,18 @@
    ],
    "pitfalls": [
     "A scratched burnisher scratches the work.",
-    "Too much pressure on thin edges can push them out of shape."
+    "Too much pressure on thin edges can push them out of shape.",
+    "Burnishing a dry surface; without soapy water or spit the tool drags and leaves streaks instead of a mirror line."
    ],
    "tips": [
     "Burnish bezel edges after setting to tighten and brighten them.",
-    "Burnishing hardens the surface, which helps claws and ear wires."
+    "Burnishing hardens the surface, which helps claws and ear wires.",
+    "Keep the burnisher mirror-polished; any scratch on it is copied onto the metal.",
+    "Use a drop of soapy water or a little spit as a lubricant so the burnisher glides instead of dragging."
    ],
    "safety": [
-    "Hold the work securely; a slipping burnisher can hit a stone."
+    "Hold the work securely; a slipping burnisher can hit a stone.",
+    "Keep the burnisher's point covered when not in use; it is as sharp as a scriber."
    ],
    "eras": [
     "modern"
@@ -404,11 +778,13 @@
    ],
    "practice": [
     "Burnish the edges of a sawn copper square until they shine.",
-    "Burnish a bezel edge after setting a glass cabochon."
+    "Burnish a bezel edge after setting a glass cabochon.",
+    "Burnish a mirror band across a satin-finished copper strip, then compare the line with soapy and dry burnishing."
    ],
    "checks": [
     "The edge shines with no dull spots or ridges.",
-    "The shape hasn't changed."
+    "The shape hasn't changed.",
+    "Running a fingernail over the burnished edge feels smooth, with no catch."
    ],
    "figs": [
     {
@@ -477,9 +853,317 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad burnishing: a mirror-polished burnisher, lubricated, gives a bright shine. A scratched burnisher drags its own scratches into the work.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ polished",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ scratched",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M40,96 L124,96",
+       "s": "text",
+       "w": 3
+      },
+      {
+       "t": "bright streak",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        30
+       ],
+       "f": "silver"
+      },
+      {
+       "l": [
+        196,
+        96,
+        204,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        206,
+        96,
+        214,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        216,
+        96,
+        224,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        226,
+        96,
+        234,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        236,
+        96,
+        244,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        246,
+        96,
+        254,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        256,
+        96,
+        264,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        266,
+        96,
+        274,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        276,
+        96,
+        284,
+        112
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "scratches dragged in",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "A burnisher copies its own surface: keep it mirror-polished, or every scratch on it is pressed into the work.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        25,
+        96,
+        120,
+        14
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M45 88 Q85 74 125 88",
+       "s": "steel",
+       "w": 5
+      },
+      {
+       "t": "mirror-polished tool",
+       "x": 85,
+       "y": 136,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "mirror line on metal",
+       "x": 85,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        195,
+        96,
+        120,
+        14
+       ],
+       "f": "metal",
+       "o": 0.9
+      },
+      {
+       "p": "M215 88 Q255 74 295 88",
+       "s": "steel",
+       "w": 5
+      },
+      {
+       "l": [
+        235,
+        96,
+        239,
+        88
+       ],
+       "s": "red",
+       "w": 1
+      },
+      {
+       "l": [
+        255,
+        96,
+        259,
+        88
+       ],
+       "s": "red",
+       "w": 1
+      },
+      {
+       "l": [
+        275,
+        96,
+        279,
+        88
+       ],
+       "s": "red",
+       "w": 1
+      },
+      {
+       "t": "scratched tool",
+       "x": 255,
+       "y": 136,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "scratches copied on",
+       "x": 255,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Burnishing jewelry tutorial"
+   "vq": "Burnishing jewelry tutorial",
+   "why": "A polished burnisher is harder and smoother than the metal. Pressing it across the surface flattens the tiny peaks into the valleys, so light reflects evenly and the surface looks bright. Because metal is pushed rather than removed, edges stay sharp and the surface is also hardened.",
+   "variations": [
+    "Use an agate burnisher on gold and gilded surfaces, which marks less than steel.",
+    "Tumble pieces in steel shot to burnish every surface at once.",
+    "Use a curved or pointed burnisher to reach inside rings and between claws."
+   ],
+   "pf": [
+    2
+   ]
   },
   {
    "id": "work-hardening",
@@ -491,10 +1175,12 @@
    "tools": [
     "Torch",
     "Hammer and steel block",
-    "Pliers"
+    "Pliers",
+    "Draw plate or rawhide mallet"
    ],
    "materials": [
-    "Copper or silver wire and sheet"
+    "Copper or silver wire and sheet",
+    "Pickle for cleaning after annealing"
    ],
    "steps": [
     {
@@ -512,6 +1198,10 @@
     {
      "t": "Harden finished parts",
      "d": "Some finished parts should be hard: ear wires, clasps, pins and rings. Harden them by hammering lightly, twisting, burnishing or tumbling."
+    },
+    {
+     "t": "Test the spring",
+     "d": "After hardening, flex the part gently. An ear wire or pin should spring back to shape; if it stays bent, work it a little more and test again."
     },
     {
      "t": "Understand heat",
@@ -542,16 +1232,20 @@
    ],
    "pitfalls": [
     "Working metal until it cracks.",
-    "Leaving ear wires and clasps soft after soldering."
+    "Leaving ear wires and clasps soft after soldering.",
+    "Annealing too often during forming, so the finished piece is left soft and dents in wear."
    ],
    "tips": [
     "Learn the feel of soft metal with your hands; it's the best guide.",
     "Tumbling with steel shot hardens pieces evenly.",
+    "Anneal before the metal gets too hard to bend; forcing it on leads to cracks.",
+    "Count your hammer blows or passes through the mill between anneals, so you learn how far each metal can go before it stiffens.",
     "Sterling and Argentium can also be hardened by heat, not just by hammering. It suits ear wires, pins and fused chain that must stay springy.",
     "Burnishing hardens only the surface; tumbling in steel shot for an hour hardens thin parts right through."
    ],
    "safety": [
-    "Annealing involves a torch; follow torch safety."
+    "Annealing involves a torch; follow torch safety.",
+    "Quench hot metal with tweezers, never fingers, and stand back from the steam."
    ],
    "eras": [
     "modern"
@@ -563,11 +1257,13 @@
    ],
    "practice": [
     "Bend a piece of copper wire until it breaks, counting the bends. Repeat with a piece you anneal every 5 bends, and compare.",
-    "Hammer an annealed ear wire lightly and feel how much springier it becomes."
+    "Hammer an annealed ear wire lightly and feel how much springier it becomes.",
+    "Draw a piece of wire through three holes in the draw plate, then try to bend it before and after annealing."
    ],
    "checks": [
     "You can tell by feel when a piece needs annealing.",
-    "Finished ear wires and clasps are springy, not soft."
+    "Finished ear wires and clasps are springy, not soft.",
+    "Bends you make are smooth curves with no kinks, cracks or orange-peel texture."
    ],
    "figs": [
     {
@@ -603,8 +1299,8 @@
       },
       {
        "t": "working →",
-       "x": 300,
-       "y": 166,
+       "x": 316,
+       "y": 178,
        "c": "muted",
        "a": "e",
        "z": 10
@@ -652,15 +1348,220 @@
       {
        "t": "cracks if pushed past here",
        "x": 200,
-       "y": 64,
+       "y": 56,
        "c": "red",
        "a": "m",
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad: bend annealed metal and it moves smoothly. Keep working it without annealing and it springs back, then cracks.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ soft",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ hardened",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M40,120 Q82,60 124,120",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "annealed: smooth bend",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M196,120 L232,70 L244,70 L280,120",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "p": "M234,66 l4,8 l4,-8",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "work-hardened: cracks",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Metal hardens as you work it. When it starts to spring back, anneal before going on, or the bends kink and crack.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        25,
+        126,
+        120,
+        8
+       ],
+       "f": "wood",
+       "o": 0.8
+      },
+      {
+       "p": "M45 126 Q45 76 85 72 Q125 76 125 126",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "p": "M75 56 Q85 48 95 56",
+       "s": "flame",
+       "w": 2
+      },
+      {
+       "t": "anneal when it stiffens",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "smooth, even curve",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        195,
+        126,
+        120,
+        8
+       ],
+       "f": "wood",
+       "o": 0.8
+      },
+      {
+       "p": "M215 126 L235 78 L255 96 L275 76 L295 126",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "l": [
+        232,
+        73,
+        238,
+        83
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "l": [
+        272,
+        71,
+        278,
+        81
+       ],
+       "s": "red",
+       "w": 2
+      },
+      {
+       "t": "kept bending hard metal",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "kinks crack at bends",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "work hardening annealing silver explained"
+   "vq": "work hardening annealing silver explained",
+   "why": "Metal is made of crystals. Bending or hammering it tangles defects inside the crystals so they can no longer slip past each other, which makes the metal harder and springier. Annealing heats it enough for new, tidy crystals to form, so it becomes soft again.",
+   "variations": [
+    "Harden finished ear wires and clasps by twisting them a few times, tumbling them, or hammering them lightly.",
+    "Age-harden some sterling and gold alloys by gentle heating after forming.",
+    "Keep parts soft deliberately when they must be shaped later, such as bezel wire."
+   ],
+   "pf": [
+    2
+   ]
   },
   {
    "id": "solder-troubleshooting",
@@ -742,15 +1643,18 @@
    ],
    "pitfalls": [
     "Heating the solder directly instead of the metal.",
-    "Using too much solder to fill gaps."
+    "Using too much solder to fill gaps.",
+    "Reheating a failed joint without cleaning off the old flux glass and oxide, so new solder will not flow either."
    ],
    "tips": [
     "Watch the flux: when it goes glassy and clear, the solder is close to flowing.",
     "Practice joints are cheap. Make lots.",
+    "If a joint fails twice, stop and clean everything back to bare metal before trying again.",
+    "Use a solder pick to move a balled-up pallion back onto the joint while it is hot, instead of adding more solder.",
     "Swap solder brands one at a time and test them: flow points vary between makers."
    ],
    "safety": [
-    "Ventilate the soldering area.",
+    "Ventilate the soldering area: repeated reheating while you fix a joint burns more flux, so keep fresh air moving.",
     "Don't touch hot pieces; use tweezers."
    ],
    "eras": [
@@ -763,11 +1667,13 @@
    ],
    "practice": [
     "Make three deliberately bad joints (gap, dirty, underheated), see what happens, then fix them.",
-    "Solder five joints in a row on one piece using hard, medium and easy solder."
+    "Solder five joints in a row on one piece using hard, medium and easy solder.",
+    "Solder a joint with a 0.2 mm gap and one with no gap, saw them apart and compare the solder fill."
    ],
    "checks": [
     "You can name the cause of a failed joint by looking at it.",
-    "Your fixes work first time."
+    "Your fixes work first time.",
+    "Repaired joints are full and clean, with no pits, gaps or lumps of solder."
    ],
    "figs": [
     {
@@ -826,7 +1732,7 @@
       {
        "t": "gap ✗ — solder won't bridge",
        "x": 140,
-       "y": 122,
+       "y": 127,
        "c": "red",
        "a": "m",
        "z": 11
@@ -841,16 +1747,152 @@
       },
       {
        "t": "solder",
-       "x": 160,
-       "y": 112,
+       "x": 170,
+       "y": 113,
        "c": "gold",
        "a": "s",
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad heat: solder flows to the hottest point. Heat the whole piece so the joint is hottest. Heating only one side pulls the solder onto that side and leaves the joint open.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even heat",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ one side hot",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        90,
+        60,
+        24
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        84,
+        90,
+        60,
+        24
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        82,
+        90,
+        82,
+        114
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "p": "M50,140 Q82,124 114,140",
+       "s": "#FF8A30",
+       "w": 2
+      },
+      {
+       "t": "joint heated evenly",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        176,
+        90,
+        60,
+        24
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        240,
+        90,
+        60,
+        24
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        176,
+        86,
+        40,
+        4
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M180,140 Q196,124 212,140",
+       "s": "#FF8A30",
+       "w": 2
+      },
+      {
+       "t": "ran to the hot side",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "why solder won't flow jewelry soldering problems"
+   "vq": "why solder won't flow jewelry soldering problems",
+   "why": "Solder only flows onto clean metal that has reached its flow temperature, and it is drawn into tight gaps by capillary action. Almost every failure comes from one of these three things: dirt or oxide, uneven heat, or a gap too wide for the solder to bridge.",
+   "variations": [
+    "Use paste solder for tricky joints, as it holds its place and carries its own flux.",
+    "Pick-solder: melt a ball on a solder pick and place it on the hot joint.",
+    "Use a third hand or binding wire to hold parts tight so the gap stays closed while heating."
+   ]
   }
  ]
 }

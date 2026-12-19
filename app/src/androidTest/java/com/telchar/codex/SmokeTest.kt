@@ -90,6 +90,11 @@ class SmokeTest {
         scrollTo("Next skills"); tap("Next skills"); sees("Your route"); tap("Abandon"); sees("Core skills"); shot("09-next-skills")
     }
 
+    @Test fun fixIt() {
+        sees("TELCHAR"); scrollTo("Something went wrong?"); tap("Something went wrong?")
+        tap("Solder balls up and won't flow"); sees("Why:", substring = true); shot("10-fix-it")
+    }
+
     @Test fun practiceLog() {
         tap("Codex"); tap("Silversmithing"); rule.waitForIdle()
         rule.onAllNodes(hasScrollAction()).onFirst().performScrollToNode(hasText("Annealing", substring = true))

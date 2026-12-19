@@ -14,7 +14,8 @@
     "Twist tie or a scrap of wire to hold the start"
    ],
    "materials": [
-    "Jump rings with an aspect ratio near 3.5, such as 1 mm wire on 3.5 mm inside diameter"
+    "Jump rings with an aspect ratio near 3.5, such as 1 mm wire on 3.5 mm inside diameter",
+    "Clasp and end rings to finish the chain"
    ],
    "steps": [
     {
@@ -60,6 +61,10 @@
     [
      "Example",
      "1.0 mm wire, 3.5 mm ID"
+    ],
+    [
+     "Rings per cm",
+     "About 8 to 9 rings for 1.0 mm wire, 3.5 mm ID"
     ]
    ],
    "pitfalls": [
@@ -69,10 +74,12 @@
    ],
    "tips": [
     "Saw-cut rings close with almost invisible seams; pinch-cut rings leave a visible flat.",
-    "Work-harden the rings slightly so the chain keeps its shape."
+    "Work-harden the rings slightly so the chain keeps its shape.",
+    "Use rings with an aspect ratio of about 3.5 to 3.7; outside that range the pattern won't sit right."
    ],
    "safety": [
-    "Wear eye protection when sawing rings off a coil."
+    "Wear eye protection when sawing rings off a coil.",
+    "Close links with two pliers, not by squeezing with fingers; slipping smooth jaws can pinch skin hard."
    ],
    "eras": [
     "byzantine",
@@ -89,7 +96,8 @@
    ],
    "practice": [
     "Make 10 cm of Byzantine chain in copper with rings at the right aspect ratio.",
-    "Make a bracelet in silver with a clasp."
+    "Make a bracelet in silver with a clasp.",
+    "Make three short sections of Byzantine with rings slightly too big, right and too small, and compare how each one hangs."
    ],
    "checks": [
     "Each unit of the pattern looks the same, and the chain doesn't twist when you hold it up.",
@@ -203,9 +211,148 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad Byzantine: rings with the right aspect ratio (about 3.5 inner diameter to wire) lock into a firm pattern. Big rings flop; small rings won't close.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ right ratio",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ floppy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        18,
+        28
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 8
+      },
+      {
+       "r": [
+        62,
+        86,
+        18,
+        28
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 8
+      },
+      {
+       "r": [
+        84,
+        86,
+        18,
+        28
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 8
+      },
+      {
+       "r": [
+        106,
+        86,
+        18,
+        28
+       ],
+       "s": "silver",
+       "w": 2.5,
+       "rx": 8
+      },
+      {
+       "t": "firm pattern",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        206,
+        94,
+        14
+       ],
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "c": [
+        228,
+        106,
+        14
+       ],
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "c": [
+        250,
+        94,
+        14
+       ],
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "t": "rings too big: floppy",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "byzantine chainmaille"
+   "vq": "byzantine chainmaille",
+   "why": "The chain holds its shape because each folded pair of rings pins the next pair in place. That only works when the ring's inner diameter matches the wire thickness closely, so the rings have just enough room to fold back and lock.",
+   "variations": [
+    "Aspect ratio around 3.5 to 3.7 gives a classic tight Byzantine; larger ratios give a looser weave.",
+    "Mix metal colours in alternating units for a striped chain.",
+    "Byzantine bracelets can be finished with a toggle that threads through the end unit.",
+    "Make it in fine wire for a delicate chain, or heavy wire for a bold cuff."
+   ]
   },
   {
    "id": "satin-finishes",
@@ -282,7 +429,8 @@
    ],
    "tips": [
     "A satin finish is easy to restore: give the customer a fine abrasive pad and tell them which way to rub.",
-    "Contrast sells: a polished bevel on a satin band catches the eye."
+    "Contrast sells: a polished bevel on a satin band catches the eye.",
+    "Polish first, then satin: brushing over a polished surface gives a finer, more even result."
    ],
    "safety": [
     "Wire brush bristles fly off at speed; wear eye protection.",
@@ -302,7 +450,8 @@
    ],
    "practice": [
     "Make four sample squares with different satin finishes: sandpaper, scratch pad, glass brush and bristle brush.",
-    "Mask part of a polished piece and satin the rest, for a two-tone finish."
+    "Mask part of a polished piece and satin the rest, for a two-tone finish.",
+    "Satin-finish a strip in straight lines and another in circles, then compare which hides fingerprints and fine scratches better."
    ],
    "checks": [
     "The lines all run in one direction and are evenly spaced.",
@@ -1888,9 +2037,337 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad satin: brush every stroke in one direction for an even sheen. Changing direction leaves crossed, patchy marks.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ crossed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        34
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        34,
+        88,
+        130,
+        88
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        34,
+        92,
+        130,
+        92
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        34,
+        96,
+        130,
+        96
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        34,
+        100,
+        130,
+        100
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        34,
+        104,
+        130,
+        104
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        34,
+        108,
+        130,
+        108
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        34,
+        112,
+        130,
+        112
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        34,
+        116,
+        130,
+        116
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "one direction",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        34
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        190,
+        88,
+        236,
+        88
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        190,
+        92,
+        236,
+        92
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        190,
+        96,
+        236,
+        96
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        190,
+        100,
+        236,
+        100
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        190,
+        104,
+        236,
+        104
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        190,
+        108,
+        236,
+        108
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        190,
+        112,
+        236,
+        112
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        190,
+        116,
+        236,
+        116
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        240,
+        86,
+        240,
+        116
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        246,
+        86,
+        246,
+        116
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        252,
+        86,
+        252,
+        116
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        258,
+        86,
+        258,
+        116
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        264,
+        86,
+        264,
+        116
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        270,
+        86,
+        270,
+        116
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        276,
+        86,
+        276,
+        116
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "l": [
+        282,
+        86,
+        282,
+        116
+       ],
+       "s": "muted",
+       "w": 0.6
+      },
+      {
+       "t": "crossed: patchy",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "satin brushed matte finish jewelry"
+   "vq": "satin brushed matte finish jewelry",
+   "why": "A satin finish is a field of fine, even scratches that scatter light softly instead of reflecting it like a mirror. Keeping every stroke in one direction makes the scratches line up, which reads as a clean, deliberate texture.",
+   "variations": [
+    "Scotch-Brite pads give a quick satin; brass brushes with soapy water a soft glow.",
+    "Bead blasting gives an even frosted matte with no direction at all.",
+    "Contrast a satin field with polished edges and bevels.",
+    "Steel wool gives a soft, slightly irregular satin for organic work."
+   ]
   },
   {
    "id": "ring-head-assembly",
@@ -1974,11 +2451,13 @@
    "tips": [
     "Solder the head before setting the stone, and set last.",
     "Mark the centre of the shank with a scribe line to line the head up.",
+    "Use a harder solder for the head joint so it doesn't move when you later size the ring.",
     "Pre-polish the inside of the head and the gallery before soldering it on; afterwards they are hard to reach.",
     "Cathedral shoulders that rise to meet the head add strength and lift the stone without a tall, fragile head."
    ],
    "safety": [
-    "Pickle-wet rings spit when heated: dry them before soldering again."
+    "Pickle-wet rings spit when heated: dry them before soldering again.",
+    "Hold the head in cross-locking tweezers when soldering; tiny heads heat in seconds and stay hot longer than they look."
    ],
    "eras": [
     "victorian",
@@ -1995,11 +2474,14 @@
     "ring-shank"
    ],
    "practice": [
-    "Solder a ready-made head onto a band and set a stone in it."
+    "Solder a ready-made head onto a band and set a stone in it.",
+    "Solder a four-claw head onto a split shank, keeping it centred and upright.",
+    "Make a simple four-wire head from round wire and a jump ring, then solder it onto a band and check it from all sides."
    ],
    "checks": [
     "The head is upright and centred on the band.",
     "The joint is strong and invisible.",
+    "Seen from the side, the head lines up with the centre of the shank, not tilted.",
     "Seen from the end of the finger, the head stands square to the shank."
    ],
    "figs": [
@@ -2070,17 +2552,17 @@
       },
       {
        "t": "seat filed in shank",
-       "x": 240,
-       "y": 64,
+       "x": 204,
+       "y": 65,
        "c": "mith",
        "a": "s",
-       "z": 10
+       "z": 9
       },
       {
        "l": [
         176,
         62,
-        236,
+        200,
         62
        ],
        "s": "mith",
@@ -2100,9 +2582,128 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad head assembly: the head lined up with the shank's centre line, checked from the front and side. A head soldered off-centre makes the stone sit crooked.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ aligned",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ crooked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        112,
+        26
+       ],
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "r": [
+        74,
+        70,
+        16,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        82,
+        60,
+        82,
+        140
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "t": "on the centre line",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        112,
+        26
+       ],
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "p": "M236,70 L252,72 L248,92 L234,90 Z",
+       "f": "gold"
+      },
+      {
+       "l": [
+        238,
+        60,
+        238,
+        140
+       ],
+       "s": "muted",
+       "w": 0.8
+      },
+      {
+       "t": "off-centre, tilted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "soldering head to ring shank"
+   "vq": "soldering head to ring shank",
+   "why": "A strong joint needs metal-to-metal contact, with solder only filling a thin gap. Heating the heavier shank lets heat flow into the head so the joint comes up to temperature together, and the fine claws stay below melting.",
+   "variations": [
+    "Notch the shank so the head sits down into it for a lower, stronger join.",
+    "Laser weld heads on for precision and less heat on nearby stones.",
+    "Use a cathedral shank that rises to cradle the head.",
+    "Split-shank designs share the head's load between two arms."
+   ]
   },
   {
    "id": "rubber-moulding",
@@ -2143,7 +2744,7 @@
     },
     {
      "t": "Cool",
-     "d": "Let the mould cool, then remove it from the frame."
+     "d": "Let the mould cool to room temperature in the frame, then lift it out gently so it keeps its shape."
     },
     {
      "t": "Cut the mould",
@@ -2180,7 +2781,8 @@
    ],
    "tips": [
     "Cold-curing silicone works for masters that can't take vulcanising heat, like wax or resin.",
-    "Make the master a little oversize to allow for shrinkage at each step."
+    "Make the master a little oversize to allow for shrinkage at each step.",
+    "Cut the mould with a wavy line and locating keys so the halves line up exactly every time."
    ],
    "safety": [
     "Vulcanisers are hot and under pressure: let them cool before opening.",
@@ -2192,17 +2794,21 @@
    ],
    "related": [
     "lost-wax-casting",
-    "wax-carving"
+    "wax-carving",
+    "wax-injection"
    ],
    "prereqs": [
     "lost-wax-casting"
    ],
    "practice": [
-    "Mould a simple silver master and inject three waxes."
+    "Mould a simple silver master and inject three waxes.",
+    "Cut a mould for a master with an undercut and practise opening and closing it without tearing the rubber.",
+    "Inject waxes from one mould at three injection pressures and compare fill and flash on each wax."
    ],
    "checks": [
     "Waxes come out complete and without bubbles.",
-    "The mould parting line is clean."
+    "The mould parting line is clean.",
+    "Waxes from the mould match the master's measurements, allowing for shrinkage."
    ],
    "figs": [
     {
@@ -2362,9 +2968,121 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad mould cutting: zig-zag the parting line so the halves register, and cut along an edge of the model. A straight, flat cut lets the halves slide and leaves flash.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ registers",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ slides",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        70,
+        84,
+        60
+       ],
+       "f": "#FF8A30",
+       "o": 0.6
+      },
+      {
+       "p": "M40,100 L54,94 L68,106 L82,94 L96,106 L110,94 L124,100",
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "zig-zag: registers",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        70,
+        84,
+        60
+       ],
+       "f": "#FF8A30",
+       "o": 0.6
+      },
+      {
+       "l": [
+        196,
+        100,
+        280,
+        100
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "r": [
+        196,
+        100,
+        84,
+        2
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "straight: flash",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "vulcanized rubber mold jewelry wax injection"
+   "vq": "vulcanized rubber mold jewelry wax injection",
+   "why": "Vulcanised rubber takes an exact impression of the master and then springs back after each wax is pulled out. Registration keys cut into the mould halves make them close the same way every time, so every wax is identical.",
+   "variations": [
+    "Cold-cure silicone moulds suit masters that can't take vulcanising heat.",
+    "Cut the mould in a zigzag for natural registration keys.",
+    "Vacuum wax injectors give fewer bubbles than air-pressure injectors.",
+    "Make a metal master in hard alloy so it survives repeated moulding."
+   ]
   },
   {
    "id": "niello",
@@ -2437,7 +3155,8 @@
    ],
    "tips": [
     "Buy ready-made niello rather than making it, to avoid handling lead and sulphur.",
-    "A darkened silver patina can imitate niello lines with none of the risk."
+    "A darkened silver patina can imitate niello lines with none of the risk.",
+    "Fill the engraved lines slightly proud, then file and stone them flush once the niello has cooled."
    ],
    "safety": [
     "Niello contains lead: work with strong ventilation, wear gloves and a mask, and never eat at the bench.",
@@ -2458,11 +3177,14 @@
     "silver-soldering"
    ],
    "practice": [
-    "Engrave a recess and fill it with niello."
+    "Engrave a recess and fill it with niello.",
+    "Engrave a line pattern on silver and imitate niello with a dark patina polished back, to plan a design before using real niello.",
+    "Practise cutting even, flat-bottomed recesses on copper with a flat graver, checking depth at several points, since niello needs a uniform bed."
    ],
    "checks": [
     "The niello fills the recess without pinholes.",
-    "The finished surface is smooth and black."
+    "The finished surface is smooth and black.",
+    "The silver around the niello lines is clean and bright, with no grey haze."
    ],
    "figs": [
     {
@@ -2552,9 +3274,145 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad niello: low, gentle heat just until it flows, then stop. Overheating burns the sulphide away and leaves pits and holes.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ smooth",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ pitted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        86,
+        104,
+        32
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        50,
+        94,
+        64,
+        16
+       ],
+       "f": "#202024"
+      },
+      {
+       "t": "smooth black fill",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        86,
+        104,
+        32
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        206,
+        94,
+        64,
+        16
+       ],
+       "f": "#202024"
+      },
+      {
+       "c": [
+        216,
+        102,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        232,
+        102,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        248,
+        102,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        262,
+        102,
+        2.5
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "overheated: pitted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "niello silver"
+   "vq": "niello silver",
+   "why": "Niello is a mix of metal sulphides that melts at a low temperature. It fuses into the cut lines without melting the silver, then sets as a hard black filling, so when the surface is levelled, the design stands out as black lines against bright metal.",
+   "variations": [
+    "Use pre-made niello to avoid fuming during making.",
+    "Fill wide fields for bold black areas, or fine lines for drawing.",
+    "Combine with gilding for contrasting gold, silver and black work.",
+    "Oxidised silver gives a similar look with less risk, though it wears faster."
+   ]
   }
  ]
 }

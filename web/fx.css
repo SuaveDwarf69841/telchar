@@ -1,0 +1,143 @@
+/* Telchar bench feel: sparks, quench flash, heat gauge, finished-guide seal, settings chips. Pairs with fx.js. */
+
+/* Sparks: tiny embers flung from the tap point, falling under a little gravity */
+.fx-spark{position:absolute;z-index:36;width:3px;height:3px;border-radius:50%;pointer-events:none;background:#FFD08A;
+  box-shadow:0 0 4px #FF9A3D,0 0 10px #FF6B1A;transform:translate(-50%,-50%);animation:fxspark .6s cubic-bezier(.15,.6,.4,1) forwards}
+.fx-spark.hot{background:#FFF6E0;box-shadow:0 0 6px #FFE2B8,0 0 14px #FF9A3D}
+@keyframes fxspark{0%{opacity:1;transform:translate(-50%,-50%) scale(1.4)}
+  100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.4)}}
+
+/* Quench: the step plate flashes hot then settles to its accent, like metal dipped in the pickle */
+.step.fx-quench{animation:fxquench .7s ease-out}
+.step.fx-quench .n{animation:fxnum .45s cubic-bezier(.2,1.8,.4,1)}
+@keyframes fxquench{0%{box-shadow:inset 0 0 0 1px #FFB060,inset 0 0 28px rgba(255,140,60,.45);background:color-mix(in srgb,#FF9A3D 18%,var(--panel))}100%{box-shadow:none}}
+@keyframes fxnum{0%{transform:scale(.4) rotate(-20deg)}100%{transform:none}}
+
+/* Heat gauge: appears once a rhythm starts, colour climbs from cherry to white, a thin bar shows it cooling */
+.fx-heat{position:absolute;z-index:34;right:14px;top:14px;display:flex;align-items:center;gap:8px;padding:7px 10px 9px;background:rgba(9,12,16,.92);
+  border:1px solid var(--hc);color:var(--hc);font:500 11px/1 var(--mono);letter-spacing:.6px;text-transform:uppercase;
+  box-shadow:0 0 18px color-mix(in srgb,var(--hc) 40%,transparent);animation:toastin .3s ease-out;--hc:#E0553A;transition:border-color .3s,color .3s,box-shadow .3s}
+.fx-heat[data-h="3"]{--hc:#FF8A3D}.fx-heat[data-h="4"]{--hc:#FFC35A}.fx-heat[data-h="5"]{--hc:#FFF1D6}
+.fx-heat-pips{display:flex;gap:2px}
+.fx-heat-pips i{width:6px;height:10px;background:var(--line);transform:skewX(-12deg)}
+.fx-heat-pips i.on{background:var(--hc);box-shadow:0 0 6px var(--hc)}
+.fx-heat-cool{position:absolute;left:0;right:0;bottom:0;height:2px;background:transparent}
+.fx-heat-cool i{display:block;height:100%;background:var(--hc);transform-origin:left;animation:fxcool linear forwards}
+@keyframes fxcool{from{transform:scaleX(1)}to{transform:scaleX(0);opacity:.3}}
+.fx-heat.flare{animation:fxflare .7s ease-out}
+@keyframes fxflare{0%{box-shadow:0 0 0 0 #FFF1D6,0 0 60px #FF9A3D}100%{box-shadow:0 0 18px color-mix(in srgb,var(--hc) 40%,transparent)}}
+.fx-heat.out{opacity:0;transform:translateY(-8px);transition:all .45s}
+
+/* Seal: a maker's mark stamped over the screen when every step of a guide is checked */
+.fx-seal{position:absolute;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;cursor:pointer;
+  background:radial-gradient(circle at 50% 42%,rgba(20,44,46,.94),rgba(4,6,9,.96) 68%);animation:toastin .3s}
+.fx-seal.out{opacity:0;transition:opacity .5s}
+.fx-seal-ring{width:150px;height:150px;animation:fxstamp .55s cubic-bezier(.3,1.7,.5,1)}
+.fx-seal svg{width:100%;height:100%;overflow:visible}
+.fx-seal path{fill:none;stroke:var(--mith);stroke-width:3;filter:drop-shadow(0 0 8px var(--mith))}
+.fx-seal path.in{stroke:var(--silver);stroke-width:1.5;stroke-dasharray:4 4}
+.fx-seal path.gem{fill:var(--ember);stroke:none;filter:drop-shadow(0 0 10px var(--ember))}
+.fx-seal text{fill:var(--silver);font:600 14px var(--head);letter-spacing:4px}
+.fx-seal-t{font:300 28px/1.1 var(--head);letter-spacing:3px;color:#fff;text-transform:uppercase;text-align:center}
+.fx-seal-s{font:14px var(--body);color:var(--mith);text-align:center;padding:0 30px}
+.fx-seal-tap{font:11px var(--mono);color:var(--muted);letter-spacing:.6px;text-transform:uppercase;margin-top:14px}
+@keyframes fxstamp{0%{transform:scale(2.4) rotate(-14deg);opacity:0}60%{opacity:1}100%{transform:none}}
+
+/* Bench feel settings on the Hall */
+.fx-feel{margin:18px 16px 6px;padding:12px 14px;border:1px dashed var(--line)}
+.fx-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.fx-chip{min-height:36px;padding:6px 12px;border:1px solid var(--line);background:var(--panel);color:var(--muted);font:12px var(--mono);cursor:pointer}
+.fx-chip.on{border-color:color-mix(in srgb,var(--mith) 60%,transparent);color:var(--mith);background:color-mix(in srgb,var(--mith) 8%,var(--panel))}
+
+/* Calm motion: keep the feedback (colour, tick, sound) but drop the movement */
+.fx-calm .fx-heat,.fx-calm .fx-seal,.fx-calm .fx-seal-ring,.fx-calm .step.fx-quench,.fx-calm .step.fx-quench .n{animation:none}
+@media(prefers-reduced-motion:reduce){.fx-heat,.fx-seal,.fx-seal-ring,.step.fx-quench,.step.fx-quench .n,.fx-heat-cool i{animation:none}}
+
+/* Week strip (batch 2): worked days glow, today is outlined, nothing is ever marked as missed */
+.week{margin:2px 0 10px}
+.weekcells{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:6px}
+.weekcells i{height:26px;display:grid;place-items:center;background:var(--panel);border:1px solid var(--line);clip-path:polygon(0 0,calc(100% - 6px) 0,100% 6px,100% 100%,6px 100%,0 calc(100% - 6px))}
+.weekcells i b{font:500 10px var(--mono);color:var(--faint)}
+.weekcells i.lit{background:linear-gradient(180deg,#FFB060,#E0553A);border-color:#FFB060;box-shadow:0 0 10px rgba(255,140,60,.45)}
+.weekcells i.lit b{color:#1a0a04}
+.weekcells i.today{border-color:var(--mith)}
+.weekcells i.today:not(.lit) b{color:var(--mith)}
+.weekcells i.later{opacity:.45}
+
+/* Spark crates and cosmetics (batch 3) */
+.fx-spark.sp-blue{background:#CFE3FF;box-shadow:0 0 4px #6FA8FF,0 0 10px #3A6BFF}
+.fx-spark.sp-green{background:#D8FFD0;box-shadow:0 0 4px #6FE38A,0 0 10px #2FB060}
+.fx-spark.sp-violet{background:#F0DCFF;box-shadow:0 0 4px #C08BFF,0 0 10px #8A4BE0}
+.fx-spark.sp-white{background:#fff;box-shadow:0 0 6px #fff,0 0 12px #CFE8FF}
+.fx-crates{display:flex;align-items:center;gap:12px}
+.fx-crates>div{flex:1}
+.fx-crates-n{font:600 18px/1.3 var(--head);color:var(--ink);margin:2px 0}
+.fx-open{min-height:44px;padding:0 18px;border:0;background:var(--ember);color:var(--void);font:600 13px var(--mono);letter-spacing:.5px;text-transform:uppercase;cursor:pointer;
+  clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));animation:fxready 2.4s ease-in-out infinite}
+.fx-open:disabled{background:var(--line);color:var(--faint);cursor:default;animation:none}
+@keyframes fxready{0%,100%{filter:none}50%{filter:drop-shadow(0 0 8px #FF9A3D) brightness(1.1)}}
+.fx-crate{position:absolute;inset:0;z-index:41;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;cursor:pointer;
+  background:radial-gradient(circle at 50% 40%,rgba(48,26,8,.95),rgba(4,6,9,.97) 68%);animation:toastin .3s}
+.fx-crate-box{width:140px;height:140px;animation:fxshake .6s ease-in-out}
+.fx-crate-box svg{width:100%;height:100%;overflow:visible}
+.fx-crate-box path{fill:#1A140E;stroke:var(--gold);stroke-width:2;stroke-linejoin:round}
+.fx-crate-box .lid{transition:transform .5s cubic-bezier(.3,1.6,.5,1);transform-origin:50px 30px}
+.fx-crate.open .lid{transform:translateY(-26px) rotate(-12deg)}
+.fx-crate.open .fx-crate-box.t-rare path{stroke:#8FA8FF;filter:drop-shadow(0 0 10px #8FA8FF)}
+.fx-crate.open .fx-crate-box.t-legendary path{stroke:#FFC35A;filter:drop-shadow(0 0 14px #FF9A3D)}
+.fx-crate.open .fx-crate-box.t-common path{stroke:var(--silver);filter:drop-shadow(0 0 6px var(--silver))}
+.fx-crate-r{min-height:90px;text-align:center;padding:0 28px;opacity:0;transform:translateY(8px);transition:all .4s .2s}
+.fx-crate.open .fx-crate-r{opacity:1;transform:none}
+.fx-crate-tier{font:500 11px var(--mono);letter-spacing:1px;text-transform:uppercase;color:var(--gold)}
+.fx-crate-name{font:300 26px/1.15 var(--head);letter-spacing:2px;color:#fff;margin:4px 0}
+.fx-crate-note{font:14px var(--body);color:var(--muted)}
+@keyframes fxshake{0%,100%{transform:none}20%{transform:rotate(-6deg)}40%{transform:rotate(5deg)}60%{transform:rotate(-4deg)}80%{transform:rotate(3deg)}}
+.fx-calm .fx-crate-box,.fx-calm .fx-open{animation:none}
+@media(prefers-reduced-motion:reduce){.fx-crate-box,.fx-open{animation:none}}
+
+/* ---------- Batch 4: one motion system, pressed and focus states, page entry, forge loader, number type ---------- */
+:root{--t-fast:120ms;--t-mid:240ms;--t-slow:400ms;--ease:cubic-bezier(.2,.8,.2,1);--ease-pop:cubic-bezier(.3,1.5,.5,1)}
+
+/* Pressed: everything tappable dips a touch and brightens, so a tap is felt before anything loads */
+a.plate,button.plate,.step,.tag[data-title],button.tag,a.tag,.chip,.seg button,.fx-chip,.fx-open,.back,.icon,.tabs a{
+  transition:transform var(--t-fast) var(--ease),filter var(--t-fast) var(--ease),background-color var(--t-mid) var(--ease),border-color var(--t-mid) var(--ease),color var(--t-mid) var(--ease)}
+a.plate:active,button.plate:active,.step:active{transform:scale(.985);filter:brightness(1.12)}
+button.tag:active,a.tag:active,.chip:active,.seg button:active,.fx-chip:active,.fx-open:active,.back:active,.icon:active{transform:scale(.94);filter:brightness(1.2)}
+@media(hover:hover){a.plate:hover,button.plate:hover,.step:hover{filter:brightness(1.08)}
+  button.tag:hover,a.tag:hover,.chip:hover,.seg button:hover,.fx-chip:hover{filter:brightness(1.15)}}
+
+/* Focus: clip-path hides outlines on the bevelled plates, so draw the ring inside instead */
+a.plate:focus-visible,button.plate:focus-visible,.step:focus-visible,.tag:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--mith),inset 0 0 18px color-mix(in srgb,var(--mith) 25%,transparent)}
+
+/* Tabs: the active pill grows in from the centre and the icon lifts */
+.tabs svg{transition:background-color var(--t-mid) var(--ease),transform var(--t-mid) var(--ease-pop),stroke var(--t-mid) var(--ease)}
+.tabs a.on svg{transform:translateY(-1px);animation:fxpill var(--t-slow) var(--ease-pop)}
+.tabs a:active svg{transform:scale(.9)}
+@keyframes fxpill{from{background-color:transparent;transform:scaleX(.5)}to{transform:translateY(-1px)}}
+
+/* Page entry: a new screen rises in, its first plates following one after another. Only on navigation, never on a re-render. */
+.screen.fx-enter>*{animation:fxrise var(--t-slow) var(--ease) both}
+.screen.fx-enter>*:nth-child(2){animation-delay:30ms}.screen.fx-enter>*:nth-child(3){animation-delay:60ms}
+.screen.fx-enter>*:nth-child(4){animation-delay:90ms}.screen.fx-enter>*:nth-child(5){animation-delay:120ms}
+.screen.fx-enter>*:nth-child(n+6){animation-delay:150ms}
+@keyframes fxrise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+/* Forge loader in place of plain loading text: the hex mark breathes and three shimmer plates stand in for content */
+.fx-load{padding:28px 16px}
+.fx-load svg{display:block;width:64px;height:64px;margin:20px auto 24px;animation:fxbreathe 1.6s ease-in-out infinite}
+.fx-load svg path{fill:none;stroke:var(--mith);stroke-width:2.2}
+.fx-load svg .gem{fill:var(--ember);stroke:none}
+.fx-load p{text-align:center;font:12px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:var(--muted);margin:0 0 22px}
+.fx-load i{display:block;height:78px;margin:10px 0;background:linear-gradient(100deg,var(--panel) 30%,var(--panelhi) 50%,var(--panel) 70%) 0 0/300% 100%;
+  clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));animation:fxshimmer 1.4s linear infinite}
+.fx-load i:nth-of-type(2){height:120px}.fx-load i:nth-of-type(3){width:70%}
+@keyframes fxbreathe{0%,100%{transform:scale(.94);filter:drop-shadow(0 0 4px var(--mith))}50%{transform:scale(1);filter:drop-shadow(0 0 14px var(--mith))}}
+@keyframes fxshimmer{from{background-position:100% 0}to{background-position:-50% 0}}
+
+/* Type: numbers line up, paragraphs avoid lonely last words, labels keep their rhythm */
+.spec b,.exp,.forgerow,.lab,.pips,.stat,.badge,.fx-heat,.fx-crates-n,.tbl td{font-variant-numeric:tabular-nums}
+p,.step p,ul.pts li{text-wrap:pretty}
+h2,h3{text-wrap:balance}
+
+.fx-calm .screen.fx-enter>*,.fx-calm .tabs a.on svg,.fx-calm .fx-load svg,.fx-calm .fx-load i{animation:none}
+@media(prefers-reduced-motion:reduce){.screen.fx-enter>*,.tabs a.on svg,.fx-load svg,.fx-load i{animation:none}}

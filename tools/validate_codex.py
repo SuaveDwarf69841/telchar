@@ -5,7 +5,7 @@ import json, pathlib, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/codex"
 tree = None
-data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": [], "troubles": [], "styles": []}
+data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": [], "troubles": [], "styles": [], "fixes": []}
 errors, warnings = [], []
 for f in sorted(root.glob("*.json")):
     try:
@@ -27,6 +27,16 @@ def ids(kind):
     return set(seen)
 
 disc, tech, eras, tables, paths = ids("disciplines"), ids("techniques"), ids("eras"), ids("tables"), ids("paths")
+seen_sym = set()
+for fx in data["fixes"]:
+    if not all(fx.get(k) for k in ("group", "sym", "why", "fix")):
+        errors.append(f"fix in {fx['_file']}: needs group, sym, why and fix")
+    if fx.get("sym") in seen_sym:
+        errors.append(f"fix '{fx.get('sym')}' is listed twice")
+    seen_sym.add(fx.get("sym"))
+    for r in fx.get("ids", []):
+        if r not in tech:
+            errors.append(f"fix '{fx.get('sym')}': technique '{r}' not found")
 for p in data["paths"]:
     for r in p.get("steps", []):
         if r not in tech:
@@ -45,6 +55,13 @@ for t in data["techniques"]:
             errors.append(f"{where}: step missing t/d")
         if "f" in s and not 0 <= s["f"] < len(t.get("figs", [])):
             errors.append(f"{where}: step figure index {s['f']} out of range")
+    for i in t.get("pf", []):
+        if not 0 <= i < len(t.get("figs", [])):
+            errors.append(f"{where}: pitfall figure index {i} out of range")
+    if "why" in t and not isinstance(t["why"], str):
+        errors.append(f"{where}: why must be text")
+    if not all(isinstance(v, str) and v for v in t.get("variations", [])):
+        errors.append(f"{where}: variations must be non-empty text")
     for s in t.get("specs", []):
         if len(s) != 2:
             errors.append(f"{where}: spec must be a [key, value] pair")

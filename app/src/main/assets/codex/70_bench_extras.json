@@ -28,7 +28,7 @@
     },
     {
      "t": "Choose the wire",
-     "d": "Use 1–1.3 mm annealed round wire for most rivets; soft wire spreads into a head easily. Use a drill bit that matches the wire so it is a snug push fit. Loose rivets bend instead of spreading into a head."
+     "d": "Use 1–1.6 mm annealed round wire for most rivets (1 mm for small, light pieces); soft wire spreads into a head easily. Use a drill bit that matches the wire so it is a snug push fit. Loose rivets bend instead of spreading into a head."
     },
     {
      "t": "Drill the first hole",
@@ -80,7 +80,8 @@
    ],
    "tips": [
     "Tube rivets spread with a centre punch or doming punch, and leave a decorative hole you can thread through.",
-    "Use a rivet with a pre-made head on one side: ball up the wire end with a torch before fitting it."
+    "Use a rivet with a pre-made head on one side: ball up the wire end with a torch before fitting it.",
+    "Leave about half the wire's thickness sticking out each side to form the rivet head."
    ],
    "safety": [
     "Wear eye protection when cutting wire; clipped ends fly.",
@@ -190,9 +191,148 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad rivets: about half the wire's diameter left proud each side spreads into a neat domed head. Too much bends over; too little can't form a head.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ domed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ bent",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        90,
+        84,
+        10
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        40,
+        102,
+        84,
+        10
+       ],
+       "f": "copper",
+       "o": 0.7
+      },
+      {
+       "p": "M76,90 q6,-6 12,0 Z",
+       "f": "silver"
+      },
+      {
+       "p": "M76,112 q6,6 12,0 Z",
+       "f": "silver"
+      },
+      {
+       "r": [
+        79,
+        88,
+        6,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "domed heads both sides",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        90,
+        84,
+        10
+       ],
+       "f": "silver",
+       "o": 0.7
+      },
+      {
+       "r": [
+        196,
+        102,
+        84,
+        10
+       ],
+       "f": "copper",
+       "o": 0.7
+      },
+      {
+       "r": [
+        235,
+        88,
+        6,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M238,88 L238,70 L252,64",
+       "s": "silver",
+       "w": 5
+      },
+      {
+       "t": "too long: bent over",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "rivets cold connections jewelry"
+   "vq": "rivets cold connections jewelry",
+   "why": "A rivet holds by its two heads: the wire is spread on each side of the layers so it can't pull back through the hole. Soft, annealed wire mushrooms instead of splitting, and drilling one hole at a time lets each rivet lock the layers in line before you drill the next.",
+   "variations": [
+    "Tube rivets flare open with a centre punch and suit soft materials that would crack under hammering.",
+    "Nail-head rivets: ball or hammer one end first, then thread and set the other.",
+    "Tabs folded over from one layer hold a panel without any drilled holes.",
+    "Tiny screws and nuts make a removable join for parts you may swap later."
+   ]
   },
   {
    "id": "ring-sizing",
@@ -229,8 +369,16 @@
      "d": "Saw out a piece at the bottom of the shank equal to the difference in circumference, file the ends square, close and solder."
     },
     {
+     "t": "Compress plain bands",
+     "d": "Small reductions on plain bands can be made by pressing them down through the holes of a ring-reducing die or sizing machine after annealing, flipping often. Protect patterned surfaces with copper sleeves; two-metal bands can separate."
+    },
+    {
      "t": "Sizing up a little",
      "d": "For up to about one size, stretch the ring on a ring stretcher or by hammering on a mandrel, if the band is plain and thick enough."
+    },
+    {
+     "t": "Stretch properly",
+     "d": "Anneal first. Push the ring onto an oiled steel mandrel or ring stretcher and tap or crank it up a little at a time, flipping it often. Stretching thins and narrows the band, so keep it to plain bands of reasonable thickness, and to about a size at most."
     },
     {
      "t": "Sizing up more",
@@ -262,16 +410,27 @@
     [
      "Solder",
      "Hard, alloy-matched"
+    ],
+    [
+     "Blank change",
+     "≈ 2.55 mm per US size; ≈ 0.6 mm per quarter"
+    ],
+    [
+     "Cut",
+     "At the old seam or opposite the head; avoid hallmarks"
     ]
    ],
    "pitfalls": [
     "Stretching a stone-set or patterned band distorts it: cut and add instead.",
     "An open seam fills with solder and shows as a line.",
-    "Heating soft or treated stones (emerald, opal, pearl, tanzanite) ruins them: unset them first."
+    "Heating soft or treated stones (emerald, opal, pearl, tanzanite) ruins them: unset them first.",
+    "Cutting through a hallmark or engraving."
    ],
    "tips": [
     "Size at room temperature: fingers swell in heat and late in the day.",
-    "Wide bands fit tighter: size up a quarter to a half for 6 mm and wider."
+    "Wide bands fit tighter: size up a quarter to a half for 6 mm and wider.",
+    "Mark the ring's old size inside before you start, so you can check the change on the mandrel.",
+    "For stone-set rings, see 'Resizing a ring with stones in' for heat protection and what can stay set."
    ],
    "safety": [
     "Pickle and ventilation precautions as for any soldering.",
@@ -283,7 +442,9 @@
    "related": [
     "ring-shank",
     "silver-soldering",
-    "gold-soldering"
+    "gold-soldering",
+    "resizing-set-rings",
+    "ring-size-systems"
    ],
    "prereqs": [
     "ring-shank",
@@ -292,7 +453,8 @@
    ],
    "practice": [
     "Size a plain copper ring up one size and down one size.",
-    "Size a silver ring with a stone, protecting the stone from heat."
+    "Size a silver ring with a stone, protecting the stone from heat.",
+    "Measure a ring on a mandrel, size it up by adding a 2 mm piece, and check the new size lands within a quarter size."
    ],
    "checks": [
     "The new size is right on the mandrel, within a quarter size.",
@@ -474,6 +636,13 @@
      "url": "https://www.ganoksin.com/video/sizing-a-ring/",
      "by": "Ganoksin"
     }
+   ],
+   "why": "Adding or removing metal changes the circumference directly; stretching instead thins and spreads the metal that's already there, which is why it only works for small changes on plain, solid bands.",
+   "variations": [
+    "Sizing beads and bars for loose rings that must still pass a knuckle.",
+    "Laser sizing without a torch.",
+    "Re-shanking when the shank is also worn.",
+    "Sizing by inserting a sleeve inside a wide band."
    ]
   },
   {
@@ -572,12 +741,13 @@
    "tips": [
     "Mark the seam with a marker before drawing so you can see if it starts to twist.",
     "Buy seamless tube for hinges that must be perfectly round; make your own for one-offs and odd sizes.",
+    "Anneal the strip before every few passes through the draw plate, or the seam may split.",
     "Draw the tube seam-up so you can watch it through each hole.",
     "For hinge tube, draw a little past the size you need: the last few passes harden it, so it keeps its shape when drilled and fitted."
    ],
    "safety": [
     "Clamp the draw plate firmly; a slipping plate can trap fingers.",
-    "Tapered points are sharp."
+    "Tapered points are sharp: cover the tapered end of the wire or tube when pulling through the draw plate, and pull away from your body."
    ],
    "eras": [
     "roman",
@@ -595,11 +765,13 @@
    ],
    "practice": [
     "Make a 3 mm tube from sheet and draw it down.",
-    "Make a tube for a tube setting."
+    "Make a tube for a tube setting.",
+    "Make three tubes from the same sheet with different seam fits, solder them, and draw each down to see which seam holds."
    ],
    "checks": [
     "The tube is round with an even wall.",
-    "The seam is invisible and holds when the tube is drawn."
+    "The seam is invisible and holds when the tube is drawn.",
+    "The tube is straight along its length when rolled on a flat surface."
    ],
    "figs": [
     {
@@ -717,9 +889,112 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad tube: a parallel strip draws into a straight seam. A tapering strip twists the seam round the tube and it won't solder cleanly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ straight",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ twisted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        86,
+        104,
+        28
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        30,
+        100,
+        134,
+        100
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "straight seam",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        86,
+        104,
+        28
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M186,90 C220,110 256,88 290,110",
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "spiralled seam",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Making tube from sheet jewelry tutorial"
+   "vq": "Making tube from sheet jewelry tutorial",
+   "why": "A strip curls into a tube as it is pulled through a draw plate, because the shrinking hole forces its edges together. The strip's width sets the tube's circumference, which is why it is worked out from the outside diameter minus one wall, times pi.",
+   "variations": [
+    "Buy seamless tube when you need many identical knuckles or bezels.",
+    "Draw over a steel mandrel to control the inside diameter exactly.",
+    "Square and oval tubes come from shaped draw plates or forming over a mandrel.",
+    "Leave the seam unsoldered for split rings and spring clips."
+   ]
   },
   {
    "id": "hinge-making",
@@ -803,10 +1078,12 @@
    ],
    "tips": [
     "Build in a stop: file the seats so the parts meet at the angle you want the hinge to stop opening.",
-    "Make the hinge before setting stones or enamelling, then protect it during later work."
+    "Make the hinge before setting stones or enamelling, then protect it during later work.",
+    "Cut all the knuckles from one piece of tube so they match in diameter and wall thickness."
    ],
    "safety": [
-    "Third hands and pins get very hot; let the work cool before handling."
+    "Third hands and pins get very hot; let the work cool before handling.",
+    "Hold short tube in a tube-cutting jig when sawing knuckles, never in your fingers."
    ],
    "eras": [
     "roman",
@@ -824,11 +1101,13 @@
    ],
    "practice": [
     "Make a three-knuckle hinge on two copper plates.",
-    "Fit a hinge to a locket."
+    "Fit a hinge to a locket.",
+    "Make a hinge with five knuckles and file each so the joins are invisible when closed and it turns without play."
    ],
    "checks": [
     "The hinge moves smoothly without wobbling.",
-    "Knuckles line up straight."
+    "Knuckles line up straight.",
+    "The pin is flush at both ends and doesn't catch on skin or cloth."
    ],
    "figs": [
     {
@@ -936,9 +1215,149 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad hinges: knuckles cut square and lined up on one axis, with tiny gaps. Solder flooding between knuckles locks the hinge solid.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ free",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ soldered solid",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        36,
+        90,
+        28,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        68,
+        90,
+        28,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        100,
+        90,
+        28,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "square, free gaps",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        192,
+        90,
+        28,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        224,
+        90,
+        28,
+        20
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        256,
+        90,
+        28,
+        20
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        218,
+        92,
+        8,
+        16
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        250,
+        92,
+        8,
+        16
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "solder in gaps: locked",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Knuckle hinges jewelry tutorial"
+   "vq": "Knuckle hinges jewelry tutorial",
+   "why": "Alternate knuckles fixed to opposite parts interlock along a single line, and a pin through them is the axis they turn on. Because every knuckle shares that axis, they must be cut square and lined up straight, or the hinge binds.",
+   "variations": [
+    "Use an odd number of knuckles so the outer two are on the same side for a balanced hinge.",
+    "Hidden hinges sit inside the edge of a box or locket for a clean outline.",
+    "Removable pins let the parts separate, as on some bracelets.",
+    "A spring in the knuckles holds a locket lid shut or open."
+   ]
   },
   {
    "id": "clasps-findings",
@@ -1015,10 +1434,12 @@
    ],
    "tips": [
     "Make ear wires in batches on a jig of pins so every pair matches.",
-    "Use a spot of tumbling to work-harden small findings evenly."
+    "Use a spot of tumbling to work-harden small findings evenly.",
+    "Make the clasp strong enough for the heaviest part of the piece: it carries the whole weight."
    ],
    "safety": [
-    "Ear wires for pierced ears should be fine or sterling silver, gold, platinum or titanium; never nickel-bearing alloys."
+    "Ear wires for pierced ears should be fine or sterling silver, gold, platinum or titanium; never nickel-bearing alloys.",
+    "Wear safety glasses when cutting spring wire or pin stems; the ends fly."
    ],
    "eras": [
     "roman",
@@ -1037,7 +1458,8 @@
    ],
    "practice": [
     "Make an S-hook clasp, a hook and eye and a simple box clasp.",
-    "Fit each to a chain and open and close it 20 times."
+    "Fit each to a chain and open and close it 20 times.",
+    "Make a toggle and test that the bar cannot slip back through the ring at any angle."
    ],
    "checks": [
     "The clasp opens and closes easily with one hand but doesn't come undone when worn.",
@@ -1128,9 +1550,91 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad hook: the hook's tip turned up slightly and ends filed round. A straight, sharp tip slips off and snags clothes.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ secure",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ slips",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,70 L50,110 Q50,130 70,130 Q90,130 90,110 L90,96 Q90,90 96,88",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "tip turned up, round",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,70 L206,110 Q206,130 226,130 Q246,130 246,110 L246,90",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M243,90 L246,82 L249,90",
+       "f": "silver"
+      },
+      {
+       "t": "straight, sharp tip",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "making clasps findings silver"
+   "vq": "making clasps findings silver",
+   "why": "A clasp has to stay shut under load and still open by hand, so it relies on springiness from work-hardened wire and on soldered rings that can't gape. The weakest link fails first, which is why every ring in the path of the load is soldered and every spring is kept hard.",
+   "variations": [
+    "Hook-and-eye clasps are simple and quick; toggles suit heavier chains; box clasps are most secure.",
+    "Lobster and spring-ring clasps can be bought and soldered to handmade chains.",
+    "Magnetic clasps help wearers with limited dexterity, but add a safety chain on valuable pieces.",
+    "Fold the end of a hook back on itself to make a smooth, comfortable tip."
+   ]
   },
   {
    "id": "stamping-texturing",
@@ -1206,7 +1710,8 @@
    ],
    "tips": [
     "Practise lettering on copper before stamping the finished piece.",
-    "Darken stamped letters with patina, then polish the surface so only the letters stay dark."
+    "Darken stamped letters with patina, then polish the surface so only the letters stay dark.",
+    "Strike each stamp once, firmly; a second blow rarely lands in the same place and blurs the mark."
    ],
    "safety": [
     "Never put fingers near the mill rollers while turning.",
@@ -1298,9 +1803,121 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad stamping: punch held upright on a steel block, one firm blow. Tilting or a second, shifted blow leaves a shallow edge or a double image.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ crisp",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ doubled",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "A",
+       "x": 82,
+       "y": 112,
+       "c": "void",
+       "a": "m",
+       "z": 18
+      },
+      {
+       "t": "crisp, single strike",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        90,
+        104,
+        30
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "A",
+       "x": 236,
+       "y": 112,
+       "c": "void",
+       "a": "m",
+       "z": 18
+      },
+      {
+       "t": "A",
+       "x": 241,
+       "y": 110,
+       "c": "void",
+       "a": "m",
+       "z": 18
+      },
+      {
+       "t": "double strike",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Stamping and roll-printing textures jewelry tutorial"
+   "vq": "Stamping and roll-printing textures jewelry tutorial",
+   "why": "A single sharp blow pushes the stamp's shape into the metal surface. Steel underneath stops the sheet from bending instead of taking the mark, and an annealed sheet takes a deep impression with less force.",
+   "variations": [
+    "Roll paper, fabric, leaves or brass texture plates through the mill for all-over pattern.",
+    "Make your own design stamps from tool steel rod.",
+    "Fill stamped letters with patina, then polish the surface.",
+    "Use a stamp holder or guide to keep long words straight."
+   ]
   },
   {
    "id": "wax-carving",
@@ -1317,7 +1934,8 @@
     "Calipers and scale"
    ],
    "materials": [
-    "Hard carving wax (green), or softer blue/purple for detail"
+    "Hard carving wax (green), or softer blue/purple for detail",
+    "Wax solvent or a cloth with baby oil for smoothing"
    ],
    "steps": [
     {
@@ -1326,7 +1944,7 @@
     },
     {
      "t": "Size the hole",
-     "d": "Slice off a section with a spiral saw blade, then open the hole with a ring-sizing reamer or a heated knife to about two sizes below the finished size. Wax shrinks a little in casting, and the inside will be cleaned up."
+     "d": "Slice off a section with a spiral saw blade, then open the hole with a ring-sizing reamer or a heated knife to about one size below the finished size. Wax and metal shrink a little in casting, and the inside will be cleaned up."
     },
     {
      "t": "Mark out",
@@ -1344,7 +1962,7 @@
     },
     {
      "t": "Carve details",
-     "d": "Use small wax carvers, scalpels and dental tools for details. Hollow the underside of the head to save metal, leaving walls about 1 mm thick."
+     "d": "Use small wax carvers, scalpels and dental tools for details. Hollow the underside of the head to save metal, leaving walls about 1.2 mm thick so they still cast after clean-up."
     },
     {
      "t": "Smooth",
@@ -1376,10 +1994,12 @@
    ],
    "tips": [
     "Weigh the wax and multiply by the metal's density (about 10.4 for sterling) to order enough metal, plus the sprue.",
-    "Carve signets slightly thicker at the face so the casting can be stoned flat."
+    "Carve signets slightly thicker at the face so the casting can be stoned flat.",
+    "Keep wax shavings off the bench and out of the carving with a soft brush, so you can see the true shape."
    ],
    "safety": [
-    "Wax pens and spirit lamps are open flames; keep wax shavings away from them."
+    "Wax pens and spirit lamps are open flames; keep wax shavings away from them.",
+    "Wear a dust mask when using rotary tools on wax, and keep the bench free of shavings near flames."
    ],
    "eras": [
     "renaissance",
@@ -1387,7 +2007,8 @@
    ],
    "related": [
     "lost-wax-casting",
-    "ring-shank"
+    "ring-shank",
+    "wax-building"
    ],
    "prereqs": [
     "measuring-marking"
@@ -1563,7 +2184,14 @@
      ]
     }
    ],
-   "vq": "Carving a ring in wax jewelry tutorial"
+   "vq": "Carving a ring in wax jewelry tutorial",
+   "why": "Hard carving wax is firm enough to file and saw and burns out cleanly, so every cut becomes metal after casting. Because metal shrinks a little as it cools, the wax must be slightly larger, and walls thick enough for metal to flow through.",
+   "variations": [
+    "Soft and modelling waxes add organic forms by building up instead of carving away.",
+    "A wax pen (heated tool) adds and welds wax for fine detail.",
+    "Hollow out the inside of bulky signet rings to save metal and reduce porosity.",
+    "3D printing castable resin is the digital alternative to hand carving."
+   ]
   },
   {
    "id": "pearl-knotting",
@@ -1641,10 +2269,12 @@
    ],
    "tips": [
     "Wet the silk slightly before knotting for tighter knots.",
-    "For long strands, knot to a set length on the bead board to keep spacing even."
+    "For long strands, knot to a set length on the bead board to keep spacing even.",
+    "Use a silk thread that just fills the pearls' holes; too thin and the knots slip into the holes."
    ],
    "safety": [
-    "Pearls are soft (Mohs 2.5–4.5): keep them away from perfume, acids and ultrasonic cleaners."
+    "Pearls are soft (Mohs 2.5–4.5): keep them away from perfume, acids and ultrasonic cleaners.",
+    "Keep the knotting awl or tweezers pointed away from your other hand as you pull knots tight."
    ],
    "eras": [
     "renaissance",
@@ -1652,12 +2282,16 @@
     "art-deco"
    ],
    "related": [
-    "clasps-findings"
+    "clasps-findings",
+    "cord-ends",
+    "pearl-cup-setting",
+    "pearl-drilling"
    ],
    "prereqs": [],
    "practice": [
     "Knot a 40 cm strand of cheap glass pearls.",
-    "Knot a strand and finish both ends with a clasp and gimp."
+    "Knot a strand and finish both ends with a clasp and gimp.",
+    "Knot ten beads and measure the spacing between knots with calipers, aiming for every gap within 0.5 mm."
    ],
    "checks": [
     "Knots are tight against each pearl with no gaps.",
@@ -1779,9 +2413,183 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad knots: each knot pushed tight against the pearl with an awl. Loose knots leave gaps and let the pearls rub.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ snug",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        44,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        70,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        96,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        122,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        57,
+        100,
+        3
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        83,
+        100,
+        3
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        109,
+        100,
+        3
+       ],
+       "f": "muted"
+      },
+      {
+       "t": "snug knots",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        196,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        228,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        266,
+        100,
+        10
+       ],
+       "f": "#F2EDE4"
+      },
+      {
+       "c": [
+        212,
+        100,
+        3
+       ],
+       "f": "muted"
+      },
+      {
+       "c": [
+        244,
+        100,
+        3
+       ],
+       "f": "muted"
+      },
+      {
+       "l": [
+        206,
+        100,
+        256,
+        100
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "gaps along the thread",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "pearl knotting tutorial"
+   "vq": "pearl knotting tutorial",
+   "why": "A knot between each pearl keeps them apart, so nacre never grinds against nacre, and if the strand breaks only one pearl can slip off. Pre-stretched silk holds the knots snug, so the strand stays tight instead of opening gaps as it hangs.",
+   "variations": [
+    "Use a knotting tool or an awl to slide each knot tight against the pearl.",
+    "Gimp (French wire) protects the silk where it passes through the clasp.",
+    "Knot-free strands on beading wire suit hard beads that won't wear each other.",
+    "Graduate pearl sizes toward the centre for a classic necklace."
+   ]
   }
  ],
  "paths": [

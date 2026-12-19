@@ -17,7 +17,8 @@ const ICON = {
   markOn: '<svg viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4.5-6 4.5z" fill="currentColor"/></svg>',
   ok: '<svg viewBox="0 0 24 24"><path d="M12 2.8l2.4 1.8 3-.1.9 2.8 2.4 1.8-.9 2.9.9 2.9-2.4 1.8-.9 2.8-3-.1L12 21.2l-2.4-1.8-3 .1-.9-2.8-2.4-1.8.9-2.9-.9-2.9 2.4-1.8.9-2.8 3 .1z"/><path d="M8.5 12l2.3 2.3 4.7-4.7"/></svg>'
 };
-const FC = { mith:'#5FE3D6', ember:'#FF9A3D', gold:'#E8C46A', silver:'#D9E2EA', rose:'#F08BA0', muted:'#8A97A6', faint:'#5A6675', line:'#2F4357', panel:'#16202B',
+const MITH = () => getComputedStyle(document.documentElement).getPropertyValue('--mith').trim() || '#5FE3D6';
+const FC = { get mith() { return MITH(); }, ember:'#FF9A3D', gold:'#E8C46A', silver:'#D9E2EA', rose:'#F08BA0', muted:'#8A97A6', faint:'#5A6675', line:'#2F4357', panel:'#16202B',
   void:'#07090D', ink:'#E8EEF4', flame:'#FF6B3D', steel:'#7F8C99', wood:'#8B6A4A', metal:'#C9D6E3', blue:'#8FA8FF', green:'#B7E36B', red:'#FF6B5B' };
 const fc = c => c == null ? 'none' : (FC[c] || (/^#[0-9a-f]{3,8}$/i.test(c) ? c : '#E8EEF4'));
 function figSvg(f) {
@@ -50,7 +51,7 @@ function heatSvg(marks) {
 }
 window.TelcharFig = figSvg;
 const pips = n => `<span class="pips">${[1,2,3,4,5].map(i => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</span>`;
-const acc = d => d ? d.accent : '#5FE3D6';
+const acc = d => d ? d.accent : MITH();
 const disc = id => C.disciplines.find(d => d.id === id);
 const tech = id => C.techniques.find(t => t.id === id);
 const era = id => C.eras.find(e => e.id === id);
@@ -88,6 +89,8 @@ const views = {
       <p class="muted small" style="margin:0">Every technique of metal and stone, from the first hammered gold to today. Learn it at the bench.</p></div>
       <div class="plate" style="--accent:var(--ember)"><div class="row">${ring(m / n)}<div><div class="eb" style="--accent:var(--ember)">Mastery</div>
       <h3 style="font-size:19px">${m} / ${C.techniques.length} techniques</h3><div class="lab">${P.marked.size} marked · ${C.eras.length} ages</div></div></div></div>
+      ${(C.fixes || []).length ? `<a class="plate" style="--accent:var(--rose)" href="#fix"><div class="row"><div class="hex" style="--accent:var(--rose);width:44px;height:44px;font-size:18px">?!</div>
+      <div class="grow"><h3>Something went wrong?</h3><div class="lab">Fix it: ${C.fixes.length} common problems, what causes them and how to fix them</div></div></div></a>` : ''}
       ${(C.paths || []).length ? `<div class="sec"><div class="eb">Guided curriculum</div><h2>Learning paths</h2></div>` + C.paths.map(p => {
         const done = p.steps.filter(id => P.mastered.has(id)).length, next = tech(p.steps.find(id => !P.mastered.has(id)));
         const full = done === p.steps.length;
@@ -101,8 +104,16 @@ const views = {
       ${today ? `<div class="sec"><div class="eb" style="--accent:var(--gold)">Daily technique</div><h2>Today at the bench</h2></div>${techRow(today)}` : ''}
       ${marked.length ? `<div class="sec"><div class="eb" style="--accent:var(--rose)">Your queue</div><h2>Marked to study</h2></div>${marked.map(techRow).join('')}` : ''}`;
   },
+  fix() {
+    const groups = [...new Set(C.fixes.map(f => f.group))];
+    return header('Fix it', 'What went wrong, why, and what to do', '#FF7A9A', true) +
+      `<p class="muted small" style="padding:0 20px">Find what you can see on the bench. Tap it for the cause and the fix, then open the guide.</p>` +
+      `<div style="padding:0 20px 4px">${groups.map((g, i) => `<button class="chip" data-jump="fg-${i}" style="background:none;cursor:pointer">${esc(g)} · ${C.fixes.filter(f => f.group === g).length}</button>`).join('')}</div>` +
+      groups.map((g, i) => `<div class="sec" id="fg-${i}"><div class="eb" style="--accent:var(--rose)">${esc(g)}</div></div>` +
+        C.fixes.filter(f => f.group === g).map(f => fixCard(f)).join('')).join('');
+  },
   codex() {
-    return header('The Codex', `${C.techniques.length} techniques · ${C.disciplines.length} disciplines`, '#5FE3D6', false, `<a class="icon" href="#search" aria-label="Search">${ICON.search}</a>`) +
+    return header('The Codex', `${C.techniques.length} techniques · ${C.disciplines.length} disciplines`, MITH(), false, `<a class="icon" href="#search" aria-label="Search">${ICON.search}</a>`) +
       C.disciplines.map(d => { const l = techsFor(d.id), m = l.filter(t => P.mastered.has(t.id)).length;
         return `<a class="plate" style="--accent:${d.accent}" href="#d-${d.id}"><div class="row"><div class="hex" style="--accent:${d.accent};width:52px;height:52px">${esc(d.glyph)}</div>
         <div class="grow"><h3 style="font-size:19px">${esc(d.name)}</h3><div class="muted small">${esc(d.tagline)}</div></div></div>
@@ -121,13 +132,14 @@ const views = {
     const list = (title, items, c, m) => items?.length ? `<div style="margin-top:20px"><div class="plate" style="--accent:${c}"><div class="eb" style="--accent:${c}">${title}</div>
       <ul class="pts" style="--c:${c}">${items.map(x => `<li data-m="${m}">${esc(x)}</li>`).join('')}</ul></div></div>` : '';
     const eras = (t.eras || []).map(era).filter(Boolean), rel = (t.related || []).map(tech).filter(Boolean);
-    const stepFigs = new Set(t.steps.map(s => s.f).filter(x => x != null));
+    const stepFigs = new Set([...t.steps.map(s => s.f).filter(x => x != null), ...(t.pf || [])]);
     const freeFigs = (t.figs || []).filter((_, i) => !stepFigs.has(i));
     return header(t.title, d?.name || 'Technique', a, true, `<span class="togs">
         <button class="icon ${P.marked.has(t.id) ? 'on' : ''}" style="--c:var(--rose);color:${P.marked.has(t.id) ? 'var(--rose)' : 'var(--muted)'}" data-mark="${t.id}" aria-label="Mark to study">${P.marked.has(t.id) ? ICON.markOn : ICON.mark}</button>
         <button class="icon" style="color:${P.mastered.has(t.id) ? 'var(--mith)' : 'var(--muted)'}" data-master="${t.id}" aria-label="Mastered">${ICON.ok}</button></span>`) +
       `<div class="pad" style="--accent:${a}"><div>${pips(t.level)} <span class="lab" style="color:var(--ember);margin-left:8px">${LEVELS[t.level]}</span> <span class="lab" style="margin-left:10px">⏱ ${esc(t.time)}</span></div>
       <p style="margin:12px 0 0">${esc(t.summary)}</p></div>` +
+      (t.why ? list('Why it works', [t.why], MITH(), '◆') : '') +
       (CHALLENGE && CHALLENGE.id === t.id && CHALLENGE.until > Date.now() ? `<div class="syswin daily"><div class="sys-h"><span>20-minute challenge</span></div><div>${esc(CHALLENGE.text)}</div>${timerBtns()}</div>` : '') +
       `<div class="firststep"><b>Just do this:</b> ${esc(firstStep(t))}${CHALLENGE && CHALLENGE.id === t.id && CHALLENGE.until > Date.now() ? '' : timerBtns()}</div>` +
       (freeFigs.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Visual guide</div></div><div class="figs">${freeFigs.map(figSvg).join('')}</div>` : '') +
@@ -140,8 +152,8 @@ const views = {
       (t.steps?.length ? `<div class="sec row" style="--accent:${a}"><div class="eb grow">Bench procedure</div><button class="lab" data-reset="${t.id}" style="background:none;border:0;cursor:pointer;min-height:32px">${done}/${t.steps.length}${done ? ' ↺' : ''}</button></div>` +
         t.steps.map((s, i) => { const on = P.steps.has(`${t.id}#${i}`);
           return `<button class="step ${on ? 'done' : ''}" style="--accent:${a}" data-step="${t.id}#${i}"><span class="n">${on ? '✓' : String(i + 1).padStart(2, '0')}</span><span class="grow"><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p>${s.f != null && t.figs?.[s.f] ? figSvg(t.figs[s.f]) : ''}</span></button>`; }).join('') : '') +
-      list('Practice exercises', t.practice, '#5FE3D6', '▸') + list('Check your work', t.checks, '#D9E2EA', '✓') +
-      list('Common failures', t.pitfalls, '#FF9A3D', '✕') + list("Master's notes", t.tips, '#E8C46A', '✦') + list('Safety', t.safety, '#F08BA0', '!') + watchBox(t, a) +
+      list('Practice exercises', t.practice, MITH(), '▸') + list('Check your work', t.checks, '#D9E2EA', '✓') +
+      list('Common failures', t.pitfalls, '#FF9A3D', '✕') + ((t.pf || []).filter(i => t.figs?.[i]).length ? `<div class="figs">${t.pf.filter(i => t.figs?.[i]).map(i => figSvg(t.figs[i])).join('')}</div>` : '') + list("Master's notes", t.tips, '#E8C46A', '✦') + list('Variations', t.variations, '#D9E2EA', '≈') + list('Safety', t.safety, '#F08BA0', '!') + fixesFor(t) + watchBox(t, a) +
       `<div class="sec" style="--accent:${a}"><div class="eb">My photos</div></div><div id="myphotos" data-pid="${t.id}" class="myphotos"></div>` +
       (eras.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Seen in the ages</div></div><div class="tags">${eras.map(e => `<a class="tag" style="--c:var(--gold)" href="#e-${e.id}">${esc(e.name)}</a>`).join('')}</div>` : '') +
       (rel.length ? `<div class="sec" style="--accent:${a}"><div class="eb">Related techniques</div></div>${rel.map(techRow).join('')}` : '');
@@ -170,17 +182,22 @@ const views = {
     return header(e.name, e.period, '#E8C46A', true) + `<div class="pad">${e.fig ? figSvg(e.fig) : ''}<div class="lab" style="margin-top:12px">${esc(e.region)}</div><p>${esc(e.summary)}</p></div>` +
       pl('How to recognise it', e.hallmarks, '#E8C46A', '◆') +
       (e.materials?.length ? `<div class="sec" style="--accent:var(--gold)"><div class="eb">Materials</div></div><div class="tags">${e.materials.map(x => `<span class="tag" style="--c:var(--silver)">${esc(x)}</span>`).join('')}</div>` : '') +
-      pl('Iconic pieces & makers', e.iconic, '#5FE3D6', '▸') +
+      pl('Iconic pieces & makers', e.iconic, MITH(), '▸') +
       (ts.length ? `<div class="sec" style="--accent:var(--gold)"><div class="eb">Techniques of this age</div></div>${ts.map(techRow).join('')}` : '');
   },
   search() {
-    return header('Search the Codex', 'Techniques and ages', '#5FE3D6', true) +
+    return header('Search the Codex', 'Techniques and ages', MITH(), true) +
       `<input class="field" id="q" type="search" placeholder="e.g. bezel, granulation, 18k solder" autocomplete="off" value="${esc(lastQ)}"><div id="results"></div>`;
   }
 };
 
 
 let lastQ = '';
+function fixCard(f, open) {
+  return `<details class="fixit"${open ? ' open' : ''}><summary>${esc(f.sym)}</summary>
+    <p><b>Why:</b> ${esc(f.why)}</p><p><b>Fix:</b> ${esc(f.fix)}</p>
+    <div>${f.ids.map(tech).filter(Boolean).map(t => `<a class="chip" href="#t-${t.id}">${esc(t.title)}</a>`).join('')}</div></details>`;
+}
 function runSearch(q) {
   lastQ = q;
   const terms = q.toLowerCase().split(/\s+/).filter(Boolean), out = document.getElementById('results');
@@ -190,7 +207,9 @@ function runSearch(q) {
   const ts = C.techniques.filter(t => hit(t.title, t.summary, (t.tools || []).join(), (t.materials || []).join(), t.steps.map(s => s.t + ' ' + s.d).join(' '), (t.specs || []).flat().join(' ')))
     .sort((a, b) => hit(b.title) - hit(a.title));
   const es = C.eras.filter(e => hit(e.name, e.summary, e.region, (e.hallmarks || []).join(), (e.iconic || []).join()));
-  out.innerHTML = (!ts.length && !es.length ? `<p class="empty">Nothing in the codex matches “${esc(q)}”.</p>` : '') +
+  const fs = (C.fixes || []).filter(f => hit(f.group, f.sym, f.why, f.fix));
+  out.innerHTML = (fs.length ? `<div class="sec" style="--accent:var(--rose)"><div class="eb" style="--accent:var(--rose)">Fix it · ${fs.length}</div></div>${fs.map(f => fixCard(f, fs.length === 1)).join('')}` : '') +
+    (!ts.length && !es.length && !fs.length ? `<p class="empty">Nothing in the codex matches “${esc(q)}”.</p>` : '') +
     (ts.length ? `<div class="sec"><div class="eb">Techniques · ${ts.length}</div></div>${ts.map(techRow).join('')}` : '') +
     (es.length ? `<div class="sec" style="--accent:var(--gold)"><div class="eb">Ages · ${es.length}</div></div>${es.map(e => `<a class="plate" style="--accent:var(--gold)" href="#e-${e.id}"><div class="lab" style="color:var(--gold)">${esc(e.period)}</div><h3>${esc(e.name)}</h3></a>`).join('')}` : '');
 }
@@ -237,7 +256,7 @@ function rankInfo() {
   return { rank: T.ranks[i], level: i, next, nextProg: next ? prog(next.rule) : 1, got, all, core, caps };
 }
 function treeColor(id) {
-  if (C.tree.core.includes(id)) return '#5FE3D6';
+  if (C.tree.core.includes(id)) return MITH();
   return acc(disc(tech(id)?.discipline));
 }
 function wrap(title, max = 11) {
@@ -258,7 +277,7 @@ function treeSvg() {
       <line x1="${P(r0, a0).split(' ')[0]}" y1="${P(r0, a0).split(' ')[1]}" x2="${P(r1, a0).split(' ')[0]}" y2="${P(r1, a0).split(' ')[1]}" stroke="${d.accent}" stroke-opacity="0.12" stroke-width="0.03"/>`; };
   const grads = T.modules.map(m => { const d = disc(m.discipline);
     return `<radialGradient id="wg-${m.discipline}" cx="0" cy="0" r="${maxR}" gradientUnits="userSpaceOnUse"><stop offset="0.3" stop-color="${d.accent}" stop-opacity="0"/><stop offset="1" stop-color="${d.accent}" stop-opacity="0.13"/></radialGradient>`; }).join('');
-  const rings = [4.3, 7.5, 10.7, 13.9, 17.1].filter(r => r < maxR).map((r, i) => `<circle r="${r}" fill="none" stroke="#5FE3D6" stroke-opacity="${i ? 0.07 : 0.3}" stroke-width="${i ? 0.03 : 0.05}" stroke-dasharray="${i ? '0.08 0.22' : '0.3 0.12'}"/>`).join('');
+  const rings = [4.3, 7.5, 10.7, 13.9, 17.1].filter(r => r < maxR).map((r, i) => `<circle r="${r}" fill="none" stroke="${MITH()}" stroke-opacity="${i ? 0.07 : 0.3}" stroke-width="${i ? 0.03 : 0.05}" stroke-dasharray="${i ? '0.08 0.22' : '0.3 0.12'}"/>`).join('');
   // Curved links: one into each skill from its main prerequisite; the selected skill shows all of its own.
   const curve = (a, b) => { const [x1, y1] = pos[a], [x2, y2] = pos[b], mx = (x1 + x2) / 2, my = (y1 + y2) / 2, k = 0.18;
     return `M${f3(x1)} ${f3(y1)} Q${f3(mx - (y2 - y1) * k)} ${f3(my + (x2 - x1) * k)} ${f3(x2)} ${f3(y2)}`; };
@@ -308,7 +327,7 @@ function treeSvg() {
       <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="0.12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
       <linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A3A4A"/><stop offset="1" stop-color="#121B24"/></linearGradient>
       <linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141D27"/><stop offset="1" stop-color="#0A0F15"/></linearGradient>
-      <radialGradient id="coreglow"><stop offset="0" stop-color="#5FE3D6" stop-opacity="0.22"/><stop offset="1" stop-color="#5FE3D6" stop-opacity="0"/></radialGradient>
+      <radialGradient id="coreglow"><stop offset="0" stop-color="${MITH()}" stop-opacity="0.22"/><stop offset="1" stop-color="${MITH()}" stop-opacity="0"/></radialGradient>
       ${grads}
     </defs>
     ${stars}${T.modules.map(wedge).join('')}<circle r="4.6" fill="url(#coreglow)"/>${rings}${edges}${cells}${labels}</svg>`;
@@ -347,7 +366,8 @@ views.tree = function () {
       <div class="grow"><div class="lab">Smith · Lv. ${R.got}</div><h3 class="sys-name">${esc(R.rank.name)}</h3>${TITLE ? `<div class="titletag">“${esc(TITLE)}”</div>` : ''}
       <div class="lab" style="color:var(--muted)">${R.got} / ${R.all} skills · core ${R.core}/${T.core.length} · masterworks ${R.caps}/${T.capstones.length}</div></div></div>
     <div class="stats">${stats}</div>
-    <div class="forgerow"><span>EXP <b>${exp().toLocaleString()}</b></span><span>🔥 <b>${streak()}</b> day streak</span><a href="#ach">Achievements <b>${ACHV.size}/${ACH.length}</b></a></div>
+    <div class="forgerow"><span>EXP <b>${exp().toLocaleString()}</b></span><span>⚒ <b>${benchDays()}</b> days at the bench</span><a href="#ach">Achievements <b>${ACHV.size}/${ACH.length}</b></a></div>
+    ${weekStrip()}
     ${R.next ? `<div class="exp"><span>EXP to Rank ${esc(R.next.letter || '')} · ${esc(R.next.name)}</span><span>${Math.round(R.nextProg * 100)}%</span></div><div class="bar sysbar"><i style="width:${R.nextProg * 100}%"></i></div><div class="muted small" style="margin-top:6px">${esc(R.next.blurb)}</div>` : '<div class="muted small" style="margin-top:10px">Every skill on the grid is mastered. There is nothing left to forge but your own masterpieces.</div>'}</div>`;
   const toggleBar = `<div class="seg"><button data-treeview="map" class="${TREE.view === 'map' ? 'on' : ''}">Map</button><button data-treeview="list" class="${TREE.view === 'list' ? 'on' : ''}">Next skills</button></div>`;
   let body;
@@ -356,7 +376,7 @@ views.tree = function () {
     body = `<div class="treefind"><input id="treeq" type="search" placeholder="Find a skill on the map" value="${esc(TREE.q || '')}" autocomplete="off"><div id="treehits"></div></div><div class="treemap" id="treemap">${treeSvg()}<div class="embers">${Array.from({ length: 16 }, (_, i) => `<i style="left:${(i * 37) % 100}%;animation-delay:${(i * 0.7) % 6}s;animation-duration:${5 + (i % 5)}s"></i>`).join('')}</div><div class="treectl"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="fit" aria-label="Show whole grid">⤢</button><button data-zoom="core" aria-label="Back to the centre">◎</button></div></div>
       <div class="lab" style="margin:6px 16px 0;color:var(--faint)">Drag to move, pinch or scroll to zoom, tap a hexagon to see it.</div>${treeCard(TREE.sel)}`;
   } else {
-    const groups = [{ name: 'Core skills', accent: '#5FE3D6', ids: T.core }, ...C.disciplines.map(d => ({ name: d.name, accent: d.accent, ids: T.nodes.map(n => n.id).filter(id => !T.core.includes(id) && tech(id)?.discipline === d.id) }))];
+    const groups = [{ name: 'Core skills', accent: MITH(), ids: T.core }, ...C.disciplines.map(d => ({ name: d.name, accent: d.accent, ids: T.nodes.map(n => n.id).filter(id => !T.core.includes(id) && tech(id)?.discipline === d.id) }))];
     const todo = goalRoute(TREE.goal).filter(id => !P.mastered.has(id)).map(tech);
     body = (todo.length ? `<div class="sec" style="--accent:var(--gold)"><div class="eb">In order, prerequisites first</div><h2>Your route</h2></div>`
       + todo.map((t, i) => `<div class="routestep"><span class="no">${i + 1}</span>${techRow(t)}</div>`).join('') : '')
@@ -507,6 +527,17 @@ function logEvent(kind, id) {
   store.set('log', LOG);
   forgeCheck();
 }
+const activeDays = () => Object.keys(LOG).filter(k => LOG[k].s || LOG[k].m || LOG[k].t);
+/** Every day you've done any work. It only ever goes up: no streak to break, nothing to lose. */
+const benchDays = () => activeDays().length;
+/** This week, Monday to Sunday: worked days glow, today is outlined, nothing is marked as missed. */
+function weekStrip() {
+  const on = new Set(activeDays()), now = new Date(), mon = new Date(now); mon.setDate(now.getDate() - (now.getDay() + 6) % 7);
+  let warm = 0;
+  const cells = 'MTWTFSS'.split('').map((l, i) => { const d = new Date(mon); d.setDate(mon.getDate() + i); const k = dayKey(d), lit = on.has(k); if (lit) warm++;
+    return `<i class="${lit ? 'lit' : ''} ${k === dayKey() ? 'today' : ''} ${d > now && k !== dayKey() ? 'later' : ''}"><b>${l}</b></i>`; }).join('');
+  return `<div class="week"><span class="lab">This week · ${warm ? `${warm} warm day${warm === 1 ? '' : 's'}` : 'the forge is ready when you are'}</span><div class="weekcells">${cells}</div></div>`;
+}
 const exp = () => P.steps.size * 10 + P.mastered.size * 100 + DAILY.size * 50 + SESSIONS.reduce((a, b) => a + b, 0);
 /** Days in a row with some work, where one missed day in between doesn't break it: the forge stays warm for 48 hours. */
 function streak() {
@@ -546,8 +577,8 @@ const ACH = [
   ['Masterwork', 'Master a masterwork skill', '★', st => st.caps >= 1],
   ['Daily clear', 'Clear all three daily quests', '☀', st => st.daily >= 1],
   ['Seven fires', 'Clear the daily quests on 7 days', '☀', st => st.daily >= 7],
-  ['Keeping it warm', 'Reach a 3-day streak', '🔥', st => st.streak >= 3],
-  ['Eternal flame', 'Reach a 14-day streak', '🔥', st => st.streak >= 14],
+  ['Keeping it warm', 'Work at the bench on 3 different days', '🔥', st => st.benchDays >= 3],
+  ['Eternal flame', 'Work at the bench on 14 different days', '🔥', st => st.benchDays >= 14],
   ['Night smith', 'Work after 10 PM', '☾', st => st.night],
   ['Dawn hammer', 'Work before 7 AM', '☼', st => st.early],
   ['Quest complete', 'Finish a quest route', '⚑', st => st.quests >= 1],
@@ -557,7 +588,7 @@ const ACH = [
 function forgeStats() {
   const T = C.tree, days = Object.values(LOG);
   return { steps: P.steps.size, mastered: P.mastered.size, core: T.core.every(id => P.mastered.has(id)), caps: T.capstones.filter(id => P.mastered.has(id)).length,
-    allDisc: C.disciplines.every(d => [...P.mastered].some(id => tech(id)?.discipline === d.id)), daily: DAILY.size, streak: streak(),
+    allDisc: C.disciplines.every(d => [...P.mastered].some(id => tech(id)?.discipline === d.id)), daily: DAILY.size, streak: streak(), benchDays: benchDays(),
     night: days.some(e => e.night), early: days.some(e => e.early), quests: QUESTS_DONE, sessions: SESSIONS.length };
 }
 /** After any change: award the daily bonus and any new achievements, with a system message for each. */
@@ -599,7 +630,7 @@ views.ach = function () {
       : `<div class="ach" aria-label="Locked: ${esc(desc)}"><div class="card"><div class="art"><div class="achhex">?</div></div><b>Locked</b><span>${esc(desc)}</span><i class="no">${no}</i></div></div>`; }).join('')}</div>
     <div class="sec" style="--accent:var(--gold)"><div class="eb">Titles won</div></div>
     <div class="projrow" style="margin:0 16px;flex-wrap:wrap">${LOOT.length ? LOOT.map(tl => `<button class="chip ${tl === TITLE ? 'on shine' : ''}" data-title="${esc(tl)}">${tl === TITLE ? '★ ' : ''}${esc(tl)}</button>`).join('') : '<span class="muted small">Master skills to win titles. Masterworks always drop one.</span>'}</div>
-    <div class="muted small" style="margin:14px 18px">Streak: ${st.streak} day${st.streak === 1 ? '' : 's'}. Missing a single day won't break it; the forge stays warm for 48 hours.</div>`;
+    <div class="muted small" style="margin:14px 18px">Days at the bench: ${st.benchDays}. This count only goes up. Rest days are part of the craft: hands and eyes need them.</div>`;
 };
 /** The same holo tilt for smaller pieces (the rank badge, the rank-up card): follows the pointer, springs back. */
 function tiltWire(root) {
@@ -632,6 +663,10 @@ function holoWire() {
   });
 }
 // ---- Watch: hand-picked videos plus an always-current search
+function fixesFor(t) {
+  const fs = (C.fixes || []).filter(f => f.ids.includes(t.id));
+  return fs.length ? `<div class="sec"><div class="eb" style="--accent:var(--rose)">Fix it</div><h2>If it goes wrong</h2></div>${fs.map(f => fixCard(f)).join('')}` : '';
+}
 function watchBox(t, a) {
   const q = t.vq || `${t.title} jewellery tutorial`;
   const row = (href, mark, title, by) => `<a class="vid" href="${esc(href)}" target="_blank" rel="noopener"><span class="vm">${mark}</span><span class="grow"><b>${esc(title)}</b>${by ? `<small>${esc(by)}</small>` : ''}</span></a>`;
@@ -697,6 +732,8 @@ function route(keepScroll) {
 }
 window.addEventListener('hashchange', () => { hist.push(location.hash); route(false); });
 S.addEventListener('click', ev => {
+  const jb = ev.target.closest('[data-jump]');
+  if (jb) { const el = document.getElementById(jb.dataset.jump); if (el) S.scrollTop += el.getBoundingClientRect().top - S.getBoundingClientRect().top - 8; return; }
   const b = ev.target.closest('[data-roll],[data-timer],[data-timerstop],[data-title],[data-back],[data-mark],[data-master],[data-step],[data-reset],[data-treeview],[data-treesel],[data-goal],[data-project],[data-gototree]');
   if (!b) return;
   if (b.dataset.treeview) { TREE.view = b.dataset.treeview; store.set('treeView', TREE.view); route(true); return; }

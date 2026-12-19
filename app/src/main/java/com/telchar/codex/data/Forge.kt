@@ -10,7 +10,7 @@ object Forge {
         val done get() = progress >= need
     }
     data class Achievement(val name: String, val description: String, val glyph: String, val test: (Stats) -> Boolean)
-    data class Stats(val steps: Int, val mastered: Int, val core: Boolean, val caps: Int, val allDisciplines: Boolean, val daily: Int, val streak: Int, val night: Boolean, val early: Boolean, val quests: Int, val sessions: Int = 0)
+    data class Stats(val steps: Int, val mastered: Int, val core: Boolean, val caps: Int, val allDisciplines: Boolean, val daily: Int, val streak: Int, val night: Boolean, val early: Boolean, val quests: Int, val sessions: Int = 0, val benchDays: Int = 0)
 
     fun exp(steps: Int, mastered: Int, daily: Int, sessionMinutes: Int = 0, weekly: Int = 0, bonus: Int = 0) =
         steps * 10 + mastered * 100 + daily * 50 + sessionMinutes + weekly * WEEKLY_EXP + bonus
@@ -127,6 +127,23 @@ object Forge {
         return n
     }
 
+    /** Every day with any work. It only ever goes up: no streak to break, nothing to lose. Keep in step with benchDays() in web/app.js. */
+    fun benchDays(log: Map<String, DayLog>): Int = log.count { it.value.active }
+
+    /** This week, Monday to Sunday: (letter, worked, isToday, isLater). Nothing is ever marked as missed. */
+    data class WeekDay(val letter: Char, val worked: Boolean, val today: Boolean, val later: Boolean)
+    fun week(log: Map<String, DayLog>): List<WeekDay> {
+        val fmt = SimpleDateFormat("yyyy-MM-dd", Locale.US)
+        val cal = Calendar.getInstance()
+        val todayKey = fmt.format(cal.time)
+        val back = (cal.get(Calendar.DAY_OF_WEEK) + 5) % 7      // days since Monday
+        cal.add(Calendar.DAY_OF_YEAR, -back)
+        return "MTWTFSS".mapIndexed { i, l ->
+            val k = fmt.format(cal.time); cal.add(Calendar.DAY_OF_YEAR, 1)
+            WeekDay(l, log[k]?.active == true, k == todayKey, i > back)
+        }
+    }
+
     /** Today's three quests. The skill quest is chosen once a day from skills that are ready to learn. */
     fun dailyQuests(codex: Codex, tree: SkillTree, log: Map<String, DayLog>, mastered: Set<String>, chooseSkill: (String) -> Unit): List<Quest> {
         val day = today()
@@ -156,8 +173,8 @@ object Forge {
         Achievement("Masterwork", "Master a masterwork skill", "★") { it.caps >= 1 },
         Achievement("Daily clear", "Clear all three daily quests", "☀") { it.daily >= 1 },
         Achievement("Seven fires", "Clear the daily quests on 7 days", "☀") { it.daily >= 7 },
-        Achievement("Keeping it warm", "Reach a 3-day streak", "🔥") { it.streak >= 3 },
-        Achievement("Eternal flame", "Reach a 14-day streak", "🔥") { it.streak >= 14 },
+        Achievement("Keeping it warm", "Work at the bench on 3 different days", "🔥") { it.benchDays >= 3 },
+        Achievement("Eternal flame", "Work at the bench on 14 different days", "🔥") { it.benchDays >= 14 },
         Achievement("Night smith", "Work after 10 PM", "☾") { it.night },
         Achievement("Dawn hammer", "Work before 7 AM", "☼") { it.early },
         Achievement("Quest complete", "Finish a quest route", "⚑") { it.quests >= 1 },
@@ -168,7 +185,7 @@ object Forge {
     fun stats(codex: Codex, tree: SkillTree, steps: Int, mastered: Set<String>, daily: Int, log: Map<String, DayLog>, quests: Int, sessions: Int = 0) = Stats(
         steps = steps, mastered = mastered.size, core = tree.core.all { it in mastered }, caps = tree.capstones.count { it in mastered },
         allDisciplines = codex.disciplines.all { d -> mastered.any { codex.technique(it)?.discipline == d.id } }, daily = daily,
-        streak = streak(log), night = log.values.any { it.night }, early = log.values.any { it.early }, quests = quests, sessions = sessions,
+        streak = streak(log), night = log.values.any { it.night }, early = log.values.any { it.early }, quests = quests, sessions = sessions, benchDays = benchDays(log),
     )
 
     val titles = listOf(

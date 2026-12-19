@@ -91,11 +91,13 @@
    "tips": [
     "Make the frame slightly concave by doming it after soldering for a lively surface.",
     "Keep scraps of each scroll shape as a pattern library.",
+    "Use a heavier wire for the frame than for the infill, so it stays rigid while you pack the scrolls in.",
     "Sterling or 18k frames with fine silver fill is the usual pairing: the frame stays stiff while the fill fuses easily.",
     "Indian and Indonesian makers often build big open frames first and fill whole panels; work cell by cell when you start."
    ],
    "safety": [
-    "Wear eye protection when bending springy wire."
+    "Wear eye protection when bending springy wire.",
+    "Fine frame wire is hard to see on the soldering block; keep a clear, uncluttered block so you never reach across a hot piece."
    ],
    "eras": [
     "byzantine",
@@ -113,11 +115,13 @@
    ],
    "practice": [
     "Make three frames: a circle, a drop and a square.",
-    "Fill a frame with tightly fitted scrolls."
+    "Fill a frame with tightly fitted scrolls.",
+    "Make two identical frames side by side for a pair of earrings, checking them against each other at every step."
    ],
    "checks": [
     "Frames are symmetrical and joints invisible.",
     "Scrolls fill the frame with even spacing.",
+    "The frame lies flat on the bench without rocking.",
     "Every frame and divider joint survived a second firing without opening."
    ],
    "figs": [
@@ -171,9 +175,91 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad frame: heavier wire than the fill, joined with one neat solder seam. A thin frame bends out of shape once the fill is soldered in.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ sturdy",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flimsy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        30
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "heavy, round",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M238,70 C266,72 270,120 240,130 C214,134 204,96 222,76 Z",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "t": "thin: distorted",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Filigree frames and dividers jewelry tutorial",
+   "why": "The frame carries all the strength of a filigree piece and holds the fine infill in place under tension. A thick, solidly soldered frame stays flat and true, so the delicate scrolls packed into it stay put.",
+   "variations": [
+    "Use square wire for frames for crisp edges.",
+    "Build frames in layers for domed or three-dimensional pieces.",
+    "Add dividers to break large areas into smaller, stronger cells.",
+    "Twisted or beaded frames add decorative borders."
+   ],
    "heat": [
     [
      "Hard solder flows",
@@ -201,7 +287,8 @@
     "Rolling mill or planishing hammer"
    ],
    "materials": [
-    "Fine silver wire, about 0.3–0.4 mm, twisted in pairs and lightly flattened"
+    "Fine silver wire, about 0.3–0.4 mm, twisted in pairs and lightly flattened",
+    "Thicker frame wire, about 0.8–1.0 mm, for the outline"
    ],
    "steps": [
     {
@@ -270,12 +357,14 @@
    "tips": [
     "Make a small gauge from card with notches for each motif size.",
     "Fine silver is softer and fuses more readily than sterling.",
+    "Flatten the wire slightly before scrolling; flat wire stands on edge and makes crisper scrolls.",
     "Portuguese fillers name their motifs: snails (caramujos), spirals and scales are the staples of the Viana heart.",
     "Bend motifs in the order you will fill the frame and lay them out on a card in that order.",
     "Old filigree makers kept a tray of pattern pieces for every motif size as a reference."
    ],
    "safety": [
-    "Keep fine wire ends away from eyes."
+    "Keep fine wire ends away from eyes.",
+    "Grip the scroll tool firmly and roll away from your face; a slipping fine wire can whip toward the eyes."
    ],
    "eras": [
     "etruscan",
@@ -294,11 +383,13 @@
    "practice": [
     "Bend 20 scrolls of the same size and shape.",
     "Make a set of S-scrolls and C-scrolls and fit them into a frame.",
+    "Make scrolls with three different numbers of turns from the same wire length, and arrange them by size.",
     "Fill a 20 mm circle with matching S-scrolls, then a 10 × 30 mm oval with a zigzag."
    ],
    "checks": [
     "The scrolls are evenly curved and the same size when laid side by side.",
     "The wire's twist is intact, with no kinks or flat spots.",
+    "Each scroll fits its space in the frame without being forced.",
     "Each motif needs a slight push to seat and stays in when the frame is turned over."
    ],
    "figs": [
@@ -360,9 +451,107 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad scrolls: rolled with round-nose pliers to the same size and tightness. Scrolls of different sizes leave gaps in the pattern.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ matched",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ mixed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M48,100 a8,8 0 1 1 8,8 a4,4 0 1 1 -4,-4",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M72,100 a8,8 0 1 1 8,8 a4,4 0 1 1 -4,-4",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M96,100 a8,8 0 1 1 8,8 a4,4 0 1 1 -4,-4",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "matched scrolls",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M204,100 a12,12 0 1 1 12,12 a6,6 0 1 1 -6,-6",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M236,100 a5,5 0 1 1 5,5",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "p": "M256,96 a10,10 0 1 1 10,10",
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "t": "mixed sizes",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Coils, scrolls and S-shapes jewelry tutorial"
+   "vq": "Coils, scrolls and S-shapes jewelry tutorial",
+   "why": "Filigree reads as lace only when its small motifs repeat evenly. Flattened twisted wire bends crisply and holds its curl, and making motifs in sets to the same size lets them pack tightly against each other and the frame.",
+   "variations": [
+    "Use a simple jig of pins to bend identical scrolls quickly.",
+    "Make spirals by winding wire round a fine needle, then flattening.",
+    "Vary motif size to create larger and smaller zones in one panel.",
+    "Plain flattened wire gives a cleaner, modern filigree look."
+   ]
   },
   {
    "id": "ingot-making",
@@ -440,7 +629,8 @@
    ],
    "tips": [
     "Keep each alloy's scrap separate and labelled.",
-    "Add a little fresh grain to recycled scrap to keep the alloy healthy."
+    "Add a little fresh grain to recycled scrap to keep the alloy healthy.",
+    "Warm and oil the ingot mould before pouring, so the metal doesn't chill early or stick."
    ],
    "safety": [
     "Molten metal and a damp mould cause violent spatter: always warm and dry the mould.",
@@ -461,11 +651,13 @@
    ],
    "practice": [
     "Melt clean silver scrap into a wire ingot and roll it down to wire.",
-    "Melt and pour a sheet ingot and roll it."
+    "Melt and pour a sheet ingot and roll it.",
+    "Pour two ingots, one into a cold mould and one into a warmed mould, then roll both and compare for cracks."
    ],
    "checks": [
     "The ingot is solid, with no holes on the surface.",
-    "It rolls out without cracking."
+    "It rolls out without cracking.",
+    "The ingot weighs close to the metal you melted, showing little was lost."
    ],
    "figs": [
     {
@@ -543,9 +735,117 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad ingot: warm, oiled mould, metal fully molten, one steady pour. A cold mould or slow pour gives laps, voids and a cracked bar.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ solid",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flawed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        86,
+        84,
+        24
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "solid bar",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        86,
+        84,
+        24
+       ],
+       "f": "silver"
+      },
+      {
+       "p": "M206,86 Q216,96 226,86",
+       "f": "void"
+      },
+      {
+       "c": [
+        254,
+        100,
+        3
+       ],
+       "f": "void"
+      },
+      {
+       "l": [
+        270,
+        86,
+        272,
+        98
+       ],
+       "s": "void",
+       "w": 1.5
+      },
+      {
+       "t": "laps, voids, crack",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "pouring ingot rolling mill",
+   "why": "Clean metal melted with flux into a warmed, oiled mould freezes as one solid block. Forging the ingot first closes any hidden porosity and refines its grain, so it can be rolled thin without splitting.",
+   "variations": [
+    "Pour into an open ingot mould for sheet, or a wire mould for rod.",
+    "Cast shot (grain) by pouring molten metal into water for easy weighing.",
+    "Alloy your own sterling or karat gold from fine metal and master alloy.",
+    "Use a steel or graphite mould; graphite gives a cleaner surface."
+   ],
    "heat": null
   },
   {
@@ -636,10 +936,12 @@
    "tips": [
     "Hold high-karat work on leather or a wooden bench pin to avoid marks.",
     "Collect polishing dust; at these karats it's worth refining.",
+    "Use soft brass or nylon tools; high-karat gold marks very easily.",
     "Indian goldsmiths traditionally test 22k and 24k work on a touchstone at the counter; it's worth learning for buying scrap."
    ],
    "safety": [
-    "Use extraction when polishing to catch dust."
+    "Use extraction when polishing to catch dust.",
+    "Collect every scrap and filing in a separate tray; it is valuable, and stray gold dust on the floor gets tracked out on shoes."
    ],
    "eras": [
     "ancient-egypt",
@@ -657,7 +959,8 @@
    ],
    "practice": [
     "Fuse a 22k ring closed without solder.",
-    "Make a 22k bezel and set a cabochon."
+    "Make a 22k bezel and set a cabochon.",
+    "Burnish a 22k bezel closed with only a burnisher, no pusher, and compare the finish with a pushed one."
    ],
    "checks": [
     "The colour is rich and even.",
@@ -809,9 +1112,101 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad high karat: 22 ct is soft, so use thicker sections and protective settings. Thin, high-karat claws wear through quickly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ thick",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ thin",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        56,
+        70,
+        52,
+        50
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "thick sections",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        212,
+        70,
+        52,
+        50
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "p": "M232,70 l4,-10 M244,70 l4,-6",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "t": "thin: wears through",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "22k gold jewelry making",
+   "why": "Pure gold has almost nothing alloyed with it to stiffen it, so it is very soft and stays bright. That softness makes it easy to form and fuse, but also easy to dent, so it needs heavier sections and gentle finishing.",
+   "variations": [
+    "Work-harden by drawing, hammering or tumbling to stiffen parts.",
+    "Fuse 22k granules and wire for ancient-style work without solder.",
+    "Use 22k solders to keep the colour and fineness.",
+    "Combine high-karat bezels with 18k claws for strength."
+   ],
    "heat": [
     [
      "22k solder flows (typical)",
@@ -905,10 +1300,12 @@
    ],
    "tips": [
     "Draw in reverse with dark base and light top for a 'chalkboard' look.",
-    "Stencils and sgraffito together make crisp shapes with detail."
+    "Stencils and sgraffito together make crisp shapes with detail.",
+    "Scratch the design while the top coat is dry but not yet fired, using a wooden or bamboo point."
    ],
    "safety": [
-    "Sift over paper and collect the excess; don't breathe enamel dust."
+    "Sift over paper and collect the excess; don't breathe enamel dust.",
+    "Scratching tools are needle sharp; store them point down in a block and never leave them loose on the bench."
    ],
    "eras": [
     "modern"
@@ -923,11 +1320,13 @@
    ],
    "practice": [
     "Draw a pattern through dried enamel and fire it.",
-    "Make a two-layer sgraffito with a different colour below."
+    "Make a two-layer sgraffito with a different colour below.",
+    "Scratch a line design through dry enamel using three different tools (needle, toothpick, fine brush) and compare the line quality."
    ],
    "checks": [
     "Lines are clean and sharp, with no ragged edges.",
-    "The fired surface is glossy and smooth."
+    "The fired surface is glossy and smooth.",
+    "The scratched lines show the base colour clearly, with no top colour left in them."
    ],
    "figs": [
     {
@@ -966,9 +1365,106 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad sgraffito: scratch the design through unfired, dried enamel with a clean tool. Scratching wet enamel smears and closes the lines.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ dry",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ wet",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "blue"
+      },
+      {
+       "p": "M44,104 Q64,90 82,104 Q100,118 120,100",
+       "s": "#F2F2F6",
+       "w": 1.5
+      },
+      {
+       "t": "crisp lines",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "blue"
+      },
+      {
+       "p": "M200,104 Q220,90 238,104 Q256,118 276,100",
+       "s": "#F2F2F6",
+       "w": 4,
+       "o": 0.4
+      },
+      {
+       "t": "smeared",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "sgraffito enamel"
+   "vq": "sgraffito enamel",
+   "why": "Dry, unfired enamel powder can be pushed aside cleanly with a fine point, exposing the fired layer below. Firing then fuses the top layer around the drawn lines, which stay as crisp channels of the colour or metal underneath.",
+   "variations": [
+    "Use liquid enamel for a smoother top layer to scratch through.",
+    "Draw through to bare copper for a dark, oxidised line.",
+    "Layer several colours and scratch to different depths.",
+    "Combine with stencils for bold shapes and fine sgraffito detail."
+   ]
   }
  ]
 }

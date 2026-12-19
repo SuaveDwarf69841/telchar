@@ -1,0 +1,4122 @@
+{
+ "techniques": [
+  {
+   "id": "enamel-firing-schedules",
+   "discipline": "enamel",
+   "title": "Firing schedules by enamel and metal",
+   "level": 2,
+   "time": "1–2 h to set up, then reference",
+   "summary": "How hot and how long to fire each kind of enamel on copper, fine silver, sterling, gold and low-fire metals. A schedule is a starting point you prove on test tiles: the real end point is always what the glass looks like, not the clock.",
+   "tools": [
+    "Enamelling kiln with pyrometer, ideally programmable to 870 °C",
+    "Firing fork and steel mesh racks",
+    "Stainless or Inconel trivets and stilts",
+    "Kitchen timer or phone stopwatch",
+    "Kiln gloves and IR-filter glasses",
+    "Notebook or the app's journal"
+   ],
+   "materials": [
+    "Test tiles of each metal you use",
+    "Your enamels: opaque, transparent, opalescent, painting",
+    "Clear flux (copper flux and silver flux)",
+    "Counter-enamel"
+   ],
+   "steps": [
+    {
+     "t": "Know what you are firing",
+     "d": "Every firing depends on three things: the enamel's softening range (soft, medium or hard), the metal's safe limit, and the mass of the piece. Write all three down before you set the kiln. A schedule that works for a 25 mm copper tile will underfire a 60 mm fine silver bowl."
+    },
+    {
+     "t": "Preheat and soak the kiln",
+     "d": "Bring the kiln to temperature and let it sit there for 20–30 minutes so the walls and floor are fully hot, not just the air. A cold-walled kiln drops 50–100 °C when you open the door and recovers slowly, so the first few firings come out underfired."
+    },
+    {
+     "t": "Fire copper with lead-free enamels",
+     "d": "Most modern lead-free enamels (Thompson-type) fire at about 790–815 °C (1450–1500 °F) for 1½–3 minutes on 18–20 gauge copper. Above about 815 °C thin copper starts to warp and grows heavy firescale, so add time rather than heat for larger pieces.",
+     "f": 0
+    },
+    {
+     "t": "Fire fine silver lower",
+     "d": "Fine silver is safe well above enamel temperatures, but transparents overfired on silver turn yellow. Fire at about 760–800 °C (1400–1475 °F) and pull the piece as soon as it is glossy. Silver also grows slightly with every firing, so lids and settings should be fitted after the last one."
+    },
+    {
+     "t": "Fire sterling with care",
+     "d": "Sterling's solidus is about 800 °C (1472 °F). Fire no higher than about 760–790 °C (1400–1450 °F), keep firings short, and deplete the surface first. Above the solidus the grain boundaries begin to melt and the piece can slump or crack."
+    },
+    {
+     "t": "Fire gold by alloy",
+     "d": "High-karat yellow golds (18–24 ct) enamel beautifully. An 18 ct with equal silver and copper should be fired no higher than about 815 °C (1500 °F); lower karats have lower melting ranges and need lower-firing enamels. Avoid zinc-bearing golds (about 4% zinc already causes trouble) and nickel white golds, which gas and flake."
+    },
+    {
+     "t": "Use low-fire enamels on brass and base alloys",
+     "d": "Brasses, many bronzes and low-karat golds can't take normal enamel temperatures. Low-temperature, high-expansion enamels fire at around 565 °C (1050 °F) for 5–10 minutes. Expect transparents to shift colour on these metals."
+    },
+    {
+     "t": "Adjust by enamel type",
+     "d": "Opaques tolerate the widest window. Transparents need the tightest control: underfired they stay cloudy, overfired they thin at edges and change hue. Opalescents lose their milkiness if overfired, so fire them short. Painting (overglaze) enamels are fired last and lowest, usually 730–790 °C, just until they gloss."
+    },
+    {
+     "t": "Read the three stages",
+     "d": "Watch through the door at a fixed time. At about 790 °C a thin coat goes through sugary (about 40 s), orange peel (about 1 min) and full gloss (1½–2 min). Pull at full gloss for a finished coat. Pull at orange peel for a base layer you will fire again, so it doesn't overfire across many firings.",
+     "f": 1
+    },
+    {
+     "t": "Fire hard to soft",
+     "d": "In a multi-layer piece, fire the hardest enamels first and highest, and work down to the softest and lowest. Each later firing then re-melts the top layer without moving the ones below."
+    },
+    {
+     "t": "Record every firing",
+     "d": "Log the date, piece, metal, gauge, enamel numbers, temperature, time and result. After ten firings you will have your own schedule, tuned to your kiln, which is worth more than any chart."
+    }
+   ],
+   "specs": [
+    [
+     "Copper, lead-free",
+     "790–815 °C · 1½–3 min"
+    ],
+    [
+     "Copper, soft/low-fire",
+     "705–730 °C · 2–3 min"
+    ],
+    [
+     "Fine silver",
+     "760–800 °C · to first gloss"
+    ],
+    [
+     "Sterling",
+     "≤ 790 °C · solidus ≈ 800 °C"
+    ],
+    [
+     "18 ct yellow gold",
+     "≤ 815 °C"
+    ],
+    [
+     "Brass, bronze, 9–14 ct",
+     "Low-fire ≈ 565 °C · 5–10 min"
+    ],
+    [
+     "Painting enamels",
+     "730–790 °C · just to gloss"
+    ],
+    [
+     "Kiln soak before first firing",
+     "20–30 min at temperature"
+    ],
+    [
+     "Gauge for flat work",
+     "18–20 ga (0.8–1.0 mm)"
+    ]
+   ],
+   "heat": [
+    [
+     "Low-fire enamel (brass)",
+     565,
+     "rose"
+    ],
+    [
+     "Painting enamel",
+     760,
+     "blue"
+    ],
+    [
+     "Lead-free on copper",
+     800,
+     "ember"
+    ],
+    [
+     "Sterling solidus",
+     800,
+     "red"
+    ],
+    [
+     "Copper warps above",
+     815,
+     "mith"
+    ],
+    [
+     "Fine silver melts",
+     962,
+     "red"
+    ]
+   ],
+   "pitfalls": [
+    "Trusting the dial: many enamelling kilns read 20–40 °C off. Check yours with test tiles or pyrometric cones.",
+    "Firing a big piece on a small-piece schedule: it comes out sugary in the middle and glossy at the edges.",
+    "Raising the temperature instead of adding time on copper, causing warping and firescale.",
+    "Overfiring sterling near its solidus: the surface pits and the metal can slump.",
+    "Firing every base layer to full gloss: by firing 12 the early colours have burnt out.",
+    "Opening the door repeatedly to look: every opening drops the temperature and stretches the firing."
+   ],
+   "tips": [
+    "Put a tiny scrap of the same enamel on a test strip beside the piece: when the scrap glosses, the piece is close.",
+    "A heavy steel or Inconel trivet acts as a heat sink. Add 15–30 seconds when you change to a heavier one.",
+    "Fire at the same time of day, with the same rack, until you know your kiln: fewer variables, faster learning.",
+    "Kiln colour is a rough guide: dull cherry is about 750 °C, bright cherry about 800 °C."
+   ],
+   "safety": [
+    "Wear IR-filtering glasses (shade 2–3) when watching a kiln: hot interiors emit infrared that damages eyes over time.",
+    "Use long kiln gloves and a long firing fork; keep sleeves rolled and hair tied back.",
+    "Place the kiln on a non-combustible surface with clear space around it, and vent the room.",
+    "Leaded enamels give off lead fumes at firing temperatures: use local extraction, and never eat or drink at the bench."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "enamel-basics",
+    "torch-fired-enamel",
+    "enamel-test-tiles",
+    "counter-enamelling"
+   ],
+   "prereqs": [
+    "enamel-basics"
+   ],
+   "practice": [
+    "Fire five identical copper tiles at 760, 780, 800, 820 and 840 °C for 2 minutes and line them up.",
+    "Fire one tile and stop at sugary, orange peel and gloss, then label each stage.",
+    "Calibrate your kiln: fire the same tile with the dial at your usual setting on three days and compare.",
+    "Write your own one-page schedule for copper and for fine silver from your test results."
+   ],
+   "checks": [
+    "You can name the safe firing limit of every metal you use.",
+    "You can tell orange peel from full gloss through the kiln door.",
+    "Your firing log shows temperature, time and result for each firing.",
+    "Base layers are fired short and only the final layer to full gloss."
+   ],
+   "why": "Enamel is glass with no sharp melting point. As it heats it softens gradually, so the result depends on temperature multiplied by time. A hotter, shorter firing and a cooler, longer one can give the same gloss, but heat also drives copper oxidation, silver diffusion into the glass and colour burn-out, so the gentlest heat that reaches gloss in a sensible time usually gives the cleanest colour.",
+   "variations": [
+    "Torch firing: small pieces under 40 mm on copper, fired from below until glossy; times vary with flame, so judge by eye only.",
+    "Programmed kiln ramps: for large or thick pieces, ramp to about 600 °C slowly before entering the fusing range to reduce stress.",
+    "Leaded enamels (traditional Japanese and French types) usually fuse slightly lower and wider than lead-free ones.",
+    "Hot-plate or trivet-in-kiln firing for pieces that must stay face-up on stilts."
+   ],
+   "figs": [
+    {
+     "cap": "Safe firing bands. Every metal has a ceiling, and the enamel must gloss below it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        30,
+        280,
+        14
+       ],
+       "f": "copper",
+       "o": 0.8
+      },
+      {
+       "t": "copper · 790–815 °C · warps above 815",
+       "x": 160,
+       "y": 41,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        20,
+        54,
+        240,
+        14
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "fine silver · 760–800 °C",
+       "x": 140,
+       "y": 65,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        20,
+        78,
+        210,
+        14
+       ],
+       "f": "steel",
+       "o": 0.8
+      },
+      {
+       "t": "sterling · ≤ 790 °C",
+       "x": 125,
+       "y": 89,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        20,
+        102,
+        270,
+        14
+       ],
+       "f": "gold",
+       "o": 0.8
+      },
+      {
+       "t": "18 ct gold · ≤ 815 °C",
+       "x": 155,
+       "y": 113,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        20,
+        126,
+        90,
+        14
+       ],
+       "f": "rose",
+       "o": 0.8
+      },
+      {
+       "t": "brass ≈ 565",
+       "x": 65,
+       "y": 137,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "longer, not hotter, for big pieces",
+       "x": 160,
+       "y": 166,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "The three stages of fusion. Pull base layers at orange peel and the final layer at full gloss.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        12,
+        40,
+        92,
+        90
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "r": [
+        114,
+        40,
+        92,
+        90
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "r": [
+        216,
+        40,
+        92,
+        90
+       ],
+       "s": "mith",
+       "w": 1.5
+      },
+      {
+       "t": "sugary",
+       "x": 58,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "orange peel",
+       "x": 160,
+       "y": 30,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "full gloss",
+       "x": 262,
+       "y": 30,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        40,
+        90,
+        3
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        55,
+        80,
+        3
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        70,
+        95,
+        3
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        48,
+        105,
+        3
+       ],
+       "f": "text"
+      },
+      {
+       "c": [
+        78,
+        78,
+        3
+       ],
+       "f": "text"
+      },
+      {
+       "p": "M124,90 Q134,80 144,90 T164,90 T184,90 T196,90",
+       "s": "ember",
+       "w": 1.5
+      },
+      {
+       "l": [
+        226,
+        90,
+        298,
+        90
+       ],
+       "s": "mith",
+       "w": 2
+      },
+      {
+       "t": "≈ 40 s",
+       "x": 58,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "≈ 1 min",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "1½–2 min",
+       "x": 262,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "at ≈ 790 °C, thin coat, small tile",
+       "x": 160,
+       "y": 170,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "A big piece takes longer to come up to heat. Fire it on a small-piece schedule and only the thin edges gloss; the middle stays grainy and sugary.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        85,
+        81,
+        42
+       ],
+       "f": "blue",
+       "s": "gold",
+       "w": 2,
+       "o": 0.85
+      },
+      {
+       "p": "M57 61 Q71 48 89 46",
+       "s": "ink",
+       "w": 3
+      },
+      {
+       "t": "time scaled to the piece",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "even gloss to the centre",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        255,
+        81,
+        42
+       ],
+       "f": "blue",
+       "s": "gold",
+       "w": 2,
+       "o": 0.85
+      },
+      {
+       "p": "M227 61 Q241 48 259 46",
+       "s": "ink",
+       "w": 3
+      },
+      {
+       "c": [
+        255,
+        81,
+        26
+       ],
+       "f": "faint",
+       "s": "faint",
+       "w": 1
+      },
+      {
+       "c": [
+        255.9,
+        93.5,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        245.5,
+        91.1,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        253.9,
+        79.9,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        274.2,
+        82.6,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        254.7,
+        86.4,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        265.8,
+        80.7,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        260.7,
+        71.6,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        252.8,
+        78.3,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        241.8,
+        66.0,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        238.1,
+        78.5,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        254.3,
+        79.7,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        255.7,
+        67.4,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        254.8,
+        81.7,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        262.2,
+        72.9,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        251.1,
+        61.2,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        250.3,
+        60.4,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        240.4,
+        92.3,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        234.8,
+        88.3,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        256.6,
+        79.5,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        258.3,
+        84.8,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        264.8,
+        78.8,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        250.2,
+        76.1,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        246.1,
+        80.6,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        247.0,
+        91.8,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        237.0,
+        70.5,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        246.1,
+        61.6,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        269.1,
+        63.1,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        253.2,
+        77.7,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        269.2,
+        64.0,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        265.8,
+        73.6,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        253.9,
+        76.3,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        261.5,
+        69.5,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        254.7,
+        82.4,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        268.8,
+        62.9,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        270.6,
+        90.7,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        252.1,
+        82.8,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        250.2,
+        98.0,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        255.7,
+        80.3,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        254.2,
+        80.3,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "c": [
+        253.5,
+        73.5,
+        1.6
+       ],
+       "f": "muted",
+       "s": "muted",
+       "w": 0.5
+      },
+      {
+       "t": "small-piece schedule",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "glossy rim, sugary centre",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "enamel kiln firing temperature time copper silver",
+   "pf": [
+    2
+   ]
+  },
+  {
+   "id": "counter-enamelling",
+   "discipline": "enamel",
+   "title": "Counter-enamelling in depth",
+   "level": 2,
+   "time": "1–3 h",
+   "summary": "Enamelling the back of a piece to balance the stress the front enamel puts on the metal. Without it thin pieces bow, crack and shed enamel. This guide covers how much to use, when to fire it, and when you can leave it off.",
+   "tools": [
+    "80 mesh sifter",
+    "Spray bottle or brush for gum",
+    "Stilts or trivet",
+    "Firing fork",
+    "Alundum stone or diamond pad",
+    "Glass brush"
+   ],
+   "materials": [
+    "Counter-enamel (commercial mix, or saved scrap enamel of a matching type)",
+    "Gum binder (Klyr-fire or tragacanth)",
+    "Scale inhibitor for the front (optional)",
+    "Copper, fine silver or gold blanks"
+   ],
+   "steps": [
+    {
+     "t": "Understand the stress",
+     "d": "Glass expands and contracts less than copper or silver. As a piece cools, the metal shrinks more than the enamel, squeezing the glass into compression. That's what makes enamel strong, but on one side only it pulls the metal into a dish. A matching coat on the back squeezes back equally and the piece stays flat.",
+     "f": 0
+    },
+    {
+     "t": "Decide if you need it",
+     "d": "Counter-enamel any flat or gently curved piece under about 1 mm thick that carries more than a thin coat. Thick champlevé, deeply domed forms and small pieces with a single thin coat can sometimes go without, but enamel on an unbalanced thin piece can crack days or weeks later, not just in the kiln."
+    },
+    {
+     "t": "Choose the counter-enamel",
+     "d": "Use enamel with a similar expansion and firing range to the front. Commercial counter-enamel or swept-up scrap of the same make works well. Keep scrap from transparent and opaque work in a jar and wash it before use. Don't mix enamels from very different makers unless you've tested them together."
+    },
+    {
+     "t": "Clean and gum the back",
+     "d": "Clean the metal until water sheets off. Spray or brush a thin layer of gum on the back, so the dry powder sticks when you turn the piece over later."
+    },
+    {
+     "t": "Sift the back first",
+     "d": "Sift an even coat about 0.2–0.3 mm thick, slightly heavier at the edges, where cracks start. Paint scale inhibitor on the front of copper if you want a cleaner surface to enamel later."
+    },
+    {
+     "t": "Fire back and first front together, or back alone",
+     "d": "Many enamellers fire the back first on its own, face down on a mesh. Others sift the back, gum it, turn it over onto stilts and sift the first front coat so both fire together. Firing both at once saves a firing and starts balanced from the first heat.",
+     "f": 1
+    },
+    {
+     "t": "Match thickness as you go",
+     "d": "Keep the back roughly as thick as the front. If the front will get five or more coats, add a second or third back coat partway through, sifting onto gum and firing face-up on stilts so the front isn't marked."
+    },
+    {
+     "t": "Fire on stilts after the first coat",
+     "d": "Once both sides carry enamel, support the piece on stilts or a star trivet that touches only the edge or a few points. Stone any stilt marks from the back after the final firing."
+    },
+    {
+     "t": "Check for flatness each firing",
+     "d": "Lay the cooled piece on a flat plate after each firing. A slight rock is normal; a clear dish means the sides are out of balance. Add enamel to the concave side's opposite face on the next firing to pull it back."
+    },
+    {
+     "t": "Finish the back",
+     "d": "Stone the back flat if it will be seen, then refire or leave it matte. For a mounted piece the back can stay rough, but it must cover the metal fully."
+    }
+   ],
+   "specs": [
+    [
+     "Needed below",
+     "≈ 1 mm (18 ga) thickness"
+    ],
+    [
+     "Thickness",
+     "Match the front, roughly"
+    ],
+    [
+     "First coat",
+     "0.2–0.3 mm, heavier at edges"
+    ],
+    [
+     "Material",
+     "Same expansion family as the front"
+    ],
+    [
+     "Support",
+     "Stilts or star trivet after first coat"
+    ],
+    [
+     "Flatness check",
+     "Every firing, on a flat plate"
+    ]
+   ],
+   "pitfalls": [
+    "Too thin a back on a heavily coated front: delayed cracking, often in rings, days after the last firing.",
+    "Too thick a back: the piece domes the other way and the front can crack.",
+    "Bare edges on the back: cracks and spalling start at exposed rims.",
+    "Mismatched enamel brands with different expansion: crazing on the back or front.",
+    "Firing face-down after the front has glass on it: the front sticks to the mesh.",
+    "Plastic film or grease left on new copper sheet under the counter-enamel: pinholes and tears."
+   ],
+   "tips": [
+    "A slight dome (even 1 mm on a 30 mm piece) makes a piece much more forgiving, because the curve itself resists bending.",
+    "Paint gum on the counter-enamel before sifting new back coats; it stops the powder falling off on the stilts.",
+    "Mark the back with the date and your mark by scratching through unfired counter-enamel with a needle.",
+    "If you stone the front heavily, the balance changes; keep an eye on flatness in the following firing."
+   ],
+   "safety": [
+    "Wear a dust mask when sifting and when sweeping up scrap enamel; it is fine glass.",
+    "Wet-stone enamel under running water; dry grinding throws glass dust.",
+    "Stilts and trivets stay hot long after the glow fades; set them on a steel plate."
+   ],
+   "eras": [
+    "byzantine",
+    "renaissance",
+    "victorian",
+    "modern"
+   ],
+   "related": [
+    "enamel-basics",
+    "enamel-firing-schedules",
+    "cloisonne",
+    "champleve"
+   ],
+   "prereqs": [
+    "enamel-basics"
+   ],
+   "practice": [
+    "Fire two identical 0.6 mm copper discs with three front coats: one with counter-enamel, one without. Check both after a week.",
+    "Fire the back and first front coat together using gum and stilts.",
+    "Deliberately over-thicken a back and watch the piece dome the other way, then correct it."
+   ],
+   "checks": [
+    "The piece sits flat or evenly domed on a plate.",
+    "The back is fully covered to the rim with no bare metal.",
+    "No hairline cracks after a week's rest.",
+    "Stilt marks are stoned away or hidden in the mount."
+   ],
+   "why": "Fired enamel is strong in compression and weak in tension. Because metal shrinks more than glass when cooling, a single coat ends up compressed on one face while the metal pulls the other way, like a bimetal strip, and the piece bends. Equal glass on both faces cancels the bending, leaving each coat in compression with no net force on the metal.",
+   "variations": [
+    "Back and front fired together on stilts in the first firing (saves a firing).",
+    "Decorative counter-enamel: a finished, polished back for pieces where both sides show.",
+    "Plique-à-jour: no permanent back; the stress is controlled by the frame and small cells instead.",
+    "Thick champlevé: often only a thin back coat, or none if the metal is over about 1.5 mm."
+   ],
+   "figs": [
+    {
+     "cap": "One-sided enamel bends thin metal into a dish. A matching back coat cancels it.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "t": "✗ front only",
+       "x": 80,
+       "y": 22,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✓ balanced",
+       "x": 240,
+       "y": 22,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M20,90 Q80,130 140,90",
+       "s": "copper",
+       "w": 4
+      },
+      {
+       "p": "M20,84 Q80,124 140,84",
+       "s": "blue",
+       "w": 4
+      },
+      {
+       "t": "dishes as it cools",
+       "x": 80,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        180,
+        86,
+        120,
+        6
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        180,
+        78,
+        120,
+        6
+       ],
+       "f": "blue",
+       "o": 0.8
+      },
+      {
+       "r": [
+        180,
+        94,
+        120,
+        6
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "t": "front enamel",
+       "x": 240,
+       "y": 70,
+       "c": "blue",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "counter-enamel",
+       "x": 240,
+       "y": 114,
+       "c": "mith",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "stays flat",
+       "x": 240,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Firing the back and first front coat together: back sifted onto gum, then the piece set on stilts.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        80,
+        80,
+        160,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        80,
+        72,
+        160,
+        8
+       ],
+       "f": "blue",
+       "o": 0.7
+      },
+      {
+       "r": [
+        80,
+        88,
+        160,
+        7
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "p": "M90,95 L100,130 L110,95",
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "p": "M210,95 L220,130 L230,95",
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "r": [
+        60,
+        130,
+        200,
+        6
+       ],
+       "f": "steel",
+       "o": 0.7
+      },
+      {
+       "t": "front coat",
+       "x": 160,
+       "y": 60,
+       "c": "blue",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "stilts touch only the rim",
+       "x": 160,
+       "y": 152,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "back stays put thanks to gum",
+       "x": 160,
+       "y": 170,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "counter enamel enameling back why warping"
+  },
+  {
+   "id": "enamel-colour-copper",
+   "discipline": "enamel",
+   "title": "How colours change over copper",
+   "level": 2,
+   "time": "2–3 h with tiles",
+   "summary": "Copper is the cheapest and most forgiving enamel base, but it is chemically active: its oxide dissolves into transparent enamel and warms every colour. Learn which colours survive direct on copper, which need flux or white underneath, and how to use the copper reaction on purpose.",
+   "tools": [
+    "Kiln",
+    "Sifter",
+    "Glass brush",
+    "Firing fork",
+    "Test tiles"
+   ],
+   "materials": [
+    "Copper 18–20 ga, oxygen-free (OFHC) if possible",
+    "Copper flux (clear for copper)",
+    "Opaque white",
+    "Transparents: blue, green, red, yellow, purple",
+    "Fine silver foil (optional)"
+   ],
+   "steps": [
+    {
+     "t": "See what the copper does",
+     "d": "As copper heats it oxidises. Under transparent enamel, some of that copper oxide dissolves into the glass. Copper oxide is a colourant itself, giving greens, blues and warm ambers, so every transparent over bare copper is shifted towards gold, brown or green.",
+     "f": 0
+    },
+    {
+     "t": "Fire flux direct on copper",
+     "d": "Clear copper flux fired on clean copper looks golden, amber or pinkish-gold. Fired thin and short it's bright and golden; fired thick or long it turns darker and redder as more oxide dissolves. This golden layer is the base for most transparent work on copper."
+    },
+    {
+     "t": "Expect warm shifts in transparents",
+     "d": "Over bare copper, transparent blues lean green, greens become olive or warm green, purples go brownish and yellows go amber. Transparent reds and pinks usually go muddy brown or black, especially cadmium-selenium reds, which react strongly with copper."
+    },
+    {
+     "t": "Use flux to separate colour from copper",
+     "d": "One or two coats of copper flux, fired to gloss, form a barrier between the copper and the colour. Transparents fired over flux are much clearer than over bare copper, though still warmer than over silver."
+    },
+    {
+     "t": "Use white to make colour bright",
+     "d": "A fired coat of opaque white hides copper entirely. Transparents over white look clean and bright, like stained glass over a lightbox, but lose the metallic glow. Thin white gives a soft, warm pastel; thick white gives cooler, brighter colour."
+    },
+    {
+     "t": "Use silver foil for brilliance",
+     "d": "Fine silver foil fired over flux makes a mirror under transparents. Colours over foil on copper look almost as they do on fine silver, and this is the usual way to get bright reds on a copper piece. Protect reds and oranges with a coat of clear flux over the foil."
+    },
+    {
+     "t": "Watch for the copper ring",
+     "d": "Where transparent enamel thins at edges and over cloison wires, copper oxide shows through as a dark or red halo. Keep the coat even and slightly heavier at the edges, and clean the copper firescale from the rim between firings."
+    },
+    {
+     "t": "Use the reaction on purpose",
+     "d": "Thin, sifted transparents fired hot can give rich copper-red and black blooms. Scraping through a fired opaque to bare copper and refiring gives dark lines. Many studio enamellers on copper make this oxide effect part of their style."
+    }
+   ],
+   "specs": [
+    [
+     "Flux on copper",
+     "Golden to amber; darker when thick or overfired"
+    ],
+    [
+     "Blue on copper",
+     "Leans green"
+    ],
+    [
+     "Red on copper",
+     "Brown or black; needs foil, flux or white"
+    ],
+    [
+     "Purple on copper",
+     "Brownish"
+    ],
+    [
+     "Best base for clean transparents",
+     "Silver foil over flux"
+    ],
+    [
+     "Best metal",
+     "OFHC copper; avoid roofing copper"
+    ]
+   ],
+   "pitfalls": [
+    "Firing a transparent red straight on copper and expecting red.",
+    "Thin transparent coats: the copper shows through as mottling and dark spots.",
+    "Overfiring flux: it darkens to brown as more oxide dissolves.",
+    "Using phosphorus-bearing or roofing copper: scale pops off into the enamel.",
+    "Leaving firescale on the edges: flakes land on the next coat as black specks."
+   ],
+   "tips": [
+    "Some enamellers fire a first very thin flux coat, then pickle and glass-brush before the second, so less oxide is trapped.",
+    "Electrolytic copper can bubble above about 400 °C; oxygen-free copper avoids it.",
+    "Opaque colours are barely affected by copper. Use opaques where you want exact colour, transparents where you want glow.",
+    "Your copper tile chart is the only true guide; two makers' blues can behave quite differently."
+   ],
+   "safety": [
+    "Pickle is an acid: add pickle powder to water, wear eye protection, and use copper tongs.",
+    "Copper firescale flakes are sharp and hot; brush them off over a tray, not by hand.",
+    "Wear a dust mask when sifting."
+   ],
+   "eras": [
+    "medieval",
+    "renaissance",
+    "arts-crafts",
+    "modernist",
+    "modern"
+   ],
+   "related": [
+    "enamel-colour-silver",
+    "enamel-colour-gold",
+    "enamel-foil-grounds",
+    "enamel-test-tiles"
+   ],
+   "prereqs": [
+    "enamel-basics"
+   ],
+   "practice": [
+    "Fire one transparent blue over bare copper, over flux, over white and over silver foil on one tile.",
+    "Fire copper flux thin and short, then thick and long, and compare the colour.",
+    "Try a transparent red straight on copper and over foil, and see the difference."
+   ],
+   "checks": [
+    "You can predict the shift of each transparent you own on copper.",
+    "Reds and pinks on your copper pieces sit on foil, flux or white.",
+    "Edges show no dark copper halo."
+   ],
+   "why": "Transparent enamel is a glass that can dissolve metal oxides. Copper oxide formed during heating migrates into the lower part of the glass and colours it, just as copper is used to colour glass green, blue or red. The more heat and time, the more oxide dissolves, which is why thicker, longer-fired flux on copper goes darker and warmer.",
+   "variations": [
+    "Gilding metal (95 Cu / 5 Zn): behaves much like copper but slightly warmer; gold-ruby reds look better on it than on copper.",
+    "Copper with fine silver plating or a silver foil ground to get silver-like colour cheaply.",
+    "Deliberate oxide effects: fire-scale painting and scraped sgraffito through opaques."
+   ],
+   "figs": [
+    {
+     "cap": "One transparent blue over four grounds on copper.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        14,
+        40,
+        70,
+        90
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        14,
+        40,
+        70,
+        90
+       ],
+       "f": "#2A5F6A",
+       "o": 0.85
+      },
+      {
+       "r": [
+        90,
+        40,
+        70,
+        90
+       ],
+       "f": "#C08040"
+      },
+      {
+       "r": [
+        90,
+        40,
+        70,
+        90
+       ],
+       "f": "#3F6FA0",
+       "o": 0.7
+      },
+      {
+       "r": [
+        166,
+        40,
+        70,
+        90
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "r": [
+        166,
+        40,
+        70,
+        90
+       ],
+       "f": "#4060C0",
+       "o": 0.6
+      },
+      {
+       "r": [
+        242,
+        40,
+        70,
+        90
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        242,
+        40,
+        70,
+        90
+       ],
+       "f": "#2F4FC0",
+       "o": 0.6
+      },
+      {
+       "t": "bare Cu",
+       "x": 49,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "over flux",
+       "x": 125,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "over white",
+       "x": 201,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "over foil",
+       "x": 277,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "green-teal",
+       "x": 49,
+       "y": 148,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "warm blue",
+       "x": 125,
+       "y": 148,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bright, flat",
+       "x": 201,
+       "y": 148,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "brilliant",
+       "x": 277,
+       "y": 148,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Swatch from above, cross-section below. Transparent enamel needs enough body to cover the copper evenly. A thin coat lets the copper's oxide show through as dark mottling.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        100,
+        140,
+        16
+       ],
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "r": [
+        15,
+        88,
+        140,
+        12
+       ],
+       "f": "blue",
+       "s": "blue",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "r": [
+        55,
+        36,
+        60,
+        36
+       ],
+       "f": "blue",
+       "s": "gold",
+       "w": 1.5,
+       "o": 0.85
+      },
+      {
+       "t": "two even coats",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "clean, deep colour",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        100,
+        140,
+        16
+       ],
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "p": "M185 100 L185 95 Q205 92 220 98 L220 100 Z",
+       "f": "blue",
+       "s": "blue",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "p": "M233 100 Q245 94 265 96 Q275 97 279 100 Z",
+       "f": "blue",
+       "s": "blue",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "p": "M293 100 Q305 95 325 96 L325 100 Z",
+       "f": "blue",
+       "s": "blue",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "r": [
+        225,
+        36,
+        60,
+        36
+       ],
+       "f": "blue",
+       "s": "gold",
+       "w": 1.5,
+       "o": 0.85
+      },
+      {
+       "c": [
+        261.1,
+        60.3,
+        4.4
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        277.1,
+        60.2,
+        4.8
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        231.5,
+        53.1,
+        4.8
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        262.4,
+        64.4,
+        2.3
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        253.5,
+        47.4,
+        3.6
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        258.7,
+        41.3,
+        2.7
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        244.0,
+        64.8,
+        4.3
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        238.0,
+        61.7,
+        2.4
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        260.9,
+        44.3,
+        2.0
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "t": "one thin coat",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "copper mottles through",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "transparent enamel on copper flux white silver foil comparison",
+   "pf": [
+    1
+   ]
+  },
+  {
+   "id": "enamel-colour-silver",
+   "discipline": "enamel",
+   "title": "How colours change over fine silver",
+   "level": 3,
+   "time": "2–3 h with tiles",
+   "summary": "Fine silver gives the cleanest, coolest transparents of any common metal, and it never forms firescale. But silver can stain some glasses yellow, and reds, oranges and pinks often go wrong on it. This guide covers choosing silver-friendly colours, silver flux, and fixes for yellowing.",
+   "tools": [
+    "Kiln",
+    "Sifter or wet-packing tools",
+    "Glass brush",
+    "Firing fork",
+    "Test tiles of fine silver"
+   ],
+   "materials": [
+    "Fine silver 0.6–1.0 mm",
+    "Silver flux (clear for silver)",
+    "Transparents",
+    "Depletion pickle and set-up for sterling (if used)"
+   ],
+   "steps": [
+    {
+     "t": "Why silver is special",
+     "d": "Fine silver doesn't oxidise in the kiln, so nothing dark dissolves into the glass. Light passes through a transparent, bounces off the bright silver and comes back through the colour. This gives the clear, jewel-like colour seen in basse-taille and Fabergé-style work.",
+     "f": 0
+    },
+    {
+     "t": "Know the cool colours",
+     "d": "Blues, greens, turquoise and violets look their best on silver: clean, bright and slightly cool. They are the safest colours for a first silver piece."
+    },
+    {
+     "t": "Know the risky colours",
+     "d": "Transparent reds, pinks, oranges and some yellows can react with silver, going yellow, orange-brown or cloudy. Some makers sell reds made for direct use on silver; others need a clear coat underneath. Test every warm colour before using it."
+    },
+    {
+     "t": "Use a silver flux",
+     "d": "A flux made for silver, fired thin, separates the silver from reactive colours. Ordinary copper fluxes can turn yellow on silver. Fire the flux to a smooth gloss, then put reds and pinks over it."
+    },
+    {
+     "t": "Fire low and short",
+     "d": "Silver diffuses into the glass more with heat and time, and that silver stains the glass yellow. Fire transparents on silver at the bottom of their range, about 760–790 °C, and pull them at first gloss."
+    },
+    {
+     "t": "Brighten the surface first",
+     "d": "For the most brilliance, burnish, engrave or bright-cut the silver before enamelling. Engine-turned or hand-engraved patterns under transparents (basse-taille) catch light through the glass. A matte or sandblasted silver gives softer, milkier colour."
+    },
+    {
+     "t": "Handle sterling differently",
+     "d": "Sterling contains 7.5% copper, which oxidises and clouds transparents. Deplete it first: heat and pickle several times until the surface stays white, so the top is nearly fine silver. Then fire a silver flux first, keep below about 790 °C, and use opaques directly if you prefer."
+    },
+    {
+     "t": "Plan for growth",
+     "d": "Silver expands slightly with repeated firings. Fit lids, hinges and bezels after the last firing, not before."
+    }
+   ],
+   "specs": [
+    [
+     "Best colours",
+     "Blues, greens, turquoise, violet"
+    ],
+    [
+     "Risky colours",
+     "Reds, pinks, oranges, some yellows"
+    ],
+    [
+     "Firing",
+     "760–790 °C, pull at first gloss"
+    ],
+    [
+     "Base for reds",
+     "Silver flux, fired thin"
+    ],
+    [
+     "Sterling",
+     "Deplete first · ≤ 790 °C"
+    ],
+    [
+     "Surface",
+     "Bright or engraved for brilliance"
+    ]
+   ],
+   "pitfalls": [
+    "Overfiring: a yellow cast across the whole piece.",
+    "Copper flux used on silver: yellowing at once.",
+    "Reds straight on silver without testing: orange-brown, cloudy.",
+    "Sterling not depleted: grey clouding and firescale shadows under transparents.",
+    "Fingerprints on bright-cut silver: they fire in as smears."
+   ],
+   "tips": [
+    "Japanese-made transparents designed for silver often give clean reds; test before committing.",
+    "A thin wash of silver flux over the whole piece first makes all later colours more predictable.",
+    "Keep fine silver and copper work separate in the kiln and on tools: copper scale on silver shows as black specks.",
+    "Wash transparents thoroughly; fines cloud the glass and hide the silver."
+   ],
+   "safety": [
+    "Depletion pickling uses acid repeatedly: work in a ventilated area with eye protection.",
+    "Wear a mask when sifting and wet-stone under water.",
+    "Silver stays very hot long after firing; use the firing fork and a steel plate."
+   ],
+   "eras": [
+    "renaissance",
+    "georgian",
+    "victorian",
+    "art-nouveau",
+    "modern"
+   ],
+   "related": [
+    "enamel-colour-copper",
+    "enamel-colour-gold",
+    "basse-taille",
+    "guilloche-enamel"
+   ],
+   "prereqs": [
+    "enamel-basics"
+   ],
+   "practice": [
+    "Fire five transparents on fine silver: one row direct, one over silver flux.",
+    "Fire one tile at 760 °C and one at 840 °C with the same colour, and look for yellowing.",
+    "Engrave a small pattern on fine silver and cover it with a transparent blue."
+   ],
+   "checks": [
+    "Transparents show the silver brightly with no yellow cast.",
+    "Reds and pinks are clear and true.",
+    "Sterling pieces show no grey shadows under transparents."
+   ],
+   "why": "Silver doesn't form an oxide layer, so transparents sit on a mirror. But silver ions slowly migrate into hot glass and, as they cool, form tiny silver particles that tint the glass yellow, the same chemistry as the old 'silver stain' used on stained-glass windows. Some red and pink glasses contain colourants that react with silver too. Low, short firings and a barrier of silver flux keep that migration small.",
+   "variations": [
+    "Basse-taille: engraved or chased silver under transparents.",
+    "Guilloché: machine-turned patterns under layered transparents.",
+    "Silver foil on copper as a cheaper silver ground.",
+    "Fine silver cloisonné wire on fine silver: the same colour rules apply in each cell."
+   ],
+   "figs": [
+    {
+     "cap": "Cool colours shine on silver. Warm colours may need a silver flux layer to stay true.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        14,
+        40,
+        140,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        14,
+        40,
+        140,
+        26
+       ],
+       "f": "#2F4FC0",
+       "o": 0.55
+      },
+      {
+       "t": "blue: direct is fine",
+       "x": 84,
+       "y": 57,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        14,
+        72,
+        140,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        14,
+        72,
+        140,
+        26
+       ],
+       "f": "#2FA090",
+       "o": 0.55
+      },
+      {
+       "t": "green: direct is fine",
+       "x": 84,
+       "y": 89,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        166,
+        40,
+        140,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        166,
+        40,
+        140,
+        26
+       ],
+       "f": "#D8A070",
+       "o": 0.7
+      },
+      {
+       "t": "red direct: orange-brown",
+       "x": 236,
+       "y": 57,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        166,
+        72,
+        140,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        166,
+        72,
+        140,
+        26
+       ],
+       "f": "#C0407A",
+       "o": 0.6
+      },
+      {
+       "t": "red over flux: true",
+       "x": 236,
+       "y": 89,
+       "c": "void",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "fire low and short: overfiring yellows everything",
+       "x": 160,
+       "y": 130,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "sterling: deplete first, then silver flux",
+       "x": 160,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Bring up a fine silver skin on sterling before laying transparent enamel. Copper left at the surface oxidises in the kiln and clouds the colour grey.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        25,
+        106,
+        120,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        25,
+        78,
+        120,
+        28
+       ],
+       "f": "blue",
+       "o": 0.55
+      },
+      {
+       "l": [
+        45,
+        112,
+        65,
+        112
+       ],
+       "s": "ink",
+       "w": 1
+      },
+      {
+       "l": [
+        95,
+        112,
+        125,
+        112
+       ],
+       "s": "ink",
+       "w": 1
+      },
+      {
+       "t": "depleted, fine silver skin",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "clear, bright colour",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        195,
+        106,
+        120,
+        14
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        195,
+        78,
+        120,
+        28
+       ],
+       "f": "blue",
+       "o": 0.55
+      },
+      {
+       "c": [
+        225,
+        98,
+        10
+       ],
+       "f": "muted",
+       "o": 0.6
+      },
+      {
+       "c": [
+        270,
+        92,
+        12
+       ],
+       "f": "muted",
+       "o": 0.6
+      },
+      {
+       "c": [
+        297,
+        100,
+        8
+       ],
+       "f": "muted",
+       "o": 0.6
+      },
+      {
+       "t": "sterling not depleted",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "grey clouds in the glass",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "enamel on fine silver transparent colors yellowing silver flux",
+   "pf": [
+    1
+   ]
+  },
+  {
+   "id": "enamel-colour-gold",
+   "discipline": "enamel",
+   "title": "How colours change over gold",
+   "level": 3,
+   "time": "2–3 h with tiles",
+   "summary": "High-karat gold is the finest enamel base: it never oxidises, holds transparents brilliantly and makes warm colours glow. Its yellow tints everything above it, and the alloy matters as much as the karat. Learn which golds to use, how colours shift, and how gold foil gives the same effect on other metals.",
+   "tools": [
+    "Kiln",
+    "Wet-packing tools",
+    "Firing fork",
+    "Small test tiles or scraps of your alloy"
+   ],
+   "materials": [
+    "18–24 ct yellow gold of known alloy",
+    "Gold foil (24 ct) for foil work",
+    "Transparents",
+    "Hard clear flux"
+   ],
+   "steps": [
+    {
+     "t": "Choose an enamelling gold",
+     "d": "22 and 24 ct gold enamel most easily. 18 ct yellow gold alloyed with silver and copper works well, fired no higher than about 815 °C. Ask your supplier for an 'enamelling' alloy: it will be free of zinc and nickel, which cause gassing, bubbles and flaking.",
+     "f": 0
+    },
+    {
+     "t": "Avoid problem alloys",
+     "d": "Most commercial 9–14 ct golds melt too low or contain zinc. Nickel white golds gas badly and flake. Palladium white golds can be enamelled with suitable low-expansion enamels, but test first. Rose golds are high in copper and behave partly like copper, with some oxide."
+    },
+    {
+     "t": "Expect warm shifts",
+     "d": "Gold's yellow shines up through every transparent. Reds and pinks look richer and deeper than on any other metal, which is why traditional ruby reds were made for gold. Yellows and ambers glow. Blues lean slightly green and violets slightly grey-warm."
+    },
+    {
+     "t": "Use warm colours where gold helps",
+     "d": "Ruby, rose, amber and warm green are the classic gold palette. For a cool, clean blue on a gold piece, lay a thin opaque white or a silver foil ground first, or choose a different area of the piece for blues."
+    },
+    {
+     "t": "Fire gently",
+     "d": "Gold doesn't oxidise, so the same thin flux layer that is needed on copper is not usually required. Fire transparents directly, at the lowest temperature that gives gloss. Overfiring can let gold dissolve into some enamels, giving a pinkish or purplish cast."
+    },
+    {
+     "t": "Consider gold foil instead",
+     "d": "24 ct gold foil fused on a fired flux base gives the warmth of gold under transparents for a fraction of the cost, on copper or silver. Transparent reds over gold foil are a historic way to make deep crimson."
+    },
+    {
+     "t": "Protect the bare gold",
+     "d": "High-karat gold is soft. Don't stone hard against bare gold edges; protect them with masking tape or finish them after enamelling with gentle polishing."
+    }
+   ],
+   "specs": [
+    [
+     "Best karats",
+     "22–24 ct; 18 ct Ag/Cu alloy"
+    ],
+    [
+     "Max firing 18 ct",
+     "≈ 815 °C"
+    ],
+    [
+     "Avoid",
+     "Zinc golds, nickel white gold"
+    ],
+    [
+     "Reds",
+     "Deep and rich: the ideal base"
+    ],
+    [
+     "Blues",
+     "Lean slightly green"
+    ],
+    [
+     "Flux",
+     "Usually not needed under transparents"
+    ]
+   ],
+   "pitfalls": [
+    "Using standard 9–14 ct casting gold with zinc: bubbles and flaking.",
+    "Nickel white gold: gassing, flaking.",
+    "Firing 18 ct near its melting range: surface sweating and loss of detail.",
+    "Grinding through to soft gold edges and scratching them.",
+    "Gold-plated copper: the gold diffuses into the copper and the enamel behaves as if on copper."
+   ],
+   "tips": [
+    "Keep offcuts of each alloy you buy and fire a few colours on them; alloys from different makers behave differently.",
+    "A thin coat of transparent over bright-cut gold gives the most fire.",
+    "Gold foil under transparent green gives an emerald glow; under blue it gives a deep teal.",
+    "Record your alloy's composition in the firing log."
+   ],
+   "safety": [
+    "Collect gold filings and stoning sludge; it's valuable and keeps dust down.",
+    "Wear a mask when sifting and IR glasses at the kiln.",
+    "Never use cadmium-bearing solders near enamel; fumes are toxic and the joint fails."
+   ],
+   "eras": [
+    "byzantine",
+    "renaissance",
+    "georgian",
+    "art-nouveau",
+    "edwardian"
+   ],
+   "related": [
+    "enamel-colour-silver",
+    "enamel-colour-copper",
+    "enamel-foil-grounds",
+    "high-karat-gold"
+   ],
+   "prereqs": [
+    "enamel-basics"
+   ],
+   "practice": [
+    "Fire the same transparent red on copper, fine silver and gold foil, and compare.",
+    "Fire a blue on bare gold and over a thin white on gold.",
+    "Fire a tile of 18 ct scrap at 790 and 830 °C and inspect the metal surface."
+   ],
+   "checks": [
+    "Your alloy is known to be enamel-suitable.",
+    "Reds on gold are deep and clear.",
+    "Bare gold edges are crisp and unscratched."
+   ],
+   "why": "Gold neither oxidises nor reacts much with most enamel glasses, so like silver it gives a clean reflective base. But it reflects mainly yellow and red light, so whatever passes through a transparent and back is warmed. That is why reds deepen and blues drift toward green. Zinc and nickel in an alloy can oxidise or gas in the kiln and break the bond.",
+   "variations": [
+    "Gold foil on copper or silver as a cheaper warm ground.",
+    "Plique-à-jour in gold frames.",
+    "Byzantine cloisonné on high-karat gold sheet.",
+    "Guilloché gold under transparents (Fabergé and Edwardian work)."
+   ],
+   "figs": [
+    {
+     "cap": "The same transparent red on three metals.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        14,
+        40,
+        92,
+        90
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        14,
+        40,
+        92,
+        90
+       ],
+       "f": "#2A2020",
+       "o": 0.7
+      },
+      {
+       "r": [
+        114,
+        40,
+        92,
+        90
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        114,
+        40,
+        92,
+        90
+       ],
+       "f": "#D07838",
+       "o": 0.65
+      },
+      {
+       "r": [
+        214,
+        40,
+        92,
+        90
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        214,
+        40,
+        92,
+        90
+       ],
+       "f": "#B04838",
+       "o": 0.7
+      },
+      {
+       "t": "copper",
+       "x": 60,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "fine silver",
+       "x": 160,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "gold",
+       "x": 260,
+       "y": 30,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "brown-black",
+       "x": 60,
+       "y": 148,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "orange cast",
+       "x": 160,
+       "y": 148,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "deep ruby",
+       "x": 260,
+       "y": 148,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Cross-section. Enamel bonds well to high-karat, zinc-free gold. Zinc in casting alloys boils off as gas in the kiln, leaving bubbles and edges that lift and flake.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        100,
+        140,
+        16
+       ],
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "r": [
+        15,
+        84,
+        140,
+        16
+       ],
+       "f": "red",
+       "s": "red",
+       "w": 1,
+       "o": 0.75
+      },
+      {
+       "t": "18–22 ct, zinc-free gold",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "clear, bonded enamel",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        100,
+        140,
+        16
+       ],
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "p": "M185 100 L185 84 L275 84 L275 100 Z",
+       "f": "red",
+       "s": "red",
+       "w": 1,
+       "o": 0.75
+      },
+      {
+       "p": "M281 100 L279 88 L325 76 L325 92 Z",
+       "f": "red",
+       "s": "red",
+       "w": 1,
+       "o": 0.75
+      },
+      {
+       "c": [
+        201,
+        92,
+        3
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        219,
+        90,
+        4
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        237,
+        93,
+        2.5
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        255,
+        91,
+        3.5
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        269,
+        93,
+        2
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "t": "9–14 ct casting gold (zinc)",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bubbles, enamel flakes off",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "enamel on gold transparent red 18k 22k",
+   "pf": [
+    1
+   ]
+  },
+  {
+   "id": "enamel-foil-grounds",
+   "discipline": "enamel",
+   "title": "Foil grounds under transparents",
+   "level": 3,
+   "time": "2–4 h",
+   "summary": "Laying a whole field of fine silver or gold foil under transparent enamel, so a copper piece shines like solid silver or gold. Unlike paillons, which are small cut sparkles, a foil ground covers the design area and becomes the mirror behind the colour.",
+   "tools": [
+    "Kiln",
+    "Sharp scissors or a scalpel",
+    "Tracing paper or tissue",
+    "Fine needle or sandpaper sheets for piercing",
+    "Agate or steel burnisher",
+    "Sable brush",
+    "Firing fork and trivet"
+   ],
+   "materials": [
+    "Fine silver foil (about 0.01 mm)",
+    "24 ct gold foil",
+    "Copper 18–20 ga",
+    "Hard or medium clear flux",
+    "Silver flux",
+    "Gum binder (Klyr-fire or tragacanth)",
+    "Transparents"
+   ],
+   "steps": [
+    {
+     "t": "Prepare the base",
+     "d": "Clean and counter-enamel a copper blank, and fire one or two coats of hard clear flux on the front, making sure the flux reaches every edge. Foil won't stick where there is no glass beneath it.",
+     "f": 0
+    },
+    {
+     "t": "Cut the foil",
+     "d": "Keep foil between its tissue sheets. Trace the shape on the tissue and cut through both with sharp scissors or a scalpel on card. Cut slightly inside the edge of the piece so the foil never reaches bare metal."
+    },
+    {
+     "t": "Pierce it",
+     "d": "Prick the foil all over with a fine needle, or press it between two sheets of fine sandpaper. Air and binder gas escape through the holes during firing. Too few holes and it blisters; too many and it tears."
+    },
+    {
+     "t": "Lay and stick",
+     "d": "Brush a thin coat of gum or a little water on the fired flux. Lift the foil with a slightly damp brush, never fingers, and lay it down. Press it gently through a scrap of tissue so it sits flat."
+    },
+    {
+     "t": "Fire the foil in",
+     "d": "Dry completely, then fire just long enough for the flux beneath to soften and grip the foil, about 45–90 seconds in a hot kiln. Fired hotter and longer the foil goes smoother; cooler and shorter it stays crinkled. Both are useful effects."
+    },
+    {
+     "t": "Burnish if it lifts",
+     "d": "Take the piece out while it's still hot if the foil has bubbled, and press bubbles flat with a burnisher at once. Once cool, burnish the whole foil lightly to make it a brighter mirror."
+    },
+    {
+     "t": "Seal with flux",
+     "d": "Sift a thin coat of silver flux over silver foil, or clear flux over gold, and fire. This protects the foil and separates it from reactive colours. Reds, oranges and some yellows especially need it over silver foil."
+    },
+    {
+     "t": "Lay the transparents",
+     "d": "Wet-pack or sift transparents over the sealed foil in thin coats, firing each. The foil shines through like polished metal. Two or three thin coats give more depth than one thick one."
+    },
+    {
+     "t": "Stone and finish carefully",
+     "d": "If you stone the surface, stop well before the foil; one pass too far exposes it, and exposed foil burns and tarnishes. Refire for a gloss finish."
+    }
+   ],
+   "specs": [
+    [
+     "Silver foil",
+     "Fine silver, ≈ 0.01 mm"
+    ],
+    [
+     "Gold foil",
+     "24 ct only"
+    ],
+    [
+     "Under foil",
+     "Fired hard or medium flux"
+    ],
+    [
+     "Foil firing",
+     "≈ 45–90 s, just to grip"
+    ],
+    [
+     "Over silver foil",
+     "Silver flux before reds/oranges"
+    ],
+    [
+     "Cover",
+     "2–3 thin transparent coats"
+    ]
+   ],
+   "pitfalls": [
+    "Foil reaching the bare rim: it won't bond and lifts.",
+    "Too few pin holes: blisters that burst through later coats.",
+    "Touching foil with fingers: grease fires in as smudges.",
+    "Reds straight on silver foil: yellowing or orange-brown.",
+    "Stoning through to the foil: dark burnt patches.",
+    "Using sterling or low-karat foil: copper in it oxidises."
+   ],
+   "tips": [
+    "Crinkled foil gives a sparkly, faceted look; smooth burnished foil gives a calm mirror. Choose per design.",
+    "Emboss foil on a soft pad with a ballpoint stylus before laying it, for raised patterns under glass.",
+    "Lay a cool colour under silver foil areas in painted work so the edges blend.",
+    "Overlap two foil pieces slightly; the join disappears once fired and covered."
+   ],
+   "safety": [
+    "Foil edges cut skin; handle with a brush.",
+    "Wear a mask when sifting flux over foil.",
+    "Burnishing a just-fired piece: wear kiln gloves and work on a heat-proof block."
+   ],
+   "eras": [
+    "renaissance",
+    "georgian",
+    "victorian",
+    "art-nouveau",
+    "modern"
+   ],
+   "related": [
+    "paillons",
+    "enamel-colour-copper",
+    "enamel-colour-silver",
+    "basse-taille"
+   ],
+   "prereqs": [
+    "enamel-basics",
+    "enamel-colour-copper"
+   ],
+   "practice": [
+    "Lay a silver foil ground on half a copper tile and fire the same transparent over both halves.",
+    "Fire one foil ground short and one long, and compare crinkled and smooth.",
+    "Test three reds over silver foil, with and without a silver flux seal."
+   ],
+   "checks": [
+    "Foil lies flat with no blisters.",
+    "No foil reaches the rim.",
+    "Transparents over the foil are clear and bright.",
+    "No foil exposed after stoning."
+   ],
+   "why": "A transparent enamel only shows its full colour when light comes back up through it. Copper reflects poorly and warms the colour; fine silver and gold reflect strongly and don't oxidise. A thin foil fused to flux gives that reflective surface on a cheap base, and the flux keeps the copper oxide away from it.",
+   "variations": [
+    "Paillons: small cut foil shapes for sparkle.",
+    "Embossed foil ground for relief under glass.",
+    "Foil as the base for silver cloisonné wire on copper.",
+    "Palladium leaf for a cool grey mirror."
+   ],
+   "figs": [
+    {
+     "cap": "Layers of a foil-ground piece, from bottom to top. The foil stops short of the rim.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        50,
+        180,
+        24
+       ],
+       "f": "#2F4FC0",
+       "o": 0.55
+      },
+      {
+       "r": [
+        20,
+        74,
+        180,
+        8
+       ],
+       "f": "#E4E4EA",
+       "o": 0.5
+      },
+      {
+       "r": [
+        30,
+        82,
+        160,
+        5
+       ],
+       "f": "silver"
+      },
+      {
+       "r": [
+        20,
+        87,
+        180,
+        10
+       ],
+       "f": "#C08040",
+       "o": 0.8
+      },
+      {
+       "r": [
+        20,
+        97,
+        180,
+        14
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        20,
+        111,
+        180,
+        10
+       ],
+       "f": "mith",
+       "o": 0.6
+      },
+      {
+       "l": [
+        200,
+        62,
+        222,
+        40
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "transparent colour",
+       "x": 316,
+       "y": 44,
+       "c": "blue",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "l": [
+        200,
+        78,
+        222,
+        62
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "silver flux seal",
+       "x": 226,
+       "y": 66,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        190,
+        84,
+        222,
+        84
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "silver or gold foil",
+       "x": 316,
+       "y": 88,
+       "c": "silver",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "l": [
+        200,
+        92,
+        222,
+        106
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "fired flux",
+       "x": 226,
+       "y": 110,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        200,
+        104,
+        222,
+        128
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "copper",
+       "x": 226,
+       "y": 132,
+       "c": "copper",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        200,
+        116,
+        222,
+        150
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "counter-enamel",
+       "x": 226,
+       "y": 154,
+       "c": "mith",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "foil inset from the edge",
+       "x": 110,
+       "y": 140,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Prick the foil all over with a fine needle before laying it. Gas trapped under unpricked foil swells into blisters that burst through later coats.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        20,
+        114,
+        130,
+        12
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        20,
+        106,
+        130,
+        8
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "l": [
+        30,
+        104,
+        140,
+        104
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "c": [
+        37,
+        104,
+        1.2
+       ],
+       "f": "ink"
+      },
+      {
+       "c": [
+        47,
+        104,
+        1.2
+       ],
+       "f": "ink"
+      },
+      {
+       "c": [
+        57,
+        104,
+        1.2
+       ],
+       "f": "ink"
+      },
+      {
+       "c": [
+        67,
+        104,
+        1.2
+       ],
+       "f": "ink"
+      },
+      {
+       "c": [
+        77,
+        104,
+        1.2
+       ],
+       "f": "ink"
+      },
+      {
+       "c": [
+        87,
+        104,
+        1.2
+       ],
+       "f": "ink"
+      },
+      {
+       "c": [
+        97,
+        104,
+        1.2
+       ],
+       "f": "ink"
+      },
+      {
+       "c": [
+        107,
+        104,
+        1.2
+       ],
+       "f": "ink"
+      },
+      {
+       "c": [
+        117,
+        104,
+        1.2
+       ],
+       "f": "ink"
+      },
+      {
+       "c": [
+        127,
+        104,
+        1.2
+       ],
+       "f": "ink"
+      },
+      {
+       "c": [
+        137,
+        104,
+        1.2
+       ],
+       "f": "ink"
+      },
+      {
+       "r": [
+        20,
+        82,
+        130,
+        20
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "t": "foil pricked all over",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "flat, no trapped air",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        190,
+        114,
+        130,
+        12
+       ],
+       "f": "metal"
+      },
+      {
+       "r": [
+        190,
+        106,
+        130,
+        8
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "p": "M200 104 L220 104 Q230 88 240 104 L270 104 Q280 86 290 104 L310 104",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "r": [
+        190,
+        82,
+        130,
+        20
+       ],
+       "f": "blue",
+       "o": 0.5
+      },
+      {
+       "c": [
+        230,
+        84,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "c": [
+        280,
+        82,
+        5
+       ],
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "no pin holes in foil",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "blisters lift the foil",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "silver foil enamel transparent copper tutorial",
+   "pf": [
+    1
+   ]
+  },
+  {
+   "id": "limoges-layering",
+   "discipline": "enamel",
+   "title": "Limoges-style painted layering",
+   "level": 4,
+   "time": "Days, over 8–30 firings",
+   "summary": "Building a painted enamel picture in many thin layers, as the Limoges workshops did from the late 15th century. The plate is covered in a dark ground, modelled in white, coloured with transparents and foils, and finished with fine painting and gold. Each layer is softer than the one beneath it.",
+   "tools": [
+    "Kiln with precise control",
+    "Fine sable brushes (000–2)",
+    "Palette knife and glass palette or tile",
+    "Needles and quills for enlevage",
+    "Agate mortar and pestle",
+    "Sifter",
+    "Stilts"
+   ],
+   "materials": [
+    "Copper 18–20 ga, slightly domed",
+    "Counter-enamel",
+    "Dark ground: transparent mulberry, deep blue or black",
+    "Opaque white, finely ground (150–325 mesh)",
+    "Transparents",
+    "Painting (overglaze) enamels",
+    "Painting medium (oil- or water-based)",
+    "Silver and gold foil",
+    "Gold paste or liquid gold"
+   ],
+   "steps": [
+    {
+     "t": "Prepare and dome the plate",
+     "d": "Dome a copper plate very slightly; historic Limoges plaques were gently curved, which keeps them stable over many firings. Clean it and fire the counter-enamel and the dark ground together in the first firing.",
+     "f": 0
+    },
+    {
+     "t": "Lay the dark ground",
+     "d": "Sift or wet-pack a dark transparent (mulberry, deep blue) or black over the front. This becomes the shadows of the picture. Fire to full gloss and stone flat."
+    },
+    {
+     "t": "Model in white",
+     "d": "Grind white very fine and mix it with water or medium. Lay it thin where you want shadow and thicker for light: the dark ground shows through thin white as grey. Scratch through the unfired white with a needle (enlevage) to draw dark lines. Fire just to gloss.",
+     "f": 0
+    },
+    {
+     "t": "Build the lights",
+     "d": "Add further thin white layers to the brightest areas, firing each. Many studio painters use five to ten white firings for faces. Each firing must be a little shorter or cooler than the last."
+    },
+    {
+     "t": "Add transparents and foils",
+     "d": "Lay transparents over the modelled white to tint it, and lay foil where you want jewel-like glints: silver under blues and greens, gold under reds. Seal foil with flux, then add colour."
+    },
+    {
+     "t": "Fire from hard to soft",
+     "d": "Every new layer must melt at a lower temperature than the ones below, so it fuses without moving the work beneath. Use harder enamels early and softer ones and painting enamels later. Drop the temperature or time a little with each stage."
+    },
+    {
+     "t": "Paint the fine detail",
+     "d": "Mix painting enamels to a creamy paint with medium. Paint eyes, hair and patterns with a fine brush. Let oil medium burn off on top of the kiln until it stops smoking, then fire low and short, just to a sheen."
+    },
+    {
+     "t": "Add the gold last",
+     "d": "Paint gold paste or liquid gold for borders and highlights. Fire it at the lowest temperature of the whole process so nothing beneath moves. Historically this was mercury gilding; modern gold pastes are safer."
+    },
+    {
+     "t": "Balance the back as you go",
+     "d": "With many front layers, add counter-enamel to the back two or three times through the process to keep the plate balanced."
+    }
+   ],
+   "specs": [
+    [
+     "Plate",
+     "Copper 18–20 ga, slight dome"
+    ],
+    [
+     "Ground",
+     "Dark transparent or black"
+    ],
+    [
+     "White",
+     "Fine ground, 150–325 mesh"
+    ],
+    [
+     "Firings",
+     "Historic ≈ 8–9; studio 12–30+"
+    ],
+    [
+     "Temperature",
+     "Starts ≈ 800 °C, steps down; gold last"
+    ],
+    [
+     "Rule",
+     "Each layer softer than the one below"
+    ]
+   ],
+   "heat": [
+    [
+     "Ground and counter",
+     810,
+     "mith"
+    ],
+    [
+     "White modelling",
+     790,
+     "blue"
+    ],
+    [
+     "Painting enamels",
+     760,
+     "rose"
+    ],
+    [
+     "Gold paste",
+     700,
+     "gold"
+    ]
+   ],
+   "pitfalls": [
+    "Firing every layer at the same heat: early layers flow and blur.",
+    "Thick white in one coat: it cracks or blisters. Build it in thin layers.",
+    "Firing oil medium before it has burnt off: black specks and bubbles.",
+    "Letting the back fall behind: the plate bends partway through.",
+    "Overfiring painting enamels: reds burn out and black lines thin."
+   ],
+   "tips": [
+    "Keep a 'stage plate' alongside the real one, fired with every firing, to see what each step does.",
+    "Lavender or clove oil slows drying for blending; water-based media are easier to burn off.",
+    "Reds burn out fastest; apply them thicker and fire them last among the colours.",
+    "Photograph the piece after each firing; it's the best record of what changed."
+   ],
+   "safety": [
+    "Fine ground enamel is more easily breathed: grind wet and wear a mask.",
+    "Many painting enamels and china paints contain lead or cadmium: never point brushes with your lips.",
+    "Burn off oil media under extraction; the smoke irritates the lungs.",
+    "Never use mercury for gilding."
+   ],
+   "eras": [
+    "renaissance",
+    "victorian"
+   ],
+   "related": [
+    "painted-enamel",
+    "grisaille",
+    "enamel-foil-grounds",
+    "counter-enamelling"
+   ],
+   "prereqs": [
+    "painted-enamel",
+    "enamel-firing-schedules"
+   ],
+   "practice": [
+    "Paint a single shaded sphere in white over black, in four firings.",
+    "Do an enlevage line drawing: scratch through unfired white and fire.",
+    "Add transparent colour and one foil highlight to your sphere."
+   ],
+   "checks": [
+    "Early layers stay crisp after the final firing.",
+    "White modelling shows smooth gradation from grey to white.",
+    "No blisters from medium or foil.",
+    "The plate is still flat or evenly domed."
+   ],
+   "why": "The dark ground shows through white enamel more or less depending on its thickness, so modelling in white over black is like drawing in light. Because each layer is fired at a slightly lower temperature, it fuses while the layers below stay firm. The slight dome and repeated counter-enamelling keep the copper stable through many firings.",
+   "variations": [
+    "Grisaille: only black, white and sometimes gold and flesh tone.",
+    "Full-colour Limoges painting over white ground.",
+    "Modern overglaze painting on a white base coat.",
+    "Miniature painted enamel for jewellery (Geneva and Blois schools)."
+   ],
+   "figs": [
+    {
+     "cap": "Order of a Limoges-style piece, bottom to top. Each later layer is fired a little cooler.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        20,
+        150,
+        140,
+        12
+       ],
+       "f": "copper"
+      },
+      {
+       "t": "1 · copper + counter-enamel",
+       "x": 172,
+       "y": 160,
+       "c": "copper",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "r": [
+        20,
+        128,
+        140,
+        12
+       ],
+       "f": "#3A3040"
+      },
+      {
+       "r": [
+        20,
+        128,
+        140,
+        12
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "2 · dark ground",
+       "x": 172,
+       "y": 138,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "r": [
+        30,
+        106,
+        120,
+        12
+       ],
+       "f": "#F2F2F6",
+       "o": 0.75
+      },
+      {
+       "t": "3 · white, thin → thick",
+       "x": 172,
+       "y": 116,
+       "c": "muted",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "r": [
+        40,
+        84,
+        100,
+        12
+       ],
+       "f": "#4060B0",
+       "o": 0.7
+      },
+      {
+       "t": "4 · transparents + foils",
+       "x": 172,
+       "y": 94,
+       "c": "blue",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "r": [
+        50,
+        62,
+        80,
+        12
+       ],
+       "f": "#C0407A",
+       "o": 0.75
+      },
+      {
+       "t": "5 · painting enamels",
+       "x": 172,
+       "y": 72,
+       "c": "rose",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "l": [
+        60,
+        46,
+        120,
+        46
+       ],
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "t": "6 · gold, lowest firing",
+       "x": 172,
+       "y": 50,
+       "c": "gold",
+       "a": "s",
+       "z": 9
+      },
+      {
+       "t": "hard → soft, hot → cool",
+       "x": 90,
+       "y": 24,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Cross-section. Build white up in thin coats, firing each. One heavy coat traps gas and shrinks unevenly, so it blisters and cracks.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        108,
+        140,
+        12
+       ],
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "r": [
+        15,
+        100,
+        140,
+        8
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "r": [
+        15,
+        92,
+        140,
+        8
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "r": [
+        15,
+        84,
+        140,
+        8
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "thin coats, fired one by one",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "sound, opaque white",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        108,
+        140,
+        12
+       ],
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "r": [
+        185,
+        78,
+        140,
+        30
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M215 78 L219 88 L214 96 L220 108",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M283 78 L279 90 L285 100",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M245 78 Q253 64 261 78",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "c": [
+        253,
+        86,
+        4
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "one thick coat of white",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "cracks and blisters",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "Limoges painted enamel technique grisaille layers",
+   "pf": [
+    1
+   ]
+  },
+  {
+   "id": "reading-test-tiles",
+   "discipline": "enamel",
+   "title": "Reading a colour test tile",
+   "level": 2,
+   "time": "30 min per tile",
+   "summary": "A test tile only helps if you can read what it tells you. This guide walks through a standard banded tile and explains what each zone, thickness and firing shows: fit, colour shift, reactions, firing range and faults.",
+   "tools": [
+    "Daylight lamp",
+    "10× loupe",
+    "Fired test tiles",
+    "Notebook"
+   ],
+   "materials": [
+    "Banded test tiles (bare metal, flux, white, foil zones)",
+    "Spare overfired tile of the same colour"
+   ],
+   "steps": [
+    {
+     "t": "Check the layout",
+     "d": "A useful tile has bands across it: bare metal, clear flux, opaque white and silver foil, with the colour laid across all bands in one coat at one end and two at the other. Each crossing is a separate test.",
+     "f": 0
+    },
+    {
+     "t": "Look in good light",
+     "d": "Read tiles under daylight-balanced light, held at an angle and then flat. Transparents change a lot with the angle of light. Note what you see in each zone in the same order every time."
+    },
+    {
+     "t": "Read the bare-metal band",
+     "d": "This shows how the colour reacts with the metal. On copper, look for warming, browning or dark edges. On silver, look for yellowing or cloudiness. If this band is good, you can use the colour direct."
+    },
+    {
+     "t": "Read the flux band",
+     "d": "Compare with the bare band. If the colour clears up over flux, use a flux base under it on real pieces."
+    },
+    {
+     "t": "Read the white band",
+     "d": "This is the colour at its truest hue, without metal glow. Use it to compare colours with each other and to plan opaque-looking work."
+    },
+    {
+     "t": "Read the foil band",
+     "d": "This shows the brightest the colour can be. A colour that goes yellow or brown only over foil needs a flux seal between it and silver foil."
+    },
+    {
+     "t": "Compare one and two coats",
+     "d": "Thin coats show more of the base, and transparent colours deepen with thickness. If one coat looks mottled, that colour needs two coats minimum. If two coats look nearly black, use it thin or over white."
+    },
+    {
+     "t": "Check the surface",
+     "d": "Under the loupe, a correctly fired coat is smooth and glossy. Orange peel or a sugary grain means underfired. Pits mean dirt, damp enamel or gas from the metal. Fine cracks mean poor fit or a missing counter-enamel."
+    },
+    {
+     "t": "Compare with the overfired tile",
+     "d": "Line up normal and overfired tiles. Colours that changed a lot (reds and pinks often burn out, some whites yellow) need short, careful firings and should go on late in a piece."
+    },
+    {
+     "t": "Write down a verdict",
+     "d": "For each colour, write one line: best ground, coats needed, safe firing, and any warnings. This single line is what you'll actually use at the bench."
+    }
+   ],
+   "specs": [
+    [
+     "Zones",
+     "Bare · flux · white · foil"
+    ],
+    [
+     "Thickness",
+     "1 coat and 2 coats"
+    ],
+    [
+     "Light",
+     "Daylight lamp, flat and angled"
+    ],
+    [
+     "Magnifier",
+     "10× loupe"
+    ],
+    [
+     "Verdict",
+     "Ground, coats, firing, warnings"
+    ]
+   ],
+   "pitfalls": [
+    "Reading tiles under warm indoor light: blues look green, reds look brown.",
+    "Judging transparents from one coat only.",
+    "Ignoring the surface texture and blaming colour for a firing fault.",
+    "Not keeping an overfired tile: you only learn a colour's limit once it ruins a piece.",
+    "Reading tiles fired in someone else's kiln; your results can differ."
+   ],
+   "tips": [
+    "Photograph the tile next to a grey card to compare colours over time.",
+    "Store tiles on a ring or board in maker-number order so you can find them fast.",
+    "Retest when you open a new batch; colours vary between batches.",
+    "A colour that looks dull alone may glow next to its complement; lay neighbouring colours on one tile."
+   ],
+   "safety": [
+    "Handle tile edges with care; fired copper edges can be sharp.",
+    "Keep tiles off the kiln top once cooled; hot ones look identical to cold ones."
+   ],
+   "eras": [
+    "modern"
+   ],
+   "related": [
+    "enamel-test-tiles",
+    "enamel-colour-copper",
+    "enamel-colour-silver",
+    "enamel-firing-schedules"
+   ],
+   "prereqs": [
+    "enamel-test-tiles"
+   ],
+   "practice": [
+    "Read three of your tiles and write a one-line verdict for each.",
+    "Fire one colour on a full banded tile and predict the result before opening the kiln.",
+    "Swap tiles with another enameller and read theirs."
+   ],
+   "checks": [
+    "Each tile has a written one-line verdict.",
+    "You can tell a firing fault from a colour fault.",
+    "You know which colours need flux, white or foil."
+   ],
+   "why": "A transparent's look depends on what's behind it, how thick it is and how hot it was fired. A banded tile changes one thing at a time across a single firing, so any difference you see between zones comes from the ground or the thickness, not from the kiln.",
+   "variations": [
+    "Strip tiles for quick checks of one ground.",
+    "Domed tiles that hang on a ring.",
+    "Combination tiles that test one colour over another.",
+    "Firing-range tiles: one colour fired at three temperatures."
+   ],
+   "figs": [
+    {
+     "cap": "A banded test tile. The colour runs across four grounds, thin at the left and thick at the right.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        30,
+        30,
+        260,
+        26
+       ],
+       "f": "copper"
+      },
+      {
+       "t": "bare",
+       "x": 24,
+       "y": 47,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        30,
+        56,
+        260,
+        26
+       ],
+       "f": "#C08040"
+      },
+      {
+       "t": "flux",
+       "x": 24,
+       "y": 73,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        30,
+        82,
+        260,
+        26
+       ],
+       "f": "#F2F2F6"
+      },
+      {
+       "t": "white",
+       "x": 31,
+       "y": 99,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        30,
+        108,
+        260,
+        26
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "foil",
+       "x": 24,
+       "y": 125,
+       "c": "muted",
+       "a": "e",
+       "z": 9
+      },
+      {
+       "r": [
+        30,
+        30,
+        130,
+        104
+       ],
+       "f": "#2FA090",
+       "o": 0.35
+      },
+      {
+       "r": [
+        160,
+        30,
+        130,
+        104
+       ],
+       "f": "#2FA090",
+       "o": 0.7
+      },
+      {
+       "t": "1 coat",
+       "x": 95,
+       "y": 152,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "2 coats",
+       "x": 225,
+       "y": 152,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "each crossing is a separate test",
+       "x": 160,
+       "y": 172,
+       "c": "ember",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    },
+    {
+     "cap": "Judge tiles by daylight or a daylight-balanced lamp. Warm indoor light shifts the colours: blues read green and reds read brown.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        17,
+        40,
+        56,
+        60
+       ],
+       "f": "blue",
+       "s": "steel",
+       "w": 2,
+       "o": 0.35
+      },
+      {
+       "l": [
+        45,
+        40,
+        45,
+        100
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "l": [
+        17,
+        70,
+        73,
+        70
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "r": [
+        95,
+        66,
+        50,
+        40
+       ],
+       "f": "blue",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "t": "read in daylight",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "blue reads true",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        215,
+        62,
+        14
+       ],
+       "f": "ember",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "r": [
+        209,
+        76,
+        12,
+        10
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        215,
+        40,
+        215,
+        32
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        195,
+        62,
+        187,
+        62
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        235,
+        62,
+        243,
+        62
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        201,
+        48,
+        195,
+        42
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        229,
+        48,
+        235,
+        42
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        265,
+        66,
+        50,
+        40
+       ],
+       "f": "green",
+       "s": "silver",
+       "w": 1.5,
+       "o": 0.8
+      },
+      {
+       "t": "read under a warm bulb",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "the same blue looks green",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
+    }
+   ],
+   "vq": "reading enamel test tile color chart",
+   "pf": [
+    1
+   ]
+  }
+ ]
+}

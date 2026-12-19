@@ -75,10 +75,13 @@
    ],
    "tips": [
     "Make a one-page safety sheet for your bench and pin it up.",
-    "Know where your local hazardous waste drop-off is for spent chemicals."
+    "Know where your local hazardous waste drop-off is for spent chemicals.",
+    "Keep a clear walkway to the door and never leave a lit torch unattended.",
+    "Keep a small first aid kit with burn gel and plasters at the bench, and a fire extinguisher by the door."
    ],
    "safety": [
-    "If you smell gas, turn it off at the bottle, ventilate and don't light anything."
+    "If you smell gas, turn it off at the bottle, ventilate and don't light anything.",
+    "Keep a fire extinguisher and a first aid kit within reach of the bench, and know how to use both."
    ],
    "eras": [
     "modern"
@@ -190,9 +193,127 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad at the polishing motor: hair tied back, no gloves, work below the wheel's centre. Loose hair, gloves or chains get caught and pulled in.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ safe",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ catch risk",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        90,
+        28
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "l": [
+        82,
+        90,
+        82,
+        62
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "r": [
+        62,
+        120,
+        26,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "below centre",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        90,
+        28
+       ],
+       "s": "steel",
+       "w": 3
+      },
+      {
+       "p": "M200,60 C220,80 226,70 238,90",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "r": [
+        232,
+        54,
+        26,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "above centre, loose",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "jewelry studio safety torch ventilation"
+   "vq": "jewelry studio safety torch ventilation",
+   "why": "Most bench injuries come from a few predictable hazards: flame, hot metal, chemicals, spinning tools and fumes. A fixed routine such as gas off, goggles on and hair tied back removes the need to remember each risk every time, so safe habits happen even when you are tired or busy.",
+   "variations": [
+    "Use a small butane torch and a fume extractor in a home bench with no gas line.",
+    "Replace acid pickle with a citric acid pickle in a shared or family space.",
+    "Set up a separate dust-free area for polishing, with a dust collector, away from the soldering station."
+   ]
   },
   {
    "id": "metals-and-alloys",
@@ -204,10 +325,12 @@
    "tools": [
     "Calliper",
     "Scales",
-    "Test kit for precious metals (optional)"
+    "Test kit for precious metals (optional)",
+    "Magnet (to spot steel and some plated pieces)"
    ],
    "materials": [
-    "Small samples of copper, brass, sterling silver and gold"
+    "Small samples of copper, brass, sterling silver and gold",
+    "Labels or a marker for sample tags"
    ],
    "steps": [
     {
@@ -286,6 +409,8 @@
    "tips": [
     "Make a sample board of each metal you use, labelled with fineness and weight.",
     "Weigh pieces before and after to understand how much metal you remove in finishing.",
+    "Keep scrap of each alloy in its own labelled pot so it can be refined or remelted cleanly.",
+    "A small magnet in your kit sorts out steel and some base metals quickly, since silver, gold and copper are not magnetic.",
     "Gold weight from a silver model: multiply the silver weight by about 1.5 for 18k yellow, 1.25 for 14k and 1.07 for 9k."
    ],
    "safety": [
@@ -301,11 +426,13 @@
    ],
    "practice": [
     "Make a labelled sample board of the metals you use.",
-    "Measure and weigh a copper square and a silver square of the same size, and compare their weights with the specific gravity figures."
+    "Measure and weigh a copper square and a silver square of the same size, and compare their weights with the specific gravity figures.",
+    "Heat small samples of copper, brass and sterling together on the block, and note the order in which they change colour."
    ],
    "checks": [
     "You can name the fineness of sterling and 9k, 14k and 18k gold without looking.",
     "You can predict which of two same-sized pieces will be heavier.",
+    "You can choose the right solder and pickle for each metal you use.",
     "You can say roughly where sterling, 18k yellow and fine gold start to melt."
    ],
    "prereqs": [
@@ -474,9 +601,162 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad: keep scrap of each alloy separate and labelled. Mixing sterling, fine silver and gold scrap ruins the metal for reuse.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ sorted",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ mixed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        70,
+        36,
+        50
+       ],
+       "s": "silver",
+       "w": 2
+      },
+      {
+       "r": [
+        88,
+        70,
+        36,
+        50
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "t": "925",
+       "x": 58,
+       "y": 100,
+       "c": "silver",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "9ct",
+       "x": 106,
+       "y": 100,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "separate, labelled",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        206,
+        70,
+        64,
+        50
+       ],
+       "s": "muted",
+       "w": 2
+      },
+      {
+       "c": [
+        220,
+        100,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        232,
+        108,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        246,
+        96,
+        3
+       ],
+       "f": "copper"
+      },
+      {
+       "c": [
+        258,
+        106,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "c": [
+        240,
+        88,
+        3
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "mixed: unusable",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "jewelry metals explained sterling gold karat",
+   "why": "Pure metals are soft, so jewellers add other metals to make alloys that are harder, change colour or melt at a lower temperature. Knowing what is in an alloy tells you how it will behave when you heat it, hammer it, solder it or wear it.",
+   "variations": [
+    "Use Argentium or another firescale-resistant sterling for pieces that need a lot of heating.",
+    "Use fine silver for fused work and bezels where softness helps.",
+    "Use palladium white gold instead of nickel white gold for people with nickel allergies."
+   ],
    "heat": [
     [
      "Sterling starts to melt",
@@ -514,7 +794,8 @@
     "Scales"
    ],
    "materials": [
-    "Notebook"
+    "Notebook",
+    "Ring size chart and alloy specific gravity table"
    ],
    "steps": [
     {
@@ -567,7 +848,9 @@
    ],
    "tips": [
     "Write each calculation in your notebook next to the sketch of the piece.",
-    "Weigh finished pieces and compare with your estimate to learn how accurate you are."
+    "Weigh finished pieces and compare with your estimate to learn how accurate you are.",
+    "Add 10 to 15 percent to metal estimates to cover sawing, filing and casting losses.",
+    "Keep a small table of ring size circumferences and metal densities taped inside your notebook for quick reference."
    ],
    "safety": [],
    "eras": [
@@ -580,11 +863,13 @@
    ],
    "practice": [
     "Calculate the blank length for rings in sizes 5, 7 and 9 in 1.5 mm metal, then make one and check its size.",
-    "Calculate the weight of a 30 × 30 × 1 mm square in copper, silver and 18k gold, then weigh a real copper one."
+    "Calculate the weight of a 30 × 30 × 1 mm square in copper, silver and 18k gold, then weigh a real copper one.",
+    "Work out how much 0.8 mm wire you need for 50 jump rings of 5 mm inside diameter, then wind and cut them and compare."
    ],
    "checks": [
     "Your ring comes out within a quarter size of your target.",
-    "Your weight estimates are within about 5% of the real weight."
+    "Your weight estimates are within about 5% of the real weight.",
+    "You can work out the blank length for a ring of any size and thickness from the formula."
    ],
    "prereqs": [
     "measuring-marking"
@@ -666,9 +951,105 @@
        "z": 11
       }
      ]
+    },
+    {
+     "cap": "Good vs bad blank length: (inner diameter + thickness) × π. Measuring the inner circle only makes the ring a size or more too small.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ correct",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ short",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        26
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "l": [
+        56,
+        100,
+        108,
+        100
+       ],
+       "s": "muted",
+       "w": 1,
+       "d": true
+      },
+      {
+       "t": "ID + thickness",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        20
+       ],
+       "s": "silver",
+       "w": 6
+      },
+      {
+       "t": "ID only: too small",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "jewelry ring blank length calculation"
+   "vq": "jewelry ring blank length calculation",
+   "why": "Metal is bought by weight and fitted by length, so a few simple formulas turn a drawing into a shopping list and a cutting list. Working it out before you cut means you buy the right amount, waste less and get the size right first time.",
+   "variations": [
+    "Use a ring blank chart instead of the formula for quick, common sizes.",
+    "Weigh a wax model and multiply by the metal's specific gravity instead of calculating volume.",
+    "Use a jewellery calculator app, then check its answer by hand once."
+   ]
   },
   {
    "id": "jewellery-drawing",
@@ -736,11 +1117,14 @@
    ],
    "pitfalls": [
     "Drawing only from the front, which hides the depth and fit.",
-    "Designing stones and settings that won't physically fit in the space."
+    "Designing stones and settings that won't physically fit in the space.",
+    "Skipping a scale drawing, so the piece looks right on paper but is far too big or too small when made."
    ],
    "tips": [
     "Photocopy or trace the 1:1 drawing and glue it on the metal as a sawing template.",
-    "Draw the stone first, then the setting around it."
+    "Draw the stone first, then the setting around it.",
+    "Draw three views, front, side and top, so the thickness and depth are clear before you cut metal.",
+    "Use a fine mechanical pencil and a circle template; neat, accurate shapes save time when you transfer them to metal."
    ],
    "safety": [],
    "eras": [
@@ -753,11 +1137,13 @@
    ],
    "practice": [
     "Draw a ring you own in top, front and side views at 2:1, with all measurements.",
-    "Design a pendant, draw it at 1:1, then make it in copper and compare."
+    "Design a pendant, draw it at 1:1, then make it in copper and compare.",
+    "Render a faceted stone and a polished band with shading in pencil, using one light direction for both."
    ],
    "checks": [
     "Someone else could make the piece from your drawing without asking you questions.",
-    "The finished piece matches the drawing's measurements."
+    "The finished piece matches the drawing's measurements.",
+    "Your drawing shows the thickness and depth of every part, not just the outline."
    ],
    "prereqs": [
     "measuring-marking"
@@ -848,9 +1234,120 @@
        "w": 0.8
       }
      ]
+    },
+    {
+     "cap": "Good vs bad drawing: draw the piece life-size, front and side, with measurements. A small sketch hides problems with scale and thickness.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ measured",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ vague",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        62,
+        100,
+        18
+       ],
+       "s": "text",
+       "w": 1.5
+      },
+      {
+       "r": [
+        96,
+        82,
+        12,
+        36
+       ],
+       "s": "text",
+       "w": 1.5
+      },
+      {
+       "t": "18",
+       "x": 62,
+       "y": 126,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "2",
+       "x": 102,
+       "y": 126,
+       "c": "muted",
+       "a": "m",
+       "z": 8
+      },
+      {
+       "t": "two views, sized",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        8
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "tiny sketch only",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "jewelry design drawing technical sketch"
+   "vq": "jewelry design drawing technical sketch",
+   "why": "A drawing lets you make your mistakes on paper, where they cost nothing. Drawing at actual size in three views shows depth, thickness and fit that a single sketch hides, so problems with stones, settings and proportions show up before any metal is cut.",
+   "variations": [
+    "Draw on graph paper with a fixed scale for quick, accurate layouts.",
+    "Make a paper or card model to check size and comfort on the body.",
+    "Draw digitally on a tablet with layers for the stones, metal and measurements."
+   ]
   },
   {
    "id": "gem-durability",
@@ -862,10 +1359,12 @@
    "tools": [
     "Loupe",
     "Gem reference chart",
-    "Heat-shield gel"
+    "Heat-shield gel",
+    "Penlight for checking inclusions"
    ],
    "materials": [
-    "Notebook for stone records"
+    "Notebook for stone records",
+    "Small parcel of mixed practice stones"
    ],
    "steps": [
     {
@@ -946,6 +1445,8 @@
    "tips": [
     "If you're not sure what a stone is, treat it as fragile.",
     "Keep a chart by the bench of stones that must come out before heat or cleaning.",
+    "Organic gems such as pearl, coral and amber must never meet heat, pickle or ultrasonic cleaners.",
+    "Wrap set stones in a damp paper towel or use heat-shield paste when you must solder nearby and cannot remove them.",
     "Everyday dust is mostly quartz (Mohs 7), so anything softer than 7 slowly dulls in a ring.",
     "Moissanite (about 9.25) and cubic zirconia (about 8–8.5) are good practice stones; CZ chips more easily than it looks."
    ],
@@ -961,11 +1462,13 @@
    "practice": [
     "Make a chart of 15 common stones with their hardness and whether they can take heat, pickle, ultrasonic and steam.",
     "Look at five stones under a loupe and note any chips, inclusions or signs of treatment.",
+    "Sort a mixed bag of ten stones into safe for the torch, safe for pickle only, and keep cool, then check each against a reference.",
     "Sort ten stones into three groups: safe to heat in place, take out for heat, take out for anything at all."
    ],
    "checks": [
     "You can say, without looking, which stones must come out before soldering.",
-    "You can name a suitable setting for a soft stone and for a pointed stone."
+    "You can name a suitable setting for a soft stone and for a pointed stone.",
+    "You can name the stones that must not go in an ultrasonic or steam cleaner."
    ],
    "prereqs": [
     "bezel-setting"
@@ -1159,9 +1662,107 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad stone choice: a hard, tough stone for an everyday ring. Soft stones such as opal or pearl in a daily ring scratch and wear quickly.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ durable",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ soft",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        112,
+        24
+       ],
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "p": "M70,90 L94,90 L88,80 L76,80 Z",
+       "f": "mith"
+      },
+      {
+       "t": "sapphire: daily wear",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        112,
+        24
+       ],
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "p": "M226,90 Q238,72 250,90 Z",
+       "f": "#E0D8F0"
+      },
+      {
+       "p": "M232,84 l4,4 M240,80 l3,5",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "opal: scratched",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "gemstone hardness toughness jeweler setting"
+   "vq": "gemstone hardness toughness jeweler setting",
+   "why": "Hardness, toughness and stability are three different things. A hard stone resists scratching but may still split along cleavage, and a stable stone can still be ruined by heat or chemicals if it has been treated. Knowing all three tells you which bench processes each stone can survive.",
+   "variations": [
+    "Keep a printed stone care chart by the bench and check it before every job.",
+    "Set fragile stones last, after all soldering and pickling are done.",
+    "Use a cold connection or a tube setting so a heat-sensitive stone never meets the torch."
+   ]
   },
   {
    "id": "tool-maintenance",
@@ -1233,10 +1834,13 @@
    ],
    "tips": [
     "Spend five minutes at the end of each day cleaning and putting tools away.",
-    "Keep a set of polished tools only for finishing work."
+    "Keep a set of polished tools only for finishing work.",
+    "Wipe steel tools with a light oil before storing them in a damp workshop to stop rust.",
+    "Store files apart from each other in a rack or roll; files rubbing together dull their teeth quickly."
    ],
    "safety": [
-    "Polish tools with the same care as jewellery: hold them below the centre of the mop and keep long hair tied back."
+    "Polish tools with the same care as jewellery: hold them below the centre of the mop and keep long hair tied back.",
+    "Wear eye protection when grinding or sharpening tools; sparks and grit fly towards you."
    ],
    "eras": [
     "modern"
@@ -1248,7 +1852,8 @@
    ],
    "practice": [
     "Polish the face of your planishing hammer and a dapping punch to a mirror finish.",
-    "Clean and sort your files and burs into racks."
+    "Clean and sort your files and burs into racks.",
+    "Dress a worn bench pin: file a fresh V and a sloped side, then saw a test piece and compare."
    ],
    "checks": [
     "Your hammer face reflects your eye clearly with no scratches.",
@@ -1705,9 +2310,129 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad hammer faces: a polished, dent-free face leaves a clean surface. Every nick in a hammer face prints into every blow.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ polished",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ nicked",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        54,
+        70,
+        56,
+        40
+       ],
+       "f": "steel"
+      },
+      {
+       "l": [
+        54,
+        110,
+        110,
+        110
+       ],
+       "s": "text",
+       "w": 2.5
+      },
+      {
+       "r": [
+        30,
+        124,
+        104,
+        12
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "polished face",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        210,
+        70,
+        56,
+        40
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M210,110 L224,110 L228,104 L232,110 L248,110 L252,106 L256,110 L266,110",
+       "s": "muted",
+       "w": 2.5
+      },
+      {
+       "r": [
+        186,
+        124,
+        104,
+        12
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "nicked: marks the work",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "jeweler tool maintenance care"
+   "vq": "jeweler tool maintenance care",
+   "why": "Every mark on a tool is copied onto the metal. A polished hammer face leaves a polished surface, a nicked plier jaw leaves a nick, and a clogged file skates instead of cutting. Looking after tools is the quickest way to cut finishing time.",
+   "variations": [
+    "Keep a separate set of tools for platinum or gold to avoid contamination.",
+    "Use a file card and chalk to stop soft metals clogging files.",
+    "Send burs and saw blades for resharpening, or replace them on a schedule."
+   ]
   },
   {
    "id": "quality-control",
@@ -1783,7 +2508,9 @@
    ],
    "tips": [
     "Write your own checklist and keep it by the bench.",
-    "Look at the piece the next morning with fresh eyes."
+    "Look at the piece the next morning with fresh eyes.",
+    "Run a nylon stocking or tissue over the piece: anything that snags will catch on clothes too.",
+    "Check the piece under a 10x loupe for solder pits, file marks and fire scale before the final polish, while they are still easy to fix."
    ],
    "safety": [],
    "eras": [
@@ -1796,11 +2523,13 @@
    ],
    "practice": [
     "Inspect three pieces you've made with the checklist and write down every fault you find.",
-    "Ask a friend to try your clasps and comment on anything awkward."
+    "Ask a friend to try your clasps and comment on anything awkward.",
+    "Swap a finished piece with a friend and each inspect the other piece blind using a 10x loupe, listing faults by severity."
    ],
    "checks": [
     "Your checklist finds the faults before anyone else does.",
-    "Pieces pass the snag test and the rattle test."
+    "Pieces pass the snag test and the rattle test.",
+    "Stones are tight, claws are smooth and every hallmark or stamp is clear."
    ],
    "prereqs": [
     "filing-finishing",
@@ -2013,9 +2742,113 @@
        "w": 0.6
       }
      ]
+    },
+    {
+     "cap": "Good vs bad final check: inspect under a 10× loupe in good light, turning it every way. A quick glance misses pits, firescale and lifted claws.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ loupe",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ glance",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        92,
+        26
+       ],
+       "s": "text",
+       "w": 3
+      },
+      {
+       "l": [
+        100,
+        110,
+        118,
+        128
+       ],
+       "s": "text",
+       "w": 4
+      },
+      {
+       "c": [
+        82,
+        92,
+        4
+       ],
+       "f": "red"
+      },
+      {
+       "t": "loupe finds the pit",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        92,
+        26
+       ],
+       "s": "muted",
+       "w": 1,
+       "o": 0.4
+      },
+      {
+       "t": "glance: missed",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "jewelry quality control check before delivery"
+   "vq": "jewelry quality control check before delivery",
+   "why": "It is far easier to fix a fault on the bench than after the customer finds it. A fixed checklist, worked through the same way every time, stops you seeing what you expect to see and makes it hard to miss a loose stone, a pit or a sharp edge.",
+   "variations": [
+    "Ask someone else to check your work with fresh eyes.",
+    "Photograph the piece under magnification and inspect the photo.",
+    "Use a checklist app or a printed card for each type of piece."
+   ]
   },
   {
    "id": "repair-intake",
@@ -2087,7 +2920,9 @@
    ],
    "tips": [
     "Use the same form for every job so nothing is forgotten.",
-    "Weigh pieces on intake and return, which shows the metal is all there."
+    "Weigh pieces on intake and return, which shows the metal is all there.",
+    "Photograph each piece on intake, front and back, and note any loose or damaged stones with the customer.",
+    "Give the customer a numbered ticket and attach a matching tag to the piece, so nothing gets mixed up on a busy bench."
    ],
    "safety": [
     "Keep customers' pieces locked away overnight."
@@ -2102,11 +2937,13 @@
    ],
    "practice": [
     "Make your own repair form and take in three pieces from friends or family, filling it in fully.",
-    "Practise explaining the risks of re-tipping a claw in plain words."
+    "Practise explaining the risks of re-tipping a claw in plain words.",
+    "Photograph a piece from three angles at intake and note every existing scratch, so you could prove its condition later."
    ],
    "checks": [
     "Someone else could do the job from your form alone.",
-    "Every piece in your workshop has a matching ticket and photo."
+    "Every piece in your workshop has a matching ticket and photo.",
+    "The customer has signed the ticket, agreeing the work, price and condition of the piece."
    ],
    "prereqs": [
     "gem-durability",
@@ -2237,9 +3074,155 @@
        "w": 1
       }
      ]
+    },
+    {
+     "cap": "Good vs bad intake: note and photograph every chip, worn claw and stamp before you start. Skip it, and old damage looks like yours.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ recorded",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ unrecorded",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        50,
+        54,
+        64,
+        76
+       ],
+       "s": "text",
+       "w": 2
+      },
+      {
+       "l": [
+        58,
+        68,
+        106,
+        68
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        58,
+        80,
+        106,
+        80
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        58,
+        92,
+        106,
+        92
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        58,
+        104,
+        106,
+        104
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "l": [
+        58,
+        116,
+        106,
+        116
+       ],
+       "s": "muted",
+       "w": 1
+      },
+      {
+       "t": "damage recorded",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        206,
+        54,
+        64,
+        76
+       ],
+       "s": "muted",
+       "w": 2,
+       "o": 0.5
+      },
+      {
+       "t": "?",
+       "x": 238,
+       "y": 100,
+       "c": "red",
+       "a": "m",
+       "z": 28
+      },
+      {
+       "t": "no record",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "jewelry repair intake taking in repairs jeweler"
+   "vq": "jewelry repair intake taking in repairs jeweler",
+   "why": "A repair goes wrong more often from a misunderstanding than from a bad solder joint. Recording the condition, the work agreed and the risks before you start protects both you and the customer, and makes the hand-back simple.",
+   "variations": [
+    "Use a numbered envelope and a tear-off ticket system for every job.",
+    "Take photos on a tablet and send a copy to the customer by email.",
+    "Use simple workshop software to track repairs and print job tags."
+   ]
   },
   {
    "id": "v-prong-setting",
@@ -2320,11 +3303,14 @@
    "tips": [
     "Practise on cubic zirconia princess cuts before setting real stones.",
     "Look from the side to check the stone is level before closing.",
+    "Cut the V seat with a hart bur angled to match the stone's corner, not a flat cut.",
+    "Fit the V-prong around the corner before soldering it to the setting, so you can test the angle on the stone.",
     "File the V to a fine knife edge on the inside before soldering; a thick V hides the point and looks heavy.",
     "On a princess cut, the corners are the weak spot: the culet line runs to them, so a corner knock can split the stone."
    ],
    "safety": [
-    "Hold the piece in a ring clamp; pushers can slip."
+    "Hold the piece in a ring clamp; pushers can slip.",
+    "Wear safety glasses when cutting seats with burs; small chips can fly off."
    ],
    "eras": [
     "modern"
@@ -2336,7 +3322,8 @@
    ],
    "practice": [
     "Set a cubic zirconia princess cut in four V-prongs.",
-    "Set a marquise with V-prongs at both points and claws at the sides."
+    "Set a marquise with V-prongs at both points and claws at the sides.",
+    "Fit and solder a V-prong onto a pear-shaped seat in copper, then file it until a CZ point sits fully protected inside it."
    ],
    "checks": [
     "Each point is fully covered by its V-prong.",
@@ -2378,9 +3365,96 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad V-prongs: the stone's point sits right down in the bottom of the V, with metal on both sides. A point short of the V is left bare and chips.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ covered",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ exposed",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M30,96 L104,80 L104,112 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M96,72 L116,96 L96,120",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "point inside the V",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M186,96 L250,80 L250,112 Z",
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "p": "M262,72 L282,96 L262,120",
+       "s": "gold",
+       "w": 5
+      },
+      {
+       "t": "point exposed",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "V-prongs for pointed stones jewelry tutorial"
+   "vq": "V-prongs for pointed stones jewelry tutorial",
+   "why": "The point is the thinnest, most easily chipped part of a fancy-shaped stone. A V-prong wraps metal round both faces of the point, so a knock lands on the metal instead of the stone, and the matched angle spreads the setting pressure along the sides rather than onto the tip.",
+   "variations": [
+    "Cast or buy ready-made V-prong heads and fit them to the mount.",
+    "Use a single claw at each side of the point for a lighter look on less fragile stones.",
+    "Use a full bezel corner on very soft or brittle stones that need more protection."
+   ]
   },
   {
    "id": "bar-setting",
@@ -2460,10 +3534,13 @@
    "tips": [
     "Fit all the stones before closing any bar.",
     "Tapered baguettes need bars at matching angles; measure each one.",
+    "Check the stones from the side as well as from above: tilt shows best in profile.",
+    "Mark each bar and seat with a tiny scribed number, so every stone goes back in the seat it was fitted to.",
     "Bar setting suits tapered baguettes and rounds alike; the open sides let more light in than a channel."
    ],
    "safety": [
-    "Use magnification and a steady block; setting tools slip."
+    "Use magnification and a steady block; setting tools slip.",
+    "Wear safety glasses when cutting bar seats with burs."
    ],
    "eras": [
     "modern"
@@ -2474,7 +3551,9 @@
     "gem-durability"
    ],
    "practice": [
-    "Bar-set a row of five 2.5 mm cubic zirconias in a copper or silver band."
+    "Bar-set a row of five 2.5 mm cubic zirconias in a copper or silver band.",
+    "Cut bar seats for three stones in a strip of brass first, without setting, and check each seat with the stone before cutting the next.",
+    "Set two stones of different sizes between three bars, adjusting the seat heights so the tables line up."
    ],
    "checks": [
     "All the stones are level and in a straight line.",
@@ -2607,9 +3686,184 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad bar setting: bars evenly spaced so every stone is gripped on both sides. One wide gap leaves a stone loose.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        66,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        102,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        138,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        51,
+        100,
+        13
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        87,
+        100,
+        13
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        123,
+        100,
+        13
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "even spacing",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        222,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "r": [
+        266,
+        80,
+        6,
+        40
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        207,
+        100,
+        13
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "c": [
+        247,
+        100,
+        13
+       ],
+       "f": "mith",
+       "o": 0.7
+      },
+      {
+       "t": "wide gap: loose stone",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Bar setting jewelry tutorial"
+   "vq": "Bar setting jewelry tutorial",
+   "why": "Each bar presses down on the girdles of two stones at once, so the stones hold each other in line while the open sides let light in. Even spacing and level seats mean every stone gets the same pressure, so none can rock loose.",
+   "variations": [
+    "Use channel setting for a fully enclosed row.",
+    "Make the bars from the shank itself by sawing slots, instead of soldering separate bars.",
+    "Use tapered bars between graduated stones for an eternity-style band."
+   ]
   },
   {
    "id": "box-clasp",
@@ -2679,10 +3933,13 @@
    ],
    "tips": [
     "Make the tongue last and don't heat it again.",
-    "Keep a few ready-made box clasps to study how they're built."
+    "Keep a few ready-made box clasps to study how they're built.",
+    "File the tongue's spring slightly open so it clicks firmly into the box.",
+    "Test the clasp a few dozen times before setting it, opening and closing it as the wearer will."
    ],
    "safety": [
-    "Ventilate when soldering."
+    "Ventilate when soldering, and let the tiny clasp parts cool before handling: they stay hot longer than they look.",
+    "Let the clasp cool fully before testing the spring with your fingers."
    ],
    "eras": [
     "modern"
@@ -2694,11 +3951,13 @@
    ],
    "practice": [
     "Repair the tongue of a cheap box clasp so it holds firmly.",
-    "Make a box clasp with a figure-8 safety in copper."
+    "Make a box clasp with a figure-8 safety in copper.",
+    "Make only the tongue from 0.5 mm hard sheet, fold it, and test how many opening cycles it survives before it loses spring."
    ],
    "checks": [
     "The clasp clicks closed and stays closed when pulled.",
-    "The figure-8 snaps over its post firmly."
+    "The figure-8 snaps over its post firmly.",
+    "The release button works smoothly with a fingertip, without needing a fingernail."
    ],
    "prereqs": [
     "box-construction",
@@ -2765,9 +4024,106 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Good vs bad tongue: the folded tongue springs open just enough to snap in and hold. A flattened tongue has no spring and falls open.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ springy",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flat",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        60,
+        32
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M90,92 L130,92 L130,100 L96,108",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "sprung V tongue",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        60,
+        32
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M246,94 L286,94 L286,100 L246,100",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "flat: no spring",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Box clasps and safety catches jewelry tutorial"
+   "vq": "Box clasps and safety catches jewelry tutorial",
+   "why": "The tongue is a folded strip of hardened metal that acts as a spring. It compresses as it enters the box and springs open behind the lip, so it stays locked until you press it. It only works if the tongue stays hard, so it is made last and kept away from heat.",
+   "variations": [
+    "Add a figure-8 safety catch or a side lever for valuable bracelets.",
+    "Make a hidden box clasp that continues the pattern of the bracelet.",
+    "Fit a push-button box clasp, where a button on the side releases the tongue."
+   ]
   },
   {
    "id": "sister-hook",
@@ -2844,9 +4200,14 @@
    ],
    "tips": [
     "Work-harden the hooks so they keep their shape.",
-    "Practise in copper before silver."
+    "Practise in copper before silver.",
+    "Polish before riveting, because the inside curves are hard to reach afterwards.",
+    "Make both hooks from the same length of wire and check them back to back, so they match in shape and size."
    ],
-   "safety": [],
+   "safety": [
+    "Wear safety glasses when sawing, filing and soldering; small parts can spring off the bench.",
+    "Hold the small halves in tweezers or a third hand while soldering, never in your fingers, and quench before handling."
+   ],
    "eras": [
     "victorian",
     "modern"
@@ -2857,11 +4218,14 @@
     "piercing-saw"
    ],
    "practice": [
-    "Make a sister hook clasp in copper and fit it to a chain."
+    "Make a sister hook clasp in copper and fit it to a chain.",
+    "Make two more pairs of hooks in copper and compare them: aim for matching halves each time.",
+    "Make a sister hook in 1 mm brass wire with a jump ring that slides over both halves, and check it cannot open on its own."
    ],
    "checks": [
     "The two halves form a neat ring when closed.",
-    "The hooks turn smoothly on the rivet and stay closed when worn."
+    "The hooks turn smoothly on the rivet and stay closed when worn.",
+    "No sharp edges catch on skin or clothing."
    ],
    "prereqs": [
     "cold-connections",
@@ -2917,9 +4281,96 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad sister hook: the two halves line up and close flat with spring. Misaligned halves leave a gap the chain can slip through.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ aligned",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,100 Q50,70 80,70 Q110,70 110,100 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M50,100 Q50,130 80,130 Q110,130 110,100 Z",
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "t": "closed flat",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,100 Q206,70 236,70 Q266,70 266,100 Z",
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M212,108 Q212,138 242,138 Q272,138 272,108 Z",
+       "f": "silver",
+       "o": 0.6
+      },
+      {
+       "t": "misaligned gap",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Sister hook clasps jewelry tutorial"
+   "vq": "Sister hook clasps jewelry tutorial",
+   "why": "Two matching hooks pivot on one rivet. When closed, each hook covers the other's opening, so the clasp forms a closed ring that a chain cannot slip out of. Work-hardened hooks keep their shape and the pivot lets them open smoothly.",
+   "variations": [
+    "Add a small sliding ring or collar over the hooks for extra security.",
+    "Make the hooks from forged wire instead of sawn sheet for a lighter clasp.",
+    "Decorate the outer faces with engraving or texture before riveting."
+   ]
   }
  ]
 }

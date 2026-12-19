@@ -28,6 +28,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
 import com.telchar.codex.ui.components.SystemAlerts
+import com.telchar.codex.ui.components.BenchFeel
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -90,6 +91,7 @@ class Nav(private val c: NavHostController) {
     fun bench(id: String) = c.navigate("bench/$id")
     fun level(n: Int) = c.navigate("level/$n")
     fun achievements() = c.navigate("achievements")
+    fun fix() = c.navigate("fix")
     /** "due" for today's review, or a technique id to drill that guide. */
     fun practice(id: String) = c.navigate("practice/$id")
     fun practiceLog() = c.navigate("practice-log")
@@ -158,13 +160,14 @@ fun TelcharApp() {
             }
             // the padding already holds the status bar, so mark it used: screens that ask for the status bar
             // inset again would otherwise leave a second empty band above every header
-            NavHost(controller, startDestination = "hall", modifier = Modifier.padding(padding).consumeWindowInsets(padding).padding(bottom = floating)) {
+            NavHost(controller, startDestination = "hall", modifier = Modifier.padding(padding).consumeWindowInsets(padding).padding(bottom = floating), enterTransition = { com.telchar.codex.ui.theme.Motion.enter }, exitTransition = { com.telchar.codex.ui.theme.Motion.exit }) {
                 composable("hall") { HallScreen(nav) }
                 composable("tree") { com.telchar.codex.ui.screens.SkillTreeScreen(nav) }
                 composable("achievements") { com.telchar.codex.ui.screens.AchievementsScreen(nav) }
                 composable("codex") { CodexScreen(nav) }
                 composable("ages") { AgesScreen(nav) }
                 composable("search") { SearchScreen(nav) }
+                composable("fix") { com.telchar.codex.ui.screens.FixScreen(nav) }
                 composable("discipline/{id}") { DisciplineScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("technique/{id}") { TechniqueScreen(nav, it.arguments?.getString("id").orEmpty()) }
                 composable("era/{id}") { EraScreen(nav, it.arguments?.getString("id").orEmpty()) }
@@ -182,7 +185,7 @@ fun TelcharApp() {
                 composable("bench/{id}") { com.telchar.codex.ui.screens.BenchModeScreen(nav, it.arguments?.getString("id").orEmpty()) }
             }
         }
-        androidx.compose.foundation.layout.Box(androidx.compose.ui.Modifier.fillMaxSize()) { SystemAlerts() }
+        androidx.compose.foundation.layout.Box(androidx.compose.ui.Modifier.fillMaxSize()) { SystemAlerts(); BenchFeel() }
         com.telchar.codex.ui.components.UpdatePrompt()
     }
 }

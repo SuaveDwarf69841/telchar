@@ -88,11 +88,13 @@
    "tips": [
     "Keep the filling slightly below the frame's top so the edges take the wear.",
     "A plain inner liner makes it more comfortable to wear.",
+    "Make the ring a half size larger than usual: filigree bands are wide and fit tighter.",
     "Make the band a quarter size larger than usual if it has no liner; open bands feel tighter.",
     "A practice band in copper shows you where the panel wants to crack before you use silver."
    ],
    "safety": [
-    "Ventilate when soldering."
+    "Ventilate when soldering: the many small joints mean repeated heating of flux, so keep fresh air moving past the bench.",
+    "Open filigree on a finger catches on fabric and can bend into a sharp edge; finish with a solid inner band."
    ],
    "eras": [
     "modern"
@@ -107,11 +109,14 @@
     "ring-shank"
    ],
    "practice": [
-    "Make a filigree ring in copper, then in silver."
+    "Make a filigree ring in copper, then in silver.",
+    "Make a filigree ring with a solid inner liner and compare its comfort with an unlined one.",
+    "Make a filigree ring band in three short panels soldered end to end, and check the joins are invisible from the outside."
    ],
    "checks": [
     "The ring is round and the filling is secure.",
     "It is the right size.",
+    "No wire ends stick out to catch on clothing.",
     "Pressed between two fingers, the band doesn't flex or click."
    ],
    "figs": [
@@ -205,9 +210,208 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad filigree ring: the fill soldered inside a solid frame wire on each edge. Filigree with no frame bends out of shape on the finger.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ framed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ flimsy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        30
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        82,
+        100,
+        22
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        108.0,
+        100.0,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        104.5632986716189,
+        112.91888358393716,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        95.16172668805224,
+        122.4225099083268,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        82.28069904351496,
+        125.99848472597913,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        69.32546533930666,
+        122.70145746719543,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        59.720892412407366,
+        113.40303566735807,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        56.00606091946386,
+        100.5613653688785,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        59.16302980866928,
+        87.57129160048109,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        68.357217605009,
+        77.86689157567506,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        81.15803373824716,
+        74.01363640649062,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        94.1814334538098,
+        77.03017895127601,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "c": [
+        103.98452943611905,
+        86.11906107381726,
+        3
+       ],
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "framed edges",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M238,70 C270,74 268,128 236,130 C210,128 208,74 238,70 Z",
+       "s": "silver",
+       "w": 1
+      },
+      {
+       "t": "unframed: bent",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Filigree rings jewelry tutorial",
+   "why": "A heavy frame gives a filigree ring its strength and keeps the fine scrolls from bending in wear. Packing the frame tightly and soldering the whole panel flat first means it can be formed into a ring without the lace falling apart.",
+   "variations": [
+    "Build the band as one long panel, then form and solder it round.",
+    "Add a soldered inner liner for comfort and strength.",
+    "Combine a filigree band with a bezel-set stone on top.",
+    "Use oxidised silver to make the lace pattern stand out."
+   ],
    "heat": [
     [
      "Easy solder flows",
@@ -298,11 +502,12 @@
    ],
    "tips": [
     "Sift over clean paper and pour the excess back into the jar.",
-    "Leaves and lace make good natural stencils."
+    "Leaves and lace make good natural stencils.",
+    "Spray the metal lightly with a holding agent first so the enamel powder stays put when you lift the stencil."
    ],
    "safety": [
     "Wear a dust mask when sifting; enamel dust is glass.",
-    "Use tongs and gloves at the kiln."
+    "Use long tongs and heat-resistant gloves at the kiln, and keep your face back from the door when you open it."
    ],
    "eras": [
     "modern"
@@ -318,7 +523,8 @@
    ],
    "practice": [
     "Sift and fire a single colour on five copper discs, from thin to thick, and see which works best.",
-    "Make a two-colour stencil design with a lifted stencil and a sharp edge."
+    "Make a two-colour stencil design with a lifted stencil and a sharp edge.",
+    "Sift one colour through three mesh sizes onto separate discs and compare the evenness of the fired surface."
    ],
    "checks": [
     "The enamel is glossy and smooth with no bare spots or pits.",
@@ -693,9 +899,117 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad sifting: a thin, even layer from a sieve held well above the piece. Too thick crawls and cracks; too thin burns out.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ uneven",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        96,
+        104,
+        12
+       ],
+       "f": "copper"
+      },
+      {
+       "r": [
+        30,
+        90,
+        104,
+        6
+       ],
+       "f": "blue"
+      },
+      {
+       "t": "even thin layer",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        96,
+        104,
+        12
+       ],
+       "f": "copper"
+      },
+      {
+       "p": "M186,96 L186,84 Q210,78 230,90 L250,96 Z",
+       "f": "blue"
+      },
+      {
+       "r": [
+        260,
+        94,
+        30,
+        2
+       ],
+       "f": "blue"
+      },
+      {
+       "t": "thick here, bare there",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Sifted enamel and stencils jewelry tutorial"
+   "vq": "Sifted enamel and stencils jewelry tutorial",
+   "why": "Sifting lays an even layer of dry enamel powder. Stencils block the powder from parts of the surface, so when fired, the enamel fuses only where it landed, building shapes and patterns layer by layer.",
+   "variations": [
+    "Use lace, leaves or cut paper as stencils.",
+    "Sift through finer mesh for even coats on small pieces.",
+    "Layer transparent over opaque for depth.",
+    "Use a spray of gum (Klyr-fire) to hold powder on curved pieces."
+   ]
   },
   {
    "id": "hollow-gold-beads",
@@ -777,10 +1091,12 @@
    "tips": [
     "Add granules or wire at the seam to hide it and add decoration.",
     "Rinse beads in water with baking soda after pickling to neutralise trapped pickle.",
+    "Drill the string hole before soldering the halves together; it also lets air escape while heating.",
     "Ancient hollow beads were often joined by fusing or colloidal soldering, not filled with solder, which is why their seams are so fine."
    ],
    "safety": [
-    "Ventilate when soldering."
+    "Ventilate when soldering, and never heat a sealed bead without a vent hole, because trapped air can burst it.",
+    "Never quench a sealed hollow bead; trapped steam can burst it. Drill the stringing holes first."
    ],
    "eras": [
     "etruscan",
@@ -797,11 +1113,14 @@
     "gold-soldering"
    ],
    "practice": [
-    "Make a pair of matching hollow beads in copper, then in gold."
+    "Make a pair of matching hollow beads in copper, then in gold.",
+    "Decorate a hollow bead with a ring of granules round the seam.",
+    "Make a hollow copper bead with a vent hole and one without (do not heat the sealed one), then compare by weighing them to see how light hollow work is."
    ],
    "checks": [
     "Beads are round with an invisible seam.",
-    "The vent hole is clean and the bead is undented."
+    "The vent hole is clean and the bead is undented.",
+    "Each bead weighs about the same as the others in the batch."
    ],
    "figs": [
     {
@@ -874,9 +1193,116 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad hollow beads: drill a tiny air hole before soldering the halves. Without one, trapped air expands and blows the seam open.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ vented",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ blown",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        82,
+        100,
+        22
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        60,
+        100,
+        104,
+        100
+       ],
+       "s": "void",
+       "w": 1
+      },
+      {
+       "c": [
+        82,
+        78,
+        2
+       ],
+       "f": "void"
+      },
+      {
+       "t": "air hole: sound seam",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        238,
+        100,
+        22
+       ],
+       "f": "gold"
+      },
+      {
+       "p": "M216,100 L224,96 L232,104 L240,96",
+       "s": "void",
+       "w": 2
+      },
+      {
+       "t": "blown seam",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "Hollow gold beads jewelry tutorial",
+   "why": "Two domes soldered rim to rim make a closed, rigid shell that looks solid but uses a fraction of the metal. A vent hole lets air expand and escape during soldering, so the bead doesn't split, and the holes double as the stringing channel.",
+   "variations": [
+    "Texture or granulate the domes before joining.",
+    "Make oval or lentil beads from shallow domes.",
+    "Add soldered tube collars at the holes for strength.",
+    "Fill hollow beads with a little solder for weight and sound."
+   ],
    "heat": null
   },
   {
@@ -893,7 +1319,8 @@
     "Small brush"
    ],
    "materials": [
-    "Separate containers for each metal and karat"
+    "Separate containers for each metal and karat",
+    "Strong magnet for pulling steel from filings"
    ],
    "steps": [
     {
@@ -961,10 +1388,12 @@
    "tips": [
     "Some jewellers keep their bench sweepings and floor mats for years before refining.",
     "Don't reuse very dirty filings in castings; send them to the refiner instead.",
+    "Keep a magnet in the lemel tray to pull out steel filings and bits of broken saw blade.",
     "Keep used sandpaper, polishing mops and vacuum bags in a lidded tub; refiners recover metal from them too."
    ],
    "safety": [
-    "Polishing dust is fine; wear a dust mask when emptying the motor's dust collector."
+    "Polishing dust is fine; wear a dust mask when emptying the motor's dust collector.",
+    "Never refine with acids at home; send scrap to a licensed refiner. Melting mixed lemel can release fumes from solder, cadmium or plated metals."
    ],
    "eras": [
     "modern"
@@ -979,11 +1408,13 @@
    ],
    "practice": [
     "Set up labelled jars for each metal you use and empty your bench tray into them at the end of each day for a week.",
-    "Run a magnet through a jar of filings and see how much steel comes out."
+    "Run a magnet through a jar of filings and see how much steel comes out.",
+    "Weigh your bench scrap jar every week for a month and work out how much metal you lose per piece made."
    ],
    "checks": [
     "No metal is mixed between jars.",
-    "Your floor and lap stay clear of filings at the end of a session."
+    "Your floor and lap stay clear of filings at the end of a session.",
+    "Every jar is labelled with its metal and karat."
    ],
    "figs": [
     {
@@ -1136,9 +1567,180 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad scrap: a bench skin or tray catches every filing, kept separate by metal. Filings swept onto the floor are money lost.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ caught",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ lost",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        110,
+        104,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "p": "M30,120 Q82,146 134,120",
+       "s": "muted",
+       "w": 2
+      },
+      {
+       "c": [
+        70,
+        132,
+        1.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        76,
+        132,
+        1.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        82,
+        132,
+        1.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        88,
+        132,
+        1.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        94,
+        132,
+        1.5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "caught in the skin",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        110,
+        104,
+        10
+       ],
+       "f": "wood"
+      },
+      {
+       "c": [
+        196,
+        132,
+        1.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        214,
+        132,
+        1.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        238,
+        132,
+        1.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        262,
+        132,
+        1.5
+       ],
+       "f": "gold"
+      },
+      {
+       "c": [
+        280,
+        132,
+        1.5
+       ],
+       "f": "gold"
+      },
+      {
+       "t": "lost on the floor",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "jewelry scrap lemel refining",
+   "why": "Every filing and offcut is still precious metal. Kept separate by metal and clean of steel and abrasive, it can be refined back to pure metal, which returns most of its value instead of losing it to the floor or the bin.",
+   "variations": [
+    "Use a bench skin or pull-out tray under the bench pin.",
+    "Keep separate pots for gold, silver and platinum.",
+    "Send polishing sweeps and old buffs to the refiner too.",
+    "Clean scrap can be remelted directly for ingots; dirty lemel should be refined."
+   ],
    "heat": null
   },
   {
@@ -1217,10 +1819,12 @@
    ],
    "tips": [
     "Texture or shape the ring as part of the design.",
-    "Test it on the finished piece before closing the last jump ring."
+    "Test it on the finished piece before closing the last jump ring.",
+    "Make the bar at least a third longer than the ring's inside diameter so it can't slip through."
    ],
    "safety": [
-    "Ventilate when soldering."
+    "Ventilate when soldering, and hold the small bar and ring in tweezers, since they heat up fast and stay hot.",
+    "File the toggle bar ends smooth and round; a sharp bar end scratches the wrist every time the clasp is done up."
    ],
    "eras": [
     "modern"
@@ -1236,7 +1840,8 @@
    ],
    "practice": [
     "Make a toggle clasp for a bracelet and test it.",
-    "Make a decorative toggle with a textured ring."
+    "Make a decorative toggle with a textured ring.",
+    "Make the toggle bar 1 mm longer than the ring and test it; then make it exactly equal and see how easily it slips."
    ],
    "checks": [
     "The bar doesn't slip out of the ring when the bracelet is worn.",
@@ -1338,9 +1943,113 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad toggle: the bar longer than the ring's inside diameter, with a jump ring giving room to turn. A short bar slips through the ring.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ secure",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ slips",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        56,
+        100,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        76,
+        96,
+        50,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "bar longer than ring",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "c": [
+        212,
+        100,
+        16
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "r": [
+        236,
+        96,
+        24,
+        8
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "too short: slips out",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Toggle clasps jewelry tutorial"
+   "vq": "Toggle clasps jewelry tutorial",
+   "why": "The bar passes through the ring end-on, then turns sideways where it is longer than the ring is wide, so it can't slip back through. A little slack at the bar's end lets it tilt to be threaded, and the chain's tension keeps it locked.",
+   "variations": [
+    "Shape the ring and bar to match the piece's design.",
+    "Make heavy toggles as a feature at the front of a necklace.",
+    "Add a small ring or bead stopper so the bar sits square.",
+    "Use a T-bar from twisted or textured wire."
+   ]
   }
  ]
 }

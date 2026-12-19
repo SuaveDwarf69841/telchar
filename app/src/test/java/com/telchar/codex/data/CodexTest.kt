@@ -30,6 +30,12 @@ class CodexTest {
         t.prereqs.forEach { assertTrue("${t.id} needs $it", codex.technique(it) != null && it != t.id) }
     }
 
+    @Test fun fixesResolve() {
+        assertTrue(codex.fixes.size >= 20)
+        assertTrue(codex.fixes.map { it.symptom }.toSet().size == codex.fixes.size)
+        codex.fixes.forEach { f -> f.ids.forEach { assertTrue("${f.symptom} links to $it", codex.technique(it) != null) } }
+    }
+
     @Test fun pathsResolve() = codex.paths.forEach { p ->
         p.steps.forEach { assertTrue("${p.id} has $it", codex.technique(it) != null) }
     }

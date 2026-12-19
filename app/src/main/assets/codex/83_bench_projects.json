@@ -75,10 +75,12 @@
    ],
    "tips": [
     "Make a set in different wires and finishes: polished, hammered, oxidised.",
-    "Twisted wire hides the joint best."
+    "Twisted wire hides the joint best.",
+    "Make all the rings in a stack at the same size, then try them on together before final polishing."
    ],
    "safety": [
-    "Hold small rings in tweezers when soldering, not fingers."
+    "Hold small rings in tweezers when soldering, not fingers.",
+    "Saw thin ring blanks over a catch tray; small offcuts spring off the bench pin and are easy to step on."
    ],
    "eras": [
     "roman",
@@ -95,7 +97,8 @@
    ],
    "practice": [
     "Make a set of three rings of the same size with different widths and textures.",
-    "Check all three on the mandrel side by side."
+    "Check all three on the mandrel side by side.",
+    "Make three thin stacking bands that sit flush together, checking no gaps show when they are stacked on the mandrel."
    ],
    "checks": [
     "All the rings are the same size and stack without gaps.",
@@ -175,9 +178,92 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad rounding: flip the ring on the tapered mandrel as you tap so both edges stay the same size. Tapping one way only makes a cone.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flipped",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ one side",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        50,
+        80,
+        64,
+        40
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "parallel sides",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,80 L270,80 L262,120 L214,120 Z",
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "t": "conical: not flipped",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Stacking rings from wire jewelry tutorial"
+   "vq": "Stacking rings from wire jewelry tutorial",
+   "why": "A thin ring is only as good as its one joint. Flush, gap-free ends let a tiny piece of solder fill the seam invisibly, and hammering on the mandrel from both sides keeps the ring round and parallel instead of tapered.",
+   "variations": [
+    "Twist two wires together before forming for a rope stacker.",
+    "Hammer the wire flat or texture it for a sparkly band.",
+    "Add a tiny bezel-set stone or a ball of fused silver to a plain band.",
+    "Make sets in silver, copper and brass for a mixed-metal stack."
+   ]
   },
   {
    "id": "pick-soldering",
@@ -248,10 +334,12 @@
    ],
    "tips": [
     "Keep the pick tip clean; file it bright if solder starts to stick.",
-    "Pick soldering is ideal for findings like posts and bails on finished pieces."
+    "Pick soldering is ideal for findings like posts and bails on finished pieces.",
+    "Heat the solder into a ball on the block first, then pick it up while it is still molten."
    ],
    "safety": [
-    "The pick gets hot; hold it by the handle only."
+    "The pick gets hot; hold it by the handle only.",
+    "A titanium pick tip gets hot enough to burn instantly; rest it on a stand, never on the bench or in your lap."
    ],
    "eras": [
     "modern"
@@ -266,7 +354,8 @@
    ],
    "practice": [
     "Solder ten jump rings closed using a solder pick.",
-    "Solder a small ring onto a sheet in a hard-to-reach spot."
+    "Solder a small ring onto a sheet in a hard-to-reach spot.",
+    "Melt small solder balls on the block, then pick one up and place it on a seam, ten times in a row, without dropping any."
    ],
    "checks": [
     "Solder flows to exactly where you placed it.",
@@ -337,9 +426,155 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad pick soldering: heat the work first; when it's hot enough the ball leaves the pick and flows into the joint. On cold work the ball just sits on top.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ flowed",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ sitting",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        100,
+        50,
+        20
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        84,
+        100,
+        50,
+        20
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "l": [
+        82,
+        100,
+        82,
+        120
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        82,
+        96,
+        110,
+        60
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "flowed into the seam",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        100,
+        50,
+        20
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "r": [
+        240,
+        100,
+        50,
+        20
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "c": [
+        238,
+        96,
+        5
+       ],
+       "f": "gold"
+      },
+      {
+       "l": [
+        238,
+        90,
+        266,
+        60
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "t": "ball sitting: work cold",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "pick soldering jewelry"
+   "vq": "pick soldering jewelry",
+   "why": "Solder balled up on a titanium pick won't stick to the pick, because titanium doesn't alloy with silver solder. When the ball touches hot, fluxed work, it wets the metal and is pulled straight into the joint by capillary action.",
+   "variations": [
+    "Pick-solder jump rings closed on chains without a solder chip falling off.",
+    "Use a fine pick for small findings and a larger one for heavier joints.",
+    "Combine with paste solder for production work.",
+    "A sharpened tungsten rod works as an alternative to titanium."
+   ]
   },
   {
    "id": "locket-making",
@@ -418,10 +653,12 @@
    ],
    "tips": [
     "Use stop-off (rouge or correction fluid) on the hinge pin area while soldering.",
-    "Make both halves as one shape and saw them apart for a perfect match."
+    "Make both halves as one shape and saw them apart for a perfect match.",
+    "Make the bezel for the photo or glass before closing the locket, so you can still reach inside."
    ],
    "safety": [
-    "Drill air holes in each half before soldering anything closed."
+    "Drill air holes in each half before soldering anything closed.",
+    "Hinge pins and spring wire are tiny and sharp; snip them over a tray with the cutter facing down."
    ],
    "eras": [
     "georgian",
@@ -438,11 +675,14 @@
     "box-construction"
    ],
    "practice": [
-    "Make an oval copper locket with a working hinge and catch."
+    "Make an oval copper locket with a working hinge and catch.",
+    "Make a round silver locket with a glass-covered photo frame inside.",
+    "Make just the two domed halves of a locket and file the rims until they meet with no gap all the way round."
    ],
    "checks": [
     "The locket opens and closes with a firm catch.",
-    "Front and back line up exactly."
+    "Front and back line up exactly.",
+    "The hinge turns smoothly and the halves don't wobble when open."
    ],
    "figs": [
     {
@@ -548,9 +788,102 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad locket: the bezel rims match so the halves close tight and even. Rims of different heights leave a gap and the clasp won't hold.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tight",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ gapped",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,96 Q82,60 114,96 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M50,100 Q82,136 114,100 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "t": "closes tight",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,92 Q238,56 270,92 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M206,102 Q238,138 270,102 Z",
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M266,92 L270,102",
+       "s": "red",
+       "w": 1
+      },
+      {
+       "t": "gap at the rim",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Making a locket jewelry tutorial"
+   "vq": "Making a locket jewelry tutorial",
+   "why": "A locket depends on its hinge and catch working together. Two matching trays share one hinge axis, so if the hinge line is straight and the halves are made as a pair, they meet edge to edge and close neatly every time.",
+   "variations": [
+    "Oval, round and heart lockets all use the same hinge-and-catch method.",
+    "Fit glass or acetate covers inside to protect photos.",
+    "Engrave or enamel the front for decoration.",
+    "Use a hidden friction catch instead of a visible clasp."
+   ]
   },
   {
    "id": "roll-printing",
@@ -562,7 +895,8 @@
    "tools": [
     "Rolling mill",
     "Torch for annealing",
-    "Card or brass sheet to sandwich the pack"
+    "Card or brass sheet to sandwich the pack",
+    "Annealing pan and pickle pot"
    ],
    "materials": [
     "Annealed sheet, 0.6–1.0 mm",
@@ -620,10 +954,12 @@
    ],
    "tips": [
     "Keep a record of the mill setting for each texture.",
-    "Use hard textures such as steel mesh only between brass plates, to protect the rollers."
+    "Use hard textures such as steel mesh only between brass plates, to protect the rollers.",
+    "Anneal the metal before printing: soft metal takes a much deeper, sharper texture."
    ],
    "safety": [
-    "Keep fingers clear of the rollers, and never feed by hand right up to the gap."
+    "Keep fingers clear of the rollers, and never feed by hand right up to the gap.",
+    "Anneal and pickle sheet before printing, then rinse it well; acid left on the metal corrodes the mill rollers and can spit when rolled."
    ],
    "eras": [
     "modern"
@@ -638,11 +974,13 @@
    ],
    "practice": [
     "Roll-print three textures (fabric, paper, leaves) on annealed copper.",
-    "Roll-print the same texture with different roller settings."
+    "Roll-print the same texture with different roller settings.",
+    "Roll-print a texture onto only half of a copper strip using a paper mask, and check the edge between textured and smooth."
    ],
    "checks": [
     "The texture is crisp and even across the whole piece.",
-    "The metal is not curled or unevenly stretched."
+    "The metal is not curled or unevenly stretched.",
+    "The thickness is even across the sheet when measured at several points."
    ],
    "figs": [
     {
@@ -738,9 +1076,177 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad roll printing: annealed metal and one firm pass with the mill set tight. Two passes, or a loose setting, give a blurred double image.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ crisp",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ doubled",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M40,94 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M56,94 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M72,94 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M88,94 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M104,94 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "t": "one crisp pass",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "p": "M196,94 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M212,94 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M228,94 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M244,94 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M260,94 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2
+      },
+      {
+       "p": "M199,98 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2,
+       "o": 0.5
+      },
+      {
+       "p": "M215,98 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2,
+       "o": 0.5
+      },
+      {
+       "p": "M231,98 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2,
+       "o": 0.5
+      },
+      {
+       "p": "M247,98 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2,
+       "o": 0.5
+      },
+      {
+       "p": "M263,98 q4,8 8,0 q4,-8 8,0",
+       "s": "void",
+       "w": 1.2,
+       "o": 0.5
+      },
+      {
+       "t": "doubled, blurred",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Roll printing jewelry tutorial"
+   "vq": "Roll printing jewelry tutorial",
+   "why": "The rolling mill squeezes a texture into soft metal with great even pressure. Annealed sheet flows into every detail of the texture, and one pass gives a crisp print, while a second pass would shift and blur it.",
+   "variations": [
+    "Use paper cut-outs for crisp, custom silhouettes.",
+    "Roll leaves and lace for organic, fine textures.",
+    "Brass texture plates give repeatable patterns.",
+    "Combine roll printing with a patina to make the texture stand out."
+   ]
   },
   {
    "id": "making-punches",
@@ -757,7 +1263,8 @@
     "Vice"
    ],
    "materials": [
-    "Tool steel rod, such as O1 or W1, 4–8 mm"
+    "Tool steel rod, such as O1 or W1, 4–8 mm",
+    "Quench oil or water, and fine abrasive paper for polishing faces"
    ],
    "steps": [
     {
@@ -816,7 +1323,8 @@
    ],
    "tips": [
     "Leave the struck end softer than the face so it won't mushroom and chip.",
-    "Make a set of linear tracers and planishers first; they're the most used."
+    "Make a set of linear tracers and planishers first; they're the most used.",
+    "Polish the punch face to a mirror unless you want it to leave a texture."
    ],
    "safety": [
     "Quench oil can flare; quench with a lid nearby and away from anything flammable.",
@@ -835,11 +1343,13 @@
    ],
    "practice": [
     "Make a liner, a planisher and a matting punch from tool steel.",
-    "Harden and temper one punch and test it on copper."
+    "Harden and temper one punch and test it on copper.",
+    "File a simple shape such as a star or heart onto the end of a steel rod, harden and temper it, and stamp it into copper."
    ],
    "checks": [
     "The working face is smooth and polished.",
-    "The punch doesn't deform after 100 strikes."
+    "The punch doesn't deform after 100 strikes.",
+    "The struck end is slightly domed and doesn't mushroom or chip."
    ],
    "figs": [
     {
@@ -967,9 +1477,113 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad punch: harden then temper to straw so the face is hard but the head is soft. An untempered punch shatters; a soft face mushrooms.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ tempered",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ untempered",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        70,
+        50,
+        24,
+        80
+       ],
+       "f": "steel"
+      },
+      {
+       "r": [
+        70,
+        50,
+        24,
+        10
+       ],
+       "f": "#C8A060"
+      },
+      {
+       "t": "tempered face",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        226,
+        50,
+        24,
+        80
+       ],
+       "f": "steel"
+      },
+      {
+       "p": "M222,130 L254,130 L250,124 L230,124 Z",
+       "f": "steel"
+      },
+      {
+       "p": "M232,130 l4,-10 l4,10",
+       "s": "red",
+       "w": 1.5
+      },
+      {
+       "t": "mushroomed or chipped",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Making your own punches jewelry tutorial"
+   "vq": "Making your own punches jewelry tutorial",
+   "why": "Hardening locks steel into a very hard but brittle state; tempering then softens it just enough to take a blow without shattering. The colour that runs along the steel as it heats shows how far it has been tempered.",
+   "variations": [
+    "Use O1 or W1 tool steel for easy home hardening.",
+    "Make design stamps by filing and carving the end before hardening.",
+    "Polish working faces to mirror for smooth chasing.",
+    "Shape matting punches with textured faces for backgrounds."
+   ]
   }
  ]
 }

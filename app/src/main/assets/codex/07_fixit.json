@@ -1,0 +1,1503 @@
+{
+ "fixes": [
+  {
+   "group": "Soldering",
+   "sym": "Solder balls up and won't flow",
+   "why": "The joint isn't hot enough, the metal is dirty or the flux burned off.",
+   "fix": "Pickle and clean the joint, re-flux, and heat the whole piece until the solder flows towards the heat.",
+   "ids": [
+    "silver-soldering",
+    "solder-troubleshooting",
+    "pickling",
+    "sweat-soldering",
+    "box-construction"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "Solder runs everywhere except the joint",
+   "why": "Solder flows to the hottest spot. One side was hotter, or the joint had a gap.",
+   "fix": "Close the gap so no light shows. Heat the larger part first, then bring both up together.",
+   "ids": [
+    "solder-troubleshooting",
+    "silver-soldering",
+    "ring-shank"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "An earlier joint fell open",
+   "why": "You re-used the same solder, or held the heat too long.",
+   "fix": "Use hard, then medium, then easy solder. Protect old joints with paste or yellow ochre.",
+   "ids": [
+    "silver-soldering",
+    "solder-troubleshooting"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "Pits or holes in the seam",
+   "why": "Too much heat burned out the zinc in the solder, or dirt was trapped.",
+   "fix": "Remove the old solder, clean the joint, and solder again with fresh solder and less heat.",
+   "ids": [
+    "solder-troubleshooting",
+    "pick-soldering",
+    "tube-making",
+    "seamed-forms",
+    "hollow-gold-beads"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "A pale line shows at the joint",
+   "why": "The solder colour doesn't match, or the joint gap was too wide.",
+   "fix": "Fit the joint tighter and use solder that matches the metal's karat and colour.",
+   "ids": [
+    "solder-colour-matching",
+    "gold-soldering"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "Grey stains that come back after polishing",
+   "why": "Firescale: copper in the silver oxidised under the surface.",
+   "fix": "Coat with flux or firescale protection before heating. Remove it by sanding, or depletion-whiten and keep a skin of fine silver.",
+   "ids": [
+    "firescale",
+    "depletion-gilding",
+    "keum-boo",
+    "platinum"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "The piece came out of the pickle pink",
+   "why": "Steel touched the pickle and copper-plated everything.",
+   "fix": "Fish out the steel, use copper or plastic tongs, and change the pickle. A brief dip in fresh pickle with hydrogen peroxide removes the pink.",
+   "ids": [
+    "pickling"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Metal cracks when I bend or hammer it",
+   "why": "It's work-hardened, or it got too hot while annealing.",
+   "fix": "Anneal to a dull red as soon as it stiffens, and quench. Never hammer metal that's springing back.",
+   "ids": [
+    "annealing",
+    "work-hardening",
+    "forging-silver",
+    "doming-dapping",
+    "fold-forming",
+    "sinking",
+    "spoon-forging"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Edges crack in the rolling mill",
+   "why": "Reductions are too big or the stock is hard.",
+   "fix": "Take small passes, anneal as soon as it gets stiff, and file off any edge cracks before they spread further.",
+   "ids": [
+    "rolling-mill",
+    "gold-stock"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Hammer marks I can't get rid of",
+   "why": "The hammer face is nicked, or blows were too heavy.",
+   "fix": "Polish the hammer face, then planish with light, overlapping blows.",
+   "ids": [
+    "tool-maintenance",
+    "planishing",
+    "hammer-textures",
+    "making-punches",
+    "roll-printing"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "My ring is the wrong size",
+   "why": "The blank length was measured from the inside diameter only.",
+   "fix": "Blank length = (inside diameter + metal thickness) × π. Stretch or cut and resolder to fix it.",
+   "ids": [
+    "jewellery-math",
+    "ring-sizing",
+    "measuring-marking"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "The ring is cone-shaped",
+   "why": "It was hammered on the tapered mandrel from one side only.",
+   "fix": "Flip the ring end-to-end on the mandrel every few blows, and check it on the mandrel from both sides before you finish.",
+   "ids": [
+    "stacking-rings",
+    "ring-shank",
+    "spinner-ring"
+   ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "Saw blades keep snapping",
+   "why": "The blade is too loose, tilted, or forced.",
+   "fix": "Tension the blade until it pings, keep it upright and let it cut on the down stroke.",
+   "ids": [
+    "piercing-saw"
+   ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "The drill skates off the mark",
+   "why": "There's no punch mark to start in.",
+   "fix": "Centre-punch first, keep the drill upright and use lubricant.",
+   "ids": [
+    "drilling"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "The stone is loose after setting",
+   "why": "The seat was too shallow or uneven, or the claws didn't reach past the girdle.",
+   "fix": "Cut the seat to the stone's angle with the right bur, then push claws and bezel down evenly.",
+   "ids": [
+    "bur-seats",
+    "prong-setting",
+    "bezel-setting",
+    "flush-setting",
+    "tube-setting",
+    "star-setting",
+    "bar-setting",
+    "channel-setting",
+    "invisible-setting",
+    "hammer-setting",
+    "platinum-setting",
+    "kundan-setting",
+    "stone-in-place-casting"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "The stone sits crooked",
+   "why": "The seats were cut at different heights, or one side was pushed first.",
+   "fix": "Cut all the seats level with a setting bur, check the table is flat from the side, then push the claws in opposite pairs.",
+   "ids": [
+    "claw-basket",
+    "prong-setting",
+    "tension-setting",
+    "v-prong-setting",
+    "halo-setting",
+    "cluster-setting"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "The bezel pleated or wrinkled",
+   "why": "Too much bezel height, or one side was pushed all the way first.",
+   "fix": "Trim the bezel to just over the curve, then push north, south, east, west and work round evenly.",
+   "ids": [
+    "bezel-setting",
+    "irregular-bezel"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "I chipped a stone while setting",
+   "why": "Pressure on one point, a seat that's too small, or a fragile stone.",
+   "fix": "Check hardness and toughness first. Use gentle, even pressure and protect points with V-prongs.",
+   "ids": [
+    "gem-durability",
+    "fragile-stones",
+    "fancy-shape-setting",
+    "cabochon-cutting",
+    "stone-gauging"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "The casting is full of tiny holes",
+   "why": "Gas porosity: metal too hot, or investment not fully burned out. Shrinkage holes come from thin sprues.",
+   "fix": "Use the right metal and flask temperatures, finish the burnout, and use thicker sprues on heavy parts.",
+   "ids": [
+    "casting-defects",
+    "investing-burnout",
+    "wax-trees",
+    "centrifugal-casting",
+    "steam-casting",
+    "gold-casting"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Parts of the casting are missing",
+   "why": "Short fill: metal or flask too cold, sprue too thin, or no vents.",
+   "fix": "Raise temperatures slightly, thicken the sprue and add vents to thin ends.",
+   "ids": [
+    "casting-defects",
+    "cuttlebone-casting",
+    "vacuum-casting",
+    "charcoal-casting",
+    "tufa-casting",
+    "organic-casting"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Little metal balls on the surface",
+   "why": "Air bubbles stuck to the wax when investing.",
+   "fix": "Use a debubbliser, and vacuum the investment after mixing and again once it's poured into the flask.",
+   "ids": [
+    "investing-burnout"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Fins of metal along the casting",
+   "why": "The investment cracked, from heating too fast or a cold flask.",
+   "fix": "Follow the burnout schedule and don't move a hot flask somewhere cold.",
+   "ids": [
+    "investing-burnout",
+    "casting-cleanup"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Polishing washed out my edges",
+   "why": "Too much pressure, or too coarse a compound held in one place.",
+   "fix": "Pre-finish with files and paper first. Polish lightly, keep the piece moving and below the wheel's centre.",
+   "ids": [
+    "polishing-motor",
+    "filing-finishing"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Scratches keep coming back",
+   "why": "A grit was skipped, or the last direction wasn't removed.",
+   "fix": "Work through every grit, changing direction each time until the old scratches are gone.",
+   "ids": [
+    "filing-finishing",
+    "satin-finishes",
+    "thrumming",
+    "matting",
+    "milgrain"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "The patina is blotchy",
+   "why": "Grease or fingerprints on the metal.",
+   "fix": "Degrease with detergent and pumice until water sheets off, and handle with gloves.",
+   "ids": [
+    "patina",
+    "flame-patina",
+    "protective-coatings",
+    "shakudo-shibuichi",
+    "niello"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Enamel cracked or popped off",
+   "why": "Too thick, no counter-enamel, or the metal was dirty.",
+   "fix": "Clean the metal, use thin coats and counter-enamel the back.",
+   "ids": [
+    "enamel-basics",
+    "sifted-enamel",
+    "cloisonne",
+    "painted-enamel",
+    "grisaille",
+    "en-ronde-bosse",
+    "guilloche-enamel",
+    "sgraffito-enamel"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Enamel looks sugary or rough",
+   "why": "Underfired: the enamel grains have not fully melted together.",
+   "fix": "Fire again a little longer or hotter until it is glossy all over, and use a test tile to find the right time for that enamel.",
+   "ids": [
+    "enamel-basics",
+    "torch-fired-enamel"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Colours look cloudy",
+   "why": "Grains weren't washed, or it was overfired.",
+   "fix": "Wash grains until the water is clear and fire just to gloss.",
+   "ids": [
+    "wet-packing",
+    "enamel-test-tiles"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "Chain links soldered together",
+   "why": "Too much solder, or the whole chain was heated.",
+   "fix": "Use tiny pallions, protect the neighbouring links, and heat just the link you're closing.",
+   "ids": [
+    "cable-chain",
+    "chain-repair",
+    "curb-chain",
+    "rope-chain",
+    "foxtail-chain",
+    "link-bracelet"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "Jump rings open on their own",
+   "why": "They were pulled apart, or the ends don't meet.",
+   "fix": "Open by twisting sideways, close past the join and back, or solder them.",
+   "ids": [
+    "jump-rings",
+    "clasps-findings",
+    "byzantine-chain",
+    "pendant-bails",
+    "cufflinks"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "Claw tips catch on clothes",
+   "why": "Tips weren't rounded, or there's a gap under the tip.",
+   "fix": "Push each tip snug onto the crown, then round it with a cup bur and burnish.",
+   "ids": [
+    "prong-setting",
+    "retipping-claws"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "Bead-set stones are loose",
+   "why": "Beads were raised too small or too close to the seat.",
+   "fix": "Raise beads from further back so they're bigger, and push them firmly over the girdle.",
+   "ids": [
+    "bead-setting",
+    "micro-pave",
+    "pave-setting"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "Gold won't solder cleanly",
+   "why": "Wrong karat solder, or the gold is oxidised.",
+   "fix": "Use solder of the same karat and colour, pickle the joint clean and use plenty of flux.",
+   "ids": [
+    "gold-soldering",
+    "solder-colour-matching",
+    "high-karat-gold",
+    "gold-on-silver",
+    "ring-head-assembly"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Wire twists unevenly",
+   "why": "The wire wasn't annealed, or the pull was uneven.",
+   "fix": "Anneal first, keep steady tension and turn at an even speed.",
+   "ids": [
+    "twisted-wire",
+    "annealing"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Dome or raised form split",
+   "why": "The metal work-hardened and wasn't annealed between courses.",
+   "fix": "Anneal after each course, push the form gradually, and file out any small split before it runs further.",
+   "ids": [
+    "raising",
+    "repousse",
+    "hydraulic-press",
+    "filigree-doming",
+    "dome-ring"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Plating is patchy or peeling",
+   "why": "The piece wasn't fully clean before plating.",
+   "fix": "Polish, steam-clean, electroclean and rinse, then plate at the right current.",
+   "ids": [
+    "electroplating",
+    "rhodium-plating",
+    "electroforming",
+    "gold-filled"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Tumbled pieces came out dull",
+   "why": "The shot was dry or dirty, or there was no burnishing compound.",
+   "fix": "Clean the shot, add burnishing compound and enough water to just cover it, and run for at least an hour.",
+   "ids": [
+    "tumble-finishing"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Rough, lumpy cast surface",
+   "why": "Investment was mixed with the wrong water ratio or not de-aired, or the sand or mould was packed too loosely.",
+   "fix": "Weigh the powder and water to the maker ratio, vacuum out the air, keep burnout on schedule, and pack sand moulds firmly.",
+   "ids": [
+    "investing-burnout",
+    "sand-casting"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Enamel bubbled or pitted",
+   "why": "Grease, unwashed grains or gas from foil under the enamel.",
+   "fix": "Degrease the metal, wash grains and prick foil before firing.",
+   "ids": [
+    "enamel-basics",
+    "paillons",
+    "wet-packing"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "Clasp keeps opening",
+   "why": "The tongue or spring has lost its tension.",
+   "fix": "Re-spring the box clasp tongue, or replace a worn spring ring.",
+   "ids": [
+    "box-clasp",
+    "clasps-findings",
+    "sister-hook",
+    "hinged-bangle",
+    "locket-making"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "The graver skids off the metal",
+   "why": "The face is rounded or dull, or the angle is too low.",
+   "fix": "Re-sharpen to one flat, polished face and start the cut at a steeper angle.",
+   "ids": [
+    "graver-sharpening",
+    "hand-engraving"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Engraved lines look ragged",
+   "why": "A dull graver or a changing hand angle.",
+   "fix": "Polish the face, brace your hand and keep the angle steady through the cut.",
+   "ids": [
+    "hand-engraving",
+    "bright-cutting",
+    "engraving-layout",
+    "florentine-finish",
+    "celtic-knotwork",
+    "inlay",
+    "damascene"
+   ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Twisted or Viking-knit chain is lumpy",
+   "why": "The loops were different sizes, or the tension changed as you worked.",
+   "fix": "Use a mandrel or gauge for every loop and draw it through the plate in small steps.",
+   "ids": [
+    "viking-knit",
+    "loop-in-loop",
+    "beaded-wire",
+    "wire-wrapping"
+   ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Balled wire ends are lopsided",
+   "why": "The flame hit the wire from the side.",
+   "fix": "Point the wire straight down into the hottest part of the flame.",
+   "ids": [
+    "balled-wire"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "I can't tell what the stone is",
+   "why": "Colour alone fools you: many stones look alike.",
+   "fix": "Test with a loupe, refractometer and other tools before naming or pricing it.",
+   "ids": [
+    "gem-identification",
+    "gem-durability"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "A stone clouded or cracked in the ultrasonic",
+   "why": "Emeralds, opals, pearls and fracture-filled stones can't take it.",
+   "fix": "Check each stone before cleaning; clean fragile ones with warm soapy water and a soft brush.",
+   "ids": [
+    "jewellery-cleaning",
+    "fragile-stones"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Wax models won't cast thin parts",
+   "why": "Walls are under about 0.6 mm or sprued at the wrong end.",
+   "fix": "Thicken walls to at least 0.6 mm, and sprue into the thickest part so it keeps being fed as it shrinks.",
+   "ids": [
+    "wax-building",
+    "wax-trees",
+    "wax-carving"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "Rubber mould casts have flash",
+   "why": "Wax too hot, too much pressure, or a straight parting line.",
+   "fix": "Lower the wax temperature and pressure, clamp between flat plates and cut a zig-zag parting line.",
+   "ids": [
+    "wax-injection",
+    "rubber-moulding",
+    "rtv-moulds"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "The bangle is oval or cone-shaped",
+   "why": "It was hammered on one side of the mandrel only.",
+   "fix": "Flip it end-to-end every few blows and true it on the bangle mandrel.",
+   "ids": [
+    "bangle-making",
+    "cuff-bracelet"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Burnishing leaves scratches",
+   "why": "The burnisher itself is scratched.",
+   "fix": "Polish the burnisher to a mirror and lubricate it with soapy water.",
+   "ids": [
+    "burnishing"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Enamel pulled back from the edges",
+   "why": "Too thick at the edge, or the metal was greasy there.",
+   "fix": "Clean the edges well, keep the edge coat thin and stone it level.",
+   "ids": [
+    "enamel-basics",
+    "enamel-stoning"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Plique-à-jour enamel fell through",
+   "why": "The cells are too wide for the enamel to bridge.",
+   "fix": "Keep cells under about 5 mm and fill in thin layers on mica.",
+   "ids": [
+    "plique-a-jour"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Champlevé colour is uneven",
+   "why": "The cell floors aren't level, so the enamel varies in depth.",
+   "fix": "Cut and stone the floors flat at the same depth before enamelling.",
+   "ids": [
+    "champleve",
+    "basse-taille"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Filigree came apart while soldering",
+   "why": "Scrolls weren't touching, or too much heat reflowed earlier joints.",
+   "fix": "Pack the scrolls tight against each other and the frame, and use powdered solder sparingly.",
+   "ids": [
+    "filigree-basics",
+    "filigree-soldering",
+    "filigree-beads",
+    "filigree-ring",
+    "filigree-repair",
+    "cannetille"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Filigree cells flooded with solder",
+   "why": "Too much solder powder was used, so the extra had nowhere to go but into the cells.",
+   "fix": "Sprinkle a light, even dusting over flux; you can add more but not take it away.",
+   "ids": [
+    "filigree-soldering",
+    "applied-filigree"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Granules melted into blobs",
+   "why": "Too much heat, or granules of mixed sizes.",
+   "fix": "Sort granules by size and bring the piece up gently until they just fuse.",
+   "ids": [
+    "granulation",
+    "granule-patterns"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "Gold cracked in the mill",
+   "why": "Rose or nickel white gold was cooled slowly after annealing.",
+   "fix": "Quench rose and white golds as soon as the glow fades, and roll in small passes.",
+   "ids": [
+    "rose-gold",
+    "white-gold",
+    "karat-alloying",
+    "ingot-making",
+    "crucible-melting"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "The alloy came out the wrong colour",
+   "why": "Weights were guessed, or the recipe wasn't followed.",
+   "fix": "Weigh every metal to 0.01 g and keep tested recipes and samples.",
+   "ids": [
+    "karat-alloying",
+    "coloured-gold",
+    "lemel-and-refining",
+    "metals-and-alloys"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "Acid test says gold but it's plated",
+   "why": "You tested only the surface, which can be a thin plated or filled layer over base metal.",
+   "fix": "File a small notch first and test the metal underneath.",
+   "ids": [
+    "gold-testing",
+    "hallmarking-prep"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "Pearl pulled off its peg",
+   "why": "Smooth peg, too little glue, or the pearl wasn't fully seated.",
+   "fix": "Roughen the peg, use two-part epoxy and press the pearl right down.",
+   "ids": [
+    "pearl-cup-setting",
+    "pearl-drilling"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "Customer says the damage is new",
+   "why": "Existing chips, wear and stamps weren't recorded at intake.",
+   "fix": "Inspect under a loupe, note and photograph everything before you start, and have the customer agree it.",
+   "ids": [
+    "repair-intake",
+    "quality-control"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "Resizing left a visible seam",
+   "why": "The join wasn't tight, or the solder didn't match.",
+   "fix": "Saw, file the ends square so no light shows, and use matching hard solder.",
+   "ids": [
+    "ring-sizing",
+    "solder-colour-matching",
+    "comfort-fit-band",
+    "signet-ring",
+    "split-shank"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "New half shank shows a step",
+   "why": "The new section's profile or karat doesn't match.",
+   "fix": "Match the profile with a profile gauge and the karat with the old shank, and put joints at the shoulders.",
+   "ids": [
+    "shank-repair"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "A stone cracked while I re-tipped the claws",
+   "why": "Heat-sensitive stones were left in the setting.",
+   "fix": "Unset heat-sensitive stones first, or protect them and use a laser welder.",
+   "ids": [
+    "retipping-claws",
+    "unsetting-stones",
+    "laser-welding"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "Ear wires hurt to wear",
+   "why": "The end that goes through the ear was left sharp.",
+   "fix": "File the end round, then sand and polish it smooth, and check it by drawing it across the back of your hand.",
+   "ids": [
+    "earring-making",
+    "ear-clips"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "A brooch keeps coming undone",
+   "why": "The pin is soft or too short for the catch.",
+   "fix": "Work-harden the pin, spring it up into the catch and make it reach just past it.",
+   "ids": [
+    "brooch-findings"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "Cord pulls out of its end cap",
+   "why": "The cord isn't pushed all the way in, or the crimp is shallow.",
+   "fix": "Push the cord fully in, crimp firmly in the middle and add a dot of glue.",
+   "ids": [
+    "cord-ends"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Coughing or headaches at the bench",
+   "why": "Fumes from flux, pickle, patinas or cadmium solder.",
+   "fix": "Use ventilation that pulls fumes away from your face, cadmium-free solder and covered pickle.",
+   "ids": [
+    "workshop-safety",
+    "fire-gilding"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Work got snatched by the polishing motor",
+   "why": "It was held above the wheel's centre, or something loose caught.",
+   "fix": "Hold work below centre, tie hair back, no gloves or loose sleeves, and never polish chains loose on the wheel.",
+   "ids": [
+    "workshop-safety",
+    "polishing-motor"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Burns from the torch or hot work",
+   "why": "Work picked up too soon, or the flame was left lit and unattended.",
+   "fix": "Quench or use tweezers, keep a bowl of water close, and turn the torch off when you put it down.",
+   "ids": [
+    "workshop-safety",
+    "silver-soldering"
+   ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "The saw wanders off the line",
+   "why": "The blade is twisted, the frame is tilted, or you're pushing sideways.",
+   "fix": "Re-fit the blade with its teeth pointing down and out, keep the frame upright and let the blade turn slowly into curves.",
+   "ids": [
+    "piercing-saw"
+   ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "Drill bits break inside the hole",
+   "why": "The drill bound up from too much pressure, no lubricant, or a tilted hand.",
+   "fix": "Use cutting wax, lift the drill often to clear chips, and keep it upright with light pressure.",
+   "ids": [
+    "drilling",
+    "flex-shaft"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "The graver point keeps breaking",
+   "why": "The point is too thin or too hard, or you're levering it out of the cut.",
+   "fix": "Re-sharpen with a sturdier heel, temper the tip slightly, and finish each cut by lowering the handle rather than prising.",
+   "ids": [
+    "graver-sharpening",
+    "hand-engraving"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "A pearl lost its shine",
+   "why": "Acid from skin, perfume or cleaning products has dulled the nacre.",
+   "fix": "Wipe pearls with a soft damp cloth after wearing, put them on last and keep them away from chemicals and ultrasonic cleaners.",
+   "ids": [
+    "jewellery-cleaning",
+    "pearl-knotting",
+    "gem-durability"
+   ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Jump rings won't close neatly",
+   "why": "The rings were cut with snips, or opened sideways by pulling them apart.",
+   "fix": "Saw rings from a coil so the ends are flush, and open and close them with a twist, never by pulling the ends apart.",
+   "ids": [
+    "jump-rings",
+    "chain-repair"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Filigree wires sag or lift during soldering",
+   "why": "The frame was packed loosely, or the wires weren't flat before heating.",
+   "fix": "Pack the scrolls tightly so they touch everywhere, tap them flat with a soft mallet, and heat from underneath.",
+   "ids": [
+    "filigree-frames",
+    "filigree-soldering",
+    "applied-filigree"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "Rose gold cracked after annealing",
+   "why": "It was left to cool slowly and became hard and brittle.",
+   "fix": "Quench rose and red golds in water straight after annealing, while still glowing faintly.",
+   "ids": [
+    "rose-gold",
+    "coloured-gold",
+    "annealing"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "Solder flowed into a nearby old joint",
+   "why": "The old joint used the same or lower solder, or it wasn't protected from the heat.",
+   "fix": "Protect old joints with yellow ochre or heat-shield paste, use a lower solder for the repair, and keep the flame focused on the new joint.",
+   "ids": [
+    "solder-troubleshooting",
+    "ring-sizing",
+    "chain-repair",
+    "hinge-making"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "A stone changed colour after soldering",
+   "why": "Heat-sensitive stones such as opal, emerald, tanzanite and many treated stones react to the torch.",
+   "fix": "Take stones out before heating, or use cold connections or a laser near them. Check each stone's heat tolerance first.",
+   "ids": [
+    "gem-durability",
+    "unsetting-stones",
+    "laser-welding"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Engraved letters are uneven heights",
+   "why": "No guide lines were laid out, or the design was transferred unevenly.",
+   "fix": "Scribe a baseline and cap line first, then transfer the design and check it with a loupe before cutting.",
+   "ids": [
+    "engraving-layout",
+    "monogram-engraving",
+    "script-engraving"
+   ]
+  },
+  {
+   "group": "Chains and findings",
+   "sym": "A toggle clasp keeps slipping open",
+   "why": "The bar is too short for the ring, or the chain next to it is too long and stiff.",
+   "fix": "Make the bar at least a third longer than the ring's inside diameter, and add a few small links next to the bar so it can turn.",
+   "ids": [
+    "toggle-clasp",
+    "clasps-findings"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "The casting shrank or sank in one spot",
+   "why": "Shrinkage porosity: the heavy part cooled last with no metal left to feed it.",
+   "fix": "Put the sprue on the thickest part, make it thicker than the part it feeds, and leave a bigger button.",
+   "ids": [
+    "casting-defects",
+    "wax-trees",
+    "lost-wax-casting"
+   ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Drawn wire snaps in the draw plate",
+   "why": "The wire is work-hardened, not tapered enough to grip, or skipped a hole.",
+   "fix": "Anneal every few passes, file a longer taper on the end, wax the wire and go through every hole in order.",
+   "ids": [
+    "wire-drawing",
+    "annealing"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "White gold looks yellowish",
+   "why": "Most white golds are slightly yellow under their rhodium plating, which wears off over time.",
+   "fix": "Re-plate with rhodium, or choose a palladium white gold, which is whiter without plating.",
+   "ids": [
+    "white-gold",
+    "rhodium-plating",
+    "palladium"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Pickle splashed on skin or eyes",
+   "why": "Work was dropped into the pot, or pickle was used without eye protection.",
+   "fix": "Lower work in gently with copper or plastic tongs and wear safety glasses. Rinse skin or eyes with lots of clean water at once and get medical help for eyes.",
+   "ids": [
+    "pickling",
+    "workshop-safety"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Satin finish looks patchy",
+   "why": "The strokes went in different directions, or the surface wasn't evenly pre-finished.",
+   "fix": "Sand to an even finish first, then brush or pad in one direction with steady pressure, overlapping each stroke.",
+   "ids": [
+    "satin-finishes",
+    "filing-finishing"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "The bezel won't close over the stone",
+   "why": "The bezel wall is too thick or hard, or too little of it stands above the stone's curve.",
+   "fix": "Anneal the bezel, thin the top edge slightly from the outside, and make sure about 1 mm stands above the point where the stone starts to curve in.",
+   "ids": [
+    "bezel-setting",
+    "faceted-bezel",
+    "half-bezel",
+    "cabochon-claw-setting"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "The solder pallion jumped off the joint",
+   "why": "The flux bubbled as it dried, or the flame hit the solder directly.",
+   "fix": "Dry the flux gently with a soft flame first, then heat the metal around the joint, not the solder itself. Pick soldering also helps.",
+   "ids": [
+    "silver-soldering",
+    "pick-soldering"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "The sheet warped after soldering or annealing",
+   "why": "Uneven heating, or stresses from rolling were released by the heat.",
+   "fix": "Heat evenly over the whole piece, support thin sheet on a flat block, and flatten afterwards with a rawhide mallet on a steel block.",
+   "ids": [
+    "annealing",
+    "silver-soldering",
+    "rolling-mill",
+    "reticulation"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Filigree scrolls don't match",
+   "why": "The wire lengths weren't measured, or each scroll was bent freehand.",
+   "fix": "Cut wire to set lengths and wind each scroll on the same tool or jig, checking against a card gauge.",
+   "ids": [
+    "filigree-scrolls",
+    "filigree-wire"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Etched lines are fuzzy or undercut",
+   "why": "The resist lifted at the edges, or the piece was left in the etchant too long.",
+   "fix": "Degrease well before applying resist, burnish its edges down, and check depth often so you can stop in time. Electro-etching gives crisper walls.",
+   "ids": [
+    "etching",
+    "electro-etching",
+    "stamping-texturing"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Resin stays tacky or full of bubbles",
+   "why": "The two parts were mismeasured or mixed too fast, or the room was cold.",
+   "fix": "Measure by weight, stir slowly for the full time, warm the resin slightly to release bubbles, and cure somewhere warm.",
+   "ids": [
+    "resin-inlay",
+    "cold-enamel",
+    "enamel-repair"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Anodised colour is patchy",
+   "why": "The surface wasn't clean, or the voltage wasn't held steady over the whole piece.",
+   "fix": "Degrease and etch just before anodising, don't touch the metal, and keep it fully submerged at a steady voltage.",
+   "ids": [
+    "titanium-anodising"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Chasing tools punched through the metal",
+   "why": "The metal was too thin or unsupported, or the pitch was too cold and hard.",
+   "fix": "Use thicker sheet, warm the pitch so it supports the work, and build depth gradually from both sides with lighter blows.",
+   "ids": [
+    "chasing",
+    "repousse",
+    "pitch-work"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Mokume layers split apart when forged",
+   "why": "The stack wasn't clean or hot enough to bond fully, or it was forged too hard too soon.",
+   "fix": "Clean every layer to bare metal, clamp tightly, fire until the edges sweat, and forge gently at first, annealing often.",
+   "ids": [
+    "mokume-gane",
+    "fusing-silver",
+    "shakudo-shibuichi"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Metal clay cracked or shrank unevenly",
+   "why": "It dried too fast, was uneven in thickness, or wasn't fully fired.",
+   "fix": "Dry slowly and evenly, keep walls the same thickness, and fire for the full time and temperature the maker gives.",
+   "ids": [
+    "metal-clay"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "A rivet head split or bent over",
+   "why": "The rivet wire was too long, too hard, or struck at an angle.",
+   "fix": "Anneal the rivet wire, leave only about half the wire diameter standing above the surface, and spread it with light, straight taps from a small ball-peen hammer before flattening.",
+   "ids": [
+    "cold-connections"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Neck, back or wrist aches after bench work",
+   "why": "The bench is too low or the bench pin sits too far away, so you hunch over the work.",
+   "fix": "Raise the bench or lower the chair so the bench pin sits at about chest height, sit close with feet flat, and take a short break every half hour.",
+   "ids": [
+    "bench-setup",
+    "workshop-safety"
+   ]
+  },
+  {
+   "group": "Business",
+   "sym": "A finished piece cost more than I charged",
+   "why": "Time, metal loss and findings were not counted, or the price was set before the design was final.",
+   "fix": "Log every hour, add 10 to 20 percent for metal loss, price only from a signed-off design, and take a deposit that covers materials.",
+   "ids": [
+    "pricing-work",
+    "commissions"
+   ]
+  },
+  {
+   "group": "Business",
+   "sym": "Jewellery photos look dull or have a colour cast",
+   "why": "Mixed light sources, a busy background, or the camera choosing the white balance.",
+   "fix": "Use one daylight-balanced light source, a plain grey or white background, white and black reflector cards, and set the white balance manually.",
+   "ids": [
+    "jewellery-photography"
+   ]
+  },
+  {
+   "group": "Business",
+   "sym": "A design looked right on paper but not when made",
+   "why": "It was drawn only from the front and not at true scale.",
+   "fix": "Draw top, front and side views at 1:1 or 2:1, check stone sizes against the drawing, and make a quick copper or wax mock-up first.",
+   "ids": [
+    "jewellery-drawing",
+    "commissions"
+   ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "Pierced corners are rounded instead of sharp",
+   "why": "The blade was pushed round the corner while cutting forward.",
+   "fix": "At a corner, keep the saw moving up and down on the spot without pushing forward, turn the work slowly until the blade faces the new line, then carry on.",
+   "ids": [
+    "piercing-saw"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Bright cuts look dull or grey",
+   "why": "The graver face and heel were not polished, or the cut was made in two attempts.",
+   "fix": "Polish the face and heel of the graver on fine paper or a ceramic lap, then cut each facet in one smooth pass.",
+   "ids": [
+    "bright-cutting",
+    "graver-sharpening",
+    "hand-engraving"
+   ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Wrapped wire is kinked and marked",
+   "why": "The wire was gripped too hard with toothed or bare steel pliers, or bent back over itself.",
+   "fix": "Use smooth-jawed or nylon-coated pliers, plan each bend so you never have to undo it, and straighten new wire by pulling it through a cloth or nylon pliers first.",
+   "ids": [
+    "wire-wrapping",
+    "work-hardening"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "An opal developed fine surface cracks",
+   "why": "Crazing: the opal lost water after a sudden change of temperature or humidity, or it was an unstable stone.",
+   "fix": "Buy opals from sellers who have held them for months, keep them away from heat, bright sun and ultrasonic cleaners, and never soak them in oil or harsh liquids.",
+   "ids": [
+    "fragile-stones",
+    "gem-durability"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Flattened filigree wire looks dull instead of sparkly",
+   "why": "The twisted wire was rolled too flat, which wipes out the twist, or it was not annealed and cracked.",
+   "fix": "Anneal the twisted wire, then roll it only lightly so the twist still shows as a bead along each edge; test a short length first.",
+   "ids": [
+    "filigree-wire",
+    "filigree-basics"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "Remelted gold scrap came out brittle",
+   "why": "Soft solder, steel, emery or other dirt in the scrap contaminated the melt.",
+   "fix": "Pick out anything with soft solder, pull steel out with a magnet, use clean scrap with fresh flux in a clean crucible, and mix in some new metal. Send doubtful scrap to a refiner.",
+   "ids": [
+    "lemel-and-refining",
+    "karat-alloying",
+    "crucible-melting"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "A chain broke again next to the repair",
+   "why": "The heat annealed the links beside the joint, so they are soft and stretch or open in wear.",
+   "fix": "Use the smallest flame and least solder you can, protect neighbouring links with heat-shield paste, and lightly harden the area afterwards by tumbling or burnishing.",
+   "ids": [
+    "chain-repair",
+    "work-hardening"
+   ]
+  },
+  {
+   "group": "Safety",
+   "sym": "Eye strain or headaches from fine work",
+   "why": "Peering at small work without enough magnification or light, and without breaks.",
+   "fix": "Use a head loupe or bench magnifier, a bright daylight lamp placed to avoid glare, and look at something far away for a minute every 20 minutes.",
+   "ids": [
+    "bench-setup",
+    "workshop-safety"
+   ]
+  },
+  {
+   "group": "Business",
+   "sym": "The client did not like the finished piece",
+   "why": "The design was never fully agreed, or it changed along the way without a record.",
+   "fix": "Get written sign-off on the sketch, then the wax or CAD, and on the stones before cutting metal. Take a deposit and note every change and its cost in writing.",
+   "ids": [
+    "commissions",
+    "jewellery-drawing"
+   ]
+  },
+  {
+   "group": "Business",
+   "sym": "A repair customer disputes the price",
+   "why": "Work started without a written quote, or extra work was found and done without asking.",
+   "fix": "Give a written estimate at intake, and phone the customer for approval before doing anything that costs more than quoted.",
+   "ids": [
+    "repair-intake",
+    "pricing-work"
+   ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "Drilled hole comes out angled",
+   "why": "The drill was held at a tilt, or the work moved while drilling.",
+   "fix": "Clamp the work flat on a wooden block, check the drill is upright from two sides before starting, and use light pressure with a sharp bit.",
+   "ids": [
+    "drilling",
+    "flex-shaft"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Engraving looks shallow after polishing",
+   "why": "The piece was polished hard after engraving, which rounds and wears down the cut edges.",
+   "fix": "Do all heavy finishing and polishing before engraving, then finish only lightly afterwards with a soft brush or cloth.",
+   "ids": [
+    "hand-engraving",
+    "script-engraving",
+    "polishing-motor"
+   ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Byzantine weave won't lock or is floppy",
+   "why": "The rings have the wrong aspect ratio (inside diameter divided by wire thickness) for the weave.",
+   "fix": "Aim for an aspect ratio of about 3.3 to 3.6 for Byzantine. If it is floppy, use a smaller mandrel; if it will not close up, use a slightly larger one. Make a short test section first.",
+   "ids": [
+    "byzantine-chain",
+    "jump-rings"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "A cabochon looks lopsided or flat-topped",
+   "why": "The dome was ground more on one side, or the top was left flat while shaping the sides.",
+   "fix": "Keep turning the dop stick as you grind, check the profile against the light from two directions, and blend the top into the sides with light, rolling strokes.",
+   "ids": [
+    "cabochon-cutting"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "The sprue cracked off or the casting came out short",
+   "why": "The sprue was too thin or too long, so it froze before the casting had finished feeding and left a weak neck.",
+   "fix": "Make the main sprue at least as thick as the thickest part of the model, keep it short, and attach it to the heaviest section with a smooth wax fillet.",
+   "ids": [
+    "lost-wax-casting",
+    "casting-defects"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "The enamelled piece curled after firing",
+   "why": "Enamel shrinks as it cools and pulls thin metal into a curve when only one side is coated.",
+   "fix": "Fire a coat of counter enamel on the back before or with the front, keep both sides roughly the same thickness, and flatten under a weight while the piece is still warm.",
+   "ids": [
+    "enamel-basics",
+    "sifted-enamel"
+   ]
+  },
+  {
+   "group": "Soldering",
+   "sym": "A sweat-soldered overlay has gaps at the edges",
+   "why": "The top layer was not flat, the solder was too sparse near the rim, or the piece was not heated evenly from below.",
+   "fix": "Flatten both layers before you start, flow small chips close to the edges of the top piece first, and heat from underneath until a fine silver line shows all the way around.",
+   "ids": [
+    "sweat-soldering",
+    "solder-troubleshooting"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Script letters look stiff or wobbly",
+   "why": "The graver is being pushed in straight runs instead of turning the work, and the thick and thin parts of each stroke are not planned.",
+   "fix": "Draw the letters first with clear thick and thin strokes, turn the work into the graver rather than steering the tool, and practise each letter on scrap copper before the real piece.",
+   "ids": [
+    "script-engraving",
+    "engraving-layout"
+   ]
+  },
+  {
+   "group": "Finishing",
+   "sym": "Flame patina colours turn muddy brown",
+   "why": "The metal was heated too long or too fast, so the colours ran past blue and purple into a dull oxide, or the surface was greasy.",
+   "fix": "Degrease the piece, heat slowly with a soft flame from below or at the edge, watch the colours travel, and quench the moment the colour you want arrives.",
+   "ids": [
+    "flame-patina",
+    "patina"
+   ]
+  },
+  {
+   "group": "Sawing and drilling",
+   "sym": "The saw blade binds and sticks in the cut",
+   "why": "The blade is dry, slack or tilted, so its teeth clog and the kerf pinches the back of the blade.",
+   "fix": "Rub the blade on beeswax or cut lube, re-tension it until it pings, keep the frame upright, and back out gently along the cut instead of twisting.",
+   "ids": [
+    "piercing-saw"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "The filigree frame warps while soldering the infill",
+   "why": "The thin frame heats faster than the infill and moves, or it is resting on an uneven surface.",
+   "fix": "Lay the work on a flat soldering block, pin or bind the frame, solder from the centre outwards with small amounts of solder, and let it cool in place before lifting.",
+   "ids": [
+    "filigree-frames",
+    "filigree-soldering"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Hammered texture looks patchy or uneven",
+   "why": "The blows land at different strengths and spacing, or the hammer face has a flat spot or a nick.",
+   "fix": "Polish the hammer face, work in overlapping rows with steady, even blows, turn the piece a little after each row, and test on scrap first.",
+   "ids": [
+    "hammer-textures",
+    "stamping-texturing"
+   ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Loop-in-loop chain is stiff or kinks",
+   "why": "The links were fused or bent unevenly, the chain was not annealed before drawing, or it was pulled through too many holes at once.",
+   "fix": "Anneal the finished chain, roll it under a board to even it out, then pull it through a wooden draw plate one hole at a time with steady, straight pulls.",
+   "ids": [
+    "loop-in-loop"
+   ]
+  },
+  {
+   "group": "Wire and chain",
+   "sym": "Curb chain links will not lie flat",
+   "why": "Each link was twisted by a different amount, so the chain rolls instead of lying in a flat band.",
+   "fix": "Hold the chain with a fixed length between two pliers, twist the whole section evenly by the same turn, then planish it lightly on a steel block to set the links.",
+   "ids": [
+    "curb-chain",
+    "cable-chain"
+   ]
+  },
+  {
+   "group": "Setting",
+   "sym": "A V-prong does not grip the stone point",
+   "why": "The V was cut at a different angle from the corner of the stone, or the seat is too shallow, so the point rocks.",
+   "fix": "Measure the corner angle, file the inside of the V to match it, cut a seat just deep enough to take the girdle, then close the two walls evenly from both sides.",
+   "ids": [
+    "v-prong-setting",
+    "prong-setting"
+   ]
+  },
+  {
+   "group": "Repairs",
+   "sym": "Enamel chipped on an old piece",
+   "why": "Old enamel was knocked or flexed, and firing again could crack the rest or melt old solder joints.",
+   "fix": "Clean the chip, then fill it with a cold enamel or a coloured epoxy resin matched on a test tile, level it when cured, and tell the client it is a cold repair.",
+   "ids": [
+    "enamel-repair",
+    "cold-enamel"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "Knots between pearls are loose or uneven",
+   "why": "The thread was not pre-stretched, the knots were not pushed tight against each pearl, or the thread is too thin for the drill holes.",
+   "fix": "Stretch the silk first, choose a thread that just fills the holes, and use an awl to slide each knot right up to the pearl before pulling it tight.",
+   "ids": [
+    "pearl-knotting"
+   ]
+  },
+  {
+   "group": "Business",
+   "sym": "Running out of time before a deadline",
+   "why": "Each piece is made start to finish one at a time, and no time was allowed for finishing, photos or mistakes.",
+   "fix": "Work back from the deadline, batch the same step across all pieces (saw all, solder all, polish all), and keep a buffer of a day for finishing and surprises.",
+   "ids": [
+    "commissions",
+    "pricing-work"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "A cuttlebone casting came out blurry or incomplete",
+   "why": "The soft face was not brushed to reveal the grain, the model was pressed too shallow, or there were no vents so air stopped the metal.",
+   "fix": "Sand both halves flat, press the model firmly, brush the face lightly to open the growth lines, scratch thin vents up from the cavity, and pour quickly in one go.",
+   "ids": [
+    "cuttlebone-casting"
+   ]
+  },
+  {
+   "group": "Forming",
+   "sym": "Pitch will not hold the work or is too hard",
+   "why": "The pitch is too cold or the wrong grade, or the metal was set in without being warmed, so it never gripped.",
+   "fix": "Warm the pitch surface gently with a soft flame, warm the metal too, press it in until pitch rises around the edges, and pick a softer grade for deep repoussé.",
+   "ids": [
+    "pitch-work"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "Gold-filled wire shows brass after filing",
+   "why": "The gold layer on gold-filled stock is a thin skin over brass, so filing, sanding or heavy polishing cuts through it.",
+   "fix": "Plan the design so cut ends are hidden or capped, shape by bending rather than filing, finish only with soft polishing cloths, and use solid gold where you need to file.",
+   "ids": [
+    "gold-filled",
+    "gold-stock"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Painted enamel colours blurred together",
+   "why": "Each layer was fired while still wet or too thick, so the fine painted enamels flowed into each other.",
+   "fix": "Let every painted layer dry fully, keep the layers thin, fire short and a little cooler for detail, and build the picture up over several firings.",
+   "ids": [
+    "painted-enamel"
+   ]
+  },
+  {
+   "group": "Filigree",
+   "sym": "Filigree bead halves do not meet",
+   "why": "The two halves were domed in different dapping holes or to different depths, so their rims are different sizes.",
+   "fix": "Dome both halves together in the same hole with the same punch, rub the rims flat on sandpaper on a glass plate, and check them against each other before soldering.",
+   "ids": [
+    "filigree-beads",
+    "filigree-doming"
+   ]
+  },
+  {
+   "group": "Gold",
+   "sym": "A hollow gold bead collapsed or burst",
+   "why": "Air sealed inside expands when heated and bursts the seam, or thin walls slumped under too much heat.",
+   "fix": "Drill a small vent hole before soldering the halves, use sheet thick enough for the size of bead, and heat the bead evenly with a soft, bushy flame.",
+   "ids": [
+    "hollow-gold-beads"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "A sand casting has a rough or washed-out face",
+   "why": "The sand was packed too loosely or too wet, so the molten metal eroded the mould face as it poured in.",
+   "fix": "Use sand that just holds a squeeze shape, ram it firmly around the pattern, dust the pattern with parting powder, and cut a smooth, gentle sprue so the metal does not hit the cavity hard.",
+   "ids": [
+    "sand-casting"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Sgraffito lines filled in during firing",
+   "why": "The top coat was too thick or still damp when scratched, so loose grains fell back in or the enamel flowed over the lines.",
+   "fix": "Apply a thin, even top coat, let it dry completely, scratch through cleanly with a sharp point, blow away loose grains, and fire just long enough to fuse.",
+   "ids": [
+    "sgraffito-enamel"
+   ]
+  },
+  {
+   "group": "Enamel",
+   "sym": "Torch-fired enamel has burnt or black spots",
+   "why": "The flame was played on the enamel face, so it overheated and burnt, or flux and dirt from the flame landed on it.",
+   "fix": "Support the piece on a mesh trivet and heat only from underneath, keep the flame moving, stop as soon as the surface goes glossy, and clean the metal well before sifting.",
+   "ids": [
+    "torch-fired-enamel"
+   ]
+  },
+  {
+   "group": "Engraving",
+   "sym": "Monogram letters look crowded or unbalanced",
+   "why": "The letters were drawn at the same weight and size without planning which one leads, so they clash where they overlap.",
+   "fix": "Sketch the monogram large on paper first, make the surname initial the largest or central letter, decide which strokes pass over and under, then transfer it with a scribed outline.",
+   "ids": [
+    "monogram-engraving",
+    "engraving-layout"
+   ]
+  },
+  {
+   "group": "Casting",
+   "sym": "A tufa mould crumbled or cracked during the pour",
+   "why": "Tufa is soft and holds moisture, so a damp block or a mould carved too thin at the edges breaks when the hot metal hits it.",
+   "fix": "Dry the tufa block thoroughly first, leave thick walls around the cavity, bind the two halves firmly with wire, and preheat the mould gently before pouring.",
+   "ids": [
+    "tufa-casting"
+   ]
+  },
+  {
+   "group": "Stones",
+   "sym": "Drilling chipped or cracked a pearl",
+   "why": "The bit was dull or ran dry and hot, or it was pushed too hard so it burst out of the far side.",
+   "fix": "Use a sharp, small bit with water, peck in short strokes to clear dust, drill halfway from each side, and hold the pearl in a padded vice.",
+   "ids": [
+    "pearl-drilling"
+   ]
+  }
+ ]
+}

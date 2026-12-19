@@ -97,12 +97,13 @@
    "tips": [
     "Practise on jump rings: a fused fine-silver ring is a good test of flame control.",
     "Charcoal gives a reducing atmosphere that keeps fine silver bright.",
+    "Watch for the flash when the surface goes shiny and liquid, then pull the flame away at once.",
     "Flux the whole surface of Argentium before fusing. The flux goes glassy just before the metal fuses and warns you to work along the joint.",
     "Ancient granulation was often a form of fusing: granules bonded to gold by a copper-rich skin that melts first, with no solder at all."
    ],
    "safety": [
     "Wear eye protection; molten beads can spit.",
-    "Work over a fireproof surface."
+    "Work over a fireproof surface, and keep a bowl of water nearby for quenching small pieces and putting out sparks."
    ],
    "eras": [
     "etruscan",
@@ -120,6 +121,7 @@
    "practice": [
     "Fuse two pieces of fine silver wire end to end.",
     "Fuse a chain of fine silver rings without solder.",
+    "Fuse a small ring from fine silver wire, then hammer it on a mandrel to see whether the fused joint holds.",
     "Fuse twenty fine-silver jump rings closed and join them into a chain, then pull-test each join."
    ],
    "checks": [
@@ -180,9 +182,107 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad fusing: bring the whole piece up together and watch for the flash, then pull the flame. Holding too long melts the pieces into blobs.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ fused",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ melted",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        68,
+        100,
+        14
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        96,
+        100,
+        14
+       ],
+       "s": "silver",
+       "w": 4
+      },
+      {
+       "c": [
+        82,
+        100,
+        3
+       ],
+       "f": "silver"
+      },
+      {
+       "t": "fused, shape kept",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M210,108 Q216,88 236,94 Q256,86 266,104 Q252,116 230,112 Z",
+       "f": "silver"
+      },
+      {
+       "t": "held too long: blob",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "fusing fine silver argentium",
+   "why": "Fine silver and Argentium form almost no copper oxide when hot, so their surfaces stay clean enough to melt into each other. For a split second, the joint surface goes liquid and flows together; pulling the heat away then freezes it before the rest of the piece melts.",
+   "variations": [
+    "Fuse fine silver jump rings for chains with no solder seams.",
+    "Fuse small scraps onto sheet for granulation-like textures.",
+    "Argentium can be fused into seamless bezels and ring shanks.",
+    "Fuse fine silver wire ends into balls for headpins."
+   ],
    "heat": [
     [
      "Argentium 940 starts to melt",
@@ -273,7 +373,8 @@
    ],
    "tips": [
     "Stop at 'orange peel' texture for a matt finish, or go on to full gloss.",
-    "Copper blanks are ideal to learn on: cheap and forgiving."
+    "Copper blanks are ideal to learn on: cheap and forgiving.",
+    "Heat from underneath, not on the enamel, so the colour isn't burnt by the flame."
    ],
    "safety": [
     "Ventilate; enamel fumes and burning binder should not be breathed.",
@@ -293,11 +394,13 @@
    ],
    "practice": [
     "Torch-fire five small enamel discs and compare the finish.",
-    "Fire one disc on a trivet from below and one from above."
+    "Fire one disc on a trivet from below and one from above.",
+    "Fire the same colour on three discs for short, medium and long times and compare gloss and colour."
    ],
    "checks": [
     "The enamel is smooth and glossy.",
-    "There's no burnt colour or black spots."
+    "There's no burnt colour or black spots.",
+    "The back of the piece is clean or evenly counter-enamelled."
    ],
    "figs": [
     {
@@ -491,9 +594,123 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad torch firing: heat from underneath and watch the surface go glossy. Flame on the top burns the colour and blows the enamel off.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ below",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ on top",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        40,
+        84,
+        84,
+        8
+       ],
+       "f": "blue"
+      },
+      {
+       "r": [
+        40,
+        92,
+        84,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "p": "M70,140 L82,108 L94,140",
+       "f": "#FF8A30",
+       "o": 0.8
+      },
+      {
+       "t": "heated from below",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        196,
+        84,
+        84,
+        8
+       ],
+       "f": "#3A3040"
+      },
+      {
+       "r": [
+        196,
+        92,
+        84,
+        8
+       ],
+       "f": "copper"
+      },
+      {
+       "p": "M226,50 L238,78 L250,50",
+       "f": "#FF8A30",
+       "o": 0.8
+      },
+      {
+       "t": "flame on top: burnt",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Torch-fired enamel jewelry tutorial"
+   "vq": "Torch-fired enamel jewelry tutorial",
+   "why": "Heating from below lets the metal carry the heat into the enamel, so the glass melts from the metal up and bonds cleanly. Heat from above hits the glass directly and burns it before the metal is hot enough to fuse to.",
+   "variations": [
+    "Make enamel beads on a mandrel coated with bead release.",
+    "Use a fine sifter for even coats on discs and pendants.",
+    "Sgraffito: scratch through an unfired coat to reveal the layer beneath.",
+    "Liquid enamels can be painted on for detail between firings."
+   ]
   },
   {
    "id": "electroforming",
@@ -571,7 +788,8 @@
    ],
    "tips": [
     "Lacquer areas you want to keep free of metal.",
-    "Turn the piece now and then so the thickness builds evenly."
+    "Turn the piece now and then so the thickness builds evenly.",
+    "Paint conductive paint in a thin, even coat over the whole model; any gap stays bare."
    ],
    "safety": [
     "Acid copper baths are corrosive: gloves, goggles and ventilation.",
@@ -591,11 +809,13 @@
    ],
    "practice": [
     "Electroform a leaf in copper.",
-    "Electroform a hollow form over a wax core."
+    "Electroform a hollow form over a wax core.",
+    "Electroform two leaves, one sealed and conductive-painted evenly and one patchy, and compare the copper build-up."
    ],
    "checks": [
     "The deposit is even, without nodules or burnt spots.",
-    "The form is strong enough to handle."
+    "The form is strong enough to handle.",
+    "The conductive layer is fully covered, with no paint showing through."
    ],
    "figs": [
     {
@@ -676,9 +896,117 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad electroforming: conductive paint over every surface, sealed form, gentle current. Missed spots and high current give holes and nodules.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ nodular",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M50,120 Q50,70 82,70 Q114,70 114,120 Z",
+       "f": "copper"
+      },
+      {
+       "t": "even copper skin",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M206,120 Q206,70 238,70 Q270,70 270,120 Z",
+       "f": "copper"
+      },
+      {
+       "c": [
+        224,
+        96,
+        6
+       ],
+       "f": "void"
+      },
+      {
+       "c": [
+        230,
+        72,
+        3
+       ],
+       "f": "copper"
+      },
+      {
+       "c": [
+        240,
+        72,
+        3
+       ],
+       "f": "copper"
+      },
+      {
+       "c": [
+        250,
+        72,
+        3
+       ],
+       "f": "copper"
+      },
+      {
+       "t": "holes, nodules",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "electroforming jewelry"
+   "vq": "electroforming jewelry",
+   "why": "Copper ions in the bath are pulled onto anything conductive attached to the negative terminal. Painting a form with conductive paint lets copper grow over it, and low current gives a smooth, even skin instead of rough nodules.",
+   "variations": [
+    "Electroform over a wax model, then melt the wax out for a hollow piece.",
+    "Patina or plate the copper with silver for a different finish.",
+    "Mask parts of the form to leave openings or keep areas bare.",
+    "Electroform over leaves, shells or seed pods for organic forms."
+   ]
   },
   {
    "id": "monogram-engraving",
@@ -755,7 +1083,8 @@
    ],
    "tips": [
     "Practise the alphabet on copper plate until each letter is consistent before touching a customer's piece.",
-    "Engrave before setting stones and before final polishing where possible."
+    "Engrave before setting stones and before final polishing where possible.",
+    "Draw the monogram on the piece in fine ink or transfer it with a sticky pattern before cutting."
    ],
    "safety": [
     "Keep the free hand behind the graver's line of travel.",
@@ -775,10 +1104,14 @@
     "hand-engraving"
    ],
    "practice": [
-    "Lay out and engrave a two-letter monogram on copper."
+    "Lay out and engrave a two-letter monogram on copper.",
+    "Engrave a three-letter script monogram on a flat silver disc.",
+    "Lay out the same two letters in three styles (block, script, interlaced) on paper and pick the one that reads best at 10 mm."
    ],
    "checks": [
-    "Letters are balanced and evenly cut."
+    "Letters are balanced and evenly cut.",
+    "Every letter is the same height and sits on the same baseline.",
+    "The cuts are bright and clean, with no torn or ragged edges."
    ],
    "figs": [
     {
@@ -835,9 +1168,129 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad layout: letters drawn on a centre line and spaced by eye, checked before cutting. Free cutting leaves letters drifting and crowded.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ planned",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ drifting",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "A B C",
+       "x": 82,
+       "y": 108,
+       "c": "void",
+       "a": "m",
+       "z": 16
+      },
+      {
+       "t": "even, centred",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        36
+       ],
+       "f": "silver",
+       "o": 0.8
+      },
+      {
+       "t": "A",
+       "x": 206,
+       "y": 104,
+       "c": "void",
+       "a": "m",
+       "z": 16
+      },
+      {
+       "t": "B",
+       "x": 222,
+       "y": 112,
+       "c": "void",
+       "a": "m",
+       "z": 16
+      },
+      {
+       "t": "C",
+       "x": 238,
+       "y": 100,
+       "c": "void",
+       "a": "m",
+       "z": 16
+      },
+      {
+       "t": "drifting, crowded",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "hand engraving monogram letters"
+   "vq": "hand engraving monogram letters",
+   "why": "Lettering is read as a whole, so the eye notices uneven spacing and width before it notices individual strokes. A careful layout sets the rhythm, and widening thick strokes with a second cut gives the classic contrast of thick and thin.",
+   "variations": [
+    "Block letters are easier to start with; script needs more practice.",
+    "Interlaced monograms combine initials into a single motif.",
+    "Engrave signets in reverse to make a seal.",
+    "Bright-cut lettering catches the light for extra sparkle."
+   ]
   },
   {
    "id": "shakudo-shibuichi",
@@ -888,7 +1341,7 @@
     },
     {
      "t": "Rinse and wax",
-     "d": "Rinse well and dry, then protect with wax."
+     "d": "Rinse well in running water and dry fully, then protect the patina with a thin coat of microcrystalline wax."
     },
     {
      "t": "Combine",
@@ -925,6 +1378,7 @@
    "tips": [
     "Shakudo, shibuichi and copper together make strong contrast in mokume-gane.",
     "Test the patina on offcuts first; colour depends on alloy and finish.",
+    "Polish to a fine finish before colouring: the traditional patina shows every scratch.",
     "Edo-period sword fittings (tsuba, menuki, fuchi-kashira) are the great showcase for shakudo and shibuichi with gold inlay."
    ],
    "safety": [
@@ -945,10 +1399,14 @@
     "patina"
    ],
    "practice": [
-    "Alloy a small sample of shibuichi and colour it."
+    "Alloy a small sample of shibuichi and colour it.",
+    "Make a small mokume billet from copper and shibuichi and colour it to show the contrast.",
+    "Colour scraps of copper, brass and shibuichi in the same patina bath and compare the colours side by side."
    ],
    "checks": [
-    "The colour is even after patination."
+    "The colour is even after patination.",
+    "The alloy rolled and worked without cracking.",
+    "Joints with other metals are clean, with no solder showing."
    ],
    "figs": [
     {
@@ -1050,9 +1508,111 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Good vs bad niiro patina: the piece polished, degreased and warmed in the solution develops a deep, even colour. Polish residue gives patchy brown.",
+     "w": 320,
+     "h": 180,
+     "items": [
+      {
+       "r": [
+        8,
+        8,
+        148,
+        164
+       ],
+       "s": "green",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "r": [
+        164,
+        8,
+        148,
+        164
+       ],
+       "s": "red",
+       "w": 1.5,
+       "o": 0.9
+      },
+      {
+       "t": "✓ even",
+       "x": 82,
+       "y": 26,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "t": "✗ patchy",
+       "x": 238,
+       "y": 26,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        30,
+        84,
+        104,
+        32
+       ],
+       "f": "#202030"
+      },
+      {
+       "t": "deep even black-blue",
+       "x": 82,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "r": [
+        186,
+        84,
+        104,
+        32
+       ],
+       "f": "#202030"
+      },
+      {
+       "c": [
+        216,
+        98,
+        10
+       ],
+       "f": "#7A5030"
+      },
+      {
+       "c": [
+        258,
+        104,
+        8
+       ],
+       "f": "#7A5030"
+      },
+      {
+       "t": "patchy brown",
+       "x": 238,
+       "y": 150,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "vq": "shakudo shibuichi",
+   "why": "Shakudo's small gold content and shibuichi's silver change how the alloy reacts with a niiro patina, so each develops its own colour: blue-black for shakudo, grey to olive for shibuichi. The metal itself looks like plain copper until that patina is applied.",
+   "variations": [
+    "Combine shakudo, shibuichi and copper in mokume-gane for rich, layered patterns.",
+    "Use shibuichi alloys with different silver content for a range of greys.",
+    "Inlay shakudo into silver for strong black-and-white contrast.",
+    "A liver of sulphur patina gives a different, darker colour on shakudo than niiro."
+   ],
    "heat": [
     [
      "Copper melts",
