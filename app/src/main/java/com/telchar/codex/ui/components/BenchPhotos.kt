@@ -38,6 +38,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
@@ -91,6 +92,10 @@ fun Photo.creditLine(): String = listOf(credit.takeIf { it.isNotBlank() }?.let {
 @Composable
 fun BenchPhotos(photos: List<Photo>, color: Color, modifier: Modifier = Modifier) {
     var open by remember { mutableStateOf(-1) }
+    // a lone photo fills the row instead of sitting in a third of empty space
+    val single = photos.size == 1
+    val cardW = if (single) (androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp - 32).coerceAtLeast(236).dp else 236.dp
+    val shape = androidx.compose.foundation.shape.CutCornerShape(topEnd = 12.dp, bottomStart = 12.dp)
     Column(modifier) {
         LazyRow(
             contentPadding = androidx.compose.foundation.layout.PaddingValues(horizontal = 16.dp),
@@ -99,12 +104,13 @@ fun BenchPhotos(photos: List<Photo>, color: Color, modifier: Modifier = Modifier
             itemsIndexed(photos, key = { _, p -> p.src }) { i, p ->
                 val bmp = rememberAssetBitmap(p.src, 520)
                 Column(
-                    Modifier.width(236.dp)
-                        .background(Forge.Panel)
-                        .border(1.dp, color.copy(alpha = 0.35f))
+                    Modifier.width(cardW)
+                        .background(Forge.Panel, shape)
+                        .border(1.dp, color.copy(alpha = 0.35f), shape)
+                        .clip(shape)
                         .clickable(role = Role.Button, onClickLabel = "Enlarge photo") { open = i },
                 ) {
-                    Box(Modifier.fillMaxWidth().height(168.dp).background(Forge.Deep), contentAlignment = Alignment.Center) {
+                    Box(Modifier.fillMaxWidth().height(if (single) 210.dp else 168.dp).background(Forge.Deep), contentAlignment = Alignment.Center) {
                         if (bmp != null) Image(bmp, p.cap, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
                         else Text("◇", color = color.copy(alpha = 0.5f))
                     }
