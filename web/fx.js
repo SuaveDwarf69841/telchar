@@ -543,6 +543,8 @@ function drillFx() {
   if (right && !wrong) {
     rcRun++; const r = right.getBoundingClientRect(); sparks(r.left + 28, r.top + r.height / 2, 10 + Math.min(rcRun, 6) * 3, rcRun >= 5); tink(Math.min(1 + Math.floor(rcRun / 2), 5)); buzz(12);
     right.classList.add('fx-hit');
+    const st = screen.querySelector('a[href^="#st-"]');
+    if (st) { const eye = ld(EYE_KEY, []), id = st.getAttribute('href').slice(4); if (!eye.includes(id)) { eye.push(id); sv(EYE_KEY, eye); eyeNew = id; } }
     if (rcRun >= 2) { lab.querySelector('.fx-run')?.remove(); lab.insertAdjacentHTML('beforeend', `<span class="fx-run pop">${rcRun} in a row</span>`); }
   } else if (wrong) rcRun = 0;
 }
@@ -552,6 +554,19 @@ addEventListener('keydown', e => {
   if (n >= 0) screen.querySelectorAll('.rcopt:not([disabled])')[n]?.click();
   else if (e.key === 'Enter' || e.key === ' ') { const nx = screen.querySelector('[data-rcnext]'); if (nx) { e.preventDefault(); nx.click(); } }
 });
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); drillFx(); }).observe(screen, { childList: true });
+/* ---- Your eye: every style you've named right in "Identify the style" gets a gold stamp in the Styles atlas,
+   with a "N of 53 recognised" bar on the training card. A collection that only grows. ---- */
+const EYE_KEY = 'telchar.eye';
+let eyeNew = '';
+function styleEye() {
+  if (location.hash !== '#styles') return;
+  const train = screen.querySelector('a.plate[href="#rc-styles"]'); if (!train || train.querySelector('.fx-eye')) return;
+  const eye = new Set(ld(EYE_KEY, [])), rows = [...screen.querySelectorAll('a.plate[href^="#st-"]')];
+  const got = rows.filter(a => eye.has(a.getAttribute('href').slice(4))).length;
+  train.insertAdjacentHTML('beforeend', `<div class="fx-eye"><div class="bar"><i style="width:${rows.length ? got / rows.length * 100 : 0}%"></i></div><span>${got ? `${got} of ${rows.length} recognised` : `Name one right and it gets a gold stamp`}</span></div>`);
+  rows.forEach(a => { const id = a.getAttribute('href').slice(4); if (eye.has(id)) { a.classList.add('fx-seen'); a.insertAdjacentHTML('beforeend', `<span class="fx-stamp${id === eyeNew ? ' new' : ''}" aria-label="Recognised">◆ Seen</span>`); } });
+  eyeNew = '';
+}
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); drillFx(); styleEye(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
