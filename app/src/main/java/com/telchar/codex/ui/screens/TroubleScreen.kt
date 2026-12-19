@@ -24,6 +24,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import kotlinx.coroutines.launch
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.telchar.codex.ui.LocalCodex
@@ -93,8 +95,18 @@ fun TroubleshooterScreen(nav: Nav) {
 fun TroubleScreen(nav: Nav, id: String) {
     val codex = LocalCodex.current
     val tr = codex.trouble(id) ?: return
+    // Work through it: one cause at a time. "Still stuck" folds a cause and brings up the next;
+    // "That fixed it" rings the anvil and counts the problem as beaten. Nothing is recorded as a failure.
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val prefs = androidx.compose.runtime.remember { ctx.getSharedPreferences("telchar_beaten", android.content.Context.MODE_PRIVATE) }
+    val beatenBefore = androidx.compose.runtime.remember(id) { id in prefs.getStringSet("beaten", emptySet())!! }
+    val folded = androidx.compose.runtime.remember(id) { androidx.compose.runtime.mutableStateListOf<Int>() }
+    var won by rememberSaveable(id) { mutableStateOf(-1) }
+    val haptics = androidx.compose.ui.platform.LocalHapticFeedback.current
+    val list = androidx.compose.foundation.lazy.rememberLazyListState()
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
     ScreenBox {
-        LazyColumn(contentPadding = PaddingValues(bottom = 32.dp)) {
+        LazyColumn(state = list, contentPadding = PaddingValues(bottom = 32.dp)) {
             item { Header(tr.symptom, "Troubleshooter · ${tr.area}", accent = Forge.Ember, onBack = { nav.back() }) }
             item {
                 Plate(Modifier.padding(horizontal = 16.dp, vertical = 6.dp), accent = Forge.Silver) {
@@ -103,9 +115,17 @@ fun TroubleScreen(nav: Nav, id: String) {
                     Text(tr.sign, style = MaterialTheme.typography.bodyLarge, color = Forge.Text)
                 }
             }
-            item { Eyebrow("Likely causes, most common first", Forge.Ember, Modifier.padding(start = 20.dp, top = 18.dp, bottom = 6.dp)) }
+            item {
+                Eyebrow("Likely causes, most common first", Forge.Ember, Modifier.padding(start = 20.dp, top = 18.dp, bottom = 6.dp))
+                if (beatenBefore) Text(
+                    "◆ YOU'VE BEATEN THIS ONE BEFORE",
+                    style = MaterialTheme.typography.labelSmall, color = Forge.Gold,
+                    modifier = Modifier.padding(start = 20.dp, bottom = 6.dp),
+                )
+            }
             itemsIndexed(tr.causes) { i, c ->
-                Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = Forge.Ember) {
+                val isFolded = i in folded && won != i
+                Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp).alpha(if (isFolded) 0.45f else 1f), accent = if (won == i) Forge.Mithril else Forge.Ember) {
                     Row(verticalAlignment = Alignment.Top) {
                         Text("${i + 1}", style = MaterialTheme.typography.titleLarge, color = Forge.Ember, fontWeight = FontWeight.Bold)
                         Spacer(Modifier.width(12.dp))
@@ -115,6 +135,30 @@ fun TroubleScreen(nav: Nav, id: String) {
                             Eyebrow("Fix", Forge.Mithril)
                             Spacer(Modifier.height(4.dp))
                             Text(c.fix, style = MaterialTheme.typography.bodyMedium, color = Forge.Text.copy(alpha = 0.85f))
+                            when {
+                                won == i -> {
+                                    Spacer(Modifier.height(10.dp))
+                                    Text("◆ BEATEN. NICE WORK AT THE BENCH.", style = MaterialTheme.typography.labelMedium, color = Forge.Mithril, fontWeight = FontWeight.Bold)
+                                }
+                                !isFolded && won < 0 -> {
+                                    Spacer(Modifier.height(10.dp))
+                                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                                        Tag("That fixed it", Forge.Mithril) {
+                                            won = i
+                                            com.telchar.codex.ui.components.Anvil.tink(5, big = true)
+                                            if (com.telchar.codex.ui.components.BenchFeelPrefs.buzz) haptics.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.LongPress)
+                                            val set = prefs.getStringSet("beaten", emptySet())!!.toMutableSet()
+                                            if (set.add(id)) prefs.edit().putStringSet("beaten", set).apply()
+                                        }
+                                        if (i < tr.causes.lastIndex) Tag("Still stuck › next", Forge.Muted) {
+                                            folded += i
+                                            com.telchar.codex.ui.components.Anvil.tink(1)
+                                            // header, what you see and the causes eyebrow come first
+                                            scope.launch { list.animateScrollToItem(3 + i + 1) }
+                                        }
+                                    }
+                                }
+                            }
                         }
                     }
                 }
