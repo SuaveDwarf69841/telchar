@@ -1436,9 +1436,112 @@
        "z": 8
       }
      ]
+    },
+    {
+     "cap": "Ear wires and pins must spring back. Work-harden them by hammering, twisting or tumbling after shaping. Dead-soft wire pulls straight and the earring falls out.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M67 130 L67 70 Q67 40 93 40 Q119 40 119 70 L119 86",
+       "s": "silver",
+       "w": 3.5
+      },
+      {
+       "c": [
+        67,
+        130,
+        5
+       ],
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "t": "hardened ear wire",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "holds its shape",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M237 130 L237 70 Q237 40 263 40 Q289 40 289 70 L289 86",
+       "s": "faint",
+       "w": 2
+      },
+      {
+       "p": "M237 130 L237 70 Q237 42 265 46 Q293 54 313 88",
+       "s": "silver",
+       "w": 3.5
+      },
+      {
+       "c": [
+        237,
+        130,
+        5
+       ],
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "t": "dead-soft wire",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bends open in wear",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "age hardening sterling silver"
+   "vq": "age hardening sterling silver",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "firescale-control",
@@ -2076,9 +2179,158 @@
        "z": 8
       }
      ]
+    },
+    {
+     "cap": "Cross-section of a butt joint. Solder is drawn in by capillary action, which only works in a tight, clean gap. A wide gap gets filled with lumps that hold pits and break easily.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        19,
+        76,
+        64,
+        24
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "r": [
+        87,
+        76,
+        64,
+        24
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "r": [
+        83,
+        76,
+        4,
+        24
+       ],
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "t": "tight, even gap",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "thin, clean seam",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        76,
+        56,
+        24
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "r": [
+        269,
+        76,
+        56,
+        24
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M237 72 Q255 60 273 72 L273 104 Q255 116 237 104 Z",
+       "f": "gold",
+       "s": "wood",
+       "w": 1.5
+      },
+      {
+       "c": [
+        251,
+        84,
+        3
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        261,
+        94,
+        2.5
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "t": "gap too wide",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "lumpy, porous, weak",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "hard medium easy solder order jewelry"
+   "vq": "hard medium easy solder order jewelry",
+   "pf": [
+    1
+   ]
   }
  ],
  "paths": [
