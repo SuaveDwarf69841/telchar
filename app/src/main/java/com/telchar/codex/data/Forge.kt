@@ -182,6 +182,19 @@ object Forge {
         Achievement("Deep work", "Finish 10 forge timer sessions", "⏱") { it.sessions >= 10 },
     )
 
+    /** How far along a counted achievement is, as (have, need), or null for yes/no ones. Keep in step with achProgress() in web/fx.js. */
+    fun progress(name: String, st: Stats): Pair<Int, Int>? {
+        val (have, need) = when (name) {
+            "First spark" -> st.steps to 1; "Hammer rhythm" -> st.steps to 50; "A thousand blows" -> st.steps to 500
+            "Tempered" -> st.mastered to 1; "Ten in the fire" -> st.mastered to 10; "Fifty forged" -> st.mastered to 50
+            "Daily clear" -> st.daily to 1; "Seven fires" -> st.daily to 7
+            "Keeping it warm" -> st.benchDays to 3; "Eternal flame" -> st.benchDays to 14
+            "Stoked" -> st.sessions to 1; "Deep work" -> st.sessions to 10
+            else -> return null
+        }
+        return minOf(have, need) to need
+    }
+
     fun stats(codex: Codex, tree: SkillTree, steps: Int, mastered: Set<String>, daily: Int, log: Map<String, DayLog>, quests: Int, sessions: Int = 0) = Stats(
         steps = steps, mastered = mastered.size, core = tree.core.all { it in mastered }, caps = tree.capstones.count { it in mastered },
         allDisciplines = codex.disciplines.all { d -> mastered.any { codex.technique(it)?.discipline == d.id } }, daily = daily,

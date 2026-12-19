@@ -226,6 +226,31 @@ function headerState() {
   }
 }
 screen.addEventListener('scroll', () => requestAnimationFrame(headerState), { passive: true });
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); feelPanel(); }).observe(screen, { childList: true });
+/* ---- Achievements: name every locked one and show how close you are. Keep in step with Forge.progress() on Android. ---- */
+function achProgress() {
+  if (location.hash !== '#ach') return;
+  const L = ld('telchar.log', {}), days = Object.keys(L).filter(k => L[k].s || L[k].m || L[k].t).length;
+  const v = { steps: ld('telchar.steps', []).length, mastered: ld('telchar.mastered', []).length, daily: ld('telchar.daily', []).length, sessions: ld('telchar.sessions', []).length, days };
+  const GOALS = { 'First spark': ['steps', 1], 'Hammer rhythm': ['steps', 50], 'A thousand blows': ['steps', 500], 'Tempered': ['mastered', 1], 'Ten in the fire': ['mastered', 10],
+    'Fifty forged': ['mastered', 50], 'Daily clear': ['daily', 1], 'Seven fires': ['daily', 7], 'Keeping it warm': ['days', 3], 'Eternal flame': ['days', 14],
+    'Stoked': ['sessions', 1], 'Deep work': ['sessions', 10] };
+  const names = Object.keys(GOALS), owned = ld('telchar.ach', []);
+  // The app lists achievements in a fixed order; read each card's description to find its name.
+  const ACH_BY_DESC = { 'Check off your first step': 'First spark', 'Check off 50 steps': 'Hammer rhythm', 'Check off 500 steps': 'A thousand blows', 'Master your first skill': 'Tempered',
+    'Master every core skill': 'Foundation stone', 'Master 10 skills': 'Ten in the fire', 'Master 50 skills': 'Fifty forged', 'Master a skill in every discipline': 'All-rounder',
+    'Master a masterwork skill': 'Masterwork', 'Clear all three daily quests': 'Daily clear', 'Clear the daily quests on 7 days': 'Seven fires',
+    'Work at the bench on 3 different days': 'Keeping it warm', 'Work at the bench on 14 different days': 'Eternal flame', 'Work after 10 PM': 'Night smith',
+    'Work before 7 AM': 'Dawn hammer', 'Finish a quest route': 'Quest complete', 'Finish a forge timer session': 'Stoked', 'Finish 10 forge timer sessions': 'Deep work' };
+  screen.querySelectorAll('.ach:not(.on):not([data-fx])').forEach(card => {
+    card.dataset.fx = 1;
+    const name = ACH_BY_DESC[card.querySelector('span')?.textContent.trim()]; if (!name) return;
+    card.querySelector('b').textContent = name;
+    const g = GOALS[name]; if (!g || owned.includes(name)) return;
+    const have = Math.min(v[g[0]], g[1]), pct = have / g[1];
+    card.insertAdjacentHTML('beforeend', `<div class="fx-achbar"><i style="width:${pct * 100}%"></i></div><div class="fx-achn">${have} / ${g[1]}</div>`);
+    if (pct >= 0.6) card.classList.add('fx-near');
+  });
+}
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); feelPanel(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
