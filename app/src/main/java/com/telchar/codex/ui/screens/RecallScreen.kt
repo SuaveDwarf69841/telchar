@@ -93,6 +93,7 @@ fun RecallScreen(nav: Nav, scope: String) {
     // right answers in a row: grows with each hit, resets quietly on a miss (no message, no penalty)
     var run by remember(scope) { mutableIntStateOf(0) }
     val haptics = androidx.compose.ui.platform.LocalHapticFeedback.current
+    val ctx = androidx.compose.ui.platform.LocalContext.current
     val missed = remember(scope) { mutableStateListOf<String>() }
     val seen = remember(scope) { mutableStateListOf<String>() }
 
@@ -153,6 +154,7 @@ fun RecallScreen(nav: Nav, scope: String) {
                                     if (first) { seen += card.id; store.answer(card.id, ok) }
                                     if (ok) {
                                         run++
+                                        if (card.styleId.isNotEmpty()) StyleEye.add(ctx, card.styleId)
                                         com.telchar.codex.ui.components.Anvil.tink(minOf(1 + run / 2, 5), big = run == 5 || run == 10)
                                         if (com.telchar.codex.ui.components.BenchFeelPrefs.buzz) haptics.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.TextHandleMove)
                                     } else run = 0

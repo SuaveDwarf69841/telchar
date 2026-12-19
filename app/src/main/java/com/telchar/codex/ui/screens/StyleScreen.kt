@@ -1,9 +1,11 @@
 package com.telchar.codex.ui.screens
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
@@ -24,6 +26,26 @@ import com.telchar.codex.ui.components.Header
 import com.telchar.codex.ui.components.Plate
 import com.telchar.codex.ui.components.ScreenBox
 import com.telchar.codex.ui.theme.Forge
+
+/**
+ * Your eye: styles you've named right in "Identify the style". A collection that only grows; the atlas
+ * stamps each one gold. Prefs "telchar_eye". Keep in step with web/fx.js styleEye().
+ */
+object StyleEye {
+    val seen = androidx.compose.runtime.mutableStateOf(emptySet<String>())
+    private var loaded = false
+    fun load(c: android.content.Context) {
+        if (loaded) return
+        loaded = true
+        seen.value = c.getSharedPreferences("telchar_eye", android.content.Context.MODE_PRIVATE).getStringSet("seen", emptySet())!!.toSet()
+    }
+    fun add(c: android.content.Context, id: String) {
+        load(c)
+        if (id.isEmpty() || id in seen.value) return
+        seen.value = seen.value + id
+        c.getSharedPreferences("telchar_eye", android.content.Context.MODE_PRIVATE).edit().putStringSet("seen", seen.value).apply()
+    }
+}
 
 /** A plate that opens the styles atlas, for the top of the Ages tab. */
 @Composable
@@ -49,6 +71,10 @@ fun StylesScreen(nav: Nav) {
     val codex = LocalCodex.current
     val order = codex.eras.map { it.id }
     val styles = codex.styles.sortedBy { order.indexOf(it.era).let { i -> if (i < 0) Int.MAX_VALUE else i } }
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    androidx.compose.runtime.LaunchedEffect(Unit) { StyleEye.load(ctx) }
+    val eye = StyleEye.seen.value
+    val got = styles.count { it.id in eye }
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header("Styles atlas", "${styles.size} styles · learn to see them", accent = Forge.Gold, onBack = { nav.back() }) }
@@ -63,17 +89,40 @@ fun StylesScreen(nav: Nav) {
                         }
                         Text("Quiz ›", style = MaterialTheme.typography.labelLarge, color = Forge.Mithril)
                     }
+                    Spacer(Modifier.height(10.dp))
+                    androidx.compose.material3.LinearProgressIndicator(
+                        progress = { got / styles.size.coerceAtLeast(1).toFloat() },
+                        modifier = Modifier.fillMaxWidth().height(3.dp),
+                        color = Forge.Gold, trackColor = Forge.Line, drawStopIndicator = {},
+                    )
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        if (got > 0) "$got of ${styles.size} recognised".uppercase() else "Name one right and it gets a gold stamp".uppercase(),
+                        style = MaterialTheme.typography.labelSmall, color = Forge.Gold,
+                    )
                 }
             }
-            items(styles, key = { it.id }) { StyleRow(it, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
+            items(styles, key = { it.id }) { StyleRow(it, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp), seen = it.id in eye) }
         }
     }
 }
 
 @Composable
-fun StyleRow(st: Style, nav: Nav, modifier: Modifier = Modifier) {
+fun StyleRow(st: Style, nav: Nav, modifier: Modifier = Modifier, seen: Boolean = false) {
     Plate(modifier, accent = Forge.Gold, onClick = { nav.style(st.id) }) {
-        Text("${st.period} · ${st.region}", style = MaterialTheme.typography.labelMedium, color = Forge.Gold)
+        Row(verticalAlignment = Alignment.Top) {
+            Text("${st.period} · ${st.region}", style = MaterialTheme.typography.labelMedium, color = Forge.Gold, modifier = Modifier.weight(1f))
+            if (seen) Text(
+                "◆ SEEN",
+                style = MaterialTheme.typography.labelSmall,
+                color = androidx.compose.ui.graphics.Color(0xFF1A1206),
+                modifier = Modifier
+                    .padding(start = 8.dp)
+                    .background(Forge.Gold, com.telchar.codex.ui.components.SmallPlate)
+                    .padding(horizontal = 6.dp, vertical = 2.dp)
+                    .testTag("seen-${st.id}"),
+            )
+        }
         Spacer(Modifier.height(2.dp))
         Text(st.name, style = MaterialTheme.typography.titleMedium, color = Forge.Text)
         Spacer(Modifier.height(4.dp))
