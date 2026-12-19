@@ -244,11 +244,14 @@ function achProgress() {
   screen.querySelectorAll('.ach:not(.on):not([data-fx])').forEach(card => {
     card.dataset.fx = 1;
     const name = ACH_BY_DESC[card.querySelector('span')?.textContent.trim()]; if (!name) return;
-    card.querySelector('b').textContent = name;
+    card.querySelector('b').textContent = name; card.setAttribute('aria-label', `Locked: ${name}`);
     const g = GOALS[name]; if (!g || owned.includes(name)) return;
     const have = Math.min(v[g[0]], g[1]), pct = have / g[1];
-    card.insertAdjacentHTML('beforeend', `<div class="fx-achbar"><i style="width:${pct * 100}%"></i></div><div class="fx-achn">${have} / ${g[1]}</div>`);
-    if (pct >= 0.6) card.classList.add('fx-near');
+    const face = card.querySelector('.card') || card, no = face.querySelector('.no');
+    const near = pct >= 0.6 && pct < 1;
+    const html = `<div class="fx-achbar"><i style="width:${pct * 100}%"></i></div><div class="fx-achn">${near ? 'Nearly there · ' : ''}${have} / ${g[1]}</div>`;
+    no ? no.insertAdjacentHTML('beforebegin', html) : face.insertAdjacentHTML('beforeend', html);
+    if (near) card.classList.add('fx-near');
   });
 }
 new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); feelPanel(); }).observe(screen, { childList: true });
