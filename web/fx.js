@@ -170,6 +170,8 @@ function feelPanel() {
       <button class="fx-open" data-crate ${crates.n ? '' : 'disabled'}>Open</button></div>
     <div class="lab" style="margin-top:14px">Your forge · ${owned.length} of ${COSMETICS.length} found</div>
     <div class="fx-chips">${wear('glow', 'mithril', 'Mithril glow')}${wear('spark', '', 'Ember sparks')}${wear('seal', 'hex', 'Hex seal')}${owned.map(c => wear(c.kind, c.v, c.name)).join('')}</div>
+    <div class="lab" style="margin-top:14px">Quick setups</div>
+    <div class="fx-chips"><button class="fx-chip" data-preset="quiet">◌ Quiet focus</button><button class="fx-chip" data-preset="full">✦ Full forge</button></div>
     <div class="lab" style="margin-top:14px">Bench feel</div>
     <div class="fx-chips">${chip('sound', feel.sound ? '♪ Sound on' : '♪ Sound off', feel.sound)}${chip('buzz', feel.buzz ? '≋ Buzz on' : '≋ Buzz off', feel.buzz)}${chip('motion', feel.motion === 'calm' ? '◌ Calm motion' : '✦ Full motion', feel.motion !== 'calm')}</div>`;
   p.addEventListener('click', e => {
@@ -177,6 +179,13 @@ function feelPanel() {
     if (e.target.closest('[data-crate]')) { openCrate(); return; }
     const w = e.target.closest('[data-wear]');
     if (w) { const [kind, v] = w.dataset.wear.split(':'); look[kind] = v; applyLook(); refreshPanel(); if (kind === 'spark') { const r = w.getBoundingClientRect(); sparks(r.left + r.width / 2, r.top, 16); } return; }
+    const pr = e.target.closest('[data-preset]');
+    if (pr) { // one tap sets every sense at once (twin of Android Comfort quick setups)
+      const q = pr.dataset.preset === 'quiet'; feel.sound = !q; feel.buzz = !q; feel.motion = q ? 'calm' : 'full'; saveFeel();
+      document.documentElement.classList.toggle('fx-calm', q); refreshPanel();
+      if (!q) { tink(4); const r = pr.getBoundingClientRect(); sparks(r.left + r.width / 2, r.top, 14); }
+      return;
+    }
     const c = e.target.closest('[data-feel]'); if (!c) return;
     const k = c.dataset.feel; feel[k] = k === 'motion' ? (feel.motion === 'calm' ? 'full' : 'calm') : !feel[k]; saveFeel(); document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
     refreshPanel(); if (k === 'sound' && feel.sound) tink(3);
