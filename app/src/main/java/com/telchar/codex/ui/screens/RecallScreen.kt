@@ -168,9 +168,10 @@ fun RecallScreen(nav: Nav, scope: String) {
                                     }
                                 }
                                 .padding(horizontal = 14.dp, vertical = 12.dp),
-                            verticalAlignment = Alignment.CenterVertically,
+                            // the letter sits on the first line, so long answers read like a list, not a centred block
+                            verticalAlignment = Alignment.Top,
                         ) {
-                            Text("ABCD"[i].toString(), style = MaterialTheme.typography.labelLarge, color = color, fontWeight = FontWeight.Bold)
+                            Text("ABCD"[i].toString(), style = MaterialTheme.typography.labelLarge, color = color, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 2.dp))
                             Spacer(Modifier.width(12.dp))
                             Text(opt, style = MaterialTheme.typography.bodyLarge, color = if (state == 3) Forge.Muted else Forge.Text)
                         }

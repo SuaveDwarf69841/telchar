@@ -214,7 +214,29 @@ function hallFlourish() {
   const hero = screen.querySelector('.hero'); if (!hero || hero.querySelector('.fx-word')) return;
   // The hero's own anvil seal (style.css .hero::after) is the art now, so no second sigil here.
   const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
-  hero.insertAdjacentHTML('beforeend', `<div class="fx-word"><b>Bench word</b><span>${WORDS[day % WORDS.length]}</span></div>`);
+  const saying = WORDS[day % WORDS.length];
+  hero.insertAdjacentHTML('beforeend', `<div class="fx-word"><b>Bench word</b><span>${saying}</span></div>`);
+  linkBenchWord(hero.querySelector('.fx-word'), saying);
+}
+// The saying's craft word becomes a tap target: a short definition opens in place, with a way on to the Glossary.
+async function linkBenchWord(box, saying) {
+  let gl; try { gl = (await getCodex()).glossary || []; } catch { return; }
+  const stem = t => t.toLowerCase().replace(/(ing|ed|e)$/, '');
+  let hit = null, at = -1, len = 0;
+  for (const g of gl) {
+    const m = new RegExp(`\\b${stem(g.term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\w*`, 'i').exec(saying);
+    if (m && (!hit || m.index < at || (m.index === at && m[0].length > len))) { hit = g; at = m.index; len = m[0].length; }
+  }
+  const span = box.querySelector('span'); if (!hit || !span || !box.isConnected) return;
+  span.innerHTML = `${saying.slice(0, at)}<button class="fx-wterm" aria-expanded="false">${saying.slice(at, at + len)}</button>${saying.slice(at + len)}`;
+  box.insertAdjacentHTML('afterend', `<div class="fx-wdef" hidden><b>${hit.term}</b> ${hit.def} <button class="fx-wgo">Open in Glossary ›</button></div>`);
+  const def = box.nextElementSibling, btn = span.querySelector('.fx-wterm');
+  btn.addEventListener('click', e => { e.stopPropagation(); def.hidden = !def.hidden; btn.setAttribute('aria-expanded', !def.hidden); if (!def.hidden) tink(); });
+  def.querySelector('.fx-wgo').addEventListener('click', e => {
+    e.stopPropagation(); location.hash = '#glossary';
+    const fill = () => { const q = document.getElementById('glq'); if (!q) return setTimeout(fill, 40); q.value = hit.term; q.dispatchEvent(new Event('input', { bubbles: true })); };
+    setTimeout(fill, 40);
+  });
 }
 /* ---- Codex watermarks, sticky header state and guide reading progress ---- */
 function codexMarks() {
@@ -235,8 +257,10 @@ function headerState() {
 }
 screen.addEventListener('scroll', () => requestAnimationFrame(headerState), { passive: true });
 /* ---- Achievements: name every locked one and show how close you are. Keep in step with Forge.progress() on Android. ---- */
+let achBest = null;
 function achProgress() {
   if (location.hash !== '#ach') return;
+  achBest = null;
   const L = ld('telchar.log', {}), days = Object.keys(L).filter(k => L[k].s || L[k].m || L[k].t).length;
   const v = { steps: ld('telchar.steps', []).length, mastered: ld('telchar.mastered', []).length, daily: ld('telchar.daily', []).length, sessions: ld('telchar.sessions', []).length, days };
   const GOALS = { 'First spark': ['steps', 1], 'Hammer rhythm': ['steps', 50], 'A thousand blows': ['steps', 500], 'Tempered': ['mastered', 1], 'Ten in the fire': ['mastered', 10],
@@ -260,7 +284,16 @@ function achProgress() {
     const html = `<div class="fx-achbar"><i style="width:${pct * 100}%"></i></div><div class="fx-achn">${near ? 'Nearly there · ' : ''}${have} / ${g[1]}</div>`;
     no ? no.insertAdjacentHTML('beforebegin', html) : face.insertAdjacentHTML('beforeend', html);
     if (near) card.classList.add('fx-near');
+    const left = g[1] - have;
+    if (pct < 1 && (!achBest || pct > achBest.pct || (pct === achBest.pct && left < achBest.left))) achBest = { pct, left, name, desc: card.querySelector('span')?.textContent.trim() || '', have, of: g[1] };
   });
+  // Closest to unlocking: one named, small next goal at the top beats scanning eighteen cards
+  if (achBest && !screen.querySelector('.fx-closest')) {
+    const grid = screen.querySelector('.ach')?.parentElement;
+    grid?.insertAdjacentHTML('beforebegin', `<div class="plate fx-closest" style="--accent:var(--gold)"><div class="eb">Closest to unlocking</div>
+      <h3>${achBest.name}</h3><div class="lab">${achBest.desc} · ${achBest.left === 1 ? 'one more to go' : `${achBest.left} more to go`}</div>
+      <div class="fx-dprog" style="margin-top:10px"><i style="width:${achBest.pct * 100}%"></i></div></div>`);
+  }
 }
 /* ---- Ages: eras ignite as they scroll into view, and a floating marker shows the period you're in ---- */
 let ageIO = null, whenTimer = 0;
@@ -526,12 +559,15 @@ function guideMap() {
     phone.appendChild(secBtn);
     secBtn.addEventListener('click', openSecs);
   }
+  // wear the guide's own discipline colour, like the header and reading line do
+  const acc = screen.querySelector(':scope > .hdr')?.style.getPropertyValue('--accent').trim();
+  if (acc) secBtn.style.setProperty('--sa', acc); else secBtn.style.removeProperty('--sa');
 }
 function openSecs() {
   if (secSheet) { closeSecs(); return; }
   const secs = guideSecs(), top = screen.getBoundingClientRect().top + 90;
   let cur = 0; secs.forEach((e, i) => { if (e.getBoundingClientRect().top <= top) cur = i; });
-  secSheet = document.createElement('div'); secSheet.className = 'fx-secs'; secSheet.setAttribute('role', 'dialog'); secSheet.setAttribute('aria-label', 'Sections');
+  secSheet = document.createElement('div'); secSheet.className = 'fx-secs'; secSheet.setAttribute('role', 'dialog'); secSheet.setAttribute('aria-label', 'Sections'); if (secBtn?.style.getPropertyValue('--sa')) secSheet.style.setProperty('--sa', secBtn.style.getPropertyValue('--sa'));
   secSheet.innerHTML = `<div class="fx-secs-in"><div class="eb">In this guide</div>${secs.map((e, i) => `<button type="button" data-sec="${i}" class="${i === cur ? 'on' : ''}">${e.textContent.trim().split('·')[0].replace(/</g, '&lt;')}</button>`).join('')}</div>`;
   phone.appendChild(secSheet);
   requestAnimationFrame(() => secSheet && secSheet.classList.add('open'));
@@ -610,7 +646,7 @@ function troubleSteps() {
   const beaten = ld(BEAT_KEY, []);
   causes.forEach((pl, i) => {
     pl.classList.add('fx-cause');
-    pl.querySelector('.grow')?.insertAdjacentHTML('beforeend', `<div class="fx-try"><button type="button" class="chip" data-fixed="${i}">That fixed it</button>${i < causes.length - 1 ? `<button type="button" class="chip fx-stuck" data-stuck="${i}">Still stuck › next cause</button>` : ''}</div>`);
+    pl.querySelector('.grow')?.insertAdjacentHTML('beforeend', `<div class="fx-try"><button type="button" class="chip" data-fixed="${i}">That fixed it</button>${i < causes.length - 1 ? `<button type="button" class="chip fx-stuck" data-stuck="${i}">Still stuck ›</button>` : ''}</div>`);
   });
   if (beaten.includes(m[1])) sec.insertAdjacentHTML('afterend', `<div class="fx-beat">◆ You've beaten this one before</div>`);
 
@@ -647,6 +683,18 @@ function treeLocks() {
     p.replaceWith(d);
   });
 }
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); drillFx(); styleEye(); troubleSteps(); treeLocks(); }).observe(screen, { childList: true });
+/* ---- An age's techniques: how many of them your hands already know. All of them earns a line of
+   identity: you could have worked in that workshop. ---- */
+function eraHands() {
+  if (!/^#e-/.test(location.hash)) return;
+  const sec = [...screen.querySelectorAll('.sec')].find(x => /Techniques of this age/i.test(x.textContent)); if (!sec || sec.querySelector('.fx-hands')) return;
+  const rows = []; for (let el = sec.nextElementSibling; el && el.matches('a.plate[href^="#t-"]'); el = el.nextElementSibling) rows.push(el);
+  if (!rows.length) return;
+  const m = new Set(ld('telchar.mastered', [])), got = rows.filter(a => m.has(a.getAttribute('href').slice(3))).length;
+  const era = screen.querySelector(':scope > .hdr h2')?.textContent.trim() || 'this age';
+  sec.insertAdjacentHTML('beforeend', `<div class="fx-hands"><div class="fx-dprog"><i style="width:${got / rows.length * 100}%"></i></div>
+    <div class="lab">${got === rows.length ? `◆ You could have worked in a ${era.replace(/</g, '&lt;')} workshop` : got ? `Your hands know ${got} of ${rows.length}` : `${rows.length} techniques · start with any of them`}</div></div>`);
+}
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); drillFx(); styleEye(); troubleSteps(); treeLocks(); eraHands(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }

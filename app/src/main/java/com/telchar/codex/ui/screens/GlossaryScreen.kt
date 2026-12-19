@@ -50,11 +50,18 @@ fun TermPlate(term: Term, nav: Nav, accent: Color, modifier: Modifier = Modifier
     }
 }
 
+/** A word to open the Glossary already filtered to, set just before navigating there (the Hall's bench word uses it). */
+object GlossarySeed {
+    private var next = ""
+    fun open(term: String, nav: Nav) { next = term; nav.glossary() }
+    fun take(): String = next.also { next = "" }
+}
+
 /** Every bench word, A to Z, with a filter. */
 @Composable
 fun GlossaryScreen(nav: Nav) {
     val codex = LocalCodex.current
-    var q by rememberSaveable { mutableStateOf("") }
+    var q by rememberSaveable { mutableStateOf(GlossarySeed.take()) }
     val shown = Glossary.search(q, codex.glossary)
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {

@@ -321,8 +321,8 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 
 /* ---------- Batch 18: guide map (Sections button and jump list) ---------- */
 .fx-secbtn { position: absolute; right: 14px; bottom: 84px; z-index: 30; display: flex; align-items: center; gap: 6px; padding: 9px 13px 9px 10px; min-height: 40px;
-  font: 600 12px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--mith, #5FE3D6);
-  background: rgba(11,16,22,.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(95,227,214,.45);
+  font: 600 12px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--sa, var(--mith, #5FE3D6));
+  background: rgba(11,16,22,.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid color-mix(in srgb, var(--sa, #5FE3D6) 50%, transparent);
   clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%); box-shadow: 0 6px 20px rgba(0,0,0,.4); cursor: pointer; }
 .fx-secbtn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
 .fx-secbtn:active { transform: scale(.96); }
@@ -335,7 +335,7 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .fx-secs-in .eb { margin-bottom: 8px; }
 .fx-secs-in button { display: block; width: 100%; text-align: left; padding: 11px 12px; min-height: 44px; font: 500 15px/1.2 var(--body, sans-serif); color: var(--text, #E8EEF3);
   background: none; border: 0; border-left: 2px solid transparent; cursor: pointer; }
-.fx-secs-in button.on { color: var(--mith, #5FE3D6); border-left-color: var(--mith, #5FE3D6); background: rgba(95,227,214,.07); }
+.fx-secs-in button.on { color: var(--sa, var(--mith, #5FE3D6)); border-left-color: var(--sa, var(--mith, #5FE3D6)); background: color-mix(in srgb, var(--sa, #5FE3D6) 8%, transparent); }
 .fx-secs-in button:active { background: rgba(95,227,214,.12); }
 @media (prefers-reduced-motion: reduce) { .fx-secs, .fx-secs-in { transition: none; } }
 
@@ -411,3 +411,38 @@ a.plate.fx-seen > .eb, a.plate.fx-seen > .lab:first-child { padding-right: 68px;
 .fx-lock .t { font: 600 14px/1.25 var(--body, sans-serif); color: var(--text, #E8EEF3); }
 .fx-lock .s { margin-top: 2px; font: 500 11px/1.35 var(--mono, monospace); letter-spacing: .04em; color: var(--muted, #8A9AAB); }
 .fx-lock .chip { flex: none; color: var(--mith, #5FE3D6); border-color: rgba(95,227,214,.55); }
+
+/* ---------- Batch 37: bench photos fit the plate look ---------- */
+/* a lone photo fills the row instead of sitting in a third of empty space */
+.benchph figure:only-child { flex: 1 1 100%; }
+.benchph figure:only-child img { height: 210px; }
+/* the same cut corner as every plate, and a soft lift on press */
+.benchph figure { clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px)); transition: transform var(--fx-fast, 120ms), border-color var(--fx-fast, 120ms); }
+.benchph figure:active { transform: scale(.985); border-color: var(--accent); }
+.benchph img { filter: saturate(.92) contrast(1.03); }
+/* snap to the padded edge, not the screen edge, so the first photo keeps its 16 px margin */
+.benchph { scroll-padding-inline: 16px; }
+
+/* ---------- Batch 39: an age's techniques you know ---------- */
+.fx-hands { flex-basis: 100%; width: 100%; margin-top: 8px; }
+.fx-hands .lab { color: var(--gold, #E8C46A); }
+.fx-closest .fx-dprog i { background: var(--gold, #E8C46A); box-shadow: 0 0 6px var(--gold, #E8C46A); }
+
+/* ---------- Batch 43: second consistency pass ---------- */
+/* Troubleshooter buttons sit side by side like every other chip row */
+.fx-try .chip { display: inline-flex; align-items: center; width: auto; }
+/* drill answers: multi-line options read left-aligned, letter pinned to the first line */
+.rcopt { align-items: flex-start; }
+.rcopt span { text-align: left; flex: 1; }
+.rcopt b { line-height: 1.5; }
+/* drill progress label gets the same breathing room as other section labels */
+.lab.pad:has(+ .bar) { margin-top: 10px; }
+
+/* ---------- Batch 45: the bench word's craft term opens its definition ---------- */
+.fx-wterm{all:unset;cursor:pointer;color:var(--text);text-decoration:underline dotted var(--ember);text-underline-offset:3px;text-decoration-thickness:1.5px;border-radius:3px}
+.fx-wterm:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+.fx-wterm[aria-expanded="true"]{color:var(--ember)}
+.fx-wdef{margin-top:8px;padding:10px 12px;border-left:2px solid var(--ember);background:color-mix(in srgb,var(--ember) 7%,transparent);font:14px/1.5 var(--body);color:var(--silver);animation:fxrise .22s ease-out}
+.fx-wdef b{color:var(--text);font-weight:600;margin-right:4px}
+.fx-wgo{all:unset;cursor:pointer;display:block;margin-top:6px;font:500 11px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:var(--ember)}
+.fx-wgo:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
