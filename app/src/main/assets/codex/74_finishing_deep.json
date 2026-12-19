@@ -2163,9 +2163,136 @@
        "z": 8
       }
      ]
+    },
+    {
+     "cap": "Cross-section. Rub back with something flat and firm, like pumice on a block or a fingertip with polish, so only the high points brighten. A pointed or hard tool dips in and clears the black from the hollows.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M15 126 L15 86 L35 86 Q45 106 55 86 L75 86 Q85 106 95 86 L115 86 Q125 106 135 86 L155 86 L155 126 Z",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M35 86 Q45 106 55 86 Z",
+       "f": "void",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M75 86 Q85 106 95 86 Z",
+       "f": "void",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M115 86 Q125 106 135 86 Z",
+       "f": "void",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "r": [
+        25,
+        70,
+        120,
+        14
+       ],
+       "f": "wood",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "t": "flat pad rides the highs",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "black stays in every hollow",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M185 126 L185 86 L205 86 Q215 106 225 86 L245 86 Q255 106 265 86 L285 86 Q295 106 305 86 L325 86 L325 126 Z",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M205 86 Q215 106 225 86 Z",
+       "f": "void",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M285 86 Q295 106 305 86 Z",
+       "f": "void",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M249 40 L261 40 L259 82 L255 96 L251 82 Z",
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "hard point dips in",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "hollows rubbed bright",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "oxidize silver recesses highlight polish"
+   "vq": "oxidize silver recesses highlight polish",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "gilding-plating-basics",
@@ -2450,9 +2577,110 @@
        "z": 8
       }
      ]
+    },
+    {
+     "cap": "Cross-section. Plating is microns thick and follows the surface exactly. Finish to a full polish first; plating over scratches just gilds them.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        90,
+        140,
+        30
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "r": [
+        15,
+        85,
+        140,
+        5
+       ],
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "t": "polished before plating",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "smooth, even gold",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M185 90 L205 90 L210 100 L215 90 L245 90 L249 98 L253 90 L285 90 L291 102 L297 90 L325 90 L325 120 L185 120 Z",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M185 87 L205 87 L210 97 L215 87 L245 87 L249 95 L253 87 L285 87 L291 99 L297 87 L325 87",
+       "s": "gold",
+       "w": 4
+      },
+      {
+       "t": "plated over scratches",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "every scratch still shows",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "pen plating gold jewelry"
+   "vq": "pen plating gold jewelry",
+   "pf": [
+    1
+   ]
   }
  ],
  "paths": [
