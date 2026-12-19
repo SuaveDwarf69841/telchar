@@ -2466,9 +2466,175 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Cross-section. Enamel bonds well to high-karat, zinc-free gold. Zinc in casting alloys boils off as gas in the kiln, leaving bubbles and edges that lift and flake.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        100,
+        140,
+        16
+       ],
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "r": [
+        15,
+        84,
+        140,
+        16
+       ],
+       "f": "red",
+       "s": "red",
+       "w": 1,
+       "o": 0.75
+      },
+      {
+       "t": "18–22 ct, zinc-free gold",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "clear, bonded enamel",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        100,
+        140,
+        16
+       ],
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "p": "M185 100 L185 84 L275 84 L275 100 Z",
+       "f": "red",
+       "s": "red",
+       "w": 1,
+       "o": 0.75
+      },
+      {
+       "p": "M281 100 L279 88 L325 76 L325 92 Z",
+       "f": "red",
+       "s": "red",
+       "w": 1,
+       "o": 0.75
+      },
+      {
+       "c": [
+        201,
+        92,
+        3
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        219,
+        90,
+        4
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        237,
+        93,
+        2.5
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        255,
+        91,
+        3.5
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "c": [
+        269,
+        93,
+        2
+       ],
+       "f": "void",
+       "s": "wood",
+       "w": 1
+      },
+      {
+       "t": "9–14 ct casting gold (zinc)",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "bubbles, enamel flakes off",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "enamel on gold transparent red 18k 22k"
+   "vq": "enamel on gold transparent red 18k 22k",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "enamel-foil-grounds",
@@ -3754,9 +3920,203 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Judge tiles by daylight or a daylight-balanced lamp. Warm indoor light shifts the colours: blues read green and reds read brown.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        17,
+        40,
+        56,
+        60
+       ],
+       "f": "blue",
+       "s": "steel",
+       "w": 2,
+       "o": 0.35
+      },
+      {
+       "l": [
+        45,
+        40,
+        45,
+        100
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "l": [
+        17,
+        70,
+        73,
+        70
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "r": [
+        95,
+        66,
+        50,
+        40
+       ],
+       "f": "blue",
+       "s": "silver",
+       "w": 1.5
+      },
+      {
+       "t": "read in daylight",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "blue reads true",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "c": [
+        215,
+        62,
+        14
+       ],
+       "f": "ember",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "r": [
+        209,
+        76,
+        12,
+        10
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        215,
+        40,
+        215,
+        32
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        195,
+        62,
+        187,
+        62
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        235,
+        62,
+        243,
+        62
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        201,
+        48,
+        195,
+        42
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "l": [
+        229,
+        48,
+        235,
+        42
+       ],
+       "s": "gold",
+       "w": 2
+      },
+      {
+       "r": [
+        265,
+        66,
+        50,
+        40
+       ],
+       "f": "green",
+       "s": "silver",
+       "w": 1.5,
+       "o": 0.8
+      },
+      {
+       "t": "read under a warm bulb",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "the same blue looks green",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "reading enamel test tile color chart"
+   "vq": "reading enamel test tile color chart",
+   "pf": [
+    1
+   ]
   }
  ]
 }
