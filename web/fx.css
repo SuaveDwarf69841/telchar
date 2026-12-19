@@ -257,3 +257,22 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .fx-surprise svg path:last-child{fill:var(--ember)}
 .fx-surprise b{display:block;font:600 17px var(--head)}
 .fx-surprise i{display:block;font:normal 13px var(--body);color:var(--muted);margin-top:2px}
+
+/* ---------- Batch 12: Fix it rows ---------- */
+.fixit{clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));transition:border-color var(--t-mid) var(--ease),background-color var(--t-mid) var(--ease)}
+.fixit summary{display:flex;align-items:center;gap:10px}
+.fixit summary::-webkit-details-marker{display:none}
+.fixit summary::before{content:"";width:10px;height:10px;flex:none;transform:rotate(45deg);border:1.5px solid var(--rose);transition:background var(--t-mid) var(--ease)}
+.fixit summary::after{content:"";top:50%;right:16px;width:8px;height:8px;border-right:1.5px solid var(--rose);border-bottom:1.5px solid var(--rose);transform:translateY(-70%) rotate(45deg);transition:transform var(--t-mid) var(--ease)}
+.fixit[open] summary::after{content:"";transform:translateY(-30%) rotate(-135deg)}
+.fixit[open]{border-color:color-mix(in srgb,var(--rose) 55%,transparent);background:color-mix(in srgb,var(--rose) 8%,var(--panel))}
+.fixit[open] summary::before{background:var(--rose)}
+.fixit[open]>:not(summary){animation:fxrise var(--t-mid) var(--ease) both}
+.fixit p b{display:inline-block;font:500 10px var(--mono);letter-spacing:.6px;text-transform:uppercase;padding:2px 6px;margin-right:6px;border:1px solid currentColor;color:var(--rose);vertical-align:1px}
+.fixit p+p b{color:var(--mith)}
+/* Solved it: a small, kind reward for fixing a real problem at the bench */
+.fx-solve{margin:2px 14px 12px;min-height:36px;padding:6px 12px;border:1px solid color-mix(in srgb,var(--mith) 50%,transparent);background:none;color:var(--mith);font:12px var(--mono);cursor:pointer}
+.fx-solve.on{background:var(--mith);color:var(--void);border-color:transparent}
+.fixit.fx-solved summary::before{border-color:var(--mith);background:var(--mith);transform:none;width:14px;height:14px;clip-path:polygon(14% 52%,0 66%,38% 100%,100% 22%,86% 8%,38% 72%)}
+.fixit.fx-solved summary{color:color-mix(in srgb,var(--ink) 80%,transparent)}
+.fx-solvedn{margin:4px 16px 12px;font:500 11px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:var(--mith)}

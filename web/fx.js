@@ -378,6 +378,28 @@ function searchHome() {
   });
   show();
 }
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); feelPanel(); }).observe(screen, { childList: true });
+/* ---- Fix it: mark a problem solved for a small, kind reward, and see how many you've beaten ---- */
+function fixSolved() {
+  const rows = screen.querySelectorAll('details.fixit:not([data-fx])'); if (!rows.length) return;
+  const solved = new Set(ld('telchar.solved', []));
+  const count = () => { const n = ld('telchar.solved', []).length, el = screen.querySelector('.fx-solvedn'); if (el) el.textContent = n ? `${n} problem${n === 1 ? '' : 's'} solved at your bench` : ''; };
+  if (location.hash === '#fix' && !screen.querySelector('.fx-solvedn')) { const h = screen.querySelector(':scope > .hdr'); h?.insertAdjacentHTML('afterend', '<div class="fx-solvedn"></div>'); }
+  rows.forEach(d => {
+    d.dataset.fx = 1;
+    const sym = d.querySelector('summary')?.textContent.trim(); if (!sym) return;
+    if (solved.has(sym)) d.classList.add('fx-solved');
+    const b = document.createElement('button'); b.className = 'fx-solve' + (solved.has(sym) ? ' on' : ''); b.textContent = solved.has(sym) ? '✓ Solved' : 'I fixed it';
+    b.addEventListener('click', e => {
+      e.preventDefault(); e.stopPropagation();
+      const now = new Set(ld('telchar.solved', [])), on = !now.has(sym);
+      on ? now.add(sym) : now.delete(sym); sv('telchar.solved', [...now]);
+      b.classList.toggle('on', on); b.textContent = on ? '✓ Solved' : 'I fixed it'; d.classList.toggle('fx-solved', on); count();
+      if (on) { const r = b.getBoundingClientRect(); sparks(r.left + r.width / 2, r.top, 16); tink(4); buzz(12); }
+    });
+    d.appendChild(b);
+  });
+  count();
+}
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); feelPanel(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
