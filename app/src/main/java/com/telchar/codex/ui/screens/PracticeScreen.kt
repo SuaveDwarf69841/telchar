@@ -110,7 +110,7 @@ fun PracticeScreen(nav: Nav, id: String) {
             item { Header(t.title, "Practice log · ${history.size} attempt${if (history.size == 1) "" else "s"}", accent = color, onBack = { nav.back() }) }
             val last = saved
             if (last != null) {
-                item { SavedPlate(nav, t, last, t.id in mastered) { progress.toggleMastered(t.id) } }
+                item { SavedPlate(nav, t, last, history.filter { it.id != last.id }, t.id in mastered) { progress.toggleMastered(t.id) } }
             } else {
                 item { Eyebrow("What did you make?", color, Modifier.padding(start = 20.dp, top = 8.dp, bottom = 6.dp)) }
                 t.practice.forEachIndexed { i, ex ->
@@ -166,12 +166,26 @@ fun PracticeScreen(nav: Nav, id: String) {
 }
 
 @Composable
-private fun SavedPlate(nav: Nav, t: Technique, a: Attempt, isMastered: Boolean, master: () -> Unit) {
+private fun SavedPlate(nav: Nav, t: Technique, a: Attempt, earlier: List<Attempt>, isMastered: Boolean, master: () -> Unit) {
     val g = Practice.grade(a, t)
+    // Compare only with your own past attempts: a personal best or a step up is the reward, never a ranking.
+    val best = earlier.maxOfOrNull { Practice.grade(it, t) }
+    val gain = earlier.firstOrNull()?.let { prev -> a.passed.count { it in t.checks.indices } - prev.passed.count { it in t.checks.indices } } ?: 0
+    val note = when {
+        earlier.isEmpty() -> "First attempt logged. Everything from here is progress."
+        best != null && g > best -> "Your best yet on this guide."
+        gain > 0 -> "$gain more check${if (gain == 1) "" else "s"} than last time."
+        else -> "Logged. Each attempt teaches your hands something."
+    }
+    androidx.compose.runtime.LaunchedEffect(a.id) {
+        com.telchar.codex.ui.components.Anvil.tink(if (g >= 1f) 5 else 2 + (g * 3).toInt(), big = g >= 1f || (best != null && g > best))
+    }
     Plate(Modifier.padding(16.dp), accent = gradeColor(g)) {
         Eyebrow("Logged", color = gradeColor(g))
         Spacer(Modifier.height(6.dp))
         Text(Practice.verdict(g), style = MaterialTheme.typography.headlineSmall, color = Forge.Text)
+        Spacer(Modifier.height(2.dp))
+        Text(note.uppercase(), style = MaterialTheme.typography.labelMedium, color = if (best != null && g > best || gain > 0) Forge.Gold else Forge.Muted)
         Spacer(Modifier.height(6.dp))
         val missed = t.checks.indices.filter { it !in a.passed }.map { t.checks[it] }
         if (missed.isEmpty()) {
