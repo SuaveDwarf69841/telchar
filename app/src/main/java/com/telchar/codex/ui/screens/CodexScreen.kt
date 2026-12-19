@@ -23,6 +23,8 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.layout.offset
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
@@ -75,6 +77,16 @@ fun CodexScreen(nav: Nav) {
                     accent = color,
                     onClick = { nav.discipline(d.id) },
                 ) {
+                    // The element symbol as a large engraved watermark behind the card's text.
+                    androidx.compose.foundation.layout.Box {
+                    Text(
+                        d.glyph, modifier = Modifier.align(Alignment.CenterEnd).offset(x = 10.dp),
+                        style = MaterialTheme.typography.displaySmall.copy(
+                            fontSize = 92.sp, fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold, letterSpacing = (-2).sp,
+                            drawStyle = androidx.compose.ui.graphics.drawscope.Stroke(width = 2f),
+                        ),
+                        color = color.copy(alpha = 0.22f), maxLines = 1, softWrap = false,
+                    )
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         HexBadge(d.glyph, color, 52.dp)
                         Spacer(Modifier.width(14.dp))
@@ -82,6 +94,7 @@ fun CodexScreen(nav: Nav) {
                             Text(d.name, style = MaterialTheme.typography.titleLarge, color = Forge.Text)
                             Text(d.tagline, style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
                         }
+                    }
                     }
                     Spacer(Modifier.height(12.dp))
                     LinearProgressIndicator(

@@ -610,6 +610,10 @@ fun AchievementsScreen(nav: Nav) {
     val log by progress.log
     val all = com.telchar.codex.data.Forge.achievements
     val tilt = com.telchar.codex.ui.components.rememberPhoneTilt()
+    val codex = LocalCodex.current
+    val steps by progress.stepChecks
+    val mastered by progress.mastered
+    val stats = codex.tree?.let { com.telchar.codex.data.Forge.stats(codex, it, steps.size, mastered, progress.daily.value.size, log, progress.questsDone.value, progress.sessions.value.size) }
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header("Achievements", "${achieved.size} of ${all.size} unlocked", accent = Forge.Gold, onBack = { nav.back() }) }
@@ -622,6 +626,7 @@ fun AchievementsScreen(nav: Nav) {
                             number = "%02d / %d".format(i + 1, all.size),
                             unlocked = a.name in achieved, tilt = tilt,
                             modifier = Modifier.weight(1f),
+                            progress = stats?.let { com.telchar.codex.data.Forge.progress(a.name, it) },
                         )
                     }
                     if (pair.size == 1) Spacer(Modifier.weight(1f))

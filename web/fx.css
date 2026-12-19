@@ -141,3 +141,76 @@ h2,h3{text-wrap:balance}
 
 .fx-calm .screen.fx-enter>*,.fx-calm .tabs a.on svg,.fx-calm .fx-load svg,.fx-calm .fx-load i{animation:none}
 @media(prefers-reduced-motion:reduce){.screen.fx-enter>*,.tabs a.on svg,.fx-load svg,.fx-load i{animation:none}}
+
+/* ---------- Batch 5: surfaces, chips, the Hall's opening ---------- */
+/* Plates get light: a soft top sheen and a warm corner glow in their own accent, like polished metal under a bench lamp */
+.plate{background:radial-gradient(120% 90% at 0 0,color-mix(in srgb,var(--accent,var(--mith)) 9%,transparent),transparent 55%),
+  linear-gradient(180deg,rgba(255,255,255,.035),transparent 38%),linear-gradient(135deg,var(--panelhi),var(--panel))}
+.step{background-image:linear-gradient(180deg,rgba(255,255,255,.025),transparent 40%)}
+.step.done{background-image:radial-gradient(120% 120% at 0 50%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 60%)}
+
+/* Chips (forge timer, titles) were unstyled grey buttons: now bevelled tags that match the rest */
+.chip{min-height:36px;padding:6px 12px;border:1px solid color-mix(in srgb,var(--c,var(--mith)) 45%,transparent);background:color-mix(in srgb,var(--c,var(--mith)) 7%,var(--panel));
+  color:var(--c,var(--mith));font:12px var(--mono);letter-spacing:.3px;cursor:pointer;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px))}
+.chip.on{background:var(--c,var(--mith));color:var(--void);border-color:transparent}
+.timerbtns .chip{--c:var(--ember)}
+.timerbtns .chip{padding:6px 10px}
+
+/* Hall: an engraved sigil turning slowly behind the title, and a different bench word each day */
+.hero{position:relative;overflow:hidden}
+.fx-sigil{position:absolute;right:-70px;top:44px;width:170px;height:170px;pointer-events:none;opacity:.32;z-index:0}
+.fx-sigil .ring{fill:none;stroke:var(--mith);stroke-width:.6;stroke-dasharray:2 5;transform-origin:50% 50%;animation:fxturn 60s linear infinite}
+.fx-sigil .ring2{fill:none;stroke:var(--line);stroke-width:.8;stroke-dasharray:14 6;transform-origin:50% 50%;animation:fxturn 90s linear infinite reverse}
+.fx-sigil .hexo{fill:none;stroke:color-mix(in srgb,var(--mith) 50%,transparent);stroke-width:1}
+.fx-sigil .gem{fill:var(--ember);filter:drop-shadow(0 0 6px var(--ember));animation:fxgem 3.2s ease-in-out infinite}
+.hero>*:not(.fx-sigil){position:relative;z-index:1}
+.fx-word{display:flex;gap:10px;align-items:baseline;margin-top:12px;padding:8px 0 0;border-top:1px solid var(--line);font:italic 14px/1.45 var(--body);color:var(--silver)}
+.fx-word b{font:500 10px var(--mono);font-style:normal;letter-spacing:.8px;text-transform:uppercase;color:var(--ember);flex:none}
+@keyframes fxturn{to{transform:rotate(360deg)}}
+@keyframes fxgem{0%,100%{opacity:.75}50%{opacity:1}}
+.fx-calm .fx-sigil *{animation:none}
+@media(prefers-reduced-motion:reduce){.fx-sigil *{animation:none}}
+
+/* ---------- Batch 6: Codex cards, sticky guide header, reading progress, section rhythm ---------- */
+/* Discipline cards carry their element symbol as a large engraved watermark */
+a.plate{overflow:hidden}
+.fx-wm{position:absolute;right:-6px;top:50%;transform:translateY(-58%);font:600 92px/1 var(--head);letter-spacing:-2px;color:transparent;
+  -webkit-text-stroke:1px color-mix(in srgb,var(--accent) 22%,transparent);pointer-events:none;user-select:none;z-index:0}
+a.plate>*:not(.fx-wm){position:relative;z-index:1}
+
+/* Headers stay at the top while you scroll, so Back is always one tap away; they frost once content slides under */
+.screen>.hdr{position:sticky;top:0;z-index:6;transition:background-color var(--t-mid) var(--ease),box-shadow var(--t-mid) var(--ease)}
+.screen>.hdr.fx-stuck{background:rgba(7,9,13,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line),0 8px 24px rgba(0,0,0,.35)}
+.screen>.hdr.fx-stuck h2{font-size:18px;transition:font-size var(--t-mid) var(--ease)}
+/* Reading progress on a guide: a thin accent line under the header that fills as you go */
+.fx-read{position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--accent,var(--mith));transform-origin:left;transform:scaleX(0);box-shadow:0 0 8px var(--accent,var(--mith))}
+
+/* Section rhythm: each eyebrow runs a hairline to the edge, so sections read as engraved bands */
+.sec .eb::after{content:"";flex:1;height:1px;margin-left:6px;background:linear-gradient(90deg,color-mix(in srgb,currentColor 45%,transparent),transparent)}
+.sec{padding-top:28px}
+
+/* ---------- Batch 7 (fitted to the holo trading cards in batch 8): achievements show the way, not just a lock ---------- */
+.ach:not(.on) b{color:var(--muted)}
+/* Progress toward a locked achievement sits inside the face-down card, above its number; the closer you are, the more it glows (goal-gradient) */
+.ach .card .fx-achbar{width:85%;height:4px;background:var(--line);flex:none}
+.fx-achbar i{display:block;height:100%;background:var(--gold);box-shadow:0 0 6px rgba(232,196,106,.6)}
+.fx-achn{font:500 10px var(--mono);letter-spacing:.4px;color:var(--gold);font-variant-numeric:tabular-nums;flex:none}
+.ach.fx-near .card{opacity:1;border-color:rgba(255,154,61,.6);background:linear-gradient(180deg,rgba(255,154,61,.12),transparent 55%),repeating-linear-gradient(45deg,#0d141b 0 6px,#0b1117 6px 12px);
+  box-shadow:0 0 18px rgba(255,154,61,.18)}
+.ach.fx-near .fx-achn{color:var(--ember)}
+
+/* ---------- Batch 9: Ages timeline lights up as you travel through it ---------- */
+/* Eras ahead of you sit dim; each one ignites as it scrolls into view and stays lit */
+.tl.fx-dark .rail::after{background:var(--line);box-shadow:none}
+.tl.fx-dark .plate{filter:saturate(.35) brightness(.8)}
+.tl .plate,.tl .rail::after{transition:filter var(--t-slow) var(--ease),background var(--t-slow) var(--ease),box-shadow var(--t-slow) var(--ease)}
+.tl.fx-lit .rail::after{animation:fxignite .7s var(--ease-pop)}
+@keyframes fxignite{0%{transform:rotate(45deg) scale(.4);box-shadow:0 0 0 rgba(255,214,140,0)}60%{transform:rotate(45deg) scale(1.5);box-shadow:0 0 22px #FFD68C}100%{transform:rotate(45deg) scale(1)}}
+/* A floating period marker that follows you down the timeline */
+.fx-when{position:absolute;left:50%;top:86px;z-index:7;transform:translateX(-50%);padding:6px 12px;background:rgba(9,12,16,.92);border:1px solid rgba(232,196,106,.55);
+  color:var(--gold);font:500 11px var(--mono);letter-spacing:.6px;text-transform:uppercase;white-space:nowrap;box-shadow:0 0 16px rgba(232,196,106,.2);
+  opacity:0;transition:opacity var(--t-mid) var(--ease);pointer-events:none;font-variant-numeric:tabular-nums}
+.fx-when.on{opacity:1}
+.fx-when b{color:#fff;font-weight:500;margin-left:6px}
+.fx-calm .tl.fx-lit .rail::after{animation:none}
+@media(prefers-reduced-motion:reduce){.tl.fx-lit .rail::after{animation:none}}

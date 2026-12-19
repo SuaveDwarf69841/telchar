@@ -114,8 +114,11 @@ fun HoloCard(
     unlocked: Boolean,
     tilt: PhoneTilt,
     modifier: Modifier = Modifier,
+    /** For a locked, counted achievement: (have, need). Shows a bar inside the card; 60% or more glows ember ("nearly there"). */
+    progress: Pair<Int, Int>? = null,
 ) {
     val still = rememberReduceMotion()
+    val near = !unlocked && progress != null && progress.first * 10 >= progress.second * 6
     val scope = rememberCoroutineScope()
     // finger position across the card, 0..1; null when not touched
     var touch by remember { mutableStateOf<Offset?>(null) }
@@ -172,8 +175,8 @@ fun HoloCard(
                     .background(Brush.linearGradient(listOf(Color(0xFF16202B), Color(0xFF0B1118))), CardShape)
                     .border(1.5.dp, GoldRim, CardShape)
                 else Modifier
-                    .background(Color(0xFF0C1218), CardShape)
-                    .border(1.dp, Forge.Line, CardShape),
+                    .background(if (near) Brush.verticalGradient(listOf(Forge.Ember.copy(alpha = 0.10f), Color(0xFF0C1218))) else androidx.compose.ui.graphics.SolidColor(Color(0xFF0C1218)), CardShape)
+                    .border(1.dp, if (near) Forge.Ember.copy(alpha = 0.6f) else Forge.Line, CardShape),
             )
             .drawWithContent {
                 drawContent()
@@ -231,7 +234,7 @@ fun HoloCard(
                 )
             }
             Text(
-                if (unlocked) name else "Locked",
+                name,
                 style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold,
                 color = if (unlocked) Color.White else Forge.Muted, textAlign = TextAlign.Center, minLines = 2,
             )
@@ -239,6 +242,15 @@ fun HoloCard(
                 description, style = MaterialTheme.typography.labelSmall,
                 color = if (unlocked) Forge.Muted else Forge.Faint, textAlign = TextAlign.Center, minLines = 2,
             )
+            if (progress != null && !unlocked) {
+                Box(Modifier.fillMaxWidth(0.85f).height(4.dp).background(Forge.Line)) {
+                    Box(Modifier.fillMaxWidth(progress.first / progress.second.toFloat()).height(4.dp).background(Forge.Gold))
+                }
+                Text(
+                    if (near) "NEARLY THERE · ${progress.first} / ${progress.second}" else "${progress.first} / ${progress.second}",
+                    style = MaterialTheme.typography.labelSmall, color = if (near) Forge.Ember else Forge.Gold,
+                )
+            }
             Spacer(Modifier.height(2.dp))
             Text(
                 number, style = MaterialTheme.typography.labelSmall,

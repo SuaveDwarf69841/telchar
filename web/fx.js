@@ -191,6 +191,92 @@ function enter() {
   screen.classList.remove('fx-enter'); void screen.offsetWidth; screen.classList.add('fx-enter');
   clearTimeout(enter.t); enter.t = setTimeout(() => screen.classList.remove('fx-enter'), 700);
 }
-new MutationObserver(() => { enter(); feelPanel(); }).observe(screen, { childList: true });
+/* ---- Hall flourish: a turning sigil behind the title and a bench word that changes every day ---- */
+const WORDS = [
+  'Measure twice, saw once.', 'Clean metal takes solder; dirty metal takes time.', 'Let the file cut on the push stroke.',
+  'Heat the work, not the solder.', 'A sharp graver is a safe graver.', 'Anneal before it fights you.',
+  'Small, even blows move more metal than one big one.', 'Fit the joint first. Solder only fills a good fit.',
+  'Polish removes metal: be sure before you buff.', 'Rest your eyes every half hour.', 'A finished small piece beats a perfect plan.',
+  'Pickle is patient. So are you.', 'Saw with the whole blade, not the middle inch.', 'The bench pin is your third hand.',
+  'Mark it, check it, then cut it.', 'Every master kept a scrap box.', 'Quench the work, never the tool.',
+  'Slow is smooth, smooth is fast.', 'Ten minutes at the bench still counts.', 'Write down what went wrong. That is your next lesson.',
+];
+function hallFlourish() {
+  const hero = screen.querySelector('.hero'); if (!hero || hero.querySelector('.fx-sigil')) return;
+  hero.insertAdjacentHTML('afterbegin', `<svg class="fx-sigil" viewBox="0 0 100 100" aria-hidden="true"><circle class="ring" cx="50" cy="50" r="46"/><circle class="ring2" cx="50" cy="50" r="38"/>
+    <path class="hexo" d="M50 20l26 15v30L50 80 24 65V35z"/><path class="hexo" d="M50 30l17 10v20L50 70 33 60V40z"/><path class="gem" d="M50 41l6 9-6 9-6-9z"/></svg>`);
+  const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
+  hero.insertAdjacentHTML('beforeend', `<div class="fx-word"><b>Bench word</b><span>${WORDS[day % WORDS.length]}</span></div>`);
+}
+/* ---- Codex watermarks, sticky header state and guide reading progress ---- */
+function codexMarks() {
+  screen.querySelectorAll('a.plate[href^="#d-"]').forEach(a => {
+    if (a.querySelector('.fx-wm')) return;
+    const g = a.querySelector('.hex')?.textContent.trim(); if (!g) return;
+    const w = document.createElement('span'); w.className = 'fx-wm'; w.setAttribute('aria-hidden', 'true'); w.textContent = g; a.prepend(w);
+  });
+}
+function headerState() {
+  const h = screen.querySelector(':scope > .hdr'); if (!h) return;
+  h.classList.toggle('fx-stuck', screen.scrollTop > 8);
+  if (/^#t-/.test(location.hash)) {
+    let bar = h.querySelector('.fx-read'); if (!bar) { bar = document.createElement('i'); bar.className = 'fx-read'; h.appendChild(bar); }
+    const max = screen.scrollHeight - screen.clientHeight;
+    bar.style.transform = `scaleX(${max > 0 ? Math.min(1, screen.scrollTop / max) : 0})`;
+  }
+}
+screen.addEventListener('scroll', () => requestAnimationFrame(headerState), { passive: true });
+/* ---- Achievements: name every locked one and show how close you are. Keep in step with Forge.progress() on Android. ---- */
+function achProgress() {
+  if (location.hash !== '#ach') return;
+  const L = ld('telchar.log', {}), days = Object.keys(L).filter(k => L[k].s || L[k].m || L[k].t).length;
+  const v = { steps: ld('telchar.steps', []).length, mastered: ld('telchar.mastered', []).length, daily: ld('telchar.daily', []).length, sessions: ld('telchar.sessions', []).length, days };
+  const GOALS = { 'First spark': ['steps', 1], 'Hammer rhythm': ['steps', 50], 'A thousand blows': ['steps', 500], 'Tempered': ['mastered', 1], 'Ten in the fire': ['mastered', 10],
+    'Fifty forged': ['mastered', 50], 'Daily clear': ['daily', 1], 'Seven fires': ['daily', 7], 'Keeping it warm': ['days', 3], 'Eternal flame': ['days', 14],
+    'Stoked': ['sessions', 1], 'Deep work': ['sessions', 10] };
+  const names = Object.keys(GOALS), owned = ld('telchar.ach', []);
+  // The app lists achievements in a fixed order; read each card's description to find its name.
+  const ACH_BY_DESC = { 'Check off your first step': 'First spark', 'Check off 50 steps': 'Hammer rhythm', 'Check off 500 steps': 'A thousand blows', 'Master your first skill': 'Tempered',
+    'Master every core skill': 'Foundation stone', 'Master 10 skills': 'Ten in the fire', 'Master 50 skills': 'Fifty forged', 'Master a skill in every discipline': 'All-rounder',
+    'Master a masterwork skill': 'Masterwork', 'Clear all three daily quests': 'Daily clear', 'Clear the daily quests on 7 days': 'Seven fires',
+    'Work at the bench on 3 different days': 'Keeping it warm', 'Work at the bench on 14 different days': 'Eternal flame', 'Work after 10 PM': 'Night smith',
+    'Work before 7 AM': 'Dawn hammer', 'Finish a quest route': 'Quest complete', 'Finish a forge timer session': 'Stoked', 'Finish 10 forge timer sessions': 'Deep work' };
+  screen.querySelectorAll('.ach:not(.on):not([data-fx])').forEach(card => {
+    card.dataset.fx = 1;
+    const name = ACH_BY_DESC[card.querySelector('span')?.textContent.trim()]; if (!name) return;
+    card.querySelector('b').textContent = name; card.setAttribute('aria-label', `Locked: ${name}`);
+    const g = GOALS[name]; if (!g || owned.includes(name)) return;
+    const have = Math.min(v[g[0]], g[1]), pct = have / g[1];
+    const face = card.querySelector('.card') || card, no = face.querySelector('.no');
+    const near = pct >= 0.6 && pct < 1;
+    const html = `<div class="fx-achbar"><i style="width:${pct * 100}%"></i></div><div class="fx-achn">${near ? 'Nearly there · ' : ''}${have} / ${g[1]}</div>`;
+    no ? no.insertAdjacentHTML('beforebegin', html) : face.insertAdjacentHTML('beforeend', html);
+    if (near) card.classList.add('fx-near');
+  });
+}
+/* ---- Ages: eras ignite as they scroll into view, and a floating marker shows the period you're in ---- */
+let ageIO = null, whenTimer = 0;
+function agesLight() {
+  if (location.hash !== '#ages') { phone.querySelector('.fx-when')?.remove(); return; }
+  const rows = [...screen.querySelectorAll('.tl:not([data-fx])')]; if (!rows.length) return;
+  if (calm()) return;
+  ageIO = ageIO || new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting && e.target.classList.contains('fx-dark')) { e.target.classList.replace('fx-dark', 'fx-lit'); ageIO.unobserve(e.target); }
+  }), { root: screen, rootMargin: '0px 0px -25% 0px' });
+  rows.forEach(r => { r.dataset.fx = 1; r.classList.add('fx-dark'); ageIO.observe(r); });
+}
+function agesWhen() {
+  if (location.hash !== '#ages') return;
+  let w = phone.querySelector('.fx-when');
+  if (!w) { w = document.createElement('div'); w.className = 'fx-when'; w.setAttribute('aria-hidden', 'true'); phone.appendChild(w); }
+  const top = screen.getBoundingClientRect().top + 120;
+  const row = [...screen.querySelectorAll('.tl')].find(r => r.getBoundingClientRect().bottom > top);
+  if (!row || screen.scrollTop < 120) { w.classList.remove('on'); return; }
+  const period = row.querySelector('.lab')?.textContent || '', name = row.querySelector('h3')?.textContent || '';
+  w.innerHTML = `${period.replace(/[&<>]/g, '')}<b>${name.replace(/[&<>]/g, '')}</b>`;
+  w.classList.add('on'); clearTimeout(whenTimer); whenTimer = setTimeout(() => w.classList.remove('on'), 1400);
+}
+screen.addEventListener('scroll', () => requestAnimationFrame(agesWhen), { passive: true });
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); feelPanel(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
