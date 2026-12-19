@@ -3038,6 +3038,187 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "Weigh investment powder and water to the maker's ratio every time. Mixing by eye changes the mould's strength and surface, so every flask casts differently and faults can't be traced.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        23,
+        66,
+        50,
+        6
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "l": [
+        48,
+        72,
+        48,
+        88
+       ],
+       "s": "steel",
+       "w": 2
+      },
+      {
+       "r": [
+        33,
+        88,
+        30,
+        6
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "100 : 38",
+       "x": 48,
+       "y": 58,
+       "c": "gold",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M101 56 Q101 46 111 46 L131 46 Q141 46 141 56 L141 90 Q141 100 131 100 L111 100 Q101 100 101 90 Z",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "t": "powder and water weighed",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "same smooth cast each time",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M195 76 L223 76 L231 66 L239 66 L239 72 L233 72 L225 88 L199 88 Z",
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "by eye",
+       "x": 217,
+       "y": 58,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "p": "M271 56 Q275 48 281 48 L287 45 L295 49 L301 46 Q311 48 311 56 L314 66 L310 76 L312 90 Q309 100 301 100 L293 103 L285 99 L279 102 Q271 98 271 90 L268 78 L272 68 Z",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "c": [
+        279,
+        60,
+        2.5
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        299,
+        70,
+        2.5
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        287,
+        84,
+        2.5
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        303,
+        90,
+        2.5
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "c": [
+        281,
+        92,
+        2.5
+       ],
+       "f": "steel",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "investment mixed by eye",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "rough, varying surfaces",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
    "heat": [
@@ -3068,6 +3249,9 @@
     "Induction melting with inert gas cover, which gives precise metal temperatures.",
     "Tilt casting and pressure casting machines used in large production.",
     "Casting from 3D-printed resin patterns, which needs its own burnout and test grid."
+   ],
+   "pf": [
+    2
    ]
   }
  ]

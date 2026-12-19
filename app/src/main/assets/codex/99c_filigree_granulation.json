@@ -5360,9 +5360,181 @@
        "z": 10
       }
      ]
+    },
+    {
+     "cap": "A pair of crescent earrings. Lay out the second earring as a mirror image of the first, so the motifs face each other when worn. Copied fill makes both lean the same way.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M24 42 Q50 142 76 42 Q50 92 24 42 Z",
+       "f": "gold",
+       "s": "gold",
+       "w": 1,
+       "o": 0.3
+      },
+      {
+       "p": "M24 42 Q50 142 76 42",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "c": [
+        50,
+        44,
+        3
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M34 60 Q38 80 50 82 Q58 80 54 72 Q50 68 46 74",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M94 42 Q120 142 146 42 Q120 92 94 42 Z",
+       "f": "gold",
+       "s": "gold",
+       "w": 1,
+       "o": 0.3
+      },
+      {
+       "p": "M94 42 Q120 142 146 42",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "c": [
+        120,
+        44,
+        3
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M136 60 Q132 80 120 82 Q112 80 116 72 Q120 68 124 74",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "t": "fill mirrored left/right",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "pair balances when worn",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M194 42 Q220 142 246 42 Q220 92 194 42 Z",
+       "f": "gold",
+       "s": "gold",
+       "w": 1,
+       "o": 0.3
+      },
+      {
+       "p": "M194 42 Q220 142 246 42",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "c": [
+        220,
+        44,
+        3
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M204 60 Q208 80 220 82 Q228 80 224 72 Q220 68 216 74",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "p": "M264 42 Q290 142 316 42 Q290 92 264 42 Z",
+       "f": "gold",
+       "s": "gold",
+       "w": 1,
+       "o": 0.3
+      },
+      {
+       "p": "M264 42 Q290 142 316 42",
+       "s": "gold",
+       "w": 2.5
+      },
+      {
+       "c": [
+        290,
+        44,
+        3
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M274 60 Q278 80 290 82 Q298 80 294 72 Q290 68 286 74",
+       "s": "silver",
+       "w": 2.5
+      },
+      {
+       "t": "fill copied, not mirrored",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "pair looks lopsided",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "arrecadas de Viana filigrana brincos"
+   "vq": "arrecadas de Viana filigrana brincos",
+   "pf": [
+    2
+   ]
   },
   {
    "id": "filigree-heart-pendant",
