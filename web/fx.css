@@ -170,3 +170,21 @@ h2,h3{text-wrap:balance}
 @keyframes fxgem{0%,100%{opacity:.75}50%{opacity:1}}
 .fx-calm .fx-sigil *{animation:none}
 @media(prefers-reduced-motion:reduce){.fx-sigil *{animation:none}}
+
+/* ---------- Batch 6: Codex cards, sticky guide header, reading progress, section rhythm ---------- */
+/* Discipline cards carry their element symbol as a large engraved watermark */
+a.plate{overflow:hidden}
+.fx-wm{position:absolute;right:-6px;top:50%;transform:translateY(-58%);font:600 92px/1 var(--head);letter-spacing:-2px;color:transparent;
+  -webkit-text-stroke:1px color-mix(in srgb,var(--accent) 22%,transparent);pointer-events:none;user-select:none;z-index:0}
+a.plate>*:not(.fx-wm){position:relative;z-index:1}
+
+/* Headers stay at the top while you scroll, so Back is always one tap away; they frost once content slides under */
+.screen>.hdr{position:sticky;top:0;z-index:6;transition:background-color var(--t-mid) var(--ease),box-shadow var(--t-mid) var(--ease)}
+.screen>.hdr.fx-stuck{background:rgba(7,9,13,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line),0 8px 24px rgba(0,0,0,.35)}
+.screen>.hdr.fx-stuck h2{font-size:18px;transition:font-size var(--t-mid) var(--ease)}
+/* Reading progress on a guide: a thin accent line under the header that fills as you go */
+.fx-read{position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--accent,var(--mith));transform-origin:left;transform:scaleX(0);box-shadow:0 0 8px var(--accent,var(--mith))}
+
+/* Section rhythm: each eyebrow runs a hairline to the edge, so sections read as engraved bands */
+.sec .eb::after{content:"";flex:1;height:1px;margin-left:6px;background:linear-gradient(90deg,color-mix(in srgb,currentColor 45%,transparent),transparent)}
+.sec{padding-top:28px}

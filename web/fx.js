@@ -208,6 +208,24 @@ function hallFlourish() {
   const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
   hero.insertAdjacentHTML('beforeend', `<div class="fx-word"><b>Bench word</b><span>${WORDS[day % WORDS.length]}</span></div>`);
 }
-new MutationObserver(() => { enter(); hallFlourish(); feelPanel(); }).observe(screen, { childList: true });
+/* ---- Codex watermarks, sticky header state and guide reading progress ---- */
+function codexMarks() {
+  screen.querySelectorAll('a.plate[href^="#d-"]').forEach(a => {
+    if (a.querySelector('.fx-wm')) return;
+    const g = a.querySelector('.hex')?.textContent.trim(); if (!g) return;
+    const w = document.createElement('span'); w.className = 'fx-wm'; w.setAttribute('aria-hidden', 'true'); w.textContent = g; a.prepend(w);
+  });
+}
+function headerState() {
+  const h = screen.querySelector(':scope > .hdr'); if (!h) return;
+  h.classList.toggle('fx-stuck', screen.scrollTop > 8);
+  if (/^#t-/.test(location.hash)) {
+    let bar = h.querySelector('.fx-read'); if (!bar) { bar = document.createElement('i'); bar.className = 'fx-read'; h.appendChild(bar); }
+    const max = screen.scrollHeight - screen.clientHeight;
+    bar.style.transform = `scaleX(${max > 0 ? Math.min(1, screen.scrollTop / max) : 0})`;
+  }
+}
+screen.addEventListener('scroll', () => requestAnimationFrame(headerState), { passive: true });
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); feelPanel(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
