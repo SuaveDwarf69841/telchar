@@ -26,6 +26,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.semantics
@@ -92,6 +93,7 @@ fun RecallScreen(nav: Nav, scope: String) {
     var right by remember(scope) { mutableIntStateOf(0) }
     // right answers in a row: grows with each hit, resets quietly on a miss (no message, no penalty)
     var run by remember(scope) { mutableIntStateOf(0) }
+    var best by remember(scope) { mutableIntStateOf(0) }
     val haptics = androidx.compose.ui.platform.LocalHapticFeedback.current
     val ctx = androidx.compose.ui.platform.LocalContext.current
     val missed = remember(scope) { mutableStateListOf<String>() }
@@ -108,7 +110,7 @@ fun RecallScreen(nav: Nav, scope: String) {
             val card = queue.getOrNull(index)
             when {
                 total == 0 -> Empty(nav, drill = drillOf != null)
-                card == null -> Summary(nav, right, total, missed.distinct().mapNotNull(codex::technique).map { it.id to it.title })
+                card == null -> Summary(nav, right, total, best, missed.distinct().mapNotNull(codex::technique).map { it.id to it.title })
                 else -> {
                     val t = codex.technique(card.techniqueId)
                     val st = codex.style(card.styleId)
@@ -154,6 +156,7 @@ fun RecallScreen(nav: Nav, scope: String) {
                                     if (first) { seen += card.id; store.answer(card.id, ok) }
                                     if (ok) {
                                         run++
+                                        if (run > best) best = run
                                         if (card.styleId.isNotEmpty()) StyleEye.add(ctx, card.styleId)
                                         com.telchar.codex.ui.components.Anvil.tink(minOf(1 + run / 2, 5), big = run == 5 || run == 10)
                                         if (com.telchar.codex.ui.components.BenchFeelPrefs.buzz) haptics.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.TextHandleMove)
@@ -233,11 +236,30 @@ private fun Empty(nav: Nav, drill: Boolean) {
 }
 
 @Composable
-private fun Summary(nav: Nav, right: Int, total: Int, missed: List<Pair<String, String>>) {
+private fun Summary(nav: Nav, right: Int, total: Int, best: Int, missed: List<Pair<String, String>>) {
+    // The finish line: your score stamped into a gold seal with a big anvil ring
+    var stamped by remember { mutableStateOf(false) }
+    val scale by androidx.compose.animation.core.animateFloatAsState(
+        if (stamped) 1f else 1.8f,
+        androidx.compose.animation.core.spring(dampingRatio = 0.45f, stiffness = 380f), label = "stamp",
+    )
+    androidx.compose.runtime.LaunchedEffect(Unit) {
+        stamped = true
+        com.telchar.codex.ui.components.Anvil.tink(5, big = true)
+    }
     Plate(Modifier.padding(16.dp), accent = Forge.Gold) {
+        Box(
+            Modifier.fillMaxWidth().graphicsLayer { scaleX = scale; scaleY = scale; alpha = if (stamped) 1f else 0f },
+            contentAlignment = Alignment.Center,
+        ) { com.telchar.codex.ui.components.HexBadge("$right/$total", Forge.Gold, 104.dp) }
+        Spacer(Modifier.height(12.dp))
         Eyebrow("Session complete", color = Forge.Gold)
         Spacer(Modifier.height(8.dp))
         Text("$right of $total right first time", style = MaterialTheme.typography.headlineSmall, color = Forge.Text)
+        if (best >= 2) {
+            Spacer(Modifier.height(4.dp))
+            Text("LONGEST RUN: $best IN A ROW", style = MaterialTheme.typography.labelMedium, color = Forge.Ember)
+        }
         Spacer(Modifier.height(6.dp))
         Text(
             if (missed.isEmpty()) "Clean run. These cards now wait longer before they return."
