@@ -125,7 +125,7 @@ fun HallScreen(nav: Nav) {
                         style = MaterialTheme.typography.bodyMedium,
                         color = Forge.Muted,
                     )
-                    com.telchar.codex.ui.components.BenchWord()
+                    com.telchar.codex.ui.components.BenchWord(terms = codex.glossary, onOpen = { GlossarySeed.open(it.term, nav) })
                 }
                 }
             }
