@@ -214,7 +214,29 @@ function hallFlourish() {
   const hero = screen.querySelector('.hero'); if (!hero || hero.querySelector('.fx-word')) return;
   // The hero's own anvil seal (style.css .hero::after) is the art now, so no second sigil here.
   const day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
-  hero.insertAdjacentHTML('beforeend', `<div class="fx-word"><b>Bench word</b><span>${WORDS[day % WORDS.length]}</span></div>`);
+  const saying = WORDS[day % WORDS.length];
+  hero.insertAdjacentHTML('beforeend', `<div class="fx-word"><b>Bench word</b><span>${saying}</span></div>`);
+  linkBenchWord(hero.querySelector('.fx-word'), saying);
+}
+// The saying's craft word becomes a tap target: a short definition opens in place, with a way on to the Glossary.
+async function linkBenchWord(box, saying) {
+  let gl; try { gl = (await getCodex()).glossary || []; } catch { return; }
+  const stem = t => t.toLowerCase().replace(/(ing|ed|e)$/, '');
+  let hit = null, at = -1, len = 0;
+  for (const g of gl) {
+    const m = new RegExp(`\\b${stem(g.term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\w*`, 'i').exec(saying);
+    if (m && (!hit || m.index < at || (m.index === at && m[0].length > len))) { hit = g; at = m.index; len = m[0].length; }
+  }
+  const span = box.querySelector('span'); if (!hit || !span || !box.isConnected) return;
+  span.innerHTML = `${saying.slice(0, at)}<button class="fx-wterm" aria-expanded="false">${saying.slice(at, at + len)}</button>${saying.slice(at + len)}`;
+  box.insertAdjacentHTML('afterend', `<div class="fx-wdef" hidden><b>${hit.term}</b> ${hit.def} <button class="fx-wgo">Open in Glossary ›</button></div>`);
+  const def = box.nextElementSibling, btn = span.querySelector('.fx-wterm');
+  btn.addEventListener('click', e => { e.stopPropagation(); def.hidden = !def.hidden; btn.setAttribute('aria-expanded', !def.hidden); if (!def.hidden) tink(); });
+  def.querySelector('.fx-wgo').addEventListener('click', e => {
+    e.stopPropagation(); location.hash = '#glossary';
+    const fill = () => { const q = document.getElementById('glq'); if (!q) return setTimeout(fill, 40); q.value = hit.term; q.dispatchEvent(new Event('input', { bubbles: true })); };
+    setTimeout(fill, 40);
+  });
 }
 /* ---- Codex watermarks, sticky header state and guide reading progress ---- */
 function codexMarks() {
