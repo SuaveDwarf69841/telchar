@@ -650,6 +650,18 @@ function treeLocks() {
     p.replaceWith(d);
   });
 }
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); drillFx(); styleEye(); troubleSteps(); treeLocks(); }).observe(screen, { childList: true });
+/* ---- An age's techniques: how many of them your hands already know. All of them earns a line of
+   identity: you could have worked in that workshop. ---- */
+function eraHands() {
+  if (!/^#e-/.test(location.hash)) return;
+  const sec = [...screen.querySelectorAll('.sec')].find(x => /Techniques of this age/i.test(x.textContent)); if (!sec || sec.querySelector('.fx-hands')) return;
+  const rows = []; for (let el = sec.nextElementSibling; el && el.matches('a.plate[href^="#t-"]'); el = el.nextElementSibling) rows.push(el);
+  if (!rows.length) return;
+  const m = new Set(ld('telchar.mastered', [])), got = rows.filter(a => m.has(a.getAttribute('href').slice(3))).length;
+  const era = screen.querySelector(':scope > .hdr h2')?.textContent.trim() || 'this age';
+  sec.insertAdjacentHTML('beforeend', `<div class="fx-hands"><div class="fx-dprog"><i style="width:${got / rows.length * 100}%"></i></div>
+    <div class="lab">${got === rows.length ? `◆ You could have worked in a ${era.replace(/</g, '&lt;')} workshop` : got ? `Your hands know ${got} of ${rows.length}` : `${rows.length} techniques · start with any of them`}</div></div>`);
+}
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); drillFx(); styleEye(); troubleSteps(); treeLocks(); eraHands(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }

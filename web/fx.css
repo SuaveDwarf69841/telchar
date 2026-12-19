@@ -422,3 +422,7 @@ a.plate.fx-seen > .eb, a.plate.fx-seen > .lab:first-child { padding-right: 68px;
 .benchph img { filter: saturate(.92) contrast(1.03); }
 /* snap to the padded edge, not the screen edge, so the first photo keeps its 16 px margin */
 .benchph { scroll-padding-inline: 16px; }
+
+/* ---------- Batch 39: an age's techniques you know ---------- */
+.fx-hands { flex-basis: 100%; width: 100%; margin-top: 8px; }
+.fx-hands .lab { color: var(--gold, #E8C46A); }
