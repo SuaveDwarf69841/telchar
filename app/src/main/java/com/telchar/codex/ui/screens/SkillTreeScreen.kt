@@ -371,10 +371,37 @@ fun SkillTreeScreen(nav: Nav) {
                     }
                     if (ready.isEmpty()) {
                         item(key = "e-$name") {
-                            Text(
-                                if (done == ids.size) "Every skill here is mastered." else "Master the core skills first to open this.",
+                            if (done == ids.size) Text(
+                                "Every skill here is mastered.",
                                 style = MaterialTheme.typography.bodyMedium, color = Forge.Muted, modifier = Modifier.padding(horizontal = 20.dp),
-                            )
+                            ) else {
+                                // a locked craft points at what opens it: how many core skills are left, and the next one
+                                val coreLeft = tree.core.count { it !in mastered }
+                                val nextCore = tree.core.firstOrNull { tree.state(it, mastered) == State.Ready }?.let(codex::technique)
+                                Row(
+                                    Modifier
+                                        .padding(horizontal = 16.dp, vertical = 4.dp)
+                                        .fillMaxWidth()
+                                        .border(1.dp, Forge.LineHi, com.telchar.codex.ui.components.SmallPlate)
+                                        .background(Color.White.copy(alpha = 0.015f), com.telchar.codex.ui.components.SmallPlate)
+                                        .padding(horizontal = 14.dp, vertical = 12.dp),
+                                    verticalAlignment = Alignment.CenterVertically,
+                                ) {
+                                    Text("🔒", style = MaterialTheme.typography.titleMedium)
+                                    Spacer(Modifier.width(12.dp))
+                                    Column(Modifier.weight(1f)) {
+                                        Text("Opens with the core skills", style = MaterialTheme.typography.titleSmall, color = Forge.Text)
+                                        Text(
+                                            "$coreLeft core skill${if (coreLeft == 1) "" else "s"} to go" + (nextCore?.let { " · next: ${it.title}" } ?: ""),
+                                            style = MaterialTheme.typography.labelMedium, color = Forge.Muted,
+                                        )
+                                    }
+                                    if (nextCore != null) {
+                                        Spacer(Modifier.width(8.dp))
+                                        com.telchar.codex.ui.components.Tag("Start ›", Forge.Mithril) { nav.technique(nextCore.id) }
+                                    }
+                                }
+                            }
                         }
                     }
                     items(ready.take(4), key = { "r-$name-${it.id}" }) { t -> TechniqueRow(t, nav, Modifier.padding(horizontal = 16.dp, vertical = 5.dp)) }
