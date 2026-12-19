@@ -526,12 +526,15 @@ function guideMap() {
     phone.appendChild(secBtn);
     secBtn.addEventListener('click', openSecs);
   }
+  // wear the guide's own discipline colour, like the header and reading line do
+  const acc = screen.querySelector(':scope > .hdr')?.style.getPropertyValue('--accent').trim();
+  if (acc) secBtn.style.setProperty('--sa', acc); else secBtn.style.removeProperty('--sa');
 }
 function openSecs() {
   if (secSheet) { closeSecs(); return; }
   const secs = guideSecs(), top = screen.getBoundingClientRect().top + 90;
   let cur = 0; secs.forEach((e, i) => { if (e.getBoundingClientRect().top <= top) cur = i; });
-  secSheet = document.createElement('div'); secSheet.className = 'fx-secs'; secSheet.setAttribute('role', 'dialog'); secSheet.setAttribute('aria-label', 'Sections');
+  secSheet = document.createElement('div'); secSheet.className = 'fx-secs'; secSheet.setAttribute('role', 'dialog'); secSheet.setAttribute('aria-label', 'Sections'); if (secBtn?.style.getPropertyValue('--sa')) secSheet.style.setProperty('--sa', secBtn.style.getPropertyValue('--sa'));
   secSheet.innerHTML = `<div class="fx-secs-in"><div class="eb">In this guide</div>${secs.map((e, i) => `<button type="button" data-sec="${i}" class="${i === cur ? 'on' : ''}">${e.textContent.trim().split('·')[0].replace(/</g, '&lt;')}</button>`).join('')}</div>`;
   phone.appendChild(secSheet);
   requestAnimationFrame(() => secSheet && secSheet.classList.add('open'));

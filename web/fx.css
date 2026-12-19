@@ -321,8 +321,8 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 
 /* ---------- Batch 18: guide map (Sections button and jump list) ---------- */
 .fx-secbtn { position: absolute; right: 14px; bottom: 84px; z-index: 30; display: flex; align-items: center; gap: 6px; padding: 9px 13px 9px 10px; min-height: 40px;
-  font: 600 12px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--mith, #5FE3D6);
-  background: rgba(11,16,22,.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(95,227,214,.45);
+  font: 600 12px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--sa, var(--mith, #5FE3D6));
+  background: rgba(11,16,22,.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid color-mix(in srgb, var(--sa, #5FE3D6) 50%, transparent);
   clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%); box-shadow: 0 6px 20px rgba(0,0,0,.4); cursor: pointer; }
 .fx-secbtn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
 .fx-secbtn:active { transform: scale(.96); }
@@ -335,7 +335,7 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .fx-secs-in .eb { margin-bottom: 8px; }
 .fx-secs-in button { display: block; width: 100%; text-align: left; padding: 11px 12px; min-height: 44px; font: 500 15px/1.2 var(--body, sans-serif); color: var(--text, #E8EEF3);
   background: none; border: 0; border-left: 2px solid transparent; cursor: pointer; }
-.fx-secs-in button.on { color: var(--mith, #5FE3D6); border-left-color: var(--mith, #5FE3D6); background: rgba(95,227,214,.07); }
+.fx-secs-in button.on { color: var(--sa, var(--mith, #5FE3D6)); border-left-color: var(--sa, var(--mith, #5FE3D6)); background: color-mix(in srgb, var(--sa, #5FE3D6) 8%, transparent); }
 .fx-secs-in button:active { background: rgba(95,227,214,.12); }
 @media (prefers-reduced-motion: reduce) { .fx-secs, .fx-secs-in { transition: none; } }
 
