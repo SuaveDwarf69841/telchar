@@ -1557,9 +1557,255 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Swatch from above, cross-section below. Transparent enamel needs enough body to cover the copper evenly. A thin coat lets the copper's oxide show through as dark mottling.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        100,
+        140,
+        16
+       ],
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "r": [
+        15,
+        88,
+        140,
+        12
+       ],
+       "f": "blue",
+       "s": "blue",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "r": [
+        55,
+        36,
+        60,
+        36
+       ],
+       "f": "blue",
+       "s": "gold",
+       "w": 1.5,
+       "o": 0.85
+      },
+      {
+       "t": "two even coats",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "clean, deep colour",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        100,
+        140,
+        16
+       ],
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "p": "M185 100 L185 95 Q205 92 220 98 L220 100 Z",
+       "f": "blue",
+       "s": "blue",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "p": "M233 100 Q245 94 265 96 Q275 97 279 100 Z",
+       "f": "blue",
+       "s": "blue",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "p": "M293 100 Q305 95 325 96 L325 100 Z",
+       "f": "blue",
+       "s": "blue",
+       "w": 1,
+       "o": 0.85
+      },
+      {
+       "r": [
+        225,
+        36,
+        60,
+        36
+       ],
+       "f": "blue",
+       "s": "gold",
+       "w": 1.5,
+       "o": 0.85
+      },
+      {
+       "c": [
+        261.1,
+        60.3,
+        4.4
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        277.1,
+        60.2,
+        4.8
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        231.5,
+        53.1,
+        4.8
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        262.4,
+        64.4,
+        2.3
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        253.5,
+        47.4,
+        3.6
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        258.7,
+        41.3,
+        2.7
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        244.0,
+        64.8,
+        4.3
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        238.0,
+        61.7,
+        2.4
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "c": [
+        260.9,
+        44.3,
+        2.0
+       ],
+       "f": "void",
+       "s": "void",
+       "w": 0.5,
+       "o": 0.7
+      },
+      {
+       "t": "one thin coat",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "copper mottles through",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "transparent enamel on copper flux white silver foil comparison"
+   "vq": "transparent enamel on copper flux white silver foil comparison",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "enamel-colour-silver",
@@ -3097,9 +3343,169 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Cross-section. Build white up in thin coats, firing each. One heavy coat traps gas and shrinks unevenly, so it blisters and cracks.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        108,
+        140,
+        12
+       ],
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "r": [
+        15,
+        100,
+        140,
+        8
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "r": [
+        15,
+        92,
+        140,
+        8
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "r": [
+        15,
+        84,
+        140,
+        8
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "thin coats, fired one by one",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "sound, opaque white",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        108,
+        140,
+        12
+       ],
+       "f": "ember",
+       "s": "ember",
+       "w": 1
+      },
+      {
+       "r": [
+        185,
+        78,
+        140,
+        30
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "p": "M215 78 L219 88 L214 96 L220 108",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M283 78 L279 90 L285 100",
+       "s": "red",
+       "w": 2
+      },
+      {
+       "p": "M245 78 Q253 64 261 78",
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "c": [
+        253,
+        86,
+        4
+       ],
+       "f": "void",
+       "s": "steel",
+       "w": 1
+      },
+      {
+       "t": "one thick coat of white",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "cracks and blisters",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Limoges painted enamel technique grisaille layers"
+   "vq": "Limoges painted enamel technique grisaille layers",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "reading-test-tiles",
