@@ -56,3 +56,7 @@ Temperatures, solder flow points and alloy figures are typical values from commo
 ## Adding content
 
 Content lives in JSON so it can grow without touching code. Each technique can carry `figs`: vector diagrams written in a tiny drawing format (paths `p`, circles `c`, rects `r`, lines `l`, text `t`, with named colours such as `mith`, `ember`, `gold`, `metal`). A step can show a figure inline with `"f": index`, and `heat` adds marks to the technique's heat map. Teaching fields: `prereqs` (technique ids to learn first), `practice` (graded exercises) and `checks` (how to judge your own work). Depth fields: `why` (why the method works), `variations` (other ways to do it) and `pf` (figure indexes shown as right-vs-wrong pictures under Common failures). Run `python3 tools/validate_codex.py --strict` after editing.
+
+## Credits
+
+App icon photo: "Blacksmith's fire" by David Whelan, released under CC0 (public domain dedication), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Blacksmith%27s_fire_(30148481152).jpg).
