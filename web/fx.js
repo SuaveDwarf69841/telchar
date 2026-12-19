@@ -254,6 +254,29 @@ function achProgress() {
     if (near) card.classList.add('fx-near');
   });
 }
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); feelPanel(); }).observe(screen, { childList: true });
+/* ---- Ages: eras ignite as they scroll into view, and a floating marker shows the period you're in ---- */
+let ageIO = null, whenTimer = 0;
+function agesLight() {
+  if (location.hash !== '#ages') { phone.querySelector('.fx-when')?.remove(); return; }
+  const rows = [...screen.querySelectorAll('.tl:not([data-fx])')]; if (!rows.length) return;
+  if (calm()) return;
+  ageIO = ageIO || new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting && e.target.classList.contains('fx-dark')) { e.target.classList.replace('fx-dark', 'fx-lit'); ageIO.unobserve(e.target); }
+  }), { root: screen, rootMargin: '0px 0px -25% 0px' });
+  rows.forEach(r => { r.dataset.fx = 1; r.classList.add('fx-dark'); ageIO.observe(r); });
+}
+function agesWhen() {
+  if (location.hash !== '#ages') return;
+  let w = phone.querySelector('.fx-when');
+  if (!w) { w = document.createElement('div'); w.className = 'fx-when'; w.setAttribute('aria-hidden', 'true'); phone.appendChild(w); }
+  const top = screen.getBoundingClientRect().top + 120;
+  const row = [...screen.querySelectorAll('.tl')].find(r => r.getBoundingClientRect().bottom > top);
+  if (!row || screen.scrollTop < 120) { w.classList.remove('on'); return; }
+  const period = row.querySelector('.lab')?.textContent || '', name = row.querySelector('h3')?.textContent || '';
+  w.innerHTML = `${period.replace(/[&<>]/g, '')}<b>${name.replace(/[&<>]/g, '')}</b>`;
+  w.classList.add('on'); clearTimeout(whenTimer); whenTimer = setTimeout(() => w.classList.remove('on'), 1400);
+}
+screen.addEventListener('scroll', () => requestAnimationFrame(agesWhen), { passive: true });
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); feelPanel(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }

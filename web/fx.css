@@ -198,3 +198,19 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .ach.fx-near .card{opacity:1;border-color:rgba(255,154,61,.6);background:linear-gradient(180deg,rgba(255,154,61,.12),transparent 55%),repeating-linear-gradient(45deg,#0d141b 0 6px,#0b1117 6px 12px);
   box-shadow:0 0 18px rgba(255,154,61,.18)}
 .ach.fx-near .fx-achn{color:var(--ember)}
+
+/* ---------- Batch 9: Ages timeline lights up as you travel through it ---------- */
+/* Eras ahead of you sit dim; each one ignites as it scrolls into view and stays lit */
+.tl.fx-dark .rail::after{background:var(--line);box-shadow:none}
+.tl.fx-dark .plate{filter:saturate(.35) brightness(.8)}
+.tl .plate,.tl .rail::after{transition:filter var(--t-slow) var(--ease),background var(--t-slow) var(--ease),box-shadow var(--t-slow) var(--ease)}
+.tl.fx-lit .rail::after{animation:fxignite .7s var(--ease-pop)}
+@keyframes fxignite{0%{transform:rotate(45deg) scale(.4);box-shadow:0 0 0 rgba(255,214,140,0)}60%{transform:rotate(45deg) scale(1.5);box-shadow:0 0 22px #FFD68C}100%{transform:rotate(45deg) scale(1)}}
+/* A floating period marker that follows you down the timeline */
+.fx-when{position:absolute;left:50%;top:86px;z-index:7;transform:translateX(-50%);padding:6px 12px;background:rgba(9,12,16,.92);border:1px solid rgba(232,196,106,.55);
+  color:var(--gold);font:500 11px var(--mono);letter-spacing:.6px;text-transform:uppercase;white-space:nowrap;box-shadow:0 0 16px rgba(232,196,106,.2);
+  opacity:0;transition:opacity var(--t-mid) var(--ease);pointer-events:none;font-variant-numeric:tabular-nums}
+.fx-when.on{opacity:1}
+.fx-when b{color:#fff;font-weight:500;margin-left:6px}
+.fx-calm .tl.fx-lit .rail::after{animation:none}
+@media(prefers-reduced-motion:reduce){.tl.fx-lit .rail::after{animation:none}}
