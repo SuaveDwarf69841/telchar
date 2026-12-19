@@ -318,3 +318,23 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .step.fx-here { animation: fx-here 2.4s ease-out; }
 @keyframes fx-here { 0%, 30% { box-shadow: 0 0 0 2px var(--accent), 0 0 24px color-mix(in srgb, var(--accent) 45%, transparent); } 100% { box-shadow: 0 0 0 0 transparent; } }
 @media (prefers-reduced-motion: reduce) { .step.fx-here { animation: none; outline: 2px solid var(--accent); } }
+
+/* ---------- Batch 18: guide map (Sections button and jump list) ---------- */
+.fx-secbtn { position: absolute; right: 14px; bottom: 84px; z-index: 30; display: flex; align-items: center; gap: 6px; padding: 9px 13px 9px 10px; min-height: 40px;
+  font: 600 12px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--mith, #5FE3D6);
+  background: rgba(11,16,22,.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(95,227,214,.45);
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%); box-shadow: 0 6px 20px rgba(0,0,0,.4); cursor: pointer; }
+.fx-secbtn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.fx-secbtn:active { transform: scale(.96); }
+.fx-secbtn:focus-visible { outline: 2px solid var(--mith, #5FE3D6); outline-offset: 2px; }
+.fx-secs { position: absolute; inset: 0; z-index: 40; background: rgba(5,8,12,0); transition: background .2s; display: flex; align-items: flex-end; }
+.fx-secs.open { background: rgba(5,8,12,.55); }
+.fx-secs-in { width: 100%; max-height: 62%; overflow: auto; padding: 16px 16px 96px; background: #0E151D; border-top: 1px solid rgba(95,227,214,.35);
+  transform: translateY(100%); transition: transform .24s cubic-bezier(.2,.8,.2,1); }
+.fx-secs.open .fx-secs-in { transform: none; }
+.fx-secs-in .eb { margin-bottom: 8px; }
+.fx-secs-in button { display: block; width: 100%; text-align: left; padding: 11px 12px; min-height: 44px; font: 500 15px/1.2 var(--body, sans-serif); color: var(--text, #E8EEF3);
+  background: none; border: 0; border-left: 2px solid transparent; cursor: pointer; }
+.fx-secs-in button.on { color: var(--mith, #5FE3D6); border-left-color: var(--mith, #5FE3D6); background: rgba(95,227,214,.07); }
+.fx-secs-in button:active { background: rgba(95,227,214,.12); }
+@media (prefers-reduced-motion: reduce) { .fx-secs, .fx-secs-in { transition: none; } }

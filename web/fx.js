@@ -496,6 +496,39 @@ async function nextMove() {
     ${mv.f != null ? `<div class="bar"><i style="width:${Math.round(mv.f * 100)}%"></i></div>` : ''}<span class="fx-mgo">${mv.go}</span></a>`);
 }
 screen.addEventListener('click', e => { const r = e.target.closest('[data-resume]'); if (r) sessionStorage.setItem('fx.resume', r.dataset.resume); });
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); }).observe(screen, { childList: true });
+/* ---- Guide map: long guides (20+ sections) get a small "Sections" button that opens a jump list,
+   with the section you're in marked. Less scrolling hunt, less losing your place. ---- */
+let secBtn = null, secSheet = null;
+const guideSecs = () => [...screen.querySelectorAll('.eb')].filter(e => !e.closest('.hdr, .fx-move, .fx-word, .plate .plate') && e.textContent.trim())
+  .filter((e, i, a) => a.findIndex(x => x.textContent.trim() === e.textContent.trim()) === i);
+function guideMap() {
+  const on = /^#t-/.test(location.hash) && guideSecs().length >= 6;
+  if (!on) { secBtn?.remove(); secSheet?.remove(); secBtn = secSheet = null; return; }
+  if (!secBtn) {
+    secBtn = document.createElement('button'); secBtn.className = 'fx-secbtn'; secBtn.type = 'button';
+    secBtn.setAttribute('aria-label', 'Jump to a section');
+    secBtn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h10M5 17h12"/></svg><span>Sections</span>';
+    phone.appendChild(secBtn);
+    secBtn.addEventListener('click', openSecs);
+  }
+}
+function openSecs() {
+  if (secSheet) { closeSecs(); return; }
+  const secs = guideSecs(), top = screen.getBoundingClientRect().top + 90;
+  let cur = 0; secs.forEach((e, i) => { if (e.getBoundingClientRect().top <= top) cur = i; });
+  secSheet = document.createElement('div'); secSheet.className = 'fx-secs'; secSheet.setAttribute('role', 'dialog'); secSheet.setAttribute('aria-label', 'Sections');
+  secSheet.innerHTML = `<div class="fx-secs-in"><div class="eb">In this guide</div>${secs.map((e, i) => `<button type="button" data-sec="${i}" class="${i === cur ? 'on' : ''}">${e.textContent.trim().split('·')[0].replace(/</g, '&lt;')}</button>`).join('')}</div>`;
+  phone.appendChild(secSheet);
+  requestAnimationFrame(() => secSheet && secSheet.classList.add('open'));
+  { const inn = secSheet.querySelector('.fx-secs-in'), o = secSheet.querySelector('.on'); if (o) inn.scrollTop = o.offsetTop - 120; }
+  secSheet.addEventListener('click', ev => {
+    const b = ev.target.closest('[data-sec]');
+    if (b) { const t = secs[+b.dataset.sec]; screen.scrollTo({ top: screen.scrollTop + t.getBoundingClientRect().top - screen.getBoundingClientRect().top - 70, behavior: calm() ? 'auto' : 'smooth' }); tink(1); }
+    closeSecs();
+  });
+}
+function closeSecs() { const s = secSheet; secSheet = null; if (!s) return; s.classList.remove('open'); setTimeout(() => s.remove(), 200); }
+addEventListener('hashchange', closeSecs);
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
