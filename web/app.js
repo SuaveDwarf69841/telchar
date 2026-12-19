@@ -824,6 +824,7 @@ function rcSession(scope) {
   return [...due, ...spread.slice(0, 8)].slice(0, 20);
 }
 const RS = { scope: null, queue: [], i: 0, chosen: null, right: 0, seen: new Set(), total: 0 };
+window.RS = RS; // the inline "start again" links reset RS.scope, so it must be reachable from onclick
 views.rc = scope => {
   if (RS.scope !== scope) Object.assign(RS, { scope, queue: rcSession(scope), i: 0, chosen: null, right: 0, seen: new Set() }, {}), RS.total = RS.queue.length;
   const t = tech(scope), title = t ? t.title : scope === 'styles' ? 'Identify the style' : 'Recall';
@@ -942,6 +943,8 @@ S.addEventListener('input', ev => {
   if (ev.target.id === 'glq') { glQ = ev.target.value; document.getElementById('glres').innerHTML = glSearch(glQ).map(termPlate).join(''); }
 });
 
+// The forge timer bar lives on the phone frame, outside the screen, so its stop button needs its own listener.
+document.getElementById('phone').addEventListener('click', ev => { if (ev.target.closest('#forgetimer [data-timerstop]')) stopTimer(false); });
 fetch('codex.json').then(r => r.json()).then(data => {
   C = data;
   C.eras.sort((a, b) => a.start - b.start);

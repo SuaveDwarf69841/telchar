@@ -214,3 +214,200 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .fx-when b{color:#fff;font-weight:500;margin-left:6px}
 .fx-calm .tl.fx-lit .rail::after{animation:none}
 @media(prefers-reduced-motion:reduce){.tl.fx-lit .rail::after{animation:none}}
+
+/* ---------- Batch 10: Forge with me, a focus room around the forge timer ---------- */
+.fx-withme{font:500 11px var(--mono)!important;letter-spacing:.5px;text-transform:uppercase;color:#FFD9A8!important;border:1px solid rgba(255,154,61,.6)!important;padding:6px 10px!important;margin-left:auto}
+.fx-focus{position:absolute;inset:0;z-index:42;display:flex;flex-direction:column;align-items:center;gap:18px;padding:18px 20px 26px;overflow-y:auto;
+  background:radial-gradient(circle at 50% 38%,#2a1306,#050609 70%);animation:toastin .35s}
+.fx-f-top{align-self:stretch;display:flex;justify-content:space-between;align-items:center}
+.fx-f-x{width:44px;height:44px;border:1px solid var(--line);background:none;color:var(--muted);font-size:18px;cursor:pointer}
+.fx-f-ring{position:relative;width:min(260px,70vw);aspect-ratio:1}
+.fx-f-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.fx-f-ring .trk{fill:none;stroke:var(--line);stroke-width:10}
+.fx-f-ring .arc{fill:none;stroke:var(--ember);stroke-width:10;stroke-linecap:round;filter:drop-shadow(0 0 10px #FF7A2A);transition:stroke-dashoffset 1s linear}
+.fx-f-ring .ticks line{stroke:var(--faint);stroke-width:1.2}
+.fx-f-time{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.fx-f-time b{font:300 54px/1 var(--head);color:#FFE6C8;text-shadow:0 0 18px #FF7A2A;font-variant-numeric:tabular-nums;letter-spacing:2px}
+.fx-f-time span{font:11px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.fx-f-mate{align-self:stretch;display:flex;align-items:center;gap:12px;padding:10px 12px;border:1px solid var(--line);background:rgba(11,16,22,.7)}
+.fx-f-mate svg{width:110px;height:64px;flex:none}
+.fx-f-mate path,.fx-f-mate circle{fill:none;stroke:var(--silver);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.fx-f-mate .anvil{fill:#2a3542;stroke:var(--steel,#7F8C99)}
+.fx-f-mate .bench{stroke:#8B6A4A}
+.fx-f-mate .arm{transform-origin:44px 38px;animation:fxhammer 2.8s ease-in infinite}
+.fx-f-who{font:500 11px var(--mono);letter-spacing:.5px;text-transform:uppercase;color:var(--ember)}
+.fx-f-doing{font:14px var(--body);color:var(--silver);margin-top:2px}
+@keyframes fxhammer{0%,70%{transform:rotate(-28deg)}82%{transform:rotate(8deg)}88%,100%{transform:rotate(-28deg)}}
+.fx-f-nudge{align-self:stretch;padding:10px 12px;border-left:3px solid var(--mith);background:color-mix(in srgb,var(--mith) 8%,transparent);font:14px var(--body);color:var(--ink)}
+.fx-f-nudge b{color:#fff}
+.fx-f-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:auto}
+.fx-f-btns .fx-open{animation:none}
+.fx-calm .fx-f-mate .arm{animation:none}
+@media(prefers-reduced-motion:reduce){.fx-f-mate .arm{animation:none}.fx-f-ring .arc{transition:none}}
+
+/* ---------- Batch 11: search home ---------- */
+.fx-shome{padding:6px 16px 20px}
+.fx-shome .lab{margin:16px 0 0}
+.fx-shome .fx-chip{color:var(--ink)}
+.fx-surprise{display:flex;align-items:center;gap:14px;width:100%;margin-top:22px;padding:16px;border:1px solid color-mix(in srgb,var(--ember) 55%,transparent);cursor:pointer;text-align:left;
+  background:radial-gradient(120% 120% at 0 0,rgba(255,154,61,.16),transparent 60%),var(--panel);color:var(--ink);
+  clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));transition:transform var(--t-fast) var(--ease),filter var(--t-fast) var(--ease)}
+.fx-surprise:active{transform:scale(.985);filter:brightness(1.15)}
+.fx-surprise svg{width:40px;height:40px;flex:none;fill:none;stroke:var(--ember);stroke-width:1.5;filter:drop-shadow(0 0 6px rgba(255,154,61,.6))}
+.fx-surprise svg path:last-child{fill:var(--ember)}
+.fx-surprise b{display:block;font:600 17px var(--head)}
+.fx-surprise i{display:block;font:normal 13px var(--body);color:var(--muted);margin-top:2px}
+
+/* ---------- Batch 12: Fix it rows ---------- */
+.fixit{clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,10px 100%,0 calc(100% - 10px));transition:border-color var(--t-mid) var(--ease),background-color var(--t-mid) var(--ease)}
+.fixit summary{display:flex;align-items:center;gap:10px}
+.fixit summary::-webkit-details-marker{display:none}
+.fixit summary::before{content:"";width:10px;height:10px;flex:none;transform:rotate(45deg);border:1.5px solid var(--rose);transition:background var(--t-mid) var(--ease)}
+.fixit summary::after{content:"";top:50%;right:16px;width:8px;height:8px;border-right:1.5px solid var(--rose);border-bottom:1.5px solid var(--rose);transform:translateY(-70%) rotate(45deg);transition:transform var(--t-mid) var(--ease)}
+.fixit[open] summary::after{content:"";transform:translateY(-30%) rotate(-135deg)}
+.fixit[open]{border-color:color-mix(in srgb,var(--rose) 55%,transparent);background:color-mix(in srgb,var(--rose) 8%,var(--panel))}
+.fixit[open] summary::before{background:var(--rose)}
+.fixit[open]>:not(summary){animation:fxrise var(--t-mid) var(--ease) both}
+.fixit p b{display:inline-block;font:500 10px var(--mono);letter-spacing:.6px;text-transform:uppercase;padding:2px 6px;margin-right:6px;border:1px solid currentColor;color:var(--rose);vertical-align:1px}
+.fixit p+p b{color:var(--mith)}
+/* Solved it: a small, kind reward for fixing a real problem at the bench */
+.fx-solve{margin:2px 14px 12px;min-height:36px;padding:6px 12px;border:1px solid color-mix(in srgb,var(--mith) 50%,transparent);background:none;color:var(--mith);font:12px var(--mono);cursor:pointer}
+.fx-solve.on{background:var(--mith);color:var(--void);border-color:transparent}
+.fixit.fx-solved summary::before{border-color:var(--mith);background:var(--mith);transform:none;width:14px;height:14px;clip-path:polygon(14% 52%,0 66%,38% 100%,100% 22%,86% 8%,38% 72%)}
+.fixit.fx-solved summary{color:color-mix(in srgb,var(--ink) 80%,transparent)}
+.fx-solvedn{margin:4px 16px 12px;font:500 11px var(--mono);letter-spacing:.6px;text-transform:uppercase;color:var(--mith)}
+
+/* ---------- Batch 14: learning path route ---------- */
+.fx-route{margin:4px 16px 14px;padding:12px 14px;border:1px solid color-mix(in srgb,var(--pa) 40%,transparent);background:color-mix(in srgb,var(--pa) 6%,var(--panel))}
+.fx-route-bar{display:flex;gap:2px}
+.fx-route-bar i{flex:1;height:8px;background:var(--line);transform:skewX(-14deg)}
+.fx-route-bar i.on{background:var(--pa);box-shadow:0 0 6px color-mix(in srgb,var(--pa) 60%,transparent)}
+.fx-route-bar i.nx{background:color-mix(in srgb,var(--pa) 35%,var(--line));animation:fxgem 1.6s ease-in-out infinite}
+.fx-route-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+.fx-route-go{font:500 12px var(--mono);color:var(--pa);min-height:32px;display:inline-flex;align-items:center}
+/* A route line joins the step numbers; it is lit up to the furthest mastered step */
+.fx-prow{position:relative}
+.fx-prow::before{content:"";position:absolute;left:29px;top:50px;bottom:-22px;width:2px;background:var(--line)}
+.fx-prow:last-of-type::before{display:none}
+.fx-prow.fx-pdone::before{background:var(--pa);box-shadow:0 0 6px color-mix(in srgb,var(--pa) 50%,transparent)}
+.fx-prow.fx-pnext span.step{box-shadow:0 0 0 4px color-mix(in srgb,var(--pa) 18%,transparent);animation:fxgem 1.6s ease-in-out infinite}
+.fx-calm .fx-route-bar i.nx,.fx-calm .fx-prow.fx-pnext span.step{animation:none}
+@media(prefers-reduced-motion:reduce){.fx-route-bar i.nx,.fx-prow.fx-pnext span.step{animation:none}}
+
+/* ---------- Batch 15: discipline filters, glossary A–Z ---------- */
+.fx-dfilter{margin:0 16px 10px}
+.fx-dprog{height:4px;background:var(--line);margin-bottom:6px}
+.fx-dprog i{display:block;height:100%;background:var(--accent,var(--mith));box-shadow:0 0 6px var(--accent,var(--mith))}
+.fx-dfilter .fx-chip b{font-weight:500;opacity:.6;margin-left:4px}
+.fx-dfilter .fx-chip.on b{opacity:.8}
+.fx-az{position:sticky;top:76px;z-index:5;display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:2px;margin:8px 16px;padding:4px;background:rgba(7,9,13,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.fx-az button{min-height:30px;border:0;background:var(--panel);color:var(--silver);font:500 12px var(--mono);cursor:pointer;padding:0}
+.fx-az button:active{background:var(--mith);color:var(--void)}
+.fx-az button:disabled{color:var(--faint);background:transparent;cursor:default}
+
+/* ---------- Batch 16: Your next move on the Hall, and landing on the next step ---------- */
+.fx-move { display: block; padding: 18px; text-decoration: none; }
+.fx-move .fx-mwhy { margin-top: 10px; color: var(--muted, #8A9AAB); }
+.fx-move h3 { margin: 2px 0 0; font-size: 20px; line-height: 1.2; }
+.fx-move .fx-mdet { margin: 4px 0 0; color: var(--body, #C5D0DA); font-size: 14px; }
+.fx-move .bar { margin-top: 12px; }
+.fx-move .fx-mgo { display: block; margin-top: 14px; padding: 11px 14px; text-align: center; font: 600 13px/1 var(--mono, monospace); letter-spacing: .06em; text-transform: uppercase;
+  color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 70%, transparent);
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%); transition: background var(--fx-fast, 120ms); }
+.fx-move:active .fx-mgo { background: color-mix(in srgb, var(--accent) 30%, transparent); }
+.step.fx-here { animation: fx-here 2.4s ease-out; }
+@keyframes fx-here { 0%, 30% { box-shadow: 0 0 0 2px var(--accent), 0 0 24px color-mix(in srgb, var(--accent) 45%, transparent); } 100% { box-shadow: 0 0 0 0 transparent; } }
+@media (prefers-reduced-motion: reduce) { .step.fx-here { animation: none; outline: 2px solid var(--accent); } }
+
+/* ---------- Batch 18: guide map (Sections button and jump list) ---------- */
+.fx-secbtn { position: absolute; right: 14px; bottom: 84px; z-index: 30; display: flex; align-items: center; gap: 6px; padding: 9px 13px 9px 10px; min-height: 40px;
+  font: 600 12px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--mith, #5FE3D6);
+  background: rgba(11,16,22,.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid rgba(95,227,214,.45);
+  clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 8px, 100% 100%, 0 100%); box-shadow: 0 6px 20px rgba(0,0,0,.4); cursor: pointer; }
+.fx-secbtn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.fx-secbtn:active { transform: scale(.96); }
+.fx-secbtn:focus-visible { outline: 2px solid var(--mith, #5FE3D6); outline-offset: 2px; }
+.fx-secs { position: absolute; inset: 0; z-index: 40; background: rgba(5,8,12,0); transition: background .2s; display: flex; align-items: flex-end; }
+.fx-secs.open { background: rgba(5,8,12,.55); }
+.fx-secs-in { width: 100%; max-height: 62%; overflow: auto; padding: 16px 16px 96px; background: #0E151D; border-top: 1px solid rgba(95,227,214,.35);
+  transform: translateY(100%); transition: transform .24s cubic-bezier(.2,.8,.2,1); }
+.fx-secs.open .fx-secs-in { transform: none; }
+.fx-secs-in .eb { margin-bottom: 8px; }
+.fx-secs-in button { display: block; width: 100%; text-align: left; padding: 11px 12px; min-height: 44px; font: 500 15px/1.2 var(--body, sans-serif); color: var(--text, #E8EEF3);
+  background: none; border: 0; border-left: 2px solid transparent; cursor: pointer; }
+.fx-secs-in button.on { color: var(--mith, #5FE3D6); border-left-color: var(--mith, #5FE3D6); background: rgba(95,227,214,.07); }
+.fx-secs-in button:active { background: rgba(95,227,214,.12); }
+@media (prefers-reduced-motion: reduce) { .fx-secs, .fx-secs-in { transition: none; } }
+
+/* ---------- Batch 20: drill feel ---------- */
+.fx-run { float: right; color: var(--ember, #FF9A3D); font-weight: 600; letter-spacing: .06em; }
+.fx-run.pop { animation: fx-runpop .5s cubic-bezier(.2,1.6,.4,1); }
+@keyframes fx-runpop { from { transform: scale(1.6); opacity: 0; } to { transform: none; opacity: 1; } }
+.rcopt.fx-hit { animation: fx-hit .45s ease-out; }
+@keyframes fx-hit { 0% { box-shadow: 0 0 0 0 rgba(95,227,214,.7); } 100% { box-shadow: 0 0 0 14px rgba(95,227,214,0); } }
+.chip.fx-next { flex: 1 1 100%; order: -1; justify-content: center; text-align: center; padding: 14px; min-height: 48px; font-size: 14px; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--void, #070A0E); background: var(--mith, #5FE3D6); border-color: var(--mith, #5FE3D6); font-weight: 700; }
+.chip.fx-next:active { transform: scale(.98); }
+@media (prefers-reduced-motion: reduce) { .fx-run.pop, .rcopt.fx-hit { animation: none; } }
+
+/* ---------- Batch 22: your eye (styles recognised) ---------- */
+.fx-eye { margin-top: 12px; }
+.fx-eye .bar { margin: 0 0 6px; }
+.fx-eye span { font: 500 11px/1.3 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--gold, #E8C46A); }
+a.plate.fx-seen { position: relative; }
+a.plate.fx-seen > .fx-stamp { position: absolute; top: 12px; right: 18px; left: auto; bottom: auto; width: auto; height: auto; padding: 3px 7px; font: 700 10px/1 var(--mono, monospace); letter-spacing: .1em; text-transform: uppercase;
+  color: #1a1206; background: linear-gradient(135deg, #F5DC93, #E8C46A 45%, #B8913A); clip-path: polygon(0 0, calc(100% - 5px) 0, 100% 5px, 100% 100%, 5px 100%, 0 calc(100% - 5px));
+  box-shadow: 0 0 12px rgba(232,196,106,.35); }
+a.plate.fx-seen > .fx-stamp.new { animation: fx-stamp .6s cubic-bezier(.2,1.5,.4,1); }
+@keyframes fx-stamp { from { transform: scale(2.2) rotate(-12deg); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .fx-stamp.new { animation: none; } }
+a.plate.fx-seen > .eb, a.plate.fx-seen > .lab:first-child { padding-right: 68px; }
+
+/* ---------- Batch 24: work through it (Troubleshooter) ---------- */
+.fx-try { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.fx-try .chip[data-fixed] { color: var(--mith, #5FE3D6); border-color: rgba(95,227,214,.6); }
+.fx-try .fx-stuck { color: var(--muted, #8A9AAB); }
+.fx-cause { transition: opacity .25s, filter .25s; }
+.fx-cause.fx-folded { opacity: .45; filter: saturate(.3); }
+.fx-cause.fx-folded .fx-try { display: none; }
+.fx-cause.fx-here { animation: fx-here 2.4s ease-out; }
+.fx-cause.fx-won { box-shadow: 0 0 0 1px var(--mith, #5FE3D6), 0 0 26px rgba(95,227,214,.25); }
+.fx-wonlab { font: 600 12px/1.3 var(--mono, monospace); letter-spacing: .06em; text-transform: uppercase; color: var(--mith, #5FE3D6); }
+.fx-beat { margin: 0 16px 8px; font: 600 11px/1.3 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--gold, #E8C46A); }
+
+/* ---------- Batch 26: consistency pass ---------- */
+/* search home headings use the same eyebrow-and-hairline as every other section */
+.fx-shome .fx-shsec { margin: 18px 0 8px; padding: 0; }
+.fx-shome .fx-shsec:first-child { margin-top: 14px; }
+/* one chip height and type everywhere a chip is a button */
+.fx-chip, .fx-dfilter button, .fx-try .chip { min-height: 36px; font-size: 12px; letter-spacing: .04em; }
+/* one focus ring for everything fx adds */
+.fx-chip:focus-visible, .fx-dfilter button:focus-visible, .fx-az button:focus-visible, .fx-try .chip:focus-visible, .fx-move:focus-visible { outline: 2px solid var(--mith, #5FE3D6); outline-offset: 2px; }
+
+/* ---------- Batch 27: welcome back ---------- */
+.fx-move.fx-welcome { background-image: radial-gradient(120% 80% at 0% 0%, color-mix(in srgb, var(--gold, #E8C46A) 14%, transparent), transparent 60%); }
+.fx-move.fx-welcome .fx-mwhy { color: var(--gold, #E8C46A); font-weight: 600; }
+.fx-move.fx-welcome { animation: fx-welcome 1.2s ease-out; }
+@keyframes fx-welcome { from { box-shadow: 0 0 0 0 rgba(232,196,106,.6); } to { box-shadow: 0 0 0 18px rgba(232,196,106,0); } }
+@media (prefers-reduced-motion: reduce) { .fx-move.fx-welcome { animation: none; } }
+
+/* ---------- Batch 29: the end of a drill ---------- */
+.fx-donecard { text-align: center; }
+.fx-done { width: 120px; height: 120px; margin: 4px auto 10px; animation: fxstamp .55s cubic-bezier(.3,1.7,.5,1); }
+.fx-done svg { width: 100%; height: 100%; overflow: visible; }
+.fx-done path { fill: none; stroke: var(--gold, #E8C46A); stroke-width: 3; filter: drop-shadow(0 0 8px var(--gold, #E8C46A)); }
+.fx-done path.in { stroke: var(--silver); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.fx-done text { fill: var(--silver); font: 600 10px var(--head); letter-spacing: 2px; }
+.fx-done text.n { fill: var(--gold, #E8C46A); font: 700 24px var(--head); letter-spacing: 0; }
+.fx-best { color: var(--ember, #FF9A3D); margin-top: 4px; }
+.fx-donecard .chip { margin-top: 10px; }
+@media (prefers-reduced-motion: reduce) { .fx-done { animation: none; } }
+.fx-donecard .eb { justify-content: center; display: flex; }
+.fx-done text:not(.n) { font-size: 8px; letter-spacing: 1.5px; }
+
+/* ---------- Batch 31: tree locks ---------- */
+.fx-lock { display: flex; align-items: center; gap: 12px; margin: 0 16px 10px; padding: 12px 14px; border: 1px dashed var(--linehi, #2F4357); background: rgba(255,255,255,.015); }
+.fx-lock svg { width: 22px; height: 22px; flex: none; fill: none; stroke: var(--muted, #8A9AAB); stroke-width: 1.6; }
+.fx-lock .t { font: 600 14px/1.25 var(--body, sans-serif); color: var(--text, #E8EEF3); }
+.fx-lock .s { margin-top: 2px; font: 500 11px/1.35 var(--mono, monospace); letter-spacing: .04em; color: var(--muted, #8A9AAB); }
+.fx-lock .chip { flex: none; color: var(--mith, #5FE3D6); border-color: rgba(95,227,214,.55); }

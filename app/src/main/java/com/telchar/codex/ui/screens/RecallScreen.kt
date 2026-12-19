@@ -26,6 +26,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.semantics
@@ -90,6 +91,11 @@ fun RecallScreen(nav: Nav, scope: String) {
     var index by remember(scope) { mutableIntStateOf(0) }
     var chosen by remember(scope) { mutableStateOf<String?>(null) }
     var right by remember(scope) { mutableIntStateOf(0) }
+    // right answers in a row: grows with each hit, resets quietly on a miss (no message, no penalty)
+    var run by remember(scope) { mutableIntStateOf(0) }
+    var best by remember(scope) { mutableIntStateOf(0) }
+    val haptics = androidx.compose.ui.platform.LocalHapticFeedback.current
+    val ctx = androidx.compose.ui.platform.LocalContext.current
     val missed = remember(scope) { mutableStateListOf<String>() }
     val seen = remember(scope) { mutableStateListOf<String>() }
 
@@ -104,12 +110,20 @@ fun RecallScreen(nav: Nav, scope: String) {
             val card = queue.getOrNull(index)
             when {
                 total == 0 -> Empty(nav, drill = drillOf != null)
-                card == null -> Summary(nav, right, total, missed.distinct().mapNotNull(codex::technique).map { it.id to it.title })
+                card == null -> Summary(nav, right, total, best, missed.distinct().mapNotNull(codex::technique).map { it.id to it.title })
                 else -> {
                     val t = codex.technique(card.techniqueId)
                     val st = codex.style(card.styleId)
                     val accent = codex.discipline(t?.discipline ?: "")?.accent?.let(::Color) ?: if (st != null) Forge.Gold else Forge.Mithril
                     Progress(index, queue.size, accent)
+                    if (run >= 2) Text(
+                        "$run in a row".uppercase(),
+                        style = MaterialTheme.typography.labelMedium,
+                        color = Forge.Ember,
+                        fontWeight = FontWeight.Bold,
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = 20.dp).testTag("run"),
+                        textAlign = androidx.compose.ui.text.style.TextAlign.End,
+                    )
                     Plate(Modifier.padding(horizontal = 16.dp, vertical = 8.dp), accent = accent) {
                         Eyebrow(if (t != null) "${card.kind.label} · ${t.title}" else card.kind.label, color = accent)
                         Spacer(Modifier.height(10.dp))
@@ -140,6 +154,13 @@ fun RecallScreen(nav: Nav, scope: String) {
                                     val first = card.id !in seen
                                     // only the first answer moves the card in the schedule; the repeat is practice
                                     if (first) { seen += card.id; store.answer(card.id, ok) }
+                                    if (ok) {
+                                        run++
+                                        if (run > best) best = run
+                                        if (card.styleId.isNotEmpty()) StyleEye.add(ctx, card.styleId)
+                                        com.telchar.codex.ui.components.Anvil.tink(minOf(1 + run / 2, 5), big = run == 5 || run == 10)
+                                        if (com.telchar.codex.ui.components.BenchFeelPrefs.buzz) haptics.performHapticFeedback(androidx.compose.ui.hapticfeedback.HapticFeedbackType.TextHandleMove)
+                                    } else run = 0
                                     if (ok) { if (first) right++ } else {
                                         if (card.techniqueId.isNotEmpty()) missed += card.techniqueId
                                         // a missed card comes round again before the session ends
@@ -162,10 +183,12 @@ fun RecallScreen(nav: Nav, scope: String) {
                             color = if (ok) Forge.Mithril else Forge.Rose,
                             modifier = Modifier.padding(horizontal = 20.dp, vertical = 10.dp),
                         )
+                        // Next is the one big target; the side trips sit below it
+                        Button("Next ›", Forge.Mithril, Modifier.padding(horizontal = 16.dp).fillMaxWidth().testTag("next")) { chosen = null; index++ }
+                        Spacer(Modifier.height(10.dp))
                         Row(Modifier.padding(horizontal = 16.dp).fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                             if (t != null) Button("Open guide", Forge.Muted, Modifier.weight(1f)) { nav.technique(t.id) }
                             if (st != null) Button("Open style", Forge.Muted, Modifier.weight(1f)) { nav.style(st.id) }
-                            Button("Next ›", Forge.Mithril, Modifier.weight(1f)) { chosen = null; index++ }
                         }
                     }
                 }
@@ -213,11 +236,30 @@ private fun Empty(nav: Nav, drill: Boolean) {
 }
 
 @Composable
-private fun Summary(nav: Nav, right: Int, total: Int, missed: List<Pair<String, String>>) {
+private fun Summary(nav: Nav, right: Int, total: Int, best: Int, missed: List<Pair<String, String>>) {
+    // The finish line: your score stamped into a gold seal with a big anvil ring
+    var stamped by remember { mutableStateOf(false) }
+    val scale by androidx.compose.animation.core.animateFloatAsState(
+        if (stamped) 1f else 1.8f,
+        androidx.compose.animation.core.spring(dampingRatio = 0.45f, stiffness = 380f), label = "stamp",
+    )
+    androidx.compose.runtime.LaunchedEffect(Unit) {
+        stamped = true
+        com.telchar.codex.ui.components.Anvil.tink(5, big = true)
+    }
     Plate(Modifier.padding(16.dp), accent = Forge.Gold) {
+        Box(
+            Modifier.fillMaxWidth().graphicsLayer { scaleX = scale; scaleY = scale; alpha = if (stamped) 1f else 0f },
+            contentAlignment = Alignment.Center,
+        ) { com.telchar.codex.ui.components.HexBadge("$right/$total", Forge.Gold, 104.dp) }
+        Spacer(Modifier.height(12.dp))
         Eyebrow("Session complete", color = Forge.Gold)
         Spacer(Modifier.height(8.dp))
         Text("$right of $total right first time", style = MaterialTheme.typography.headlineSmall, color = Forge.Text)
+        if (best >= 2) {
+            Spacer(Modifier.height(4.dp))
+            Text("LONGEST RUN: $best IN A ROW", style = MaterialTheme.typography.labelMedium, color = Forge.Ember)
+        }
         Spacer(Modifier.height(6.dp))
         Text(
             if (missed.isEmpty()) "Clean run. These cards now wait longer before they return."

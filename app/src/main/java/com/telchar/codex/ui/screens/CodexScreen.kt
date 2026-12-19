@@ -141,16 +141,28 @@ fun DisciplineScreen(nav: Nav, id: String) {
                 TechniqueRow(upNext, nav, Modifier.padding(horizontal = 16.dp))
                 Eyebrow("All ${all.size} guides", Forge.Muted, Modifier.padding(start = 20.dp, top = 18.dp))
             }
+            item(key = "mastered-count") {
+                // how far through this craft you are, as a short bar rather than a big number
+                val got = all.count { it.id in mastered }
+                Row(Modifier.padding(start = 20.dp, end = 20.dp, top = 12.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text("$got of ${all.size} mastered".uppercase(), style = MaterialTheme.typography.labelMedium, color = Forge.Muted, modifier = Modifier.weight(1f))
+                }
+                LinearProgressIndicator(
+                    progress = { got / all.size.coerceAtLeast(1).toFloat() },
+                    modifier = Modifier.padding(horizontal = 20.dp, vertical = 6.dp).fillMaxWidth().height(3.dp),
+                    color = color, trackColor = Forge.Line, drawStopIndicator = {},
+                )
+            }
             item {
                 LazyRow(
                     contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    item { Tag(if (levelFilter == 0) "● All" else "All", if (levelFilter == 0) color else Forge.Muted) { levelFilter = 0 } }
+                    item { Tag((if (levelFilter == 0) "● All " else "All ") + all.size, if (levelFilter == 0) color else Forge.Muted) { levelFilter = 0 } }
                     (1..5).filter { lv -> all.any { it.level == lv } }.forEach { lv ->
                         item {
                             Tag(
-                                (if (levelFilter == lv) "● " else "") + levelName(lv),
+                                (if (levelFilter == lv) "● " else "") + levelName(lv) + " " + all.count { it.level == lv },
                                 if (levelFilter == lv) color else Forge.Muted,
                             ) { levelFilter = lv }
                         }

@@ -34,6 +34,10 @@ import com.telchar.codex.ui.theme.Forge
 fun SearchScreen(nav: Nav) {
     val codex = LocalCodex.current
     var q by rememberSaveable { mutableStateOf("") }
+    // Recent searches: the last 6 that found something, kept in their own prefs. Keep in step with searchHome() in web/fx.js.
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val recentPrefs = remember { ctx.getSharedPreferences("telchar_search", android.content.Context.MODE_PRIVATE) }
+    var recent by remember { mutableStateOf(recentPrefs.getString("recent", "")!!.split('|').filter { it.isNotBlank() }) }
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { runCatching { focus.requestFocus() } }
 
@@ -50,6 +54,15 @@ fun SearchScreen(nav: Nav) {
     val eras = codex.eras.filter { hit(it.name, it.summary, it.region, it.hallmarks.joinToString(), it.iconic.joinToString()) }
     val fixes = codex.fixes.filter { hit(it.group, it.symptom, it.why, it.fix) }
 
+    val found = techs.size + eras.size + fixes.size
+    LaunchedEffect(q) {
+        val v = q.trim().lowercase()
+        if (v.length < 3) return@LaunchedEffect
+        kotlinx.coroutines.delay(1500)
+        if (found == 0) return@LaunchedEffect
+        recent = (listOf(v) + recent.filter { it != v }).take(6)
+        recentPrefs.edit().putString("recent", recent.joinToString("|")).apply()
+    }
     ScreenBox {
         LazyColumn(contentPadding = PaddingValues(bottom = 24.dp)) {
             item { Header("Search the Codex", "Techniques, words and ages", onBack = { nav.back() }) }
@@ -66,6 +79,25 @@ fun SearchScreen(nav: Nav) {
                         cursorColor = Forge.Mithril,
                     ),
                 )
+            }
+            // Search home: an empty box is a dead end, so offer starting points and a surprise. Keep in step with searchHome() in web/fx.js.
+            if (terms.isEmpty()) item {
+                androidx.compose.foundation.layout.Column(Modifier.padding(horizontal = 16.dp, vertical = 14.dp)) {
+                    if (recent.isNotEmpty()) {
+                        Text("RECENT", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                        androidx.compose.foundation.layout.Spacer(Modifier.padding(top = 6.dp))
+                        com.telchar.codex.ui.components.TagRow(recent.map { "↺ $it" }) { q = it.removePrefix("↺ ") }
+                        androidx.compose.foundation.layout.Spacer(Modifier.padding(top = 16.dp))
+                    }
+                    Text("TRY", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                    androidx.compose.foundation.layout.Spacer(Modifier.padding(top = 6.dp))
+                    com.telchar.codex.ui.components.TagRow(listOf("bezel", "granulation", "hard solder", "firescale", "annealing", "prong setting", "enamel", "lost wax", "chain", "polishing")) { q = it }
+                    androidx.compose.foundation.layout.Spacer(Modifier.padding(top = 20.dp))
+                    Plate(accent = Forge.Ember, onClick = { codex.techniques.randomOrNull()?.let { nav.technique(it.id) } }) {
+                        Text("Surprise me", style = MaterialTheme.typography.titleLarge, color = Forge.Text)
+                        Text("Open a random guide. Something new to learn today.", style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
+                    }
+                }
             }
             if (fixes.isNotEmpty()) item { Eyebrow("Fix it · ${fixes.size}", Forge.Rose, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
             items(fixes, key = { "f" + it.symptom }) { f ->

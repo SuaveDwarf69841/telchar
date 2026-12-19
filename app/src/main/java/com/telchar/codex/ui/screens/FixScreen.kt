@@ -1,5 +1,8 @@
 package com.telchar.codex.ui.screens
 
+import androidx.compose.foundation.background
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
@@ -42,6 +45,10 @@ import com.telchar.codex.ui.theme.Forge
 fun FixScreen(nav: Nav) {
     val codex = LocalCodex.current
     val open = remember { mutableStateListOf<String>() }
+    // Problems you've marked as fixed at your bench: a small, kind reward. Keep in step with fixSolved() in web/fx.js.
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    val fixPrefs = remember { ctx.getSharedPreferences("telchar_fix", android.content.Context.MODE_PRIVATE) }
+    var solved by remember { androidx.compose.runtime.mutableStateOf(fixPrefs.getStringSet("solved", emptySet())!!.toSet()) }
     val groups = codex.fixes.groupBy { it.group }
     val list = rememberLazyListState()
     val scope = rememberCoroutineScope()
@@ -87,6 +94,7 @@ fun FixScreen(nav: Nav) {
                         padding = 14.dp,
                     ) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
+                            if (f.symptom in solved) Text("✓ ", style = MaterialTheme.typography.titleSmall, color = Forge.Mithril)
                             Text(f.symptom, style = MaterialTheme.typography.titleSmall, color = Forge.Text, modifier = Modifier.weight(1f))
                             Text(if (isOpen) "−" else "+", style = MaterialTheme.typography.titleMedium, color = Forge.Rose)
                         }
@@ -110,6 +118,21 @@ fun FixScreen(nav: Nav) {
                                     )
                                 }
                             }
+                            val done = f.symptom in solved
+                            Text(
+                                if (done) "✓ SOLVED" else "I FIXED IT",
+                                style = MaterialTheme.typography.labelMedium,
+                                color = if (done) Forge.Void else Forge.Mithril,
+                                modifier = Modifier.padding(top = 10.dp)
+                                    .background(if (done) Forge.Mithril else androidx.compose.ui.graphics.Color.Transparent)
+                                    .border(1.dp, Forge.Mithril.copy(alpha = 0.5f))
+                                    .clickable {
+                                        solved = if (done) solved - f.symptom else solved + f.symptom
+                                        fixPrefs.edit().putStringSet("solved", solved).apply()
+                                        if (!done) com.telchar.codex.ui.components.Anvil.tink(4)
+                                    }
+                                    .padding(horizontal = 12.dp, vertical = 8.dp),
+                            )
                         }
                     }
                 }
