@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Validates assets/codex/*.json: structure, unique ids and cross references.
 Exits non-zero on errors; prints warnings for dangling links."""
-import json, pathlib, sys
+import json, pathlib, re, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent / "app/src/main/assets/codex"
 tree = None
 data = {"disciplines": [], "techniques": [], "eras": [], "tables": [], "paths": [], "glossary": [], "troubles": [], "styles": [], "fixes": []}
 errors, warnings = [], []
+photo_sets = []  # (where, technique id, photos) from "photos" maps and technique fields
 for f in sorted(root.glob("*.json")):
     try:
         obj = json.loads(f.read_text(encoding="utf-8"))
@@ -17,6 +18,8 @@ for f in sorted(root.glob("*.json")):
         data[k] += [dict(x, _file=f.name) for x in obj.get(k, [])]
     if "tree" in obj:
         tree = obj["tree"]
+    for tid, ps in obj.get("photos", {}).items():
+        photo_sets.append((f"{f.name}:photos[{tid}]", tid, ps))
 
 def ids(kind):
     seen = {}
@@ -76,6 +79,35 @@ for t in data["techniques"]:
     for e in t.get("eras", []):
         if e not in eras:
             warnings.append(f"{where}: era '{e}' not found")
+    if "photos" in t:
+        photo_sets.append((where, t["id"], t["photos"]))
+
+# real photographs: the file must be bundled, and every free licence needs its credit, licence and source
+assets = root.parent
+photo_srcs = set()
+for where, tid, ps in photo_sets:
+    if tid not in tech:
+        errors.append(f"{where}: technique '{tid}' not found")
+    if not isinstance(ps, list):
+        errors.append(f"{where}: photos must be a list")
+        continue
+    for ph in ps:
+        src = ph.get("src", "")
+        if not (src.startswith("photos/") and (assets / src).is_file()):
+            errors.append(f"{where}: photo '{src}' is not in assets/photos")
+        for k in ("cap", "credit", "lic", "url"):
+            if not ph.get(k):
+                errors.append(f"{where}: photo '{src}' needs {k}")
+        if not str(ph.get("url", "")).startswith("https://commons.wikimedia.org/wiki/File:"):
+            errors.append(f"{where}: photo '{src}' url must be its Wikimedia Commons file page")
+        if ph.get("lic") and not re.match(r"^(CC0( 1\.0)?|Public domain|CC BY(-SA)? [1-4]\.0( [A-Za-z\-]+)?)$", ph["lic"]):
+            errors.append(f"{where}: photo '{src}' licence '{ph['lic']}' is not a free licence this app can carry (CC0, public domain, CC BY, CC BY-SA)")
+        photo_srcs.add(src)
+if (assets / "photos").is_dir():
+    for f in sorted((assets / "photos").iterdir()):
+        if f.suffix.lower() in (".jpg", ".jpeg", ".webp", ".png") and f"photos/{f.name}" not in photo_srcs:
+            warnings.append(f"assets/photos/{f.name} is not used by any guide")
+
 troubles = ids("troubles")
 for tr in data["troubles"]:
     where = f"{tr['_file']}:{tr['id']}"

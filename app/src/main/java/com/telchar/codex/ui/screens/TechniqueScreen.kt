@@ -153,7 +153,7 @@ fun TechniqueScreen(nav: Nav, id: String) {
             if (!focus) {
             one(key = "outline") {
                 // the page's outline up front: jump straight to the part you need instead of scrolling through all of it
-                val entries = listOf("Steps", "Specs", "Tools", "Failures", "Safety", "Watch", "Related").filter { it in anchors }
+                val entries = listOf("Photos", "Steps", "Specs", "Tools", "Failures", "Safety", "Watch", "Related").filter { it in anchors }
                 if (entries.size > 1) androidx.compose.foundation.lazy.LazyRow(
                     contentPadding = PaddingValues(horizontal = 16.dp),
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -183,7 +183,14 @@ fun TechniqueScreen(nav: Nav, id: String) {
                     }
                 }
             }
-            if (t.why.isNotBlank()) item(key = "why") { Callout("Why it works", listOf(t.why), Forge.Mithril, "◆") }
+            if (t.why.isNotBlank()) one(key = "why") { Callout("Why it works", listOf(t.why), Forge.Mithril, "◆") }
+            if (t.photos.isNotEmpty()) {
+                anchor("Photos")
+                one("benchphotos") {
+                    Section("At the bench: real photos", color)
+                    com.telchar.codex.ui.components.BenchPhotos(t.photos, color)
+                }
+            }
             val stepFigs = t.steps.map { it.figure }.toSet() + t.pitfallFigures
             val freeFigs = t.figures.filterIndexed { i, _ -> i !in stepFigs }
             if (freeFigs.isNotEmpty()) {

@@ -36,6 +36,8 @@ object CodexRepository {
         val styles = mutableListOf<Style>()
         var tree: SkillTree? = null
         val fixes = mutableListOf<Fix>()
+        // photos kept in their own file, keyed by technique id, so pictures never have to touch the guide files
+        val photosFor = mutableMapOf<String, MutableList<Photo>>()
         for (text in texts) {
             val root = JSONObject(text)
             root.optJSONArray("disciplines")?.forEachObject { disciplines += it.toDiscipline() }
@@ -63,6 +65,15 @@ object CodexRepository {
                 troubles += Trouble(o.getString("id"), o.getString("area"), o.getString("symptom"), o.optString("sign"), causes, o.optJSONArray("prevent").strings(), o.optJSONArray("see").strings())
             }
             root.optJSONArray("glossary")?.forEachObject { glossary += Term(it.getString("term"), it.getString("def"), it.optJSONArray("see").strings()) }
+            root.optJSONObject("photos")?.let { map ->
+                map.keys().forEach { id -> photosFor.getOrPut(id) { mutableListOf() } += parsePhotos(map.optJSONArray(id)) }
+            }
+        }
+        if (photosFor.isNotEmpty()) {
+            for (i in techniques.indices) {
+                val extra = photosFor[techniques[i].id] ?: continue
+                techniques[i] = techniques[i].copy(photos = (techniques[i].photos + extra).distinctBy { it.src })
+            }
         }
         return Codex(disciplines = disciplines, paths = paths, techniques = techniques, eras = eras.sortedBy { it.startYear }, tables = tables, glossary = glossary.sortedBy { it.term.lowercase() }, tree = tree, troubles = troubles, styles = styles, fixes = fixes)
     }
@@ -133,7 +144,15 @@ object CodexRepository {
             why = optString("why"),
             variations = optJSONArray("variations").strings(),
             pitfallFigures = optJSONArray("pf")?.let { a -> List(a.length()) { a.getInt(it) } } ?: emptyList(),
+            photos = parsePhotos(optJSONArray("photos")),
         )
+    }
+
+    private fun parsePhotos(arr: JSONArray?): List<Photo> {
+        if (arr == null) return emptyList()
+        val out = mutableListOf<Photo>()
+        arr.forEachObject { out += Photo(it.getString("src"), it.optString("cap"), it.optString("credit"), it.optString("lic"), it.optString("url")) }
+        return out
     }
 
     private fun parseHeat(arr: JSONArray?): List<HeatMark> {
