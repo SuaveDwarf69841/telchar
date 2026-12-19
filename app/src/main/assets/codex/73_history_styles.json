@@ -3072,9 +3072,168 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Closed-back collet in section. Keep the collet just deep enough that the stone's girdle sits at the rim; the foil then bounces light straight back through. Sunk deep, the walls shade it and the stone goes dark.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M43 74 L43 114 L127 114 L127 74 L121 74 L121 108 L49 108 L49 74 Z",
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        49,
+        106,
+        121,
+        106
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M49 105 L121 105 L113 86 L85 76 L57 86 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1.2,
+       "o": 0.85
+      },
+      {
+       "p": "M43 74 L51 80",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "p": "M127 74 L119 80",
+       "s": "gold",
+       "w": 3
+      },
+      {
+       "l": [
+        71,
+        36,
+        77,
+        100
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "l": [
+        93,
+        100,
+        99,
+        36
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "p": "M95 42 L99 34 L102 43",
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "t": "stone sits at the rim",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "foil throws light back up",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "p": "M213 50 L213 128 L297 128 L297 50 L291 50 L291 122 L219 122 L219 50 Z",
+       "f": "gold",
+       "s": "gold",
+       "w": 1
+      },
+      {
+       "l": [
+        219,
+        120,
+        291,
+        120
+       ],
+       "s": "silver",
+       "w": 3
+      },
+      {
+       "p": "M219 119 L291 119 L283 102 L255 92 L227 102 Z",
+       "f": "blue",
+       "s": "silver",
+       "w": 1.2,
+       "o": 0.5
+      },
+      {
+       "l": [
+        241,
+        30,
+        245,
+        66
+       ],
+       "s": "gold",
+       "w": 1.5
+      },
+      {
+       "t": "collet too deep",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "stone sunk low, looks dull",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "Georgian foiled closed back setting"
+   "vq": "Georgian foiled closed back setting",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "nouveau-dragonfly",
@@ -4176,9 +4335,135 @@
        "z": 9
       }
      ]
+    },
+    {
+     "cap": "Deco openwork depends on sharp, square inside corners. Finish them with a square or knife needle file; careless round filing softens the steps and the look falls apart.",
+     "w": 340,
+     "h": 190,
+     "items": [
+      {
+       "l": [
+        170,
+        14,
+        170,
+        180
+       ],
+       "s": "line",
+       "w": 1
+      },
+      {
+       "t": "✓ Right",
+       "x": 85,
+       "y": 18,
+       "c": "green",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        15,
+        40,
+        140,
+        90
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M29 56 L61 56 L61 70 L53 70 L53 100 L37 100 L37 70 L29 70 Z",
+       "f": "void",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M69 56 L101 56 L101 70 L93 70 L93 100 L77 100 L77 70 L69 70 Z",
+       "f": "void",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M109 56 L141 56 L141 70 L133 70 L133 100 L117 100 L117 70 L109 70 Z",
+       "f": "void",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "crisp, square corners",
+       "x": 85,
+       "y": 154,
+       "c": "green",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "stepped lines read sharp",
+       "x": 85,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "✕ Wrong",
+       "x": 255,
+       "y": 18,
+       "c": "red",
+       "a": "m",
+       "z": 11
+      },
+      {
+       "r": [
+        185,
+        40,
+        140,
+        90
+       ],
+       "f": "silver",
+       "s": "steel",
+       "w": 1.5
+      },
+      {
+       "p": "M203 56 L227 56 Q231 56 231 62 L231 66 Q231 70 226 70 Q223 70 223 76 L223 94 Q223 100 215 100 Q207 100 207 94 L207 76 Q207 70 204 70 Q199 70 199 66 L199 62 Q199 56 203 56 Z",
+       "f": "void",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M243 56 L267 56 Q271 56 271 62 L271 66 Q271 70 266 70 Q263 70 263 76 L263 94 Q263 100 255 100 Q247 100 247 94 L247 76 Q247 70 244 70 Q239 70 239 66 L239 62 Q239 56 243 56 Z",
+       "f": "void",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "p": "M283 56 L307 56 Q311 56 311 62 L311 66 Q311 70 306 70 Q303 70 303 76 L303 94 Q303 100 295 100 Q287 100 287 94 L287 76 Q287 70 284 70 Q279 70 279 66 L279 62 Q279 56 283 56 Z",
+       "f": "void",
+       "s": "void",
+       "w": 1
+      },
+      {
+       "t": "corners filed round",
+       "x": 255,
+       "y": 154,
+       "c": "red",
+       "a": "m",
+       "z": 9
+      },
+      {
+       "t": "soft, blurred geometry",
+       "x": 255,
+       "y": 168,
+       "c": "muted",
+       "a": "m",
+       "z": 9
+      }
+     ]
     }
    ],
-   "vq": "art deco jewellery how made calibre milgrain"
+   "vq": "art deco jewellery how made calibre milgrain",
+   "pf": [
+    1
+   ]
   },
   {
    "id": "mughal-kundan-pendant",
