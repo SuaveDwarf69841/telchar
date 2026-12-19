@@ -529,6 +529,29 @@ function openSecs() {
 }
 function closeSecs() { const s = secSheet; secSheet = null; if (!s) return; s.classList.remove('open'); setTimeout(() => s.remove(), 200); }
 addEventListener('hashchange', closeSecs);
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); }).observe(screen, { childList: true });
+/* ---- Drill feel: a right answer throws sparks and rings the anvil; a quiet "in a row" count builds
+   (it just resets on a miss, with no message); Next becomes one big target, and 1-4 / Enter work on a keyboard. ---- */
+let rcRun = 0, rcSeen = '';
+function drillFx() {
+  if (!/^#(rc-|recall)/.test(location.hash)) { rcRun = 0; rcSeen = ''; return; }
+  const lab = screen.querySelector('.lab.pad'), nx = screen.querySelector('[data-rcnext]');
+  if (nx && !nx.classList.contains('fx-next')) nx.classList.add('fx-next');
+  if (lab && rcRun >= 2 && !lab.querySelector('.fx-run')) lab.insertAdjacentHTML('beforeend', `<span class="fx-run">${rcRun} in a row</span>`);
+  if (!nx || !lab) return;
+  const key = location.hash + lab.firstChild.textContent; if (key === rcSeen) return; rcSeen = key;
+  const right = screen.querySelector('.rcopt.right'), wrong = screen.querySelector('.rcopt.wrong');
+  if (right && !wrong) {
+    rcRun++; const r = right.getBoundingClientRect(); sparks(r.left + 28, r.top + r.height / 2, 10 + Math.min(rcRun, 6) * 3, rcRun >= 5); tink(Math.min(1 + Math.floor(rcRun / 2), 5)); buzz(12);
+    right.classList.add('fx-hit');
+    if (rcRun >= 2) { lab.querySelector('.fx-run')?.remove(); lab.insertAdjacentHTML('beforeend', `<span class="fx-run pop">${rcRun} in a row</span>`); }
+  } else if (wrong) rcRun = 0;
+}
+addEventListener('keydown', e => {
+  if (!/^#(rc-|recall)/.test(location.hash) || e.target.closest('input, textarea')) return;
+  const n = '1234'.indexOf(e.key);
+  if (n >= 0) screen.querySelectorAll('.rcopt:not([disabled])')[n]?.click();
+  else if (e.key === 'Enter' || e.key === ' ') { const nx = screen.querySelector('[data-rcnext]'); if (nx) { e.preventDefault(); nx.click(); } }
+});
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); fixSolved(); pathRoute(); discFilters(); glossaryAZ(); feelPanel(); trackSeen(); nextMove(); guideMap(); drillFx(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }

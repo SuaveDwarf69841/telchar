@@ -338,3 +338,14 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .fx-secs-in button.on { color: var(--mith, #5FE3D6); border-left-color: var(--mith, #5FE3D6); background: rgba(95,227,214,.07); }
 .fx-secs-in button:active { background: rgba(95,227,214,.12); }
 @media (prefers-reduced-motion: reduce) { .fx-secs, .fx-secs-in { transition: none; } }
+
+/* ---------- Batch 20: drill feel ---------- */
+.fx-run { float: right; color: var(--ember, #FF9A3D); font-weight: 600; letter-spacing: .06em; }
+.fx-run.pop { animation: fx-runpop .5s cubic-bezier(.2,1.6,.4,1); }
+@keyframes fx-runpop { from { transform: scale(1.6); opacity: 0; } to { transform: none; opacity: 1; } }
+.rcopt.fx-hit { animation: fx-hit .45s ease-out; }
+@keyframes fx-hit { 0% { box-shadow: 0 0 0 0 rgba(95,227,214,.7); } 100% { box-shadow: 0 0 0 14px rgba(95,227,214,0); } }
+.chip.fx-next { flex: 1 1 100%; order: -1; justify-content: center; text-align: center; padding: 14px; min-height: 48px; font-size: 14px; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--void, #070A0E); background: var(--mith, #5FE3D6); border-color: var(--mith, #5FE3D6); font-weight: 700; }
+.chip.fx-next:active { transform: scale(.98); }
+@media (prefers-reduced-motion: reduce) { .fx-run.pop, .rcopt.fx-hit { animation: none; } }
