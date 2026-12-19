@@ -244,3 +244,16 @@ a.plate>*:not(.fx-wm){position:relative;z-index:1}
 .fx-f-btns .fx-open{animation:none}
 .fx-calm .fx-f-mate .arm{animation:none}
 @media(prefers-reduced-motion:reduce){.fx-f-mate .arm{animation:none}.fx-f-ring .arc{transition:none}}
+
+/* ---------- Batch 11: search home ---------- */
+.fx-shome{padding:6px 16px 20px}
+.fx-shome .lab{margin:16px 0 0}
+.fx-shome .fx-chip{color:var(--ink)}
+.fx-surprise{display:flex;align-items:center;gap:14px;width:100%;margin-top:22px;padding:16px;border:1px solid color-mix(in srgb,var(--ember) 55%,transparent);cursor:pointer;text-align:left;
+  background:radial-gradient(120% 120% at 0 0,rgba(255,154,61,.16),transparent 60%),var(--panel);color:var(--ink);
+  clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));transition:transform var(--t-fast) var(--ease),filter var(--t-fast) var(--ease)}
+.fx-surprise:active{transform:scale(.985);filter:brightness(1.15)}
+.fx-surprise svg{width:40px;height:40px;flex:none;fill:none;stroke:var(--ember);stroke-width:1.5;filter:drop-shadow(0 0 6px rgba(255,154,61,.6))}
+.fx-surprise svg path:last-child{fill:var(--ember)}
+.fx-surprise b{display:block;font:600 17px var(--head)}
+.fx-surprise i{display:block;font:normal 13px var(--body);color:var(--muted);margin-top:2px}

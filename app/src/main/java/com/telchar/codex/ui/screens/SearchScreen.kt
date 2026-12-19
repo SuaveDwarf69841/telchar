@@ -67,6 +67,19 @@ fun SearchScreen(nav: Nav) {
                     ),
                 )
             }
+            // Search home: an empty box is a dead end, so offer starting points and a surprise. Keep in step with searchHome() in web/fx.js.
+            if (terms.isEmpty()) item {
+                androidx.compose.foundation.layout.Column(Modifier.padding(horizontal = 16.dp, vertical = 14.dp)) {
+                    Text("TRY", style = MaterialTheme.typography.labelSmall, color = Forge.Muted)
+                    androidx.compose.foundation.layout.Spacer(Modifier.padding(top = 6.dp))
+                    com.telchar.codex.ui.components.TagRow(listOf("bezel", "granulation", "hard solder", "firescale", "annealing", "prong setting", "enamel", "lost wax", "chain", "polishing")) { q = it }
+                    androidx.compose.foundation.layout.Spacer(Modifier.padding(top = 20.dp))
+                    Plate(accent = Forge.Ember, onClick = { codex.techniques.randomOrNull()?.let { nav.technique(it.id) } }) {
+                        Text("Surprise me", style = MaterialTheme.typography.titleLarge, color = Forge.Text)
+                        Text("Open a random guide. Something new to learn today.", style = MaterialTheme.typography.bodyMedium, color = Forge.Muted)
+                    }
+                }
+            }
             if (fixes.isNotEmpty()) item { Eyebrow("Fix it · ${fixes.size}", Forge.Rose, Modifier.padding(start = 20.dp, top = 20.dp, bottom = 6.dp)) }
             items(fixes, key = { "f" + it.symptom }) { f ->
                 Plate(Modifier.padding(horizontal = 16.dp, vertical = 5.dp), accent = Forge.Rose, onClick = { nav.fix() }) {

@@ -348,6 +348,36 @@ function tickFocus() {
     o.querySelector('.fx-f-close').addEventListener('click', closeFocus); clearInterval(FOCUS.iv); humOff();
   }
 }
-new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); feelPanel(); }).observe(screen, { childList: true });
+/* ---- Search home: an empty search box is a dead end, so offer starting points, recent searches and a surprise ---- */
+const SUGGEST = ['bezel', 'granulation', 'hard solder', 'firescale', 'annealing', 'prong setting', 'enamel', 'lost wax', 'chain', 'polishing'];
+let codexIds = null;
+function searchHome() {
+  if (location.hash !== '#search') return;
+  const q = screen.querySelector('#q'), res = screen.querySelector('#results'); if (!q || !res || screen.querySelector('.fx-shome')) return;
+  const home = document.createElement('div'); home.className = 'fx-shome';
+  const recent = ld('telchar.recent', []);
+  home.innerHTML = `${recent.length ? `<div class="lab">Recent</div><div class="fx-chips">${recent.map(r => `<button class="fx-chip" data-q="${r.replace(/[&<>"']/g, '')}">↺ ${r.replace(/[&<>"']/g, '')}</button>`).join('')}</div>` : ''}
+    <div class="lab">Try</div><div class="fx-chips">${SUGGEST.map(w => `<button class="fx-chip" data-q="${w}">${w}</button>`).join('')}</div>
+    <button class="fx-surprise" data-surprise><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z"/><path d="M12 8l2 4-2 4-2-4z"/></svg>
+      <span><b>Surprise me</b><i>Open a random guide. Something new to learn today.</i></span></button>`;
+  res.after(home);
+  const show = () => { home.hidden = !!q.value.trim(); };
+  let t = 0;
+  q.addEventListener('input', () => { show(); clearTimeout(t); t = setTimeout(() => {
+    const v = q.value.trim().toLowerCase(); if (v.length < 3 || !res.children.length) return;
+    sv('telchar.recent', [v, ...ld('telchar.recent', []).filter(x => x !== v)].slice(0, 6)); }, 1500); });
+  home.addEventListener('click', async e => {
+    e.stopPropagation();
+    const c = e.target.closest('[data-q]');
+    if (c) { q.value = c.dataset.q; q.dispatchEvent(new Event('input')); q.focus(); return; }
+    if (e.target.closest('[data-surprise]')) {
+      try { codexIds = codexIds || (await (await fetch('codex.json')).json()).techniques.map(t => t.id); } catch { return; }
+      const b = e.target.closest('[data-surprise]').getBoundingClientRect(); sparks(b.left + 30, b.top + 20, 18, true); tink(4);
+      setTimeout(() => { location.hash = 't-' + codexIds[Math.floor(Math.random() * codexIds.length)]; }, calm() ? 0 : 260);
+    }
+  });
+  show();
+}
+new MutationObserver(() => { enter(); hallFlourish(); codexMarks(); headerState(); achProgress(); agesLight(); searchHome(); feelPanel(); }).observe(screen, { childList: true });
 document.documentElement.classList.toggle('fx-calm', feel.motion === 'calm');
 }
