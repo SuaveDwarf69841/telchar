@@ -28,6 +28,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
 import com.telchar.codex.ui.components.SystemAlerts
+import com.telchar.codex.ui.components.BenchFeel
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -184,7 +185,7 @@ fun TelcharApp() {
                 composable("bench/{id}") { com.telchar.codex.ui.screens.BenchModeScreen(nav, it.arguments?.getString("id").orEmpty()) }
             }
         }
-        androidx.compose.foundation.layout.Box(androidx.compose.ui.Modifier.fillMaxSize()) { SystemAlerts(); com.telchar.codex.ui.components.BenchFeel() }
+        androidx.compose.foundation.layout.Box(androidx.compose.ui.Modifier.fillMaxSize()) { SystemAlerts(); BenchFeel() }
         com.telchar.codex.ui.components.UpdatePrompt()
     }
 }
